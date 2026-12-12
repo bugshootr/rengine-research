@@ -45,9 +45,37 @@ def retry_after_seconds(value, now: float | None = None) -> float | None:
         n = float(m.group(1))
         return n * 60 if (m.group(2) or "").lower().startswith("m") else n
     try:
-        return max(0.0, parsedate_to_datetime(s).timestamp() - (now or time.time()))
+        return max(0.0, parsedate_to_datetime(s).timestamp()
+                   - (time.time() if now is None else now))
     except (TypeError, ValueError):
         return None
+
+
+def _header(headers, name: str):
+    """Valoarea unui antet, fara sa conteze majusculele (transportul le scrie cu litere mici,
+    dar nu toate caile o fac)."""
+    for k, v in (headers or {}).items():
+        if str(k).lower() == name:
+            return v
+    return None
+
+
+def wait_from_headers(headers, now: float | None = None) -> float | None:
+    """Cat cere serviciul sa asteptam, dupa un 429. `Retry-After` (secunde sau data HTTP)
+    castiga. Fara el: OpenAlex nu trimite `Retry-After`, dar trimite `X-RateLimit-Remaining` si
+    `X-RateLimit-Reset` (secunde pana la miezul noptii UTC); cand ramasul e 0, limita zilnica
+    e epuizata si asteptarea e restul zilei. Altfel None (se aplica backoff-ul exponential)."""
+    after = retry_after_seconds(_header(headers, "retry-after"), now)
+    if after is not None:
+        return after
+    remaining = _header(headers, "x-ratelimit-remaining")
+    reset = _header(headers, "x-ratelimit-reset")
+    try:
+        if remaining is not None and reset is not None and float(str(remaining).strip()) <= 0:
+            return max(0.0, float(str(reset).strip()))
+    except ValueError:
+        pass
+    return None
 
 
 def platform_key(provider: str) -> str:

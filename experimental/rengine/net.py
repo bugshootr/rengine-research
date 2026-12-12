@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 
 import requests
 
+from . import ratelimit
 from .util import base_domain
 
 _TRUSTSTORE_DONE = False
@@ -155,7 +156,10 @@ class Http:
     # ---- cereri ------------------------------------------------------------
     def request(self, method: str, url: str, *, params=None, json_body=None, headers=None,
                 check_robots: bool = False, interval: float | None = None,
-                timeout: float | None = None) -> Fetched:
+                timeout: float | None = None, retry_rate_limited: bool = True) -> Fetched:
+        """`retry_rate_limited=False`: un 429/503 se intoarce imediat, fara a re-cere aici.
+        Il folosesc API-urile cu cota (academice, cu cheie): pauza o decide motorul, prin
+        pauza comuna a furnizorului, nu un ciclu de reincercari ascuns in clientul HTTP."""
         if check_robots and not self.robots_allowed(url):
             self.stats["robots_blocked"] += 1
             return Fetched(url, error="robots_disallowed", detail="robots.txt nu permite")
@@ -176,11 +180,9 @@ class Http:
                     self.stats["retries"] += 1
                     continue
                 return f
-            if f.status in (429, 503) and attempt < retries:
-                ra = f.headers.get("retry-after", "")
-                try:
-                    delay = float(ra)
-                except ValueError:
+            if f.status in (429, 503) and attempt < retries and retry_rate_limited:
+                delay = ratelimit.retry_after_seconds(f.headers.get("retry-after"), self.clock())
+                if delay is None:
                     delay = 10.0 * (attempt + 1)
                 if delay > cap:
                     break
