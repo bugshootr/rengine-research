@@ -452,7 +452,8 @@ class Engine:
                     break
         # referinte academice (OpenAlex)
         oa = self.sources.get("openalex")
-        if oa is not None and "openalex" not in self.disabled:
+        if oa is not None and "openalex" not in self.disabled \
+                and not self.cooldowns.remaining("openalex"):
             refs = []
             for row in st.q("SELECT rr.payload FROM raw_results rr JOIN selection sel ON "
                             "sel.source_id=rr.source_id AND sel.run_id=rr.run_id WHERE "
@@ -463,6 +464,13 @@ class Engine:
             if refs:
                 n += self.ingest(run_id, None, "snowball:openalex", oa.resolve(refs[:100]),
                                  iteration, origin="snowball")
+                fail = getattr(oa, "last_failure", None)
+                if fail is not None and fail.kind == ratelimit.RATE_LIMITED:
+                    delay = self.cooldowns.hit("openalex", fail.retry_after)
+                    st.event(run_id, "rate_limited", {"provider": "openalex", "query_id": None,
+                                                      "wait_seconds": round(delay),
+                                                      "from_retry_after": fail.retry_after is not None,
+                                                      "stage": "snowball"})
         st.commit()
         return n
 

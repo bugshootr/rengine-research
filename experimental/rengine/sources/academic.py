@@ -5,12 +5,8 @@ from __future__ import annotations
 import re
 import xml.etree.ElementTree as ET
 
-from .base import RawResult, SearchOutcome, Source
+from .base import RawResult, SearchOutcome, Source, failure_outcome
 from ..util import keywords
-
-
-def _blocked(f) -> list[str]:
-    return [f.error] if f.error in ("http_429", "http_403", "blocked_network") else []
 
 
 class _Academic(Source):
@@ -67,22 +63,23 @@ class OpenAlex(_Academic):
     def search(self, query: str, page: int = 1) -> SearchOutcome:
         data, f = self.http.get_json(f"{self.base}/works", params={
             "search": query, "per-page": self.n, "page": page, "select": self.FIELDS},
-            interval=self.delay)
+            interval=self.delay, retry_rate_limited=False)
         if data is None:
-            return SearchOutcome(error=f.error, blocked=_blocked(f))
+            return failure_outcome(f)
         res = [self._to_result(w, i) for i, w in enumerate(data.get("results") or [], 1)]
         return SearchOutcome(results=[r for r in res if r])
 
     def resolve(self, ids: list[str]) -> list[RawResult]:
         """Snowballing: transforma ID-uri OpenAlex (W...) in rezultate."""
-        out = []
+        out, self.last_failure = [], None
         ids = [i.rsplit("/", 1)[-1] for i in ids if i]
         for k in range(0, len(ids), 50):
             chunk = ids[k:k + 50]
             data, f = self.http.get_json(f"{self.base}/works", params={
                 "filter": "openalex_id:" + "|".join(chunk), "per-page": 50,
-                "select": self.FIELDS}, interval=self.delay)
+                "select": self.FIELDS}, interval=self.delay, retry_rate_limited=False)
             if data is None:
+                self.last_failure = failure_outcome(f)
                 break
             out += [r for r in (self._to_result(w, i) for i, w in
                                 enumerate(data.get("results") or [], 1)) if r]
@@ -101,9 +98,10 @@ class Arxiv(_Academic):
         sq = " AND ".join(f"all:{k}" for k in kws)
         f = self.http.get(self.cfg.get("arxiv_url", "https://export.arxiv.org/api/query"),
                           params={"search_query": sq, "start": (page - 1) * self.n,
-                                  "max_results": self.n}, interval=max(self.delay, 3.0))
+                                  "max_results": self.n}, interval=max(self.delay, 3.0),
+                          retry_rate_limited=False)
         if not f.ok:
-            return SearchOutcome(error=f.error, blocked=_blocked(f))
+            return failure_outcome(f)
         try:
             root = ET.fromstring(f.content)
         except ET.ParseError:
@@ -134,9 +132,9 @@ class SemanticScholar(_Academic):
         data, f = self.http.get_json(base.rstrip("/") + "/paper/search", params={
             "query": query, "limit": self.n, "offset": (page - 1) * self.n,
             "fields": "title,abstract,url,year,publicationDate,externalIds,venue,authors"},
-            interval=max(self.delay, 3.0))
+            interval=max(self.delay, 3.0), retry_rate_limited=False)
         if data is None:
-            return SearchOutcome(error=f.error, blocked=_blocked(f))
+            return failure_outcome(f)
         out = SearchOutcome()
         for i, p in enumerate(data.get("data") or [], 1):
             doi = (p.get("externalIds") or {}).get("DOI")
@@ -160,9 +158,9 @@ class Crossref(_Academic):
         data, f = self.http.get_json(base + "/works", params={
             "query": query, "rows": self.n, "offset": (page - 1) * self.n,
             "select": "DOI,title,abstract,URL,issued,author,container-title,type,reference"},
-            interval=self.delay)
+            interval=self.delay, retry_rate_limited=False)
         if data is None:
-            return SearchOutcome(error=f.error, blocked=_blocked(f))
+            return failure_outcome(f)
         out = SearchOutcome()
         for i, w in enumerate((data.get("message") or {}).get("items") or [], 1):
             doi = w.get("DOI")

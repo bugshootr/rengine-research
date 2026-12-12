@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import os
 
-from .base import RawResult, SearchOutcome, Source
+from .base import RawResult, SearchOutcome, Source, failure_outcome
 
 
 class _KeyAPI(Source):
@@ -27,9 +27,10 @@ class Exa(_KeyAPI):
         f = self.http.request("POST", "https://api.exa.ai/search",
                               json_body={"query": query, "numResults": 25,
                                          "contents": {"text": {"maxCharacters": 1500}}},
-                              headers={"x-api-key": self.key}, interval=1.0)
+                              headers={"x-api-key": self.key}, interval=1.0,
+                              retry_rate_limited=False)
         if not f.ok:
-            return SearchOutcome(error=f.error, blocked=[self.name] if f.status == 429 else [])
+            return failure_outcome(f)
         import json
         data = json.loads(f.content)
         return SearchOutcome(results=[RawResult(
@@ -46,9 +47,10 @@ class Tavily(_KeyAPI):
     def search(self, query: str, page: int = 1) -> SearchOutcome:
         f = self.http.request("POST", "https://api.tavily.com/search",
                               json_body={"query": query, "max_results": 20},
-                              headers={"Authorization": f"Bearer {self.key}"}, interval=1.0)
+                              headers={"Authorization": f"Bearer {self.key}"}, interval=1.0,
+                              retry_rate_limited=False)
         if not f.ok:
-            return SearchOutcome(error=f.error, blocked=[self.name] if f.status == 429 else [])
+            return failure_outcome(f)
         import json
         data = json.loads(f.content)
         return SearchOutcome(results=[RawResult(
