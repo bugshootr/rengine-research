@@ -65,6 +65,20 @@ def validate(cfg: dict) -> None:
         for c in crit:
             if c not in CRITERIA:
                 raise SystemExit(f"Profil invalid: axes.{axis} contine {c}")
+    validate_director(cfg)
+
+
+def validate_director(cfg: dict) -> None:
+    d = cfg.get("director")
+    if d is None:
+        return
+    if d.get("mode", "programmatic") not in ("programmatic", "hybrid", "agentic"):
+        raise SystemExit("Profil invalid: director.mode trebuie sa fie programmatic, hybrid sau agentic")
+    if d.get("kind", "scripted") not in ("scripted", "expansion", "random", "replay", "llm"):
+        raise SystemExit("Profil invalid: director.kind necunoscut")
+    for k in ("every_queries", "agentic_batch", "max_queries_per_directive"):
+        if int(d.get(k, 1)) < 1:
+            raise SystemExit(f"Profil invalid: director.{k} trebuie sa fie >= 1")
 
 
 def weights_for(cfg: dict, source_type: str) -> dict[str, float]:

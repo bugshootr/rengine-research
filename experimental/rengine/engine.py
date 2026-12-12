@@ -43,6 +43,7 @@ STOP_TEXT = {
     "budget_iterations": "OPRITA (buget): limita de iteratii",
     "blocked": "OPRITA (blocaje): sursele de cautare refuza sau nu raspund",
     "interrupted": "INTRERUPTA: se poate relua cu `resume`",
+    "director_stop": "OPRITA la cererea directorului (director.honor_stop = true)",
     "discovery_deferred": "DESCOPERIRE INCOMPLETA: unele surse au limitat cererile; query-urile "
                           "raman in asteptare (`discover` sau `resume`)",
 }
@@ -50,8 +51,12 @@ STOP_TEXT = {
 
 class Engine:
     def __init__(self, store, cfg: dict, *, http=None, sources=None, embedder=None,
-                 log=default_log, agentreach_runner=None, clock=time.time, sleep=time.sleep):
+                 log=default_log, agentreach_runner=None, clock=time.time, sleep=time.sleep,
+                 director=None):
         self.store, self.cfg, self.log, self.clock = store, cfg, log, clock
+        self._director = director            # EXPERIMENTAL: vezi rengine/director (None = nu exista)
+        self._cp = None
+        self._slice_hit = False
         self.http = http or Http(cfg["network"])
         self.sources = sources if sources is not None else build_sources(
             cfg, self.http, store, runner=agentreach_runner)
@@ -277,10 +282,14 @@ class Engine:
                    if q["provider"] in self.deferred)
 
     def run_queries(self, run_id: int, iteration: int, only_purpose: str | None = None,
-                    providers: set | None = None) -> str:
-        """Ruleaza query-urile in asteptare. Intoarce motivul opririi anticipate sau ''."""
+                    providers: set | None = None, max_queries: int | None = None) -> str:
+        """Ruleaza query-urile in asteptare. Intoarce motivul opririi anticipate sau ''.
+        `max_queries` (director): se opreste dupa atatea cautari executate si seteaza
+        `_slice_hit`; fara el comportamentul e cel de dinainte."""
         st = self.store
         pages = int(self.cfg["sources"].get("searxng_pages", 2))
+        self._slice_hit = False
+        executed = 0
         while True:
             pend = [q for q in st.pending_queries(run_id)
                     if only_purpose is None or q["purpose"] == only_purpose]
@@ -295,6 +304,9 @@ class Engine:
             reason = self._budget_exceeded(run_id)
             if reason:
                 return reason
+            if max_queries is not None and executed >= max_queries:
+                self._slice_hit = True
+                return ""
             paused = {p for p in {q["provider"] for q in pend} if self.cooldowns.remaining(p)}
             ready = [q for q in pend if q["provider"] not in paused]
             if not ready:
@@ -303,6 +315,7 @@ class Engine:
             q = self._next_by_mix(run_id, ready)
             src = self.sources[q["provider"]]
             out = src.search(q["text"], q["page"])
+            executed += 1
             n_new = self.ingest(run_id, q["id"], q["provider"], out.results, iteration,
                                 q["subdirection_id"], q["intent"])
             novelty = n_new / max(1, len(out.results))
@@ -512,7 +525,7 @@ class Engine:
                     if early:
                         reason = early
                         break
-                early = self.run_queries(run_id, it)
+                early = self._discover(run_id, it)
                 st.set_run(run_id, phase="process")
                 res = self.process(run_id, it)
                 cov = res["coverage"]
@@ -559,9 +572,14 @@ class Engine:
                     all_cells = [(s["id"], i) for s in st.subdirections(run_id)
                                  for i in cfg["plan"]["intents"]]
                     n += planner.gap_queries(all_cells, it + 1)
+                cpr = self._checkpoint(run_id, it + 1, "iteration_end")
+                n += cpr["queries_added"]
                 st.commit()
                 self.log(f"  iteratia {it + 1}: {n} query-uri noi, {sb} candidati din "
                          f"snowballing")
+                if cpr["stop_requested"] and cfg.get("director", {}).get("honor_stop"):
+                    reason = "director_stop"
+                    break
                 if n == 0 and sb == 0 and \
                         len(st.pending_queries(run_id)) <= self.deferred_queries(run_id):
                     reason = "no_queries_left" if gaps else "completed_saturated"
@@ -585,6 +603,41 @@ class Engine:
                    elapsed=self.clock() - self._t0)
         self.log(f"\n{STOP_TEXT.get(reason, reason)}")
         return run_id
+
+    # ===================================================================== director (experimental)
+    def _checkpointer(self):
+        """None in `programmatic` mode: the engine then runs exactly as before the director."""
+        from .director import Checkpointer, build_director, enabled
+        if not enabled(self.cfg):
+            return None
+        if self._cp is None:
+            self._cp = Checkpointer(self, self._director or build_director(self.cfg, self.store))
+        return self._cp
+
+    def _discover(self, run_id: int, it: int) -> str:
+        cp = self._checkpointer()
+        if cp is None:
+            return self.run_queries(run_id, it)
+        from .director import slice_size
+        every = slice_size(self.cfg)
+        while True:
+            early = self.run_queries(run_id, it, max_queries=every)
+            if early or not self._slice_hit:
+                return early
+            r = cp.run(run_id, it, "queries")
+            self.log(f"  director: punct de control {r.get('call_id', '-')}: "
+                     f"{r['queries_added']} query-uri adaugate" +
+                     (f" (omis: {r['skipped']})" if r["skipped"] else ""))
+            if r["stop_requested"] and self.cfg["director"].get("honor_stop"):
+                return "director_stop"
+
+    def _checkpoint(self, run_id: int, iteration: int, trigger: str) -> dict:
+        cp = self._checkpointer()
+        if cp is None or not self.cfg["director"].get("checkpoint_at_iteration_end", True):
+            return {"queries_added": 0, "stop_requested": False}
+        r = cp.run(run_id, iteration, trigger)
+        self.log(f"  director: {trigger}: {r['queries_added']} query-uri adaugate")
+        return r
 
     def reddit_phase(self, run_id: int, it: int) -> str:
         """--reddit-first: ruleaza si proceseaza intai cautarile Reddit; apoi adauga planul
