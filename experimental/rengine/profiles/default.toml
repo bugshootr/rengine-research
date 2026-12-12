@@ -71,8 +71,10 @@ academic_cache_days = 14
 openalex_per_page = 0              # 0 = academic_per_query (25); maxim 100
 openalex_use_key = true            # cheia din OPENALEX_API_KEY (mediu sau .env), in antet
 openalex_key_env = "OPENALEX_API_KEY"
-api_budget_guard = false           # nu cere cand bugetul zilnic cunoscut e epuizat (pana la reset)
-api_budget_reserve = 0.0
+api_budget_guard = false           # nu cere cand creditele ramase nu ajung pentru cererea urmatoare
+api_budget_reserve = 0             # rezerva, in CREDITE (OpenAlex: 10000/zi, cautare 10, lista 1)
+openalex_search_cost = 10          # valori implicite, inlocuite de costul observat
+openalex_list_cost = 1
 academic_redundancy_gate = false   # sare cautarile arXiv/S2 dupa `window` cautari fara surse noi
 academic_gate_providers = ["arxiv", "semanticscholar"]
 academic_gate_window = 8

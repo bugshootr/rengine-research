@@ -209,26 +209,35 @@ class TestKey(unittest.TestCase):
 
 
 class TestBudget(unittest.TestCase):
-    HEAD = {"x-ratelimit-limit": "1.0", "x-ratelimit-remaining": "0", "x-ratelimit-reset": "5000",
-            "x-ratelimit-credits-used": "0.01"}
+    """Antetele OpenAlex sunt in CREDITE (limita 10000, cautare 10, lista 1); dolarii in *-usd."""
+
+    def head(self, remaining, used="10", reset="5000"):
+        return {"x-ratelimit-limit": "10000", "x-ratelimit-remaining": str(remaining),
+                "x-ratelimit-reset": reset, "x-ratelimit-credits-used": used,
+                "x-ratelimit-limit-usd": "1.0", "x-ratelimit-remaining-usd": str(remaining / 10000),
+                "x-ratelimit-cost-usd": "0.001"}
 
     def test_usage_and_remaining_budget_are_recorded_across_runs(self):
         c = cfg()
         clock = Clock()
-        t = Transport(headers={**self.HEAD, "x-ratelimit-remaining": "0.62"})
+        t = Transport(headers=self.head(6200))
         s = OpenAlex(c, http(c, t, clock), state=ApiState(c, clock))
         s.search("a"), s.search("b")
         st = ApiState(c, clock)                                        # "alta rulare"
         row = st.summary()[0]
         self.assertEqual((row["provider"], row["live"], row["cache"]), ("openalex", 2, 0))
-        self.assertAlmostEqual(row["credits"], 0.02)
-        self.assertAlmostEqual(row["min_remaining"], 0.62)
+        self.assertEqual((row["credits"], row["min_remaining"]), (20, 6200))
         self.assertEqual(st.exhausted_for("openalex"), 0)
+        with st._db() as db:
+            usd = db.execute("SELECT remaining_usd FROM api_budget").fetchone()[0]
+            cost = db.execute("SELECT cost_usd FROM api_usage").fetchone()[0]
+        self.assertAlmostEqual(usd, 0.62)                              # dolari doar pentru afisare
+        self.assertAlmostEqual(cost, 0.001)
 
     def test_guard_stops_requests_until_reset_and_resumes_after(self):
         c = cfg(api_budget_guard=True)
         clock = Clock()
-        t = Transport(headers=self.HEAD)                               # remaining = 0
+        t = Transport(headers=self.head(0, used="0"))                  # remaining = 0
         s = OpenAlex(c, http(c, t, clock), state=ApiState(c, clock))
         s.search("a")
         self.assertEqual(len(t.calls), 1)
@@ -238,20 +247,52 @@ class TestBudget(unittest.TestCase):
         self.assertEqual(out.error, "daily_budget_exhausted")
         self.assertEqual(ApiState(c, clock).summary()[0]["guard"], 1)
         clock.t += 5001
-        t.headers, t.status = {"x-ratelimit-remaining": "0.9", "x-ratelimit-reset": "80000"}, 200
+        t.headers, t.status = self.head(9000, reset="80000"), 200
         self.assertEqual(len(s.search("b").results), 3)
         self.assertEqual(len(t.calls), 2)
 
+    def test_search_is_skipped_below_its_cost_but_a_list_request_still_fits(self):
+        """1-9 credite ramase: o cautare (10) ar primi 429, o cerere de lista (1) trece."""
+        for left, sent in ((10, True), (9, False), (1, False), (0, False)):
+            c = cfg(api_budget_guard=True)
+            clock = Clock()
+            state = ApiState(c, clock)
+            state.record("openalex", "live", 429, self.head(left, used="0"), "search")
+            t = Transport(headers=self.head(left))
+            out = OpenAlex(c, http(c, t, clock), state=state).search("a")
+            self.assertEqual(len(t.calls), 1 if sent else 0, left)
+            if not sent:
+                self.assertEqual((out.kind, out.error),
+                                 (ratelimit.RATE_LIMITED, "daily_budget_exhausted"))
+        c = cfg(api_budget_guard=True)
+        state = ApiState(c, Clock())
+        state.record("openalex", "live", 429, self.head(5, used="0"), "search")
+        t = Transport(headers=self.head(4, used="1"))
+        OpenAlex(c, http(c, t), state=state).resolve(["https://openalex.org/W1"])
+        self.assertEqual(len(t.calls), 1)                              # lista costa 1, au ramas 5
+
+    def test_observed_cost_beats_the_default_and_reserve_is_in_credits(self):
+        c = cfg(api_budget_guard=True, api_budget_reserve=100)
+        clock = Clock()
+        state = ApiState(c, clock)
+        s = OpenAlex(c, http(c, Transport(), clock), state=state)
+        self.assertEqual(s.cost("search"), 10)                         # implicit, nimic observat
+        state.record("openalex", "live", 200, self.head(120, used="25"), "search")
+        self.assertEqual(s.cost("search"), 25)                         # cost observat
+        self.assertGreater(state.exhausted_for("openalex", 100, 25), 0)      # 120 < 25 + 100
+        state.record("openalex", "live", 200, self.head(125, used="25"), "search")
+        self.assertEqual(state.exhausted_for("openalex", 100, 25), 0)        # 125 >= 125
+
     def test_guard_off_in_baseline(self):
         c = cfg()
-        t = Transport(headers=self.HEAD)
+        t = Transport(headers=self.head(0, used="0"))
         s = OpenAlex(c, http(c, t))
         s.search("a"), s.search("b")
         self.assertEqual(len(t.calls), 2)
 
     def test_engine_defers_on_exhausted_budget_without_wasting_a_request(self):
         c = cfg(api_budget_guard=True)
-        clock, t = Clock(), Transport(headers=self.HEAD)
+        clock, t = Clock(), Transport(headers=self.head(5, used="10"))   # 5 credite < 10
         h = http(c, t, clock)
         st = Store(Path(tempfile.mkdtemp()) / "t.db")
         rid = st.create_run(st.project("p"), "topic", "objective", json.dumps(c))
@@ -265,6 +306,27 @@ class TestBudget(unittest.TestCase):
         self.assertEqual([r["status"] for r in st.q("SELECT status FROM queries ORDER BY id")],
                          ["done"] + ["pending"] * 5)
         self.assertIn("openalex", eng.deferred)
+
+    def test_usage_report_prints_integer_credits(self):
+        import io
+        from contextlib import redirect_stdout
+        from rengine import apistate
+        c = cfg()
+        os.environ["RENGINE_STATE_DIR"] = c["sources"]["shared_state_dir"]
+        self.addCleanup(os.environ.__setitem__, "RENGINE_STATE_DIR", _tmp.gettempdir())
+        s = OpenAlex(c, http(c, Transport(headers=self.head(9990))), state=ApiState(c))
+        s.search("a")
+        old = C.load_profile
+        C.load_profile = lambda *_: c
+        try:
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                apistate.main(["default"])
+        finally:
+            C.load_profile = old
+        out = buf.getvalue()
+        self.assertIn("9990 of 10000 credits left ($0.9990)", out)
+        self.assertNotIn("10.0000", out)
 
 
 class Scripted(Source):

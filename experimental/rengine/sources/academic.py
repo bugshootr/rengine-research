@@ -36,22 +36,27 @@ class _Academic(Source):
     def _headers(self) -> dict | None:
         return None
 
-    def _get_json(self, url: str, params: dict, interval: float):
+    def _get_json(self, url: str, params: dict, interval: float, op: str = "search"):
         data, f = self.http.get_json(url, params=params, interval=interval,
                                      headers=self._headers(), retry_rate_limited=False)
-        self.state.record(self.name, "live", f.status, f.headers)
+        self.state.record(self.name, "live", f.status, f.headers, op)
         return data, f
 
-    def _get(self, url: str, params: dict, interval: float):
+    def _get(self, url: str, params: dict, interval: float, op: str = "search"):
         f = self.http.get(url, params=params, interval=interval, headers=self._headers(),
                           retry_rate_limited=False)
-        self.state.record(self.name, "live", f.status, f.headers)
+        self.state.record(self.name, "live", f.status, f.headers, op)
         return f
 
-    def _guard(self) -> float:
-        """Secunde pana la resetul bugetului zilnic, daca ultimul raspuns real l-a aratat epuizat
-        (nu se mai trimite o cerere care ar primi sigur 429). 0 = putem cere."""
-        wait = self.state.exhausted_for(self.name, self.reserve) if self.guard else 0.0
+    def cost(self, op: str) -> float:
+        """Creditele pe care le costa o cerere de felul `op` (0 = furnizor fara credite)."""
+        return 0.0
+
+    def _guard(self, op: str = "search") -> float:
+        """Secunde pana la resetul bugetului zilnic, daca creditele ramase nu mai ajung pentru
+        cererea urmatoare (nu se trimite o cerere care ar primi 429). 0 = putem cere."""
+        wait = (self.state.exhausted_for(self.name, self.reserve, self.cost(op))
+                if self.guard else 0.0)
         if wait:
             self.state.record(self.name, "guard")
         return wait
@@ -89,6 +94,16 @@ class OpenAlex(_Academic):
     @property
     def page_size(self) -> int:
         return int(self.cfg.get("openalex_per_page", 0) or self.n)       # maxim 100
+
+    def cost(self, op: str) -> float:
+        """Credite OpenAlex (masurat pe cheie gratuita: cautare 10, lista/filtru 1; per_page 100
+        costa cat 25). Se foloseste costul observat la ultima cerere reusita, apoi valoarea din
+        configuratie."""
+        seen = self.state.last_cost(self.name, op)
+        if seen:
+            return seen
+        return float(self.cfg.get("openalex_list_cost" if op == "list" else "openalex_search_cost",
+                                  1 if op == "list" else 10))
 
     def _headers(self):
         """Cheia merge in antetul Authorization, niciodata in URL (ca sa nu ajunga in loguri)."""
@@ -141,7 +156,7 @@ class OpenAlex(_Academic):
         out, self.last_failure = [], None
         ids = [i.rsplit("/", 1)[-1] for i in ids if i]
         for k in range(0, len(ids), 50):
-            wait = self._guard()
+            wait = self._guard("list")
             if wait:
                 self.last_failure = SearchOutcome(error="daily_budget_exhausted",
                                                   kind=ratelimit.RATE_LIMITED, retry_after=wait)
@@ -149,7 +164,7 @@ class OpenAlex(_Academic):
             chunk = ids[k:k + 50]
             data, f = self._get_json(f"{self.base}/works", {
                 "filter": "openalex_id:" + "|".join(chunk), "per-page": 50,
-                "select": self.FIELDS}, self.delay)
+                "select": self.FIELDS}, self.delay, op="list")
             if data is None:
                 self.last_failure = failure_outcome(f)
                 break
