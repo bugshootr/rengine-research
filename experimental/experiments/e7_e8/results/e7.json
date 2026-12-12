@@ -1,0 +1,2153 @@
+{
+ "pre_registered": {
+  "engine_novelty": {
+   "window": 20,
+   "threshold": 0.04
+  },
+  "marginal_yield": {
+   "eps": 0.01,
+   "k": 2
+  },
+  "asymptote": {
+   "tau": 0.95,
+   "min_points": 4
+  },
+  "est_recall": {
+   "tau": 0.95,
+   "min_stable_iterations": 2,
+   "max_drift": 0.05
+  },
+  "budget_yield": {
+   "min_yield_per_100": 1.0
+  }
+ },
+ "runs": {
+  "standing": {
+   "info": {
+    "live_queries": 36,
+    "iterations": 2,
+    "screened": 382,
+    "unlabelled_share": 0.212,
+    "useful": 209,
+    "distinct_useful": 192,
+    "relevant": 127,
+    "wall_clock": [
+     "2026-12-12 09:21:24.264",
+     "2026-12-12 09:24:08.981"
+    ]
+   },
+   "curves": {
+    "per_query_cum_distinct_useful": [
+     50,
+     63,
+     66,
+     82,
+     87,
+     113,
+     129,
+     138,
+     142,
+     146,
+     151,
+     160,
+     160,
+     160,
+     166,
+     166,
+     176,
+     177,
+     177,
+     180,
+     181,
+     181,
+     181,
+     183,
+     184,
+     184,
+     187,
+     187,
+     187,
+     190,
+     190,
+     190,
+     190,
+     190,
+     192,
+     192
+    ],
+    "per_query_new_sources": [
+     75,
+     15,
+     8,
+     28,
+     6,
+     29,
+     27,
+     11,
+     9,
+     7,
+     14,
+     10,
+     0,
+     0,
+     6,
+     0,
+     10,
+     9,
+     10,
+     24,
+     4,
+     6,
+     1,
+     6,
+     3,
+     4,
+     5,
+     0,
+     2,
+     5,
+     4,
+     0,
+     10,
+     22,
+     2,
+     10
+    ],
+    "per_query_group": [
+     "web",
+     "reddit",
+     "web",
+     "reddit",
+     "web",
+     "web",
+     "web",
+     "web",
+     "web",
+     "web",
+     "web",
+     "video",
+     "code",
+     "academic",
+     "video",
+     "code",
+     "reddit",
+     "video",
+     "code",
+     "academic",
+     "reddit",
+     "video",
+     "code",
+     "reddit",
+     "video",
+     "code",
+     "reddit",
+     "academic",
+     "code",
+     "video",
+     "reddit",
+     "code",
+     "video",
+     "academic",
+     "reddit",
+     "code"
+    ],
+    "per_query_provider": [
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "agentreach:youtube",
+     "agentreach:github",
+     "arxiv",
+     "agentreach:youtube",
+     "agentreach:github",
+     "agentreach:reddit",
+     "agentreach:youtube",
+     "agentreach:github",
+     "crossref",
+     "agentreach:reddit",
+     "agentreach:youtube",
+     "agentreach:github",
+     "agentreach:reddit",
+     "agentreach:youtube",
+     "agentreach:github",
+     "agentreach:reddit",
+     "arxiv",
+     "agentreach:github",
+     "agentreach:youtube",
+     "agentreach:reddit",
+     "agentreach:github",
+     "agentreach:youtube",
+     "crossref",
+     "agentreach:reddit",
+     "agentreach:github"
+    ]
+   },
+   "rules": {
+    "engine_novelty@iteration_end": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "trace": [
+      {
+       "k": 11,
+       "novelty": 1.0,
+       "max_group_queries": 0
+      },
+      {
+       "k": 36,
+       "novelty": 0.964,
+       "max_group_queries": 8
+      }
+     ]
+    },
+    "engine_novelty@every_query": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "trace": [
+      {
+       "k": 34,
+       "novelty": 0.944,
+       "max_group_queries": 7
+      },
+      {
+       "k": 35,
+       "novelty": 0.944,
+       "max_group_queries": 7
+      },
+      {
+       "k": 36,
+       "novelty": 0.964,
+       "max_group_queries": 8
+      }
+     ]
+    },
+    "marginal_yield[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0
+    },
+    "budget_yield[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0
+    },
+    "asymptote[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "fit_coverage_trace": [],
+     "fits_attempted": 0
+    },
+    "est_recall[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "estimable_rounds": 1,
+     "diag": [
+      {
+       "round": 1,
+       "n1": 164,
+       "n2": 0,
+       "m": 0,
+       "observed": 164,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 2,
+       "n1": 164,
+       "n2": 49,
+       "m": 4,
+       "observed": 209,
+       "estimable": true,
+       "recall_lower": 0.073
+      }
+     ]
+    },
+    "marginal_yield[block5]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0
+    },
+    "budget_yield[block5]": {
+     "fires": true,
+     "k_stop": 36,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "useful_lost_pct": 0.0
+    },
+    "asymptote[block5]": {
+     "fires": true,
+     "k_stop": 30,
+     "queries_saved_pct": 16.7,
+     "distinct_useful_lost": 2,
+     "distinct_useful_lost_pct": 1.0,
+     "relevant_lost": 1,
+     "relevant_lost_pct": 0.8,
+     "useful_lost": 2,
+     "useful_lost_pct": 1.0,
+     "fit_coverage_trace": [
+      0.91,
+      0.949,
+      0.98
+     ],
+     "fits_attempted": 3
+    },
+    "est_recall[block5]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "estimable_rounds": 3,
+     "diag": [
+      {
+       "round": 1,
+       "n1": 95,
+       "n2": 0,
+       "m": 0,
+       "observed": 95,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 2,
+       "n1": 159,
+       "n2": 0,
+       "m": 0,
+       "observed": 159,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 3,
+       "n1": 164,
+       "n2": 16,
+       "m": 0,
+       "observed": 180,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 4,
+       "n1": 164,
+       "n2": 33,
+       "m": 1,
+       "observed": 196,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 5,
+       "n1": 164,
+       "n2": 38,
+       "m": 2,
+       "observed": 200,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 6,
+       "n1": 164,
+       "n2": 47,
+       "m": 4,
+       "observed": 207,
+       "estimable": true,
+       "recall_lower": 0.075
+      },
+      {
+       "round": 7,
+       "n1": 164,
+       "n2": 49,
+       "m": 4,
+       "observed": 209,
+       "estimable": true,
+       "recall_lower": 0.073
+      },
+      {
+       "round": 8,
+       "n1": 164,
+       "n2": 49,
+       "m": 4,
+       "observed": 209,
+       "estimable": true,
+       "recall_lower": 0.073
+      }
+     ]
+    }
+   },
+   "round_stats": {
+    "iteration": [
+     {
+      "n": 1,
+      "queries": 11,
+      "screened": 229,
+      "included": 151,
+      "cum_screened": 229,
+      "cum_included": 151,
+      "yield": 0.659,
+      "last_k": 11
+     },
+     {
+      "n": 2,
+      "queries": 25,
+      "screened": 153,
+      "included": 41,
+      "cum_screened": 382,
+      "cum_included": 192,
+      "yield": 0.268,
+      "last_k": 36
+     }
+    ],
+    "block5": [
+     {
+      "n": 1,
+      "queries": 5,
+      "screened": 132,
+      "included": 87,
+      "cum_screened": 132,
+      "cum_included": 87,
+      "yield": 0.659,
+      "last_k": 5
+     },
+     {
+      "n": 2,
+      "queries": 5,
+      "screened": 83,
+      "included": 59,
+      "cum_screened": 215,
+      "cum_included": 146,
+      "yield": 0.711,
+      "last_k": 10
+     },
+     {
+      "n": 3,
+      "queries": 5,
+      "screened": 30,
+      "included": 20,
+      "cum_screened": 245,
+      "cum_included": 166,
+      "yield": 0.667,
+      "last_k": 15
+     },
+     {
+      "n": 4,
+      "queries": 5,
+      "screened": 53,
+      "included": 14,
+      "cum_screened": 298,
+      "cum_included": 180,
+      "yield": 0.264,
+      "last_k": 20
+     },
+     {
+      "n": 5,
+      "queries": 5,
+      "screened": 20,
+      "included": 4,
+      "cum_screened": 318,
+      "cum_included": 184,
+      "yield": 0.2,
+      "last_k": 25
+     },
+     {
+      "n": 6,
+      "queries": 5,
+      "screened": 16,
+      "included": 6,
+      "cum_screened": 334,
+      "cum_included": 190,
+      "yield": 0.375,
+      "last_k": 30
+     },
+     {
+      "n": 7,
+      "queries": 5,
+      "screened": 38,
+      "included": 2,
+      "cum_screened": 372,
+      "cum_included": 192,
+      "yield": 0.053,
+      "last_k": 35
+     },
+     {
+      "n": 8,
+      "queries": 1,
+      "screened": 10,
+      "included": 0,
+      "cum_screened": 382,
+      "cum_included": 192,
+      "yield": 0.0,
+      "last_k": 36
+     }
+    ]
+   },
+   "sweep_marginal_yield": {
+    "iteration": {
+     "0.01": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.05": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.1": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.2": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.3": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     }
+    },
+    "block5": {
+     "0.01": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.05": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.1": {
+      "fires": true,
+      "k_stop": 36,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "useful_lost_pct": 0.0
+     },
+     "0.2": {
+      "fires": true,
+      "k_stop": 36,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "useful_lost_pct": 0.0
+     },
+     "0.3": {
+      "fires": true,
+      "k_stop": 25,
+      "queries_saved_pct": 30.6,
+      "distinct_useful_lost": 8,
+      "distinct_useful_lost_pct": 4.2,
+      "relevant_lost": 5,
+      "relevant_lost_pct": 3.9,
+      "useful_lost": 9,
+      "useful_lost_pct": 4.3
+     }
+    }
+   },
+   "frontier": [
+    {
+     "k": 0,
+     "queries_saved_pct": 100.0,
+     "distinct_useful_lost_pct": 100.0
+    },
+    {
+     "k": 5,
+     "queries_saved_pct": 86.1,
+     "distinct_useful_lost_pct": 54.7
+    },
+    {
+     "k": 10,
+     "queries_saved_pct": 72.2,
+     "distinct_useful_lost_pct": 24.0
+    },
+    {
+     "k": 15,
+     "queries_saved_pct": 58.3,
+     "distinct_useful_lost_pct": 13.5
+    },
+    {
+     "k": 20,
+     "queries_saved_pct": 44.4,
+     "distinct_useful_lost_pct": 6.2
+    },
+    {
+     "k": 25,
+     "queries_saved_pct": 30.6,
+     "distinct_useful_lost_pct": 4.2
+    },
+    {
+     "k": 30,
+     "queries_saved_pct": 16.7,
+     "distinct_useful_lost_pct": 1.0
+    },
+    {
+     "k": 35,
+     "queries_saved_pct": 2.8,
+     "distinct_useful_lost_pct": 0.0
+    }
+   ],
+   "tail_fifth_yield": 0.094,
+   "late_finds_by_group": {
+    "academic": 3,
+    "code": 0,
+    "reddit": 8,
+    "video": 4,
+    "web": 0
+   },
+   "block5_yield_wilson95": [
+    [
+     0.575,
+     0.734
+    ],
+    [
+     0.606,
+     0.797
+    ],
+    [
+     0.488,
+     0.808
+    ],
+    [
+     0.164,
+     0.396
+    ],
+    [
+     0.081,
+     0.416
+    ],
+    [
+     0.185,
+     0.614
+    ],
+    [
+     0.015,
+     0.173
+    ],
+    [
+     0.0,
+     0.278
+    ]
+   ],
+   "permutation_within_iteration": {
+    "marginal_yield": {
+     "n": 1000,
+     "fire_rate": 0.029,
+     "median_saved_pct_when_fires": 0.0,
+     "median_lost_pct_when_fires": 0.0,
+     "share_of_fires_losing_over_5pct": 0.0,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.0
+    },
+    "budget_yield": {
+     "n": 1000,
+     "fire_rate": 0.667,
+     "median_saved_pct_when_fires": 0.0,
+     "median_lost_pct_when_fires": 0.0,
+     "share_of_fires_losing_over_5pct": 0.102,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.007
+    },
+    "asymptote": {
+     "n": 1000,
+     "fire_rate": 0.999,
+     "median_saved_pct_when_fires": 30.6,
+     "median_lost_pct_when_fires": 5.7,
+     "share_of_fires_losing_over_5pct": 0.554,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.12
+    },
+    "est_recall": {
+     "n": 1000,
+     "fire_rate": 0.0,
+     "median_saved_pct_when_fires": null,
+     "median_lost_pct_when_fires": null,
+     "share_of_fires_losing_over_5pct": null,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.0
+    }
+   }
+  },
+  "heatpump": {
+   "info": {
+    "live_queries": 29,
+    "iterations": 2,
+    "screened": 352,
+    "unlabelled_share": 0.259,
+    "useful": 209,
+    "distinct_useful": 184,
+    "relevant": 96,
+    "wall_clock": [
+     "2026-12-12 09:27:31.960",
+     "2026-12-12 09:30:31.173"
+    ]
+   },
+   "curves": {
+    "per_query_cum_distinct_useful": [
+     38,
+     47,
+     49,
+     60,
+     70,
+     77,
+     84,
+     103,
+     118,
+     124,
+     130,
+     135,
+     135,
+     139,
+     139,
+     144,
+     144,
+     155,
+     164,
+     164,
+     169,
+     170,
+     170,
+     177,
+     177,
+     180,
+     180,
+     184,
+     184
+    ],
+    "per_query_new_sources": [
+     70,
+     10,
+     8,
+     23,
+     14,
+     10,
+     19,
+     31,
+     21,
+     9,
+     11,
+     14,
+     0,
+     6,
+     10,
+     7,
+     10,
+     22,
+     10,
+     0,
+     6,
+     10,
+     0,
+     8,
+     2,
+     5,
+     0,
+     6,
+     10
+    ],
+    "per_query_group": [
+     "web",
+     "reddit",
+     "web",
+     "reddit",
+     "web",
+     "web",
+     "web",
+     "web",
+     "web",
+     "web",
+     "web",
+     "web",
+     "code",
+     "academic",
+     "code",
+     "reddit",
+     "code",
+     "academic",
+     "reddit",
+     "code",
+     "reddit",
+     "code",
+     "academic",
+     "reddit",
+     "code",
+     "reddit",
+     "code",
+     "reddit",
+     "code"
+    ],
+    "per_query_provider": [
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "agentreach:github",
+     "arxiv",
+     "agentreach:github",
+     "agentreach:reddit",
+     "agentreach:github",
+     "crossref",
+     "agentreach:reddit",
+     "agentreach:github",
+     "agentreach:reddit",
+     "agentreach:github",
+     "arxiv",
+     "agentreach:reddit",
+     "agentreach:github",
+     "searxng",
+     "agentreach:github",
+     "agentreach:reddit",
+     "agentreach:github"
+    ]
+   },
+   "rules": {
+    "engine_novelty@iteration_end": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "trace": [
+      {
+       "k": 12,
+       "novelty": 1.0,
+       "max_group_queries": 0
+      },
+      {
+       "k": 29,
+       "novelty": 0.977,
+       "max_group_queries": 8
+      }
+     ]
+    },
+    "engine_novelty@every_query": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "trace": [
+      {
+       "k": 27,
+       "novelty": 0.97,
+       "max_group_queries": 7
+      },
+      {
+       "k": 28,
+       "novelty": 0.97,
+       "max_group_queries": 7
+      },
+      {
+       "k": 29,
+       "novelty": 0.977,
+       "max_group_queries": 8
+      }
+     ]
+    },
+    "marginal_yield[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0
+    },
+    "budget_yield[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0
+    },
+    "asymptote[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "fit_coverage_trace": [],
+     "fits_attempted": 0
+    },
+    "est_recall[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "estimable_rounds": 1,
+     "diag": [
+      {
+       "round": 1,
+       "n1": 157,
+       "n2": 0,
+       "m": 0,
+       "observed": 157,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 2,
+       "n1": 160,
+       "n2": 55,
+       "m": 6,
+       "observed": 209,
+       "estimable": true,
+       "recall_lower": 0.099
+      }
+     ]
+    },
+    "marginal_yield[block5]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0
+    },
+    "budget_yield[block5]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0
+    },
+    "asymptote[block5]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "fit_coverage_trace": [
+      0.87,
+      0.91,
+      0.939
+     ],
+     "fits_attempted": 3
+    },
+    "est_recall[block5]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "estimable_rounds": 3,
+     "diag": [
+      {
+       "round": 1,
+       "n1": 77,
+       "n2": 0,
+       "m": 0,
+       "observed": 77,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 2,
+       "n1": 143,
+       "n2": 0,
+       "m": 0,
+       "observed": 143,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 3,
+       "n1": 157,
+       "n2": 4,
+       "m": 0,
+       "observed": 161,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 4,
+       "n1": 157,
+       "n2": 37,
+       "m": 5,
+       "observed": 189,
+       "estimable": true,
+       "recall_lower": 0.113
+      },
+      {
+       "round": 5,
+       "n1": 157,
+       "n2": 51,
+       "m": 6,
+       "observed": 202,
+       "estimable": true,
+       "recall_lower": 0.106
+      },
+      {
+       "round": 6,
+       "n1": 160,
+       "n2": 55,
+       "m": 6,
+       "observed": 209,
+       "estimable": true,
+       "recall_lower": 0.099
+      }
+     ]
+    }
+   },
+   "round_stats": {
+    "iteration": [
+     {
+      "n": 1,
+      "queries": 12,
+      "screened": 240,
+      "included": 135,
+      "cum_screened": 240,
+      "cum_included": 135,
+      "yield": 0.562,
+      "last_k": 12
+     },
+     {
+      "n": 2,
+      "queries": 17,
+      "screened": 112,
+      "included": 49,
+      "cum_screened": 352,
+      "cum_included": 184,
+      "yield": 0.438,
+      "last_k": 29
+     }
+    ],
+    "block5": [
+     {
+      "n": 1,
+      "queries": 5,
+      "screened": 125,
+      "included": 70,
+      "cum_screened": 125,
+      "cum_included": 70,
+      "yield": 0.56,
+      "last_k": 5
+     },
+     {
+      "n": 2,
+      "queries": 5,
+      "screened": 90,
+      "included": 54,
+      "cum_screened": 215,
+      "cum_included": 124,
+      "yield": 0.6,
+      "last_k": 10
+     },
+     {
+      "n": 3,
+      "queries": 5,
+      "screened": 41,
+      "included": 15,
+      "cum_screened": 256,
+      "cum_included": 139,
+      "yield": 0.366,
+      "last_k": 15
+     },
+     {
+      "n": 4,
+      "queries": 5,
+      "screened": 49,
+      "included": 25,
+      "cum_screened": 305,
+      "cum_included": 164,
+      "yield": 0.51,
+      "last_k": 20
+     },
+     {
+      "n": 5,
+      "queries": 5,
+      "screened": 26,
+      "included": 13,
+      "cum_screened": 331,
+      "cum_included": 177,
+      "yield": 0.5,
+      "last_k": 25
+     },
+     {
+      "n": 6,
+      "queries": 4,
+      "screened": 21,
+      "included": 7,
+      "cum_screened": 352,
+      "cum_included": 184,
+      "yield": 0.333,
+      "last_k": 29
+     }
+    ]
+   },
+   "sweep_marginal_yield": {
+    "iteration": {
+     "0.01": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.05": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.1": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.2": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.3": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     }
+    },
+    "block5": {
+     "0.01": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.05": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.1": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.2": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.3": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     }
+    }
+   },
+   "frontier": [
+    {
+     "k": 0,
+     "queries_saved_pct": 100.0,
+     "distinct_useful_lost_pct": 100.0
+    },
+    {
+     "k": 5,
+     "queries_saved_pct": 82.8,
+     "distinct_useful_lost_pct": 62.0
+    },
+    {
+     "k": 10,
+     "queries_saved_pct": 65.5,
+     "distinct_useful_lost_pct": 32.6
+    },
+    {
+     "k": 15,
+     "queries_saved_pct": 48.3,
+     "distinct_useful_lost_pct": 24.5
+    },
+    {
+     "k": 20,
+     "queries_saved_pct": 31.0,
+     "distinct_useful_lost_pct": 10.9
+    },
+    {
+     "k": 25,
+     "queries_saved_pct": 13.8,
+     "distinct_useful_lost_pct": 3.8
+    }
+   ],
+   "tail_fifth_yield": 0.304,
+   "late_finds_by_group": {
+    "academic": 11,
+    "code": 1,
+    "reddit": 33,
+    "web": 0
+   },
+   "block5_yield_wilson95": [
+    [
+     0.472,
+     0.644
+    ],
+    [
+     0.497,
+     0.695
+    ],
+    [
+     0.236,
+     0.519
+    ],
+    [
+     0.375,
+     0.644
+    ],
+    [
+     0.321,
+     0.679
+    ],
+    [
+     0.172,
+     0.546
+    ]
+   ],
+   "permutation_within_iteration": {
+    "marginal_yield": {
+     "n": 1000,
+     "fire_rate": 0.0,
+     "median_saved_pct_when_fires": null,
+     "median_lost_pct_when_fires": null,
+     "share_of_fires_losing_over_5pct": null,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.0
+    },
+    "budget_yield": {
+     "n": 1000,
+     "fire_rate": 0.059,
+     "median_saved_pct_when_fires": 0.0,
+     "median_lost_pct_when_fires": 0.0,
+     "share_of_fires_losing_over_5pct": 0.237,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.0
+    },
+    "asymptote": {
+     "n": 1000,
+     "fire_rate": 0.723,
+     "median_saved_pct_when_fires": 13.8,
+     "median_lost_pct_when_fires": 4.9,
+     "share_of_fires_losing_over_5pct": 0.498,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.001
+    },
+    "est_recall": {
+     "n": 1000,
+     "fire_rate": 0.0,
+     "median_saved_pct_when_fires": null,
+     "median_lost_pct_when_fires": null,
+     "share_of_fires_losing_over_5pct": null,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.0
+    }
+   }
+  },
+  "creatine": {
+   "info": {
+    "live_queries": 31,
+    "iterations": 2,
+    "screened": 484,
+    "unlabelled_share": 0.436,
+    "useful": 209,
+    "distinct_useful": 164,
+    "relevant": 115,
+    "wall_clock": [
+     "2026-12-12 07:39:02.472",
+     "2026-12-12 07:41:35.497"
+    ]
+   },
+   "curves": {
+    "per_query_cum_distinct_useful": [
+     40,
+     48,
+     66,
+     73,
+     79,
+     82,
+     91,
+     109,
+     117,
+     125,
+     127,
+     133,
+     134,
+     134,
+     134,
+     150,
+     153,
+     155,
+     158,
+     162,
+     162,
+     162,
+     162,
+     162,
+     162,
+     162,
+     164,
+     164,
+     164,
+     164,
+     164
+    ],
+    "per_query_new_sources": [
+     90,
+     26,
+     53,
+     23,
+     13,
+     17,
+     39,
+     43,
+     16,
+     13,
+     4,
+     20,
+     2,
+     0,
+     0,
+     19,
+     9,
+     9,
+     18,
+     8,
+     1,
+     9,
+     0,
+     0,
+     6,
+     0,
+     5,
+     7,
+     24,
+     10,
+     0
+    ],
+    "per_query_group": [
+     "web",
+     "reddit",
+     "web",
+     "reddit",
+     "web",
+     "web",
+     "web",
+     "web",
+     "web",
+     "web",
+     "web",
+     "web",
+     "code",
+     "academic",
+     "code",
+     "academic",
+     "reddit",
+     "code",
+     "academic",
+     "reddit",
+     "code",
+     "reddit",
+     "code",
+     "academic",
+     "reddit",
+     "code",
+     "reddit",
+     "code",
+     "academic",
+     "reddit",
+     "code"
+    ],
+    "per_query_provider": [
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "searxng",
+     "agentreach:github",
+     "arxiv",
+     "agentreach:github",
+     "semanticscholar",
+     "agentreach:reddit",
+     "agentreach:github",
+     "crossref",
+     "agentreach:reddit",
+     "agentreach:github",
+     "agentreach:reddit",
+     "agentreach:github",
+     "arxiv",
+     "agentreach:reddit",
+     "agentreach:github",
+     "agentreach:reddit",
+     "agentreach:github",
+     "crossref",
+     "agentreach:reddit",
+     "agentreach:github"
+    ]
+   },
+   "rules": {
+    "engine_novelty@iteration_end": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "trace": [
+      {
+       "k": 12,
+       "novelty": 1.0,
+       "max_group_queries": 0
+      },
+      {
+       "k": 31,
+       "novelty": 0.905,
+       "max_group_queries": 8
+      }
+     ]
+    },
+    "engine_novelty@every_query": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "trace": [
+      {
+       "k": 29,
+       "novelty": 0.905,
+       "max_group_queries": 7
+      },
+      {
+       "k": 30,
+       "novelty": 0.905,
+       "max_group_queries": 7
+      },
+      {
+       "k": 31,
+       "novelty": 0.905,
+       "max_group_queries": 8
+      }
+     ]
+    },
+    "marginal_yield[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0
+    },
+    "budget_yield[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0
+    },
+    "asymptote[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "fit_coverage_trace": [],
+     "fits_attempted": 0
+    },
+    "est_recall[iteration]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "estimable_rounds": 1,
+     "diag": [
+      {
+       "round": 1,
+       "n1": 165,
+       "n2": 0,
+       "m": 0,
+       "observed": 165,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 2,
+       "n1": 165,
+       "n2": 51,
+       "m": 7,
+       "observed": 209,
+       "estimable": true,
+       "recall_lower": 0.122
+      }
+     ]
+    },
+    "marginal_yield[block5]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0
+    },
+    "budget_yield[block5]": {
+     "fires": true,
+     "k_stop": 25,
+     "queries_saved_pct": 19.4,
+     "distinct_useful_lost": 2,
+     "distinct_useful_lost_pct": 1.2,
+     "relevant_lost": 4,
+     "relevant_lost_pct": 3.5,
+     "useful_lost": 5,
+     "useful_lost_pct": 2.4
+    },
+    "asymptote[block5]": {
+     "fires": true,
+     "k_stop": 25,
+     "queries_saved_pct": 19.4,
+     "distinct_useful_lost": 2,
+     "distinct_useful_lost_pct": 1.2,
+     "relevant_lost": 4,
+     "relevant_lost_pct": 3.5,
+     "useful_lost": 5,
+     "useful_lost_pct": 2.4,
+     "fit_coverage_trace": [
+      0.946,
+      0.952
+     ],
+     "fits_attempted": 2
+    },
+    "est_recall[block5]": {
+     "fires": false,
+     "k_stop": null,
+     "queries_saved_pct": 0.0,
+     "distinct_useful_lost": 0,
+     "distinct_useful_lost_pct": 0.0,
+     "relevant_lost": 0,
+     "relevant_lost_pct": 0.0,
+     "useful_lost": 0,
+     "reddit_youtube_lost": 0,
+     "estimable_rounds": 4,
+     "diag": [
+      {
+       "round": 1,
+       "n1": 91,
+       "n2": 0,
+       "m": 0,
+       "observed": 91,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 2,
+       "n1": 151,
+       "n2": 0,
+       "m": 0,
+       "observed": 151,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 3,
+       "n1": 165,
+       "n2": 1,
+       "m": 0,
+       "observed": 166,
+       "estimable": false,
+       "recall_lower": null
+      },
+      {
+       "round": 4,
+       "n1": 165,
+       "n2": 41,
+       "m": 6,
+       "observed": 200,
+       "estimable": true,
+       "recall_lower": 0.124
+      },
+      {
+       "round": 5,
+       "n1": 165,
+       "n2": 46,
+       "m": 7,
+       "observed": 204,
+       "estimable": true,
+       "recall_lower": 0.132
+      },
+      {
+       "round": 6,
+       "n1": 165,
+       "n2": 51,
+       "m": 7,
+       "observed": 209,
+       "estimable": true,
+       "recall_lower": 0.122
+      },
+      {
+       "round": 7,
+       "n1": 165,
+       "n2": 51,
+       "m": 7,
+       "observed": 209,
+       "estimable": true,
+       "recall_lower": 0.122
+      }
+     ]
+    }
+   },
+   "round_stats": {
+    "iteration": [
+     {
+      "n": 1,
+      "queries": 12,
+      "screened": 357,
+      "included": 133,
+      "cum_screened": 357,
+      "cum_included": 133,
+      "yield": 0.373,
+      "last_k": 12
+     },
+     {
+      "n": 2,
+      "queries": 19,
+      "screened": 127,
+      "included": 31,
+      "cum_screened": 484,
+      "cum_included": 164,
+      "yield": 0.244,
+      "last_k": 31
+     }
+    ],
+    "block5": [
+     {
+      "n": 1,
+      "queries": 5,
+      "screened": 205,
+      "included": 79,
+      "cum_screened": 205,
+      "cum_included": 79,
+      "yield": 0.385,
+      "last_k": 5
+     },
+     {
+      "n": 2,
+      "queries": 5,
+      "screened": 128,
+      "included": 46,
+      "cum_screened": 333,
+      "cum_included": 125,
+      "yield": 0.359,
+      "last_k": 10
+     },
+     {
+      "n": 3,
+      "queries": 5,
+      "screened": 26,
+      "included": 9,
+      "cum_screened": 359,
+      "cum_included": 134,
+      "yield": 0.346,
+      "last_k": 15
+     },
+     {
+      "n": 4,
+      "queries": 5,
+      "screened": 63,
+      "included": 28,
+      "cum_screened": 422,
+      "cum_included": 162,
+      "yield": 0.444,
+      "last_k": 20
+     },
+     {
+      "n": 5,
+      "queries": 5,
+      "screened": 16,
+      "included": 0,
+      "cum_screened": 438,
+      "cum_included": 162,
+      "yield": 0.0,
+      "last_k": 25
+     },
+     {
+      "n": 6,
+      "queries": 5,
+      "screened": 46,
+      "included": 2,
+      "cum_screened": 484,
+      "cum_included": 164,
+      "yield": 0.043,
+      "last_k": 30
+     },
+     {
+      "n": 7,
+      "queries": 1,
+      "screened": 0,
+      "included": 0,
+      "cum_screened": 484,
+      "cum_included": 164,
+      "yield": 0.0,
+      "last_k": 31
+     }
+    ]
+   },
+   "sweep_marginal_yield": {
+    "iteration": {
+     "0.01": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.05": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.1": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.2": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.3": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     }
+    },
+    "block5": {
+     "0.01": {
+      "fires": false,
+      "k_stop": null,
+      "queries_saved_pct": 0.0,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "reddit_youtube_lost": 0
+     },
+     "0.05": {
+      "fires": true,
+      "k_stop": 30,
+      "queries_saved_pct": 3.2,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "useful_lost_pct": 0.0
+     },
+     "0.1": {
+      "fires": true,
+      "k_stop": 30,
+      "queries_saved_pct": 3.2,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "useful_lost_pct": 0.0
+     },
+     "0.2": {
+      "fires": true,
+      "k_stop": 30,
+      "queries_saved_pct": 3.2,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "useful_lost_pct": 0.0
+     },
+     "0.3": {
+      "fires": true,
+      "k_stop": 30,
+      "queries_saved_pct": 3.2,
+      "distinct_useful_lost": 0,
+      "distinct_useful_lost_pct": 0.0,
+      "relevant_lost": 0,
+      "relevant_lost_pct": 0.0,
+      "useful_lost": 0,
+      "useful_lost_pct": 0.0
+     }
+    }
+   },
+   "frontier": [
+    {
+     "k": 0,
+     "queries_saved_pct": 100.0,
+     "distinct_useful_lost_pct": 100.0
+    },
+    {
+     "k": 5,
+     "queries_saved_pct": 83.9,
+     "distinct_useful_lost_pct": 51.8
+    },
+    {
+     "k": 10,
+     "queries_saved_pct": 67.7,
+     "distinct_useful_lost_pct": 23.8
+    },
+    {
+     "k": 15,
+     "queries_saved_pct": 51.6,
+     "distinct_useful_lost_pct": 18.3
+    },
+    {
+     "k": 20,
+     "queries_saved_pct": 35.5,
+     "distinct_useful_lost_pct": 1.2
+    },
+    {
+     "k": 25,
+     "queries_saved_pct": 19.4,
+     "distinct_useful_lost_pct": 1.2
+    },
+    {
+     "k": 30,
+     "queries_saved_pct": 3.2,
+     "distinct_useful_lost_pct": 0.0
+    }
+   ],
+   "tail_fifth_yield": 0.043,
+   "late_finds_by_group": {
+    "academic": 19,
+    "code": 2,
+    "reddit": 9,
+    "web": 0
+   },
+   "block5_yield_wilson95": [
+    [
+     0.321,
+     0.454
+    ],
+    [
+     0.281,
+     0.445
+    ],
+    [
+     0.194,
+     0.538
+    ],
+    [
+     0.328,
+     0.567
+    ],
+    [
+     0.0,
+     0.194
+    ],
+    [
+     0.012,
+     0.145
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "permutation_within_iteration": {
+    "marginal_yield": {
+     "n": 1000,
+     "fire_rate": 0.052,
+     "median_saved_pct_when_fires": 0.0,
+     "median_lost_pct_when_fires": 0.0,
+     "share_of_fires_losing_over_5pct": 0.0,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.0
+    },
+    "budget_yield": {
+     "n": 1000,
+     "fire_rate": 0.782,
+     "median_saved_pct_when_fires": 0.0,
+     "median_lost_pct_when_fires": 0.0,
+     "share_of_fires_losing_over_5pct": 0.13,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.003
+    },
+    "asymptote": {
+     "n": 1000,
+     "fire_rate": 0.998,
+     "median_saved_pct_when_fires": 19.4,
+     "median_lost_pct_when_fires": 5.5,
+     "share_of_fires_losing_over_5pct": 0.546,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.072
+    },
+    "est_recall": {
+     "n": 1000,
+     "fire_rate": 0.0,
+     "median_saved_pct_when_fires": null,
+     "median_lost_pct_when_fires": null,
+     "share_of_fires_losing_over_5pct": null,
+     "share_of_all_runs_that_save_ge_20pct_and_lose_le_5pct": 0.0
+    }
+   }
+  }
+ }
+}
