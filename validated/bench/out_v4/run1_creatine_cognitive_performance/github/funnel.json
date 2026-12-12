@@ -1,0 +1,41 @@
+{
+ "rezultate_brute": 809,
+ "rezultate_brute_cautare": 809,
+ "rezultate_brute_snowballing": 0,
+ "surse_distincte": 484,
+ "importate": 0,
+ "reutilizate": 0,
+ "trecute_de_prefiltrare": 461,
+ "extrase": {
+  "complete": 133,
+  "failed": 55,
+  "partial": 29,
+  "skipped": 33
+ },
+ "extrase_total_cu_continut_integral": 133,
+ "motive_extragere_incompleta": {
+  "politica_platformei": 33,
+  "text_scurt": 29,
+  "http_403": 28,
+  "fara_text": 22,
+  "robots_disallowed": 4,
+  "http_404": 1
+ },
+ "analizate": 215,
+ "evaluate_llm": 0,
+ "retinute": 157,
+ "retinute_sub_prag": 0,
+ "respinse": {
+  "pre:gunoi_fragment": 23,
+  "dedup:redundant_semantic": 20,
+  "dedup:duplicat_exact": 11,
+  "dedup:aproape_identic": 3,
+  "content:gunoi_continut": 1
+ },
+ "query_uri": {
+  "blocked": 4,
+  "done": 31,
+  "failed": 5,
+  "pending": 197
+ }
+}

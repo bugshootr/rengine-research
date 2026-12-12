@@ -1,0 +1,49 @@
+a,b,kind,weight,detail
+1,436,links_to,1.0,
+11,198,derived_from,0.8729164903968187,87% din text apare si in sursa mai veche
+11,198,overlaps_with,0.6666666666666666,67% din pasaje se suprapun
+22,34,near_duplicate_of,0.8046875,jaccard=0.80
+28,22,duplicate_of,1.0,text identic
+29,545,links_to,1.0,
+30,6,duplicate_of,1.0,text identic
+43,388,derived_from,0.8198092931739064,82% din text apare si in sursa mai veche
+55,182,links_to,1.0,
+86,5,derived_from,0.4413497312939231,44% din text apare si in sursa mai veche
+126,29,links_to,1.0,
+126,34,links_to,1.0,
+181,8,near_duplicate_of,0.9609375,jaccard=0.96
+182,27,links_to,1.0,
+184,308,links_to,1.0,
+187,356,links_to,1.0,
+201,49,derived_from,0.61442152251575,61% din text apare si in sursa mai veche
+201,49,overlaps_with,0.5,50% din pasaje se suprapun
+203,329,links_to,1.0,
+212,322,links_to,1.0,
+242,29,links_to,1.0,
+242,34,links_to,1.0,
+242,315,links_to,1.0,
+284,34,derived_from,0.892494452978324,89% din text apare si in sursa mai veche
+284,34,overlaps_with,0.45,45% din pasaje se suprapun
+289,213,duplicate_of,1.0,text identic
+326,78,derived_from,0.8804423550296469,88% din text apare si in sursa mai veche
+326,78,overlaps_with,0.625,62% din pasaje se suprapun
+333,308,links_to,1.0,
+342,27,links_to,1.0,
+342,369,links_to,1.0,
+342,436,links_to,1.0,
+355,49,links_to,1.0,
+364,29,links_to,1.0,
+364,34,links_to,1.0,
+366,356,links_to,1.0,
+372,58,links_to,1.0,
+378,27,cites,1.0,
+378,536,cites,1.0,
+384,371,cites,1.0,
+389,545,cites,1.0,
+430,27,cites,1.0,
+430,182,duplicate_of,1.0,text identic
+431,27,cites,1.0,
+431,371,cites,1.0,
+436,27,cites,1.0,
+436,342,derived_from,0.8166941732635878,82% din text apare si in sursa mai veche
+436,369,cites,1.0,

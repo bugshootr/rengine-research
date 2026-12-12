@@ -1,0 +1,44 @@
+a,b,kind,weight,detail
+319,354,derived_from,0.9829288358700123,98% din text apare si in sursa mai veche
+319,386,derived_from,1.0,100% din text apare si in sursa mai veche
+319,437,derived_from,0.8805404154668861,88% din text apare si in sursa mai veche
+322,534,links_to,1.0,
+334,535,links_to,1.0,
+335,337,links_to,1.0,
+337,516,links_to,1.0,
+338,534,links_to,1.0,
+340,335,links_to,1.0,
+360,359,links_to,1.0,
+365,534,links_to,1.0,
+372,321,links_to,1.0,
+372,502,links_to,1.0,
+386,354,near_duplicate_of,0.8828125,jaccard=0.88
+388,365,links_to,1.0,
+388,472,links_to,1.0,
+389,337,links_to,1.0,
+389,365,links_to,1.0,
+398,365,links_to,1.0,
+398,472,links_to,1.0,
+398,534,links_to,1.0,
+431,385,derived_from,1.0,100% din text apare si in sursa mai veche
+431,385,overlaps_with,0.75,75% din pasaje se suprapun
+432,502,links_to,1.0,
+437,354,derived_from,0.8945968515139331,89% din text apare si in sursa mai veche
+444,442,links_to,1.0,
+454,336,links_to,1.0,
+481,319,duplicate_of,1.0,text identic
+489,335,links_to,1.0,
+498,337,links_to,1.0,
+498,365,links_to,1.0,
+502,432,links_to,1.0,
+505,337,links_to,1.0,
+505,534,links_to,1.0,
+534,365,links_to,1.0,
+535,334,links_to,1.0,
+550,435,near_duplicate_of,0.8359375,jaccard=0.84
+556,425,duplicate_of,1.0,text identic
+590,589,cites,1.0,
+590,593,cites,1.0,
+600,599,duplicate_of,1.0,text identic
+602,601,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+605,601,semantic_duplicate_of,1.0,100% din pasaje au echivalent

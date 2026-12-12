@@ -1,0 +1,457 @@
+{
+ "1": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 385,
+  "class": "accepted",
+  "population": 97
+ },
+ "2": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 128,
+  "class": "accepted",
+  "population": 58
+ },
+ "3": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 331,
+  "class": "llm_yes_not_retained",
+  "population": 62
+ },
+ "4": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 122,
+  "class": "ambiguous",
+  "population": 55
+ },
+ "5": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 194,
+  "class": "rejected",
+  "population": 72
+ },
+ "6": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 396,
+  "class": "rejected",
+  "population": 59
+ },
+ "7": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 562,
+  "class": "accepted",
+  "population": 85
+ },
+ "8": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 13,
+  "class": "accepted",
+  "population": 97
+ },
+ "9": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 233,
+  "class": "llm_yes_not_retained",
+  "population": 62
+ },
+ "10": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 352,
+  "class": "ambiguous",
+  "population": 43
+ },
+ "11": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "conclusion_id": 9,
+  "class": "conclusion",
+  "claude_label": "supported"
+ },
+ "12": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 707,
+  "class": "ambiguous",
+  "population": 45
+ },
+ "13": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 299,
+  "class": "rejected",
+  "population": 72
+ },
+ "14": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 257,
+  "class": "rejected",
+  "population": 154
+ },
+ "15": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 274,
+  "class": "rejected",
+  "population": 154
+ },
+ "16": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 667,
+  "class": "ambiguous",
+  "population": 45
+ },
+ "17": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 252,
+  "class": "ambiguous",
+  "population": 55
+ },
+ "18": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 191,
+  "class": "accepted",
+  "population": 58
+ },
+ "19": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 209,
+  "class": "ambiguous",
+  "population": 43
+ },
+ "20": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "conclusion_id": 5,
+  "class": "conclusion",
+  "claude_label": "supported"
+ },
+ "21": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 430,
+  "class": "accepted",
+  "population": 85
+ },
+ "22": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 230,
+  "class": "ambiguous",
+  "population": 55
+ },
+ "23": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 131,
+  "class": "accepted",
+  "population": 58
+ },
+ "24": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 235,
+  "class": "accepted",
+  "population": 97
+ },
+ "25": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 515,
+  "class": "llm_yes_not_retained",
+  "population": 73
+ },
+ "26": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 409,
+  "class": "accepted",
+  "population": 85
+ },
+ "27": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 173,
+  "class": "rejected",
+  "population": 154
+ },
+ "28": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 349,
+  "class": "rejected",
+  "population": 72
+ },
+ "29": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 35,
+  "class": "rejected",
+  "population": 72
+ },
+ "30": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 280,
+  "class": "ambiguous",
+  "population": 43
+ },
+ "31": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 268,
+  "class": "ambiguous",
+  "population": 43
+ },
+ "32": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 250,
+  "class": "llm_yes_not_retained",
+  "population": 65
+ },
+ "33": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "conclusion_id": 6,
+  "class": "conclusion",
+  "claude_label": ""
+ },
+ "34": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 152,
+  "class": "llm_yes_not_retained",
+  "population": 65
+ },
+ "35": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 247,
+  "class": "ambiguous",
+  "population": 55
+ },
+ "36": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 412,
+  "class": "llm_yes_not_retained",
+  "population": 62
+ },
+ "37": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 517,
+  "class": "accepted",
+  "population": 85
+ },
+ "38": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "conclusion_id": 11,
+  "class": "conclusion",
+  "claude_label": "partial"
+ },
+ "39": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 232,
+  "class": "accepted",
+  "population": 97
+ },
+ "40": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "conclusion_id": 15,
+  "class": "conclusion",
+  "claude_label": "supported"
+ },
+ "41": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 235,
+  "class": "accepted",
+  "population": 58
+ },
+ "42": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 454,
+  "class": "llm_yes_not_retained",
+  "population": 73
+ },
+ "43": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 421,
+  "class": "rejected",
+  "population": 59
+ },
+ "44": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 34,
+  "class": "rejected",
+  "population": 154
+ },
+ "45": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 332,
+  "class": "accepted",
+  "population": 97
+ },
+ "46": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 708,
+  "class": "ambiguous",
+  "population": 45
+ },
+ "47": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 221,
+  "class": "rejected",
+  "population": 154
+ },
+ "48": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 664,
+  "class": "ambiguous",
+  "population": 45
+ },
+ "49": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 458,
+  "class": "rejected",
+  "population": 59
+ },
+ "50": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 198,
+  "class": "accepted",
+  "population": 58
+ },
+ "51": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 309,
+  "class": "rejected",
+  "population": 59
+ },
+ "52": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 42,
+  "class": "rejected",
+  "population": 154
+ },
+ "53": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 361,
+  "class": "rejected",
+  "population": 72
+ },
+ "54": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 415,
+  "class": "accepted",
+  "population": 85
+ },
+ "55": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "conclusion_id": 2,
+  "class": "conclusion",
+  "claude_label": ""
+ },
+ "56": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 199,
+  "class": "rejected",
+  "population": 72
+ },
+ "57": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 669,
+  "class": "rejected",
+  "population": 59
+ },
+ "58": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 641,
+  "class": "rejected",
+  "population": 59
+ },
+ "59": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 40,
+  "class": "accepted",
+  "population": 58
+ },
+ "60": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 502,
+  "class": "accepted",
+  "population": 85
+ },
+ "61": {
+  "db": "bench/v4_smoke.db",
+  "run": 1,
+  "source_id": 358,
+  "class": "accepted",
+  "population": 97
+ },
+ "62": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "conclusion_id": 6,
+  "class": "conclusion",
+  "claude_label": "supported"
+ },
+ "63": {
+  "db": "bench/v4_hold.db",
+  "run": 1,
+  "source_id": 110,
+  "class": "llm_yes_not_retained",
+  "population": 65
+ },
+ "64": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "source_id": 648,
+  "class": "llm_yes_not_retained",
+  "population": 73
+ },
+ "65": {
+  "db": "bench/v4_hold.db",
+  "run": 2,
+  "conclusion_id": 10,
+  "class": "conclusion",
+  "claude_label": "partial"
+ }
+}

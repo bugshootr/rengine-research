@@ -1,0 +1,79 @@
+source_id,stage,reason,value,override,url,title
+147,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2005.07866v1,Byzantine-Resilient SGD in High Dimensions on Heterogeneous Data
+148,pre,irelevant_fragment,0.1464198328603911,,http://arxiv.org/abs/1907.02664v2,Data Encoding for Byzantine-Resilient Distributed Optimization
+149,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1110.5626v1,Constraints on dark energy from H II starburst galaxy apparent magnitude versus redshift data
+151,pre,irelevant_fragment,0.07441803861862324,,http://arxiv.org/abs/2510.21391v1,TerraGen: A Unified Multi-Task Layout Generation Framework for Remote Sensing Data Augmentation
+153,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2411.15497v3,AeroGen: Enhancing Remote Sensing Object Detection with Diffusion-Driven Data Generation
+158,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2010.16064v1,A 20 Gbps Data Transmitting ASIC with PAM4 for Particle Physics Experiments
+170,pre,irelevant_fragment,0.04337383915503822,,http://arxiv.org/abs/1302.5721v3,Analyzing complex functional brain networks: fusing statistics and network science to understand the brain
+171,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2012.12144v1,"Integrating computing in the statistics and data science curriculum: Creative structures, novel skills and habits, and ways to teach computational thinking"
+325,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2008.01035v1,"Invasive species, extreme fire risk, and toxin release under a changing climate"
+327,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1503.07557v1,Precipitation extremes under climate change
+328,content,irelevant_continut,0.19831452526635465,,https://www.ncbi.nlm.nih.gov/pubmed/34720655,Performance comparison of heat recovery systems to reduce viral contagion in indoor environments.
+329,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2012.10386v1,Future Climate Change Projections over the Indian Region
+330,pre,irelevant_fragment,0.18514495746685483,,https://www.ncbi.nlm.nih.gov/pubmed/31555020,Net-zero Nation: HVAC and PV Systems for Residential Net-Zero Energy Buildings across the United States.
+331,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1704.00563v1,Impact of anthropogenic climate change on the East Asian summer monsoon
+332,pre,irelevant_fragment,0.09657557771119009,,http://arxiv.org/abs/1111.5177v3,A fractal climate response function can simulate global average temperature trends of the modern era and the past millennium
+343,content,irelevant_continut,0.3054874103642677,,http://juuli.fi/Record/0051444811,Seasonal performance of heat pumps in cold climate
+352,pre,irelevant_fragment,0.10304401006951114,,https://weather.com/2026/11/29/home-garden/heat-pump-frost-steam-backup-heat-normal-or-problem,Is your heat pump acting up? What's normal in winter and what's not
+355,pre,irelevant_fragment,0.08243733998559338,,https://www.slashgear.com/2049255/heat-pump-cold-weather-performance-myth/,Don't Believe This Extremely Common Heat Pump Myth
+361,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1809.00027v1,Dimensionality-Reduction of Climate Data using Deep Autoencoders
+362,pre,irelevant_fragment,0.21449058869029636,,http://arxiv.org/abs/1410.5836v1,Flow patterns and heat transfer around six in-line circular cylinders at low Reynolds number
+363,pre,irelevant_fragment,0.08904123745445601,,http://arxiv.org/abs/1212.5260v1,Heat transfer in buildings : application to air solar heating and Trombe wall design
+364,pre,irelevant_fragment,0.10502292702190497,,http://arxiv.org/abs/math/0409308v2,The range of the heat operator
+370,pre,irelevant_fragment,0.1362071164196495,,https://www.finanznachrichten.de/nachrichten-2026-12/70354787-worksport-ltd-worksport-world-s-first-no-defrost-heat-pump-enters-production-aetherlux-final-specs-revealed-200.htm,Worksport Ltd.: Worksport: World's First No-Defrost Heat Pump Enters Production; AetherLux Final Specs Revealed
+375,pre,irelevant_fragment,0.20073180675853516,,https://www.reddit.com/r/heatpumps/comments/146jg7k/cold_climate_heat_pump_owners_what_model_did_you/,Cold climate heat pump owners: what model did you go with and ... - Reddit
+384,pre,irelevant_fragment,0.14125426502404842,,https://www.reddit.com/r/heatpumps/comments/1bkyiu3/recommendations_for_cold_climate_mini_split/,Recommendations for cold climate mini split : r/heatpumps - Reddit
+386,dedup,aproape_identic,0.8828125,,https://markets.ft.com/data/announce/detail?dockey=600-202610010630BIZWIRE_USPRX____20261001_BW869249-1,Trane Technologies Introduces Residential Cold Climate Heat Pumps Built for Extreme Winter Performance
+393,pre,irelevant_fragment,0.084295509939976,,https://www.usatoday.com/press-release/story/62244/worksport-nasdaqwksp-worlds-first-no-defrost-heat-pump-enters-production-aetherlux-final-specs-revealed/,Worksport (NASDAQ:WKSP): World's First No-Defrost Heat Pump Enters Production; AetherLux Final Specs Revealed
+394,pre,irelevant_fragment,0.04051891666310779,,https://www.stroudnewsandjournal.co.uk/news/26812067.stroud-eco-homes-show-explores-heat-pumps-insulation/,Stroud Eco Homes show explores heat pumps and insulation
+400,pre,irelevant_fragment,0.04803140068062192,,http://arxiv.org/abs/2308.13875v1,Performance of Genetic Algorithms in the Context of Software Model Refactoring
+403,pre,irelevant_fragment,0.1269124666357864,,http://arxiv.org/abs/1912.02920v1,Weathering Adaptation: Grid Infrastructure Planning in a Changing Climate
+404,pre,irelevant_fragment,0.06157729671578134,,http://arxiv.org/abs/2105.08853v2,Two-fluid modeling of heat transfer in flows of dense suspensions
+405,pre,irelevant_fragment,0.16294640506213076,,http://arxiv.org/abs/1803.09178v3,On the Enhancement of Heat Transfer and Reduction of Entropy Generation by Asymmetric Slip in Pressure-Driven Non-Newtonian Microflows
+406,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2012.00614v2,CLIMATE-FEVER: A Dataset for Verification of Real-World Climate Claims
+407,pre,irelevant_fragment,0.04819313964260576,,http://arxiv.org/abs/1108.2280v2,Heat Transfer and Reconnection Diffusion in Turbulent Magnetized Plasmas
+408,pre,irelevant_fragment,0.180593871400903,,http://arxiv.org/abs/2604.16716v1,Climate Risk Stress Testing in California: A Geospatial Framework for Banking and Climate-Exposed Sectors
+417,pre,irelevant_fragment,0.13280073975317316,,http://arxiv.org/abs/2211.05852v1,Climate Policy Tracker: Pipeline for automated analysis of public climate policies
+434,pre,irelevant_fragment,0.06341409824788265,,https://www.pbs.org/newshour/nation/how-window%E2%80%91mounted-heat-pumps-can-give-tenants-efficient-heating-and-cooling,How window‑mounted heat pumps can give tenants efficient heating and cooling
+447,pre,irelevant_fragment,0.19544187780931813,,https://www.construction.co.uk/construction-news/337927/el-ni%C3%B1o-and-cold-snaps-why-heat-pump-sizing-matters-this-winter,El Niño And Cold Snaps: Why Heat Pump Sizing Matters This Winter
+451,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1305.6634v3,How complex climate networks complement eigen techniques for the statistical analysis of climatological data
+458,pre,irelevant_fragment,0.2010848356946929,,https://techcrunch.com/2026/01/07/how-quilt-solved-the-heat-pumps-biggest-challenge/,How Quilt solved the heat pump's biggest challenge
+460,pre,irelevant_fragment,0.17313489459692924,,https://www.wbur.org/news/2026/02/10/window-heat-pump-gradient-boston-housing-authority-decarbonization,Boston is piloting a new type of heat pump that's as easy to install as a window AC
+475,pre,irelevant_fragment,0.07596012869775275,,https://basc.pnnl.gov/cchp_decision_tool,High Performance HVAC Decision Tool - Building America Solution Center
+481,dedup,duplicat_exact,1.0,,https://uk.finance.yahoo.com/news/trane-technologies-introduces-residential-cold-103000126.html,Trane Technologies Introduces Residential Cold Climate Heat Pumps Built for Extreme Winter Performance
+482,pre,irelevant_fragment,0.20427785038952806,,https://www.msn.com/en-us/news/technology/new-study-reveals-big-breakthrough-in-ultra-efficient-heat-pump-hvacs-for-budget-homeowners/ar-AA1WVeC2,New study reveals big breakthrough in ultra efficient heat pump HVACs for budget homeowners
+488,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/heatpumps/comments/1hh37zd/yes_heat_pumps_will_run_for_most_of_the_day_in/,Reddit
+503,pre,irelevant_fragment,0.019205896551461703,,https://www.msn.com/en-us/lifestyle/lifestyle-buzz/in-new-england-cold-climate-homeowners-say-ductless-mini-splits-kept-them-warm-without-backup-heat/ar-AA29NvLs,"In New England, cold-climate homeowners say ductless mini-splits kept them warm without backup heat"
+507,pre,irelevant_fragment,0.06608717510584772,,https://finance.yahoo.com/news/investors-reacting-carrier-global-carr-090900627.html,How Investors Are Reacting To Carrier Global (CARR) DOE‑Validated Cold‑Climate Rooftop Heat Pump Trials
+510,pre,irelevant_fragment,0.0,,https://retrofithomemagazine.com/2025/02/cold-climate-heat-pump-is-certified-by-doe-cold-climate-heat-pump-challenge/,retrofithomemagazine.com
+539,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1303.1382v5,Fast dimension-reduced climate model calibration and the effect of data aggregation
+540,pre,irelevant_fragment,0.027587072512157678,,http://arxiv.org/abs/2610.09668v2,Statistical Oceanography of Profiling Floats and Surface Drifters
+541,pre,irelevant_fragment,0.026134673778750242,,http://arxiv.org/abs/2012.10394v1,Deep Learning for Climate Model Output Statistics
+543,pre,irelevant_fragment,0.19142968381390474,,http://arxiv.org/abs/2312.03014v1,Foundation Models for Weather and Climate Data Understanding: A Comprehensive Survey
+546,content,irelevant_continut,0.07324516781291798,,https://heatpumpdata.energy.gov/data/studies,Study Data Search | Heat Pump Database
+550,dedup,aproape_identic,0.8359375,,https://doi.org/10.3390/en12224331,A Review of Heat Pump Systems and Applications in Cold Climates: Evidence from Lithuania
+556,dedup,duplicat_exact,1.0,,https://www.osti.gov/biblio/1976056,A Review of Recent Residential Heat Pump Systems and Applications in Cold Climates
+557,pre,irelevant_fragment,0.15567746223998455,,https://nva.sikt.no/registration/0198cc62f685-c17ef5c3-322c-4740-994d-2423ba99f5fe,Study of Refrigerants for Heat Pumps in Colder Climate
+561,pre,irelevant_fragment,0.21995785361441944,,https://doi.org/10.3390/en12163125,Performance Analysis of Heat Pump Dryer with Unit-Room in Cold Climate Regions
+570,pre,irelevant_fragment,0.20125083352999126,,https://doi.org/10.32920/ryerson.14665434,Heat Pump Water Heater For Cold Climate – Canada
+575,pre,irelevant_fragment,0.14410152155305267,,http://arxiv.org/abs/2407.16475v1,Data-Driven Domestic Flexible Demand: Observations from experiments in cold climate
+581,pre,irelevant_fragment,0.03045098339420845,,https://www.reddit.com/r/heatpumps/comments/1fz9nhy/lets_hear_what_units_you_have_installed_that_have/,Let’s hear what units you have installed that have worked well in real cold weather… : r/heatpumps
+588,pre,irelevant_fragment,0.20125083352999126,,https://doi.org/10.32920/ryerson.14665434.v1,Heat Pump Water Heater For Cold Climate – Canada
+600,dedup,duplicat_exact,1.0,,https://doi.org/10.32920/ryerson.14640816.v1,Combined building integrated photovoltaic-thermal collector with air source heat pump for cold climate
+602,dedup,redundant_semantic,1.0,,https://doi.org/10.1201/9781003029366-6,Low Temperature Air-to-Air Heat Pump
+605,dedup,redundant_semantic,1.0,,https://doi.org/10.1201/9781003029366,Heat Pumps for Cold Climate Heating
+607,pre,irelevant_fragment,0.16286920661006518,,https://www.reddit.com/r/heatpumps/comments/1mzvi72/recommendations_for_new_heat_pump/,Recommendations for New Heat Pump : r/heatpumps
+616,pre,irelevant_fragment,0.15377505009549902,,https://www.reddit.com/r/heatpumps/comments/1qv55bg/real_world_experience_with_a_heat_pump_at_10f23c/,Real world experience with a heat pump at -10°F/-23°C : r/heatpumps
+621,pre,irelevant_fragment,0.2016342191922438,,https://www.reddit.com/r/heatpumps/comments/1qorar5/rheem_rd17az_cold_weather_performance/,Rheem RD17AZ Cold Weather Performance : r/heatpumps
+624,pre,irelevant_fragment,0.18569460149183975,,https://www.reddit.com/r/heatpumps/comments/1usgvlj/heat_pumps_may_soon_outsell_air_conditioners_in/,"Heat pumps may soon outsell air conditioners in US, but are the new low-temp specs real? : r/heatpumps"
+626,pre,irelevant_fragment,0.1261231756416543,,https://www.reddit.com/r/heatpumps/comments/1bmqozv/heat_pump_heating_level_drops_dramatically_below/,Heat pump heating level drops dramatically below freezing point : r/heatpumps
+627,pre,irelevant_fragment,0.07201471624344397,,https://www.reddit.com/r/heatpumps/comments/1isgt4v/my_hyperheat_is_hyperpissing_me_off/,My Hyperheat is hyper-pissing me off : r/heatpumps
+628,content,irelevant_continut,0.28929737846799986,,https://www.reddit.com/r/hvacadvice/comments/194xc0n/lg_cold_weather_heat_pump_issues/,LG Cold Weather Heat Pump Issues : r/hvacadvice
+630,pre,irelevant_fragment,0.18678006538819572,,https://www.reddit.com/r/heatpumps/comments/1pi317h/heat_pump_wont_go_above_62_degrees_when_t_below_30/,Heat pump won’t go above 62 degrees when T below 30 : r/heatpumps
+633,pre,irelevant_fragment,0.168912873858379,,https://www.reddit.com/r/heatpumps/comments/1i7lcb8/mitubishi_hyperheat_h2i_not_heating_below_0f_but/,"Mitubishi hyperheat h2i not heating below 0F, but rated to -13f : r/heatpumps"
+645,pre,irelevant_fragment,0.14053592228383135,,https://www.reddit.com/r/Buffalo/comments/we1dbt/coldclimate_heat_pump_resistive_backup_or_no/,Cold-climate heat pump: resistive backup or no? : r/Buffalo
+648,pre,irelevant_fragment,0.14501735791516646,,https://www.reddit.com/r/heatpumps/comments/1h5lt5q/in_your_opinion_whats_the_best_heat_pump_and_brand/,"In your opinion, what's the best Heat pump and brand : r/heatpumps"
+649,pre,irelevant_fragment,0.10698298525567213,,https://www.reddit.com/r/heatpumps/comments/12f0exf/overwhelmed_with_options_whats_the_best_heat_pump/,"Overwhelmed with options, what's the best heat pump for a semi-detached house in a moderately cold climate? : r/heatpumps"
+650,pre,irelevant_fragment,0.2064230272052068,,https://www.reddit.com/r/heatpumps/comments/1dkpud9/if_you_were_to_buy_a_wholehouse_variable_speed/,"If you were to buy a whole-house variable speed heat pump tomorrow, what would you buy? : r/heatpumps"
+653,pre,irelevant_fragment,0.15601207367159964,,https://www.reddit.com/r/ukheatpumps/comments/1sh09x8/heat_pump_brand_recommendations/,Heat pump brand recommendations : r/ukheatpumps

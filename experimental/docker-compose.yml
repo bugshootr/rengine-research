@@ -1,0 +1,14 @@
+services:
+  searxng:
+    image: docker.io/searxng/searxng:latest
+    container_name: searxng
+    restart: unless-stopped
+    ports:
+      # accesibil doar de pe calculatorul tau
+      - "127.0.0.1:8888:8080"
+    volumes:
+      - ./searxng:/etc/searxng:rw
+    environment:
+      - SEARXNG_BASE_URL=http://localhost:8888/
+      # pune un sir lung aleator in fisierul .env: SEARXNG_SECRET=...
+      - SEARXNG_SECRET=${SEARXNG_SECRET:-schimba-ma-cu-un-sir-lung-si-aleator}

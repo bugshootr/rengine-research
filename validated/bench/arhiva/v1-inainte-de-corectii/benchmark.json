@@ -1,0 +1,166 @@
+[
+ {
+  "run_id": 1,
+  "topic": "home battery storage degradation",
+  "objective": "How fast do home lithium batteries lose capacity in real use, and what affects it?",
+  "stop": "budget_queries",
+  "selection_precision": {
+   "estimate": 0.5411564625850339,
+   "n": 36,
+   "ci": [
+    0.38287764755394416,
+    0.6924205332420077
+   ],
+   "population": 245,
+   "strata": {
+    "rang_1/3": [
+     0.4583333333333333,
+     12,
+     82
+    ],
+    "rang_2/3": [
+     0.5,
+     12,
+     82
+    ],
+    "rang_3/3": [
+     0.6666666666666666,
+     12,
+     81
+    ]
+   }
+  },
+  "false_reject_rate": {
+   "estimate": 0.1,
+   "n": 20,
+   "ci": [
+    0.027865893984153206,
+    0.30103820641179335
+   ],
+   "population": 20,
+   "strata": {
+    "pre:irelevant_fragment": [
+     0.13333333333333333,
+     15,
+     15
+    ],
+    "dedup:duplicat_exact": [
+     0.0,
+     4,
+     4
+    ],
+    "content:irelevant_continut": [
+     0.0,
+     1,
+     1
+    ]
+   }
+  },
+  "coverage_evidence_precision": {
+   "estimate": 0.4970238095238095,
+   "n": 22,
+   "ci": [
+    0.3072180469247956,
+    0.6927819530752044
+   ],
+   "population": 448,
+   "strata": {
+    "overview": [
+     0.5,
+     4,
+     79
+    ],
+    "professional": [
+     0.5,
+     2,
+     35
+    ],
+    "criticism": [
+     0.6666666666666666,
+     3,
+     73
+    ],
+    "comparisons": [
+     0.75,
+     4,
+     96
+    ],
+    "evidence": [
+     0.25,
+     8,
+     160
+    ],
+    "recommendations": [
+     1.0,
+     1,
+     5
+    ]
+   }
+  },
+  "conclusion_support": null,
+  "cells": {
+   "covered": 26,
+   "gap": 9,
+   "thin": 14
+  },
+  "coverage_adjusted": 0.2637269193391642,
+  "funnel": {
+   "raw": 905,
+   "unique": 504,
+   "complete": 141,
+   "selected": 245,
+   "rejected": 20
+  },
+  "claims": {},
+  "conclusion_independence": []
+ },
+ {
+  "run_id": 2,
+  "topic": "intermittent fasting muscle mass",
+  "objective": "Does intermittent fasting cause loss of muscle mass compared with continuous calorie restriction?",
+  "stop": "budget_queries",
+  "selection_precision": {
+   "estimate": 0.5017857142857143,
+   "n": 36,
+   "ci": [
+    0.34474067624730526,
+    0.6552593237526947
+   ],
+   "population": 280,
+   "strata": {
+    "rang_1/3": [
+     0.5833333333333334,
+     12,
+     94
+    ],
+    "rang_2/3": [
+     0.6666666666666666,
+     12,
+     94
+    ],
+    "rang_3/3": [
+     0.25,
+     12,
+     92
+    ]
+   }
+  },
+  "false_reject_rate": null,
+  "coverage_evidence_precision": null,
+  "conclusion_support": null,
+  "cells": {
+   "covered": 33,
+   "gap": 9,
+   "thin": 7
+  },
+  "funnel": {
+   "raw": 1227,
+   "unique": 710,
+   "complete": 232,
+   "selected": 280,
+   "rejected": 84
+  },
+  "claims": {},
+  "conclusion_independence": []
+ }
+]

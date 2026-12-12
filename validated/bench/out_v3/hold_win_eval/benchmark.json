@@ -1,0 +1,242 @@
+[
+ {
+  "run_id": 1,
+  "topic": "standing desk health effects",
+  "objective": "Do standing desks reduce health risks or improve health outcomes compared with sitting desks?",
+  "stop": "budget_queries",
+  "selection_precision": {
+   "estimate": 0.75,
+   "n": 30,
+   "ci": [
+    0.5729942229107943,
+    0.8702472313939666
+   ],
+   "population": 126,
+   "strata": {
+    "rang_1/3": [
+     0.8,
+     10,
+     42
+    ],
+    "rang_2/3": [
+     0.75,
+     10,
+     42
+    ],
+    "rang_3/3": [
+     0.7,
+     10,
+     42
+    ]
+   }
+  },
+  "false_reject_rate": {
+   "estimate": 0.47502035002035,
+   "n": 33,
+   "ci": [
+    0.272353589950299,
+    0.5919302630853998
+   ],
+   "population": 364,
+   "strata": {
+    "pre:irelevant_fragment": [
+     0.48148148148148145,
+     27,
+     329
+    ],
+    "content:irelevant_continut": [
+     0.5,
+     2,
+     29
+    ],
+    "dedup:aproape_identic": [
+     0.0,
+     2,
+     2
+    ],
+    "dedup:duplicat_exact": [
+     0.0,
+     2,
+     4
+    ]
+   }
+  },
+  "coverage_evidence_precision": {
+   "estimate": 0.584688995215311,
+   "n": 22,
+   "ci": [
+    0.38734477382893806,
+    0.7674444033117963
+   ],
+   "population": 209,
+   "strata": {
+    "comparisons": [
+     0.6,
+     5,
+     52
+    ],
+    "evidence": [
+     0.75,
+     8,
+     84
+    ],
+    "recommendations": [
+     1.0,
+     1,
+     5
+    ],
+    "criticism": [
+     0.3333333333333333,
+     6,
+     60
+    ],
+    "overview": [
+     0.0,
+     1,
+     5
+    ],
+    "professional": [
+     1.0,
+     1,
+     3
+    ]
+   }
+  },
+  "conclusion_support": null,
+  "cells": {
+   "covered": 11,
+   "gap": 22,
+   "thin": 16
+  },
+  "coverage_adjusted": 0.13125671321160043,
+  "funnel": {
+   "raw": 895,
+   "unique": 545,
+   "complete": 121,
+   "selected": 126,
+   "rejected": 364
+  },
+  "claims": {},
+  "conclusion_independence": []
+ },
+ {
+  "run_id": 2,
+  "topic": "heat pump cold climate performance",
+  "objective": "How well do air-source heat pumps perform in cold climates, and what limits their efficiency?",
+  "stop": "budget_queries",
+  "selection_precision": {
+   "estimate": 0.6666666666666666,
+   "n": 30,
+   "ci": [
+    0.48779725813830266,
+    0.807697044731538
+   ],
+   "population": 159,
+   "strata": {
+    "rang_1/3": [
+     0.7,
+     10,
+     53
+    ],
+    "rang_2/3": [
+     0.7,
+     10,
+     53
+    ],
+    "rang_3/3": [
+     0.6,
+     10,
+     53
+    ]
+   }
+  },
+  "false_reject_rate": {
+   "estimate": 0.06596491228070175,
+   "n": 32,
+   "ci": [
+    0.017310203195157234,
+    0.2014746724800358
+   ],
+   "population": 57,
+   "strata": {
+    "pre:irelevant_fragment": [
+     0.08,
+     25,
+     47
+    ],
+    "content:irelevant_continut": [
+     0.0,
+     3,
+     5
+    ],
+    "dedup:aproape_identic": [
+     0.0,
+     2,
+     2
+    ],
+    "dedup:duplicat_exact": [
+     0.0,
+     2,
+     3
+    ]
+   }
+  },
+  "coverage_evidence_precision": {
+   "estimate": 0.3045886075949367,
+   "n": 20,
+   "ci": [
+    0.14547527396899385,
+    0.5189767762289793
+   ],
+   "population": 158,
+   "strata": {
+    "professional": [
+     0.6666666666666666,
+     3,
+     26
+    ],
+    "comparisons": [
+     0.125,
+     8,
+     65
+    ],
+    "overview": [
+     0.0,
+     2,
+     18
+    ],
+    "criticism": [
+     0.3333333333333333,
+     3,
+     24
+    ],
+    "evidence": [
+     0.6666666666666666,
+     3,
+     22
+    ],
+    "experiences": [
+     0.0,
+     1,
+     3
+    ]
+   }
+  },
+  "conclusion_support": null,
+  "cells": {
+   "covered": 17,
+   "gap": 20,
+   "thin": 12
+  },
+  "coverage_adjusted": 0.10567359855334539,
+  "funnel": {
+   "raw": 853,
+   "unique": 479,
+   "complete": 124,
+   "selected": 159,
+   "rejected": 57
+  },
+  "claims": {},
+  "conclusion_independence": []
+ }
+]

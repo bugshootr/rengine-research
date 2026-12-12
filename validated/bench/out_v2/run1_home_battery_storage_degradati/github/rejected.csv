@@ -1,0 +1,285 @@
+source_id,stage,reason,value,override,url,title
+1,pre,irelevant_fragment,0.0,,https://cleantechnica.com/2026/01/13/catl-batteries-stand-out-for-minimal-degradation-in-evs-and-long-term-energy-storage-systems/,CATL Batteries Stand Out For Minimal Degradation In EVs And Long-Term Energy Storage Systems
+4,pre,irelevant_fragment,0.05708288216723386,,https://www.pv-magazine.com/2024/09/19/most-home-battery-storage-systems-meet-warranty-claims-new-research-finds/,"Most home battery storage systems meet warranty claims, new research finds"
+6,pre,irelevant_fragment,0.14653092217867741,,http://arxiv.org/abs/2404.04429v1,Physics-Informed Machine Learning for Battery Degradation Diagnostics: A Comparison of State-of-the-Art Methods
+7,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42302196,Gradient-Aminated Hollow Fiber Membranes Enable Moisture-Synergized Facilitated Transport for Anesthetic Xenon Recovery.
+8,pre,irelevant_fragment,0.010624902260657276,,http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10910606,Analysis of Battery Degradation Impact on Planning and Operation of Grid-Connected Home Energy System
+9,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2508.19345v2,Privacy-Preserving Distributed Control for a Networked Battery Energy Storage System
+10,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/28429909,Association between maternal vitamin D status during pregnancy and offspring cognitive function during childhood and adolescence.
+11,pre,irelevant_fragment,0.0,,https://oadoi.org/10.3390/math11061333,Optimal Strategy for Comfort-Based Home Energy Management System Considering Impact of Battery Degradation Cost Model
+13,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/19395404,Monitoring of home safety issues in children on enteral feeds with inherited metabolic disorders.
+17,pre,irelevant_fragment,0.054751837418600416,,https://mobilityhouse-energy.com/int_en/knowledge-center/article/degradation-management-bess,BESS Degradation Management: Maximize Lifetime & ROI
+25,pre,irelevant_fragment,0.11838807560815615,,https://www.netzerohomescheme.com/resources/blog/home-battery-degradation-physics-c-rates-economics,"Home Battery Degradation Physics, C-Rates and Economics"
+27,pre,irelevant_fragment,0.0,,https://www.sciencedirect.com/science/article/pii/S2352152X26009345,Degradation in Li-ion batteries and capacity decline under different ...
+30,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/SolarUK/comments/1srnea9/how_long_do_you_actually_expect_your_battery_to/,How long do you actually expect your battery to last? : r/SolarUK
+32,pre,irelevant_fragment,0.13478443663529918,,http://arxiv.org/abs/1703.07968v2,A Convex Cycle-based Degradation Model for Battery Energy Storage Planning and Operation
+33,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/17412407,Limited IgE cross-reactivity between Dermatophagoides pteronyssinus and Glycyphagus domesticus in patients naturally exposed to both mite species.
+34,pre,irelevant_fragment,0.165820125962882,,http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9385070,Integration of Electric Vehicles in Home Energy Management Considering Urgent Charging and Battery Degradation
+35,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2607.13709v1,Predicting BESS Degradation with Uncertainty Quantification: A Probabilistic Framework for Battery Energy Storage Systems
+36,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/712444,Increased lead absorption in children of workers in a lead storage battery plant.
+37,pre,irelevant_fragment,0.022538073052021032,,http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11715572,Smart home battery management for domestic grid-connected PV sources
+38,pre,irelevant_fragment,0.11394602289786371,,http://arxiv.org/abs/1910.04028v2,Embedding Lithium-ion Battery Scrapping Criterion and Degradation Model in Optimal Operation of Peak-shaving Energy Storage
+39,content,irelevant_continut,0.0,,http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11401210,Impact of Battery Degradation Modeling on Residential Energy Scheduling Performance
+40,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2406.07301v1,Optimal Scheduling of Battery Storage Systems in the Swedish Multi-FCR Market Incorporating Battery Degradation and Technical Requirements
+42,pre,irelevant_fragment,0.0,,https://cleantechnica.com/2025/06/16/a-deeper-look-at-hidden-damage-nano-ct-imaging-maps-internal-battery-degradation/,A Deeper Look at Hidden Damage: Nano-CT Imaging Maps Internal Battery Degradation
+44,pre,irelevant_fragment,0.0,,https://carbuzz.com/ev-battery-degradation-is-not-as-bad-as-we-thought/,EV Battery Degradation Is Not As Bad As We Thought
+45,pre,irelevant_fragment,0.0,,https://bioengineer.org/simulated-reinforcement-learning-framework-estimates-580-day-battery-eol-for-iot-nodes/,Simulated reinforcement learning framework estimates 580-day battery EOL for IoT nodes
+49,pre,irelevant_fragment,0.15037060255089224,,http://arxiv.org/abs/1801.03813v3,Energy Harvesting Communications Using Dual Alternating Batteries
+50,content,irelevant_continut,0.0,,http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9210656,"Optimal Control of Domestic Storage via MPC: the Impact of the Prediction of User Habits, including Power Market and Battery Degradation"
+52,pre,irelevant_fragment,0.0,,http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11691325,"A Tariff-Aware Hybrid Home Energy Eco-Management System for PV–BESS–EV Integration with Bidirectional Charging, Grid Support, and Battery Health Constraints"
+53,dedup,duplicat_exact,1.0,,http://arxiv.org/abs/2411.08025v1,Degradation mode estimation using reconstructed open circuit voltage curves from multi-year home storage field data
+54,content,irelevant_continut,0.0,,http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11809431,Development of a Home Assistant-Based Digital Twin Platform for Real-Time Monitoring and Anomaly Detection in Lithium-Ion Battery Systems
+56,pre,irelevant_fragment,0.0,,https://scottishenergyefficiency.co.uk/insights/battery-lifespan-guide/,Home Battery Lifespan: How Long Will Your Battery Really Last?
+62,pre,irelevant_fragment,0.0,,https://seplos.com/3-types-of-battery-degradation-energy-storage.html,BESS Degradation Explained: 3 Types of Battery Aging - Seplos
+66,pre,irelevant_fragment,0.0,,https://ewayenergy.com/how-battery-chemistry-affects-solar-storage-safety-and-lifespan-the-complete-guide-with-data/,How Battery Chemistry Affects Solar Storage Safety and Lifespan
+67,content,irelevant_continut,0.0,,https://trontek.com/blog/why-lithium-batteries-for-home-lose-capacity-over-time-causes-prevention/,Why Lithium Batteries for home Lose Capacity Over Time - Trontek
+68,pre,irelevant_fragment,0.0,,https://www.mdpi.com/1996-1073/18/24/6578,Modeling Battery Degradation in Home Energy Management ... - MDPI
+69,pre,irelevant_fragment,0.0,,https://oadoi.org/10.56947/jmer.v4.2,Physics-Constrained Diagnostic Framework for Predictive Thermal Runaway and Degradation in Grid-Scale Battery Storage
+71,pre,irelevant_fragment,0.07102051694207022,,https://ffdpower.com/bess-degradation/,BESS Degradation: Causes & Lifetime Management - FFD POWER
+78,pre,irelevant_fragment,0.0,,https://gridfreelab.info/batteries/battery-degradation-explained/,Battery Degradation Explained: Why Your Battery Shrinks Even When You ...
+80,content,irelevant_continut,0.0,,http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11400915,"Residential Battery Storage Technologies: Comparative Review of Lithium-Ion Chemistries, Sodium-Ion Alternatives, and Integration with Photovoltaic Systems"
+81,pre,irelevant_fragment,0.0,,https://howtostoreelectricity.com/how-long-do-home-batteries-last-degradation-warranty-guide-2026/,How Long Do Home Batteries Really Last? The 2026 Degradation and ...
+83,pre,irelevant_fragment,0.0,,https://pdfs.semanticscholar.org/cfb8/6c2cdccfd7ddc8b337660c4da68e873f8049.pdf,"Cross-Class Value of Battery Energy Storage in Low-Voltage Grids: Grid Relief, Dispatch-Coupled Ageing, and Cost-Effectiveness"
+85,pre,irelevant_fragment,0.0,,https://www.cleanenergyreviews.info/blog/lithium-battery-life-explained,Battery Life Explained - How to Prolong the Life of Lithium Batteries
+92,content,irelevant_continut,0.0,,https://www.reddit.com/r/solar/comments/1g5wj8q/anyone_had_a_solar_battery_reach_end_of_life_what/,Anyone Had a Solar Battery Reach End of Life? What Was ... - Reddit
+96,pre,irelevant_fragment,0.19106446840607777,,https://www.sciencedirect.com/science/article/abs/pii/S0378778826015045,Battery degradation and energy storage optimization in building ...
+100,pre,irelevant_fragment,0.13358074612531745,,https://ieeexplore.ieee.org/document/10910606/,Analysis of Battery Degradation Impact on Planning and Operation ...
+101,pre,irelevant_fragment,0.0,,https://www.bryceenergyservices.com/2024/07/30/battery-storage-the-pros-and-cons/,Battery Storage - Pros and Cons of 200kWh Home Batteries in the UK
+105,pre,irelevant_fragment,0.0,,https://www.solarhubai.com.au/solar-battery-degradation-what-to-expect-over-10-years,Solar Battery Degradation: What to Expect Over 10+ Years | SolarHub
+109,pre,irelevant_fragment,0.0,,https://www.ucs.org/resources/environmental-impacts-solar-power,Environmental Impacts of Solar Power | Union of Concerned Scientists
+110,pre,irelevant_fragment,0.06990189812708435,,https://onlinelibrary.wiley.com/doi/full/10.1002/est2.588,Battery degradation: Impact on economic dispatch - Schade - 2024
+115,pre,irelevant_fragment,0.0,,https://solarpricelist.com/blog/best-home-battery-storage-systems-2026-complete-comparison-guide,Best Home Battery Storage 2026: All 6 Systems Compared
+117,content,irelevant_continut,0.31831200802142745,,https://beyondtheurban.com/off-grid-battery-storage-alternatives/,Off-Grid Battery Storage Alternatives to Tesla Powerwall Explored
+118,pre,irelevant_fragment,0.10191917467860177,,https://www.zdnet.com/home-and-office/energy/best-home-battery/,The best home battery and backup systems of 2026: Expert tested for ...
+119,pre,irelevant_fragment,0.10432094275094149,,https://pdfs.semanticscholar.org/83fa/59d551304ee5572698d4ebb271752cc550ee.pdf,Cost-Effective Design of Home Energy Management System with PV-Wind and Battery Storage in a Grid-Tied Microgrid
+120,pre,irelevant_fragment,0.0,,https://www.theguardian.com/bluetti-fully-charged/2026/may/04/modular-home-battery-australia,The next step after solar: understanding modular home batteries
+122,pre,irelevant_fragment,0.2144795171935094,,https://www.enel.com/learning-hub/storage/alternative-lithium-technologies,Beyond lithium: the storage of the future - Enel Group
+128,pre,irelevant_fragment,0.0,,https://www.facebook.com/groups/offgridlivingsurvival/posts/1751688371902483/,Gravity battery alternatives for off-grid living - Facebook
+130,pre,irelevant_fragment,0.0572936225105652,,https://oadoi.org/10.1002/smtd.202501273,Combined In Situ EQCM‐Raman Study of Zn Storage Mechanism in Polyaniline for Zinc‐Ion Battery
+131,pre,irelevant_fragment,0.20424515401489624,,https://oadoi.org/10.1088/1742-6596%2F3154%2F1%2F012009,Battery Energy Storage for Primary Control Reserves in Germany
+134,pre,irelevant_fragment,0.0,,https://www.evinsider.ca/posts/2025/12/29/tesla-powerwall-alternatives-home-battery/,"Bye-Bye, Powerwall? Top Home Battery Alternatives Steal the Show!"
+140,pre,irelevant_fragment,0.0,,https://upcommons.upc.edu/entities/publication/ee235e81-c1b0-492a-8739-a3ff62c15312,Degradation-aware derating of lithium-ion battery energy storage ...
+141,pre,irelevant_fragment,0.0,,https://www.mdpi.com/2079-9292/13/23/4783,Standalone Home Battery Systems in the UK: An Assessment of ...
+143,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/Powerwall/comments/1b5dvzt/hows_everyones_battery_degradation/,How's everyone's battery degradation? : r/Powerwall - Reddit
+144,pre,irelevant_fragment,0.08208083414910021,,https://www.reddit.com/r/tech/comments/1c4vmht/world_first_energy_storage_unit_demonstrates_zero/,World first energy storage unit demonstrates zero degradation over ...
+145,pre,irelevant_fragment,0.18836096111224726,,http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11169013,A Cost-Optimization Model for Sizing Grid-Connected PV-Battery Energy Storage Systems with Cyclic Capacity Degradation
+148,pre,irelevant_fragment,0.19909578390334898,,https://www.reddit.com/r/batteries/comments/yz7vzc/battery_degradation_long_term_storage_need_help/,Battery degradation long term storage. Need help! - Reddit
+150,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/solar/comments/1l2xwmr/battery_degradation_over_time/,Battery degradation over time. : r/solar - Reddit
+152,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/electricvehicles/comments/175t8vk/does_anyone_know_why_the_original_hyundai_ioniq/,Does anyone know why the original Hyundai Ioniq has such low battery ...
+154,content,irelevant_continut,0.0,,http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11284311,Control Strategy of Solar PV Plant and Battery Energy Storage System (BESS) Integrated with AC Grid
+155,content,irelevant_continut,0.30001077996479786,,https://www.reddit.com/r/Powerwall/comments/1ekm9ub/psa_its_okay_to_drain_your_powerwalls_every_night/,It's okay to “drain” your Powerwall(s) every night. They just charge ...
+157,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/teslamotors/comments/g5vvek/model_3_factfinding_battery_degradation/,Model 3 Fact-Finding - Battery Degradation Calculations Explained
+158,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/BMWi3/comments/111c4xc/i3_60ah_battery_degradation/,i3 60Ah - Battery Degradation : r/BMWi3 - Reddit
+159,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/solarenergy/comments/1woclzm/how_did_you_decide_whether_a_home_battery_was/,How did you decide whether a home battery was worth the extra cost?
+162,content,irelevant_continut,0.2424536912576114,,https://www.reddit.com/r/solar/comments/1ctl2ia/do_all_batteries_for_solar_systems_have_a_15/,Do all batteries for solar systems have a 15% tare/parasitic loss? For ...
+163,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/TeslaSolar/comments/1k2ljay/concerned_about_what_happens_after_10_years_with/,Concerned about what happens after 10 years with a PW3 and no ...
+165,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/OctopusEnergy/comments/1jhbpo8/musings_on_battery_degradation/,Musings on battery degradation : r/OctopusEnergy - Reddit
+166,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/Powerwall/comments/1vll0gr/what_to_expect_from_tesla_regarding_pw/,What to expect from Tesla regarding PW degradation and potential ...
+168,pre,irelevant_fragment,0.09621524654297052,,https://www.reddit.com/r/SolarUK/comments/1ip971i/is_a_battery_worth_it_npv_and_other_metrics/,Is a battery worth it? NPV and other metrics suggest not... : r/SolarUK
+171,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/EnergyStorage/comments/uso546/is_battery_storage_really_sustainable/,Is battery storage really sustainable? : r/EnergyStorage - Reddit
+174,pre,irelevant_fragment,0.0,,https://www.idtechex.com/en/research-article/how-batteries-role-in-data-centers-will-evolve-and-impact-on-technology/34438,How Batteries' Role in Data Centers Will Evolve & Impact on Technology
+175,pre,irelevant_fragment,0.0,,https://insideevs.com/features/783799/volvo-v90-t8-phev-battery-degradation-test/,"Zero Battery Degradation: My Volvo PHEV Is Still Going Strong After 42,000 Miles"
+177,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2005.07866v1,Byzantine-Resilient SGD in High Dimensions on Heterogeneous Data
+179,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1907.02664v2,Data Encoding for Byzantine-Resilient Distributed Optimization
+181,content,irelevant_continut,0.19356283736244434,,https://pdfs.semanticscholar.org/cc31/ac4f869cca246e5531df30fc7df797e4368d.pdf,Optimization of Solar Generation and Battery Storage for Electric Vehicle Charging with Demand-Side Management Strategies
+182,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1110.5626v1,Constraints on dark energy from H II starburst galaxy apparent magnitude versus redshift data
+183,pre,irelevant_fragment,0.0,,https://calcul-solaire.fr/en/blog/solar-panel-lifespan-degradation/,Solar panel lifespan and degradation: what the real-world data shows
+186,pre,irelevant_fragment,0.0,,https://energy-optima.com/blog/bess-degradation-modeling-guide.html,"BESS Degradation Modeling Guide: SOH, RTE & Calendar vs Cycle ..."
+188,pre,irelevant_fragment,0.046794988896561654,,https://zenodo.org/records/12091223,Data for: Multi-year field measurements of home storage systems ...
+190,pre,irelevant_fragment,0.0,,https://www.accure.net/blogs/round-trip-efficiency-battery,What Real Data from 100+ BESS Sites Reveals about Performance
+192,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2510.21391v1,TerraGen: A Unified Multi-Task Layout Generation Framework for Remote Sensing Data Augmentation
+193,pre,irelevant_fragment,0.0,,https://oadoi.org/10.1007/s11356-024-32614-5,It starts at home: non-economic factors influencing consumer acceptance of battery storage in Australia
+194,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2411.15497v3,AeroGen: Enhancing Remote Sensing Object Detection with Diffusion-Driven Data Generation
+195,pre,irelevant_fragment,0.0,,http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11089983,A Lightweight Multitask Learning Framework for Battery Degradation Prediction With Limited Data
+196,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2010.16064v1,A 20 Gbps Data Transmitting ASIC with PAM4 for Particle Physics Experiments
+198,pre,irelevant_fragment,0.19060910669504494,,https://oadoi.org/10.3390/en15051619,Electric Vehicle Battery Storage Concentric Intelligent Home Energy Management System Using Real Life Data Sets
+199,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1302.5721v3,Analyzing complex functional brain networks: fusing statistics and network science to understand the brain
+200,pre,irelevant_fragment,0.0,,https://pdfs.semanticscholar.org/cc5c/45c6ce5ffa3524473f956cf5677482d7a34b.pdf,Enhancing the Sustainability of Underground Battery Storage: A Robust SOC Estimation Model Against Thermal Variations for Green Energy Systems
+201,pre,irelevant_fragment,0.0,,https://www.nature.com/articles/s41560-024-01620-9,Multi-year field measurements of home storage systems and their ...
+204,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2211.07833v1,Optimal sizing of renewable energy storage: A comparative study of hydrogen and battery system considering degradation and seasonal storage
+205,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2006.05659v4,Optimal Participation of Price-maker Battery Energy Storage Systems in Energy and Ancillary Services Markets Considering Degradation Cost
+206,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2603.21089v1,Approximate Dynamic Programming for Degradation-aware Market Participation of Battery Energy Storage Systems: Bridging Market and Degradation Timescales
+207,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2006.11657v2,Securing Smart Home Edge Devices against Compromised Cloud Servers
+208,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2307.15290v1,ChatHome: Development and Evaluation of a Domain-Specific Language Model for Home Renovation
+209,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2611.12555v1,Degradation-Aware Participation of Battery Storage in Frequency Regulation Markets
+210,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2303.07841v3,Beneficial and detrimental entanglement for quantum battery charging
+211,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1009.5398v1,A Scenario-Based Mobile Application for Robot-Assisted Smart Digital Homes
+212,pre,irelevant_fragment,0.18968901813142455,,https://www.suness.com/blog/What-is-and-what-causes-battery-degradation.html,What is and what causes battery degradation? - Suness
+213,pre,irelevant_fragment,0.0,,https://www.ahacetech.com/how-long-do-home-battery-storage-systems-last-a-complete-lifespan-guide.html,How Long Do Home Battery Storage Systems Last? A Complete ...
+214,pre,irelevant_fragment,0.0,,https://ziontechnologies.co.nz/bess-degradation/,"BESS Degradation: Causes, Rates & How to Reduce It"
+215,pre,irelevant_fragment,0.0,,https://electriccarhome.co.uk/battery-storage/whats-the-lifetime-of-a-home-battery/,What's the lifetime of a home battery? How to read your Warranty
+218,pre,irelevant_fragment,0.21411123480508126,,http://arxiv.org/abs/2008.13382v1,Impact of Battery Degradation on Market Participation of Utility-Scale Batteries: Case Studies
+220,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=mPc4agNtV5c,5 Battery Settings That Triple Your Battery Life (6 Years vs 18 Years)
+222,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2601.03007v2,From inconsistency to decision: explainable operation and maintenance of battery energy storage systems
+228,pre,irelevant_fragment,0.0,,https://www.anernstore.com/blogs/diy-solar-guides/battery-degradation-cycle-life-models,Battery Degradation & Cycle-Life Models Guide - Anern Store
+229,pre,irelevant_fragment,0.030241169710892045,,https://diysolarforum.com/threads/cycling-degradation-vs-calendar-aging-w-lifepo4-batteries-used-for-solar-application.94487/,Cycling Degradation VS Calendar Aging w/ LiFePO4 Batteries Used ...
+230,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2609.40092v1,"Assessing Modeling Fidelity for Long-Term Battery Energy Storage Planning: Operation, Degradation, and Temporal Representation"
+232,pre,irelevant_fragment,0.0970983214167145,,https://www.solarquotes.com.au/blog/revealed-how-home-batteries-cut-over-ten-times-the-emissions-they-create/,Revealed: How Home Batteries Cut Over Ten Times The Emissions ...
+233,pre,irelevant_fragment,0.0,,https://blog.fluenceenergy.com/maximizing-battery-storage-lifespan-value,Beyond 20 Years: Maximizing Battery Storage Lifespan and Value
+234,pre,irelevant_fragment,0.0,,https://crystalballsf.medium.com/the-real-economics-of-home-solar-battery-after-1-000-cycles-7429355425ba,The Real Economics of Home Solar+Battery after 1000 Cycles
+235,pre,irelevant_fragment,0.09394541661841885,,https://solarthermuk.co.uk/blog/solar-batteries/how-long-do-home-solar-batteries-last,How Long Do Home Solar Batteries Last? - SolarTherm UK
+237,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=ozM0JH7B0CQ,How Long will a Tesla Powerwall Really Last? Shocking ... - YouTube
+239,pre,irelevant_fragment,0.05413685182526408,,https://www.ankersolix.com/uk/blogs/solar-battery/pros-and-cons-of-solar-battery-storage,Pros and Cons of Solar Battery Storage: An Honest UK Review for ...
+244,pre,irelevant_fragment,0.0,,https://smartsolarhomes.co.uk/articles/best-home-battery-storage-uk-2026,Best Home Battery UK 2026: Top 5 Compared and Ranked
+247,pre,irelevant_fragment,0.0,,https://www.mdpi.com/1996-1073/16/21/7375,Profitability of Alternative Battery Operation Strategies in ... - MDPI
+250,pre,irelevant_fragment,0.0,,https://haisicstorage.com/tesla-powerwall-home-battery/,Tesla Powerwall Home Battery Alternatives and Comparison
+251,pre,irelevant_fragment,0.0,,https://www.epcube.com/en-CA/blog/solarpower/finding-the-perfect-home-for-your-home-battery-indoor-vs-outdoor-installation,Finding the Perfect Home for Your Home Battery: Indoor vs. Outdoor ...
+254,pre,irelevant_fragment,0.0,,https://ieeexplore.ieee.org/document/9234073/,Grid Congestion Mitigation and Battery Degradation Minimisation ...
+255,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2106.07590v3,Decision making under uncertainty for deploying battery storage as a non-wire alternative in distribution networks
+256,pre,irelevant_fragment,0.0,,https://www.anernstore.com/blogs/diy-solar-guides/v2g-backup-cycling-battery-lifespan,Will V2G or Backup Cycling Shorten Home Battery Lifespan?
+258,pre,irelevant_fragment,0.0,,https://www.greenenergythailand.com/posts/battery-lifespan-thai-tropical-heat/,Battery Lifespan in Thai Tropical Heat: How Long Do They Last
+261,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/solar/comments/13dava4/battery_economics_life_cycles_and_leftovers/,Battery economics... life cycles and leftovers : r/solar - Reddit
+263,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/preppers/comments/1p8ajss/longterm_storage_experiment_why_im_replacing/,Why I'm replacing Li-ion with Sodium-Ion in my Bug Out Bag ... - Reddit
+264,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/solar/comments/lw9fe2/do_solar_panels_efficency_degrade_only_while_they/,Do solar panels efficency degrade only while they are actively ...
+265,pre,irelevant_fragment,0.019621636653984115,,https://www.reddit.com/r/OctopusEnergy/comments/1c58fys/home_battery/,Home Battery : r/OctopusEnergy - Reddit
+267,pre,irelevant_fragment,0.06595645438778656,,https://www.reddit.com/r/AusFinance/comments/1hxtwva/household_solar_battery_is_now_the_right_time/,Household Solar Battery - is now the right time? : r/AusFinance
+268,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/SolarUK/comments/1r85xsk/home_batteries_uk_what_am_i_missing/,Home batteries (UK) - what am I missing : r/SolarUK - Reddit
+270,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/gadgets/comments/1t8egiv/home_batteries_a_gamechanger_for_cutting_energy/,r/gadgets - Home batteries: a 'gamechanger' for cutting energy bills?
+271,pre,irelevant_fragment,0.16329463430579935,,https://www.reddit.com/r/energy/comments/1racgl1/costs_of_big_batteries_are_tumbling_and_can_boost/,Costs of Big Batteries Are Tumbling and Can Boost Clean Power
+273,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/OctopusEnergy/comments/1jkmffm/worth_exporting_from_battery_on_iog/,Worth exporting from battery on IOG? : r/OctopusEnergy - Reddit
+275,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/solar/comments/163r9ya/i_calculated_the_payback_period_for_home_storage/,I calculated the payback period for home storage only : r/solar - Reddit
+276,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/solar/comments/1go6pv7/how_much_will_using_my_lg_battery_daily_shorten/,How much will using my LG battery daily shorten its service life?
+279,pre,irelevant_fragment,0.0,,https://www.idtechex.com/en/research-article/korean-data-center-fire-heightens-the-need-for-improved-battery-safety/33821,Korean Data Center Fire Heightens the Need for Improved Battery Safety
+280,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2012.12144v1,"Integrating computing in the statistics and data science curriculum: Creative structures, novel skills and habits, and ways to teach computational thinking"
+281,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2507.11773v2,Small Data Explainer -- The impact of small data methods in everyday life
+282,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2001.01988v3,Implementing version control with Git and GitHub as a learning objective in statistics and data science courses
+283,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2306.04338v1,Changing Data Sources in the Age of Machine Learning for Official Statistics
+284,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1910.04267v5,"Subspace Estimation from Unbalanced and Incomplete Data Matrices: $\ell_{2,\infty}$ Statistical Guarantees"
+285,pre,irelevant_fragment,0.0,,https://energystorage.epri.com/hub/public/en/failure-incident-database.html,Battery Energy Storage System Failure Incident Database
+286,pre,irelevant_fragment,0.0,,https://www.aemo.com.au/-/media/files/stakeholder_consultation/consultations/nem-consultations/2025/draft-2026-fau/csiro-small-scale-solar-pv-and-battery-projections-2025-26-report.pdf,Small-scale solar PV and battery projections 2025-26 - AEMO
+287,pre,irelevant_fragment,0.0,,https://www.twaice.com/whitepaper/energy-storage-analytics,Energy Storage Analytics | TWAICE
+288,content,irelevant_continut,0.2613935320395621,,https://ember-energy.org/app/uploads/2025/06/Ember-24-Hour-Solar-Electricity-June-2025-6.pdf,Ember Report - Solar electricity every hour of every day is here and ...
+292,pre,irelevant_fragment,0.0,,https://energy-solutions.co/articles/sub/solar-panel-degradation-rates-2026,Solar Panel Degradation Rate per Year: 25-Yr NREL Chart
+294,pre,irelevant_fragment,0.0,,https://powerkonnekt.com/articles/bess-battery-capacity-degradation-lifetime,How Long Does a BESS Last? Battery Degradation and Lifetime
+296,pre,irelevant_fragment,0.12083999032951082,,https://www.energy.gov/sites/default/files/2025-01/Battery-Energy-Storage-Systems-Report.pdf,Battery Energy Storage Systems Report
+297,pre,irelevant_fragment,0.0,,https://www.anernstore.com/blogs/diy-solar-guides/cycle-life-curves-ess-lfp-flow,Data-Backed Cycle-Life Curves for ESS: LFP and Flow Models
+298,pre,irelevant_fragment,0.05696622720946554,,https://www.idtechex.com/en/research-report/batteries-for-stationary-energy-storage/1021,Batteries for Stationary Energy Storage 2025-2035 - IDTechEx
+300,pre,irelevant_fragment,0.05853232053093136,,https://www.iea.org/reports/batteries-and-secure-energy-transitions,Batteries and Secure Energy Transitions - IEA
+303,pre,irelevant_fragment,0.0,,https://doi.org/10.1109/access.2020.3029989,Battery Storage for Resilient Homes
+304,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/en10122107,Lithium-Ion Battery Storage for the Grid—A Review of Stationary Battery Storage System Design Tailored for Applications in Modern Power Grids
+305,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.est.2019.101153,The development of stationary battery storage systems in Germany – A market review
+306,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.rser.2023.113400,Grid-connected battery energy storage system: a review on application and integration
+307,pre,irelevant_fragment,0.19064487037462496,,https://doi.org/10.1016/j.est.2022.105634,Aging aware operation of lithium-ion battery energy storage systems: A review
+310,dedup,duplicat_exact,1.0,,https://doi.org/10.3390/batteries10070220,"Exploring Lithium-Ion Battery Degradation: A Concise Review of Critical Factors, Impacts, Data-Driven Degradation Estimation Techniques, and Sustainable Directions for Energy Storage Systems"
+312,content,irelevant_continut,0.0,,https://doi.org/10.1109/access.2019.2957698,Battery Energy Storage Models for Optimal Control
+314,pre,irelevant_fragment,0.15856815705033334,,https://doi.org/10.1109/access.2022.3176446,Exploiting Battery Storages With Reinforcement Learning: A Review for Energy Professionals
+316,content,irelevant_continut,0.0,,https://doi.org/10.1109/access.2020.3005158,Novel Droop Control of Battery Energy Storage Systems Based on Battery Degradation Cost in Islanded DC Microgrids
+318,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.jclepro.2022.132899,Life cycle assessment (LCA) of a battery home storage system based on primary data
+320,pre,irelevant_fragment,0.14126707368235794,,https://doi.org/10.3390/en17061320,A Review of Bidirectional Charging Grid Support Applications and Battery Degradation Considerations
+322,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/en13246517,Technical and Economic Analysis of Battery Storage for Residential Solar Photovoltaic Systems in the Brazilian Regulatory Context
+323,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.est.2022.106403,Stochastic multi-objective optimal sizing of battery energy storage system for a residential home
+324,pre,irelevant_fragment,0.0,,https://dspace.mit.edu/handle/1721.1/179008,Operational Cycle Degradation Modeling for Improved Battery Storage Degradation Assessment
+325,pre,irelevant_fragment,0.18564899490486453,,https://doi.org/10.1109/access.2021.3068421,Integration of Electric Vehicles in Home Energy Management Considering Urgent Charging and Battery Degradation
+327,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2602.04578v1,Reinforcement Learning-based Home Energy Management with Heterogeneous Batteries and Stochastic EV Behaviour
+329,content,irelevant_continut,0.2806084455009492,,https://doi.org/10.66816/pr6084003,Africa Battery Energy Storage Systems (BESS) Capacity Building Li-Ion Battery Degradation and Performance
+331,pre,irelevant_fragment,0.0,,https://doi.org/10.54254/2977-3903/2026.38914,A review of battery energy storage peak-shaving dispatch strategies: operational performance and battery degradation
+332,pre,irelevant_fragment,0.0,,https://doi.org/10.21203/rs.3.rs-9799257/v1,"Fire Safety Engineering of Battery Energy Storage Systems: Barrier Degradation, Emergency Response Interfaces, and Community Exposure in Documented Failure Incidents"
+333,content,irelevant_continut,0.2025772832102775,,https://doi.org/10.23919/acc53348.2022.9867461,Scheduling Battery Energy Storage Systems Under Battery Capacity Degradation Uncertainty
+334,pre,irelevant_fragment,0.0,,https://doi.org/10.37099/mtu.dc.etdr/935,LITHIUM-ION BATTERY DEGRADATION EVALUATION THROUGH BAYESIAN NETWORK METHOD FOR RESIDENTIAL ENERGY STORAGE SYSTEMS
+342,pre,irelevant_fragment,0.08973168634666565,,https://doi.org/10.1016/j.est.2024.112709,Battery degradation model of electric vehicle with grid integration
+346,pre,irelevant_fragment,0.08353070658623504,,https://doi.org/10.59400/esc4509,Degradation-aware AI energy management for hybrid supercapacitor–battery energy storage systems in microgrids
+347,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.est.2026.121987,Circuit-optimized quantum kernels for battery degradation prediction across temperature regimes
+348,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/en19194539,Closed-Loop Economic Dispatch of Battery Energy Storage Systems Considering Battery Degradation
+350,pre,irelevant_fragment,0.0851742048359,,https://doi.org/10.2139/ssrn.4910174,Adaptive Large Language Model for Predicting Lithium-Ion Battery Degradation in Energy Storage Systems
+351,pre,irelevant_fragment,0.0,,https://doi.org/10.1038/scientificamerican03111911-253a,A Home-made Storage Battery
+352,pre,irelevant_fragment,0.0,,https://doi.org/10.1109/iyce60333.2024.10634952,Optimal Scheduling of Hybrid Fuel Cell-Battery Storage in Microgrid Considering Battery Degradation Cost
+355,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2508.18892v1,Recommendations for Best Practices for Data Preservation and Open Science in HEP
+356,pre,irelevant_fragment,0.0,,https://www.solarquotes.com.au/blog/battery-degradation-solar-power-system/,Battery Degradation: Ensuring Optimal Performance - SolarQuotes
+359,pre,irelevant_fragment,0.12017833604796495,,https://sunlithenergy.com/bess-oversizing-pros-cons/,"BESS Oversizing: Pros, Cons & Right-Sizing Guide (2026)"
+360,pre,irelevant_fragment,0.21569870439912378,,https://maxivolt.com/home/best-practices-extending-the-life-of-lithium-ion-batteries/,Best Practices: Extending the Life of Lithium-Ion Batteries - Maxivolt
+361,pre,irelevant_fragment,0.0,,https://www.mdpi.com/2313-0105/8/9/110,A Review on the Degradation Implementation for the Operation of ...
+364,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/solar/comments/1dpe5w3/battery_15_or_20_kwh_for_batt_health_if_evening/,Battery: 15 or 20 kWh for batt health if evening usage is 10kWh? : r/solar
+367,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/SolarUK/comments/1sf2f10/should_i_charge_battery_to_100_every_night/,Should I charge battery to 100% every night? : r/SolarUK
+369,pre,irelevant_fragment,0.040331281511745705,,https://www.reddit.com/r/Powerwall/comments/1vvxiah/powerwall_2_degradation_over_3_years/,Powerwall 2 degradation over 3 years : r/Powerwall
+370,pre,irelevant_fragment,0.03775493507513213,,https://fox-ess.tech/the-truth-about-battery-cycle-claims-and-why-the-numbers-often-mislead/,The Truth About Battery Cycle Claims – And Why the Numbers Often ...
+371,pre,irelevant_fragment,0.0,,https://www.facebook.com/groups/sigenergy/posts/793829616319455/,What are Sigenstore battery degradation experiences after 1 year?
+372,pre,irelevant_fragment,0.15733865909798667,,https://community.se.com/t5/APC-UPS-for-Home-and-Office-Forum/Battery-degradation-after-sitting-unused-for-a-long-time/td-p/288883,Solved: Battery degradation after sitting unused for a long time?
+376,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/Powerwall/comments/1ovsskj/powerwall_2_capacity_degradation/,Powerwall 2 capacity degradation : r/Powerwall
+377,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/Powerwall/comments/1qmra4i/powerwall_degradation/,Powerwall Degradation : r/Powerwall
+378,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/solar/comments/17z1b2h/real_life_end_of_warranty_capacity_is_it_really/,Real life end of warranty capacity? (Is it really 60/70%) : r/solar
+379,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/SolarUK/comments/1x6ecsj/how_many_years_does_a_home_battery_last/,How many years does a home battery last : r/SolarUK
+380,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/Powerwall/comments/1irui4i/starting_in_november_last_year_i_limited_my/,Starting in November last year I limited my Powerwall's grid charging to 80% SoC and charge rate to 2kw each. Capacity loss results. : r/Powerwall
+381,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/SolarUK/comments/1mxer62/is_force_discharging_ok/,Is force discharging ok? : r/SolarUK
+382,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/sigenergy/comments/1x54juq/sigenergy_vs_alphaess_am_i_missing_something/,Sigenergy vs AlphaESS – am I missing something regarding battery degradation and warranty? : r/sigenergy
+383,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/Powerwall/comments/134ct03/powerwall_degradation_and_charging_efficiency/,Powerwall Degradation and Charging Efficiency : r/Powerwall
+386,content,irelevant_continut,0.18464608109845917,,https://www.sppconsultant.com/blogs/when-does-bess-make-sense,When Does a Battery Energy Storage System (BESS) Make Sense?
+387,pre,irelevant_fragment,0.08839167274987765,,https://www.nature.com/articles/s41598-025-32750-z,Predictive expert assessments for large-scale battery storage system ...
+389,pre,irelevant_fragment,0.07684213773073968,,https://doi.org/10.1016/j.egyai.2024.100378,Smart optimization in battery energy storage systems: An overview
+390,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/en16186613,Machine Learning- and Artificial Intelligence-Derived Prediction for Home Smart Energy Systems with PV Installation and Battery Energy Storage
+391,pre,irelevant_fragment,0.04142697731562967,,https://doi.org/10.2172/3023305,Battery Energy Storage Systems Report
+393,pre,irelevant_fragment,0.0,,https://doi.org/10.1038/s41598-025-32750-z,Predictive expert assessments for large-scale battery storage system investments with conditional multi-facet fuzzy logarithmic least-squares and orthogonal metric robust aggregation
+394,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/en18246578,Modeling Battery Degradation in Home Energy Management Systems Based on Physical Modeling and Swarm Intelligence Algorithms
+397,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/en17246279,A Quantitative Assessment of the Economic Viability of Photovoltaic Battery Energy Storage Systems
+398,pre,irelevant_fragment,0.05465850811774529,,https://doi.org/10.3390/su16051906,Business Models and Ecosystems in the Circular Economy Using the Example of Battery Second Use Storage Systems
+399,pre,irelevant_fragment,0.0,,https://doi.org/10.1155/2017/8256139,Recent Developments of Photovoltaics Integrated with Battery Storage Systems and Related Feed-In Tariff Policies: A Review
+400,content,irelevant_continut,0.22289038968325062,,https://doi.org/10.3390/electronics13010087,Comparison of Energy Storage Management Techniques for a Grid-Connected PV- and Battery-Supplied Residential System
+401,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.joule.2021.03.023,The role of batteries in meeting the PV terawatt challenge
+403,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.est.2026.125523,Data-driven predictive control of battery energy storage with physics-informed sequence modeling
+405,pre,irelevant_fragment,0.12799167736536052,,https://doi.org/10.1016/j.xcrp.2021.100537,End-of-life or second-life options for retired electric vehicle batteries
+406,pre,irelevant_fragment,0.048539458497925465,,https://doi.org/10.3390/en16052251,The Impact of Battery Storage on Power Flow and Economy in an Automated Transactive Energy Market
+407,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/en18164245,Energy Arbitrage Analysis for Market-Selection of a Battery Energy Storage System-Based Venture
+408,content,irelevant_continut,0.30498264118564394,,https://doi.org/10.3390/su17219497,Comparative Analysis of Battery and Thermal Energy Storage for Residential Photovoltaic Heat Pump Systems in Building Electrification
+409,pre,irelevant_fragment,0.17815085486139312,,https://doi.org/10.3390/batteries10050161,Empowering Electric Vehicles Batteries: A Comprehensive Look at the Application and Challenges of Second-Life Batteries
+410,pre,irelevant_fragment,0.0,,https://doi.org/10.1002/aenm.202102785,A Roadmap for Transforming Research to Invent the Batteries of the Future Designed within the European Large Scale Research Initiative BATTERY 2030+
+412,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/en16062549,Maximizing the Integration of a Battery Energy Storage System–Photovoltaic Distributed Generation for Power System Harmonic Reduction: An Overview
+413,pre,irelevant_fragment,0.01314315633779859,,https://doi.org/10.3390/en18020428,Integration of a Heterogeneous Battery Energy Storage System into the Puducherry Smart Grid with Time-Varying Loads
+414,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.ress.2025.112139,Foundation Models Knowledge Distillation For Battery Capacity Degradation Forecast
+415,pre,irelevant_fragment,0.05304347983405634,,https://doi.org/10.1109/SILCON63976.2024.10910606,Analysis of Battery Degradation Impact on Planning and Operation of Grid-Connected Home Energy System
+416,pre,irelevant_fragment,0.09208122015885974,,https://doi.org/10.1109/COINS69995.2026.11715572,Smart home battery management for domestic grid-connected PV sources
+417,content,irelevant_continut,0.004812904921134348,,https://doi.org/10.48550/arXiv.2411.08025,Degradation mode estimation using reconstructed open circuit voltage curves from multi-year home storage field data
+418,content,irelevant_continut,0.0,,https://doi.org/10.1109/ETFG61999.2025.11401210,Impact of Battery Degradation Modeling on Residential Energy Scheduling Performance
+419,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/batteries11120440,Lithium-Ion Battery Lifetime Prediction Model Based on a Fusion Expert Network
+420,pre,irelevant_fragment,0.0,,https://doi.org/10.1109/RCSM67767.2025.11506726,A Data-Driven–Expert Hybrid Model for Real-Time Battery State of Health Diagnostics
+421,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/esa3030013,"Cross-Class Value of Battery Energy Storage in Low-Voltage Grids: Grid Relief, Dispatch-Coupled Ageing, and Cost-Effectiveness"
+422,content,irelevant_continut,0.0,,https://doi.org/10.1109/CPESE71175.2026.11809431,Development of a Home Assistant-Based Digital Twin Platform for Real-Time Monitoring and Anomaly Detection in Lithium-Ion Battery Systems
+423,pre,irelevant_fragment,0.0,,https://doi.org/10.1109/MERCon71835.2026.11691325,"A Tariff-Aware Hybrid Home Energy Eco-Management System for PV–BESS–EV Integration with Bidirectional Charging, Grid Support, and Battery Health Constraints"
+424,content,irelevant_continut,0.0,,https://doi.org/10.1109/ETFG61999.2025.11400915,"Residential Battery Storage Technologies: Comparative Review of Lithium-Ion Chemistries, Sodium-Ion Alternatives, and Integration with Photovoltaic Systems"
+425,content,irelevant_continut,0.14535836459455817,,https://doi.org/10.48550/arXiv.2606.16051,Hidden Degradation Costs in Energy-Cost-Only HEMS Optimisation: Study on Battery and PV Sensitivity
+426,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.xcrp.2026.103388,From inconsistency to decision: explainable operation and maintenance of battery energy storage systems
+427,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/en19215230,A Stochastic MILP Framework for Risk-Aware and Degradation-Conscious Energy Management in Residential Multi-Home Systems
+428,pre,irelevant_fragment,0.022515133759843858,,https://doi.org/10.37936/ecti-eec.2026243.262816,Degradation-Aware Stochastic BPSO Optimization of Smart Home Energy Management under TOU Tariff
+429,pre,irelevant_fragment,0.0,,https://doi.org/10.48550/arXiv.2506.17755,Physics-informed mixture of experts network for interpretable battery degradation trajectory computation amid second-life complexities
+430,content,irelevant_continut,0.0,,https://doi.org/10.1109/ICEPE65965.2025.11139443,Standalone Hybrid Photovoltaic with Battery and Hydrogen Storage System for Electric Vehicle Charging in Residential Application
+431,content,irelevant_continut,0.0,,https://doi.org/10.1109/SCOReD68498.2025.11399037,Sustainable Energy Management and Techno-Economic Analysis of PV-Integrated Battery and Hydrogen Storage for Electric Vehicle Charging and Residential Loads
+432,pre,irelevant_fragment,0.10810909605212382,,https://doi.org/10.3390/esa3030010,Comparative Residential Energy Management with Behind-the-Meter Battery and Vehicle-to-Home Operation Under Prescribed PV and Demand Deviations
+433,content,irelevant_continut,0.0,,https://doi.org/10.1109/IESES45645.2020.9210656,"Optimal Control of Domestic Storage via MPC: the Impact of the Prediction of User Habits, including Power Market and Battery Degradation"
+438,pre,irelevant_fragment,0.020034870806469016,,https://electronics.stackexchange.com/questions/463737/how-bad-would-it-be-for-a-nimh-battery-or-compared-to-a-lithium-ion-battery-in-a,How bad would it be for a NiMH battery or/compared to a Lithium-ion ...
+439,pre,irelevant_fragment,0.002383867182414136,,https://electronics.stackexchange.com/questions/324272/long-term-storage-of-sealed-lead-acid-battery,Long term storage of sealed lead acid battery
+441,pre,irelevant_fragment,0.0,,https://electronics.stackexchange.com/questions/669492/calculating-degraded-battery-capacity,Calculating degraded battery capacity
+444,pre,irelevant_fragment,0.16702905449913652,,https://physics.stackexchange.com/questions/56277/why-is-electrical-energy-so-difficult-to-store,Why is electrical energy so difficult to store? - Physics Stack Exchange
+447,pre,irelevant_fragment,0.0,,https://chemistry.stackexchange.com/questions/110105/is-it-possible-to-build-a-non-degrading-battery,Is it possible to build a non-degrading battery?
+450,pre,irelevant_fragment,0.0,,https://electronics.stackexchange.com/questions/582618/can-i-mix-new-and-old-lithium-ion-cells,Can I mix new and old lithium-ion cells
+452,pre,irelevant_fragment,0.0,,https://drones.stackexchange.com/questions/74/how-long-can-a-lipo-pack-be-kept-fully-discharged-before-storage-charging,How long can a LiPo pack be kept fully discharged before storage ...
+454,pre,irelevant_fragment,0.0,,https://deyeess.com/the-6-most-common-solar-battery-issues/,The 6 Most Common Solar Battery Issues and How to Fix - Deye ESS
+455,pre,irelevant_fragment,0.11696518048921442,,https://www.toyonenergy.com/common-battery-energy-storage-problems-and-solutions-a-practical-guide-for-commercial-industrial-bess-projects/,Battery Energy Storage Problems: Practical C&I Checks
+466,pre,irelevant_fragment,0.1800736798095295,,https://doi.org/10.1016/j.enbuild.2024.115251,Optimizing home energy management systems: A mixed integer linear programming model considering battery cycle degradation
+468,content,irelevant_continut,0.0,,https://doi.org/10.1109/access.2023.3271287,Battery Degradation in Electric and Hybrid Electric Vehicles: A Survey Study
+470,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.est.2018.11.012,Battery energy storage system modeling: A combined comprehensive approach
+474,pre,irelevant_fragment,0.12467773020203894,,https://doi.org/10.1109/tia.2020.2998668,Optimal Capacity of Solar PV and Battery Storage for Australian Grid-Connected Households
+475,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.ensm.2025.104242,Enhancing feature importance analysis in battery research: a statistical methods perspective on machine learning limitations
+476,dedup,duplicat_exact,1.0,,https://doi.org/10.3390/en19061425,Review of Degradation Models of Battery Energy Storage for Potential Integration into Unit Commitment Problems
+477,pre,irelevant_fragment,0.0,,https://doi.org/10.1109/powertech46648.2021.9494981,Minimum Battery Energy Storage System Sizing Integrated with a Photovoltaic Plant Considering Practical Limitations
+478,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/Aus_RenewableEnergy/comments/1wf70md/42kwh_fox_ess_install/,42kWh Fox ESS Install : r/Aus_RenewableEnergy
+479,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/solar/comments/1jg5gzz/am_i_destroying_my_battery/,Am I Destroying My Battery? : r/solar
+480,pre,irelevant_fragment,0.0,,http://resolver.tudelft.nl/uuid:ecb89667-a82c-4ebb-a484-3f79596fc0d2,The PV-Battery Integrated Module: Energy Storage Sizing
+482,pre,irelevant_fragment,0.04397473222552391,,https://doi.org/10.1002/aenm.202200383,"Sustainable Electric Vehicle Batteries for a Sustainable World: Perspectives on Battery Cathodes, Environment, Supply Chain, Manufacturing, Life Cycle, and Policy"
+483,pre,irelevant_fragment,0.0,,https://doi.org/10.1002/9781394225040.ch8,Modeling and Simulation Study for Power Management and Battery Degradation of Smart Electric Vehicles
+484,pre,irelevant_fragment,0.0,,https://trepo.tuni.fi/handle/10024/160043,Technical and Commercial Comparison of AC- and DC-Coupled Battery Energy Storage Systems
+485,pre,irelevant_fragment,0.052613335823479525,,https://doi.org/10.4236/lce.2021.124007,The Economics of Residential Solar and Battery Storage: Analyzing the Impact of the Joint IOU Proposal for Net Metering 3.0 in California
+486,pre,irelevant_fragment,0.0,,https://doi.org/10.3390/batteries8090119,"Battery Management, Key Technologies, Methods, Issues, and Future Trends of Electric Vehicles: A Pathway toward Achieving Sustainable Development Goals"
+487,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.ensm.2024.103794,Advanced methods for characterizing battery interfaces: Towards a comprehensive understanding of interfacial evolution in modern batteries
+488,pre,irelevant_fragment,0.0,,https://doi.org/10.82444/warw.33635524,A vehicle-to-home simulation tool for the analysis of novel energy storage applications : Innovation report
+489,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.jenvman.2019.05.095,Towards sustainable business models for electric vehicle battery second use: A critical review
+491,content,irelevant_continut,0.0,,https://doi.org/10.1109/access.2023.3250221,"A Comprehensive Review on Electric Vehicle: Battery Management System, Charging Station, Traction Motors"
+492,pre,irelevant_fragment,0.0,,https://doi.org/10.25560/68040,"The future costs of low-carbon energy technologies: Case studies on the drivers, uncertainties and implications of solar PV and battery electricity storage"
+493,pre,irelevant_fragment,0.15377881488974124,,https://psmjournals.org/index.php/ijafe/article/view/885,The Environmental Impact of Lithium-ion Batteries and Alternatives
+494,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.apenergy.2019.114224,"A comparison of metaheuristics for the optimal capacity planning of an isolated, battery-less, hydrogen-based micro-grid"
+495,pre,irelevant_fragment,0.0,,http://rave.ohiolink.edu/etdc/view?acc_num=ucin1275659273,Health Monitoring and Prognostics of Li-ion Battery
+496,pre,irelevant_fragment,0.0,,https://doi.org/10.1016/j.apenergy.2018.09.163,Community energy storage: A responsible innovation towards a sustainable energy system?
+498,pre,irelevant_fragment,0.06572361608459334,,https://doi.org/10.14288/1.0098582,An example of planning for sustainable production : the dry-cell battery problem
+499,pre,irelevant_fragment,0.0,,https://doi.org/10.5204/thesis.eprints.229025,A controversy analysis of Tesla's (big) battery in Australia
+500,pre,irelevant_fragment,0.0,,https://doi.org/10.17077/etd.2xl6necf,Objective quantification of sensory function using a battery of smartphone applications
+501,pre,irelevant_fragment,0.0,,https://doi.org/10.1007/s43621-026-03524-y,Lifecycle optimization of grid-connected photovoltaic energy storage systems
+502,pre,irelevant_fragment,0.06370745429548613,,https://doi.org/10.52132/ajrsp.e.2022.35.2,The Implementation of Battery Swapping Stations for the Electric Vehicles in Saudi Arabia (Study the Role of These Stations to Increase the Economic Indicators and comparing it with the Battery Charging Stations)
+503,pre,irelevant_fragment,0.0,,https://doi.org/10.7298/x49z92tq,Influence Of Discharge Product Formation On Lithium-Oxygen Battery Performance
+504,pre,irelevant_fragment,0.0,,https://doi.org/10.4324/9781315760407-3,The Limitations of Translation Criticism

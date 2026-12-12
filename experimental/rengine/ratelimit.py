@@ -1,0 +1,130 @@
+"""EXPERIMENTAL: esecuri temporare si permanente ale surselor, Retry-After si pauza persistenta.
+
+Regula: nu cerem mai devreme decat cere serviciul si nu incercam alt drum ca sa trecem de o
+limita sau de o verificare (CAPTCHA, login, filtre): acelea opresc sursa."""
+from __future__ import annotations
+
+import os
+import re
+import sqlite3
+import time
+from contextlib import contextmanager
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+RATE_LIMITED, TEMPORARY, PERMANENT = "rate_limited", "temporary", "permanent"
+
+_RATE = re.compile(r"\b429\b|rate.?limit|too many requests|\bBUSY\b|cooldown", re.I)
+_PERM = re.compile(r"\b(401|403|404|410)\b|captcha|forbidden|access denied|unauthori[sz]ed|"
+                   r"login required|not found|lipseste|unsupported|not supported", re.I)
+
+
+def classify(message: str) -> str:
+    """O verificare anti-bot sau un refuz castiga in fata unei limite de ritm."""
+    if not message:
+        return ""
+    if re.search(r"captcha|confirm you.re not a bot", message, re.I):
+        return PERMANENT
+    if _RATE.search(message):
+        return RATE_LIMITED
+    if _PERM.search(message):
+        return PERMANENT
+    return TEMPORARY
+
+
+def retry_after_seconds(value, now: float | None = None) -> float | None:
+    """Antet Retry-After (secunde sau data HTTP) ori un indiciu 'Wait N seconds'."""
+    if value is None:
+        return None
+    s = str(value).strip()
+    if re.fullmatch(r"\d+(\.\d+)?", s):
+        return float(s)
+    m = re.search(r"(?:wait|retry[- ]after:?|try again in)\s+(\d+(?:\.\d+)?)\s*(s|sec|seconds|m|min|minutes)?",
+                  s, re.I)
+    if m:
+        n = float(m.group(1))
+        return n * 60 if (m.group(2) or "").lower().startswith("m") else n
+    try:
+        return max(0.0, parsedate_to_datetime(s).timestamp() - (now or time.time()))
+    except (TypeError, ValueError):
+        return None
+
+
+def platform_key(provider: str) -> str:
+    """Un serviciu = o singura pauza. Cautarea si subtitrarile YouTube ies prin acelasi canal
+    Agent Reach, care le opreste impreuna."""
+    if provider == "captions:youtube":
+        return "youtube"
+    return provider.split(":", 1)[1] if provider.startswith("agentreach:") else provider
+
+
+def state_path(cfg: dict) -> Path:
+    base = (cfg.get("sources", {}).get("shared_state_dir") or os.environ.get("RENGINE_STATE_DIR")
+            or Path.home() / ".rengine")
+    return Path(base) / "cooldowns.db"
+
+
+class Cooldowns:
+    """Pauze comune tuturor rularilor, bazelor si copiilor motorului care folosesc acelasi
+    "context de acces" (aceeasi retea/aceleasi conturi): `sources.access_context`."""
+
+    def __init__(self, cfg: dict, clock=time.time):
+        s = cfg.get("sources", {})
+        self.base = float(s.get("backoff_base_seconds", 60))
+        self.cap = float(s.get("backoff_max_seconds", 3600))
+        self.context = str(s.get("access_context", "default"))
+        self.clock, self.path = clock, state_path(cfg)
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        with self._db() as db:
+            db.execute("CREATE TABLE IF NOT EXISTS cooldowns(context TEXT, key TEXT, until REAL, "
+                       "hits INTEGER, PRIMARY KEY(context, key))")
+
+    @contextmanager
+    def _db(self):
+        db = sqlite3.connect(self.path, timeout=30, isolation_level=None)
+        try:
+            yield db
+        finally:
+            db.close()
+
+    def _get(self, db, key: str) -> tuple[float, int]:
+        row = db.execute("SELECT until, hits FROM cooldowns WHERE context=? AND key=?",
+                         (self.context, key)).fetchone()
+        return (row[0], row[1]) if row else (0.0, 0)
+
+    def remaining(self, provider: str) -> float:
+        with self._db() as db:
+            return max(0.0, self._get(db, platform_key(provider))[0] - self.clock())
+
+    def hits(self, provider: str) -> int:
+        with self._db() as db:
+            return self._get(db, platform_key(provider))[1]
+
+    def hit(self, provider: str, retry_after: float | None = None, floor: float = 0.0) -> float:
+        """Inregistreaza o limitare; intoarce cat se asteapta de acum. Retry-After se respecta
+        intocmai; fara el: exponential plafonat, dar nu sub `floor`. Nu scurteaza o pauza."""
+        key = platform_key(provider)
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            until, hits = self._get(db, key)
+            hits += 1
+            delay = (retry_after if retry_after is not None
+                     else max(floor, min(self.cap, self.base * 2 ** (hits - 1))))
+            now = self.clock()
+            until = max(until, now + delay)
+            db.execute("INSERT OR REPLACE INTO cooldowns VALUES(?,?,?,?)",
+                       (self.context, key, until, hits))
+            db.execute("COMMIT")
+        return until - now
+
+    def ok(self, provider: str) -> None:
+        """Un succes reseteaza numaratoarea, dar nu anuleaza o pauza inca activa."""
+        with self._db() as db:
+            db.execute("UPDATE cooldowns SET hits=0 WHERE context=? AND key=? AND until<=?",
+                       (self.context, platform_key(provider), self.clock()))
+
+    def active(self) -> dict[str, float]:
+        with self._db() as db:
+            rows = db.execute("SELECT key, until FROM cooldowns WHERE context=? AND until>?",
+                              (self.context, self.clock())).fetchall()
+        return {k: u - self.clock() for k, u in rows}

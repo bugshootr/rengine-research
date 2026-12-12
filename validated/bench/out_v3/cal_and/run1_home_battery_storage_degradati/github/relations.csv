@@ -1,0 +1,134 @@
+a,b,kind,weight,detail
+7,80,derived_from,0.3511295499969717,35% din text apare si in sursa mai veche
+13,26,derived_from,0.36639118457300274,37% din text apare si in sursa mai veche
+13,42,derived_from,0.36798608090474116,37% din text apare si in sursa mai veche
+29,26,derived_from,0.3543484007401533,35% din text apare si in sursa mai veche
+29,34,derived_from,0.39002348949497584,39% din text apare si in sursa mai veche
+29,67,derived_from,0.38563744637254277,39% din text apare si in sursa mai veche
+29,69,derived_from,0.3811789584985461,38% din text apare si in sursa mai veche
+29,70,derived_from,0.42889444057934345,43% din text apare si in sursa mai veche
+29,72,derived_from,0.35723606942450736,36% din text apare si in sursa mai veche
+29,80,derived_from,0.42035453859693234,42% din text apare si in sursa mai veche
+29,140,derived_from,0.373235274804649,37% din text apare si in sursa mai veche
+29,147,derived_from,0.4160811609429378,42% din text apare si in sursa mai veche
+29,213,derived_from,0.3929520845490501,39% din text apare si in sursa mai veche
+32,26,derived_from,0.3530067545412814,35% din text apare si in sursa mai veche
+32,42,derived_from,0.35294117647058826,35% din text apare si in sursa mai veche
+34,32,derived_from,0.3510751677010846,35% din text apare si in sursa mai veche
+34,67,derived_from,0.3672371638141809,37% din text apare si in sursa mai veche
+34,69,derived_from,0.4132029339853301,41% din text apare si in sursa mai veche
+34,72,derived_from,0.3579984930264028,36% din text apare si in sursa mai veche
+34,80,derived_from,0.41887826924501737,42% din text apare si in sursa mai veche
+34,140,derived_from,0.36355566629810165,36% din text apare si in sursa mai veche
+34,147,derived_from,0.4154931756986785,42% din text apare si in sursa mai veche
+44,15,duplicate_of,1.0,text identic
+67,13,derived_from,0.38076880098335014,38% din text apare si in sursa mai veche
+67,26,derived_from,0.37786774628879893,38% din text apare si in sursa mai veche
+67,32,derived_from,0.3958915335046746,40% din text apare si in sursa mai veche
+67,42,derived_from,0.3808864265927978,38% din text apare si in sursa mai veche
+67,68,derived_from,0.3807858426021481,38% din text apare si in sursa mai veche
+67,69,derived_from,0.42019592505680337,42% din text apare si in sursa mai veche
+67,71,derived_from,0.36597484997897795,37% din text apare si in sursa mai veche
+67,80,derived_from,0.48524087997772214,49% din text apare si in sursa mai veche
+67,112,derived_from,0.37314145931276993,37% din text apare si in sursa mai veche
+67,140,derived_from,0.4097268487674883,41% din text apare si in sursa mai veche
+67,147,derived_from,0.44720080455916866,45% din text apare si in sursa mai veche
+68,176,links_to,1.0,
+70,7,derived_from,0.36234058514628653,36% din text apare si in sursa mai veche
+70,13,derived_from,0.36797173977038566,37% din text apare si in sursa mai veche
+70,26,derived_from,0.37533117456579335,38% din text apare si in sursa mai veche
+70,32,derived_from,0.4020671834625323,40% din text apare si in sursa mai veche
+70,34,derived_from,0.461232479837131,46% din text apare si in sursa mai veche
+70,42,derived_from,0.3549571603427173,35% din text apare si in sursa mai veche
+70,67,derived_from,0.40447995434441436,40% din text apare si in sursa mai veche
+70,68,derived_from,0.3673277626765999,37% din text apare si in sursa mai veche
+70,69,derived_from,0.40378765577470316,40% din text apare si in sursa mai veche
+70,71,derived_from,0.353803818920098,35% din text apare si in sursa mai veche
+70,72,derived_from,0.37674418604651166,38% din text apare si in sursa mai veche
+70,74,derived_from,0.36122017517366356,36% din text apare si in sursa mai veche
+70,80,derived_from,0.4651468587067871,47% din text apare si in sursa mai veche
+70,112,derived_from,0.3717929482370592,37% din text apare si in sursa mai veche
+70,140,derived_from,0.4046511627906977,40% din text apare si in sursa mai veche
+70,147,derived_from,0.4398127833845254,44% din text apare si in sursa mai veche
+70,213,derived_from,0.42354930296360094,42% din text apare si in sursa mai veche
+72,13,derived_from,0.40190886020081656,40% din text apare si in sursa mai veche
+72,26,derived_from,0.4104601125455147,41% din text apare si in sursa mai veche
+72,32,derived_from,0.406950921607817,41% din text apare si in sursa mai veche
+72,42,derived_from,0.3808864265927978,38% din text apare si in sursa mai veche
+72,67,derived_from,0.389937106918239,39% din text apare si in sursa mai veche
+72,68,derived_from,0.3934457355509987,39% din text apare si in sursa mai veche
+72,69,derived_from,0.38406622617148933,38% din text apare si in sursa mai veche
+72,71,derived_from,0.37814232551074656,38% din text apare si in sursa mai veche
+72,74,derived_from,0.3740970072239422,37% din text apare si in sursa mai veche
+72,80,derived_from,0.4473684210526316,45% din text apare si in sursa mai veche
+72,112,derived_from,0.39779286926994906,40% din text apare si in sursa mai veche
+72,140,derived_from,0.3643198906356801,36% din text apare si in sursa mai veche
+72,147,derived_from,0.40874914559125086,41% din text apare si in sursa mai veche
+73,26,derived_from,0.3508158508158508,35% din text apare si in sursa mai veche
+73,29,derived_from,0.3859983482624992,39% din text apare si in sursa mai veche
+73,32,derived_from,0.3567081067081067,36% din text apare si in sursa mai veche
+73,34,derived_from,0.39633758973381616,40% din text apare si in sursa mai veche
+73,42,derived_from,0.3504784688995215,35% din text apare si in sursa mai veche
+73,67,derived_from,0.39113355780022446,39% din text apare si in sursa mai veche
+73,68,derived_from,0.35114214035782665,35% din text apare si in sursa mai veche
+73,69,derived_from,0.38808466833944544,39% din text apare si in sursa mai veche
+73,70,derived_from,0.414983164983165,41% din text apare si in sursa mai veche
+73,72,derived_from,0.3538550057537399,35% din text apare si in sursa mai veche
+73,80,derived_from,0.4162971175166297,42% din text apare si in sursa mai veche
+73,140,derived_from,0.3694267515923567,37% din text apare si in sursa mai veche
+73,147,derived_from,0.4114070642733063,41% din text apare si in sursa mai veche
+73,213,derived_from,0.388952417254304,39% din text apare si in sursa mai veche
+80,13,derived_from,0.40450704225352113,40% din text apare si in sursa mai veche
+80,26,derived_from,0.40256887235361855,40% din text apare si in sursa mai veche
+80,32,derived_from,0.4307234712623567,43% din text apare si in sursa mai veche
+80,42,derived_from,0.3857129706342631,39% din text apare si in sursa mai veche
+80,69,derived_from,0.48911027138440394,49% din text apare si in sursa mai veche
+80,71,derived_from,0.3822444343480236,38% din text apare si in sursa mai veche
+88,19,links_to,1.0,
+88,184,links_to,1.0,
+89,233,links_to,1.0,
+89,259,links_to,1.0,
+91,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+101,143,links_to,1.0,
+116,262,links_to,1.0,
+119,177,links_to,1.0,
+119,254,links_to,1.0,
+130,256,links_to,1.0,
+140,69,derived_from,0.36598240469208215,37% din text apare si in sursa mai veche
+140,80,derived_from,0.3980234443197406,40% din text apare si in sursa mai veche
+140,147,derived_from,0.3997668997668998,40% din text apare si in sursa mai veche
+142,143,links_to,1.0,
+142,179,links_to,1.0,
+147,80,derived_from,0.3546890575876083,35% din text apare si in sursa mai veche
+164,171,links_to,1.0,
+164,174,links_to,1.0,
+168,183,cites,1.0,
+177,119,derived_from,0.7990463281383058,80% din text apare si in sursa mai veche
+202,89,duplicate_of,1.0,text identic
+204,142,duplicate_of,1.0,text identic
+206,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+211,261,links_to,1.0,
+213,26,derived_from,0.3516855395027984,35% din text apare si in sursa mai veche
+213,32,derived_from,0.3680203045685279,37% din text apare si in sursa mai veche
+213,34,derived_from,0.3973597675829263,40% din text apare si in sursa mai veche
+213,42,derived_from,0.3514560512957521,35% din text apare si in sursa mai veche
+213,67,derived_from,0.3828861493836113,38% din text apare si in sursa mai veche
+213,68,derived_from,0.35209515278192494,35% din text apare si in sursa mai veche
+213,69,derived_from,0.3781075100872055,38% din text apare si in sursa mai veche
+213,72,derived_from,0.3642052166139897,36% din text apare si in sursa mai veche
+213,80,derived_from,0.4172960257521357,42% din text apare si in sursa mai veche
+213,112,derived_from,0.3569450853714813,36% din text apare si in sursa mai veche
+213,140,derived_from,0.37036438294157586,37% din text apare si in sursa mai veche
+213,147,derived_from,0.40088507093583237,40% din text apare si in sursa mai veche
+216,31,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+230,179,cites,1.0,
+235,174,cites,1.0,
+237,174,cites,1.0,
+237,177,cites,1.0,
+237,262,cites,1.0,
+244,199,cites,1.0,
+244,199,links_to,1.0,
+244,235,cites,1.0,
+244,235,links_to,1.0,
+248,183,cites,1.0,
+279,160,near_duplicate_of,0.9296875,jaccard=0.93

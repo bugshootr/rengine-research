@@ -1,0 +1,15 @@
+a,b,kind,weight,detail
+1118,1071,links_to,1.0,
+1124,1071,links_to,1.0,
+1124,1081,links_to,1.0,
+1124,1297,links_to,1.0,
+1153,1296,links_to,1.0,
+1154,1306,links_to,1.0,
+1177,1611,links_to,1.0,
+1291,1165,links_to,1.0,
+1298,1702,links_to,1.0,
+1430,1435,links_to,1.0,
+1430,1459,links_to,1.0,
+1439,1177,near_duplicate_of,0.8671875,jaccard=0.87
+1458,1611,cites,1.0,
+1703,1656,derived_from,0.37195660907995176,37% din text apare si in sursa mai veche

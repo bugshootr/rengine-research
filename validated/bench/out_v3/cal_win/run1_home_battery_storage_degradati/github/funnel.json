@@ -1,0 +1,40 @@
+{
+ "rezultate_brute": 765,
+ "rezultate_brute_cautare": 765,
+ "rezultate_brute_snowballing": 0,
+ "surse_distincte": 474,
+ "importate": 0,
+ "reutilizate": 0,
+ "trecute_de_prefiltrare": 404,
+ "extrase": {
+  "complete": 135,
+  "failed": 64,
+  "partial": 21,
+  "skipped": 30
+ },
+ "extrase_total_cu_continut_integral": 135,
+ "motive_extragere_incompleta": {
+  "http_403": 42,
+  "politica_platformei": 30,
+  "text_scurt": 21,
+  "robots_disallowed": 12,
+  "fara_text": 8,
+  "pdf_invalid: cryptography>=3.1 is required for AES algorithm": 1,
+  "blocked_network": 1
+ },
+ "analizate": 231,
+ "evaluate_llm": 0,
+ "retinute": 164,
+ "retinute_sub_prag": 0,
+ "respinse": {
+  "pre:irelevant_fragment": 70,
+  "content:irelevant_continut": 17,
+  "dedup:duplicat_exact": 2
+ },
+ "query_uri": {
+  "blocked": 2,
+  "done": 33,
+  "failed": 5,
+  "pending": 174
+ }
+}

@@ -1,0 +1,180 @@
+a,b,kind,weight,detail
+1,238,links_to,1.0,
+1,305,links_to,1.0,
+7,22,derived_from,0.6874837063538286,69% din text apare si in sursa mai veche
+13,38,links_to,1.0,
+19,20,links_to,1.0,
+19,38,links_to,1.0,
+19,232,links_to,1.0,
+19,288,links_to,1.0,
+19,292,links_to,1.0,
+19,311,links_to,1.0,
+19,397,links_to,1.0,
+19,411,links_to,1.0,
+20,292,links_to,1.0,
+20,411,links_to,1.0,
+21,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+24,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+25,7,links_to,1.0,
+25,22,derived_from,0.582089552238806,58% din text apare si in sursa mai veche
+26,82,links_to,1.0,
+26,118,links_to,1.0,
+34,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+35,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+38,125,derived_from,0.7721925045451545,77% din text apare si in sursa mai veche
+38,232,derived_from,0.8287742159945768,83% din text apare si in sursa mai veche
+41,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+55,7,links_to,1.0,
+55,125,links_to,1.0,
+55,264,links_to,1.0,
+55,411,links_to,1.0,
+57,20,links_to,1.0,
+61,25,links_to,1.0,
+70,18,duplicate_of,1.0,text identic
+74,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+75,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+76,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+82,118,links_to,1.0,
+90,7,links_to,1.0,
+108,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+114,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+118,22,links_to,1.0,
+118,82,links_to,1.0,
+118,342,links_to,1.0,
+123,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+125,55,links_to,1.0,
+125,232,derived_from,0.9290813565830585,93% din text apare si in sursa mai veche
+125,232,overlaps_with,0.65,65% din pasaje se suprapun
+125,288,links_to,1.0,
+126,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+130,82,links_to,1.0,
+130,118,links_to,1.0,
+132,131,links_to,1.0,
+132,312,links_to,1.0,
+132,414,links_to,1.0,
+133,305,links_to,1.0,
+140,337,derived_from,0.8292209749458821,83% din text apare si in sursa mai veche
+140,414,derived_from,0.744678889864934,74% din text apare si in sursa mai veche
+142,19,near_duplicate_of,0.8671875,jaccard=0.87
+143,313,near_duplicate_of,0.9375,jaccard=0.94
+152,133,overlaps_with,0.4,40% din pasaje se suprapun
+156,82,links_to,1.0,
+156,118,links_to,1.0,
+164,58,links_to,1.0,
+164,290,links_to,1.0,
+164,300,links_to,1.0,
+164,328,links_to,1.0,
+165,356,links_to,1.0,
+168,7,links_to,1.0,
+168,22,links_to,1.0,
+194,32,duplicate_of,1.0,text identic
+196,233,links_to,1.0,
+197,7,links_to,1.0,
+197,19,links_to,1.0,
+197,290,links_to,1.0,
+197,311,links_to,1.0,
+197,312,links_to,1.0,
+197,365,links_to,1.0,
+197,411,links_to,1.0,
+199,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+213,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+225,22,links_to,1.0,
+225,23,links_to,1.0,
+225,232,links_to,1.0,
+229,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+232,20,links_to,1.0,
+232,38,links_to,1.0,
+232,264,links_to,1.0,
+232,288,links_to,1.0,
+232,292,links_to,1.0,
+232,312,links_to,1.0,
+232,411,links_to,1.0,
+237,356,links_to,1.0,
+239,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+248,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+263,38,cites,1.0,
+263,411,cites,1.0,
+263,414,cites,1.0,
+264,55,links_to,1.0,
+265,38,duplicate_of,1.0,text identic
+273,9,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+276,22,links_to,1.0,
+276,58,links_to,1.0,
+276,198,links_to,1.0,
+276,312,links_to,1.0,
+276,356,links_to,1.0,
+277,312,derived_from,0.8881713812131307,89% din text apare si in sursa mai veche
+277,312,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+278,290,derived_from,0.9103401584945374,91% din text apare si in sursa mai veche
+278,290,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+287,49,duplicate_of,1.0,text identic
+290,264,links_to,1.0,
+290,312,links_to,1.0,
+290,411,links_to,1.0,
+291,19,near_duplicate_of,0.921875,jaccard=0.92
+293,22,links_to,1.0,
+293,58,links_to,1.0,
+293,300,links_to,1.0,
+293,327,links_to,1.0,
+293,328,links_to,1.0,
+297,133,links_to,1.0,
+298,328,links_to,1.0,
+300,298,links_to,1.0,
+300,328,links_to,1.0,
+309,32,duplicate_of,1.0,text identic
+311,264,links_to,1.0,
+311,290,links_to,1.0,
+311,292,links_to,1.0,
+311,312,links_to,1.0,
+311,411,links_to,1.0,
+312,20,links_to,1.0,
+312,264,links_to,1.0,
+312,292,links_to,1.0,
+312,411,links_to,1.0,
+313,22,links_to,1.0,
+313,198,links_to,1.0,
+317,19,links_to,1.0,
+318,320,links_to,1.0,
+318,411,links_to,1.0,
+320,318,links_to,1.0,
+321,32,duplicate_of,1.0,text identic
+327,264,links_to,1.0,
+327,411,links_to,1.0,
+328,300,links_to,1.0,
+334,32,duplicate_of,1.0,text identic
+336,22,links_to,1.0,
+336,125,links_to,1.0,
+336,198,links_to,1.0,
+336,327,links_to,1.0,
+336,332,links_to,1.0,
+337,7,links_to,1.0,
+337,38,links_to,1.0,
+337,232,links_to,1.0,
+337,264,links_to,1.0,
+337,292,links_to,1.0,
+337,312,links_to,1.0,
+337,414,links_to,1.0,
+343,18,duplicate_of,1.0,text identic
+360,13,duplicate_of,1.0,text identic
+361,341,duplicate_of,1.0,text identic
+368,264,links_to,1.0,
+368,411,links_to,1.0,
+369,7,links_to,1.0,
+369,38,links_to,1.0,
+369,374,links_to,1.0,
+369,406,links_to,1.0,
+378,264,links_to,1.0,
+398,264,cites,1.0,
+398,289,cites,1.0,
+398,411,cites,1.0,
+403,406,links_to,1.0,
+404,233,duplicate_of,1.0,text identic
+406,403,cites,1.0,
+414,7,cites,1.0,
+414,7,links_to,1.0,
+414,38,cites,1.0,
+414,38,links_to,1.0,
+414,264,cites,1.0,
+414,264,links_to,1.0,
+414,337,derived_from,0.8281299019607843,83% din text apare si in sursa mai veche
+414,337,overlaps_with,0.45,45% din pasaje se suprapun

@@ -1,0 +1,217 @@
+[
+ {
+  "db": "v4_hold_preLLM",
+  "run": 1,
+  "topic": "standing desk health effects",
+  "pagini_blocaj": 54,
+  "vechi_identic_cu_originalul": true,
+  "diferenta_fata_de_original": 0,
+  "vechi": {
+   "respinse_dedup": 51,
+   "recuperate": 0,
+   "nou_respinse": 0,
+   "retinute": 80,
+   "celule_acoperite": 9
+  },
+  "doar_blocaj": {
+   "respinse_dedup": 8,
+   "recuperate": 43,
+   "nou_respinse": 0,
+   "retinute": 80,
+   "celule_acoperite": 9
+  },
+  "doar_min_cuvinte": {
+   "respinse_dedup": 8,
+   "recuperate": 43,
+   "nou_respinse": 0,
+   "retinute": 80,
+   "celule_acoperite": 9
+  },
+  "corectat": {
+   "respinse_dedup": 8,
+   "recuperate": 43,
+   "nou_respinse": 0,
+   "retinute": 80,
+   "celule_acoperite": 9
+  },
+  "corectat_cu_refiltrare": {
+   "respinse_dedup": 8,
+   "recuperate": 43,
+   "retinute": 93,
+   "celule_acoperite": 9,
+   "recuperate_retinute": 12
+  }
+ },
+ {
+  "db": "v4_hold_preLLM",
+  "run": 2,
+  "topic": "heat pump cold climate performance",
+  "pagini_blocaj": 3,
+  "vechi_identic_cu_originalul": true,
+  "diferenta_fata_de_original": 0,
+  "vechi": {
+   "respinse_dedup": 9,
+   "recuperate": 0,
+   "nou_respinse": 0,
+   "retinute": 136,
+   "celule_acoperite": 13
+  },
+  "doar_blocaj": {
+   "respinse_dedup": 8,
+   "recuperate": 1,
+   "nou_respinse": 0,
+   "retinute": 136,
+   "celule_acoperite": 13
+  },
+  "doar_min_cuvinte": {
+   "respinse_dedup": 6,
+   "recuperate": 3,
+   "nou_respinse": 0,
+   "retinute": 137,
+   "celule_acoperite": 13
+  },
+  "corectat": {
+   "respinse_dedup": 6,
+   "recuperate": 3,
+   "nou_respinse": 0,
+   "retinute": 137,
+   "celule_acoperite": 13
+  },
+  "corectat_cu_refiltrare": {
+   "respinse_dedup": 6,
+   "recuperate": 3,
+   "retinute": 140,
+   "celule_acoperite": 14,
+   "recuperate_retinute": 2
+  }
+ },
+ {
+  "db": "v4_hold",
+  "run": 1,
+  "topic": "standing desk health effects",
+  "pagini_blocaj": 54,
+  "vechi_identic_cu_originalul": true,
+  "diferenta_fata_de_original": 0,
+  "vechi": {
+   "respinse_dedup": 51,
+   "recuperate": 0,
+   "nou_respinse": 0,
+   "retinute": 58,
+   "celule_acoperite": 24
+  },
+  "doar_blocaj": {
+   "respinse_dedup": 8,
+   "recuperate": 43,
+   "nou_respinse": 0,
+   "retinute": 58,
+   "celule_acoperite": 24
+  },
+  "doar_min_cuvinte": {
+   "respinse_dedup": 8,
+   "recuperate": 43,
+   "nou_respinse": 0,
+   "retinute": 58,
+   "celule_acoperite": 24
+  },
+  "corectat": {
+   "respinse_dedup": 8,
+   "recuperate": 43,
+   "nou_respinse": 0,
+   "retinute": 58,
+   "celule_acoperite": 24
+  },
+  "corectat_cu_refiltrare": {
+   "respinse_dedup": 8,
+   "recuperate": 43,
+   "retinute": 71,
+   "celule_acoperite": 24,
+   "recuperate_retinute": 12
+  }
+ },
+ {
+  "db": "v4_hold",
+  "run": 2,
+  "topic": "heat pump cold climate performance",
+  "pagini_blocaj": 3,
+  "vechi_identic_cu_originalul": false,
+  "diferenta_fata_de_original": 1,
+  "vechi": {
+   "respinse_dedup": 8,
+   "recuperate": 0,
+   "nou_respinse": 0,
+   "retinute": 85,
+   "celule_acoperite": 29
+  },
+  "doar_blocaj": {
+   "respinse_dedup": 7,
+   "recuperate": 1,
+   "nou_respinse": 0,
+   "retinute": 85,
+   "celule_acoperite": 29
+  },
+  "doar_min_cuvinte": {
+   "respinse_dedup": 5,
+   "recuperate": 3,
+   "nou_respinse": 0,
+   "retinute": 86,
+   "celule_acoperite": 29
+  },
+  "corectat": {
+   "respinse_dedup": 5,
+   "recuperate": 3,
+   "nou_respinse": 0,
+   "retinute": 86,
+   "celule_acoperite": 29
+  },
+  "corectat_cu_refiltrare": {
+   "respinse_dedup": 5,
+   "recuperate": 3,
+   "retinute": 89,
+   "celule_acoperite": 30,
+   "recuperate_retinute": 2
+  }
+ },
+ {
+  "db": "v4_smoke",
+  "run": 1,
+  "topic": "creatine cognitive performance",
+  "pagini_blocaj": 20,
+  "vechi_identic_cu_originalul": false,
+  "diferenta_fata_de_original": 1,
+  "vechi": {
+   "respinse_dedup": 33,
+   "recuperate": 0,
+   "nou_respinse": 0,
+   "retinute": 97,
+   "celule_acoperite": 30
+  },
+  "doar_blocaj": {
+   "respinse_dedup": 16,
+   "recuperate": 17,
+   "nou_respinse": 0,
+   "retinute": 98,
+   "celule_acoperite": 30
+  },
+  "doar_min_cuvinte": {
+   "respinse_dedup": 16,
+   "recuperate": 17,
+   "nou_respinse": 0,
+   "retinute": 98,
+   "celule_acoperite": 30
+  },
+  "corectat": {
+   "respinse_dedup": 16,
+   "recuperate": 17,
+   "nou_respinse": 0,
+   "retinute": 98,
+   "celule_acoperite": 30
+  },
+  "corectat_cu_refiltrare": {
+   "respinse_dedup": 16,
+   "recuperate": 17,
+   "retinute": 107,
+   "celule_acoperite": 30,
+   "recuperate_retinute": 10
+  }
+ }
+]

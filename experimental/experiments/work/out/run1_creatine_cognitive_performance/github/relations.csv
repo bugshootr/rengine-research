@@ -1,0 +1,216 @@
+a,b,kind,weight,detail
+1,238,links_to,1.0,
+1,305,links_to,1.0,
+3,89,contradicts,1.0,"{""claims"": [167, 190], ""explanation"": ""Unele sinteze raportează îmbunătățiri ale atenției și vitezei de procesare, în timp ce altele descriu rezultate neconcludente sau nu identifică efecte semnificative în aceste domenii.""}"
+3,385,contradicts,1.0,"{""claims"": [167, 284], ""explanation"": ""Unele sinteze raportează îmbunătățiri ale atenției și vitezei de procesare, în timp ce altele descriu rezultate neconcludente sau nu identifică efecte semnificative în aceste domenii.""}"
+7,22,derived_from,0.6874837063538286,69% din text apare si in sursa mai veche
+10,118,contradicts,1.0,"{""claims"": [1, 126], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+10,340,contradicts,1.0,"{""claims"": [1, 326], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+10,366,contradicts,1.0,"{""claims"": [1, 78], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+10,371,contradicts,1.0,"{""claims"": [1, 50], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+10,390,contradicts,1.0,"{""claims"": [1, 211], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+13,38,links_to,1.0,
+19,20,links_to,1.0,
+19,38,links_to,1.0,
+19,232,links_to,1.0,
+19,288,links_to,1.0,
+19,292,links_to,1.0,
+19,311,links_to,1.0,
+19,397,links_to,1.0,
+19,411,links_to,1.0,
+20,3,contradicts,1.0,"{""claims"": [18, 167], ""explanation"": ""Unele sinteze raportează îmbunătățiri ale atenției și vitezei de procesare, în timp ce altele descriu rezultate neconcludente sau nu identifică efecte semnificative în aceste domenii.""}"
+20,89,contradicts,1.0,"{""claims"": [18, 190], ""explanation"": ""Unele sinteze raportează îmbunătățiri ale atenției și vitezei de procesare, în timp ce altele descriu rezultate neconcludente sau nu identifică efecte semnificative în aceste domenii.""}"
+20,211,contradicts,1.0,"{""claims"": [19, 57], ""explanation"": ""Unele studii la adulți tineri au raportat rezultate nule, iar altele au găsit câștiguri la anumite probe. Rezultatele favorabile includ studii pe participanți cu dietă fără carne, ceea ce limitează comparația directă.""}"
+20,292,contradicts,1.0,"{""claims"": [19, 135], ""explanation"": ""Unele studii la adulți tineri au raportat rezultate nule, iar altele au găsit câștiguri la anumite probe. Rezultatele favorabile includ studii pe participanți cu dietă fără carne, ceea ce limitează comparația directă.""}"
+20,292,links_to,1.0,
+20,311,contradicts,1.0,"{""claims"": [19, 23], ""explanation"": ""Unele studii la adulți tineri au raportat rezultate nule, iar altele au găsit câștiguri la anumite probe. Rezultatele favorabile includ studii pe participanți cu dietă fără carne, ceea ce limitează comparația directă.""}"
+20,318,contradicts,1.0,"{""claims"": [18, 102], ""explanation"": ""Rezultatele favorabile privind oboseala mintală în timpul calculelor repetitive coexistă cu rezultate neconcludente la nivelul literaturii sintetizate.""}"
+20,336,contradicts,1.0,"{""claims"": [19, 162], ""explanation"": ""Unele studii la adulți tineri au raportat rezultate nule, iar altele au găsit câștiguri la anumite probe. Rezultatele favorabile includ studii pe participanți cu dietă fără carne, ceea ce limitează comparația directă.""}"
+20,368,contradicts,1.0,"{""claims"": [18, 123], ""explanation"": ""Unele sinteze raportează îmbunătățiri ale atenției și vitezei de procesare, în timp ce altele descriu rezultate neconcludente sau nu identifică efecte semnificative în aceste domenii.""}"
+20,377,contradicts,1.0,"{""claims"": [18, 158], ""explanation"": ""Rezultatele favorabile privind oboseala mintală în timpul calculelor repetitive coexistă cu rezultate neconcludente la nivelul literaturii sintetizate.""}"
+20,385,contradicts,1.0,"{""claims"": [18, 284], ""explanation"": ""Unele sinteze raportează îmbunătățiri ale atenției și vitezei de procesare, în timp ce altele descriu rezultate neconcludente sau nu identifică efecte semnificative în aceste domenii.""}"
+20,411,links_to,1.0,
+22,55,contradicts,1.0,"{""claims"": [47, 110], ""explanation"": ""Mai multe studii în privare de somn au raportat atenuarea declinului cognitiv, iar un studiu cu restricție de somn a avut rezultate nule. Condițiile de somn și protocoalele diferă.""}"
+22,132,contradicts,1.0,"{""claims"": [47, 138], ""explanation"": ""Mai multe studii în privare de somn au raportat atenuarea declinului cognitiv, iar un studiu cu restricție de somn a avut rezultate nule. Condițiile de somn și protocoalele diferă.""}"
+22,337,contradicts,1.0,"{""claims"": [47, 148], ""explanation"": ""Mai multe studii în privare de somn au raportat atenuarea declinului cognitiv, iar un studiu cu restricție de somn a avut rezultate nule. Condițiile de somn și protocoalele diferă.""}"
+25,7,links_to,1.0,
+25,22,derived_from,0.582089552238806,58% din text apare si in sursa mai veche
+26,82,links_to,1.0,
+26,118,links_to,1.0,
+38,125,derived_from,0.7721925045451545,77% din text apare si in sursa mai veche
+38,232,derived_from,0.8287742159945768,83% din text apare si in sursa mai veche
+38,320,contradicts,1.0,"{""claims"": [43, 152], ""explanation"": ""Unele rezultate indică un avantaj de memorie sau de performanță cognitivă pentru vegetarieni, iar un alt studiu nu a găsit indicii că aceștia ar beneficia mai mult decât omnivorii.""}"
+38,377,contradicts,1.0,"{""claims"": [43, 161], ""explanation"": ""Unele rezultate indică un avantaj de memorie sau de performanță cognitivă pentru vegetarieni, iar un alt studiu nu a găsit indicii că aceștia ar beneficia mai mult decât omnivorii.""}"
+38,438,contradicts,1.0,"{""claims"": [43, 288], ""explanation"": ""Unele rezultate indică un avantaj de memorie sau de performanță cognitivă pentru vegetarieni, iar un alt studiu nu a găsit indicii că aceștia ar beneficia mai mult decât omnivorii.""}"
+55,7,links_to,1.0,
+55,125,links_to,1.0,
+55,132,contradicts,1.0,"{""claims"": [110, 138], ""explanation"": ""Mai multe studii în privare de somn au raportat atenuarea declinului cognitiv, iar un studiu cu restricție de somn a avut rezultate nule. Condițiile de somn și protocoalele diferă.""}"
+55,264,links_to,1.0,
+55,337,contradicts,1.0,"{""claims"": [110, 148], ""explanation"": ""Mai multe studii în privare de somn au raportat atenuarea declinului cognitiv, iar un studiu cu restricție de somn a avut rezultate nule. Condițiile de somn și protocoalele diferă.""}"
+55,411,links_to,1.0,
+57,20,links_to,1.0,
+61,25,links_to,1.0,
+70,18,duplicate_of,1.0,text identic
+82,118,links_to,1.0,
+89,385,contradicts,1.0,"{""claims"": [190, 284], ""explanation"": ""Unele sinteze raportează îmbunătățiri ale atenției și vitezei de procesare, în timp ce altele descriu rezultate neconcludente sau nu identifică efecte semnificative în aceste domenii.""}"
+90,7,links_to,1.0,
+118,22,links_to,1.0,
+118,82,links_to,1.0,
+118,340,contradicts,1.0,"{""claims"": [126, 326], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+118,342,links_to,1.0,
+118,390,contradicts,1.0,"{""claims"": [126, 211], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+125,38,contradicts,1.0,"{""claims"": [31, 43], ""explanation"": ""Unele rezultate indică un avantaj de memorie sau de performanță cognitivă pentru vegetarieni, iar un alt studiu nu a găsit indicii că aceștia ar beneficia mai mult decât omnivorii.""}"
+125,55,links_to,1.0,
+125,232,derived_from,0.9290813565830585,93% din text apare si in sursa mai veche
+125,232,overlaps_with,0.65,65% din pasaje se suprapun
+125,288,links_to,1.0,
+125,320,contradicts,1.0,"{""claims"": [31, 152], ""explanation"": ""Unele rezultate indică un avantaj de memorie sau de performanță cognitivă pentru vegetarieni, iar un alt studiu nu a găsit indicii că aceștia ar beneficia mai mult decât omnivorii.""}"
+125,377,contradicts,1.0,"{""claims"": [31, 161], ""explanation"": ""Unele rezultate indică un avantaj de memorie sau de performanță cognitivă pentru vegetarieni, iar un alt studiu nu a găsit indicii că aceștia ar beneficia mai mult decât omnivorii.""}"
+125,438,contradicts,1.0,"{""claims"": [31, 288], ""explanation"": ""Unele rezultate indică un avantaj de memorie sau de performanță cognitivă pentru vegetarieni, iar un alt studiu nu a găsit indicii că aceștia ar beneficia mai mult decât omnivorii.""}"
+130,82,links_to,1.0,
+130,118,links_to,1.0,
+132,131,links_to,1.0,
+132,312,links_to,1.0,
+132,337,contradicts,1.0,"{""claims"": [138, 148], ""explanation"": ""Mai multe studii în privare de somn au raportat atenuarea declinului cognitiv, iar un studiu cu restricție de somn a avut rezultate nule. Condițiile de somn și protocoalele diferă.""}"
+132,414,links_to,1.0,
+133,305,links_to,1.0,
+140,337,derived_from,0.8292209749458821,83% din text apare si in sursa mai veche
+140,414,derived_from,0.744678889864934,74% din text apare si in sursa mai veche
+142,19,near_duplicate_of,0.8671875,jaccard=0.87
+143,313,near_duplicate_of,0.9375,jaccard=0.94
+152,133,overlaps_with,0.4,40% din pasaje se suprapun
+156,82,links_to,1.0,
+156,118,links_to,1.0,
+164,58,links_to,1.0,
+164,290,links_to,1.0,
+164,300,links_to,1.0,
+164,328,links_to,1.0,
+165,356,links_to,1.0,
+168,7,links_to,1.0,
+168,22,links_to,1.0,
+194,32,duplicate_of,1.0,text identic
+196,233,links_to,1.0,
+197,7,links_to,1.0,
+197,19,links_to,1.0,
+197,290,links_to,1.0,
+197,311,links_to,1.0,
+197,312,links_to,1.0,
+197,365,links_to,1.0,
+197,411,links_to,1.0,
+211,292,contradicts,1.0,"{""claims"": [57, 135], ""explanation"": ""Unele studii la adulți tineri au raportat rezultate nule, iar altele au găsit câștiguri la anumite probe. Rezultatele favorabile includ studii pe participanți cu dietă fără carne, ceea ce limitează comparația directă.""}"
+211,336,contradicts,1.0,"{""claims"": [57, 162], ""explanation"": ""Unele studii la adulți tineri au raportat rezultate nule, iar altele au găsit câștiguri la anumite probe. Rezultatele favorabile includ studii pe participanți cu dietă fără carne, ceea ce limitează comparația directă.""}"
+225,22,links_to,1.0,
+225,23,links_to,1.0,
+225,232,links_to,1.0,
+232,20,links_to,1.0,
+232,38,links_to,1.0,
+232,264,links_to,1.0,
+232,288,links_to,1.0,
+232,292,links_to,1.0,
+232,312,links_to,1.0,
+232,411,links_to,1.0,
+237,356,links_to,1.0,
+263,38,cites,1.0,
+263,411,cites,1.0,
+263,414,cites,1.0,
+264,55,links_to,1.0,
+265,38,duplicate_of,1.0,text identic
+276,22,links_to,1.0,
+276,58,links_to,1.0,
+276,198,links_to,1.0,
+276,312,links_to,1.0,
+276,356,links_to,1.0,
+277,312,derived_from,0.8881713812131307,89% din text apare si in sursa mai veche
+277,312,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+278,290,derived_from,0.9103401584945374,91% din text apare si in sursa mai veche
+278,290,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+287,49,duplicate_of,1.0,text identic
+290,264,links_to,1.0,
+290,312,links_to,1.0,
+290,411,links_to,1.0,
+291,19,near_duplicate_of,0.921875,jaccard=0.92
+292,336,contradicts,1.0,"{""claims"": [135, 162], ""explanation"": ""Unele studii la adulți tineri au raportat rezultate nule, iar altele au găsit câștiguri la anumite probe. Rezultatele favorabile includ studii pe participanți cu dietă fără carne, ceea ce limitează comparația directă.""}"
+293,22,links_to,1.0,
+293,58,links_to,1.0,
+293,300,links_to,1.0,
+293,327,links_to,1.0,
+293,328,links_to,1.0,
+297,133,links_to,1.0,
+298,328,links_to,1.0,
+300,298,links_to,1.0,
+300,328,links_to,1.0,
+309,32,duplicate_of,1.0,text identic
+311,211,contradicts,1.0,"{""claims"": [23, 57], ""explanation"": ""Unele studii la adulți tineri au raportat rezultate nule, iar altele au găsit câștiguri la anumite probe. Rezultatele favorabile includ studii pe participanți cu dietă fără carne, ceea ce limitează comparația directă.""}"
+311,264,links_to,1.0,
+311,290,links_to,1.0,
+311,292,contradicts,1.0,"{""claims"": [23, 135], ""explanation"": ""Unele studii la adulți tineri au raportat rezultate nule, iar altele au găsit câștiguri la anumite probe. Rezultatele favorabile includ studii pe participanți cu dietă fără carne, ceea ce limitează comparația directă.""}"
+311,292,links_to,1.0,
+311,312,links_to,1.0,
+311,336,contradicts,1.0,"{""claims"": [23, 162], ""explanation"": ""Unele studii la adulți tineri au raportat rezultate nule, iar altele au găsit câștiguri la anumite probe. Rezultatele favorabile includ studii pe participanți cu dietă fără carne, ceea ce limitează comparația directă.""}"
+311,411,links_to,1.0,
+312,20,links_to,1.0,
+312,264,links_to,1.0,
+312,292,links_to,1.0,
+312,411,links_to,1.0,
+313,22,links_to,1.0,
+313,198,links_to,1.0,
+317,19,links_to,1.0,
+318,320,links_to,1.0,
+318,377,contradicts,1.0,"{""claims"": [102, 158], ""explanation"": ""Rezultatele favorabile privind oboseala mintală în timpul calculelor repetitive coexistă cu rezultate neconcludente la nivelul literaturii sintetizate.""}"
+318,411,links_to,1.0,
+320,318,links_to,1.0,
+320,377,contradicts,1.0,"{""claims"": [152, 161], ""explanation"": ""Unele rezultate indică un avantaj de memorie sau de performanță cognitivă pentru vegetarieni, iar un alt studiu nu a găsit indicii că aceștia ar beneficia mai mult decât omnivorii.""}"
+320,438,contradicts,1.0,"{""claims"": [152, 288], ""explanation"": ""Unele rezultate indică un avantaj de memorie sau de performanță cognitivă pentru vegetarieni, iar un alt studiu nu a găsit indicii că aceștia ar beneficia mai mult decât omnivorii.""}"
+321,32,duplicate_of,1.0,text identic
+327,264,links_to,1.0,
+327,411,links_to,1.0,
+328,300,links_to,1.0,
+334,32,duplicate_of,1.0,text identic
+336,22,links_to,1.0,
+336,125,links_to,1.0,
+336,198,links_to,1.0,
+336,327,links_to,1.0,
+336,332,links_to,1.0,
+337,7,links_to,1.0,
+337,38,links_to,1.0,
+337,232,links_to,1.0,
+337,264,links_to,1.0,
+337,292,links_to,1.0,
+337,312,links_to,1.0,
+337,414,links_to,1.0,
+343,18,duplicate_of,1.0,text identic
+360,13,duplicate_of,1.0,text identic
+361,341,duplicate_of,1.0,text identic
+366,118,contradicts,1.0,"{""claims"": [78, 126], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+366,340,contradicts,1.0,"{""claims"": [78, 326], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+366,390,contradicts,1.0,"{""claims"": [78, 211], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+368,3,contradicts,1.0,"{""claims"": [123, 167], ""explanation"": ""Unele sinteze raportează îmbunătățiri ale atenției și vitezei de procesare, în timp ce altele descriu rezultate neconcludente sau nu identifică efecte semnificative în aceste domenii.""}"
+368,89,contradicts,1.0,"{""claims"": [123, 190], ""explanation"": ""Unele sinteze raportează îmbunătățiri ale atenției și vitezei de procesare, în timp ce altele descriu rezultate neconcludente sau nu identifică efecte semnificative în aceste domenii.""}"
+368,264,links_to,1.0,
+368,385,contradicts,1.0,"{""claims"": [123, 284], ""explanation"": ""Unele sinteze raportează îmbunătățiri ale atenției și vitezei de procesare, în timp ce altele descriu rezultate neconcludente sau nu identifică efecte semnificative în aceste domenii.""}"
+368,411,links_to,1.0,
+369,7,links_to,1.0,
+369,38,links_to,1.0,
+369,374,links_to,1.0,
+369,406,links_to,1.0,
+371,118,contradicts,1.0,"{""claims"": [50, 126], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+371,340,contradicts,1.0,"{""claims"": [50, 326], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+371,366,contradicts,1.0,"{""claims"": [50, 78], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+371,390,contradicts,1.0,"{""claims"": [50, 211], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+377,438,contradicts,1.0,"{""claims"": [161, 288], ""explanation"": ""Unele rezultate indică un avantaj de memorie sau de performanță cognitivă pentru vegetarieni, iar un alt studiu nu a găsit indicii că aceștia ar beneficia mai mult decât omnivorii.""}"
+378,264,links_to,1.0,
+390,340,contradicts,1.0,"{""claims"": [211, 326], ""explanation"": ""Sintezele care evidențiază câștiguri de memorie la vârstnici coexistă cu evaluări care descriu dovezile cognitive la vârstnici sau la femeile vârstnice ca fiind mixte ori neconcludente.""}"
+398,264,cites,1.0,
+398,289,cites,1.0,
+398,411,cites,1.0,
+403,406,links_to,1.0,
+404,233,duplicate_of,1.0,text identic
+406,403,cites,1.0,
+414,7,cites,1.0,
+414,7,links_to,1.0,
+414,38,cites,1.0,
+414,38,links_to,1.0,
+414,264,cites,1.0,
+414,264,links_to,1.0,
+414,337,derived_from,0.8281299019607843,83% din text apare si in sursa mai veche
+414,337,overlaps_with,0.45,45% din pasaje se suprapun

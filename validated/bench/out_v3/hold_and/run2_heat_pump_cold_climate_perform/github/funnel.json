@@ -1,0 +1,46 @@
+{
+ "rezultate_brute": 695,
+ "rezultate_brute_cautare": 695,
+ "rezultate_brute_snowballing": 0,
+ "surse_distincte": 349,
+ "importate": 0,
+ "reutilizate": 0,
+ "trecute_de_prefiltrare": 282,
+ "extrase": {
+  "complete": 106,
+  "failed": 80,
+  "partial": 8,
+  "skipped": 56
+ },
+ "extrase_total_cu_continut_integral": 106,
+ "motive_extragere_incompleta": {
+  "politica_platformei": 56,
+  "http_403": 44,
+  "fara_text": 24,
+  "text_scurt": 8,
+  "robots_disallowed": 5,
+  "http_402": 2,
+  "http_451": 1,
+  "timeout": 1,
+  "blocked_network": 1,
+  "http_500": 1,
+  "too_large": 1
+ },
+ "analizate": 239,
+ "evaluate_llm": 0,
+ "retinute": 109,
+ "retinute_sub_prag": 0,
+ "respinse": {
+  "pre:irelevant_fragment": 67,
+  "content:irelevant_continut": 4,
+  "dedup:duplicat_exact": 3,
+  "dedup:aproape_identic": 2,
+  "dedup:redundant_semantic": 2
+ },
+ "query_uri": {
+  "blocked": 4,
+  "done": 26,
+  "failed": 10,
+  "pending": 350
+ }
+}

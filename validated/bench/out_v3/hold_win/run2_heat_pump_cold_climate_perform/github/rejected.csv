@@ -1,0 +1,58 @@
+source_id,stage,reason,value,override,url,title
+244,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2005.07866v1,Byzantine-Resilient SGD in High Dimensions on Heterogeneous Data
+245,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1907.02664v2,Data Encoding for Byzantine-Resilient Distributed Optimization
+246,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1110.5626v1,Constraints on dark energy from H II starburst galaxy apparent magnitude versus redshift data
+248,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2510.21391v1,TerraGen: A Unified Multi-Task Layout Generation Framework for Remote Sensing Data Augmentation
+250,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2411.15497v3,AeroGen: Enhancing Remote Sensing Object Detection with Diffusion-Driven Data Generation
+261,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2010.16064v1,A 20 Gbps Data Transmitting ASIC with PAM4 for Particle Physics Experiments
+348,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1302.5721v3,Analyzing complex functional brain networks: fusing statistics and network science to understand the brain
+349,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2012.12144v1,"Integrating computing in the statistics and data science curriculum: Creative structures, novel skills and habits, and ways to teach computational thinking"
+549,content,irelevant_continut,0.0,,https://energiewende.bundeswirtschaftsministerium.de/EWD/Redaktion/EN/Newsletter/2023/09/Meldung/direkt-account.html,Do heat pumps actually work in cold weather?
+552,pre,irelevant_fragment,0.0,,https://en.wikinews.org/wiki/UK_clarifies_foreign%2C_domestic_response_to_cost_of_living_crisis,"UK clarifies foreign, domestic response to cost of living crisis"
+559,content,irelevant_continut,0.0,,http://juuli.fi/Record/0051444811,Seasonal performance of heat pumps in cold climate
+566,content,irelevant_continut,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/39455663,Research on performance and potential of distributed heating system for peak shaving with multi-energy resource.
+569,content,irelevant_continut,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/34720655,Performance comparison of heat recovery systems to reduce viral contagion in indoor environments.
+572,content,irelevant_continut,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/31555020,Net-zero Nation: HVAC and PV Systems for Residential Net-Zero Energy Buildings across the United States.
+598,pre,irelevant_fragment,0.0,,https://www.slashgear.com/2049255/heat-pump-cold-weather-performance-myth/,Don't Believe This Extremely Common Heat Pump Myth
+601,pre,irelevant_fragment,0.0,,https://finance.yahoo.com/energy/articles/worksport-nasdaq-wksp-worlds-first-123700901.html,Worksport (NASDAQ:WKSP): World's First No-Defrost Heat Pump Enters Production; AetherLux Final Specs Revealed
+604,pre,irelevant_fragment,0.0,,https://oadoi.org/10.63044/w26yan69,Screening of High-Performing Refrigerant Mixtures for Cold-Climate Rooftop Heat Pumps Using a Cascade Cycle
+628,pre,irelevant_fragment,0.0,,https://uk.finance.yahoo.com/news/canada-heat-pump-market-size-155000659.html,"Canada Heat Pump Market Size, Share, Trends, and Growth Forecasts, 2026-2031 | Incentives and Decarbonization Drive Growth to USD 3.06 Billion"
+664,dedup,aproape_identic,0.8828125,,https://markets.ft.com/data/announce/detail?dockey=600-202610010630BIZWIRE_USPRX____20261001_BW869249-1,Trane Technologies Introduces Residential Cold Climate Heat Pumps Built for Extreme Winter Performance
+671,pre,irelevant_fragment,0.0,,https://www.stroudnewsandjournal.co.uk/news/26812067.stroud-eco-homes-show-explores-heat-pumps-insulation/,Stroud Eco Homes show explores heat pumps and insulation
+672,pre,irelevant_fragment,0.0,,https://www.oklahoman.com/press-release/story/262648/comfort-conditioning-expands-heat-pump-repair-and-replacement-services-across-north-texas/,Comfort Conditioning Expands Heat Pump Repair and Replacement Services Across North Texas
+673,pre,irelevant_fragment,0.0,,https://finance.yahoo.com/news/canada-heat-pump-market-analysis-155600020.html,Canada Heat Pump Market Analysis Report 2025: Growing Adoption of Cold-Climate Heat Pumps (ccASHPs) and Rising Government Incentives and Supportive Policies Bolster Growth ...
+682,pre,irelevant_fragment,0.0,,https://cleantechnica.com/2026/11/07/esbjerg-seawater-heat-pumps-cold-water-district-heating/,"Cold Seawater Is Supplying District Heat in Esbjerg, Denmark"
+691,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2308.13875v1,Performance of Genetic Algorithms in the Context of Software Model Refactoring
+698,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1108.2280v2,Heat Transfer and Reconnection Diffusion in Turbulent Magnetized Plasmas
+732,dedup,aproape_identic,0.9765625,,https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-37127.pdf,PDF Performance Results from DOE Cold Climate Heat Pump Challenge Field ...
+745,dedup,duplicat_exact,1.0,,https://www.bosch-homecomfort.com/us/en/residential/connect/blog/everything-you-need-to-know-about-cold-climate-heat-pumps/,Everything You Need to Know About Cold Climate Heat Pumps
+764,pre,irelevant_fragment,0.0,,https://basc.pnnl.gov/cchp_decision_tool,High Performance HVAC Decision Tool - Building America Solution Center
+765,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/heatpumps/comments/1hh37zd/yes_heat_pumps_will_run_for_most_of_the_day_in/,Reddit
+787,pre,irelevant_fragment,0.0,,https://finance.yahoo.com/news/investors-reacting-carrier-global-carr-090900627.html,How Investors Are Reacting To Carrier Global (CARR) DOE‑Validated Cold‑Climate Rooftop Heat Pump Trials
+801,pre,irelevant_fragment,0.0,,https://www.construction.co.uk/construction-news/337927/el-ni%c3%b1o-and-cold-snaps-why-heat-pump-sizing-matters-this-winter,El Niño And Cold Snaps: Why Heat Pump Sizing Matters This Winter
+810,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2610.09668v2,Statistical Oceanography of Profiling Floats and Surface Drifters
+824,dedup,duplicat_exact,1.0,,https://www.osti.gov/biblio/1976056,A Review of Recent Residential Heat Pump Systems and Applications in Cold Climates
+836,dedup,duplicat_exact,1.0,,https://doi.org/10.2172/1220905,Ground Source Heat Pump Sub-Slab Heat Exchange Loop Performance in a Cold Climate
+862,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=rcI-xVNGdCQ,What are the Pros and Cons of Heat Pumps?
+877,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=jbWQV2DTb3Q,Heat Pumps Explained — And Tested | Guy Martin
+879,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=GfMNLWzaUHU,Turning a Dumpster AC Into a Super-Efficient Geothermal Heat Pump
+909,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=Zar7RTQodnw,Air Source Heat Pump Owner's Experience 5 Years On
+913,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=uN_jLk9LtZQ,I Spent 90 Days with a Octopus Heat Pump and was SHOCKED by the Costs!
+914,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=BBpJ-bYJ1mU,Case Study: Switching from Oil Boiler to Air Source Heat Pump | Cost Savings & Benefits | 2025 R.E.S
+915,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=ERBmFsatOOM,3 years living with a heat pump - stats and my main take-away
+917,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=K2c6Rucbi84,Are Heat Pumps a Scam?
+946,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/heatpumps/comments/1supfis/advice_on_comparing_heat_pumps_for_first_timers/,Advice on comparing heat pumps for first timers : r/heatpumps
+949,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=t5dinUjWmLE,"Life in the COLDEST PLACE on Earth (Record-Breaking Cold!) | Yakutsk, Yakutia"
+950,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=UOwr6GnUc-A,"How We Prepare for –71°C (−95°F) Winter in Yakutia, Siberia"
+951,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=lj5GXZaE7qs,"One Day in the Coldest Village on Earth −71°C (−95°F)  | Yakutia, Siberia"
+952,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=gr-pVv8D3g0,"A Day in the Life of a Family in the Coldest Village on Earth (−64°C, −84°F) Yakutia, Siberia"
+953,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=HZTJMm0QuGo,"YAKUTSK, RUSSIA WINTER 2026 : SURVIVING AT -71°C ! - THE COLDEST CITY IN THE WORLD - DOCUMENTARY"
+967,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=v1J4q2VyWVI,7 Mistakes Beginners Make Camping in Cold/Winter Weather
+968,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=0bslUvO-T_c,2023 Chevrolet Bolt EUV: MY VERY DETAILED COLD WEATHER ROAD TEST AND REVIEW
+969,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=vuBpDJ9rGaU,Knee Pain & Cold Weather: The TRUTH!
+971,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=2C8zYFArnKY,"The Coldest Village on Earth: Oymyakon (-71°C, -96°F)"
+973,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=R60ftl9u05g,You’re Layering WRONG for Extreme  Cold Weather (Do This Instead)
+975,pre,irelevant_fragment,0.0,,https://www.youtube.com/watch?v=zEusoJQkL8g,Personal Item Only & Cold Weather 🍀 Extreme Minimalist Packing
+982,pre,irelevant_fragment,0.0,,https://doi.org/10.1201/9781003277804-22,Advantages and Limitations of Ground-Source Heat Pump Systems
+988,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/heatpumps/comments/1pd9s9c/new_heat_pump_troubles_oh_my_pressure_floodback/,"New heat pump troubles oh my (pressure, floodback) : r/heatpumps"
+1014,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/vermont/comments/1rdhnz2/vermont_struggling_to_take_full_advantage_of_heat/,"Vermont ""struggling"" to take full advantage of heat pumps : r/vermont"

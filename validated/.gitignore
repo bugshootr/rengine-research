@@ -1,0 +1,8 @@
+.env
+.cache/
+out/
+.venv/
+.models/
+research.db
+research.db-*
+__pycache__/

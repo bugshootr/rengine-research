@@ -1,0 +1,188 @@
+"""Surse academice gratuite, fara cheie si fara email (OpenAlex, arXiv, Semantic Scholar,
+Crossref). Numarul de citari ramane doar in payload: nu intra in scorul de calitate."""
+from __future__ import annotations
+
+import re
+import xml.etree.ElementTree as ET
+
+from .base import RawResult, SearchOutcome, Source
+from ..util import keywords
+
+
+def _blocked(f) -> list[str]:
+    return [f.error] if f.error in ("http_429", "http_403", "blocked_network") else []
+
+
+class _Academic(Source):
+    kind = "academic"
+    supports_pages = True
+
+    def __init__(self, cfg: dict, http, store=None):
+        s = cfg["sources"]
+        self.http, self.store = http, store
+        self.n = int(s.get("academic_per_query", 25))
+        self.delay = float(s.get("academic_delay", 3.0))
+        self.cfg = s
+
+
+class OpenAlex(_Academic):
+    name = "openalex"
+    FIELDS = ("id,doi,display_name,publication_date,abstract_inverted_index,primary_location,"
+              "authorships,referenced_works,cited_by_count,type,open_access,best_oa_location")
+
+    @property
+    def base(self):
+        return self.cfg.get("openalex_url", "https://api.openalex.org").rstrip("/")
+
+    @staticmethod
+    def abstract(inv: dict | None) -> str:
+        if not inv:
+            return ""
+        pos = []
+        for word, idxs in inv.items():
+            for i in idxs:
+                pos.append((i, word))
+        return " ".join(w for _, w in sorted(pos))
+
+    def _to_result(self, w: dict, rank: int) -> RawResult | None:
+        loc = w.get("primary_location") or {}
+        url = w.get("doi") or loc.get("landing_page_url") or w.get("id")
+        if not url:
+            return None
+        authors = ", ".join((a.get("author") or {}).get("display_name", "")
+                            for a in (w.get("authorships") or [])[:6])
+        src = (loc.get("source") or {}).get("display_name", "")
+        oa = w.get("best_oa_location") or {}
+        oa_url = oa.get("pdf_url") or oa.get("landing_page_url") or \
+            (w.get("open_access") or {}).get("oa_url") or ""
+        return RawResult(url=url, title=w.get("display_name") or "",
+                         snippet=self.abstract(w.get("abstract_inverted_index"))[:1500],
+                         published=w.get("publication_date") or "", author=authors,
+                         rank=rank, engines=["openalex"], source_type="academic",
+                         payload={"openalex_id": w.get("id"), "venue": src,
+                                  "type": w.get("type"), "cited_by_count": w.get("cited_by_count"),
+                                  "doi": w.get("doi"), "oa_url": oa_url},
+                         refs=list(w.get("referenced_works") or [])[:60])
+
+    def search(self, query: str, page: int = 1) -> SearchOutcome:
+        data, f = self.http.get_json(f"{self.base}/works", params={
+            "search": query, "per-page": self.n, "page": page, "select": self.FIELDS},
+            interval=self.delay)
+        if data is None:
+            return SearchOutcome(error=f.error, blocked=_blocked(f))
+        res = [self._to_result(w, i) for i, w in enumerate(data.get("results") or [], 1)]
+        return SearchOutcome(results=[r for r in res if r])
+
+    def resolve(self, ids: list[str]) -> list[RawResult]:
+        """Snowballing: transforma ID-uri OpenAlex (W...) in rezultate."""
+        out = []
+        ids = [i.rsplit("/", 1)[-1] for i in ids if i]
+        for k in range(0, len(ids), 50):
+            chunk = ids[k:k + 50]
+            data, f = self.http.get_json(f"{self.base}/works", params={
+                "filter": "openalex_id:" + "|".join(chunk), "per-page": 50,
+                "select": self.FIELDS}, interval=self.delay)
+            if data is None:
+                break
+            out += [r for r in (self._to_result(w, i) for i, w in
+                                enumerate(data.get("results") or [], 1)) if r]
+        return out
+
+
+class Arxiv(_Academic):
+    name = "arxiv"
+    NS = {"a": "http://www.w3.org/2005/Atom"}
+
+    def search(self, query: str, page: int = 1) -> SearchOutcome:
+        # arXiv cere toti termenii (AND): prea multi => zero rezultate; pastram primii 4
+        kws = keywords(re.sub(r"\b(site|filetype):\S+", "", query))[:4]
+        if not kws:
+            return SearchOutcome()
+        sq = " AND ".join(f"all:{k}" for k in kws)
+        f = self.http.get(self.cfg.get("arxiv_url", "https://export.arxiv.org/api/query"),
+                          params={"search_query": sq, "start": (page - 1) * self.n,
+                                  "max_results": self.n}, interval=max(self.delay, 3.0))
+        if not f.ok:
+            return SearchOutcome(error=f.error, blocked=_blocked(f))
+        try:
+            root = ET.fromstring(f.content)
+        except ET.ParseError:
+            return SearchOutcome(error="bad_xml")
+        out = SearchOutcome()
+        for i, e in enumerate(root.findall("a:entry", self.NS), 1):
+            url = (e.findtext("a:id", "", self.NS) or "").strip()
+            if not url:
+                continue
+            pdf = next((l.get("href") for l in e.findall("a:link", self.NS)
+                        if l.get("title") == "pdf"), "")
+            out.results.append(RawResult(
+                url=url, title=" ".join((e.findtext("a:title", "", self.NS) or "").split()),
+                snippet=" ".join((e.findtext("a:summary", "", self.NS) or "").split())[:1500],
+                published=e.findtext("a:published", "", self.NS) or "",
+                author=", ".join(a.findtext("a:name", "", self.NS)
+                                 for a in e.findall("a:author", self.NS)[:6]),
+                rank=i, engines=["arxiv"], source_type="academic",
+                payload={"arxiv_id": url, "oa_url": pdf}))
+        return out
+
+
+class SemanticScholar(_Academic):
+    name = "semanticscholar"
+
+    def search(self, query: str, page: int = 1) -> SearchOutcome:
+        base = self.cfg.get("semanticscholar_url", "https://api.semanticscholar.org/graph/v1")
+        data, f = self.http.get_json(base.rstrip("/") + "/paper/search", params={
+            "query": query, "limit": self.n, "offset": (page - 1) * self.n,
+            "fields": "title,abstract,url,year,publicationDate,externalIds,venue,authors"},
+            interval=max(self.delay, 3.0))
+        if data is None:
+            return SearchOutcome(error=f.error, blocked=_blocked(f))
+        out = SearchOutcome()
+        for i, p in enumerate(data.get("data") or [], 1):
+            doi = (p.get("externalIds") or {}).get("DOI")
+            url = f"https://doi.org/{doi}" if doi else p.get("url")
+            if not url:
+                continue
+            out.results.append(RawResult(
+                url=url, title=p.get("title") or "", snippet=(p.get("abstract") or "")[:1500],
+                published=p.get("publicationDate") or str(p.get("year") or ""),
+                author=", ".join(a.get("name", "") for a in (p.get("authors") or [])[:6]),
+                rank=i, engines=["semanticscholar"], source_type="academic",
+                payload={"paperId": p.get("paperId"), "venue": p.get("venue")}))
+        return out
+
+
+class Crossref(_Academic):
+    name = "crossref"
+
+    def search(self, query: str, page: int = 1) -> SearchOutcome:
+        base = self.cfg.get("crossref_url", "https://api.crossref.org").rstrip("/")
+        data, f = self.http.get_json(base + "/works", params={
+            "query": query, "rows": self.n, "offset": (page - 1) * self.n,
+            "select": "DOI,title,abstract,URL,issued,author,container-title,type,reference"},
+            interval=self.delay)
+        if data is None:
+            return SearchOutcome(error=f.error, blocked=_blocked(f))
+        out = SearchOutcome()
+        for i, w in enumerate((data.get("message") or {}).get("items") or [], 1):
+            doi = w.get("DOI")
+            url = f"https://doi.org/{doi}" if doi else w.get("URL")
+            if not url:
+                continue
+            parts = ((w.get("issued") or {}).get("date-parts") or [[None]])[0]
+            pub = "-".join(f"{p:02d}" if j else str(p) for j, p in enumerate(parts) if p)
+            abstract = re.sub(r"<[^>]+>", " ", w.get("abstract") or "")
+            refs = [f"https://doi.org/{r['DOI']}" for r in (w.get("reference") or [])
+                    if r.get("DOI")][:60]
+            out.results.append(RawResult(
+                url=url, title=" ".join(w.get("title") or []),
+                snippet=" ".join(abstract.split())[:1500], published=pub,
+                author=", ".join(" ".join(filter(None, [a.get("given"), a.get("family")]))
+                                 for a in (w.get("author") or [])[:6]),
+                rank=i, engines=["crossref"], source_type="academic",
+                payload={"doi": doi, "venue": " ".join(w.get("container-title") or []),
+                         "type": w.get("type")}, refs=refs))
+        return out
+
+
+ACADEMIC = {c.name: c for c in (OpenAlex, Arxiv, SemanticScholar, Crossref)}

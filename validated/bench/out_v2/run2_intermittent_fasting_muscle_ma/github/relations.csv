@@ -1,0 +1,58 @@
+a,b,kind,weight,detail
+521,529,links_to,1.0,
+521,921,links_to,1.0,
+529,521,derived_from,0.8377845187840733,84% din text apare si in sursa mai veche
+529,893,derived_from,0.6451844380456212,65% din text apare si in sursa mai veche
+529,921,cites,1.0,
+531,517,duplicate_of,1.0,text identic
+542,665,links_to,1.0,
+549,661,links_to,1.0,
+551,514,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+552,514,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+573,514,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+578,514,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+587,757,links_to,1.0,
+588,661,links_to,1.0,
+594,514,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+596,514,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+601,547,links_to,1.0,
+601,631,derived_from,0.7947252817215255,79% din text apare si in sursa mai veche
+604,646,near_duplicate_of,0.9140625,jaccard=0.91
+608,543,links_to,1.0,
+628,643,near_duplicate_of,0.9453125,jaccard=0.95
+630,632,links_to,1.0,
+634,749,near_duplicate_of,0.9765625,jaccard=0.98
+637,803,links_to,1.0,
+637,804,links_to,1.0,
+637,819,links_to,1.0,
+637,825,links_to,1.0,
+637,929,links_to,1.0,
+638,698,near_duplicate_of,0.8828125,jaccard=0.88
+639,818,links_to,1.0,
+645,804,links_to,1.0,
+650,514,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+652,514,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+654,514,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+669,514,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+695,818,links_to,1.0,
+695,921,links_to,1.0,
+698,817,links_to,1.0,
+723,529,links_to,1.0,
+723,804,links_to,1.0,
+723,814,links_to,1.0,
+723,818,links_to,1.0,
+742,817,links_to,1.0,
+742,921,links_to,1.0,
+742,929,links_to,1.0,
+758,661,links_to,1.0,
+758,757,links_to,1.0,
+803,637,derived_from,0.7011945975662304,70% din text apare si in sursa mai veche
+805,529,links_to,1.0,
+805,809,links_to,1.0,
+805,814,links_to,1.0,
+805,821,links_to,1.0,
+824,809,cites,1.0,
+840,921,links_to,1.0,
+893,521,derived_from,0.7479024140266111,75% din text apare si in sursa mai veche
+893,521,semantic_duplicate_of,1.0,100% din pasaje au echivalent
+931,698,near_duplicate_of,0.890625,jaccard=0.89

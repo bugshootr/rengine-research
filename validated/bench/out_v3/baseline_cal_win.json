@@ -1,0 +1,119 @@
+[
+ {
+  "topic": "home battery storage degradation",
+  "motor": {
+   "n": 164,
+   "labelled": 102,
+   "precision": 0.39705882352941174,
+   "ci": [
+    0.30750380497304436,
+    0.494086496005021
+   ],
+   "useful_est": 65.11764705882352,
+   "domains": 88,
+   "cells": 19
+  },
+  "buget_egal": {
+   "n": 164,
+   "labelled": 70,
+   "precision": 0.45,
+   "ci": [
+    0.33909827903025613,
+    0.5661042084564722
+   ],
+   "useful_est": 73.8,
+   "domains": 69,
+   "cells": 12
+  },
+  "capacitate_max": {
+   "n": 476,
+   "labelled": 101,
+   "precision": 0.42574257425742573,
+   "ci": [
+    0.3337753927460355,
+    0.523151628589007
+   ],
+   "useful_est": 202.65346534653466,
+   "domains": 175,
+   "cells": 17
+  }
+ },
+ {
+  "topic": "intermittent fasting muscle mass",
+  "motor": {
+   "n": 165,
+   "labelled": 102,
+   "precision": 0.5931372549019608,
+   "ci": [
+    0.4961057388424205,
+    0.6834077983679013
+   ],
+   "useful_est": 97.86764705882354,
+   "domains": 90,
+   "cells": 18
+  },
+  "buget_egal": {
+   "n": 165,
+   "labelled": 74,
+   "precision": 0.38513513513513514,
+   "ci": [
+    0.28255015908786035,
+    0.4990576187584325
+   ],
+   "useful_est": 63.5472972972973,
+   "domains": 57,
+   "cells": 17
+  },
+  "capacitate_max": {
+   "n": 517,
+   "labelled": 121,
+   "precision": 0.4049586776859504,
+   "ci": [
+    0.32172327517845634,
+    0.4940432641802188
+   ],
+   "useful_est": 209.36363636363635,
+   "domains": 135,
+   "cells": 24
+  }
+ },
+ {
+  "topic": "remote work productivity",
+  "motor": {
+   "n": 170,
+   "labelled": 84,
+   "precision": 0.7083333333333334,
+   "ci": [
+    0.6037330578197577,
+    0.7947114149585159
+   ],
+   "useful_est": 120.41666666666667,
+   "domains": 95,
+   "cells": 13
+  },
+  "buget_egal": {
+   "n": 170,
+   "labelled": 77,
+   "precision": 0.4090909090909091,
+   "ci": [
+    0.3061450948644311,
+    0.5206767394387001
+   ],
+   "useful_est": 69.54545454545455,
+   "domains": 68,
+   "cells": 11
+  },
+  "capacitate_max": {
+   "n": 553,
+   "labelled": 120,
+   "precision": 0.475,
+   "ci": [
+    0.3878193727928457,
+    0.5637316407599509
+   ],
+   "useful_est": 262.675,
+   "domains": 187,
+   "cells": 21
+  }
+ }
+]

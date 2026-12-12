@@ -1,0 +1,54 @@
+source_id,stage,reason,value,override,url,title
+9,llm,llm_no: Titlul vizează termogeneza adipoasă și cogniția în disfuncția metabolică.,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43131629,"Targeting adipose thermogenesis preserves cerebral perfusion and cognition during early metabolic dysfunction: Functional, molecular, and proteomic insights."
+17,llm,"llm_no: Protocol fără rezultate, axat pe performanța cognitivă a adolescenților.",0.0,,https://oadoi.org/10.21801/ppcrj.2022.84.4,"The Efficacy of Creatine Supplementation in Improving Cognitive Performance in Adolescents: A Phase-II, Triple-Blind, Randomized Study Protocol"
+36,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/2308.13875v1,Performance of Genetic Algorithms in the Context of Software Model Refactoring
+67,llm,"llm_no: Discută marketingul creatinei pentru femei, fără evaluarea efectelor suplimentării.",0.0,,https://finance.yahoo.com/healthcare/articles/inside-creatine-boom-brands-developing-115808560.html,Inside The Creatine Boom—How Brands Are Developing Products For Women
+70,dedup,duplicat_exact,1.0,,https://pdfs.semanticscholar.org/32bb/54803d63b8cf5763710c39d761785c81db73.pdf,"Creatine Supplementation: Effects on athletic performance, cognitive processing, and longterm health consequences. A review of the literature"
+72,pre,gunoi_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42939341,Fronto-Parietal Brain Metabolites Following Traumatic Brain Injury-A Proton MR Spectroscopy Study.
+87,llm,"llm_no: Clasează produse, fără date despre efectele creatinei asupra creșterii musculare.",0.0,,https://www.washingtonian.com/2023/03/27/best-creatine-of-2023-top-5-supplements-for-enhanced-performance-and-muscle-growth/,Best Creatine of 2023 - Top 5 Supplements for Enhanced Performance and Muscle Growth
+92,llm,"llm_no: Studiază cogniția pacienților cu scleroză multiplă, fără suplimentare cu creatină.",0.0,,https://oadoi.org/10.1212/01.WNL.0000072264.75989.B8,Cognitive performance and MR markers of cerebral injury in cognitively impaired MS patients
+104,llm,"llm_no: Promovează un alt produs nootrop, fără legătură explicită cu creatina.",0.0,,https://oadoi.org/10.17504/protocols.io.b4pxqvpn,Retro X Focus Reviews: Advanced Cognitive Enhancer - Think Faster - Be Smarter (Revolutionary Clinically - Tested Smart Pill) v1
+105,pre,gunoi_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/40800181,A child of congenital muscular dystrophy-dystroglycanopathy with a novel variant in the
+110,pre,gunoi_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/30140463,Complications in robotic urological surgeries and how to avoid them: A systematic review.
+139,pre,gunoi_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/30050301,Frontal lobe metabolic alterations in autism spectrum disorder: a
+142,dedup,aproape_identic,0.8671875,,https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1424972/full,The effects of creatine supplementation on cognitive ... - Frontiers
+143,dedup,aproape_identic,0.9375,,https://www.menshealth.com/nutrition/a73670812/creatine-cognitive-benefits/,"Creatine for Brain Health: Benefits, Risks, Dosage, and Science"
+145,pre,gunoi_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/27440150,Quantitative MRI in hypomyelinating disorders: Correlation with motor handicap.
+147,pre,gunoi_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/23889591,Neuronal toxicity of efavirenz: a systematic review.
+157,llm,"llm_no: Descrie o campanie publicitară, cu beneficii cognitive doar afirmate.",0.0,,https://wwd.com/beauty-industry-news/wellness/ciara-thorne-creatine-interview-campaign-1238115903/,EXCLUSIVE: Ciara Fronts Supplement Brand Thorne's Latest Campaign Highlighting the Benefits of Creatine
+160,pre,gunoi_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/17162149,Novel OCRL1 mutations in patients with the phenotype of Dent disease.
+170,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/1002.1149v1,A Performance Study of GA and LSH in Multiprocessor Job Scheduling
+194,dedup,duplicat_exact,1.0,,https://www.psychologytoday.com/us/blog/feed-your-brain/202608/is-creatine-the-next-big-thing-for-brain-health,Is Creatine the Next Big Thing for Brain Health?
+203,llm,"llm_no: Descrie tendințe comerciale, formate și lansări de produse cu creatină.",0.0,,https://www.nutraingredients.com/Article/2026/07/23/sports-performance-launches-focus-on-creatine-format-and-flavor/,"Sports performance launches focus on creatine, format and flavor"
+207,llm,"llm_no: Prezintă alternative pentru hipertrofie, folosind creatina doar ca reper.",0.0,,https://totalshape.com/supplements/creatine-alternatives/,The Best Creatine Alternatives For Muscle Building & Energy
+210,llm,"llm_no: Prezintă alternative la creatină, cu o afirmație cognitivă incidentală.",0.0,,https://www.garagegymreviews.com/creatine-alternatives,The Best Creatine Alternatives That Help with Muscle Growth
+227,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/1907.02664v2,Data Encoding for Byzantine-Resilient Distributed Optimization
+228,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/1110.5626v1,Constraints on dark energy from H II starburst galaxy apparent magnitude versus redshift data
+230,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/2510.21391v1,TerraGen: A Unified Multi-Task Layout Generation Framework for Remote Sensing Data Augmentation
+238,llm,llm_no: Prezintă vânzările și profilul cumpărătorilor de creatină.,0.0,,https://medicalxpress.com/news/2025-09-women-older-adults-sales-creatine.html,Women and older adults are driving sales of creatine higher
+240,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/2010.16064v1,A 20 Gbps Data Transmitting ASIC with PAM4 for Particle Physics Experiments
+243,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/1302.5721v3,Analyzing complex functional brain networks: fusing statistics and network science to understand the brain
+252,pre,gunoi_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/26402632,Magnetic Resonance Spectroscopy in Alzheimer's Disease: Systematic Review and Meta-Analysis.
+254,pre,gunoi_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/26170124,Viability assessment of magnetic resonance spectroscopy for the detection of minimal hepatic encephalopathy severity.
+265,dedup,duplicat_exact,1.0,,https://oadoi.org/10.1101/2023.04.05.23288194,The effects of creatine supplementation on cognitive performance - a randomised controlled study
+274,pre,gunoi_fragment,0.0,,https://pmc.ncbi.nlm.nih.gov/articles/PMC9999677/,Checking your browser - reCAPTCHA
+277,dedup,redundant_semantic,1.0,,https://www.mdpi.com/2072-6643/14/5/921,Effects of Creatine Supplementation on Brain Function and Health - MDPI
+278,dedup,redundant_semantic,1.0,,https://link.springer.com/article/10.1007/s40279-023-01870-9,"""Heads Up"" for Creatine Supplementation and its ... - Springer"
+287,dedup,duplicat_exact,1.0,,https://oadoi.org/10.3390/nu17243831,"Effects of Creatine Monohydrate Loading on Sleep Metrics, Physical Performance, Cognitive Function, and Recovery in Physically Active Men: A Randomized, Double-Blind, Placebo-Controlled, Crossover …"
+291,dedup,aproape_identic,0.921875,,https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1424972/pdf,The effects of creatine supplementation on cognitive ... - Frontiers
+299,llm,"llm_no: Promovează un produs, fără date concrete despre stabilitate sau efecte.",0.0,,https://nypost.com/dispatch/the-chemistry-of-performance-why-ka-exs-creatine-booster-is-the-only-stable-choice/,The chemistry of performance: Why KA-EX's Creatine EAA+ Booster is the only stable choice
+308,pre,gunoi_fragment,0.0,,https://pmc.ncbi.nlm.nih.gov/articles/PMC7916590/,Checking your browser - reCAPTCHA
+309,dedup,duplicat_exact,1.0,,https://www.psychologytoday.com/us/blog/the-modern-brain/202311/should-you-take-creatine-to-boost-your-brain,Should You Take Creatine to Boost Your Brain? - Psychology Today
+319,llm,llm_no: Descrie popularitatea suplimentului și doar menționează interesul pentru sănătatea cognitivă.,0.0,,https://www.uclahealth.org/news/article/why-everyones-talking-about-creatine,Why everyone's talking about creatine - UCLA Health
+321,dedup,duplicat_exact,1.0,,https://www.psychologytoday.com/au/blog/feed-your-brain/202608/is-creatine-the-next-big-thing-for-brain-health,Is Creatine the Next Big Thing for Brain Health?
+334,dedup,duplicat_exact,1.0,,https://www.psychologytoday.com/us/blog/the-modern-brain/202408/creatine-for-brain-energy,Creatine for Brain Energy? - Psychology Today
+343,dedup,duplicat_exact,1.0,,https://www.discoveryjournals.org/medicalscience/current_issue/v29/n155/e12ms3516.pdf,"PDF Creatine Supplementation: Effects on athletic performance, cognitive ..."
+346,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/2001.01988v3,Implementing version control with Git and GitHub as a learning objective in statistics and data science courses
+347,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/2306.04338v1,Changing Data Sources in the Age of Machine Learning for Official Statistics
+348,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/1207.6076v3,Equivalence of distance-based and RKHS-based statistics in hypothesis testing
+349,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/0712.2115v1,A statistical framework for the analysis of microarray probe-level data
+357,pre,gunoi_fragment,0.0,,http://arxiv.org/abs/2610.09668v2,Statistical Oceanography of Profiling Floats and Surface Drifters
+360,dedup,duplicat_exact,1.0,,https://doi.org/10.31435/ijitss.3(47).2025.3546,SUPPLEMENTING BOTH MUSCLES AND THE BRAIN: A LITERATURE REVIEW ON THE POTENTIAL OF CREATINE SUPPLEMENTATION IN COGNITIVE PERFORMANCE IN SELECTED DEMOGRAPHIC SUBGROUPS
+361,dedup,duplicat_exact,1.0,,https://doi.org/10.12775/qs.2025.58.58256,"The Impact of Creatine Supplementation on Physical Performance, Cognitive Functions, and Safety – A Literature Review"
+404,dedup,duplicat_exact,1.0,,https://doi.org/10.3389/fnut.2026.1716285,Commentary: The effects of creatine supplementation on cognitive function in adults: a systematic review and meta-analysis
+449,llm,"llm_no: Titlul indică un supliment vascular, iar pasajul conține doar navigare.",0.0,,https://github.com/ruceeilleux/https-evaherbalist.com-vascular-x-supplement-,ruceeilleux/https-evaherbalist.com-vascular-x-supplement-

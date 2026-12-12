@@ -1,0 +1,313 @@
+[
+ {
+  "run_id": 1,
+  "topic": "standing desk health effects",
+  "objective": "Do standing desks reduce health risks or improve health outcomes compared with sitting desks?",
+  "stop": "budget_queries",
+  "selection_precision": {
+   "estimate": 0.9017857142857143,
+   "n": 46,
+   "ci": [
+    0.7830661586716683,
+    0.9592856117369863
+   ],
+   "population": 58,
+   "strata": {
+    "rang_1/3": [
+     0.875,
+     16,
+     20
+    ],
+    "rang_2/3": [
+     0.96875,
+     16,
+     20
+    ],
+    "rang_3/3": [
+     0.8571428571428571,
+     14,
+     18
+    ]
+   }
+  },
+  "false_reject_rate": {
+   "estimate": 0.34115884115884115,
+   "n": 47,
+   "ci": [
+    0.2039520381739899,
+    0.4616761088552146
+   ],
+   "population": 154,
+   "strata": {
+    "dedup:aproape_identic": [
+     0.0,
+     2,
+     3
+    ],
+    "llm:llm_no": [
+     0.0,
+     12,
+     41
+    ],
+    "pre:gunoi_fragment": [
+     0.0,
+     15,
+     51
+    ],
+    "content:gunoi_continut": [
+     1.0,
+     3,
+     11
+    ],
+    "dedup:redundant_semantic": [
+     0.9230769230769231,
+     13,
+     45
+    ],
+    "dedup:duplicat_exact": [
+     0.0,
+     2,
+     3
+    ]
+   }
+  },
+  "coverage_evidence_precision": {
+   "estimate": 0.7176108374384237,
+   "n": 31,
+   "ci": [
+    0.5340734004245933,
+    0.8390437928156713
+   ],
+   "population": 290,
+   "strata": {
+    "recommendations": [
+     0.8571428571428571,
+     7,
+     64
+    ],
+    "experiences": [
+     0.0,
+     5,
+     44
+    ],
+    "evidence": [
+     0.8333333333333334,
+     12,
+     117
+    ],
+    "comparisons": [
+     0.75,
+     4,
+     37
+    ],
+    "criticism": [
+     1.0,
+     3,
+     28
+    ]
+   }
+  },
+  "conclusion_support": {
+   "estimate": 1.0,
+   "n": 7,
+   "ci": [
+    0.6456611570247934,
+    1.0
+   ],
+   "population": 7,
+   "strata": {
+    "conclusion": [
+     1.0,
+     7,
+     7
+    ]
+   }
+  },
+  "cells": {
+   "covered": 24,
+   "gap": 16,
+   "thin": 9
+  },
+  "coverage_adjusted": 0.3514828591535137,
+  "funnel": {
+   "raw": 631,
+   "unique": 382,
+   "complete": 114,
+   "selected": 58,
+   "rejected": 154
+  },
+  "claims": {
+   "1": 196
+  },
+  "conclusion_independence": [
+   11,
+   10,
+   8,
+   6,
+   11,
+   1,
+   6
+  ]
+ },
+ {
+  "run_id": 2,
+  "topic": "heat pump cold climate performance",
+  "objective": "How well do air-source heat pumps perform in cold climates, and what limits their efficiency?",
+  "stop": "budget_queries",
+  "selection_precision": {
+   "estimate": 0.7841456582633053,
+   "n": 44,
+   "ci": [
+    0.6424753529474897,
+    0.8800824210400023
+   ],
+   "population": 85,
+   "strata": {
+    "rang_1/3": [
+     0.8666666666666667,
+     15,
+     29
+    ],
+    "rang_2/3": [
+     0.7666666666666667,
+     15,
+     29
+    ],
+    "rang_3/3": [
+     0.7142857142857143,
+     14,
+     27
+    ]
+   }
+  },
+  "false_reject_rate": {
+   "estimate": 0.04802259887005649,
+   "n": 43,
+   "ci": [
+    0.012848990317319689,
+    0.15455775923863058
+   ],
+   "population": 59,
+   "strata": {
+    "pre:gunoi_fragment": [
+     0.0,
+     8,
+     11
+    ],
+    "llm:llm_no": [
+     0.037037037037037035,
+     27,
+     36
+    ],
+    "dedup:redundant_semantic": [
+     0.5,
+     2,
+     3
+    ],
+    "content:gunoi_continut": [
+     0.0,
+     2,
+     3
+    ],
+    "dedup:aproape_identic": [
+     0.0,
+     2,
+     3
+    ],
+    "dedup:duplicat_exact": [
+     0.0,
+     2,
+     3
+    ]
+   }
+  },
+  "coverage_evidence_precision": {
+   "estimate": 0.5947232947232947,
+   "n": 30,
+   "ci": [
+    0.42320052498273836,
+    0.7540960567391659
+   ],
+   "population": 370,
+   "strata": {
+    "recommendations": [
+     1.0,
+     4,
+     44
+    ],
+    "experiences": [
+     0.2857142857142857,
+     14,
+     167
+    ],
+    "professional": [
+     1.0,
+     2,
+     22
+    ],
+    "criticism": [
+     1.0,
+     1,
+     17
+    ],
+    "evidence": [
+     1.0,
+     5,
+     62
+    ],
+    "overview": [
+     0.0,
+     1,
+     17
+    ],
+    "comparisons": [
+     0.6666666666666666,
+     3,
+     41
+    ]
+   }
+  },
+  "conclusion_support": {
+   "estimate": 0.875,
+   "n": 8,
+   "ci": [
+    0.5291051942301386,
+    0.9775830911367038
+   ],
+   "population": 8,
+   "strata": {
+    "conclusion": [
+     0.875,
+     8,
+     8
+    ]
+   }
+  },
+  "cells": {
+   "covered": 29,
+   "gap": 9,
+   "thin": 11
+  },
+  "coverage_adjusted": 0.3519790927954193,
+  "funnel": {
+   "raw": 659,
+   "unique": 352,
+   "complete": 125,
+   "selected": 85,
+   "rejected": 59
+  },
+  "claims": {
+   "1": 278
+  },
+  "conclusion_independence": [
+   5,
+   6,
+   4,
+   9,
+   7,
+   7,
+   8,
+   7
+  ]
+ }
+]

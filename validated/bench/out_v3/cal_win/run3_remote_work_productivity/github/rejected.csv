@@ -1,0 +1,184 @@
+source_id,stage,reason,value,override,url,title
+179,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2005.07866v1,Byzantine-Resilient SGD in High Dimensions on Heterogeneous Data
+180,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1907.02664v2,Data Encoding for Byzantine-Resilient Distributed Optimization
+181,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1110.5626v1,Constraints on dark energy from H II starburst galaxy apparent magnitude versus redshift data
+183,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2411.15497v3,AeroGen: Enhancing Remote Sensing Object Detection with Diffusion-Driven Data Generation
+184,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2010.16064v1,A 20 Gbps Data Transmitting ASIC with PAM4 for Particle Physics Experiments
+188,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1302.5721v3,Analyzing complex functional brain networks: fusing statistics and network science to understand the brain
+306,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2507.11773v2,Small Data Explainer -- The impact of small data methods in everyday life
+307,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2001.01988v3,Implementing version control with Git and GitHub as a learning objective in statistics and data science courses
+309,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1910.04267v5,"Subspace Estimation from Unbalanced and Incomplete Data Matrices: $\ell_{2,\infty}$ Statistical Guarantees"
+947,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2508.11919v3,TimeSenCLIP: A Time Series Vision-Language Model for Remote Sensing
+948,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43172380,Interfacial Charge Regulation in Mesoporous CuCdS
+950,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43166228,Stepped-care eHealth CBT-I for schoolteachers with sleep disturbance and psychological distress: A randomized controlled trial.
+951,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1903.09469v1,Aggregated Deep Local Features for Remote Sensing Image Retrieval
+952,content,irelevant_continut,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43165918,Remote work and healthcare utilization among employees aged 50 and older in the UK: A longitudinal study.
+953,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2403.19646v3,Change-Agent: Towards Interactive Comprehensive Remote Sensing Change Interpretation and Analysis
+954,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43163434,Paraneoplastic Polyneuritis Cranialis Associated With Breast Carcinoma: A Case Report.
+959,content,irelevant_continut,0.0,,https://oadoi.org/10.5753/cibse.2025.35333,How do software engineers perceive their productivity when working remotely?
+971,pre,irelevant_fragment,0.0,,https://www.psychologytoday.com/ie/blog/intentional-insights/202303/the-surprising-truth-about-remote-work-productivity,The Surprising Truth About Remote Work Productivity
+973,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43163245,"Improving pharmacovigilance inspection outcomes: a systematic literature review of trends, shortcomings, opportunities, and their strategic importance."
+974,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2412.02573v3,Remote Sensing SpatioTemporal Vision-Language Models: A Comprehensive Survey
+975,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43159101,Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.
+976,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2412.07195v2,A Progressive Image Restoration Network for High-order Degradation Imaging in Remote Sensing
+977,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43156748,Coverage path planning of heterogeneous UAVs for crop remote sensing monitoring in irregular farmlands.
+978,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2309.07524v2,A Multi-scale Generalized Shrinkage Threshold Network for Image Blind Deblurring in Remote Sensing
+979,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43148658,Early stationary phase enhances U(VI) biosorption by the phosphate-solubilizing bacterium OP11: a link to extracellular polymeric substances.
+980,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1506.08670v1,Automatic Channel Network Extraction from Remotely Sensed Images by Singularity Analysis
+981,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43142989,Dynamics assessment of ecosystem service value under land use change and multi-scenario simulations based on improved evaluation method.
+982,pre,irelevant_fragment,0.0,,https://www.forbes.com/sites/joemckendrick/2026/02/05/ai-for-remote-workers-is-not-enough/,AI For Remote Workers Is Not Enough
+993,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2105.04132v2,An Attention-Fused Network for Semantic Segmentation of Very-High-Resolution Remote Sensing Imagery
+995,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43138673,A global-scale methodology for estimating chromophoric dissolved organic matter from soft-classification products.
+997,pre,irelevant_fragment,0.024394986637932416,,https://www.ncbi.nlm.nih.gov/pubmed/43131931,WFCT-Mamba: a wavelet frequency-domain enhanced mamba with cross-temporal interaction for remote sensing change detection.
+999,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43131047,Home-Based Transcranial Direct Current Stimulation in Children and Adolescents With ADHD: A Randomized Sham-Controlled Clinical Trial.
+1000,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43125897,Bisphenol A exposure alters membrane fluidity and gene expression in the Antarctic ciliate Euplotes focardii.
+1001,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43117853,OmniIR: A Bio-Inspired Network for Efficient Universal Image Restoration.
+1012,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43112658,From chronic hyper-eutrophication to extreme storm discharges: Multi-year satellite monitoring of water quality in L'Albufera de València.
+1013,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43095630,Applications of sensor-based technologies in vegetable crops: a narrative review.
+1014,pre,irelevant_fragment,0.0,,https://www.computerworld.com/article/3613161/2025-will-be-a-bad-year-for-remote-work.html,2025 will be a bad year for remote work
+1016,pre,irelevant_fragment,0.0388853536428532,,https://www.forbes.com/sites/tomaspremuzic/2025/02/28/the-real-reasons-companies-are-forcing-you-back-to-the-office/,The Real Reasons Companies Are Forcing You Back To The Office
+1028,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42963751,"Self-management of blood pressure following hypertensive pregnancy (the SNAP2 trial): a prospective, multi-centre, unblinded, randomised controlled trial protocol."
+1029,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42899214,"Green Nanoparticles in Precision Agriculture: A Critical Review of Smart Crop Management, Nano-Enabled Delivery Systems, and Sustainable Farming."
+1030,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42860277,"Sputum and oral microbiota profiles are associated with long COVID severity and phenotype post-hospitalisation: a UK multicentre, prospective cohort study."
+1031,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42811297,"From field to genome: non-lethal, on-site nanopore-only assembly of the endangered Grenada Frog (Pristimantis euphronides)."
+1032,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42746267,Remote desymmetrization of tetraoxacalix[2]arene[2]triazines enables the asymmetric synthesis of inherently chiral heteracalix[4]aromatics.
+1033,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42702495,A study on the impact of climate-adjusted greenspace exposure on mosquito-borne disease risk in Guangzhou City.
+1034,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42697140,"Neutral and ionic PFAS in coastal Antarctica: Global context, diagnostic ratios, and implications for long-range atmospheric transport."
+1036,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42664911,A field-based and engineering-linked framework for assessing carbon sequestration potential in small-scale abandoned mine restoration.
+1037,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42618830,Integrating geostatistics and landsat-8 OLI imagery for regional-scale spatial mapping and remote assessment of soil and foliar nitrogen status in citrus agroecosystem.
+1038,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42616109,"Sleep Health, Perceived Stress, and Urinary Incontinence Severity Among Women Veterans in the USA."
+1039,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42610614,Organocatalytic Enantioselective Electrophilic C-H Sulfenylation of Arenes.
+1040,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42609437,"Robotic infraclavicular approach for minimally invasive neck dissection: an evaluation of safety, oncologic efficacy, and learning curve dynamics in head and neck cancer surgery."
+1041,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42549652,Non-Local Electronic Perturbation at Low-Coordinated Ru Sites Boosts N
+1042,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42529271,Site-Enriched Quinoline Covalent Organic Frameworks for Selective Palladium Recovery under Acidic Radioactive Media.
+1043,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42502799,"X-ray crystal structures of the cannabinoid synthases CBCAS, CBDAS and THCAS."
+1045,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42456795,"Three catalytic frameworks, one engineering logic: Bottlenecks and design levers in pesticide-degrading hydrolases."
+1046,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42433891,Proximal policy optimization integrated with Bayesian optimization for stand structure optimization in
+1053,pre,irelevant_fragment,0.021396715051831224,,https://www.ncbi.nlm.nih.gov/pubmed/42919261,Questioning the cost of convenience: a mixed methods study of the impact of a telehealth service delivery on pharmacists' work.
+1054,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42865736,"Multi-scale lodging in rice and wheat: bridging biomechanical traits, phenotypic detection, and intelligent harvesting systems."
+1055,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42829355,Hyperspectral imaging-based early stress and disease detection for sustainable crop management.
+1058,pre,irelevant_fragment,0.0,,https://www.bls.gov/productivity/articles-and-research/remote-work/productivity-and-remote-work.htm,Productivity and Remote Work - U.S. Bureau of Labor Statistics
+1065,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42815207,Advanced dressings and growth factors in surgical wound healing of diabetic patients: A narrative review of nursing implications.
+1066,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42761300,Objective Assessment of Ideomotor Limb Apraxia Using Markerless Computer Vision and Machine Learning: A Proposed Framework and Validation Design.
+1068,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42609215,Explainable hybrid deep learning framework with Grad-CAM for heartbeat-level arrhythmia classification.
+1072,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42556033,From boundary delineation to causal interpretation in wetland mapping: HRU-scale wetland identification and evolution mechanisms from a hydrological connectivity perspective.
+1073,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42537256,Explaining the spatial heterogeneity in soil-rice yield interactions via a hybrid interpretable machine learning and spatial analysis framework.
+1074,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42437537,A systematic review of forward simulation-based methods for point-source water pollution localization.
+1075,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42425689,Indoor environmental conditions correlate with the microbial landscape of food production facilities across space and time.
+1076,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42354117,"Deciphering ""False Maturity"" in Mountain Coffee: A Multimodal Hyperspectral Framework for Non-Destructive Sugar Content Assessment."
+1077,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42311981,Advancements in smart healthcare in emergency trauma care: from intelligent triage to prognostic prediction.
+1079,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42197718,"Climate-Driven Redistribution of Early-Spring Ephemeral Plant Communities in Cold Arid Deserts: Evidence from the Gurbantunggut Desert, China."
+1081,pre,irelevant_fragment,0.0,,https://www.hbs.edu/faculty/Pages/item.aspx?num=66633,The Rise of Remote Work: Evidence on Productivity and Preferences from Firm and Worker Surveys
+1086,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42164777,Trait-based modeling of buffalograss seed yield using UAV-derived plant height and canopy nitrogen concentration.
+1087,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42105423,A novel three-step biologically informed ocean partitioning strategy: insights from toxigenic phytoplankton in a coastal upwelling system.
+1088,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42021972,Food's future: sustainability and agricultural robotics.
+1098,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2606.21863v2,Prompt-Calibrated SAM 3 for Open-Vocabulary Remote Sensing Semantic Segmentation
+1099,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1603.06201v2,A Survey on Object Detection in Optical Remote Sensing Images
+1101,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2310.06931v1,SAILing CAVs: Speed-Adaptive Infrastructure-Linked Connected and Automated Vehicles
+1102,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2602.00110v2,Observing Health Outcomes Using Remote Sensing Imagery and Geo-Context Guided Visual Transformer
+1103,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2603.15497v1,Real-Time Oriented Object Detection Transformer in Remote Sensing Images
+1104,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1709.00308v2,"A Comprehensive Survey of Deep Learning in Remote Sensing: Theories, Tools and Challenges for the Community"
+1110,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2005.07232v2,DiResNet: Direction-aware Residual Network for Road Extraction in VHR Remote Sensing Images
+1112,content,irelevant_continut,0.08520794768984384,,https://www.psychologytoday.com/us/blog/mindful-leadership/202308/remote-work-is-less-productive-study,Remote Work Is Less Productive: Study - Psychology Today
+1117,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/41877793,Hybrid GAN-LSTM framework for diabetic foot ulcer image synthesis and automated diagnosis.
+1118,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/41788881,Construction and validation of a multi-function artificial intelligence-assisted system for pressure injury recognition.
+1122,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/35746285,QADI as a New Method and Alternative to Kappa for Accuracy Assessment of Remote Sensing-Based Image Classification.
+1123,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/35475503,Individuals' Perceptions as a Substitute for Guidelines and Evidence: Interview Study Among Clinicians on How They Choose Between In-Person and Remote Consultation.
+1124,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/32515258,Spring in London with Covid-19: a personal view.
+1125,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/29092713,Randomized controlled trial and economic evaluation of nurse-led group support for young mothers during pregnancy and the first year postpartum versus usual care.
+1133,pre,irelevant_fragment,0.0,,https://thedigitalprojectmanager.com/tools/best-productive-alternatives/,10 Best Productive Alternatives Reviewed in 2026 - The Digital Project ...
+1136,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43064629,Transitioning From Intravenous to Oral Opioids for Cancer Pain: A Comparative Study of a Day Treatment Unit (DTU) Model and Inpatient Care.
+1137,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43062749,Assessment of Carbon Emissions in a Study of Medical Drones Versus Standard Delivery Methods for Antiretroviral Therapy Delivery in Uganda: A Protocol.
+1138,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43033660,Prioritising forest protection and restoration using alternative scenarios of intactness.
+1139,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42996543,ALSA-CNN-transformer: audio depression detection using hybrid attention and multi-scale feature fusion.
+1142,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42953458,Intermuscular Posterolateral Minimally Invasive Open Approach Revisited: Spectrum of Applications and Stabilization Outcomes.
+1143,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42849038,Cost and Data Quality Impact of Fraud Mitigation in Online Research: Framework Application and Evaluation Study.
+1144,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42838874,Nursing Responses to Digital Pain Reports After Ambulatory Surgery: A Scoping Review.
+1145,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42761760,Real-world CAN bus dataset for agricultural tractor block load cycle characterization.
+1149,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42743716,Chlorophyll inversion in walnut leaves based on improved spectral indices and texture features.
+1150,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42733708,A prototype-augmented few-shot segment anything model for field phenotyping of lettuce germplasm from UAV imagery.
+1151,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42659825,Analytical advances in citrus disease detection: Conventional molecular assays and emerging analytical technologies.
+1152,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42542030,Could wastewater and clinical surveillance address blind spots in antimicrobial use and AMR? - Evidence from Australia's Northern Territory.
+1153,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42537310,Paying the price of distance: Financial cost and carbon footprint analyses for neurosurgical follow-up in remote pacific Islands.
+1154,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42500475,The limits of sustainability of peat as a soilless media for agriculture.
+1157,pre,irelevant_fragment,0.0,,https://www.usatoday.com/story/money/columnist/2025/03/25/how-to-maintain-high-performance-remote-work/82594055007/,How to be productive in a remote work environment: Ask HR
+1158,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42365798,Sustainable intensification of Brazilian pastures reconciles food security with large-scale soil carbon sequestration.
+1159,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42310732,Design of a randomized controlled trial comparing hybrid care with standard care for people with pulmonary fibrosis.
+1172,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43075021,Fine-grained sugarcane varietal classification using high-resolution PRSS-1 satellite imagery: a field-validated dataset and a spatial context-aware deep learning framework.
+1173,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43051868,Social and territorial barriers to healthcare access and care resolutiveness in quilombola communities of the Brazilian Amazon.
+1174,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43035634,Robotic-assisted versus conventional neck dissection for oral cavity cancer: a systematic review and meta-analysis.
+1175,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/43025282,Assessing the health and economic burden of sick leave associated with long-term fine particulate matter exposure: a 13-year analysis using German health claims data.
+1176,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42954219,[The characteristics of the system of target training of medical personnel in the Siberian and the Far Eastern Federal Okrugs].
+1177,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42896150,Practice Effects on Repeated Self-Administered Digital Cognitive Assessments in Cognitively Intact Older Adults from the Framingham Heart Study: Longitudinal Observational Study.
+1181,pre,irelevant_fragment,0.0,,https://www.wsj.com/podcasts/the-journal/the-data-is-in-on-work-from-home/81ac3485-dbf0-42ef-bb65-3a3fdb224f51,The Data Is In on Work From Home
+1186,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42870990,GEDI canopy cover assessment using airborne LiDAR across eco-climate regions of the United States.
+1187,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42857009,Reported time savings and telephone consultation use in polish primary care: a national random sample survey.
+1188,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42856893,Socio-demographic factors associated with health conditions and treatment-seeking choices in border communities of Ogun state Nigeria: a cross-sectional study.
+1189,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42820027,Video-Assisted Simulation with Audience Response (VASAR): An Educationally Efficient and Scalable Model for Medical Education Simulation.
+1190,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42798630,Pattern recognition and spatial differentiation of built environment around urban sports facilities from perspective of facility hierarchy: a case study of Changsha city.
+1191,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42765900,Eye Tracking in Visuoperceptual Diagnostic Tasks in Health Care: A Scoping Review and Thematic Synthesis With Implications for Speech-Language Pathology.
+1192,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42726779,Feasibility and Acceptability of Useful Field of View Cognitive Training in Adolescent Athletes: Pilot Pre-Post Study.
+1193,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42718749,"Longitudinal national surveys reflect steady challenges for AIDS drug assistance programs, 2017-2024."
+1195,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42714058,Continuous Cross-Modal Vector Field Learning for Hyperspectral and LiDAR Land-Cover Classification.
+1196,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42665584,"Semi-automated object-based image analysis for peri-urban land use/cover classification using WorldView-3 imagery of Mankweng, South Africa."
+1197,pre,irelevant_fragment,0.0,,https://www.ncbi.nlm.nih.gov/pubmed/42636626,Biological invasions Erode China's forest carbon stocks: Spatiotemporal expansion and edge preferences of Pine Wilt Disease.
+1203,pre,irelevant_fragment,0.0,,https://www.forbes.com/councils/forbestechcouncil/2024/07/24/the-surprisingly-rosy-future-of-remote-work/,The Surprisingly Rosy Future Of Remote Work
+1218,pre,irelevant_fragment,0.0,,https://oadoi.org/10.1109/ictke62841.2024.10787166,Bridging Decision Tree Modeling and Process Mining for Enhanced Remote Work Productivity Insights During COVID-19
+1219,pre,irelevant_fragment,0.0,,https://oadoi.org/10.21275/sr26626203250,"The Long-Term Impact of Permanent Remote Work on Productivity, Creativity, and Well-Being in Technology Sectors"
+1221,pre,irelevant_fragment,0.0033943422476975125,,https://www.lse.ac.uk/geography-and-environment/events/2026/remote-work-and-productivity-which-uk-firms-benefit-and-why,Remote work and productivity: which UK firms benefit and why
+1227,pre,irelevant_fragment,0.0,,https://www.forbes.com/sites/carolinecastrillon/2025/06/04/5-strategies-to-prevent-social-isolation-when-working-remotely/,Remote Work Loneliness: 5 Strategies To Stay Connected In 2025
+1237,pre,irelevant_fragment,0.0,,https://www.forbes.com/sites/adiaharveywingfield/2025/05/15/remote-work-vs-return-to-office-2025/,Return To Office Is Back. Why Is Remote Work Still Controversial?
+1241,pre,irelevant_fragment,0.0,,https://www.forbes.com/councils/forbesbusinesscouncil/2024/04/02/beyond-productivity-how-businesses-can-measure-and-act-on-what-matters/,Beyond Productivity: How Businesses Can Measure And Act On What Matters
+1252,pre,irelevant_fragment,0.0,,https://www.forbes.com/sites/katewieczorek/2025/12/28/why-remote-work-still-faces-resistance-debunking-the-top-3-myths/,Why Remote Work Still Faces Resistance: Debunking The Top 3 Myths
+1265,pre,irelevant_fragment,0.0,,https://www.forbes.com/sites/lizelting/2024/12/12/how-businesses-can-navigate-the-remote-work-debate-according-to-research/,"How Businesses Can Navigate The Remote Work Debate, According To Research"
+1269,pre,irelevant_fragment,0.0,,https://www.forbes.com/sites/rachelwells/2024/09/19/amazon-forces-rto-5-days-a-week-why-do-companies-fear-remote-work/,Amazon Forces RTO 5 Days A Week—Why Do Companies Fear Remote Work?
+1271,content,irelevant_continut,0.054756118493900496,,https://www.psychologytoday.com/us/blog/intentional-insights/202303/the-surprising-truth-about-remote-work-productivity,The Surprising Truth About Remote Work Productivity
+1297,pre,irelevant_fragment,0.0,,https://www.uscareerinstitute.edu/blog/50-eye-opening-remote-work-statistics-for-2024,50 Eye-Opening Remote Work Statistics for 2024 - USCI
+1305,content,irelevant_continut,0.0,,https://nva.sikt.no/registration/019fdbfc970e-57e2ee64-723c-4312-a978-99dd14d8da04,Impact Of Leadership on Productivity in Remote Work Setting: A scoping Review.
+1310,pre,irelevant_fragment,0.0,,https://doi.org/10.6084/m9.figshare.32801997,The Impact of Remote Work on Employee Engagement and Productivity: A Systematic Review and Theoretical Synthesis
+1313,content,irelevant_continut,0.0,,https://doi.org/10.62019/p997xk71,Remote Work and Its Impact on Employee Productivity and Organizational Culture: A Review of Post-Pandemic Business Practices
+1314,content,irelevant_continut,0.0,,https://osuva.uwasa.fi/handle/11111/20599,Productivity in Remote and Hybrid Work : A Review of Post-Pandemic Perspectives in Kathmandu's IT Industry
+1319,pre,irelevant_fragment,0.0,,https://doi.org/10.2196/34607,Peer Review of “Influence of the COVID-19 Lockdown on the Physical and Psychosocial Well-being and Work Productivity of Remote Workers: Cross-sectional Correlational Study”
+1320,pre,irelevant_fragment,0.0,,https://doi.org/10.2196/34608,Peer Review of “Influence of the COVID-19 Lockdown on the Physical and Psychosocial Well-being and Work Productivity of Remote Workers: Cross-sectional Correlational Study”
+1321,pre,irelevant_fragment,0.0,,https://doi.org/10.2196/preprints.34607,Peer Review of “Influence of the COVID-19 Lockdown on the Physical and Psychosocial Well-being and Work Productivity of Remote Workers: Cross-sectional Correlational Study” (Preprint)
+1323,pre,irelevant_fragment,0.0,,https://doi.org/10.2196/34609,Authors' Responses to Peer Review of “Influence of the COVID-19 Lockdown on the Physical and Psychosocial Well-being and Work Productivity of Remote Workers: Cross-sectional Correlational Study”
+1328,pre,irelevant_fragment,0.0,,https://github.com/Zen-Open-Source/PasteLocal,Zen-Open-Source/PasteLocal
+1332,content,irelevant_continut,0.10492435470518176,,https://github.com/fayzan101/RemoteWorkTracker-Frontend,fayzan101/RemoteWorkTracker-Frontend
+1333,content,irelevant_continut,0.0,,https://github.com/brandonresearch/holistic-evaluation-of-remote-work-productivity-across-geographic-contexts,brandonresearch/holistic-evaluation-of-remote-work-productivity-across-geographic-contexts
+1336,pre,irelevant_fragment,0.0,,https://github.com/David9893-Data/Impact-of-Remote-Work-on-Mental-Health-and-Productivity,David9893-Data/Impact-of-Remote-Work-on-Mental-Health-and-Productivity
+1337,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1705.05791v3,Exoplanet Biosignatures: A Review of Remotely Detectable Signs of Life
+1342,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2104.02410v5,Using Voice and Biofeedback to Predict User Engagement during Product Feedback Interviews
+1344,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1709.05912v2,Estimating regional ground-level PM2.5 directly from satellite top-of-atmosphere reflectance using deep learning
+1345,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2506.06348v1,Multi-Platform Methane Plume Detection via Model and Domain Adaptation
+1347,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/1409.7320v1,Highlights in the Study of Exoplanet Atmospheres
+1349,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2511.07719v2,Operational machine learning for remote spectroscopic detection of CH$_{4}$ point sources
+1350,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2207.04800v1,Chemistry of comet atmospheres
+1351,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2605.00367v2,"Flow matching for Sentinel-2 super-resolution: implementation, application, and implications"
+1379,pre,irelevant_fragment,0.0,,https://github.com/Craig-Ceslinger/Helpful-Coronavirus-Homeschooling-Tips-for-Parents,Craig-Ceslinger/Helpful-Coronavirus-Homeschooling-Tips-for-Parents
+1382,dedup,duplicat_exact,1.0,,https://doi.org/10.1257/rct.12002-1.0,Remote work and team productivity
+1387,pre,irelevant_fragment,0.0,,https://doi.org/10.2139/ssrn.5678087,Predicting The Employee Productivity In Remote Work Environments
+1391,pre,irelevant_fragment,0.0,,https://doi.org/10.21275/sr26521161858,The Impact of Remote Work on Commercial Real Estate Prices and Urban Productivity
+1413,content,irelevant_continut,0.038679062556946184,,https://github.com/pr0d1r2/polish_remote_it_worker_survey,pr0d1r2/polish_remote_it_worker_survey
+1415,pre,irelevant_fragment,0.0,,https://github.com/smosharof/RemoteWorkPattern,smosharof/RemoteWorkPattern
+1416,content,irelevant_continut,0.1738103601433602,,https://github.com/CryptoJym/future-work-insights,CryptoJym/future-work-insights
+1417,pre,irelevant_fragment,0.019966098671885573,,https://github.com/jet-insights-llc/Rise-of-Remote-Work,jet-insights-llc/Rise-of-Remote-Work
+1419,pre,irelevant_fragment,0.0,,https://github.com/AlicanKaya192/AI-Jobs-Market-2025-2026-Salaries,AlicanKaya192/AI-Jobs-Market-2025-2026-Salaries
+1423,pre,irelevant_fragment,0.0,,http://rave.ohiolink.edu/etdc/view?acc_num=case1459176938,REMOTE AND ON-SITE KNOWLEDGE WORKER PRODUCTIVITY AND ENGAGEMENT: A COMPARATIVE STUDY OF THE EFFECT OF VIRTUAL INTENSITY AND WORK LOCATION PREFERENCE
+1424,content,irelevant_continut,0.23819299338920405,,https://doi.org/10.1016/j.orgdyn.2023.100981,Should employees be required to return to the office?
+1439,content,irelevant_continut,0.0,,https://doi.org/10.24251/hicss.2021.087,The Secret to Remote Work — Results of a Case Study with Dyadic Interviews
+1448,pre,irelevant_fragment,0.0,,https://www.reddit.com/r/work/comments/1b5tkej/what_problems_do_you_have_with_working_from_home/,What problems do you have with working from home? : r/work
+1452,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2601.01213v1,Promptable Foundation Models for SAR Remote Sensing: Adapting the Segment Anything Model for Snow Avalanche Segmentation
+1453,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2004.02099v1,Learning and Recognizing Archeological Features from LiDAR Data
+1456,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2505.17782v4,"Thalia: A Global, Multi-Modal Dataset for Volcanic Activity Monitoring"
+1459,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2006.14603v1,Extension of the INFN Tier-1 on a HPC system
+1460,pre,irelevant_fragment,0.015138447067525802,,http://arxiv.org/abs/2204.11301v1,Satellite Image Time Series Analysis for Big Earth Observation Data
+1461,pre,irelevant_fragment,0.0,,http://arxiv.org/abs/2207.11166v2,METER-ML: A Multi-Sensor Earth Observation Benchmark for Automated Methane Source Mapping
+1476,pre,irelevant_fragment,0.0,,https://github.com/muety/wakapi,muety/wakapi
+1477,pre,irelevant_fragment,0.0,,https://github.com/mehdidc/pomodoro,mehdidc/pomodoro
+1480,pre,irelevant_fragment,0.0,,https://github.com/noahgift/devml,noahgift/devml
+1481,pre,irelevant_fragment,0.0,,https://github.com/yuka-friends/Windrecorder,yuka-friends/Windrecorder
+1484,pre,irelevant_fragment,0.02249869914044733,,https://github.com/michaelmml/Oil-Well-Productivity-SD,michaelmml/Oil-Well-Productivity-SD
+1485,pre,irelevant_fragment,0.0,,https://github.com/Enigmatrix/Cobalt,Enigmatrix/Cobalt
+1488,pre,irelevant_fragment,0.0,,https://doi.org/10.14264/244635,Occupational therapy expert opinion on work capacity : a grounded theory
+1491,pre,irelevant_fragment,0.0,,https://doi.org/10.1080/14656566.2016.1202922,Adherence to antihyperglycemic treatment: a work in progress
+1505,pre,irelevant_fragment,0.0,,https://github.com/S0FT-s/ScreenTime,S0FT-s/ScreenTime

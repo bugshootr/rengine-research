@@ -1,0 +1,172 @@
+﻿i,source_id,url,title,type,passage,label
+0,75,https://www.whalebattery.com/blog-detail/battery-degradation,"Battery Degradation Explained: Meaning, Causes, Testing, and Prevention",article,"✅ Battery Degradation Meaning and Causes✅ Battery Degradation Over Time✅ Effects of Usage, Charging, and Storage✅ Do Batteries Degrade If Not Used✅ Battery Health Checking✅ Battery Health Calculation Formula✅ Battery Degradation Rpairing and Prevention✅ Conclusion✅ FAQ Battery degradation refers to [...]",relevant
+1,365,https://www.reddit.com/r/SolarDIY/comments/1x5hl75/what_are_the_best_alternatives_to_tesla_powerwall/,What are the best alternatives to Tesla Powerwall for home battery backup in the US right now? : r/SolarDIY,forum,"Here is a bit about ... The other loads you list add up to about 2 more kWh/day. That is a total of 17 kWh of known power use. If you get a 16 kWh battery, it will come up short on meeting all of your loads. Consider installing 32 kWh of battery capacity.
+
+---",irrelevant
+2,336,https://doi.org/10.1002/est2.588,Battery degradation: Impact on economic dispatch,academic,Abstract Batteries are crucial to manage the rising share of intermittent energy sources and variability in demand. Most technoeconomic models in the literature oversimplify battery degradation representation. Accounting properly for battery degradation allows for better cost tradeoffs and optimal battery [...],partial
+3,169,https://www.reddit.com/r/FranklinWH/comments/1lqa6hs/battery_health_minimize_cycles_but_dont_charge_to/,Battery health: minimize cycles but *don't* charge to 100%? How?,forum,2 iul. 2025 ... Franklin batteries are lithium iron phosphate (LFP) which are much less susceptible to degrade from high SOC and deep draws. Calendar age ...,relevant
+4,86,https://www.solarchoice.net.au/blog/depth-of-discharge-for-solar-battery-storage/,Why depth of discharge matters in solar battery storage system ...,article,"18 nov. 2021 ... Two of the most critical factors in battery degradation are: a) the number of discharge-recharge cycles, and b) the maximum depth to which they ...",relevant
+5,295,https://www.solaxpower.com/blogs/how-long-do-solar-batteries-last.html,How Long Do Solar Batteries Last? Solar Battery Lifespan Guide,article,"June 25, 2026 How Long Do Solar Batteries Last? Solar Battery Lifespan Guide Share my #SolaXStory Many homeowners begin asking the same questions after installing energy storage: how long do home solar batteries last? And how often do solar batteries [...]",partial
+6,392,https://doi.org/10.3390/electronics15030690,Advances in Battery Technologies for Next-Generation Energy Storage Systems,academic,"Academic Editor: Fabio Corti Received: 26 December 2025 Revised: 23 January 2026 Accepted: 27 January 2026 Published: 5 February 2026 Copyright: © 2026 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the [...]",irrelevant
+7,357,https://www.epa.gov/electronics-batteries-management/battery-energy-storage-systems-main-considerations-safe,Battery Energy Storage Systems: Main Considerations for Safe ...,docs,"Battery Energy Storage Systems: Main Considerations for Safe Installation and Incident Response Battery Energy Storage Systems, or BESS, help stabilize electrical grids by providing steady power flow despite fluctuations from inconsistent generation of renewable energy sources and other disruptions. While [...]",irrelevant
+8,330,https://doi.org/10.21203/rs.3.rs-2993839/v1,It starts at home: consumer acceptance of battery storage and response to prosumer models,academic,"2.1 Battery storage, the prosumer and new business models Consistent with government policy in many countries, battery storage is an energy storage technology that uses chemicals to absorb and release energy on demand (Australian Renewable Energy Agency (ARENA), 2022). Coupling [...]",irrelevant
+9,89,https://energyanalytics.org/research/the-battery-storage-delusion,The Battery Storage Delusion: Utility-Scale Batteries Are No Silver ...,article,"The Battery Storage Delusion: Utility-Scale Batteries Are No Silver Bullet Batteries cannot deliver power continuously and must be recharged, often via the same intermittent power they were meant to buffer. The Issue Utility-scale lithium-ion battery energy storage systems (BESS), together [...]",irrelevant
+10,184,https://thinkrenewable.com.au/solar-news/solar-battery-degradation-how-much-capacity-do-you-lose-each-year/,Solar Battery Degradation: How Much Capacity Do You Lose Each ...,article,"Every battery has a lifespan. They start at full capacity and degrade over time, delivering diminishing power. Solar batteries are no different. These batteries deliver peak performance when you first use them, but their capacity gradually decreases over time. But [...]",relevant
+11,133,https://www.quora.com/What-are-some-alternatives-to-lithium-ion-batteries-for-storing-power-at-the-grid-scale,What are some alternatives to lithium-ion batteries for storing power ...,forum,12 dec. 2023 ... Super capacitors at the user end and mega capacitors at the supply end. Not a very practical or cheap way to store the kind of power needed ...,irrelevant
+12,337,https://doi.org/10.1109/energycon.2018.8398744,Fast charging station with battery storage system for EV: Grid services and battery degradation,academic,,irrelevant
+13,223,https://everyonesenergy.co.uk/news-advice/how-long-does-solar-battery-storage-last,How Long Does Solar Battery Storage Last? - Everyone's Energy,article,"How Long Does Solar Battery Storage Last? As the UK turns to the sun for clean, renewable energy, home battery storage is becoming more popular. But the big question for everyone thinking about supercharging their house with a home battery [...]",partial
+14,302,https://doi.org/10.1016/j.est.2017.11.008,Lead batteries for utility energy storage: A review,academic,Energy storage using batteries is accepted as one of the most important and efficient ways of stabilising electricity networks and there are a variety of different battery chemistries that may be used. Lead batteries are very well established both for [...],irrelevant
+15,313,https://doi.org/10.3390/en16176344,Powering the Future: A Comprehensive Review of Battery Energy Storage Systems,academic,"Citation: Rey, S.O.; Romero, J.A.; Romero, L.T.; Martínez, À.F.; Roger, X.S.; Qamar, M.A.; Domínguez- García, J.L.; Gevorkov, L. Powering the Future: A Comprehensive Review of Battery Energy Storage Systems. Energies 2023, 16, 6344. https:// doi.org/10.3390/en16176344 Academic Editor: Carlos Miguel Costa [...]",irrelevant
+16,22,https://www.anernstore.com/blogs/diy-solar-guides/home-battery-storage-degradation,Home Battery Degradation: Causes & Tips for Longevity - Anern,article,"Investing in a home battery storage system is a significant step toward energy independence. It promises backup power during outages and smarter energy management. But like all batteries, its ability to hold a charge diminishes over time. This process is [...]",relevant
+17,402,https://doi.org/10.3390/app14177747,"Integrated Home Energy Management with Hybrid Backup Storage and Vehicle-to-Home Systems for Enhanced Resilience, Efficiency, and Energy Independence in Green Buildings",academic,"Citation: Pai, L.; Senjyu, T.; Elkholy, M.H. Integrated Home Energy Management with Hybrid Backup Storage and Vehicle-to-Home Systems for Enhanced Resilience, Efficiency, and Energy Independence in Green Buildings. Appl. Sci. 2024, 14, 7747. https://doi.org/10.3390/ app14177747 Academic Editors: Ryan Gibson and [...]",irrelevant
+18,277,https://www.reddit.com/r/SolarUK/comments/1khlha5/overnight_battery_charging_and_discharging/,Overnight battery charging and discharging : r/SolarUK - Reddit,forum,"8 mai 2025 ... Thirdly the battery's capacity will gradually degrade over time, which is primarily linked to the number of cycles, but is also linked to ...",partial
+19,291,https://www.esmap.org/publications/energy-storage-mini-grids-status-and-projections-battery-deployment,Battery Storage Solutions for Solar Mini Grids | ESMAP Report,article,"- Floating solar supports sustainable development by enabling clean power generation while reducing pressure on land resources. - Utility-Scale Solar - Solar is the fastest-growing source of electricity, meeting most of the increase in global demand. - Offshore Wind - [...]",irrelevant
+20,460,https://nextgpower.com/whats-the-pain-points-of-battery-energy-storage-system/,What's the pain points of battery energy storage system?,article,"While battery energy storage systems offer numerous benefits, there are also some challenges and pain points associated with their implementation. These include: Cost: High Initial Investment: The upfront cost of purchasing and installing battery energy storage systems can be significant. [...]",irrelevant
+21,437,https://electronics.stackexchange.com/questions/641522/can-lead-acid-batteries-be-stored-by-removing-the-liquid-from-them,Can lead-acid batteries be stored by removing the liquid from them?,qa,"7 nov. 2022 ... NO! First, the theory: Dry-charged batteries are not prepared by flooding them, charging and draining them afterwards.",irrelevant
+22,272,https://www.reddit.com/r/solar/comments/1gvrlmy/maximizing_backup_battery_lifespan/,Maximizing Backup Battery Lifespan : r/solar - Reddit,forum,"20 nov. 2024 ... ... battery comes up a lot, both in EVs and home battery systems. There ... degradation, including cycling and calendar aging and electrolyte ...",relevant
+23,90,https://www.reinnovations.org/post/how-home-batteries-degrade-over-time-and-why-warranties-can-be-misleading,How Home Batteries Degrade Over Time (And Why Warranties Can Be Misleading),article,"How Home Batteries Degrade Over Time (And Why Warranties Can Be Misleading) Battery degradation is one of those topics that can sound alarming when viewed only through warranty language. Much like solar panel warranties, battery warranties are conservative guarantees, not [...]",relevant
+24,434,https://electronics.stackexchange.com/questions/695663/do-lithium-cells-degrade-over-time-if-not-used,batteries - Do lithium cells degrade over time if not used?,qa,"28 dec. 2023 ... Your battery will degrade in storage, certainly significantly in 15 years. How much depends on conditions. The mechanisms of lithium-ion ...",partial
+25,178,https://pdfs.semanticscholar.org/8fab/6886daf3d721b26e7221affab181dcbf8904.pdf,Impact of temperature and state-of-charge on long-term storage degradation in lithium-ion batteries: an integrated P2D-based degradation analysis,academic,"Impact of temperature and state-of-charge on long-term storage degradation in lithium-ion batteries: an integrated P2D-based degradation analysis Mohammed Asiri,a Munthar Kedhim,bij Vicky Jain,c Suhas Ballal,d Abhayveer Singh,e V. Kavitha,f Nargiza Kamolovag and Milad Nourizadeh *h This study utilizes a Pseudo-Two-Dimensional [...]",partial
+26,227,https://www.yourhome.gov.au/energy/batteries,Batteries - | YourHome,article,Home batteries are an increasingly common energy storage solution. They are typically paired with and charged by a rooftop solar photovoltaic (PV) system. They ...,partial
+27,106,https://assets.publishing.service.gov.uk/media/63d91ff0e90e0773da7fdb92/safety-of-second-life-batteries-in-bess.pdf,A Study on the Safety of Second-life Batteries in Battery Energy ...,report,"1 • Office for Product Safety & Standards A Study on the Safety of Second-life Batteries in Battery Energy Storage Systems Final report January 2023 Acknowledgements This report was prepared for OPSS by P. A. Christensen, W. Mrozik and M. [...]",irrelevant
+28,262,https://www.reddit.com/r/SolarDIY/comments/1r1beth/why_you_probably_need_64_kwh_of_battery_capacity/,Why you probably need 64 kWh of battery capacity for your house.,forum,"10 feb. 2026 ... The same panels charge the batteries to 32 kWh and the house uses 8 kWh while the sun is shining. For 18 hours, the house runs on battery ...",irrelevant
+29,65,https://www.gridx.ai/knowledge/what-is-battery-degradation-and-how-to-prevent-it,What is battery degradation and how to prevent it - gridX,article,"Why does understanding battery degradation matter? Battery degradation is a key issue for manufacturers, energy providers, grid operators and battery owners, all of whom depend on energy storage for consistent power delivery, renewable energy integration and grid stabilization. Degradation directly [...]",relevant
+30,47,https://www.techtimes.com/articles/314551/20260210/best-home-battery-storage-systems-2026-tesla-powerwall-3-vs-enphase-iq-battery-vs-lg-stackable.htm,Best Home Battery Storage Systems 2026: Tesla Powerwall 3 vs Enphase IQ Battery vs LG Stackable Capacity,article,"Home battery storage systems have become essential for homeowners seeking energy independence and reliable backup power. With rising electricity costs and increasing grid instability, the best home battery storage systems 2026 offer advanced technology that combines solar integration, whole-home backup [...]",irrelevant
+31,24,https://www.sciencedirect.com/science/article/pii/S0306261920301446,Analysis of degradation in residential battery energy storage systems ...,academic,This article examines the impact of residential battery energy storage (BES) systems' operational modes on the life (i.e. usable energy capacity) of t…,relevant
+32,373,https://www.youtube.com/watch?v=CIRCKRstvL8,How long do solar batteries actually last? - YouTube,video,"Charlie, >> [music] >> usually when you buy something, you know how long it's going to last. >> Yes. Like a rabbit, a lawn mower, or a banana. Uh, I'm not that confident. >> But what about solar batteries? 94% [...]
+and replacement parts, and support warranty claims, and insurance. To learn more about Sunsave Plus, click the link below. And if you want to learn more about solar, [music] uh subscribe to our channel for more videos like this one. So long. >> Goodbye.",relevant
+33,443,https://electronics.stackexchange.com/questions/146623/how-deep-should-we-discharge-lithium-batteries-to-maximise-their-lifetime,How deep should we discharge lithium batteries to maximise their ...,qa,5 ian. 2015 ... EVs generally are very dependent on range so very little loss of capacity is acceptable. Home storage will continue to provide significant ...,relevant
+34,464,https://doi.org/10.3390/en14238072,Degradation of Lithium-Ion Batteries in an Electric Transport Complex,academic,"energies Review Degradation of Lithium-Ion Batteries in an Electric Transport Complex Nickolay I. Shchurov 1, Sergey I. Dedov 1, Boris V. Malozyomov 1,*, Alexander A. Shtang 1, Nikita V. Martyushev 2 , Roman V. Klyuev 3 and Sergey N. Andriashin [...]
+P.; Stolkin, R.; Walton, A.; Christensen, P.; Heidrich, O.; Lambert, S.; et al. Recycling lithium-ion batteries from electric vehicles. Nature 2019, 575, 75–86. [CrossRef] 142. Xiaotu, M.; Azhari, L.; Wang, Y. Li-ion battery recycling challenges. Chem 2021, 11, 2843–2847. [CrossRef]",irrelevant
+35,311,https://doi.org/10.22617/tcs189791-2,Handbook on Battery Energy Storage System,academic,"This handbook serves as a guide to deploying battery energy storage technologies, specifically for distributed energy resources and flexibility resources.",irrelevant
+36,446,https://electronics.stackexchange.com/questions/482791/would-floating-a-lithium-battery-indefinitely-at-a-lower-voltage-than-max-voltag,Would floating a Lithium battery indefinitely at a lower voltage than ...,qa,"23 feb. 2020 ... A Lithium Ion battery has limited lifespan at any voltage, but it degrades faster at higher voltage and temperature. So the question is, what ...",partial
+37,259,https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/rpg2.70256,Optimal Planning of Battery Energy Storage System in a Built ...,academic,6 mai 2026 ... This paper proposes a battery energy storage systems (BESS) planning framework in a building environment that jointly considers battery ...,irrelevant
+38,103,https://www.osti.gov/biblio/1603260,Analysis of degradation in residential battery energy storage systems ...,docs,"Analysis of degradation in residential battery energy storage systems for rate-based use-cases Journal Article · · Applied Energy - National Renewable Energy Lab. (NREL), Golden, CO (United States) This article examines the impact of residential battery energy storage (BES) systems' [...]",relevant
+39,451,https://physics.stackexchange.com/questions/762471/how-do-batteries-lose-capacity-in-winter,How do batteries lose capacity in winter? - Physics Stack Exchange,qa,4 mai 2023 ... One problem of electric vehicles is that the battery capacity often shrinks under low temperatures. Some batteries can lose as much as 50% of ...,partial
+40,274,https://www.reddit.com/r/batteries/comments/1bpvv4y/why_does_keeping_lithiumion_batteries_at_a_100/,Why does keeping lithium-ion batteries at a 100% charge damage ...,forum,"29 mar. 2024 ... It's worth noting that there are two forms of battery degradation to be concerned about: Calendar aging, and cyclic aging. Batteries are ...",partial
+41,490,https://doi.org/10.1016/j.esci.2023.100183,Pre-intercalation: A valuable approach for the improvement of post-lithium battery materials,academic,"With the growing concern around the sustainability and supply of lithium, the need for alternative rechargeable energy storage technologies has become ever more pressing. Sodium-, potassium-, magnesium-, and zinc-ion batteries are fast becoming viable alternatives but are held back by [...]",irrelevant
+42,252,https://www.reddit.com/r/energy/comments/1knoox4/keep_hearing_about_nonbattery_energy_storage/,Keep hearing about non-battery energy storage solutions - Reddit,forum,"16 mai 2025 ... The second law of thermo fucks you going from heat back to electricity, but if you have excess electricity you should just store it in a battery ...",irrelevant
+43,338,https://doi.org/10.1016/j.est.2024.113208,Optimal scheduling strategy for hybrid energy storage systems of battery and flywheel combined multi-stress battery degradation model,academic,,irrelevant
+44,203,http://arxiv.org/abs/2211.12481v1,Quality Analysis of Battery Degradation Models with Real Battery Aging Experiment Data,academic,"Electrical Engineering and Systems Science > Systems and Control [Submitted on 22 Nov 2022] Title:Quality Analysis of Battery Degradation Models with Real Battery Aging Experiment Data View PDF Abstract:The installation capacity of energy storage system, especially the battery energy storage [...]",partial
+45,340,https://doi.org/10.1016/j.est.2026.123884,Hybrid energy-based model for Li-ion battery degradation using real residential operating data in PV-battery systems,academic,,relevant
+46,246,http://arxiv.org/abs/2111.03313v1,Stochastic Operation of Energy Constrained Microgrids Considering Battery Degradation,academic,"Electrical Engineering and Systems Science > Systems and Control [Submitted on 5 Nov 2021] Title:Stochastic Operation of Energy Constrained Microgrids Considering Battery Degradation View PDF HTML (experimental) Abstract:Power systems with high penetration of variable renewable generation are vulnerable to periods [...]
+our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",irrelevant
+47,31,https://www.msn.com/en-us/news/other/how-long-do-solar-batteries-usually-last/ar-AA2iXLpg?ocid=BingNewsVerp,How long do solar batteries usually last?,news,"How many years can you really expect from a solar battery? Get the lowdown on lifespan, warranties and the signs it's time ...",relevant
+48,113,https://ecoenergystream.com/home-battery-storage-2026/,» Advanced Home Battery Storage 2026: Lithium-Ion Alternatives & Future ...,article,"Advanced Home Battery Storage 2026: Lithium-Ion Alternatives & Future Tech The 2026 Guide to Advanced Home Battery Storage: What You Need to Know About the Latest Lithium-Ion Alternatives for U.S. Homes Welcome to 2026! The energy landscape for U.S. homes [...]
+evolving market, you can make an informed decision that empowers your home with greater energy independence, resilience, and sustainability for years to come. The future of home energy is here, and it’s powered by innovation.",irrelevant
+49,335,https://doi.org/10.1109/epe51172.2020.9269172,Active Battery Management System for Home Battery Energy Storage,academic,"	
+		
+	    
+					
+						
+				
+					
+			 
+			
+				
+		
+		
+		 
+		
+		
+		
+		
+		
+		
+		Active Battery Management System for Home Battery Energy Storage | IEEE Conference Publication | IEEE Xplore
+		
+     
+	
+	    
+		
+  		
+  		    
+						
+ 						
+  		
+					
+		
+			
+			
+		
+		
+			
+			
+							 	
+	
+	
+		
+	
+	
+		
+	
+		
+		
+	
+	
+		
+ 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+		
+	
+	
+	
+	
+		
+	
+		
+		
+			
+			
+	
+	
+	
+	
+	
+	
+		
+	
+		
+		
+	
+	
+		
+		
+	",irrelevant
