@@ -63,6 +63,24 @@ arxiv_url = "https://export.arxiv.org/api/query"
 semanticscholar_url = "https://api.semanticscholar.org/graph/v1"
 crossref_url = "https://api.crossref.org"
 academic_delay = 3.0
+# --- API efficiency (EXPERIMENTAL). Valorile implicite = comportamentul de baza (comparabil cu
+# --- rularile vechi). Profilul `api_efficient` le porneste pe toate.
+api_usage_tracking = true          # pasiv: consum + buget zilnic ramas, in api_state.db
+academic_cache = false             # cache persistent al cautarilor academice, intre rulari
+academic_cache_days = 14
+openalex_per_page = 0              # 0 = academic_per_query (25); maxim 100
+openalex_use_key = true            # cheia din OPENALEX_API_KEY (mediu sau .env), in antet
+openalex_key_env = "OPENALEX_API_KEY"
+api_budget_guard = false           # nu cere cand bugetul zilnic cunoscut e epuizat (pana la reset)
+api_budget_reserve = 0.0
+academic_redundancy_gate = false   # sare cautarile arXiv/S2 dupa `window` cautari fara surse noi
+academic_gate_providers = ["arxiv", "semanticscholar"]
+academic_gate_window = 8
+academic_gate_max_new = 0
+academic_gate_probe_every = 6      # fiecare al 6-lea query sarit se ruleaza totusi, ca proba
+canonical_arxiv = false            # arxiv.org/abs/ID == doi.org/10.48550/arXiv.ID (aceeasi sursa)
+searxng_exclude_duplicate_engines = false   # fara motoarele SearXNG care dubleaza un API direct
+searxng_keep_engines = []
 agentreach_command = "agent-reach"
 agentreach_channels = ["reddit", "youtube", "github"]
 agentreach_limit = 10

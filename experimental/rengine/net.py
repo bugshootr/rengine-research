@@ -11,7 +11,7 @@ from urllib.parse import urlsplit
 
 import requests
 
-from . import ratelimit
+from . import credentials, ratelimit
 from .util import base_domain
 
 _TRUSTSTORE_DONE = False
@@ -154,7 +154,14 @@ class Http:
         return rp.can_fetch(self.ua, url)
 
     # ---- cereri ------------------------------------------------------------
-    def request(self, method: str, url: str, *, params=None, json_body=None, headers=None,
+    def request(self, *args, **kw) -> Fetched:
+        """Orice raspuns trece prin redactare: o cheie API nu ramane in URL-uri sau erori."""
+        f = self._request(*args, **kw)
+        for attr in ("url", "final_url", "detail"):
+            setattr(f, attr, credentials.redact(getattr(f, attr)))
+        return f
+
+    def _request(self, method: str, url: str, *, params=None, json_body=None, headers=None,
                 check_robots: bool = False, interval: float | None = None,
                 timeout: float | None = None, retry_rate_limited: bool = True) -> Fetched:
         """`retry_rate_limited=False`: un 429/503 se intoarce imediat, fara a re-cere aici.

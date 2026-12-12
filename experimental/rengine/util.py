@@ -154,3 +154,19 @@ def log(msg: str) -> None:
     except UnicodeEncodeError:
         enc = sys.stdout.encoding or "ascii"
         print(msg.encode(enc, "replace").decode(enc), flush=True)
+
+
+_ARXIV_ID = r"(?:[a-z\-]+(?:\.[a-z]{2})?/\d{7}|\d{4}\.\d{4,5})"
+_ARXIV_RES = [re.compile(rf"^https://doi\.org/10\.48550/arxiv\.({_ARXIV_ID})(?:v\d+)?$"),
+              re.compile(rf"^https://arxiv\.org/(?:abs|pdf)/({_ARXIV_ID})(?:v\d+)?(?:\.pdf)?$")]
+
+
+def canonical_arxiv(norm: str) -> str:
+    """Aceeasi lucrare arXiv apare ca https://arxiv.org/abs/ID (arXiv), ca DOI-ul
+    10.48550/arXiv.ID (OpenAlex, Crossref, Semantic Scholar) sau ca /pdf/IDvN. Intoarce forma
+    https://arxiv.org/abs/ID; orice alt URL ramane neschimbat (`norm` e deja normalizat)."""
+    for rx in _ARXIV_RES:
+        m = rx.match(norm.lower() if "doi.org" in norm else norm)
+        if m:
+            return f"https://arxiv.org/abs/{m.group(1).lower()}"
+    return norm
