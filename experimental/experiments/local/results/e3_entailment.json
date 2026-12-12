@@ -1,0 +1,274 @@
+{
+ "pairs": {
+  "stored": 823,
+  "number": 242,
+  "negation": 300,
+  "swapped": 300
+ },
+ "rules": {
+  "model P(entail)<0.5": {
+   "stored": {
+    "n": 823,
+    "flagged_pct": 71.0
+   },
+   "number": {
+    "n": 242,
+    "flagged_pct": 83.1
+   },
+   "negation": {
+    "n": 300,
+    "flagged_pct": 92.7
+   },
+   "swapped": {
+    "n": 300,
+    "flagged_pct": 100.0
+   },
+   "unsupported_caught_pct_mean_of_kinds": 91.9,
+   "false_alarm_pct": 71.0,
+   "go": false
+  },
+  "model says contradiction": {
+   "stored": {
+    "n": 823,
+    "flagged_pct": 0.0
+   },
+   "number": {
+    "n": 242,
+    "flagged_pct": 0.0
+   },
+   "negation": {
+    "n": 300,
+    "flagged_pct": 19.7
+   },
+   "swapped": {
+    "n": 300,
+    "flagged_pct": 0.0
+   },
+   "unsupported_caught_pct_mean_of_kinds": 6.6,
+   "false_alarm_pct": 0.0,
+   "go": false
+  },
+  "free numbers": {
+   "stored": {
+    "n": 823,
+    "flagged_pct": 2.4
+   },
+   "number": {
+    "n": 242,
+    "flagged_pct": 100.0
+   },
+   "negation": {
+    "n": 300,
+    "flagged_pct": 3.0
+   },
+   "swapped": {
+    "n": 300,
+    "flagged_pct": 29.0
+   },
+   "unsupported_caught_pct_mean_of_kinds": 44.0,
+   "false_alarm_pct": 2.4,
+   "go": false
+  },
+  "free negation words": {
+   "stored": {
+    "n": 823,
+    "flagged_pct": 7.0
+   },
+   "number": {
+    "n": 242,
+    "flagged_pct": 4.1
+   },
+   "negation": {
+    "n": 300,
+    "flagged_pct": 93.7
+   },
+   "swapped": {
+    "n": 300,
+    "flagged_pct": 24.0
+   },
+   "unsupported_caught_pct_mean_of_kinds": 40.6,
+   "false_alarm_pct": 7.0,
+   "go": false
+  },
+  "free numbers or negation": {
+   "stored": {
+    "n": 823,
+    "flagged_pct": 9.5
+   },
+   "number": {
+    "n": 242,
+    "flagged_pct": 100.0
+   },
+   "negation": {
+    "n": 300,
+    "flagged_pct": 93.7
+   },
+   "swapped": {
+    "n": 300,
+    "flagged_pct": 46.7
+   },
+   "unsupported_caught_pct_mean_of_kinds": 80.1,
+   "false_alarm_pct": 9.5,
+   "go": true
+  },
+  "model contradiction or free numbers": {
+   "stored": {
+    "n": 823,
+    "flagged_pct": 2.4
+   },
+   "number": {
+    "n": 242,
+    "flagged_pct": 100.0
+   },
+   "negation": {
+    "n": 300,
+    "flagged_pct": 22.3
+   },
+   "swapped": {
+    "n": 300,
+    "flagged_pct": 29.0
+   },
+   "unsupported_caught_pct_mean_of_kinds": 50.4,
+   "false_alarm_pct": 2.4,
+   "go": false
+  },
+  "model P(entail)<0.5 or free numbers": {
+   "stored": {
+    "n": 823,
+    "flagged_pct": 71.2
+   },
+   "number": {
+    "n": 242,
+    "flagged_pct": 100.0
+   },
+   "negation": {
+    "n": 300,
+    "flagged_pct": 92.7
+   },
+   "swapped": {
+    "n": 300,
+    "flagged_pct": 100.0
+   },
+   "unsupported_caught_pct_mean_of_kinds": 97.6,
+   "false_alarm_pct": 71.2,
+   "go": false
+  }
+ },
+ "exploratory_threshold_at_10pct_false_alarm": {
+  "threshold": 0.016217,
+  "stored": {
+   "n": 823,
+   "flagged_pct": 10.0
+  },
+  "number": {
+   "n": 242,
+   "flagged_pct": 9.5
+  },
+  "negation": {
+   "n": 300,
+   "flagged_pct": 21.0
+  },
+  "swapped": {
+   "n": 300,
+   "flagged_pct": 72.0
+  },
+  "unsupported_caught_pct_mean_of_kinds": 34.2,
+  "false_alarm_pct": 10.0,
+  "go": false
+ },
+ "model_label_share_pct": {
+  "stored": {
+   "entailment": 29.3,
+   "neutral": 70.7,
+   "contradiction": 0.0
+  },
+  "number": {
+   "entailment": 16.9,
+   "neutral": 83.1,
+   "contradiction": 0.0
+  },
+  "negation": {
+   "entailment": 7.3,
+   "neutral": 73.0,
+   "contradiction": 19.7
+  },
+  "swapped": {
+   "entailment": 0.0,
+   "neutral": 100.0,
+   "contradiction": 0.0
+  }
+ },
+ "exploratory_context_premise": {
+  "model P(entail)<0.5": {
+   "stored": {
+    "n": 823,
+    "flagged_pct": 96.5
+   },
+   "number": {
+    "n": 242,
+    "flagged_pct": 97.9
+   },
+   "negation": {
+    "n": 300,
+    "flagged_pct": 99.0
+   },
+   "swapped": {
+    "n": 300,
+    "flagged_pct": 100.0
+   },
+   "unsupported_caught_pct_mean_of_kinds": 99.0,
+   "false_alarm_pct": 96.5,
+   "go": false
+  },
+  "model says contradiction": {
+   "stored": {
+    "n": 823,
+    "flagged_pct": 0.0
+   },
+   "number": {
+    "n": 242,
+    "flagged_pct": 0.0
+   },
+   "negation": {
+    "n": 300,
+    "flagged_pct": 0.7
+   },
+   "swapped": {
+    "n": 300,
+    "flagged_pct": 0.0
+   },
+   "unsupported_caught_pct_mean_of_kinds": 0.2,
+   "false_alarm_pct": 0.0,
+   "go": false
+  },
+  "inference_seconds": 297.8,
+  "context_found_pct": 99.2
+ },
+ "stored_runs": {
+  "standing": {
+   "claims": 196,
+   "flagged_model": 151,
+   "flagged_contradiction": 0,
+   "flagged_free": 26
+  },
+  "heatpump": {
+   "claims": 278,
+   "flagged_model": 202,
+   "flagged_contradiction": 0,
+   "flagged_free": 22
+  },
+  "creatine": {
+   "claims": 349,
+   "flagged_model": 231,
+   "flagged_contradiction": 0,
+   "flagged_free": 30
+  }
+ },
+ "resources": {
+  "model_load_seconds": 1.3,
+  "inference_seconds": 40.9,
+  "pairs_per_second": 40.7,
+  "model_mb": 339,
+  "peak_rss_mb": 813
+ }
+}
