@@ -1,0 +1,1354 @@
+{
+ "gold_sizes": {
+  "useful (relevant+partial)": 540,
+  "strict (relevant only)": 284
+ },
+ "systems": {
+  "validated": {
+   "useful (relevant+partial)": {
+    "returned": 220,
+    "gold": 540,
+    "tp": 216,
+    "precision": 0.982,
+    "recall": 0.4,
+    "f1": 0.568,
+    "success": 0
+   },
+   "strict (relevant only)": {
+    "returned": 220,
+    "gold": 284,
+    "tp": 146,
+    "precision": 0.664,
+    "recall": 0.514,
+    "f1": 0.579,
+    "success": 0
+   },
+   "per_topic_f1_useful": {
+    "standing": 0.452,
+    "heatpump": 0.604,
+    "creatine": 0.648
+   }
+  },
+  "validated+pubmed fix": {
+   "useful (relevant+partial)": {
+    "returned": 241,
+    "gold": 540,
+    "tp": 235,
+    "precision": 0.975,
+    "recall": 0.435,
+    "f1": 0.602,
+    "success": 0
+   },
+   "strict (relevant only)": {
+    "returned": 241,
+    "gold": 284,
+    "tp": 161,
+    "precision": 0.668,
+    "recall": 0.567,
+    "f1": 0.613,
+    "success": 0
+   },
+   "per_topic_f1_useful": {
+    "standing": 0.523,
+    "heatpump": 0.602,
+    "creatine": 0.683
+   }
+  },
+  "threshold, heuristics only": {
+   "useful (relevant+partial)": {
+    "returned": 330,
+    "gold": 540,
+    "tp": 308,
+    "precision": 0.933,
+    "recall": 0.57,
+    "f1": 0.708,
+    "success": 0
+   },
+   "strict (relevant only)": {
+    "returned": 330,
+    "gold": 284,
+    "tp": 188,
+    "precision": 0.57,
+    "recall": 0.662,
+    "f1": 0.612,
+    "success": 0
+   },
+   "per_topic_f1_useful": {
+    "standing": 0.609,
+    "heatpump": 0.729,
+    "creatine": 0.78
+   }
+  },
+  "rank, keep all screened": {
+   "useful (relevant+partial)": {
+    "returned": 557,
+    "gold": 540,
+    "tp": 515,
+    "precision": 0.925,
+    "recall": 0.954,
+    "f1": 0.939,
+    "success": 0
+   },
+   "strict (relevant only)": {
+    "returned": 557,
+    "gold": 284,
+    "tp": 277,
+    "precision": 0.497,
+    "recall": 0.975,
+    "f1": 0.659,
+    "success": 0
+   },
+   "per_topic_f1_useful": {
+    "standing": 0.971,
+    "heatpump": 0.946,
+    "creatine": 0.897
+   }
+  },
+  "top 100 by heuristic": {
+   "useful (relevant+partial)": {
+    "returned": 278,
+    "gold": 540,
+    "tp": 267,
+    "precision": 0.96,
+    "recall": 0.494,
+    "f1": 0.653,
+    "success": 0
+   },
+   "strict (relevant only)": {
+    "returned": 278,
+    "gold": 284,
+    "tp": 159,
+    "precision": 0.572,
+    "recall": 0.56,
+    "f1": 0.566,
+    "success": 0
+   },
+   "per_topic_f1_useful": {
+    "standing": 0.657,
+    "heatpump": 0.655,
+    "creatine": 0.646
+   }
+  },
+  "top 100 by reranker": {
+   "useful (relevant+partial)": {
+    "returned": 267,
+    "gold": 540,
+    "tp": 265,
+    "precision": 0.993,
+    "recall": 0.491,
+    "f1": 0.657,
+    "success": 0
+   },
+   "strict (relevant only)": {
+    "returned": 267,
+    "gold": 284,
+    "tp": 169,
+    "precision": 0.633,
+    "recall": 0.595,
+    "f1": 0.613,
+    "success": 0
+   },
+   "per_topic_f1_useful": {
+    "standing": 0.667,
+    "heatpump": 0.65,
+    "creatine": 0.653
+   }
+  },
+  "top 100 by fusion": {
+   "useful (relevant+partial)": {
+    "returned": 275,
+    "gold": 540,
+    "tp": 272,
+    "precision": 0.989,
+    "recall": 0.504,
+    "f1": 0.667,
+    "success": 0
+   },
+   "strict (relevant only)": {
+    "returned": 275,
+    "gold": 284,
+    "tp": 166,
+    "precision": 0.604,
+    "recall": 0.585,
+    "f1": 0.594,
+    "success": 0
+   },
+   "per_topic_f1_useful": {
+    "standing": 0.662,
+    "heatpump": 0.681,
+    "creatine": 0.659
+   }
+  },
+  "top 100 by screen+fusion": {
+   "useful (relevant+partial)": {
+    "returned": 272,
+    "gold": 540,
+    "tp": 267,
+    "precision": 0.982,
+    "recall": 0.494,
+    "f1": 0.658,
+    "success": 0
+   },
+   "strict (relevant only)": {
+    "returned": 272,
+    "gold": 284,
+    "tp": 169,
+    "precision": 0.621,
+    "recall": 0.595,
+    "f1": 0.608,
+    "success": 0
+   },
+   "per_topic_f1_useful": {
+    "standing": 0.662,
+    "heatpump": 0.662,
+    "creatine": 0.648
+   }
+  }
+ },
+ "by_origin": {
+  "academic": {
+   "validated": {
+    "returned": 82,
+    "gold": 183,
+    "tp": 81,
+    "precision": 0.988,
+    "recall": 0.443,
+    "f1": 0.611,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 104,
+    "gold": 183,
+    "tp": 100,
+    "precision": 0.962,
+    "recall": 0.546,
+    "f1": 0.697,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 136,
+    "gold": 183,
+    "tp": 123,
+    "precision": 0.904,
+    "recall": 0.672,
+    "f1": 0.771,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 197,
+    "gold": 183,
+    "tp": 176,
+    "precision": 0.893,
+    "recall": 0.962,
+    "f1": 0.926,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 102,
+    "gold": 183,
+    "tp": 95,
+    "precision": 0.931,
+    "recall": 0.519,
+    "f1": 0.667,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 91,
+    "gold": 183,
+    "tp": 90,
+    "precision": 0.989,
+    "recall": 0.492,
+    "f1": 0.657,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 96,
+    "gold": 183,
+    "tp": 95,
+    "precision": 0.99,
+    "recall": 0.519,
+    "f1": 0.681,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 99,
+    "gold": 183,
+    "tp": 95,
+    "precision": 0.96,
+    "recall": 0.519,
+    "f1": 0.674,
+    "success": 0
+   }
+  },
+  "github": {
+   "validated": {
+    "returned": 4,
+    "gold": 4,
+    "tp": 3,
+    "precision": 0.75,
+    "recall": 0.75,
+    "f1": 0.75,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 4,
+    "gold": 4,
+    "tp": 3,
+    "precision": 0.75,
+    "recall": 0.75,
+    "f1": 0.75,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 5,
+    "gold": 4,
+    "tp": 3,
+    "precision": 0.6,
+    "recall": 0.75,
+    "f1": 0.667,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 13,
+    "gold": 4,
+    "tp": 4,
+    "precision": 0.308,
+    "recall": 1.0,
+    "f1": 0.471,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 1,
+    "gold": 4,
+    "tp": 1,
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 0,
+    "gold": 4,
+    "tp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 0,
+    "gold": 4,
+    "tp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 0,
+    "gold": 4,
+    "tp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "success": 0
+   }
+  },
+  "reddit": {
+   "validated": {
+    "returned": 5,
+    "gold": 115,
+    "tp": 5,
+    "precision": 1.0,
+    "recall": 0.043,
+    "f1": 0.083,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 5,
+    "gold": 115,
+    "tp": 5,
+    "precision": 1.0,
+    "recall": 0.043,
+    "f1": 0.083,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 22,
+    "gold": 115,
+    "tp": 22,
+    "precision": 1.0,
+    "recall": 0.191,
+    "f1": 0.321,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 113,
+    "gold": 115,
+    "tp": 112,
+    "precision": 0.991,
+    "recall": 0.974,
+    "f1": 0.982,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 11,
+    "gold": 115,
+    "tp": 11,
+    "precision": 1.0,
+    "recall": 0.096,
+    "f1": 0.175,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 24,
+    "gold": 115,
+    "tp": 24,
+    "precision": 1.0,
+    "recall": 0.209,
+    "f1": 0.345,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 19,
+    "gold": 115,
+    "tp": 19,
+    "precision": 1.0,
+    "recall": 0.165,
+    "f1": 0.284,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 31,
+    "gold": 115,
+    "tp": 31,
+    "precision": 1.0,
+    "recall": 0.27,
+    "f1": 0.425,
+    "success": 0
+   }
+  },
+  "web": {
+   "validated": {
+    "returned": 127,
+    "gold": 218,
+    "tp": 125,
+    "precision": 0.984,
+    "recall": 0.573,
+    "f1": 0.725,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 126,
+    "gold": 218,
+    "tp": 125,
+    "precision": 0.992,
+    "recall": 0.573,
+    "f1": 0.727,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 164,
+    "gold": 218,
+    "tp": 157,
+    "precision": 0.957,
+    "recall": 0.72,
+    "f1": 0.822,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 215,
+    "gold": 218,
+    "tp": 204,
+    "precision": 0.949,
+    "recall": 0.936,
+    "f1": 0.942,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 159,
+    "gold": 218,
+    "tp": 155,
+    "precision": 0.975,
+    "recall": 0.711,
+    "f1": 0.822,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 144,
+    "gold": 218,
+    "tp": 143,
+    "precision": 0.993,
+    "recall": 0.656,
+    "f1": 0.79,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 154,
+    "gold": 218,
+    "tp": 152,
+    "precision": 0.987,
+    "recall": 0.697,
+    "f1": 0.817,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 132,
+    "gold": 218,
+    "tp": 131,
+    "precision": 0.992,
+    "recall": 0.601,
+    "f1": 0.749,
+    "success": 0
+   }
+  },
+  "youtube": {
+   "validated": {
+    "returned": 2,
+    "gold": 20,
+    "tp": 2,
+    "precision": 1.0,
+    "recall": 0.1,
+    "f1": 0.182,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 2,
+    "gold": 20,
+    "tp": 2,
+    "precision": 1.0,
+    "recall": 0.1,
+    "f1": 0.182,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 3,
+    "gold": 20,
+    "tp": 3,
+    "precision": 1.0,
+    "recall": 0.15,
+    "f1": 0.261,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 19,
+    "gold": 20,
+    "tp": 19,
+    "precision": 1.0,
+    "recall": 0.95,
+    "f1": 0.974,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 5,
+    "gold": 20,
+    "tp": 5,
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 8,
+    "gold": 20,
+    "tp": 8,
+    "precision": 1.0,
+    "recall": 0.4,
+    "f1": 0.571,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 6,
+    "gold": 20,
+    "tp": 6,
+    "precision": 1.0,
+    "recall": 0.3,
+    "f1": 0.462,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 10,
+    "gold": 20,
+    "tp": 10,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667,
+    "success": 0
+   }
+  }
+ },
+ "by_format": {
+  "academic": {
+   "validated": {
+    "returned": 82,
+    "gold": 183,
+    "tp": 81,
+    "precision": 0.988,
+    "recall": 0.443,
+    "f1": 0.611,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 104,
+    "gold": 183,
+    "tp": 100,
+    "precision": 0.962,
+    "recall": 0.546,
+    "f1": 0.697,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 136,
+    "gold": 183,
+    "tp": 123,
+    "precision": 0.904,
+    "recall": 0.672,
+    "f1": 0.771,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 197,
+    "gold": 183,
+    "tp": 176,
+    "precision": 0.893,
+    "recall": 0.962,
+    "f1": 0.926,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 102,
+    "gold": 183,
+    "tp": 95,
+    "precision": 0.931,
+    "recall": 0.519,
+    "f1": 0.667,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 91,
+    "gold": 183,
+    "tp": 90,
+    "precision": 0.989,
+    "recall": 0.492,
+    "f1": 0.657,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 96,
+    "gold": 183,
+    "tp": 95,
+    "precision": 0.99,
+    "recall": 0.519,
+    "f1": 0.681,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 99,
+    "gold": 183,
+    "tp": 95,
+    "precision": 0.96,
+    "recall": 0.519,
+    "f1": 0.674,
+    "success": 0
+   }
+  },
+  "article": {
+   "validated": {
+    "returned": 97,
+    "gold": 168,
+    "tp": 95,
+    "precision": 0.979,
+    "recall": 0.565,
+    "f1": 0.717,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 96,
+    "gold": 168,
+    "tp": 95,
+    "precision": 0.99,
+    "recall": 0.565,
+    "f1": 0.72,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 128,
+    "gold": 168,
+    "tp": 122,
+    "precision": 0.953,
+    "recall": 0.726,
+    "f1": 0.824,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 167,
+    "gold": 168,
+    "tp": 158,
+    "precision": 0.946,
+    "recall": 0.94,
+    "f1": 0.943,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 123,
+    "gold": 168,
+    "tp": 120,
+    "precision": 0.976,
+    "recall": 0.714,
+    "f1": 0.825,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 109,
+    "gold": 168,
+    "tp": 108,
+    "precision": 0.991,
+    "recall": 0.643,
+    "f1": 0.78,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 119,
+    "gold": 168,
+    "tp": 118,
+    "precision": 0.992,
+    "recall": 0.702,
+    "f1": 0.822,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 101,
+    "gold": 168,
+    "tp": 100,
+    "precision": 0.99,
+    "recall": 0.595,
+    "f1": 0.743,
+    "success": 0
+   }
+  },
+  "code": {
+   "validated": {
+    "returned": 4,
+    "gold": 4,
+    "tp": 3,
+    "precision": 0.75,
+    "recall": 0.75,
+    "f1": 0.75,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 4,
+    "gold": 4,
+    "tp": 3,
+    "precision": 0.75,
+    "recall": 0.75,
+    "f1": 0.75,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 5,
+    "gold": 4,
+    "tp": 3,
+    "precision": 0.6,
+    "recall": 0.75,
+    "f1": 0.667,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 13,
+    "gold": 4,
+    "tp": 4,
+    "precision": 0.308,
+    "recall": 1.0,
+    "f1": 0.471,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 1,
+    "gold": 4,
+    "tp": 1,
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 0,
+    "gold": 4,
+    "tp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 0,
+    "gold": 4,
+    "tp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 0,
+    "gold": 4,
+    "tp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "success": 0
+   }
+  },
+  "commercial": {
+   "validated": {
+    "returned": 1,
+    "gold": 2,
+    "tp": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 1,
+    "gold": 2,
+    "tp": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 2,
+    "gold": 2,
+    "tp": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "success": 1
+   },
+   "rank, keep all screened": {
+    "returned": 2,
+    "gold": 2,
+    "tp": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "success": 1
+   },
+   "top 100 by heuristic": {
+    "returned": 2,
+    "gold": 2,
+    "tp": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "success": 1
+   },
+   "top 100 by reranker": {
+    "returned": 2,
+    "gold": 2,
+    "tp": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "success": 1
+   },
+   "top 100 by fusion": {
+    "returned": 2,
+    "gold": 2,
+    "tp": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "success": 1
+   },
+   "top 100 by screen+fusion": {
+    "returned": 0,
+    "gold": 2,
+    "tp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "success": 0
+   }
+  },
+  "docs": {
+   "validated": {
+    "returned": 8,
+    "gold": 10,
+    "tp": 8,
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.889,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 8,
+    "gold": 10,
+    "tp": 8,
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.889,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 9,
+    "gold": 10,
+    "tp": 9,
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.947,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 10,
+    "gold": 10,
+    "tp": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "success": 1
+   },
+   "top 100 by heuristic": {
+    "returned": 10,
+    "gold": 10,
+    "tp": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "success": 1
+   },
+   "top 100 by reranker": {
+    "returned": 9,
+    "gold": 10,
+    "tp": 9,
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.947,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 9,
+    "gold": 10,
+    "tp": 9,
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.947,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 6,
+    "gold": 10,
+    "tp": 6,
+    "precision": 1.0,
+    "recall": 0.6,
+    "f1": 0.75,
+    "success": 0
+   }
+  },
+  "forum": {
+   "validated": {
+    "returned": 5,
+    "gold": 115,
+    "tp": 5,
+    "precision": 1.0,
+    "recall": 0.043,
+    "f1": 0.083,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 5,
+    "gold": 115,
+    "tp": 5,
+    "precision": 1.0,
+    "recall": 0.043,
+    "f1": 0.083,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 22,
+    "gold": 115,
+    "tp": 22,
+    "precision": 1.0,
+    "recall": 0.191,
+    "f1": 0.321,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 113,
+    "gold": 115,
+    "tp": 112,
+    "precision": 0.991,
+    "recall": 0.974,
+    "f1": 0.982,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 11,
+    "gold": 115,
+    "tp": 11,
+    "precision": 1.0,
+    "recall": 0.096,
+    "f1": 0.175,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 24,
+    "gold": 115,
+    "tp": 24,
+    "precision": 1.0,
+    "recall": 0.209,
+    "f1": 0.345,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 19,
+    "gold": 115,
+    "tp": 19,
+    "precision": 1.0,
+    "recall": 0.165,
+    "f1": 0.284,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 31,
+    "gold": 115,
+    "tp": 31,
+    "precision": 1.0,
+    "recall": 0.27,
+    "f1": 0.425,
+    "success": 0
+   }
+  },
+  "news": {
+   "validated": {
+    "returned": 13,
+    "gold": 28,
+    "tp": 13,
+    "precision": 1.0,
+    "recall": 0.464,
+    "f1": 0.634,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 13,
+    "gold": 28,
+    "tp": 13,
+    "precision": 1.0,
+    "recall": 0.464,
+    "f1": 0.634,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 18,
+    "gold": 28,
+    "tp": 17,
+    "precision": 0.944,
+    "recall": 0.607,
+    "f1": 0.739,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 28,
+    "gold": 28,
+    "tp": 26,
+    "precision": 0.929,
+    "recall": 0.929,
+    "f1": 0.929,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 16,
+    "gold": 28,
+    "tp": 15,
+    "precision": 0.938,
+    "recall": 0.536,
+    "f1": 0.682,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 17,
+    "gold": 28,
+    "tp": 17,
+    "precision": 1.0,
+    "recall": 0.607,
+    "f1": 0.756,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 17,
+    "gold": 28,
+    "tp": 16,
+    "precision": 0.941,
+    "recall": 0.571,
+    "f1": 0.711,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 18,
+    "gold": 28,
+    "tp": 18,
+    "precision": 1.0,
+    "recall": 0.643,
+    "f1": 0.783,
+    "success": 0
+   }
+  },
+  "report": {
+   "validated": {
+    "returned": 8,
+    "gold": 10,
+    "tp": 8,
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.889,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 8,
+    "gold": 10,
+    "tp": 8,
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.889,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 7,
+    "gold": 10,
+    "tp": 7,
+    "precision": 1.0,
+    "recall": 0.7,
+    "f1": 0.824,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 8,
+    "gold": 10,
+    "tp": 8,
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.889,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 8,
+    "gold": 10,
+    "tp": 8,
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.889,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 7,
+    "gold": 10,
+    "tp": 7,
+    "precision": 1.0,
+    "recall": 0.7,
+    "f1": 0.824,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 7,
+    "gold": 10,
+    "tp": 7,
+    "precision": 1.0,
+    "recall": 0.7,
+    "f1": 0.824,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 7,
+    "gold": 10,
+    "tp": 7,
+    "precision": 1.0,
+    "recall": 0.7,
+    "f1": 0.824,
+    "success": 0
+   }
+  },
+  "video": {
+   "validated": {
+    "returned": 2,
+    "gold": 20,
+    "tp": 2,
+    "precision": 1.0,
+    "recall": 0.1,
+    "f1": 0.182,
+    "success": 0
+   },
+   "validated+pubmed fix": {
+    "returned": 2,
+    "gold": 20,
+    "tp": 2,
+    "precision": 1.0,
+    "recall": 0.1,
+    "f1": 0.182,
+    "success": 0
+   },
+   "threshold, heuristics only": {
+    "returned": 3,
+    "gold": 20,
+    "tp": 3,
+    "precision": 1.0,
+    "recall": 0.15,
+    "f1": 0.261,
+    "success": 0
+   },
+   "rank, keep all screened": {
+    "returned": 19,
+    "gold": 20,
+    "tp": 19,
+    "precision": 1.0,
+    "recall": 0.95,
+    "f1": 0.974,
+    "success": 0
+   },
+   "top 100 by heuristic": {
+    "returned": 5,
+    "gold": 20,
+    "tp": 5,
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4,
+    "success": 0
+   },
+   "top 100 by reranker": {
+    "returned": 8,
+    "gold": 20,
+    "tp": 8,
+    "precision": 1.0,
+    "recall": 0.4,
+    "f1": 0.571,
+    "success": 0
+   },
+   "top 100 by fusion": {
+    "returned": 6,
+    "gold": 20,
+    "tp": 6,
+    "precision": 1.0,
+    "recall": 0.3,
+    "f1": 0.462,
+    "success": 0
+   },
+   "top 100 by screen+fusion": {
+    "returned": 10,
+    "gold": 20,
+    "tp": 10,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667,
+    "success": 0
+   }
+  }
+ },
+ "probe": {
+  "standing": {
+   "found": 0,
+   "of": 1,
+   "items": [
+    {
+     "item": "Cochrane review: workplace interventions for reducing sitting at work (CD010912)",
+     "found": false,
+     "url": [],
+     "labelled": false
+    }
+   ]
+  },
+  "heatpump": {
+   "found": 2,
+   "of": 5,
+   "items": [
+    {
+     "item": "NREL field validation of ASHP for cold climates",
+     "found": true,
+     "url": [
+      "https://heatpumpdata.energy.gov/data/studies/nrel-field-validation-air-source-heat-pumps-cold-climates-2021-2023"
+     ],
+     "labelled": true
+    },
+    {
+     "item": "NREL fy24osti/89413",
+     "found": false,
+     "url": [],
+     "labelled": false
+    },
+    {
+     "item": "NREL fy22osti/82346",
+     "found": false,
+     "url": [],
+     "labelled": false
+    },
+    {
+     "item": "ACEEE 2016 cold climate heat pump paper",
+     "found": false,
+     "url": [],
+     "labelled": false
+    },
+    {
+     "item": "NREL field performance of inverter-driven heat pumps in cold climates",
+     "found": true,
+     "url": [
+      "https://heatpumpdata.energy.gov/data/studies/nrel-field-performance-inverter-driven-heat-pumps-cold-climates"
+     ],
+     "labelled": false
+    }
+   ]
+  },
+  "creatine": {
+   "found": 5,
+   "of": 6,
+   "items": [
+    {
+     "item": "Avgerinos 2018, creatine and cognition systematic review",
+     "found": true,
+     "url": [
+      "https://pubmed.ncbi.nlm.nih.gov/29704637/"
+     ],
+     "labelled": true
+    },
+    {
+     "item": "creatine paper PMC9999677",
+     "found": true,
+     "url": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9999677/"
+     ],
+     "labelled": true
+    },
+    {
+     "item": "creatine paper PMC6093191",
+     "found": true,
+     "url": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6093191/"
+     ],
+     "labelled": true
+    },
+    {
+     "item": "creatine paper PubMed 38582412",
+     "found": false,
+     "url": [],
+     "labelled": false
+    },
+    {
+     "item": "creatine paper PubMed 35984306",
+     "found": true,
+     "url": [
+      "https://pubmed.ncbi.nlm.nih.gov/35984306/"
+     ],
+     "labelled": true
+    },
+    {
+     "item": "Creatine and cognitive function in adults, meta-analysis 2024",
+     "found": true,
+     "url": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275561/"
+     ],
+     "labelled": true
+    }
+   ]
+  }
+ }
+}
