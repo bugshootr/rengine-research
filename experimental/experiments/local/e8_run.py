@@ -34,6 +34,11 @@ def main(topics):
     if shared.exists() and not (state / "cooldowns.db").exists():
         shutil.copy(shared, state / "cooldowns.db")
     env = {**os.environ, "PYTHONIOENCODING": "utf-8", "RENGINE_STATE_DIR": str(state)}
+    env.pop("PYTHONPATH", None)
+    env.pop("PYTHONHOME", None)
+    for engine in ARMS.values():     # fail before the first run, not hours into it
+        subprocess.run([str(PYTHON), str(HERE / "e8_launch.py"), "--check", str(engine)],
+                       env=env, check=True)
     for topic in topics:
         for arm in ORDER[topic]:
             db = OUT / f"{arm}_{topic}.db"
