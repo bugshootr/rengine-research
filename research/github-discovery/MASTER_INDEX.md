@@ -5,6 +5,7 @@
 ## Consolidated results (current)
 
 - [FINAL-REPORT.md](FINAL-REPORT.md): authoritative consolidated report, cross-category ranking and comparative experiment plan.
+- [High-throughput discovery, retrieval, archives, and local indexing](../high-throughput-discovery-2026-12-12.md): focused infrastructure investigation and 147-candidate inventory.
 - [CLAUDE-HANDOFF.md](CLAUDE-HANDOFF.md): immediate instructions for Claude.
 - [candidates.jsonl](candidates.jsonl): deduplicated candidate ledger.
 - [shortlist.md](shortlist.md): detailed category assessments.
