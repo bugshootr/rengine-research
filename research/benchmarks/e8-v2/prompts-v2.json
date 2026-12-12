@@ -1,0 +1,12 @@
+{
+ "tasks": {
+  "arrangement": "What are the best resources for learning how to arrange and finish electronic tracks, turning a loop into a complete song, and what mistakes do learners report?",
+  "beats": "Where can a beginner learn beatmaking with samples and drums, covering sample chopping, drum programming and groove, and which resources suit which skill level and DAW?",
+  "daw": "Which official and community resources best teach a complete beginner to use a DAW such as Ableton Live, FL Studio or REAPER, and how do they compare for learning workflow?",
+  "eartraining": "Which tools and courses help music producers train their ears for intervals, chords, frequencies and mix judgment, and which are free?",
+  "homestudio": "Which resources best explain setting up a home recording studio for a beginner, covering room acoustics, monitoring, microphones and signal chain, on a low budget?",
+  "release": "Which resources explain to an independent producer how to release music, covering distribution, royalties, copyright and sample clearance, and which are free?",
+  "vocals": "Which resources best teach a home producer to record and process vocals, including microphone technique, room, editing and mixing?"
+ },
+ "version": "2.0"
+}

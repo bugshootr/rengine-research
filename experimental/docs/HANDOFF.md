@@ -133,6 +133,29 @@ Details: `experimental/docs/LOCAL-RESULTS.md`.
 | Rejected components | No further effort to rescue them without a concrete new hypothesis. |
 | `validated/` | Unchanged. |
 
+## Owner decisions, 2026-12-12 14:44 (after reviewing PR 5)
+
+| Item | Decision |
+|---|---|
+| Hybrid Phase 0 | Approved: schema, directive validator, situation report, scripted director, random director, replay, regression tests. Programmatic mode must reproduce the existing baseline under identical inputs. Owned by the hybrid thread. |
+| Pilot budget | Hard cap of 1 million total LLM tokens across the pilot, including director, screening, review and synthesis. Start with 100 to 200 query runs. Single director at checkpoint intervals of 25 and 50 queries against programmatic, scripted and random controls. Measure CLI overhead, cached tokens, reasoning tokens where observable, wall-clock time and subscription quota use. The estimated 25 to 30 million token S2 benchmark is NOT authorised; narrow configurations from pilot results. The pilot configuration and budget are presented before any LLM execution starts. |
+| Local Deep Research | CLI shim deferred until the pilot shows agentic orchestration has measurable benefit. Published results are context only, never directly comparable. |
+| Report mode | In scope as a separate operating mode (report generation, end-to-end question answering). Discovery-only research stays available without mandatory report generation. Comprehensive source discovery and evidence collection remain the primary priority. |
+| Adoption thresholds (PR 5 section 5.5, modified) | Baseline for adoption is A1 (experimental keep-all); A0 (validated) stays as the historical baseline. Hybrid becomes the default only if Recall@100 improves by at least 5 percentage points with a confidence interval that excludes zero, useful retained does not fall by more than a tolerance that must be defined explicitly (the proposed 2% is to be defined: as an absolute 2 points of distinct useful sources retained against A1, paired per task), budgets are comparable in queries, reviews and tokens, and wall-clock stays under 2 times A1. Also report unrestricted discovery recall and the absolute number of distinct useful sources. Any default that materially sacrifices comprehensive useful-source discovery to improve top-K ranking is rejected. Better but costlier configurations may ship as optional high-effort modes. Report quality-versus-budget curves, not one aggregate. |
+| Remaining experiments, priority order | E7, uncontaminated E8, academic API cooldown fix, E2 downstream validation, `favor_recall` comparison. |
+| Token estimates | Exact estimates required for E2, E6 and E9 before their LLM runs: see `experimental/docs/TOKEN-ESTIMATES.md`. |
+| Gold tasks | Music Production gold tasks with independent reference sets and strict answer isolation; gold is never exposed to a research agent: see `research/benchmarks/e8-v2/PREREGISTRATION.md`. |
+| Upstream access layers | Do not execute any that conflict with the network and platform restrictions above. |
+
+## Plans and protocols prepared for the decisions above (nothing run)
+
+| Document | What it is |
+|---|---|
+| `experimental/docs/TOKEN-ESTIMATES.md`, `experiments/token_estimate.py` | Calibration from 29 measured Codex calls, then E2 (466k tokens for the recommended 150 sources), E6 (about 400k to 460k for both arms) and E9 (unmeasurable offline; 0.8M to 2.8M for `light`, 6.5M to 33M for `full`; needs a capped probe). |
+| `experimental/docs/E2-DOWNSTREAM-PLAN.md` | Review comparison, current vs sentence-aligned excerpts, with the primary endpoint and decision rule fixed in advance. |
+| `experimental/docs/FAVOR-RECALL-PROTOCOL.md` | Full-engine test for the PC thread, to run after E8. No tokens. |
+| `research/benchmarks/e8-v2/` | Prompts for seven more Music Production tasks and a hash commitment to the evaluator-only gold list (70 resources, 3 community probes). The gold itself is not in the repository. |
+
 ## Remaining experiments: what each needs
 
 Legend: owner = needs the owner's approval or action, LLM = model quota, labels = independent labels,
