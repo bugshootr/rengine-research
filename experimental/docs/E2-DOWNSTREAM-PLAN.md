@@ -10,16 +10,16 @@ because those reviews only saw `current` excerpts. Only an LLM review can show w
 
 | | |
 |---|---|
-| Population | The 150 documents of the E2 G1 set (50 per topic, longer than the 2,500-character excerpt) from the three stored runs, taken from `experiments/local/results/e2_component.json`. Frozen list, no resampling. |
+| Population | Stage 1: the first 60 documents (20 per topic, fixed order) of the 150 of the E2 G1 set; stage 2: all 150 (50 per topic, longer than the 2,500-character excerpt) from the three stored runs, taken from `experiments/local/results/e2_component.json`. Frozen list, no resampling. |
 | Arms | **C** current 90-word windows. **SA** sentence-aligned, 90-word target, same 2,500-character budget, same reranker selection of passages. Nothing else differs. |
 | Prompt, model, CLI | The review prompt of the stored runs, same Codex CLI settings as the calibration (isolated, no tools), same batch size 18. |
 | Order | Source order shuffled once with a fixed seed and identical in both arms. Arm order alternates by batch to spread quota or time-of-day drift. |
-| Cost | About 466k tokens, 18 calls, 31 minutes (`TOKEN-ESTIMATES.md`). Needs the owner's approval of the quota and must not overlap the hybrid pilot (cap 1M). Dry run first: one batch per arm, about 52k tokens. |
+| Cost | Stage 1: 60 documents, 193k tokens, 8 calls, 14 minutes. Stage 2 (only if the stage 1 interval straddles the threshold): all 150, 466k, 18 calls, 31 minutes (`TOKEN-ESTIMATES.md`). Needs the owner's approval of the quota and must not overlap the hybrid pilot (cap 1M). Dry run first: one batch per arm, about 52k tokens. |
 
 ## Measures, fixed before the run
 
 Primary (no new labels): **G1 sentence retention in verified claims.** A G1 sentence is retained when a verified quote covers at least half of its words.
-There are 450 G1 sentences. Report retained share per arm and the paired difference per document with a bootstrap 95% interval.
+There are 450 G1 sentences in the 150 documents (180 in stage 1). Report retained share per arm and the paired difference per document with a bootstrap 95% interval.
 
 Secondary:
 1. Verified claims per source, and the share of quotes found verbatim in the **full** text (not only the excerpt).

@@ -33,7 +33,7 @@ characters in both arms, so prompt size is equal by construction.
 | Sources | Calls | Input | Output | Total | Time |
 |---|---|---|---|---|---|
 | 60 | 8 | 153k | 40k | 193k | 14 min |
-| **150 (recommended; the E2 G1 set)** | 18 | 365k | 101k | **466k** | 31 min |
+| 150 (the E2 G1 set; extension stage, see reconciliation) | 18 | 365k | 101k | 466k | 31 min |
 | 240 (all eligible) | 28 | 577k | 161k | 738k | 48 min |
 
 Assumes 18 sources per call, 2,434 prompt and 1,266 answer characters per source. Plus a verbatim-quote
@@ -74,9 +74,37 @@ Cannot be estimated offline to better than a factor of five, and this document d
 | full | 43 to 60 | 150k / 350k / 550k | 6.5M to 9.0M / 15M to 21M / 24M to 33M | 0.6M to 8.2M |
 
 The 1M pilot cap does not cover E9; even `light` is likely above it. Proposal: a one-session probe with
-a hard abort at 500k tokens, run only after the pilot and with the owner's approval, to replace this
+a hard abort at 600k tokens or 60 minutes (aligned with the hybrid thread), run only after the pilot and with the owner's approval, to replace this
 table with a measured per-session figure. `full` stays unapproved; the 25 to 30M S2 benchmark also stays
 unapproved, as decided.
+
+## Reconciliation with the hybrid thread's estimate (`hybrid/05-TOKEN-ESTIMATES.md`, PR 9)
+
+The two documents differ on E2 (466k vs 120k) and E6 (400k to 460k vs 215k). The methods agree; the numbers differ in scope and in what is counted.
+
+| | This document | Hybrid thread | Effect |
+|---|---|---|---|
+| Per-source basis | 2,434 prompt chars = 693 input tokens, 1,266 answer chars = 335 output tokens (stored review batches of sources over 450 words, 18 batches) | 775 input and 225 output per source (31k and 9k per 40 live sources) | Same order. Mine is richer in output because the E2 population is long documents |
+| Fixed cost per call | 8,722 input tokens per call (measured; about 7k of it cached) | not counted ("add calls x overhead") | 8 calls add 70k at 60 sources |
+| E2 scope | 150 documents x 2 arms, 18 calls | 60 documents x 2 arms, 3 calls | 2.5 x the documents |
+| E6 scope | all 131 stored Reddit sources, per-topic codebooks, 15 calls | one corpus of 80 sources | 1.6 x the sources |
+
+Like for like, the two agree. E2 at 60 sources: **123k without per-call overhead (hybrid: 120k)**, 193k with it (8 calls x 8.7k). E6 at 80 sources: **224k with overhead (hybrid: 213k)**, 119k without it on the Reddit snippet sizes. The 2x gap in E6 without overhead comes from the hybrid thread pricing a Reddit item at 775 input tokens while stored Reddit items are 801 characters (228 tokens); with the 9k per call overhead the two meet again.
+
+Cache counting: "input tokens" here are what the Codex CLI reports, cached reads included. About 7k of each call's input is cached, so "fresh" input is gross minus 7k x calls. How subscription quota weighs cached tokens is unmeasured; the pilot measures it. Both figures are reported below.
+
+### One figure per experiment (proposed; hybrid thread to confirm)
+
+Definition: gross tokens as the CLI reports them (input including cached, plus output), at the stated scope, per-call overhead included.
+
+| Experiment | Scope | Gross | Range | Of which cached input | Calls | Time |
+|---|---|---|---|---|---|---|
+| E2 downstream review | 60 documents x 2 arms | **193k** | 160k to 230k | about 56k | 8 | 14 min |
+| E2 extension, only if the 60-document interval straddles the decision threshold | 150 documents x 2 arms | 466k | 400k to 540k | about 126k | 18 | 31 min |
+| E6 codebook vs review | 80 Reddit sources, one corpus | **224k** | 170k to 270k | about 84k | 12 | 21 min |
+| E9 `light` probe | one task, hard stop | cap **600k** | unmeasured | unknown | about 5 sessions | stop at 60 min |
+
+The E9 probe cap follows the hybrid thread (600k, or 60 minutes), replacing the 500k I proposed earlier; both documents agree that E9 is outside the 1M pilot cap and needs its own approval. E2 at 60 documents is a smaller sample than the 150 of the offline test, so its interval will be wide (with 60 documents, about 180 G1 sentences); the extension stage exists for that reason. Pilot plus E2 (60) plus E6 (80) is about 920k + 193k + 224k, above the 1M cap, so they cannot run in the same budget window unless the owner raises the cap.
 
 ## What would make these exact
 
