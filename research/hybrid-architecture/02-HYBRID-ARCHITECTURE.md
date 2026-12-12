@@ -190,6 +190,30 @@ optimum lies is an empirical question and is **not** assumed here.
 Multiple interventions are bounded by `llm_token_budget`. When the budget is exhausted the run
 continues programmatically.
 
+### 4.1 Report mode (separate operating mode, optional)
+
+Approved in scope by vy on 2026-12-12 as a **separate** mode. The primary job of the engine stays
+comprehensive source discovery and evidence collection, so:
+
+```toml
+[run]
+output = "discovery"         # discovery | report
+```
+
+- `discovery` (default): no report, no synthesis call, no report tokens. Everything above works
+  with it, in all three execution modes. Nothing in the discovery path imports or calls report
+  code, and a run can finish and export with no report step.
+- `report`: runs after discovery has finished (never interleaved with it, so it cannot spend
+  discovery budget) and consumes only the evidence bundle (selected sources, claims with quotes,
+  stance fields, contradiction pairs). Steps adapted from Hyperresearch: draft from the claim
+  ledger, width and dialectic critics, mechanical-then-LLM cite check, hunk patcher, ship gate
+  that must fail loudly. Used for DRACO-style tasks and end-to-end question answering.
+- Report tokens are accounted in their own ledger line (`report`), counted inside the total token
+  budget of a run, and **never traded against discovery**: a run's discovery metrics are
+  computed from the pool as it stood when discovery ended.
+- The mode is implemented in phase P4, after the pilot. The `run.output` field does not exist in
+  the profile yet; nothing in P0 depends on it.
+
 ## 5. Persistent state
 
 Extends the existing SQLite store, in the experimental copy only, by migration. All additive.
@@ -321,29 +345,70 @@ Upstream code adopted is small and pure Python (untrusted fencing, independence 
   run, otherwise provider behaviour confounds arm comparisons.
 - **Reproducibility:** every response stored, every directive replayable, seeds recorded.
 
-## 12. Implementation plan (starts only after approval)
+## 12. Implementation plan
 
 | Phase | Deliverable | Needs LLM | Gate |
 |---|---|---|---|
-| P0 | Schema, validator, report builder, `ScriptedDirector`, `ReplayDirector`, `RandomDirector`; tests including injection and budget cases | no | tests pass; baseline output identical to current engine when `mode=programmatic` |
+| P0 | **Done (section 14).** Schema, validator, report builder, `ScriptedDirector`, `ReplayDirector`, `RandomDirector`; tests including injection and budget cases | no | tests pass; baseline output identical to current engine when `mode=programmatic` |
 | P1 | `LLMDirector` single topology, hybrid mode, async checkpoint; measure calls, tokens, seconds on one stored topic | small pilot | pilot token cost within owner-set cap |
 | P2 | Stance claims, contradiction pairing, stop review, deep-dive | pilot | |
 | P3 | Sequential and multi topologies | pilot | |
-| P4 | Report mode: critics, hunk patching, claim ledger | pilot | only if report tasks stay in the benchmark |
+| P4 | Report mode: critics, hunk patching, claim ledger | pilot | in scope (vy, 2026-12-12); starts after the pilot |
 | Benchmarks | per document 03 | yes, approved budgets | |
 
-## 13. Decisions needed from vy
+## 13. Decisions
 
-1. Approve P0 (no LLM, no new dependency) as the first implementation step.
-2. Set a total LLM token budget for the pilot (P1 to P3) and per-run caps for the benchmark.
-3. Decide whether an LDR arm is worth building a local OpenAI-compatible shim (03, section 6).
-4. Decide whether report mode (DRACO-style tasks, end-to-end QA) is in scope or discovery only.
-5. Confirm the policy "the hybrid engine's baseline arm is `experimental/` keep-all at the same
-   query budget", not `validated/`. (`validated/` stays unchanged and runs as arm A0.)
+Settled by vy on 2026-12-12 (after review of PR 5):
 
-Settled by vy on 2026-12-12 and built into this design: PubMed abstracts are in the baseline
-(E1); the sentence-aligned splitter is preferred over semchunk but stays a variant until LLM
-review confirms it (E2); mDeBERTa is not a claim gate and deterministic number, negation and
-quote checks are diagnostics only (E3), so the director and report mode never treat a failed
+1. **P0 approved**: schema, directive validator, situation report, scripted director, random
+   director, replay, regression tests. Programmatic mode must reproduce the existing baseline
+   under identical inputs (status in section 14).
+2. **Pilot cap**: 1 million total LLM tokens across the pilot, including director calls,
+   screening, review and synthesis; start with 100 to 200 queries per run; single director at
+   25 and 50 query checkpoints against programmatic, scripted and random controls. The 25 to 30
+   million token S2 benchmark is **not** authorised. Configuration and budget are in
+   `04-PILOT-PLAN.md`, awaiting approval before any LLM execution.
+3. **Local Deep Research**: CLI shim deferred; reconsidered after the pilot. Published numbers are
+   context only.
+4. **Report mode**: in scope as a separate operating mode (section 4.1). Discovery-only stays
+   available with no mandatory report generation.
+5. **Adoption thresholds**: `03`, section 5.5, as modified by vy.
+6. **Order of remaining work**: E7, uncontaminated E8, academic API cooldown fix, E2 downstream
+   validation, `favor_recall` comparison. Exact token estimates for E2, E6 and E9 before their
+   LLM runs (`05-TOKEN-ESTIMATES.md`). `validated/` untouched. Upstream access layers that
+   conflict with our network and platform restrictions are not executed. Music Production gold
+   tasks are compiled independently and never exposed to any research agent.
+
+Earlier decisions built into this design: PubMed abstracts are in the baseline (E1); the
+sentence-aligned splitter is preferred over semchunk but stays a variant until LLM review
+confirms it (E2); mDeBERTa is not a claim gate and deterministic number, negation and quote
+checks are diagnostics only (E3), so the director and report mode never treat a failed
 diagnostic as an automatic rejection; Resiliparse and readability-lxml are rejected, and
 `favor_recall=True` remains an experimental option (E4).
+
+## 14. Phase 0 status (implemented in `experimental/`, no LLM)
+
+| Piece | Where |
+|---|---|
+| Untrusted-text fencing (adapted from Hyperresearch, MIT) | `rengine/director/untrusted.py`, notice in `experimental/THIRD-PARTY-NOTICES.md` |
+| Strict directive parser (unknown or mistyped keys reject the whole directive) | `rengine/director/schema.py` |
+| Validator (provider whitelist, caps, duplicates, URLs, blocked terms, evidence ids; every drop recorded with a reason) | `rengine/director/validator.py` |
+| Situation report (deterministic, token-bounded, web text fenced) | `rengine/director/report.py` |
+| Scripted, expansion (C3), random (C2) and replay directors | `rengine/director/directors.py` |
+| Checkpoint runtime (budget guards, failure isolation, state tables, priority tilting) | `rengine/director/runtime.py` |
+| Engine hook (`[director]` profile section, `mode = "programmatic"` default returns before any director code) | `rengine/engine.py`, `rengine/config.py`, `rengine/store.py` |
+| Regression tests (36) and golden baseline digest | `tests/test_director.py`, `tests/golden/programmatic_baseline.json` |
+
+Baseline proof: a canonical, time-free digest of a full fake-corpus run (queries, raw results,
+run sources, selection, stop reason) from the **unmodified** engine is stored as golden. The
+modified engine in `programmatic` mode reproduces it exactly, with zero director calls, and a
+test runs it in a fresh process.
+
+**Finding: the unmodified engine is not deterministic across processes.** Its results depend on
+Python set iteration order; with default hash randomisation, three fresh processes gave three
+different digests, and with `PYTHONHASHSEED=0` they are identical. For any arm comparison the
+runs must set `PYTHONHASHSEED=0` (the pilot plan does), otherwise a part of every difference is
+noise. Fixing the ordering inside `validated/` or the engine is a separate decision.
+
+The full suite is 129 tests with one error that predates this work (`model2vec` is not installed
+in the cloud test environment) and one skip.

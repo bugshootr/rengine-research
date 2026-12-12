@@ -88,6 +88,20 @@ CREATE TABLE IF NOT EXISTS imports(id INTEGER PRIMARY KEY, path TEXT, sha256 TEX
 CREATE TABLE IF NOT EXISTS embeddings(source_id INTEGER, model TEXT, kind TEXT, sha TEXT,
   vec BLOB, PRIMARY KEY(source_id, model, kind));
 CREATE TABLE IF NOT EXISTS cache(key TEXT PRIMARY KEY, created REAL, value TEXT);
+CREATE TABLE IF NOT EXISTS director_calls(
+  id INTEGER PRIMARY KEY, run_id INTEGER, checkpoint INTEGER, kind TEXT, trigger TEXT,
+  director TEXT, report_sha TEXT, report_tokens INTEGER, prompt_blob TEXT, response_blob TEXT,
+  input_tokens INTEGER DEFAULT 0, cached_input_tokens INTEGER DEFAULT 0,
+  output_tokens INTEGER DEFAULT 0, reasoning_tokens INTEGER DEFAULT 0, seconds REAL DEFAULT 0,
+  status TEXT, error TEXT, last_query_id INTEGER, last_raw_id INTEGER, last_event_id INTEGER,
+  created TEXT);
+CREATE INDEX IF NOT EXISTS ix_dcalls_run ON director_calls(run_id, checkpoint);
+CREATE TABLE IF NOT EXISTS director_directives(
+  id INTEGER PRIMARY KEY, call_id INTEGER, run_id INTEGER, parsed TEXT, valid INTEGER,
+  errors TEXT, accepted TEXT, dropped TEXT, n_enqueued INTEGER, created TEXT);
+CREATE TABLE IF NOT EXISTS director_findings(
+  id INTEGER PRIMARY KEY, call_id INTEGER, run_id INTEGER, kind TEXT, text TEXT, detail TEXT,
+  outcome TEXT);
 """
 
 

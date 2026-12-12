@@ -210,3 +210,23 @@ chatgpt_chunk_tokens = 8000
 chatgpt_max_sources = 100
 claude_batch_tokens = 50000
 snippet_chars = 300
+
+[director]                 # EXPERIMENTAL, faza 0 (vezi research/hybrid-architecture). Implicit: oprit.
+mode = "programmatic"      # programmatic | hybrid | agentic. "programmatic" = motorul existent, nemodificat
+kind = "scripted"          # scripted | expansion | random | replay (llm vine in faza 1)
+every_queries = 25         # hybrid: punct de control la fiecare N cautari executate
+agentic_batch = 5          # agentic: punct de control la fiecare N cautari
+checkpoint_at_iteration_end = true
+max_queries_per_directive = 40
+max_new_subdirections = 3
+max_deep_dives_per_checkpoint = 2
+max_query_chars = 200
+max_calls = 0              # 0 = fara limita
+llm_token_budget = 0       # 0 = fara limita (intrare + iesire + rationament)
+report_max_tokens = 8000
+control_queries = 10       # query-uri pe punct de control pentru directorii de control
+seed = 1
+replay_run = 0
+replay_strict = false
+honor_stop = false         # true: `continue=false` poate opri cercetarea (motiv director_stop)
+blocked_terms = []         # query-urile care contin aceste siruri sunt respinse

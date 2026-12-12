@@ -19,7 +19,7 @@ figures are **estimates** unless stated.
 | **A2** hybrid engine | A1 plus director (`02-HYBRID-ARCHITECTURE.md`), cadence 10/25/50/100, topologies single/sequential/multi | PC | director + existing review | Proposed system |
 | **A3** agentic engine | A1 plus director before every 5-query batch | PC | high | Upper bound of AI control |
 | **A4** Hyperresearch (original) | upstream 0.13.3 inside Claude Code, `light` and `full` tiers, our restrictions applied | PC | very high | See 1.1 |
-| **A5** Local Deep Research | upstream, `langgraph-agent` strategy | PC, own venv | needs an endpoint | **Blocked on an LLM decision** (section 6) |
+| **A5** Local Deep Research | upstream, `langgraph-agent` strategy | PC, own venv | needs an endpoint | **Deferred by vy (section 6); published numbers as context only** |
 | **A6** insane-research | upstream plugin inside Claude Code, access layer off | PC | high | Low priority (section 6) |
 | **C1** host baseline | Claude Code with plain web search and the same prompt and token cap | PC | cap | Separates "the host agent" from each upstream's scaffolding |
 | **C2** random director | A2 where the director returns template queries at the same cadence | PC | none | Is the LLM's judgment doing anything |
@@ -178,7 +178,7 @@ fetches, wall-clock. Network budgets are equal for A1 to A3 (same `max_queries`)
 | X2 | Best intervention frequency | A2 at 10, 25, 50, 100, plus A3 (5) and A1 (never) | same token cap where possible; report quality per 100 k tokens |
 | X3 | Single vs sequential vs multi-agent | A2 topologies single, sequential, multi | **identical total token cap**, same model, same cadence, same tools |
 | X4 | Component value (combinations) | A2 with each module on or off: stance claims, contradiction pairing, stop review, deep-dive, independence clustering; then pairs of modules | token cap, tasks |
-| X5 | Full-system comparison | A0, A1, best of A2/A3 (from X2, X3), A4 (light, full), A6, A5 if unblocked, C1 | natural operating points, hard wall-clock limit |
+| X5 | Full-system comparison | A0, A1, best of A2/A3 (from X2, X3), A4 (light, full), A6, A5 only if reinstated after the pilot, C1 | natural operating points, hard wall-clock limit |
 | X6 | Public-benchmark sanity | A1, best A2, C1 (and A4 light) on WideSearch subset, xbench, SimpleQA subset | common answerer, frozen grader |
 
 X1 to X3 run before any upstream arm so that a negative result stops spending early. X4 is
@@ -206,23 +206,55 @@ to X3 suggest interaction.
 - Repeats: at least 2 seeds per LLM arm, 3 where budget allows, to estimate run-to-run spread
   of agent behaviour; programmatic arms are re-run once to confirm determinism or measure
   network noise.
-- Adoption thresholds (proposed, vy to confirm or change): the hybrid replaces A1 as the default
-  only if, at equal network budget, gold recall at K = 100 improves by at least 5 points with
-  the lower bound of the interval above 0, useful retained does not drop by more than 2 points,
-  and wall-clock grows by less than 2 times. A mode that wins on quality but not on quality per
-  token is reported as "optional high-effort mode", not as the default.
+- **Adoption thresholds (accepted by vy on 2026-12-12 with the modifications below).**
+  - Baselines: **A1 (experimental keep-all) is the direct baseline**. A0 (validated) is kept as
+    the historical baseline and reported in every table, but adoption is decided against A1.
+  - Budgets: the compared configurations must have comparable query budgets, comparable review
+    budgets and comparable total LLM token budgets (same `max_queries`, same number of sources
+    sent to review, director tokens counted against the token budget). A result obtained with a
+    larger budget is reported as such and never counts toward default adoption.
+  - Primary gate: Recall@100 against the frozen gold set improves by **at least 5 percentage
+    points** over A1, and the 95% bootstrap confidence interval of the paired difference
+    **excludes zero** (lower bound above 0). The point estimate is required to be at least 5
+    points. With fewer than 8 tasks, the tables and intervals are reported per task and the
+    gate is read as "at least 5 points on a majority of tasks, with no task below -2 points",
+    since no pooled significance claim is allowed at that size (see above).
+  - Discovery metrics measured alongside, each with its own interval: **unrestricted discovery
+    recall** (share of gold items present anywhere in the keep-all pool, before any top-K cut),
+    **retention recall** (share present in the selected set), and the **absolute number of
+    distinct useful sources** (distinct canonical URLs judged useful, counted over the whole
+    pool, not a rate).
+  - **Useful-source retention tolerance (defined):** let U(A1) and U(X) be the number of distinct
+    useful sources in the keep-all pool of A1 and of the candidate X on the same task and budget.
+    The tolerance is 2%: X fails if U(X) < 0.98 x U(A1) on the pooled counts, or if unrestricted
+    discovery recall falls by more than 2 percentage points. "Useful" means the item is in the
+    frozen gold list or is labelled useful in the blind pooled labels (E0); the same definition
+    is applied to every arm. No arm is allowed to trade this away.
+  - **No top-K trade:** a configuration that improves Recall@100 or any other top-K measure but
+    breaks the tolerance above, or that reaches the gain by dropping, demoting or never
+    searching for useful sources that A1 finds, is **rejected as a default**, whatever its
+    top-K result. The hybrid may only add searches and re-order priorities, never remove
+    sources (keep-all invariant, `02`, section 2.1).
+  - Wall-clock: median wall-clock at most **2 times** A1 at the same query budget for default
+    adoption.
+  - **Optional high-effort modes:** a configuration that is substantially better but misses the
+    token or wall-clock limit may be offered as an opt-in mode, labelled with its measured cost.
+    It is not the default.
+  - Reporting: **quality-versus-budget curves**, not a single aggregate: Recall@100, unrestricted
+    discovery recall, distinct useful sources and retention at 25, 50, 75 and 100% of the query
+    budget and of the token budget, per arm, with intervals. Verdicts are read from the curves
+    and the gates above together.
 - Report regressions explicitly: every metric where an arm is worse than A1 gets a row.
 - Negative results are written up with the same detail as positive ones.
 
 ## 6. Feasibility problems that need a decision
 
-1. **LDR needs an LLM endpoint.** Free options on this PC are a local CPU model (no GPU, 15 GB
-   RAM; slow and weak for tool calling) or a local OpenAI-compatible shim in front of the
-   Claude or Codex CLI (each of LDR's many agent steps becomes a CLI call; unmeasured overhead;
-   subscription used through automation). Recommendation: **defer A5** until X1 to X3 show the
-   hybrid is worth comparing against agentic systems at all, then run LDR on a handful of tasks
-   with the shim if vy approves, otherwise cite its published numbers as context only (with the
-   caveat that they are self-reported, on different hardware and a different model).
+1. **Local Deep Research (A5): deferred (vy, 2026-12-12).** No CLI shim is built now. It is
+   reconsidered only if the pilot (`04-PILOT-PLAN.md`) shows that agentic orchestration gives a
+   measurable benefit. LDR's published results (self-reported, other hardware, other models,
+   other question sets) may appear in reports as **context only**, in a separate table
+   labelled "not directly comparable". They are never mixed into our comparison tables or
+   charts.
 2. **Claude Code and Codex quota.** A4 and A6 run inside the same subscriptions used for
    everything else. A Hyperresearch `full` run is roughly 43 to 60 model sessions; my estimate
    is several million input tokens per run. Recommendation: A4 `light` on all tasks, A4 `full`

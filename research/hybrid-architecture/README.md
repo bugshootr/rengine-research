@@ -1,13 +1,16 @@
 # Hybrid Hyperresearch-style architecture: design package (2026-12-12)
 
-Design and investigation only. No implementation, no paid API, no new dependency, nothing in
-`validated/` or `HANDOFF.md` touched. Upstream code was read, not run.
+Design, plus **Phase 0 of the implementation in `experimental/` (no LLM, no new dependency)**.
+Nothing in `validated/` or `HANDOFF.md` touched. Upstream code was read, not run. No LLM
+execution has happened; the pilot is waiting for approval (`04-PILOT-PLAN.md`).
 
 | Document | Content |
 |---|---|
 | [01-UPSTREAM-MAPPING.md](01-UPSTREAM-MAPPING.md) | How Hyperresearch, Local Deep Research and insane-research really work (code and prompts), licences, rule conflicts, and a reuse / adapt / ours / exclude table of 24 components |
 | [02-HYBRID-ARCHITECTURE.md](02-HYBRID-ARCHITECTURE.md) | Director plus programmatic infrastructure plus AI verification, directive protocol and validator, three modes, intervention frequency, topologies, state tables, integration list, cost model, plan |
-| [03-BENCHMARK-METHODOLOGY.md](03-BENCHMARK-METHODOLOGY.md) | Arms, public-benchmark feasibility, Music Production task design, isolation, protocol, metrics, statistics, staged cost, blockers |
+| [03-BENCHMARK-METHODOLOGY.md](03-BENCHMARK-METHODOLOGY.md) | Arms, public-benchmark feasibility, Music Production task design, isolation, protocol, metrics, statistics, accepted adoption thresholds, staged cost, blockers |
+| [04-PILOT-PLAN.md](04-PILOT-PLAN.md) | Pilot configuration and budget for approval: 1 M gross token cap, single director at 25 and 50 queries against programmatic, scripted and random controls |
+| [05-TOKEN-ESTIMATES.md](05-TOKEN-ESTIMATES.md) | Token estimates for E2, E6 and E9 before their LLM runs |
 
 ## Findings that change plans
 
@@ -22,7 +25,8 @@ Design and investigation only. No implementation, no paid API, no new dependency
 3. **insane-research** contributes one good pattern (a script that alone can produce the file
    synthesis reads) and one blocker: its access layer rotates TLS fingerprints and fetches
    Reddit RSS, which we cannot allow. **Local Deep Research** is the strongest agentic baseline
-   but needs an LLM endpoint, and the only free route on this PC is a CLI shim (decision needed).
+   but needs an LLM endpoint; vy deferred the CLI shim until the pilot shows a benefit, so its
+   published numbers are context only.
 4. **Public benchmarks mostly grade answers, not discovery.** WideSearch (item-level F1 on a
    subset) and our Music Production tasks carry the main evidence; xbench and SimpleQA are cheap
    regression checks; BrowseComp and DRACO are optional and expensive. Answer leakage is a
@@ -46,18 +50,30 @@ the authoritative list for E0 to E9; check it before acting on this table.
 | E0 independent labels | n/a | none | **yes, vy's blind labels** | none |
 | E5 Marginalia | free key by email to the provider | none | none | none |
 | E6, E9 (Hyperresearch head to head) | **yes** | **yes, high** | yes | Hyperresearch install with Crawl4AI and a browser (size not measured) |
-| Hybrid P0 (schema, validator, replay, fake directors) | **approve to start** | none | none | none |
-| Hybrid P1 to P3 pilot | **token cap** | yes, about 1 M tokens for S1 (estimate) | none | none |
+| Hybrid P0 (schema, validator, replay, fake directors) | **approved and done** | none | none | none |
+| Hybrid pilot (`04-PILOT-PLAN.md`) | **approve configuration** (cap of 1 M gross set by vy) | yes, 920 k planned | none | none |
 | Music Production v2 gold (8 to 10 tasks) | **confirm tasks and strata** | none | independent compilation, then ratification | none |
 | Pooled blind labelling per task | yes | none | **yes, up to 150 items per task** | none |
 | WideSearch, xbench, SimpleQA subsets | yes | yes, answerer plus grader | none | datasets from Hugging Face and OpenAI storage, small; check PC filter and terms |
 | BrowseComp, DRACO | **separate approval** | **high** | none | datasets; DRACO needs a report mode and a judge |
-| LDR arm | **decision on a CLI shim or skip** | yes, high | none | LDR and its dependencies in a separate environment, large |
+| LDR arm | **deferred by vy** until the pilot shows a benefit | yes, high | none | LDR and its dependencies in a separate environment, large |
 | insane-research arm | yes | yes | none | plugin (small); setup script must be reviewed first |
 
-## Decisions requested
-1. Approve hybrid P0 (no LLM, no dependency).
-2. Set a token cap for the pilot (S1) and an upper bound for S2.
-3. LDR: build a shim, or cite published numbers only.
-4. Report mode (DRACO, end-to-end QA) in scope or not.
-5. Confirm adoption thresholds in `03`, section 5.5.
+## Decisions
+
+Settled by vy on 2026-12-12: P0 approved and implemented; pilot cap 1 M tokens; LDR shim deferred;
+report mode in scope as a separate optional mode (discovery-only stays available); adoption
+thresholds accepted with modifications (A1 direct baseline, +5 points Recall@100 with interval
+above zero, 2% useful-source tolerance, 2x wall-clock, quality-versus-budget curves).
+
+Still open, all in `04-PILOT-PLAN.md`, section 8: approve the pilot configuration, name two
+topics and the director model, choose how quota is observed, approve building the `LLMDirector`
+(tested with a fake CLI only).
+
+## Phase 0 in one paragraph
+
+`experimental/rengine/director/` holds the schema, validator, situation report, scripted,
+expansion, random and replay directors and the checkpoint runtime. `[director] mode =
+"programmatic"` is the default and reproduces the unmodified engine exactly (golden digest test).
+The unmodified engine turned out to be non-deterministic across processes unless
+`PYTHONHASHSEED=0`; this affects every arm comparison. Details in `02`, section 14.

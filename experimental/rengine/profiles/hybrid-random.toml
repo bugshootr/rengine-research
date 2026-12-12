@@ -1,0 +1,7 @@
+# EXPERIMENTAL: hybrid, directorul de control "random" (fara LLM). Control C2 din plan.
+extends = "default"
+
+[director]
+mode = "hybrid"
+kind = "random"
+every_queries = 25
