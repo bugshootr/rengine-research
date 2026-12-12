@@ -25,6 +25,7 @@ from .screen import Screener, calibrate, origin_groups
 from .select import select
 from . import ratelimit
 from .ratelimit import Cooldowns
+from .util import canonical_arxiv
 from .sources import build_sources
 from .util import clean_url, domain_matches, host_of, log as default_log, normalize_url, now_iso
 
@@ -68,6 +69,10 @@ class Engine:
         self.sleep, self.waited = sleep, 0.0
         self.cooldowns = Cooldowns(cfg, clock)
         self._t0 = clock()
+        self._contrib: dict[str, list[int]] = {}   # ultimele n_new pe furnizor (poarta de redundanta)
+        self._gated: set[str] = set()
+        self._probe_ids: set[int] = set()
+        self._gate_seen: dict[str, int] = {}
 
     # ===================================================================== pornire
     def start(self, topic: str, objective: str = "", project: str = "default",
@@ -196,6 +201,8 @@ class Engine:
             norm = normalize_url(r.url)
             if not norm:
                 continue
+            if self.cfg["sources"].get("canonical_arxiv", False):
+                norm = canonical_arxiv(norm)
             host = host_of(r.url)
             stype = classify(r.url, r.source_type, title=r.title)
             sid, _ = self.store.upsert_source(norm, clean_url(r.url), host, r.title, stype)
@@ -277,6 +284,60 @@ class Engine:
             return float(self.cfg["sources"].get("agentreach_pause_seconds", 3600))
         return 0.0
 
+    # ---- poarta de redundanta (arXiv / Semantic Scholar) ---------------------------------
+    def _gate_cfg(self):
+        s = self.cfg["sources"]
+        if not s.get("academic_redundancy_gate", False):
+            return None
+        return (set(s.get("academic_gate_providers", ["arxiv", "semanticscholar"])),
+                int(s.get("academic_gate_window", 8)), int(s.get("academic_gate_max_new", 0)),
+                max(2, int(s.get("academic_gate_probe_every", 6))))
+
+    def _gate_update(self, run_id: int, name: str, qid: int, out, n_new: int) -> None:
+        """Un furnizor e redundant cand ultimele `window` cautari reale nu au adus nicio sursa
+        noua fata de tot ce stia deja rularea (de la orice furnizor). Are loc doar dupa ce
+        aducerea lui marginala a fost zero, nu dupa o presupunere despre acoperire."""
+        cfg = self._gate_cfg()
+        if not cfg or name not in cfg[0] or out.error or out.cached:
+            return
+        _, window, max_new, _k = cfg
+        if qid in self._probe_ids:                        # proba: a readus ceva nou?
+            self._probe_ids.discard(qid)
+            if n_new > max_new:
+                self._gated.discard(name)
+                self._contrib[name] = []
+                self.store.event(run_id, "academic_ungated", {"provider": name, "n_new": n_new})
+            return
+        hist = self._contrib.setdefault(name, [])
+        hist.append(n_new)
+        del hist[:-window]
+        if name not in self._gated and len(hist) == window and sum(hist) <= max_new:
+            self._gated.add(name)
+            self.store.event(run_id, "academic_gated", {"provider": name, "window": window})
+            self.log(f"  ! {name}: redundant (0 surse noi in ultimele {window} cautari); "
+                     f"cautarile urmatoare se sar, cu o proba periodica")
+
+    def _apply_gate(self, run_id: int, pend: list) -> list:
+        """Query-urile unui furnizor redundant primesc statusul `skipped_redundant`; fiecare
+        al k-lea ramane ca proba (daca readuce surse noi, furnizorul e reactivat)."""
+        cfg = self._gate_cfg()
+        if not cfg or not self._gated:
+            return pend
+        k, keep = cfg[3], []
+        for q in pend:
+            name = q["provider"]
+            if name not in self._gated or q["id"] in self._probe_ids:
+                keep.append(q)
+                continue
+            self._gate_seen[name] = self._gate_seen.get(name, 0) + 1
+            if self._gate_seen[name] % k == 0:
+                self._probe_ids.add(q["id"])
+                keep.append(q)
+            else:
+                self.store.x("UPDATE queries SET status='skipped_redundant' WHERE id=?", (q["id"],))
+        self.store.commit()
+        return keep
+
     def deferred_queries(self, run_id: int) -> int:
         return sum(1 for q in self.store.pending_queries(run_id)
                    if q["provider"] in self.deferred)
@@ -299,6 +360,7 @@ class Engine:
                     and (providers is None or q["provider"] in providers)]
             pend = [q for q in pend if self._mix.get(query_group(
                 q["provider"], q["text"], self.sources), 1.0) > 0]
+            pend = self._apply_gate(run_id, pend)
             if not pend:
                 return ""
             reason = self._budget_exceeded(run_id)
@@ -319,6 +381,7 @@ class Engine:
             n_new = self.ingest(run_id, q["id"], q["provider"], out.results, iteration,
                                 q["subdirection_id"], q["intent"])
             novelty = n_new / max(1, len(out.results))
+            self._gate_update(run_id, q["provider"], q["id"], out, n_new)
             status = "done" if not out.error else ("blocked" if out.blocked else "failed")
             name = q["provider"]
             if out.error and out.kind == ratelimit.RATE_LIMITED:

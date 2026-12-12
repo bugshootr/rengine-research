@@ -21,6 +21,8 @@ class SearxNG(Source):
         self.lang = s.get("searxng_language", "all")
         self.ttl = float(s.get("cache_hours", 72)) * 3600
         self.only_engines = ""      # daca e setat, inlocuieste categoriile
+        self.exclude_engines: set[str] = set()   # motoare care dubleaza un API academic direct
+        self._engine_names: list[str] | None = None
 
     def available(self) -> bool:
         f = self.http.get(f"{self.base}/search", params={"q": "test", "format": "json"},
@@ -36,9 +38,28 @@ class SearxNG(Source):
             return "SearXNG raspunde 403 la format=json: activeaza json in searxng/settings.yml"
         return "" if f.ok else f"SearXNG: {f.error}"
 
+    def _allowed_engines(self) -> str:
+        """Motoarele active din categoriile cerute, fara cele care dubleaza un API academic
+        direct (din /config, o data pe rulare). Gol = nu se poate decide: se pastreaza categoriile."""
+        if self._engine_names is None:
+            self._engine_names = []
+            data, _ = self.http.get_json(f"{self.base}/config", interval=0, timeout=15)
+            cats = {c.strip() for c in self.categories.split(",")}
+            drop = {e.lower() for e in self.exclude_engines}
+            for e in (data or {}).get("engines", []):
+                if e.get("enabled", True) and cats & set(e.get("categories") or []) \
+                        and str(e.get("name", "")).lower() not in drop:
+                    self._engine_names.append(e["name"])
+        return ",".join(self._engine_names)
+
     def search(self, query: str, page: int = 1) -> SearchOutcome:
         params = {"q": query, "format": "json", "categories": self.categories,
                   "pageno": page, "language": self.lang, "safesearch": 0}
+        if not self.only_engines and self.exclude_engines:
+            engines = self._allowed_engines()
+            if engines:
+                del params["categories"]
+                params["engines"] = engines
         if self.only_engines:
             del params["categories"]
             params["engines"] = self.only_engines

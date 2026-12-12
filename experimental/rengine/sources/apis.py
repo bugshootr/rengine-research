@@ -2,8 +2,7 @@
 de mediu din profil. Nu sunt necesare pentru functionare."""
 from __future__ import annotations
 
-import os
-
+from .. import credentials
 from .base import RawResult, SearchOutcome, Source, failure_outcome
 
 
@@ -13,7 +12,7 @@ class _KeyAPI(Source):
 
     def __init__(self, cfg: dict, http):
         self.http = http
-        self.key = os.environ.get(cfg["sources"].get(self.env_key, ""), "")
+        self.key = credentials.get(cfg["sources"].get(self.env_key, ""))
 
     def available(self) -> bool:
         return bool(self.key)

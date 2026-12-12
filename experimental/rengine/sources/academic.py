@@ -2,9 +2,12 @@
 Crossref). Numarul de citari ramane doar in payload: nu intra in scorul de calitate."""
 from __future__ import annotations
 
+import dataclasses
 import re
 import xml.etree.ElementTree as ET
 
+from .. import credentials, ratelimit
+from ..apistate import ApiState, query_key
 from .base import RawResult, SearchOutcome, Source, failure_outcome
 from ..util import keywords
 
@@ -13,12 +16,70 @@ class _Academic(Source):
     kind = "academic"
     supports_pages = True
 
-    def __init__(self, cfg: dict, http, store=None):
+    def __init__(self, cfg: dict, http, store=None, state: ApiState | None = None):
         s = cfg["sources"]
         self.http, self.store = http, store
         self.n = int(s.get("academic_per_query", 25))
         self.delay = float(s.get("academic_delay", 3.0))
         self.cfg = s
+        self.state = state or ApiState(cfg)
+        self.cache_on = bool(s.get("academic_cache", False))      # cache persistent intre rulari
+        self.ttl = float(s.get("academic_cache_days", 14)) * 86400
+        self.guard = bool(s.get("api_budget_guard", False))       # nu cere cand bugetul zilnic e 0
+        self.reserve = float(s.get("api_budget_reserve", 0.0))
+        self.last_failure: SearchOutcome | None = None
+
+    @property
+    def page_size(self) -> int:
+        return self.n
+
+    def _headers(self) -> dict | None:
+        return None
+
+    def _get_json(self, url: str, params: dict, interval: float, op: str = "search"):
+        data, f = self.http.get_json(url, params=params, interval=interval,
+                                     headers=self._headers(), retry_rate_limited=False)
+        self.state.record(self.name, "live", f.status, f.headers, op)
+        return data, f
+
+    def _get(self, url: str, params: dict, interval: float, op: str = "search"):
+        f = self.http.get(url, params=params, interval=interval, headers=self._headers(),
+                          retry_rate_limited=False)
+        self.state.record(self.name, "live", f.status, f.headers, op)
+        return f
+
+    def cost(self, op: str) -> float:
+        """Creditele pe care le costa o cerere de felul `op` (0 = furnizor fara credite)."""
+        return 0.0
+
+    def _guard(self, op: str = "search") -> float:
+        """Secunde pana la resetul bugetului zilnic, daca creditele ramase nu mai ajung pentru
+        cererea urmatoare (nu se trimite o cerere care ar primi 429). 0 = putem cere."""
+        wait = (self.state.exhausted_for(self.name, self.reserve, self.cost(op))
+                if self.guard else 0.0)
+        if wait:
+            self.state.record(self.name, "guard")
+        return wait
+
+    def search(self, query: str, page: int = 1) -> SearchOutcome:
+        key = query_key(self.name, query, page, size=self.page_size)
+        if self.cache_on:
+            hit = self.state.cache_get(key, self.ttl)
+            if hit is not None:
+                self.state.record(self.name, "cache")
+                return SearchOutcome(results=[RawResult(**r) for r in hit["results"]], cached=True)
+        wait = self._guard()
+        if wait:
+            return SearchOutcome(error="daily_budget_exhausted", kind=ratelimit.RATE_LIMITED,
+                                 retry_after=wait)
+        out = self._search(query, page)
+        if self.cache_on and not out.error:
+            self.state.cache_put(key, self.name, {"results": [dataclasses.asdict(r)
+                                                              for r in out.results]})
+        return out
+
+    def _search(self, query: str, page: int) -> SearchOutcome:  # pragma: no cover
+        raise NotImplementedError
 
 
 class OpenAlex(_Academic):
@@ -29,6 +90,27 @@ class OpenAlex(_Academic):
     @property
     def base(self):
         return self.cfg.get("openalex_url", "https://api.openalex.org").rstrip("/")
+
+    @property
+    def page_size(self) -> int:
+        return int(self.cfg.get("openalex_per_page", 0) or self.n)       # maxim 100
+
+    def cost(self, op: str) -> float:
+        """Credite OpenAlex (masurat pe cheie gratuita: cautare 10, lista/filtru 1; per_page 100
+        costa cat 25). Se foloseste costul observat la ultima cerere reusita, apoi valoarea din
+        configuratie."""
+        seen = self.state.last_cost(self.name, op)
+        if seen:
+            return seen
+        return float(self.cfg.get("openalex_list_cost" if op == "list" else "openalex_search_cost",
+                                  1 if op == "list" else 10))
+
+    def _headers(self):
+        """Cheia merge in antetul Authorization, niciodata in URL (ca sa nu ajunga in loguri)."""
+        if not self.cfg.get("openalex_use_key", True):
+            return None
+        key = credentials.get(self.cfg.get("openalex_key_env", "OPENALEX_API_KEY"))
+        return {"Authorization": f"Bearer {key}"} if key else None
 
     @staticmethod
     def abstract(inv: dict | None) -> str:
@@ -60,10 +142,10 @@ class OpenAlex(_Academic):
                                   "doi": w.get("doi"), "oa_url": oa_url},
                          refs=list(w.get("referenced_works") or [])[:60])
 
-    def search(self, query: str, page: int = 1) -> SearchOutcome:
-        data, f = self.http.get_json(f"{self.base}/works", params={
-            "search": query, "per-page": self.n, "page": page, "select": self.FIELDS},
-            interval=self.delay, retry_rate_limited=False)
+    def _search(self, query: str, page: int = 1) -> SearchOutcome:
+        data, f = self._get_json(f"{self.base}/works", {
+            "search": query, "per-page": self.page_size, "page": page, "select": self.FIELDS},
+            self.delay)
         if data is None:
             return failure_outcome(f)
         res = [self._to_result(w, i) for i, w in enumerate(data.get("results") or [], 1)]
@@ -74,10 +156,15 @@ class OpenAlex(_Academic):
         out, self.last_failure = [], None
         ids = [i.rsplit("/", 1)[-1] for i in ids if i]
         for k in range(0, len(ids), 50):
+            wait = self._guard("list")
+            if wait:
+                self.last_failure = SearchOutcome(error="daily_budget_exhausted",
+                                                  kind=ratelimit.RATE_LIMITED, retry_after=wait)
+                break
             chunk = ids[k:k + 50]
-            data, f = self.http.get_json(f"{self.base}/works", params={
+            data, f = self._get_json(f"{self.base}/works", {
                 "filter": "openalex_id:" + "|".join(chunk), "per-page": 50,
-                "select": self.FIELDS}, interval=self.delay, retry_rate_limited=False)
+                "select": self.FIELDS}, self.delay, op="list")
             if data is None:
                 self.last_failure = failure_outcome(f)
                 break
@@ -90,16 +177,15 @@ class Arxiv(_Academic):
     name = "arxiv"
     NS = {"a": "http://www.w3.org/2005/Atom"}
 
-    def search(self, query: str, page: int = 1) -> SearchOutcome:
+    def _search(self, query: str, page: int = 1) -> SearchOutcome:
         # arXiv cere toti termenii (AND): prea multi => zero rezultate; pastram primii 4
         kws = keywords(re.sub(r"\b(site|filetype):\S+", "", query))[:4]
         if not kws:
             return SearchOutcome()
         sq = " AND ".join(f"all:{k}" for k in kws)
-        f = self.http.get(self.cfg.get("arxiv_url", "https://export.arxiv.org/api/query"),
-                          params={"search_query": sq, "start": (page - 1) * self.n,
-                                  "max_results": self.n}, interval=max(self.delay, 3.0),
-                          retry_rate_limited=False)
+        f = self._get(self.cfg.get("arxiv_url", "https://export.arxiv.org/api/query"),
+                      {"search_query": sq, "start": (page - 1) * self.n, "max_results": self.n},
+                      max(self.delay, 3.0))
         if not f.ok:
             return failure_outcome(f)
         try:
@@ -127,12 +213,12 @@ class Arxiv(_Academic):
 class SemanticScholar(_Academic):
     name = "semanticscholar"
 
-    def search(self, query: str, page: int = 1) -> SearchOutcome:
+    def _search(self, query: str, page: int = 1) -> SearchOutcome:
         base = self.cfg.get("semanticscholar_url", "https://api.semanticscholar.org/graph/v1")
-        data, f = self.http.get_json(base.rstrip("/") + "/paper/search", params={
+        data, f = self._get_json(base.rstrip("/") + "/paper/search", {
             "query": query, "limit": self.n, "offset": (page - 1) * self.n,
             "fields": "title,abstract,url,year,publicationDate,externalIds,venue,authors"},
-            interval=max(self.delay, 3.0), retry_rate_limited=False)
+            max(self.delay, 3.0))
         if data is None:
             return failure_outcome(f)
         out = SearchOutcome()
@@ -153,12 +239,12 @@ class SemanticScholar(_Academic):
 class Crossref(_Academic):
     name = "crossref"
 
-    def search(self, query: str, page: int = 1) -> SearchOutcome:
+    def _search(self, query: str, page: int = 1) -> SearchOutcome:
         base = self.cfg.get("crossref_url", "https://api.crossref.org").rstrip("/")
-        data, f = self.http.get_json(base + "/works", params={
+        data, f = self._get_json(base + "/works", {
             "query": query, "rows": self.n, "offset": (page - 1) * self.n,
             "select": "DOI,title,abstract,URL,issued,author,container-title,type,reference"},
-            interval=self.delay, retry_rate_limited=False)
+            self.delay)
         if data is None:
             return failure_outcome(f)
         out = SearchOutcome()
