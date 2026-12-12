@@ -12,17 +12,15 @@ Extends `PROTOCOL.md` (branch `exp/e7-e8`). Owner approved running E8 on 2026-12
 | Arm A | `validated/` engine, unchanged |
 | Arm B | `experimental/` engine |
 | Order | theory A, B; mixing B, A; synthesis A, B |
-| Prompts | `prompts.json` from `exp/e7-e8`, passed verbatim by `../local/e8_run.py` |
+| Prompts | `prompts.json` from `exp/e7-e8`, passed verbatim by `../local/e8_run.py` (reads a `prompts.json` beside it) |
 | LLM | none. `deep` calls no model, so the "reviewed" and "cited" stages are not run |
 
 Schedule: after the E7 long run has finished, so the two do not share provider quotas.
-OpenAlex's keyless budget (about 100 searches per UTC day) does not cover six runs, so without a
-free API key each topic pair (both arms) runs on its own UTC day.
+The owner's OpenAlex key is attached to both arms by `../local/e8_launch.py`; engine files are unchanged.
 
-## Recorded deviation
+## Who runs it
 
-The session that runs E8 opened `research/benchmarks/e8/README.md`, which lists the reference
-items, while looking for the protocol (before any E8 run). The protocol says the run session must
-not read it. Mitigation: queries come only from the frozen prompt text and the engine's own
-templates; no `--plan`, `--subtopic` or `--import` is passed; the flags above are the validated
-defaults. `leakage_flags.csv` is still produced and reviewed.
+A clean session that has never opened the reference set runs E8 from an isolated folder holding
+only the prompts, these settings, a trimmed protocol and the two scripts. The session that ran
+E2, E3 and E7 opened `research/benchmarks/e8/README.md` before any E8 run, so it does not run E8;
+it prepared that folder and scanned it for reference titles and URLs.
