@@ -2,7 +2,8 @@
 
   python e7_longrun.py plan      build the frozen 600-query plan (12 blocks of 50) into the run
                                  database and write results/e7_frozen.json (criteria + plan hash)
-  python e7_longrun.py run       execute pending queries; safe to stop and start again
+  python e7_longrun.py run [provider]
+                                 execute pending queries; safe to stop and start again
 
 Design: every 50-query block has the same provider quotas and the three topics in equal shares, so a
 change in provider mix cannot look like saturation. Blocks are defined by the plan, not by the clock:
@@ -193,7 +194,8 @@ def service(provider):
     return "searxng" if provider.startswith("searxng") else provider
 
 
-def run():
+def run(only=None):
+    """`only`: serve one provider, next to or after a main run that has stopped asking it."""
     cfg = config()
     sources, transport, http = make_sources(cfg)
     emb = get_embedder("auto")
@@ -208,7 +210,7 @@ def run():
     while True:
         heads = {}
         for r in store.q("SELECT * FROM queries WHERE status='pending' ORDER BY priority"):
-            if r["provider"] not in stopped:
+            if r["provider"] not in stopped and (only is None or r["provider"] == only):
                 heads.setdefault(r["provider"], r)
         if not heads:
             break
@@ -298,4 +300,7 @@ def run():
 
 
 if __name__ == "__main__":
-    {"plan": build_plan, "run": run}[sys.argv[1]]()
+    if sys.argv[1] == "plan":
+        build_plan()
+    else:
+        run(sys.argv[2] if len(sys.argv) > 2 else None)
