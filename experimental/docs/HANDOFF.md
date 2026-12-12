@@ -80,18 +80,80 @@ not independent. The baseline fetch time was not measured again.
 Open points: `ncbi_email` is empty (NCBI asks for a registered contact; only the owner can decide).
 NCBI's guideline page showed a CAPTCHA, so the usage rules were taken from web search summaries of it.
 
-## Not done
+## Results from parallel threads (PRs open, not yet merged into main)
 
-| Item | State |
+Rules held in all three: `validated/` untouched, no LLM calls, labels still the earlier model-made
+ones (not independent). Branch names in brackets.
+
+### PR 2, E4 extractors on WCXB (`exp/e4-extraction`): no-go
+Held-out 511 pages, F1: ours 0.865, trafilatura recall mode 0.871, Resiliparse 0.802 (-7.3%),
+readability-lxml 0.768, max(ours, Resiliparse) 0.865. Resiliparse loses 10.6 points on articles
+(95% CI -14.0 to -7.5), doubles forbidden text (8.2% to 13.7%), is about 15x faster, and recovers 0 to 1
+of the engine's 141 failed pages. No alternative meets the preset +3 F1 on forum and documentation.
+Not covered: full-engine comparison, rs-trafilatura. Details: `experimental/docs/E4-EXTRACTION-RESULTS.md`.
+
+### PR 1, E7 and E8 on committed data (`exp/e7-e8`)
+- E7 not decidable: stored runs have only 29 to 36 live queries in 2 iterations, so the engine rule and
+  SnowBallSLR yield and recall rules never fire. The asymptote rule fires on 2 of 3 runs but loses more than
+  5% in about half of 1,000 query reorderings. Needs a 500+ query run (see PR 3).
+- E8: WideSearch-style metrics on the 835-source pooled corpus (retention, not discovery recall): baseline F1
+  0.57, PubMed fix 0.60, heuristic threshold 0.71, keep-all 0.94 (strict precision 0.66 to 0.50). Baseline recall
+  4% on Reddit, 10% on YouTube. The independent gold list is the frozen reference set on main
+  (`research/benchmarks/e8/`); the harness for the discovery benchmark is in the PR. Details:
+  `experimental/docs/E7-E8-RESULTS.md`.
+
+### PR 3, PC experiments (`exp/local-e2-e3`)
+- **PubMed abstracts on vs off, full offline pipeline:** 80+ word PubMed sources 34 to 76 of 77; retained
+  627 to 622; distinct useful 515 to 514; coverage 84 to 84; precision first 60 83.9% to 84.2%. The five
+  sources that left are PubMed records of works whose full text was already retained, so no work was lost.
+  Answers the "five missing sources" question. Net: more readable text, no better ranking.
+- **E2 splitting:** sentence-aligned +8.4 points of top-reranked sentences kept (CI +4.0 to +13.1), semchunk +10.9
+  (+6.2 to +15.6); semchunk vs our own sentence splitter +2.5 (CI -1.6 to +6.2), not distinguishable. Ranking and
+  coverage unchanged. Provisional: adopt sentence alignment (no new dependency); confirm with an LLM review
+  comparison before touching `validated/`.
+- **E3 mDeBERTa:** rejected as a claim gate in this form (flags 71% of stored claims, limit 10%). Free number and
+  negation checks flag 9.5% and catch altered numbers and negations (by construction) but 46.7% of wrong quotes.
+- **Bug found, not fixed:** academic-source HTTP 429 reported as `http_429` without kind or `Retry-After`;
+  `ratelimit.classify("http_429")` returns "temporary", so no cooldown starts and the engine retries until five
+  failures.
+- **E7 long run (600 queries) still running at 360, results will be added to that branch.**
+Details: `experimental/docs/LOCAL-RESULTS.md`.
+
+## Owner decisions, 2026-12-12 14:38
+
+| Item | Decision |
 |---|---|
-| E4 extractors on WCXB | `experiments/e4_extract.py` written, **never completed a run**. Thresholds fixed in advance: +3 F1 on forum and documentation pages, no loss on articles. Compare ours, trafilatura recall/precision/comments, Resiliparse, readability-lxml, and fallback/longest combinations (the script computes them). Also run the alternatives on our 141 failed pages. |
-| E2 text splitting | Not started. Current 90-word windows vs a sentence-aligned version of ours vs semchunk. Go if +5 points of supporting passages kept at equal budget, or 15% fewer tokens with no loss. |
-| E3 claim checking | Model downloaded and hash checked, no test yet. Go if it catches 60%+ of unsupported claims with 10% or fewer false alarms. Romanian is not among its training languages. |
-| E5 Marginalia | Needs a free key requested by email from contact@marginalia-search.com. |
-| E7 stopping rules, E8 topic recall | Not started. |
-| E6, E9 (Hyperresearch head to head) | Need model quota that has not been approved. |
-| E0 independent labels | Waiting for the owner's `blind-labels.csv` (page in `review/`). |
-| 8 fresh benchmark tasks | Frozen list awaiting the owner's confirmation. |
+| E1 PubMed abstracts | Accepted for the next experimental build. Replays reconciled in `experimental/docs/PUBMED-REPLAY-RECONCILIATION.md`. |
+| E2 splitting | Own sentence-aligned splitter preferred over semchunk (no new dependency). Promotion to validated only after downstream evidence retention and an LLM review comparison confirm the benefit. |
+| E3 claim checking | mDeBERTa rejected as a hard gate. Keep the deterministic number, negation and quotation checks as diagnostic signals only. |
+| E4 extraction | Resiliparse and readability-lxml rejected as replacements; max-extractor combination not integrated. `favor_recall=True` stays an experimental option pending full-engine evaluation. |
+| E7 | Complete the running 600-query experiment without changing its configuration. |
+| E8 | Continue with the frozen independent reference set and discovery benchmark. Discovery recall and retention recall are reported separately and never combined. |
+| 429 bug | Fix on a separate experimental branch (own thread): respect Retry-After, shared provider cooldowns and network restrictions, add regression tests. |
+| Rejected components | No further effort to rescue them without a concrete new hypothesis. |
+| `validated/` | Unchanged. |
+
+## Remaining experiments: what each needs
+
+Legend: owner = needs the owner's approval or action, LLM = model quota, labels = independent labels,
+download = new downloads. "none" means it can run on the PC with no further approval.
+
+| Experiment | Owner | LLM | Labels | Download | Notes |
+|---|---|---|---|---|---|
+| E7 600-query run (PC, running) | none | none | New sources need labels to score the stopping rules (model labels, blind sample as check) | none | Configuration frozen; do not change. |
+| E8 discovery benchmark, 6 runs | Ratify the frozen reference set (owner approved running it 2026-12-12) | none (`deep` calls no model) | Independent labels on the pooled sample of unmatched retained sources, for precision | none | Runs after E7 so they do not share provider quotas. OpenAlex keyless limit means one topic pair per UTC day unless the owner gets a free key. |
+| E0 independent labels | Label `review/blind-review.html` (65 items), send `blind-labels.csv` | none | The owner's labels | none | Prerequisite for adopting anything that rests on model labels. |
+| E2 confirmation | Approve the quota | One review comparison, same sources with current vs sentence-aligned excerpts | Marked supporting passages, or labels on the review output | none | Needed before any change reaches `validated/`. |
+| E4 `favor_recall` full-engine test | none | none | Reuse existing labels (model-made) | none | Needs fresh page fetches on the PC, since stored runs keep text, not HTML. |
+| E3 follow-up | Decide whether to pay for claims written without framing and in English | New claim generation | Hand-labelled 150 claim-quote pairs (not yet made) | none | Only with a new hypothesis; mDeBERTa as a gate stays rejected. |
+| E5 Marginalia | Request a free API key by email (contact@marginalia-search.com); results are CC BY-NC-SA 4.0, code AGPL-3.0 | none | Labels on new URLs | none | Deferred until the key exists. |
+| E6 codebook community coding | Approve the quota | About 31k input and 9k output tokens per 40 sources, two passes | Owner or blind check | none | Held. |
+| E9 Hyperresearch head to head | Approve quota and the install | Several times our 150-240k input tokens per run (unmeasured) | Independent labels | crawl4ai plus a headless browser (size not measured) | Held until E0 and E3 are settled, so both systems are judged with the same checks. |
+| Hybrid agentic architecture and full-engine comparisons | Design review before any build | Depends on design | Independent labels | none yet | Separate thread. |
+| 429 cooldown fix | none | none | none | none | Separate thread; regression tests only. |
+| 8 fresh benchmark tasks | Confirm the frozen list | Needed when run | Independent labels | none | Fresh-topic runs and expensive evaluations were on hold. |
+| NCBI `ncbi_email` | Decide whether to register a contact address (NCBI asks for one) | none | none | none | Left empty; never send the owner's email without approval. |
+| Local Deep Research, rs-trafilatura | none | none | none | LDR needs a GPU; rs-trafilatura has no Windows wheel and needs Rust | Not runnable on this PC. |
 
 Downloads the owner approved: about 100 MB for extraction and text-splitting tests, and the 322 MB
 claim model, after licence checks. No other model or dataset was approved.
