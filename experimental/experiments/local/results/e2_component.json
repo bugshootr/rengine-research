@@ -1,0 +1,209 @@
+{
+ "documents": {
+  "eligible": 240,
+  "g1": 150,
+  "g2": 240
+ },
+ "gold_sentences": {
+  "g1": 450,
+  "g2": 664
+ },
+ "variants": {
+  "current": {
+   "split_seconds": 0.04,
+   "passages_total": 12398,
+   "engine_mismatches": 0,
+   "budgets": {
+    "2500": {
+     "g1_kept_pct": 44.7,
+     "g2_kept_pct": 99.5,
+     "g1_all_words_present_pct": 45.6,
+     "tokens": 148887,
+     "passages_starting_mid_sentence_pct": 78.5,
+     "passages_ending_mid_sentence_pct": 87.5
+    },
+    "2125": {
+     "g1_kept_pct": 39.6,
+     "g2_kept_pct": 78.5,
+     "g1_all_words_present_pct": 40.0,
+     "tokens": 125973,
+     "passages_starting_mid_sentence_pct": 77.5,
+     "passages_ending_mid_sentence_pct": 86.1
+    }
+   }
+  },
+  "control_shifted": {
+   "split_seconds": 0.03,
+   "passages_total": 12516,
+   "engine_mismatches": null,
+   "budgets": {
+    "2500": {
+     "g1_kept_pct": 42.0,
+     "g2_kept_pct": 49.5,
+     "g1_all_words_present_pct": 43.8,
+     "tokens": 148674,
+     "passages_starting_mid_sentence_pct": 77.9,
+     "passages_ending_mid_sentence_pct": 90.3
+    },
+    "2125": {
+     "g1_kept_pct": 36.7,
+     "g2_kept_pct": 42.5,
+     "g1_all_words_present_pct": 38.2,
+     "tokens": 124795,
+     "passages_starting_mid_sentence_pct": 75.5,
+     "passages_ending_mid_sentence_pct": 88.6
+    }
+   },
+   "vs_current": {
+    "g1_points": -2.7,
+    "g1_ci95": [
+     -7.8,
+     2.0
+    ],
+    "g2_points": -50.0,
+    "g2_ci95": [
+     -54.1,
+     -45.8
+    ],
+    "smaller_budget_g1_points": -8.0,
+    "smaller_budget_g2_points": -57.0,
+    "smaller_budget_tokens_saved_pct": 16.2,
+    "g1_all_words_points": -1.8
+   },
+   "go": false
+  },
+  "sentence": {
+   "split_seconds": 0.19,
+   "passages_total": 12452,
+   "engine_mismatches": null,
+   "budgets": {
+    "2500": {
+     "g1_kept_pct": 53.1,
+     "g2_kept_pct": 66.6,
+     "g1_all_words_present_pct": 53.1,
+     "tokens": 151871,
+     "passages_starting_mid_sentence_pct": 0.1,
+     "passages_ending_mid_sentence_pct": 0.0
+    },
+    "2125": {
+     "g1_kept_pct": 46.7,
+     "g2_kept_pct": 59.8,
+     "g1_all_words_present_pct": 46.4,
+     "tokens": 128100,
+     "passages_starting_mid_sentence_pct": 0.0,
+     "passages_ending_mid_sentence_pct": 0.0
+    }
+   },
+   "vs_current": {
+    "g1_points": 8.4,
+    "g1_ci95": [
+     4.0,
+     13.1
+    ],
+    "g2_points": -32.9,
+    "g2_ci95": [
+     -36.9,
+     -29.1
+    ],
+    "smaller_budget_g1_points": 2.0,
+    "smaller_budget_g2_points": -39.7,
+    "smaller_budget_tokens_saved_pct": 14.0,
+    "g1_all_words_points": 7.5
+   },
+   "go": true
+  },
+  "semchunk": {
+   "split_seconds": 0.36,
+   "passages_total": 12261,
+   "engine_mismatches": null,
+   "budgets": {
+    "2500": {
+     "g1_kept_pct": 55.6,
+     "g2_kept_pct": 62.8,
+     "g1_all_words_present_pct": 55.1,
+     "tokens": 154486,
+     "passages_starting_mid_sentence_pct": 0.2,
+     "passages_ending_mid_sentence_pct": 0.2
+    },
+    "2125": {
+     "g1_kept_pct": 50.4,
+     "g2_kept_pct": 58.0,
+     "g1_all_words_present_pct": 50.0,
+     "tokens": 130861,
+     "passages_starting_mid_sentence_pct": 0.0,
+     "passages_ending_mid_sentence_pct": 0.1
+    }
+   },
+   "vs_current": {
+    "g1_points": 10.9,
+    "g1_ci95": [
+     6.2,
+     15.6
+    ],
+    "g2_points": -36.7,
+    "g2_ci95": [
+     -41.0,
+     -32.7
+    ],
+    "smaller_budget_g1_points": 5.7,
+    "smaller_budget_g2_points": -41.5,
+    "smaller_budget_tokens_saved_pct": 12.1,
+    "g1_all_words_points": 9.5
+   },
+   "go": true
+  },
+  "semchunk_ov": {
+   "split_seconds": 0.58,
+   "passages_total": 21544,
+   "engine_mismatches": null,
+   "budgets": {
+    "2500": {
+     "g1_kept_pct": 48.7,
+     "g2_kept_pct": 57.1,
+     "g1_all_words_present_pct": 50.7,
+     "tokens": 157347,
+     "passages_starting_mid_sentence_pct": 26.9,
+     "passages_ending_mid_sentence_pct": 30.1
+    },
+    "2125": {
+     "g1_kept_pct": 43.1,
+     "g2_kept_pct": 50.3,
+     "g1_all_words_present_pct": 45.1,
+     "tokens": 133453,
+     "passages_starting_mid_sentence_pct": 27.5,
+     "passages_ending_mid_sentence_pct": 31.4
+    }
+   },
+   "vs_current": {
+    "g1_points": 4.0,
+    "g1_ci95": [
+     -0.4,
+     8.7
+    ],
+    "g2_points": -42.4,
+    "g2_ci95": [
+     -46.3,
+     -38.5
+    ],
+    "smaller_budget_g1_points": -1.6,
+    "smaller_budget_g2_points": -49.2,
+    "smaller_budget_tokens_saved_pct": 10.4,
+    "g1_all_words_points": 5.1
+   },
+   "go": false
+  }
+ },
+ "semchunk_vs_sentence": {
+  "g1_points": 2.5,
+  "g1_ci95": [
+   -1.6,
+   6.2
+  ],
+  "g2_points": -3.8,
+  "g2_ci95": [
+   -8.0,
+   0.2
+  ]
+ },
+ "peak_rss_mb": 2734
+}
