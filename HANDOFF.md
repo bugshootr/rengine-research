@@ -3,12 +3,56 @@
 Work was stopped on 2026-12-12 and the project passed on. This note is the starting point.
 The full conversation is in `conversation/`.
 
+## Current state (consolidated 2026-12-12, all work paused by the owner at 15:04 UTC)
+
+All open pull requests (1 to 9) and the work-in-progress branch `docs/e10-iqa` were merged into main on
+2026-12-12 at the owner's request, so everything done is visible in this repository. `validated/` is
+byte-identical to what it was before the merges. Committed bytecode was removed and `.gitignore` added. No
+secret, `.env`, database or API key is in the merged diff (scanned for key patterns and the owner's address).
+Raw results, scripts and negative findings from every branch are kept. The evaluator-only gold list for E8 v2 is
+not in the repository.
+
+Tests in the cloud container on the merged tree: 178 passed, 3 failed, 1 skipped. The three failures are
+environmental and were not caused by the merges: `test_model2vec_conceptual` (model not in the repository),
+`test_e2e::test_04_screening_decisions` (fails identically on the old main in the container, which blocks the
+test sites) and `test_director::test_programmatic_mode_reproduces_pre_director_baseline` (fails already at the
+tip of the hybrid branch, before the 429 and API-efficiency merges; differs only in the lowest-ranked entries
+by 0.04 of reranker score, consistent with the embedding model being absent here, **not verified**). Re-run all
+three on the PC before relying on the director baseline test.
+
+### State of every experiment
+
+| Item | State | Where |
+|---|---|---|
+| E0 independent labels | Not done. Needs the owner's labels (`review/blind-review.html`, 65 items). | `review/` |
+| E1 PubMed abstracts | Accepted for the experimental build. On/off replay: retained 627 to 622, distinct useful 515 to 514, coverage unchanged. | `experimental/docs/PUBMED-REPLAY-RECONCILIATION.md`, `LOCAL-RESULTS.md` |
+| E2 splitting | Own sentence-aligned splitter preferred (+8.4 points, CI +4.0 to +13.1; semchunk not distinguishable from it). LLM review comparison not run. Stage 1 needs about 193k tokens (60 documents, 2 arms). | `E2-DOWNSTREAM-PLAN.md`, `TOKEN-ESTIMATES.md` |
+| E3 claim checks | mDeBERTa rejected as a gate (flags 71%). Deterministic checks kept as diagnostics. | `LOCAL-RESULTS.md` |
+| E4 extraction | Resiliparse, readability-lxml and max-combination rejected. `favor_recall=True` experimental; full-engine protocol written, not run. | `E4-EXTRACTION-RESULTS.md`, `FAVOR-RECALL-PROTOCOL.md` |
+| E5 Marginalia | Waiting for a free API key (needs the owner). | |
+| E6 community coding | Held. About 224k tokens at 80 Reddit sources. | `TOKEN-ESTIMATES.md` |
+| E7 stopping rules | **Paused at 410 of 600 queries on the PC** (OpenAlex daily limit, Reddit blocked until Chrome restart). Configuration frozen. Not decidable on committed data (29 to 36 queries per run). Resume without changing the configuration, then fold results in. | `E7-E8-RESULTS.md`, PC `C:\research-pipeline` |
+| E8 discovery benchmark | Reference set v1 frozen on main (36 resources, 6 probes, 3 tasks). Harness and scoring merged. The live clean run (400 queries, 6 iterations, in a session that never saw the gold list) has not started; it starts after E7. v2 (seven more tasks) is a hash commitment only. | `research/benchmarks/e8/`, `e8-v2/`, `experiments/e8_discovery/` |
+| E9 Hyperresearch head to head | Held. `light` probe capped at 600k tokens or 60 minutes. A local trial install was proposed to the owner and awaits approval. | `research/hybrid-architecture/` |
+| E10 information quality assessment | Work in progress, paused; not a deliverable. Audit notes, source-blind token model and offline heuristic probes only; no model was run or downloaded. Early findings: datatrove quality filters reject 70% of the documents the review rated high-evidence (59 of 65 academic ones), so they are out as a quality signal; ETHOS's "ML fallacy detector" is an untrained layer plus keyword rules; folding a source-blind pass into the existing review call costs about 10% more tokens against about 88% for a separate pass. | `research/e10-iqa/WIP-AUDIT-NOTES.md`, `research/source-blind-quality/` |
+| 429 cooldown and API efficiency | Fixed on experimental with regression tests (shared cooldown, Retry-After, cache, per_page 100, arXiv canonicalisation, redundancy gate, credit budget). Defaults keep baseline behaviour; `api_efficient` profile turns it on. Needs a live comparison on the PC (`bench/api_compare.py`); coverage must not drop. | `experimental/docs/API-EFFICIENCY.md` |
+| Hybrid director | Design and Phase 0 (no LLM) merged. Pilot (1M token hard cap) not started; its configuration awaits the owner's approval. | `research/hybrid-architecture/`, `experimental/rengine/director/` |
+
+### Open questions for the owner
+
+1. Approve the pilot configuration (`04-PILOT-PLAN.md`, 920k planned of the 1M cap). E2 stage 1 (193k) and E6 (224k) do not fit in the same 1M window: raise the cap or run them separately.
+2. Approve LLM quota for E2 stage 1, E6 and the E9 probe, or leave them held. Approve or decline the local Hyperresearch install.
+3. Label `review/blind-review.html` (E0) and ratify the E8 reference sets.
+4. Marginalia key (E5) and whether to register an NCBI contact address.
+5. Resume E7 (needs a Chrome restart for Reddit and a new OpenAlex day), then E8.
+6. Decide whether the E10 work continues.
+
 ## What is what
 
 | In the repository | On the original PC | State |
 |---|---|---|
 | `validated/` | `C:\research-pipeline\research-pipeline` | Validated engine. Code unchanged by the experiments; only documents were added. |
-| `experimental/` | `C:\research-pipeline\research-pipeline-keepall` | Keep-all, YouTube discovery fixes, shared cooldowns, PubMed abstracts, benchmarks. **Not validated.** 93 tests passed. |
+| `experimental/` | `C:\research-pipeline\research-pipeline-keepall` | Keep-all, YouTube discovery fixes, shared cooldowns, PubMed abstracts, benchmarks. **Not validated.** See the test note under Current state. |
 | `builds/` | `dist/` folders and Desktop | Labelled zip builds, oldest ones included. |
 | `data/` | `bench/` and `experiments/2026-12-12-ranking/work/` | Stored runs, gzipped. Contain the text of fetched web pages: keep private. |
 | `searxng-setup/` | `C:\research-pipeline\searxng-src` | Local search engine start script, settings (secret removed), Windows patch. |
@@ -80,7 +124,7 @@ not independent. The baseline fetch time was not measured again.
 Open points: `ncbi_email` is empty (NCBI asks for a registered contact; only the owner can decide).
 NCBI's guideline page showed a CAPTCHA, so the usage rules were taken from web search summaries of it.
 
-## Results from parallel threads (PRs open, not yet merged into main)
+## Results from parallel threads (merged into main 2026-12-12)
 
 Rules held in all three: `validated/` untouched, no LLM calls, labels still the earlier model-made
 ones (not independent). Branch names in brackets.
@@ -151,7 +195,7 @@ Details: `experimental/docs/LOCAL-RESULTS.md`.
 
 | Document | What it is |
 |---|---|
-| `experimental/docs/TOKEN-ESTIMATES.md`, `experiments/token_estimate.py` | Calibration from 29 measured Codex calls, then E2 (466k tokens for the recommended 150 sources), E6 (about 400k to 460k for both arms) and E9 (unmeasurable offline; 0.8M to 2.8M for `light`, 6.5M to 33M for `full`; needs a capped probe). |
+| `experimental/docs/TOKEN-ESTIMATES.md`, `experiments/token_estimate.py` | Calibration from 29 measured Codex calls, then E2 (stage 1, 60 documents and 2 arms: 193k gross tokens; extension to 150 documents, 466k, only if the CI straddles the decision threshold), E6 (80 Reddit sources: 224k) and E9 (unmeasurable offline; `light` probe capped at 600k tokens or 60 minutes; `full` 6.5M to 33M). The hybrid thread's 120k and 215k figures match these like for like (payload only, 60 and 80 sources); the gaps were scope and per-call overhead. |
 | `experimental/docs/E2-DOWNSTREAM-PLAN.md` | Review comparison, current vs sentence-aligned excerpts, with the primary endpoint and decision rule fixed in advance. |
 | `experimental/docs/FAVOR-RECALL-PROTOCOL.md` | Full-engine test for the PC thread, to run after E8. No tokens. |
 | `research/benchmarks/e8-v2/` | Prompts for seven more Music Production tasks and a hash commitment to the evaluator-only gold list (70 resources, 3 community probes). The gold itself is not in the repository. |
