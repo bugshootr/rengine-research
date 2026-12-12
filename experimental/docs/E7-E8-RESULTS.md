@@ -80,6 +80,8 @@ With 5-query blocks and k 2, thresholds of 5%, 10%, 20% and 30% fire on at most 
 
 ## E8: what was run
 
+This section is pooled-corpus retention on topics outside the independent reference set. It is not discovery recall. Independent recall is measured separately: see `experiments/e8_discovery/PROTOCOL.md`.
+
 WideSearch (ByteDance-Seed/WideSearch at 9825ba7) scores a returned table against a gold table by matching unique keys, then reports precision, recall and F1 by row and by item, plus a table-level success flag. For a list with one key column row-level and item-level scores coincide, so one set is reported. Matching here is deterministic (normalised title key, near-duplicate titles count once). WideSearch's LLM judge is not used. Its URL, exact, number and date matchers were not needed.
 
 ### Part A: pooled gold, 3 topics, 835 labelled sources
