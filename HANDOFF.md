@@ -119,19 +119,41 @@ Not covered: full-engine comparison, rs-trafilatura. Details: `experimental/docs
 - **E7 long run (600 queries) still running at 360, results will be added to that branch.**
 Details: `experimental/docs/LOCAL-RESULTS.md`.
 
-## Not done
+## Owner decisions, 2026-12-12 14:38
 
-| Item | State |
+| Item | Decision |
 |---|---|
-| E7 decision | Waiting for the 600-query run on the PC (PR 3). |
-| E2 confirmation | Needs marked supporting passages or one LLM review comparison. |
-| E3 retry | Only with claims written without framing and in English, which costs LLM quota. |
-| E4 follow-ups | Full-engine comparison, rs-trafilatura (no Windows wheel), independent labels. |
-| E5 Marginalia | Needs a free key requested by email from contact@marginalia-search.com. |
-| E6, E9 (Hyperresearch head to head) | Need model quota that has not been approved. |
-| E0 independent labels | Waiting for the owner's `blind-labels.csv` (page in `review/`). |
-| 8 fresh benchmark tasks | Frozen list awaiting the owner's confirmation. |
-| 429 cooldown bug | Described above, unfixed. |
+| E1 PubMed abstracts | Accepted for the next experimental build. Replays reconciled in `experimental/docs/PUBMED-REPLAY-RECONCILIATION.md`. |
+| E2 splitting | Own sentence-aligned splitter preferred over semchunk (no new dependency). Promotion to validated only after downstream evidence retention and an LLM review comparison confirm the benefit. |
+| E3 claim checking | mDeBERTa rejected as a hard gate. Keep the deterministic number, negation and quotation checks as diagnostic signals only. |
+| E4 extraction | Resiliparse and readability-lxml rejected as replacements; max-extractor combination not integrated. `favor_recall=True` stays an experimental option pending full-engine evaluation. |
+| E7 | Complete the running 600-query experiment without changing its configuration. |
+| E8 | Continue with the frozen independent reference set and discovery benchmark. Discovery recall and retention recall are reported separately and never combined. |
+| 429 bug | Fix on a separate experimental branch (own thread): respect Retry-After, shared provider cooldowns and network restrictions, add regression tests. |
+| Rejected components | No further effort to rescue them without a concrete new hypothesis. |
+| `validated/` | Unchanged. |
+
+## Remaining experiments: what each needs
+
+Legend: owner = needs the owner's approval or action, LLM = model quota, labels = independent labels,
+download = new downloads. "none" means it can run on the PC with no further approval.
+
+| Experiment | Owner | LLM | Labels | Download | Notes |
+|---|---|---|---|---|---|
+| E7 600-query run (PC, running) | none | none | New sources need labels to score the stopping rules (model labels, blind sample as check) | none | Configuration frozen; do not change. |
+| E8 discovery benchmark, 6 runs | Ratify the frozen reference set (owner approved running it 2026-12-12) | none (`deep` calls no model) | Independent labels on the pooled sample of unmatched retained sources, for precision | none | Runs after E7 so they do not share provider quotas. OpenAlex keyless limit means one topic pair per UTC day unless the owner gets a free key. |
+| E0 independent labels | Label `review/blind-review.html` (65 items), send `blind-labels.csv` | none | The owner's labels | none | Prerequisite for adopting anything that rests on model labels. |
+| E2 confirmation | Approve the quota | One review comparison, same sources with current vs sentence-aligned excerpts | Marked supporting passages, or labels on the review output | none | Needed before any change reaches `validated/`. |
+| E4 `favor_recall` full-engine test | none | none | Reuse existing labels (model-made) | none | Needs fresh page fetches on the PC, since stored runs keep text, not HTML. |
+| E3 follow-up | Decide whether to pay for claims written without framing and in English | New claim generation | Hand-labelled 150 claim-quote pairs (not yet made) | none | Only with a new hypothesis; mDeBERTa as a gate stays rejected. |
+| E5 Marginalia | Request a free API key by email (contact@marginalia-search.com); results are CC BY-NC-SA 4.0, code AGPL-3.0 | none | Labels on new URLs | none | Deferred until the key exists. |
+| E6 codebook community coding | Approve the quota | About 31k input and 9k output tokens per 40 sources, two passes | Owner or blind check | none | Held. |
+| E9 Hyperresearch head to head | Approve quota and the install | Several times our 150-240k input tokens per run (unmeasured) | Independent labels | crawl4ai plus a headless browser (size not measured) | Held until E0 and E3 are settled, so both systems are judged with the same checks. |
+| Hybrid agentic architecture and full-engine comparisons | Design review before any build | Depends on design | Independent labels | none yet | Separate thread. |
+| 429 cooldown fix | none | none | none | none | Separate thread; regression tests only. |
+| 8 fresh benchmark tasks | Confirm the frozen list | Needed when run | Independent labels | none | Fresh-topic runs and expensive evaluations were on hold. |
+| NCBI `ncbi_email` | Decide whether to register a contact address (NCBI asks for one) | none | none | none | Left empty; never send the owner's email without approval. |
+| Local Deep Research, rs-trafilatura | none | none | none | LDR needs a GPU; rs-trafilatura has no Windows wheel and needs Rust | Not runnable on this PC. |
 
 Downloads the owner approved: about 100 MB for extraction and text-splitting tests, and the 322 MB
 claim model, after licence checks. No other model or dataset was approved.
