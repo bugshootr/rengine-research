@@ -6,7 +6,6 @@
 Metrica e cea din evaluate.py al WCXB (F1 pe cuvinte, fragmente obligatorii si interzise),
 rescrisa aici. Praguri fixate inainte de rulare: +3 F1 pe forum si documentatie, fara pierdere
 pe articole."""
-import ctypes
 import gzip
 import json
 import re
@@ -14,13 +13,13 @@ import statistics
 import sys
 import time
 from collections import Counter, defaultdict
-from ctypes import wintypes
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-DATA = ROOT / "experiments" / "oss" / "wcxb" / "data"
-OUT = ROOT / "experiments" / "oss" / "wcxb" / "pred"
+import os
+DATA = Path(os.environ.get("WCXB_DATA", ROOT / "experiments" / "oss" / "wcxb" / "data"))
+OUT = Path(os.environ.get("WCXB_OUT", ROOT / "experiments" / "oss" / "wcxb" / "pred"))
 MIN_WORDS = 120           # pragul motorului pentru "text scurt"
 
 
@@ -76,18 +75,24 @@ def extractor(name):
     raise SystemExit(f"extractor necunoscut: {name}")
 
 
-class _Mem(ctypes.Structure):
-    _fields_ = [("cb", wintypes.DWORD), ("faults", wintypes.DWORD)] + \
-        [(n, ctypes.c_size_t) for n in ("peak", "ws", "a", "b", "c", "d", "e", "f")]
-
-
 def peak_mb():
-    k, p = ctypes.WinDLL("kernel32"), ctypes.WinDLL("psapi")
-    k.GetCurrentProcess.restype = wintypes.HANDLE
-    p.GetProcessMemoryInfo.argtypes = [wintypes.HANDLE, ctypes.POINTER(_Mem), wintypes.DWORD]
-    m = _Mem(cb=ctypes.sizeof(_Mem))
-    p.GetProcessMemoryInfo(k.GetCurrentProcess(), ctypes.byref(m), m.cb)
-    return m.peak / 2 ** 20
+    """Varf de memorie al procesului (Windows: psapi; Linux/Mac: resource)."""
+    if sys.platform == "win32":
+        import ctypes
+        from ctypes import wintypes
+
+        class _Mem(ctypes.Structure):
+            _fields_ = [("cb", wintypes.DWORD), ("faults", wintypes.DWORD)] + \
+                [(n, ctypes.c_size_t) for n in ("peak", "ws", "a", "b", "c", "d", "e", "f")]
+        k, p = ctypes.WinDLL("kernel32"), ctypes.WinDLL("psapi")
+        k.GetCurrentProcess.restype = wintypes.HANDLE
+        p.GetProcessMemoryInfo.argtypes = [wintypes.HANDLE, ctypes.POINTER(_Mem), wintypes.DWORD]
+        m = _Mem(cb=ctypes.sizeof(_Mem))
+        p.GetProcessMemoryInfo(k.GetCurrentProcess(), ctypes.byref(m), m.cb)
+        return m.peak / 2 ** 20
+    import resource
+    r = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    return r / 2 ** 20 if sys.platform == "darwin" else r / 1024
 
 
 def run(name, split):
