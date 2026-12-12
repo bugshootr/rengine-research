@@ -1,0 +1,59 @@
+# Pornim de la setarile implicite SearXNG si schimbam doar ce ne trebuie.
+use_default_settings: true
+
+general:
+  instance_name: "research-local"
+  enable_metrics: true          # /stats si /stats/errors
+
+server:
+  bind_address: "127.0.0.1"
+  port: 8888
+  secret_key: "CHANGE_ME"
+  limiter: false                # instanta e doar pentru tine, fara limiter local
+  image_proxy: false
+  public_instance: false
+
+search:
+  safe_search: 0
+  formats:                      # JSON e dezactivat implicit; scriptul are nevoie de el
+    - html
+    - json
+
+outgoing:
+  verify: "C:/research-pipeline/searxng-src/system-ca.pem"   # certificatele Windows (inclusiv filtrul local), verificare activa
+  proxies:                      # tot traficul prin filtrul local al sistemului (fara ocolire)
+    all://:
+      - http://127.0.0.1:5180
+  request_timeout: 8.0
+  max_request_timeout: 12.0
+
+# Motoare suplimentare activate (mai multe motoare = mai multe surse distincte
+# si mai multa rezistenta cand unul te blocheaza).
+# Daca containerul nu porneste si logul se plange de un nume de motor,
+# sterge acel bloc.
+engines:
+  - name: mojeek
+    disabled: false
+  - name: startpage
+    disabled: false
+  - name: semantic scholar
+    disabled: false
+  # Reddit nu mai permite accesul prin .json; motorul dedicat ar da doar erori.
+  # Reddit intra in rezultate prin cautari "site:reddit.com" pe motoarele generale.
+
+  # Dezactivate 2026-12-12: esuau la fiecare cerere (CAPTCHA, 429, acces refuzat, erori HTTP)
+  # sau dadeau timeout des. Nu le ocolim blocarile; doar nu mai pierdem timp cu ele.
+  - name: qwant
+    disabled: true
+  - name: google news
+    disabled: true
+  - name: google scholar
+    disabled: true
+  - name: brave.news
+    disabled: true
+  - name: reuters
+    disabled: true
+  - name: openairedatasets
+    disabled: true
+  - name: europepmc
+    disabled: true

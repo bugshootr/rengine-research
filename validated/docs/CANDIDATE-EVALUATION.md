@@ -2,7 +2,7 @@
 
 Based on the GitHub reports FINAL-REPORT.md, CLAUDE-HANDOFF.md and MASTER_INDEX.md, on reading the
 candidates' source and package metadata, and on read-only measurements of our stored runs.
-**No candidate was installed or run.** One experiment (E1) has been run since; see the plan. "Provisional" means a test has to confirm it. Labels used in
+**No candidate had been installed or run when this was written.** Since then E1 was run and built, and the downloads for E2-E4 were made. Every Reject below that rests on published numbers or code reading still needs a head-to-head test. "Provisional" means a test has to confirm it. Labels used in
 the measurements are mine, not independent.
 
 ## This PC
@@ -64,7 +64,7 @@ paid services; the validated versions stay unchanged.
 
 | ID | Test | Download | Data and metric | Go if |
 |---|---|---|---|---|
-| E1 | NCBI pages through NCBI's official API (E-utilities) | none | the 77 PubMed pages: share returning an abstract of 80+ words | at least 80%. **Done: 75 of 76 distinct IDs (99%), median 239 words, one request.** Abstracts only, not full text. Not yet built into the engine |
+| E1 | NCBI pages through NCBI's official API (E-utilities) | none | the 77 PubMed pages: share returning an abstract of 80+ words | at least 80%. **Done: 75 of 76 distinct IDs (99%), median 239 words, one request.** Abstracts only, not full text. Built into the experimental copy; pipeline result in the handoff note: retained 627 -> 622 (duplicates), ranking unchanged |
 | E2 | Current windows vs sentence-aligned (ours) vs semchunk | semchunk + tqdm, dill (under 1 MB) | 60 sources, supporting passages marked on full text first: share contained in the excerpt, tokens | +5 points at equal budget, or 15% fewer tokens with no loss |
 | E3 | Entailment: multilingual mDeBERTa (ONNX) vs free number/negation checks | model 322 MB | 150 claim-quote pairs including altered negatives, labelled by hand: unsupported caught, false alarms, abstentions | 60%+ caught, 10% or fewer false alarms |
 | E4 | trafilatura (current and high-recall) vs Resiliparse on WCXB dev | resiliparse, fastwarc, brotli, click (about 4 MB); WCXB dev about 94 MB | F1 by page type | +3 F1 on forum and documentation, no loss on articles |
@@ -84,7 +84,7 @@ which costs output tokens.
 | E9 | Hyperresearch vs our engine, 2 shared tasks, light tier first | install with crawl4ai and a browser (size not measured); our run uses 150-240k input tokens and 20-30 min, Hyperresearch unmeasured and probably several times that | useful sources retained, supported cited sentences, Reddit and YouTube found, tokens, time, resume |
 
 ## Order
-E1 is done: build it into the experimental copy if you approve. Then E2 and E4, then E3 (needs labelling), E8 alongside. E9 only after E0 and E3, so both
+E1 is done and built into the experimental copy. Then E2 and E4, then E3 (needs labelling), E8 alongside. E9 only after E0 and E3, so both
 systems are judged with the same checks.
 
 ## Limits of this evaluation

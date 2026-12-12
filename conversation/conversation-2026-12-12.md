@@ -1,6 +1,6 @@
 # Conversation: research engine (rengine v2)
 
-Exported 2026-12-12 14:16 from the session log. Contains every message from you and every reply, plus a one-line list of the actions taken. Tool output and internal reasoning are left out; email addresses are removed.
+Exported 2026-12-12 14:26 from the session log. Every message from the user and every reply, plus a one-line list of the actions taken. Tool output and internal reasoning are left out; email addresses are removed.
 
 ## 11 December 2026
 
@@ -2979,3 +2979,134 @@ I'm exporting the conversation to a Markdown file from the session log, then I'l
 - `Bash` Inspect the structure of this session's log
 - `Bash` Build the Markdown export of the conversation
 - `Bash` Fix repeated-message handling and check for secrets
+
+### You · 14:16
+
+and place every file in this chat somewhere in github
+
+### Claude · 14:16
+
+First the export: I'll send it now, then check what GitHub access I have and list every file this chat produced.
+
+- `SendUserFile`
+- `Bash` Check GitHub sign-in and list the files made here
+- `Bash` Check whether git already has a GitHub sign-in (name only)
+
+No GitHub sign-in is stored for git on this PC. I'll check whether the built-in browser is signed in.
+
+- `mcp__Claude_Browser__browser_batch`
+- `Bash` List candidate files and their sizes
+- `Bash` Size up folders that might be uploaded
+- `Bash` Copy project files into an upload folder and scan them
+- `Bash` Check the scratch folder that went missing
+
+The temporary scratch folder had been cleared, so I'll keep the upload scripts beside the project.
+
+- `Write` C:\research-pipeline\github-tools\stage.py
+- `Bash` Copy project files into the upload folder and scan them
+- `Bash` Remove the false matches and scan again
+
+The scan is clean: 756 files, 36 MB, no secrets and none of your email address. Now the local commit, then the private repository.
+
+- `Bash` Make a local commit of the upload folder
+- `mcp__Claude_Browser__browser_batch`
+- `mcp__Claude_Browser__browser_batch`
+- `ToolSearch` select:mcp__terminal__run_in_terminal
+- `Bash` Point the local repository at the new private repo
+- `mcp__terminal__run_in_terminal`
+- `mcp__terminal__read_terminal`
+
+Git tried to connect directly, which your setup blocks. I'll point this one push at your filter proxy, with the Windows certificate store so verification stays on.
+
+- `Bash` Read the system proxy and git TLS settings
+- `mcp__terminal__run_in_terminal`
+- `mcp__terminal__read_terminal`
+
+While that waits on GitHub, I'll start the extractor comparison. First, how the benchmark scores a page.
+
+- `Bash` Read the benchmark's scoring script (not executed)
+- `Write` C:\research-pipeline\research-pipeline-keepall\experiments\e4_extract.py
+- `mcp__terminal__read_terminal`
+
+GitHub is waiting for you: a sign-in page should be open in your browser, so approve it there. Meanwhile I'm running the five extractors on the 1,497 development pages.
+
+- `Bash` Run each extractor over the development pages
+
+### You · 14:22
+
+stop work, project was passed on
+
+### Claude · 14:22
+
+Stopping now. I'll shut down what I started and check where the GitHub upload got to.
+
+- `mcp__terminal__read_terminal`
+- `ToolSearch` select:TaskStop,mcp__terminal__stop_terminal_tab
+- `TaskStop`
+- `TaskStop`
+- `mcp__terminal__stop_terminal_tab`
+- `Bash` Note which runs finished and record the handoff
+
+I've stopped all work. The extractor comparison was cut off before any extractor finished, and SearXNG is shut down.
+
+**Handoff**
+- **GitHub:** the upload completed, to the private repository [bugshootr/rengine-research](https://github.com/bugshootr/rengine-research). It has both engine versions, the zip builds, the labelling page and the conversation export.
+- **Not uploaded:** databases of fetched pages, Python environments, and the downloaded model and benchmark. These are still on this PC, about 540 MB of the downloads in `experimental/experiments/oss` under `C:\research-pipeline\research-pipeline-keepall`.
+- **Conversation file:** `conversation-2026-12-12.md` stops partway through the GitHub request, so it doesn't include this ending.
+- **Versions:** the validated engine is unchanged. The experimental one has the PubMed abstract fetch, and its 93 tests passed.
+
+**PubMed result** (not written into the repository's documents)
+
+| On the three stored runs | Before | With abstracts |
+|---|---|---|
+| PubMed sources with 80+ words, of 77 | 33 | 76 |
+| Median words per source | 69 | 239 |
+| Sources retained | 627 | 622 |
+| Coverage cells filled, of 147 | 84 | 84 |
+
+The five fewer sources were removed as duplicates once their abstracts could be compared with other copies. Precision and the top-ranked results barely changed, so the gain is more readable text, not better ranking. Relevance labels are my own, not independent.
+
+**Unfinished:** the comparisons of extractors, text splitting, claim checking, stopping rules, topic recall and combinations. Hyperresearch and Marginalia were still waiting on your approval and an access key.
+
+### You · 14:23
+
+have you given everything to github so the other project picks up where we left off?
+
+- `Bash` Check what the repository holds and what it lacks
+
+No, not everything. The code is there and matches what I pushed, but whoever takes over couldn't pick up cleanly yet:
+
+- **No handoff note.** Nothing in the repository says where we stopped, what's unfinished, how to set up, or which rules apply (your filters, no paid APIs, nothing adopted without a comparison).
+- **The PubMed results** are only in this chat. The repository's evaluation document still says the fetch isn't built.
+- **The extractor comparison script** (`e4_extract.py`) was written after the upload.
+- **The databases** are missing. Without them the stored runs can't be replayed. The two main ones are 91 MB and 34 MB and contain the text of fetched web pages.
+- **The local search setup** (SearXNG's start script and settings) lives outside both project folders. The settings would need any secret key removed first.
+- **The conversation export** stops before the upload finished.
+
+The downloaded model, benchmark and Python environments are also left out, but they can be downloaded again if the note lists their versions.
+
+The repository is private, so if the other project runs under a different GitHub account, you'd also need to give that account access.
+
+Should I write the handoff note and push it to `bugshootr/rengine-research` with the missing script, search setup, updated conversation and the two main databases?
+
+### You · 14:24
+
+Yes, push it all
+
+- `Bash` Inspect the search setup and where replay databases come from
+- `Bash` Record installed versions and local model folders
+- `Bash` Find local search-engine changes and replay database origin
+- `Bash` Compare the local search engine copy with upstream
+- `Bash` Find local changes to the search engine code
+
+The local search copy differs from upstream in one code file (the Windows fix), so I'll include that as a patch. Now the handoff note.
+
+- `Write` C:\research-pipeline\research-pipeline-keepall\docs\HANDOFF.md
+- `Write` C:\research-pipeline\github-tools\export_md.py
+- `Bash` Write version list, update the plan doc, copy search setup
+- `Edit` C:\research-pipeline\github-tools\stage.py
+- `Bash` Extend the staging script and make a labelled build
+
+The new build is on your Desktop. Now exporting the conversation, staging everything, and scanning it, databases included.
+
+- `Bash` Export the conversation, stage all files and scan

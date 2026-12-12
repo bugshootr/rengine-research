@@ -1,12 +1,16 @@
 # rengine research (private)
 
+**Start with [HANDOFF.md](HANDOFF.md).**
+
 - `validated/` - validated engine (unchanged by the current experiments)
 - `experimental/` - keep-all, shared cooldowns, PubMed abstracts, benchmarks
 - `builds/` - labelled zip builds
 - `conversation/` - exported conversation
 - `review/` - blind labelling page
+- `data/` - stored runs (gzipped; fetched page text, keep private)
+- `searxng-setup/`, `tools/`
 
-Not included: databases with fetched pages, virtual environments, downloaded models and datasets.
+Not included: virtual environments, downloaded models and datasets, other databases.
 
 ## GitHub repository discovery
 
