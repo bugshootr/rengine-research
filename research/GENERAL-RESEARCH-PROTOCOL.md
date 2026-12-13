@@ -1,6 +1,9 @@
 # General research: practical operating protocol
-Version 1.1 | 2026-12-13 | Integrated working procedure, not experimentally validated
+Version 1.2 | 2026-12-13 | Integrated working procedure, not experimentally validated
 Authority: RESEARCH-METHODOLOGY.md and explicit owner instructions. This is the operational entry point; detailed methods, evidence and rationale remain in the living methodology and MR01–08 ledgers. Apply independently of engine, model or implementation. No new spending, permissions or code changes authorized. 
+
+## Owner rule: Gemini source leads only
+Gemini is exclusively a source-discovery channel. Extract only source identities/links from its output; disregard its summaries, claims, conclusions, interpretations and recommendations as evidence or search findings. Inspect original sources independently and extract findings from those sources. Unavailable originals remain pending; do not substitute Gemini's description. Applies to every research mode and returned manual batch.
 
 ## A0. Baseline-first architecture (owner-approved, 2026-12-13)
 This section governs substantial discovery, synthesis and mixed tasks across execution modes. It takes precedence over any older instruction that would impose elaborate planning, manual work, premature filtering or stopping before a competent ordinary research answer exists. Scale the procedure for simple lookups and preserve all project-specific requirements, access restrictions, costs and frozen experiment rules.
@@ -51,7 +54,7 @@ No technique is automatically required because a published benchmark shows gains
 ## C. Execution modes (same reasoning, different labor)
 ### Manual / AI-assisted manual (current priority)
 1. Owner gives objective in ordinary language; Director reads project context and completes and freezes the ordinary baseline under A0 before asking for manual enrichment. Ask only for essential missing decisions.
-2. Director requests manual searches only for a specific high-value complementary gap under A0; provide a consolidated batch of direct platform links and copyable prompts, each with explicit date interval (or explicitly unbounded), native syntax/filters, and optional result targets. No automatic -ai. Google Scholar uses native year filters; show exact range in the copyable instructions. Gemini may be used for additional leads; not obligatory if unproductive.
+2. Director requests manual searches only for a specific high-value complementary gap under A0; provide a consolidated batch of direct platform links and copyable prompts, each with explicit date interval (or explicitly unbounded), native syntax/filters, and optional result targets. No automatic -ai. Google Scholar uses native year filters; show exact range in the copyable instructions. Gemini may be used exclusively to discover source identities/links; disregard its substantive synthesis. Not obligatory if unproductive.
 3. Owner returns screenshots, pasted links, Gemini output or accessible authorized materials. No requirement to transcribe each link. Mark unreadable entries pending; distinguish results actually visible from unknown results.
 4. In the SAME response to each returned batch, Director performs complementary independent Web Search beyond exact-title verification; searches alternative formulations, gaps, negative evidence and useful primary sources. If search is unavailable, state that explicitly. Deduplicate and verify important leads against originals. Record direct search, owner results, AI suggestions and downstream citation discovery separately.
 5. Analyst and Critic operate as distinct tasks/passes within the current chat by default. Separate agents or reviewers only when beneficial and feasible; no claim of independence for a single model. Director keeps state and decides next useful action.
