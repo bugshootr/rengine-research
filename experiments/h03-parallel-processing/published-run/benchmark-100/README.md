@@ -1,9 +1,0 @@
-# Matched extraction pilot: 100 records
-
-Four complete discussions, each 25 records: topic-017 R3302, topic-018 R6086, topic-026 R6320, and topic-031 R2292. Selection excluded IDs in checkpoint-r8239. Each arm used Romanian extraction, source reread for practical omissions, negations, conditions and attribution, and numeric pointer validation. The worker model and reasoning settings were inherited; exact settings and token consumption were not exposed in the output.
-
-Both arms have 100 mechanically accounted records and zero final missing records or resolver errors. All other unprocessed records in each topic remain pending. A resolver pass does not measure semantic recall; independent evaluation remains necessary. The sequential arm cited 81 records and classified 19 as no-finding; the concurrent output cited 80 and classified 20 as no-finding. These are counts of records, not comparable counts of valuable information.
-
-The sequential agent was launched after the coordinator observed 18:42:33 UTC and had completed by the start of the parallel launch at 18:45:31 UTC; its worker did not capture an exact start timestamp. The parallel launch began at approximately 18:45:31 and all observed workers had completed by 18:47:33 UTC, including coordinator handling; reconciliation was checked immediately thereafter. These are approximate upper bounds, not precise arm timings through reconciliation.
-
-The concurrent arm is contaminated: an attempted parallel launch partially succeeded before reporting an agent limit error, leaving extra agents running. Two of them and later agents wrote to the same worker-1 and worker-3 paths. The final files passed mechanical checks, but writer identity and concurrency are not reliably attributable, and this is not a valid three-versus-one speed comparison. No token usage was exposed. No cumulative progress is advanced by either arm; preserve both outputs for evaluation, subject to the noted provenance limitation.
