@@ -1,0 +1,1712 @@
+
+=== THREAD t3_1x69tby | root=R4334 ===
+
+[R4334 P 2026-10-15 parent=- speaker=1]
+TITLE: [19523] EAC Linux v2 does NOT install a kernel anti-cheat module
+BODY:
+[19524] I've seen quite a few people misunderstanding this announcement and claiming that Epic is bringing kernel-level anti-cheat drivers to Linux.
+    
+      [19525] Epic explicitly confirms that EAC Linux v2 does not install or load a kernel module.
+    
+      [19526] Instead, it uses existing Linux security features, eBPF programs and a systemd service that only runs while the game is running.
+    
+      [19527] That doesn't mean it operates entirely in userspace, though. [19528] It still relies on kernel security mechanisms and requires things like Secure Boot, TPM 2.0 and signed kernels.
+    
+      [19529] It's worth actually reading the technical details before assuming it's the same approach used on Windows.
+    
+      [19530] Source: https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2
+[END R4334]
+
+[R4335 C 2026-10-15 parent=UNSPECIFIED speaker=2]
+BODY:
+[19531] I mean, eBPF is kernel level, it just is sandboxed.
+[END R4335]
+
+[R4336 C 2026-10-15 parent=R4335 speaker=3]
+BODY:
+[19532] Still WAYYY better than closed source kernel modules.
+[END R4336]
+
+[R4337 C 2026-10-15 parent=R4336 speaker=4]
+BODY:
+[19533] But a privileged eBPF can still do a lot with thinks with its helper APIs like LSM and kprobes. [19534] It is more restrictive than a regular kernel module, but don't get a false sense of security from it.
+    
+      [19535] - https://docs.ebpf.io/linux/program-type/BPF_PROG_TYPE_KPROBE/
+    
+      [19536] - https://docs.kernel.org/bpf/prog_lsm.html
+    
+      [19537] - https://ebpf.io/what-is-ebpf/
+https://docs.ebpf.io/linux/program-type/BPF_PROG_TYPE_KPROBE/
+https://docs.kernel.org/bpf/prog_lsm.html
+https://ebpf.io/what-is-ebpf/
+[END R4337]
+
+[R4338 C 2026-10-15 parent=R4335 speaker=5]
+BODY:
+[19538] At least we know what its doing
+[END R4338]
+
+[R4339 C 2026-10-15 parent=UNSPECIFIED speaker=6]
+BODY:
+[19539] I think it's largely a good thing, however I am concerned about people with Nvidia drivers or people using distros like Arch where you bring your own keys.
+    
+      [19540] I don't really care about Fortnite, I usually play on console anyways even when I was on Windows, but I'm concerned about them bringing EAC v2 to other games and then it stops working because Nvidia drivers aren't signed with approved keys or because Arch doesn't have their own keys.
+    
+      [19541] Granted, Epic has said they're working with maintainers so this may become a non issue on Arch or other similar distros, but still slightly concerned
+    
+      [19542] Either way, a step in the right direction but I hope they address Nvidia drivers or distros like Arch in the future
+[END R4339]
+
+[R4340 C 2026-10-15 parent=R4339 speaker=7]
+BODY:
+[19543] They said they will support the Nvidia drivers in the article.
+[END R4340]
+
+[R4341 C 2026-10-15 parent=R4340 speaker=6]
+BODY:
+[19544] Oh! [19545] Right, I must have missed it. [19546] For anyone else wondering what the article said:
+    
+      
+      [19547] There are some exceptions that are maintained separately from the kernel (out-of-tree), notably NVIDIA GPU drivers. [19548] If you need to load kernel modules, we require that they meet the same requirements as the kernel—being built by an organization and signed with a well-known key.
+[END R4341]
+
+[R4342 C 2026-10-15 parent=R4339 speaker=8]
+BODY:
+[19549] The solution for Arch will likely be using a vendored kernel and vendored Nvidia drivers. [19550] I've already thought about trying to start a non profit for working with Epic to provide reviewed alternative kernels like Zen, Cachy, or Xanmod, but I don't have the capital lying around to get that started
+[END R4342]
+
+[R4343 C 2026-10-15 parent=R4339 speaker=9]
+BODY:
+[19551] This is also going to be a problem regarding Nvidia drivers under Ubuntu if you want to run the latest drivers direct from Canonical. [19552] Currently the 595's are signed using an Ubuntu key, but the 615's aren't.
+[END R4343]
+
+[R4344 C 2026-10-15 parent=R4343 speaker=6]
+BODY:
+[19553] I mean, I'm sure Canonical will likely step it up and start signing them once EAC v2 is ready, either that or Epic will come up with something considering that most PCs use Nvidia GPUs. [19554] But it is probably something that should be voiced early on
+[END R4344]
+
+[R4345 C 2026-10-15 parent=R4339 speaker=10]
+BODY:
+[19555] the reality is that people already weren't able to play these online games from EA.  [19556] and the entire Linux community accepted that, mostly. [19557] that now some distributions (with the opportunity for all of them if what EA says about applicability is true), is an improvement from none of them.
+    
+      [19558] people getting angry about this are missing the forest through trees.
+[END R4345]
+
+[R4346 C 2026-10-15 parent=UNSPECIFIED speaker=11]
+BODY:
+[19559] eBPF is close enough to a kernel module in how good it can be at spying or breaking things, which is what the fear about having kernel anti cheat is
+[END R4346]
+
+[R4347 C 2026-10-15 parent=UNSPECIFIED speaker=12]
+BODY:
+[19560] I’ve read the blog carefully and I think their approach is sensible and well implemented.
+    
+      [19561] Of course, I’m not a fan of ACs and I’d prefer it all to be handled on the server side, but I suppose what they’re trying to do is essentially correct.
+    
+      [19562] Essentially, they’re trying to determine whether the machine is running a kernel they can trust and to protect the memory of the running game from external interference. [19563] Reasonable.
+    
+      [19564] All of this is done using security mechanisms native to the kernel. [19565] I’d say that’s good.
+[END R4347]
+
+[R4348 C 2026-10-15 parent=UNSPECIFIED speaker=13]
+BODY:
+[19566] It runs with root permission and can't be poperly sandboxed. [19567] So it is an absolute no-go for me.
+[END R4348]
+
+[R4349 C 2026-10-15 parent=R4348 speaker=14]
+BODY:
+[19568] If it's separate from the game, I wonder how it attests to the game it's secure. [19569] How long till someone decompiles it and makes a EACv2 emulator?
+[END R4349]
+
+[R4350 C 2026-10-15 parent=UNSPECIFIED speaker=15]
+BODY:
+[19570] There is an unexpected amount of positive posts about this from Linux users that are normally conservative and protective of their OS especially away from big corporations. [19571] This makes me suspicious it might be a lot of EPIC bots floating these discussions. [19572] 🤔
+[END R4350]
+
+[R4351 C 2026-10-15 parent=R4350 speaker=16]
+BODY:
+[19573] The other side of this is that Linux has been growing significantly the last couple years. [19574] The user base that is driving this growth is gamers. [19575] This has been a direct result of valve/proton making games more accessible on Linux.
+    
+      [19576] I think it makes sense that this user base, who is less technical and opinionated than the established Linux user base, is excited about this development.
+[END R4351]
+
+[R4352 C 2026-10-15 parent=R4350 speaker=17]
+BODY:
+[19577] with lots of upvote no less. [19578] yeah wonder what changed
+[END R4352]
+
+[R4353 C 2026-10-15 parent=UNSPECIFIED speaker=15]
+BODY:
+[19579] I think we can all trust EPIC to do the right choice that is best for it's customers in the long run. [19580] 🙄 I hardly believe that a big tech corporation would be lead with greed intensions trying to make Linux worse for it's consumers just for the reason of making money and be able to control the gaming platforms. [19581] Come on guys. [19582] Give them a chance! [19583] What do we got to loose?
+    
+      [19584] 🙄🤔
+[END R4353]
+
+[R4354 C 2026-10-15 parent=UNSPECIFIED speaker=18]
+BODY:
+[19585] Could the eBPF program used be able to obscure misbehaviour on the part of the application being protected by it from end users? [19586] That's the part for me where this goes from a mild headache of jumping through some hoops in to a 'just trust me bro, don't look behind the curtain'.
+[END R4354]
+
+[R4355 C 2026-10-15 parent=R4354 speaker=19]
+BODY:
+[19587] eBPF programs are quite limited on what they can do. [19588] They hook into specified kernel subsystems and then execute verified bytecode in a virtual machine, sandboxed to the subsystem its program type limits it to.
+    
+      [19589] EACv2 claims to be running an eBPF program hooked into the LSM subsystem; the same LSM that SELinux uses.
+    
+      [19590] When I first heard they were using eBPF, I was worried they were going to use something like a kprobe program type, which would let them trace everything running on the system (so... [19591] spyware). [19592] But LSM eBPF programs don't has such capabilities AFAIK.
+    
+      [19593] Also eBPF byte code is relatively simple and thus easy to reverse-engineer.
+[END R4355]
+
+[R4356 C 2026-10-15 parent=UNSPECIFIED speaker=20]
+BODY:
+[19594] And these idiots forget two things: They do not have to use the signed kernel. [19595] And they can reboot to load a different kernel when they're not playing an Anti-Cheat game.
+[19596] https://preview.redd.it/eac-linux-v2-does-not-install-a-kernel-anti-cheat-module-v0-dhfexoyl1nvh1.png?width=3101&format=png&auto=webp&s=11bd00d71d8d19e3cf2ca44db4790e510dd4babe
+[END R4356]
+
+[R4357 C 2026-10-15 parent=R4356 speaker=21]
+BODY:
+[19597] Well it's better than dualbooting Windows but the TPM and Secure Boot is bullshit.
+[END R4357]
+
+[R4358 C 2026-10-15 parent=R4356 speaker=22]
+BODY:
+[19598] So.. [19599] I will have to go trough the same burden as having a windows partition, only without the tumor named windows installed in my disk?
+[END R4358]
+
+[R4576 C 2026-10-15 parent=MISSING:t1_pgu63rz speaker=23]
+BODY:
+[20378] Yea, eBPF is generally considered kernel space and both API stability and licensing requirements need to be treated as such (same as external kernel modules).
+[END R4576]
+
+[R4577 C 2026-10-15 parent=MISSING:t1_pgvridi speaker=24]
+BODY:
+[20379] Yes
+[END R4577]
+
+[R4578 C 2026-10-17 parent=MISSING:t1_phd8k82 speaker=25]
+BODY:
+[20380] it’s funny you’re saying this but most people talking about this have zero technical understanding of what easy anticheat 2 even is lol
+[END R4578]
+
+[R4579 C 2026-10-16 parent=MISSING:t1_ph4ese5 speaker=26]
+BODY:
+[20381] No, the signing can be done with self generated keys. [20382] Only the public keys get enrolled. [20383] Epic wants a list of known good keys in their DB to be marked safe. [20384] That's what the whole call to distro maintainers is.
+    
+      [20385] Whether they charge money for a distros key to be added to their db is yet to be seen. [20386] Although I don't think they'll be doing that at the moment.
+[END R4579]
+
+[R4580 C 2026-10-17 parent=MISSING:t1_ph4ese5 speaker=27]
+BODY:
+[20387] Universal Blue (Bazzite, etc) is signed, trusted by Epic, and hasn't paid any money to Microsoft or Epic.
+[END R4580]
+
+[R4581 C 2026-10-15 parent=MISSING:t1_pgu3e66 speaker=28]
+BODY:
+[20388] You'd think that would be a first class citizen, considering android.
+[END R4581]
+
+[R4582 C 2026-10-15 parent=MISSING:t1_pgu3e66 speaker=29]
+BODY:
+[20389] Probably not lol, crazy they even support it on windows
+[END R4582]
+
+[R4583 C 2026-10-15 parent=MISSING:t1_pguiux0 speaker=30]
+BODY:
+[20390] I disagree.
+    
+      [20391] For any competitive gaming this is good thing.
+    
+      [20392] Having 'freedom' equals 'no security', as there is nothing stopping you to do whatever you want.
+    
+      [20393] It does matter HOW it's done, and this so far seems correct way. [20394] You losing yout freedom to use anything you want.. [20395] well... [20396] then skip this.
+[END R4583]
+
+[R4584 C 2026-10-15 parent=R4583 speaker=31]
+BODY:
+[20397] Competitive gaming the solution is server side and user space. [20398] Invasive malware is never an acceptable solution.
+[END R4584]
+
+[R4585 C 2026-10-15 parent=MISSING:t1_pguiux0 speaker=32]
+BODY:
+[20399] Kernel signing isn't some unreasonable new requirement invented by EAC. [20400] It's been a standard part of Secure Boot for years, and distributions arguably should have had proper signing infrastructure long before anti-cheat software started requiring it.
+    
+      [20401] You're still free to build and run whatever kernel you want, but that doesn't mean third-party software has to trust arbitrary, user-controlled kernels.
+    
+      [20402] I'd agree that Epic's trusted-key approval process should be transparent and accessible to smaller distributions, but that's an argument against centralized gatekeeping, not against kernel signing itself.
+[END R4585]
+
+[R4586 C 2026-10-15 parent=MISSING:t1_pgtz4j5 speaker=33]
+BODY:
+[20403] It's really not, because if people accept this and companies get away with it, they'll keep doing it, and then any distro or kernel that isn't approved by these companies will become impractical for games.
+[END R4586]
+
+[R4587 C 2026-10-15 parent=MISSING:t1_pgtqzfo speaker=34]
+BODY:
+[20404] you need root to load an eBPF module
+[END R4587]
+
+[R4588 C 2026-10-15 parent=MISSING:t1_pgu7fup speaker=14]
+BODY:
+[20405] Why?
+[END R4588]
+
+[R4589 C 2026-10-15 parent=MISSING:t1_pgujx5n speaker=35]
+BODY:
+[20406] This maybe heresy,  but from what I understand of secure boot is it requires an authentication server owned by Microsoft.
+[END R4589]
+
+[R4590 C 2026-10-15 parent=R4589 speaker=36]
+BODY:
+[20407] No it doesn't.
+    
+      [20408] The Microsoft connection is that motherboards come with Microsoft's keys. [20409] You're free to enroll other keys, though.
+[END R4590]
+
+[R4591 C 2026-10-15 parent=R4589 speaker=28]
+BODY:
+[20410] Where the hell did you hear that lmao.
+    
+      [20411] Secure boot was enforced by Microsoft, and so all motherboards have Microsoft's key built in. [20412] Your free to either enroll your own keys (on motherboards that aren't gigabyte apparently, but that's down to an awful UEFI implementation), or distros can pay a fee to have Microsoft sign the distros bootloader and kernel with their keys so secure boot works ootb with no key enrollment needed.
+    
+      [20413] I have honestly never understood the hate boner people have over secure boot, you can argue it's unnecessary (I'd say it's not, it's quite handy and I use it for luks encryption). [20414] If it's hated just because it's spearheaded by Microsoft, I'm sure those same people hate the EFI standard, right?
+[END R4591]
+
+[R4592 C 2026-10-15 parent=MISSING:t1_pgtqcvt speaker=37]
+BODY:
+[20415] Yes and to access BPF it needs to. [20416] It also is the part that doesn't need to be open source.
+[END R4592]
+
+[R4593 C 2026-10-15 parent=MISSING:t1_pguqs6u speaker=38]
+BODY:
+[20417] The problem I see with that is that games that are already playable now might latch onto this and require their own version of it.
+    
+      [20418] So for the people not willing to have their system locked down and hand over the keys the number of playable games might actually decrease quite a bit - not a win in my book.
+[END R4593]
+
+[R4594 C 2026-10-15 parent=UNSPECIFIED speaker=39]
+BODY:
+[20419] Would CachyOS work
+[END R4594]
+
+[R4595 C 2026-10-15 parent=R4594 speaker=40]
+BODY:
+[20420] They are actively trying to contact Epic Gameshttps://www.reddit.com/r/cachyos/comments/1x5u0vz/comment/pgpi76n/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+https://www.reddit.com/r/cachyos/comments/1x5u0vz/comment/pgpi76n/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+[END R4595]
+
+[R4596 C 2026-10-15 parent=R4594 speaker=41]
+BODY:
+[20421] Most likely no, it's Arch-based and brings its own keys afaik, you'll have to wait and see.
+[END R4596]
+
+[R4597 C 2026-10-15 parent=UNSPECIFIED speaker=42]
+BODY:
+[20422] This is still fundamentally against the principles of Linux, because you can't entirely sandbox it will almost certainly exclude a bunch of distros for not using things like systemd.
+    
+      [20423] It's kinda disappointing how many people are okay with restrictions being implemented as long as it's not Microsoft doing it. [20424] Reminds me that a lot of people switching to Linux don't actually care about the principles it was built on.
+[END R4597]
+
+=== THREAD t3_1yazsfc | root=R3944 ===
+
+[R3944 P 2026-12-02 parent=- speaker=1]
+TITLE: [18227] Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta
+EXTERNAL: https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta
+BODY:
+
+[END R3944]
+
+[R3945 C 2026-12-02 parent=UNSPECIFIED speaker=2]
+BODY:
+[18228] Can I play on Steam Deck or Steam Machine?
+    
+      [18229] Steam Deck and Steam Machine
+      
+     [18230] do not currently support the Secure Boot features that Easy Anti-Cheat v2 relies on. [18231] Fortnite will support Steam’s devices if they support Secure Boot in their BIOS settings and sign SteamOS, or help deliver an alternate solution to Linux anticheat. [18232] The ball is in Valve's court.
+[18233] /search/?q=Valve+Steam+Machine&cId=9c83ec0e-daee-4800-9b8f-7403a95753fc&iId=f63069f9-29b6-46ea-8fce-e945f2927b56
+[END R3945]
+
+[R3946 C 2026-12-02 parent=R3945 speaker=3]
+BODY:
+[18234] I had issues getting Secure Boot to work properly even on windows for Steam Deck
+      
+    [18235] , something with lack of keys or trust with the ones that are on device?
+    
+      [18236] League refused to run because of it, though not much loss there. [18237] Hopefully fixable.
+[18238] /search/?q=Steam+Deck&cId=58ac819d-60b4-4b90-acd5-983ee4265ec9&iId=8a4c0362-ff70-407b-b031-8a64d8adf2e8
+[END R3946]
+
+[R3947 C 2026-12-02 parent=R3946 speaker=4]
+BODY:
+[18239] The bios doesn’t have a front end for secure boot and steamos is not signed at all. [18240] It shouldn’t be a hard fix at least.
+[END R3947]
+
+[R3948 C 2026-12-02 parent=R3946 speaker=5]
+BODY:
+[18241] Yes the Steam Deck
+      
+     [18242] and Steam Machines ship with no keys so from what I understand it's possible to get it work by fixing those keys first but it's not trivial.
+    
+      [18243] It's also why you can't get it work easily just by installing an alternative distribution.
+[18244] /search/?q=Steam+Deck&cId=127721e9-2f38-449b-b79e-85848a38c40a&iId=cb433d92-6de7-4286-9f20-a07c708081a6
+[END R3948]
+
+[R3949 C 2026-12-02 parent=UNSPECIFIED speaker=6]
+BODY:
+[18245] Setup doesn't look too complicated on my distro but I probably won't bother. [18246] But it's a very cool development.
+[END R3949]
+
+[R3950 C 2026-12-02 parent=R3949 speaker=7]
+BODY:
+[18247] Looks like a big pain for mine because Limine, my bootloader, doesn't support these security features.
+    
+      [18248] The upside is that someone's been working on a pull request for them for 3 weeks now, so uh, maybe I can just wait for that and be fine.
+[END R3950]
+
+[R3951 C 2026-12-02 parent=R3950 speaker=8]
+BODY:
+[18249] I find it funny that Limine bills itself as modern and secure, but doesn't support this security feature that's been standard for over a decade
+[END R3951]
+
+[R3952 C 2026-12-03 parent=R3950 speaker=9]
+BODY:
+[18250] How though? [18251] I use CachyOS with Limine and everything works
+[END R3952]
+
+[R3953 C 2026-12-05 parent=UNSPECIFIED speaker=10]
+BODY:
+[18252] Not worth it. [18253] This Easy anti Cheat for linux vs is going to lockdown the kernal and limit the user's ability to customize and build their Os how they want to. [18254] any app that doesn't have a licensed digital signature will be blocked, the kernel will be forced to use a key only the EAC can trust. [18255] it's literally wants you to use "Kernel Lockdown mode" as a feature to run their EAC 2.0. [18256] Plus Epic is recommending users to make a separate boot just for any games that are protected by this EAC.
+    
+      [18257] This is just Tim escalating his one sided grudge match with Gabe and Valve and trying to force Vavle to submit to epic's rules and redesign the SteamOS to compile with the new Easy anti Cheat. [18258] While SteamOS is a open platform that allows user customization, Epic is trying to make Linux user's to Lockdown and limit their control of their Linux distro just to play Fortnite.
+    
+      [18259] And before anyone shrugs me off. [18260] this new EAC Linux v2 is just in beta. [18261] when it's finalized, Epic said this will then be launched to all of the game developers who use EAC for their games. [18262] We're talking hundreds of games here.
+    
+      [18263] Elden RingThe Outlast TrialsHalo: The Master Chief CollectionArmored Core VI: Fires of the RubiconDragon Ball Fighter ZJoJo's Bizarre Adventure: All-Star Battle RFantasy Life i: The Girl Who Steals TimeDragonball Xenoverse 2Sea of Thieves 2026 EditionTotally Accurate BattlegroundsAce Combat 8: Sea of TheveRocket LeagueRUST7 Days to DieSpellbreakPaladinsSpace Marines 2Darktideect.
+    
+      [18264] This isn't Epic submitting to Vavle and Linux users, but a frontal attack on SteamOS, Steam Hardware and Linux users. [18265] All because Tim still has a weird obsession against Gabe.
+    
+      [18266] EDIT: I switched to linux because i was getting tired of Windows trying to shove their AI and invasive programs to look at everything i save, write, and do on my computer. [18267] Linux gives me that privacy and control to do whatever i want, more so then Windows could.
+    
+      [18268] What i dislike about Epic and Tim is they are trying to force Linux users to submit their their rules. [18269] You want to play or run a program that uses EAC 2.0? [18270] Then you can't have your OS unsecured or using custom modules they don't trust, even if they are not cheat related. [18271] Tim is trying to control the PC gaming ecosystem and I'm not a fan of that.
+[END R3953]
+
+[R3954 C 2026-12-06 parent=R3953 speaker=11]
+BODY:
+[18272] what do you mean by any app that doesn’t have a licenseed digital signature will be blocked?
+[END R3954]
+
+[R3955 C 2026-12-07 parent=R3954 speaker=10]
+BODY:
+[18273] A lot of apps on linux discovery are community made or made by one person. [18274] in fact a lot of the apps used in linux are taken from repositories that a user can connect their linux to via command lines or a front like Linux Discovery to more easily manage it all with a GUI. [18275] These repository downloads don't need a digital license or DRM and are just free to download and use.
+    
+      [18276] Reflecting on this and checking my sources I might have jumped the gun during the state of mind i was in. [18277] I read the new EAC will require the kernel to have a license or DRM or sorts as do all modules, but i assumed that meant all apps running in the background. [18278] reflecting and looking back, this only seems to be about any kernel level modules that run when the game runs, which only a few cheating apps use kernel level modules to work that i know of. [18279] Any other modules or drivers the kernel has installed could likely be a no-go for the EAC 2.0 to even work.
+    
+      [18280] TLDR version, I more then likely misread something in the state of mind I was at posting, and jumped the gun. [18281] However That doesn't mean I'm comfortable downloading a non-open source app from a company who's CEO has a weird grudge against Steam and Gabe, AND is advocating for AI-vibe coding push in their company. [18282] So I'm more then likely wrong in assuming what the new EAC might be doing, but that doesn't mean I'm going to trust it. [18283] Plus Epic says this will launch later to other studios who use EAC when it's finished, and THAT is the part i'm worried about.
+[END R3955]
+
+[R3956 C 2026-12-07 parent=R3953 speaker=12]
+BODY:
+[18284] SteamOS already comes with immutable root and A/B android like updates that completely overwrite everything, what customization?
+    
+      [18285] And just because Valve will eventually add a separate boot option for EAC isn't going to change anything if you're not going to use it
+[END R3956]
+
+[R3957 C 2026-12-07 parent=MISSING:t1_19tpy1dyzmse9 speaker=10]
+BODY:
+[18286] You mean the lore that Tim Sweeny has a one sided grudge against Gabe and Valve? [18287] Do you even pay attention to the things Tim says at Gabe and Steam?
+    
+      [18288] Also yea, the giant post got very wordy. [18289] i get like that when frustrated. [18290] I still don't know what Valve plans to do, though rumor mil is saying now EA is looking into making a Linux adaption for their Javelin anti cheat now. [18291] I don't know what or how Steam plans on doing with Epic's EAC Linux v2, but i can't trust a program that is not being transparent, or with a CEO who's got a weird beef and always trying to make Gabe and Steam look bad in the twitter lime light. [18292] It was funny before but the new EAC linux v2 just feels like Tim trying to get one under.
+[END R3957]
+
+[R3958 C 2026-12-11 parent=MISSING:t1_19tpy1dyzmse9 speaker=13]
+BODY:
+[18293] This is not true. [18294] There are games that use Easy Anti-Cheat that run on Linux because they don't use kernel anti-cheat on Linux. [18295] EAC v2 requires that your kernel is one approved by Tim Sweeney, no out-of-tree modules, no versions that aren't stamped by Tim. [18296] It's a huge step towards taking control of the kernel away from the user, which is the end goal.
+[END R3958]
+
+[R3959 C 2026-12-02 parent=UNSPECIFIED speaker=14]
+BODY:
+[18297] It's a vibe coded kernel module. [18298] I really don't think it's wise to try and install this on your machine.
+    
+      [18299] E: I fucked up. [18300] It's not a kernel module, but it is a black box that neither the user nor the developer understands. [18301] Frankly you deserve everything that happens to your system if you install this. [18302] Fortnite is not worth getting owned over.
+[END R3959]
+
+[R3960 C 2026-12-02 parent=R3959 speaker=15]
+BODY:
+[18303] The page says there is no kernel module loaded or installed.
+[END R3960]
+
+[R3961 C 2026-12-02 parent=R3959 speaker=16]
+BODY:
+[18304] They specifically say it isn't a kernel module. [18305] And considering Linux kernel currently allows AI code generated patches, I'm not sure there really is an option for anyone to avoid using an operating system whose maintainers don't rely on AI coding in some way.
+[END R3961]
+
+[R3962 C 2026-12-02 parent=R3959 speaker=17]
+BODY:
+[18306] My brother in christ I have some news about the kernel for you...
+[END R3962]
+
+[R3963 C 2026-12-02 parent=R3959 speaker=18]
+BODY:
+[18307] If you at least open the submitted URL, you'll se that it's not a kernel module.
+    
+      
+      [18308] Does Easy Anti-Cheat install a kernel-level driver onto my Linux machine?
+    
+    
+      
+      [18309] No, EAC Linux v2 doesn't install or load a kernel module. [18310] It relies entirely on security features already built into the mainline Linux kernel, together with our own eBPF logic and an anti-cheat system service that runs only while Fortnite is running.
+[END R3963]
+
+[R3964 C 2026-12-02 parent=R3959 speaker=19]
+BODY:
+[18311] The Linux kernel merges machine generated PRs. [18312] This is just the reality of software engineering going forward. [18313] Machine generated doesn't mean unreviewed and untested.
+    
+      [18314] Also, from the linked about page:
+    
+      
+      [18315] Does Easy Anti-Cheat install a kernel-level driver onto my Linux machine? [18316] No, EAC Linux v2 doesn't install or load a kernel module.
+    
+    
+      [18317] At most, it uses EBPF sandboxed code. [18318] Not a kernel module.
+[END R3964]
+
+[R3965 C 2026-12-02 parent=R3959 speaker=20]
+BODY:
+[18319] You don't know what you are talking about.  [18320] It uses eBPF
+    
+      [18321] eBPF bytecode runs in kernel context, that’s the whole point of LSM BPF, but it does not let EAC arbitrarily modify the kernel. [18322] Before any eBPF program is allowed to load, the Linux kernel’s built-in eBPF verifier statically analyzes the bytecode to prove it can't write to arbitrary kernel memory, enter infinite loops, or crash the system. [18323] It runs inside an in-kernel VM with strictly bounded helpers, not raw Ring 0 access like a Windows .sys driver.
+[END R3965]
+
+[R3966 C 2026-12-02 parent=R3959 speaker=21]
+BODY:
+[18324] How can you tell?
+[END R3966]
+
+[R3967 C 2026-12-02 parent=R3959 speaker=22]
+BODY:
+[18325] I have a solution to your whining: Not installing Fortnite? [18326] Did you think about that!? [18327] Crazy stuff, right?
+[END R3967]
+
+=== THREAD t3_1xm1qi5 | root=MISSING ===
+
+[R3982 C 2026-11-02 parent=UNSPECIFIED speaker=1]
+BODY:
+[18364] It's on the game companies to make it work.
+[END R3982]
+
+[R3983 C 2026-11-02 parent=MISSING:t1_19s1ca9h1kfol speaker=2]
+BODY:
+[18365] Well, I know Epic Games is rebuilding there Linux anti cheat, so Linux users can play Fortnite on Linux. [18366] Also, any game that wants to be playable on the steam deck needs to support Linux. [18367] Now, some games like Valorant which use kernel level anti cheat, most certainly won't support Linux. [18368] The major games like Rust, R6, Cod, etc don't support Linux. [18369] Overwatch does tho. [18370] Unsure about Marval Rivals.
+[END R3983]
+
+[R3984 C 2026-11-02 parent=UNSPECIFIED speaker=3]
+BODY:
+[18371] Let go of the games that use incompatible anti cheat
+[END R3984]
+
+[R3985 C 2026-11-02 parent=UNSPECIFIED speaker=4]
+BODY:
+[18372] Pretty sure Epic said they are working on it
+[END R3985]
+
+[R3986 C 2026-11-02 parent=UNSPECIFIED speaker=5]
+BODY:
+[18373] Many anti-cheats support linux, Kernel Level ones will never, it goes agaisnt what Linux stands for and will never be allowed as is.
+    
+      [18374] Use more linux and it will eventually get more love from the companies. [18375] The reason things are not supported on linux is because people don't use it enough, simple as that.
+[END R3986]
+
+[R3987 C 2026-11-02 parent=R3986 speaker=6]
+BODY:
+[18376] There isn't some sort of gatekeeper to what you can install on Linux. [18377] If they wanted to create a method that ran in the kernel space they could. [18378] It would be abhorrent but it's not like Linus has to approve them doing it (unless they're pushing kernel patches as part of their work, of course).
+    
+      [18379] Anticheat makers are allowed to do what they want and there's plenty of people who'd accept it if it meant they could get better PC performance over Windows because completely reformatting their PC with Linux and spending enough money on silicone to make Sam Altman cry just to squeeze an extra few FPS out is entirely justified for some people. [18380] If people cared enough about the problems of kernel anticheat then they'd vote with their wallets on Windows but they just want to play the game so they don't.
+[END R3987]
+
+[R3988 C 2026-11-02 parent=UNSPECIFIED speaker=7]
+BODY:
+[18381] Most anti cheat systems (like battle eye and the like) work on Linux
+    
+      [18382] It’s the devs that don’t want it played on Linux
+[END R3988]
+
+[R3989 C 2026-11-02 parent=UNSPECIFIED speaker=8]
+BODY:
+[18383] Linux generally doesn't like 3rd party software running at the Kernel level, it's unstable and unsafe, it's why Windows was affected by Crowdstrike but Linux wasn't.
+    
+      [18384] Most anticheat systems have a toggle that allows them to run at the user level rather than the Kernel level, it's up to the developers to enable this.
+    
+      [18385] Games should not rely on anticheat running at the Kernel level, they should be structured in such a way that it doesn't matter if it runs on the clientside at all.
+[END R3989]
+
+[R3990 C 2026-11-03 parent=UNSPECIFIED speaker=9]
+BODY:
+[18386] There is no lack of anti cheat support, just clear separation of permission.Makes it harder for malware to run in ring 0… which kernel level anti cheat is… security risk at ring 0, the part, that only the kernel and low level drivers should run.
+[END R3990]
+
+[R3991 C 2026-11-02 parent=UNSPECIFIED speaker=10]
+BODY:
+[18387] Depends on how deep it goes, any mention of vanguard in Linux will get heads in pitchforks
+[END R3991]
+
+[R3992 C 2026-11-02 parent=UNSPECIFIED speaker=11]
+BODY:
+[18388] Any games that require kernel level anti cheat are not worth playing
+[END R3992]
+
+[R3993 C 2026-11-02 parent=UNSPECIFIED speaker=12]
+BODY:
+[18389] Install Bazzite, sign that you have no rights on your PC, then you can play fortnite, until they do whatever their mood tell them to ask from you. [18390] Seriously- Bazzite, Ubuntu and few more will get the EAC2, but the price is your control over your PC. [18391] Just to be transparent on what you are up to. [18392] Technically, Bazzite is surprisingly easy to install for what it all involves in the background, I had it shortly up as a VM, as easy as Mint.
+[END R3993]
+
+[R3994 C 2026-11-02 parent=UNSPECIFIED speaker=13]
+BODY:
+[18393] It already has support for it, ask your game company to support it on their side.
+[END R3994]
+
+[R3995 C 2026-11-03 parent=UNSPECIFIED speaker=14]
+BODY:
+[18394] If you can't live without Kernel Anti-cheat  games just dualboot windows and thats it.
+[END R3995]
+
+[R3996 C 2026-11-02 parent=UNSPECIFIED speaker=15]
+BODY:
+[18395] VAC (valve anti-cheat) and EAC (easy anti-cheat) both work on Linux. [18396] It already has anti cheat support, just not for some of the most popular games.
+    
+      [18397] Here is a list of games that run on Linux with anti-cheat support:
+    
+      [18398] https://areweanticheatyet.com
+https://areweanticheatyet.com
+[END R3996]
+
+[R3997 C 2026-11-02 parent=UNSPECIFIED speaker=16]
+BODY:
+[18399] it's honestly kinda difficult to discuss gaming in these linux subs because a lot of the replies are just variations of "you shouldn't need to play video games with anti cheat" or "just play games without it" or "why are you playing games that require it, there's tons of other games". [18400] I dont think that's very fruitful in this topic. [18401] Some people want to play certain games. [18402] We'll never get anywhere if the stance is gonna be "well you should just go do something else" every time people ask about a feature like that. [18403] Is it impossible to understand that there'd be millions of future gta6 online players on PC that want to play that game and not something else? [18404] yeah, I agree kernel-level anti cheat etc is awful, and it should be on the game devs to implement something that works for more operating systems. [18405] Heaven forbid gamers from all game genres wan to play a game they like and still would like to enjoy linux.
+[END R3997]
+
+[R3998 C 2026-11-02 parent=UNSPECIFIED speaker=17]
+BODY:
+[18406] Epic is probably making Easy Anticheat work on linux now. [18407] They have stated that Fortnite will be made playable on linux. [18408] There are two problems to this though:
+    
+        
+      
+      [18409] It will be vibe coded. [18410] Epic will use AI to code this
+    
+    
+      
+      [18411] It will require secureboot and tpm2.0. [18412] All of this will lock down the operating system similar to windows
+[END R3998]
+
+[R3999 C 2026-11-02 parent=UNSPECIFIED speaker=18]
+BODY:
+[18413] I recall reading somewhere within the past month (?) that a vendor is working on some Linux anti cheat stuff.
+[END R3999]
+
+[R4000 C 2026-11-02 parent=R3999 speaker=19]
+BODY:
+[18414] Epic is working on a new version of EAC for linux that would require a signed kernel, TPM 2.0, secure boot, and some other minor things I can't remember off the top of my head. [18415] It's supposed to work via a systemd service that runs while the game is active along with eBPF programs. [18416] In practice, using eBPF programs means it has kernel level access but that access is sandboxed (it's not a kernel driver/module). [18417] There is currently no expected schedule on when it'll arrive, only that whenever the linux port of Fortnite is shipped it'll come with the new EAC (No deadline on that either).
+[END R4000]
+
+[R4001 C 2026-11-02 parent=UNSPECIFIED speaker=20]
+BODY:
+[18418] Epic Games is currently working on building an anti cheat for Linux that has restricted kernel level access.
+[END R4001]
+
+[R4002 C 2026-11-02 parent=UNSPECIFIED speaker=21]
+BODY:
+[18419] Easy Anti Cheat (the one made by Epic Games) announced a native Linux version is in the works, but it’ll likely take some configuring (needs TPM, secure boot, a signed kernel, and so on)
+[END R4002]
+
+[R4003 C 2026-11-03 parent=UNSPECIFIED speaker=22]
+BODY:
+[18420] Because antichrist which depend on the kernel can always be bypassed because the kernel can be modified to thwart the anticheat.
+    
+      [18421] You cannot trick the windows kernel but you can certainly have a kernel that disables a particular anticheat.
+[END R4003]
+
+=== THREAD t3_1u2f4pu | root=R4359 ===
+
+[R4359 P 2026-06-10 parent=- speaker=1]
+TITLE: [19600] The moment Linux is compatible with easy anti cheat I’m switching.
+BODY:
+[19601] Microslop makes my blood boil to no other degree, but not being able to play siege with my friends is lowkey worse, too many memories and good times when I play with them, too many to give up windows 😔
+[END R4359]
+
+[R4360 C 2026-06-10 parent=UNSPECIFIED speaker=2]
+BODY:
+[19602] It is. [19603] It's the Devs / publishers who choose not to.
+[END R4360]
+
+[R4361 C 2026-06-10 parent=UNSPECIFIED speaker=3]
+BODY:
+[19604] Linux is compatible with EasyAnti-Cheat. [19605] See tons of easy anti-cheat games supported on linux: https://areweanticheatyet.com/?search=easy&sortOrder=&sortBy=
+https://areweanticheatyet.com/?search=easy&sortOrder=&sortBy=
+[END R4361]
+
+[R4362 C 2026-06-11 parent=R4361 speaker=4]
+BODY:
+[19606] Cool site!
+[END R4362]
+
+[R4363 C 2026-06-10 parent=UNSPECIFIED speaker=5]
+BODY:
+[19607] It is, friend. [19608] The devs behind the game you're playing simply refuse to push a button they have access to. [19609] Like how Bungie refuses to send an email to BattlEye to get them to enable support for Destiny 2.
+[END R4363]
+
+[R4364 C 2026-06-10 parent=UNSPECIFIED speaker=6]
+BODY:
+[19610] If it doesn't work on Linux it doesn't exist. [19611] I thought the same about pubg. [19612] There are other games.
+[END R4364]
+
+[R4365 C 2026-06-10 parent=UNSPECIFIED speaker=7]
+BODY:
+[19613] It absolutely is, at least for x86-64 [Authoritative Source 1] [Authoritative Source 2] (it isn't compatible on ARM CPUs yet, but you don't have an ARM CPU).
+    
+      [19614] However, game developers have to activate the specific interface in their EAC console, and some don't because they do not want Linux players.
+    
+      [19615] That's a game developer/publisher issue, and isn't a EAC issue.
+[19616] https://onlineservices.epicgames.com/news/epic-online-services-launches-anti-cheat-support-for-linux-mac-and-steam-deck
+https://dev.epicgames.com/docs/epic-online-services/trust-and-safety/anti-cheat-interfaces/anti-cheat-interfaces#linux
+https://dev.epicgames.com/docs/epic-online-services/trust-and-safety/anti-cheat-interfaces/using-anti-cheat#set-up-update-and-revert-your-client-module
+[END R4365]
+
+[R4366 C 2026-06-10 parent=UNSPECIFIED speaker=4]
+BODY:
+[19617] Look into dual booting so you don't have to use spyware as an every day OS.
+    
+      [19618] That said, its not on Linux to make EAC compatible, its on EAC.
+[END R4366]
+
+[R4367 C 2026-06-10 parent=R4366 speaker=8]
+BODY:
+[19619] EAC itself is already compatible. [19620] its the devs of games that choose not do support it.
+[END R4367]
+
+[R4368 C 2026-06-10 parent=R4367 speaker=4]
+BODY:
+[19621] Oh my bad. [19622] So theres a linux compatible EAC, yet they chose to only use the Windows version of it? [19623] Why??
+[END R4368]
+
+[R4447 C 2026-06-10 parent=R4368 speaker=9]
+BODY:
+[19834] Because the Linux version is userspace only, whereas the Windows version is Kernel level, which is more, quote un quote, more effective at detecting cheats. [19835] Hence why Tim Sweeney refuses to activate Linux EAC mode in Fortnite.
+[END R4447]
+
+[R4369 C 2026-06-10 parent=UNSPECIFIED speaker=10]
+BODY:
+[19624] it is, vrchat and halo master chief collection use it and is linux compatible.
+    
+      [19625] it is just devs have to choose if they want it or not.
+[END R4369]
+
+[R4370 C 2026-06-10 parent=UNSPECIFIED speaker=11]
+BODY:
+[19626] Ok
+[END R4370]
+
+[R4371 C 2026-06-10 parent=UNSPECIFIED speaker=12]
+BODY:
+[19627] Linux is compatible with Easy Anti-cheat and EAC has tested and verified options to work with Linux, plenty of Linux compatible titles use it... [19628] the problem is some game developers make an active choice to block Linux... [19629] Fortnite is a classic example... [19630] The game is even (rumored to be) developed on Linux in-house but Epic Games does not allow Linux to be used by it's customers... [19631] It is literally a couple options at build time to allow it but they choose not to.
+[END R4371]
+
+[R4372 C 2026-06-10 parent=UNSPECIFIED speaker=13]
+BODY:
+[19632] Hear ya. [19633] You're only option here would be to keep a separate windows install for that game. [19634] That's a drag though. [19635] Maintaining windows for just one game. [19636] If you don't want to do that, hang in there! [19637] We can be sure valve wants this badly, and we don't always know quite what they're working on.
+[END R4372]
+
+[R4373 C 2026-06-10 parent=UNSPECIFIED speaker=14]
+BODY:
+[19638] EAC is compatible with linux as long as the developpers check the box for it when they build theyre game. [19639] weather your game witch uses EAC will run on linux or not is entirely dependent on the dev checking a single checkbox before compiling. [19640] if the devs of your prefered game diddnt do so then you should direct questions to them.
+[END R4373]
+
+[R4374 C 2026-06-10 parent=UNSPECIFIED speaker=15]
+BODY:
+[19641] it is compatible I'm not sure if it runs as a kernel module or in usermode
+[END R4374]
+
+[R4375 C 2026-06-10 parent=R4374 speaker=16]
+BODY:
+[19642] it's userspace. [19643] So while it does work, it's going to be less effective than kernal level on windows. [19644] Which everyone in this thread is ignoring. [19645] It's less effective and the publishers don't think the percentage of linux users is worth it.
+[END R4375]
+
+[R4376 C 2026-06-15 parent=UNSPECIFIED speaker=17]
+BODY:
+[19646] Unfortunately it's only for x86 they refused to make it for Arm Linux. [19647] Honestly I don't get the point of easy anti cheat it doesn't even work people still hack into the game easily they should just do what OW2 does make there own custom solution that doesn't get root access to players PC's
+[END R4376]
+
+[R4377 C 2026-09-11 parent=UNSPECIFIED speaker=18]
+BODY:
+[19648] Linux is compatible. [19649] It’s just some devs/publishers refuse to check the single checkbox that allows it. [19650] That’s literally it. [19651] Doesn’t involve any sort of extra programming or anything. [19652] They are purposefully blocking Linux which is frustrating because I’m in the same boat as you
+[END R4377]
+
+[R4378 C 2026-06-10 parent=UNSPECIFIED speaker=19]
+BODY:
+[19653] ok that's your call but you can still dual boot. [19654] I dual boot for league and battlefield 6 to play with my brothers. [19655] Other than I don't use windows.
+[END R4378]
+
+=== THREAD t3_swrwbv | root=R4291 ===
+
+[R4291 P 2022-02-20 parent=- speaker=1]
+TITLE: [19353] Did any game actually enable easy anti cheat?
+BODY:
+[19354] Now it's been some months, did any game actually start supporting linux easy anti cheat? [19355] I see that the top 10 games on protondb that had issues with eac still do even tho it's supposed to just be a toggle to enable it, did anyone ever see a game that actually toggled it? [19356] I still see threads on forums for many games with people begging to just click that mythical linux eac toggle, and i've yet to see a dev actually click it. [19357] I almost hope i misunderstood all the announcements and the option is just not here yet.
+    
+      [19358] Shouldn't it be more of a problem? [19359] A lot of people preordered the steam deck in hopes that games like apex and the like that are working 100% besides the anti cheat would work, and gaben apparently sold his firstborn and half a liver to epic to get this to work, but does that matter if i've yet to see a dev actually implement it?
+[END R4291]
+
+[R4292 C 2022-02-20 parent=UNSPECIFIED speaker=2]
+BODY:
+[19360] So what happened is Epic pulled a silly little prank, a sneaky lil' goof.
+    
+      [19361] because apparently there are actually 2 versions of EAC, a version that uses Epic services, that almost no developer uses, and a standalone version that everyone uses.
+    
+      [19362] Guess which one Epic made "one click" to work on proton? [19363] Yeah.
+    
+      [19364] So anyway Valve worked to fix that and twisted Epics arm to provide the same benefit to the standalone version, that happened at the end of January:
+    
+      [19365] https://store.steampowered.com/news/group/4145017/view/3137321254689909033
+    
+      [19366] Problem is Devs that investigated enabling Proton support back months ago haven't got the news that this issue was corrected, and they've moved on. [19367] All thanks to Epics little goofy prank.
+    
+      [19368] On top of that, professional asshat Tim Sweeney recently did an interview where afterward he went on a tweet-storm where he stated that Fortnite would never be proton enabled because he doesn't trust the work EAC (HIS COMPANIES FUCKING PRODUCT) did to secure EAC on Linux. [19369] Quote:
+    
+      
+      [19370] We don’t have confidence that we’d be able to combat cheating at scale under a wide array of kernel configurations including custom ones.
+    
+    
+      [19371] Which is a goofy statement considering they have no issue letting you run Fortnite sideloaded on custom Android ROMs with custom firmware.
+    
+      [19372] But to answer your question more directly, this website tracks what Proton games have anticheat support:
+    
+      [19373] https://areweanticheatyet.com/
+https://store.steampowered.com/news/group/4145017/view/3137321254689909033
+https://areweanticheatyet.com/
+[END R4292]
+
+[R4293 C 2022-02-20 parent=R4292 speaker=1]
+BODY:
+[19374] so...a whooping total of 8 games? [19375] That really killed my hype. [19376] Good thing i don't play many multiplayer games anyway but it feels like a slap in the face that people can't even be bothered to click a toggle.
+[END R4293]
+
+[R4294 C 2022-02-21 parent=R4293 speaker=3]
+BODY:
+[19377] so...a whooping total of 8 games? [19378] That really killed my hype. [19379] Good thing i don't play many multiplayer games anyway but it feels like a slap in the face that people can't even be bothered to click a toggle.
+    
+    
+      [19380] 8 confirmed but not working yet, 75 fully supported. [19381] At least that's how I understand that. [19382] Some of both are EAC and some are different anticheats.
+[END R4294]
+
+[R4295 C 2022-02-20 parent=R4292 speaker=4]
+BODY:
+[19383] On top of that, professional asshat Tim Sweeney recently did an interview where he stated that Fortnite would never be proton enabled because he doesn't trust the work EAC (HIS COMPANIES FUCKING PRODUCT) did to secure EAC on Linux. [19384] Quote:
+    
+    
+      [19385] He said that in a tweet.
+[END R4295]
+
+[R4296 C 2022-02-20 parent=R4295 speaker=2]
+BODY:
+[19386] updated with a clarification, thanks.
+[END R4296]
+
+[R4297 C 2022-02-20 parent=R4292 speaker=5]
+BODY:
+[19387] I did not expect to see Battlefield 2042 on that list as being confirmed and I can’t seem to find where the info on it is…
+[END R4297]
+
+[R4299 C 2022-02-20 parent=R4292 speaker=6]
+BODY:
+[19390] That has to be my favorite reply of the month.
+[END R4299]
+
+[R4768 C 2022-02-20 parent=R4292 speaker=7]
+BODY:
+[20887] On top of that, professional asshat Tim Sweeney recently did an interview where afterward he went on a tweet-storm
+    
+    
+      [20888] The over-dramatic hyperbole in your post makes it really difficult to take it seriously. [20889] TIL calmly tweeting about something becomes a "tweet-storm" when you don't like the person who's tweeting.
+    
+      
+      [20890] he doesn’t trust the work EAC (HIS COMPANIES FUCKING PRODUCT)
+    
+    
+      [20891] This is so disingenuous. [20892] A game like Fortnite with hundreds of millions of users across several different platforms has vastly different anticheat requirements than almost any other game. [20893] EAC is just fine for the vast majority of games that aren't Fortnite-scale. [20894] Most games at the level of Fortnite use multiple anti-cheat engines/mechanisms in tandem. [20895] Epic doesn't rely solely on EAC for Fortnite on Windows either.
+    
+      
+      [20896] Which is a goofy statement considering they have no issue letting you run Fortnite sideloaded on custom Android ROMs with custom firmware.
+    
+    
+      [20897] I mean, this is verifiably wrong. [20898] But hey, facts don't matter because Epic bad!
+[END R4768]
+
+[R4769 C 2022-02-21 parent=R4768 speaker=8]
+BODY:
+[20899] I mean, this is verifiably wrong. [20900] But hey, facts don't matter because Epic bad!
+    
+    
+      [20901] Yes...you can run Fortnite on other custom Android operating systems, like Lineage OS. [20902] In-fact it can fix some things with the game on some phones.
+[END R4769]
+
+[R4298 C 2022-02-20 parent=MISSING:t1_hxpw3sm speaker=2]
+BODY:
+[19388] Every time I think of Cliff B I think of that Giant Bomb Aftershow segment where him and Johnathan Blow showed up, Johnathan was completely sober, and Cliff was clearly shitfaced, and just had this long conversation about development from two completely polar opposite viewpoints of the industry, Blow doe-eyed with one indie success under his belt and another indie title well underway, and Cliff at the end of his run in mainstream development, angry and tired.
+    
+      [19389] (here's where I'd link it if I could, but it appears they nuked that e3 aftershow from existence, all the aftershows from that year even, it was in 2013 where they did the aftershow at what they later found out was a porn set.)
+[END R4298]
+
+[R4300 C 2022-02-20 parent=UNSPECIFIED speaker=9]
+BODY:
+[19391] If i'm not wrong, star Wars squadrons, brawlhalla,  knockout city, star citizen and maybe others
+[END R4300]
+
+[R4301 C 2022-02-20 parent=R4300 speaker=10]
+BODY:
+[19392] star Wars squadrons
+    
+    
+      [19393] Just played it yesterday, it worked well.
+    
+      [19394] Stumble upon something shady though.
+    
+      [19395] At one point, after several games (like a dozen), the game suffered a massive FPS drop, at which point it was unplayable.
+    
+      [19396] This drop disappeared when I died twice.
+    
+      [19397] OK, strange.
+    
+      [19398] Next game, exactly the same behavior. [19399] Massive FPS drop, disappears after I died twice.
+    
+      [19400] And so on for the two next games before I stopped playing.
+    
+      [19401] It's a bit suspicious that dying two times would fix a FPS drop :)
+    
+      [19402] Could it be EAC actively scanning at some point in a game ?
+[END R4301]
+
+[R4302 C 2022-02-20 parent=R4301 speaker=11]
+BODY:
+[19403] This is most likely the game filling it's shader cache. [19404] The FPS returned when you died because you were in an area where the shaders were already filled.
+[END R4302]
+
+[R4765 C 2022-02-22 parent=R4302 speaker=10]
+BODY:
+[20880] Your theory makes way more sense than mine.
+    
+      [20881] Happens again today, died, respawned away from the battle and FPS returned to normal.
+    
+      [20882] It kinda reassures me, that's more realistic than EAC making strange things :)
+    
+      [20883] Is there some parameter to expand shader cache size ?
+[END R4765]
+
+[R4776 C 2022-02-20 parent=R4301 speaker=12]
+BODY:
+[20915] How long did you play exactly? [20916] I had no such issues with SMITE back when it worked.
+[END R4776]
+
+[R4766 C 2022-02-20 parent=R4300 speaker=13]
+BODY:
+[20884] Brawlhalla has -noeac launch option for Linux users.
+[END R4766]
+
+[R4767 C 2022-02-21 parent=R4766 speaker=14]
+BODY:
+[20885] I don't think I ever put that on my launch options and it still works perfectly. [20886] I'll check tho
+[END R4767]
+
+[R4572 C 2022-02-21 parent=R4767 speaker=13]
+BODY:
+[20366] It did still work for me, but eac caused issues with controllers and sometimes performance. [20367] I just run -noeac because I don't like spyware lol
+[END R4572]
+
+[R4303 C 2022-02-20 parent=MISSING:t1_hxp29su speaker=15]
+BODY:
+[19405] Even if you are on Windows you shouldn't pre-order games because you never know what happens when it releases or if it even does release.
+    
+      [19406] The only stuff I pre-ordered were WoW expansions because I knew what is coming.
+[END R4303]
+
+[R4774 C 2022-02-21 parent=R4303 speaker=16]
+BODY:
+[20913] Yepp just like BF2042
+[END R4774]
+
+[R4775 C 2022-02-21 parent=R4774 speaker=17]
+BODY:
+[20914] Anthem, as well!
+[END R4775]
+
+[R4304 C 2022-02-20 parent=UNSPECIFIED speaker=18]
+BODY:
+[19407] Planetside 2 did that I know of
+    
+      [19408] Works really well to though it is an old game. [19409] I'm still crap at it too :(
+[END R4304]
+
+[R4305 C 2022-02-20 parent=R4304 speaker=19]
+BODY:
+[19410] I think Planetside 2 is BattlEye
+[END R4305]
+
+[R4306 C 2022-02-20 parent=UNSPECIFIED speaker=20]
+BODY:
+[19411] Star Wars Squadrons did it pretty recently for what I know
+[END R4306]
+
+[R4307 C 2022-02-21 parent=UNSPECIFIED speaker=21]
+BODY:
+[19412] Battlebit enabled EAC yesterday and it's only working on proton 6.3-8, you can request access in the game steam page
+[END R4307]
+
+[R4308 C 2022-02-20 parent=UNSPECIFIED speaker=22]
+BODY:
+[19413] Fun fact: no.
+    
+      [19414] At first Epic made it only for the EOS EAC, not for the legacy one.
+    
+      [19415] Now it's done for the legacy EAC too and some games seem to being trying to enable it, but none managed to make it work yet.
+[END R4308]
+
+[R4309 C 2022-02-20 parent=R4308 speaker=23]
+BODY:
+[19416] https://areweanticheatyet.com/
+https://areweanticheatyet.com/
+[END R4309]
+
+[R4573 C 2022-02-20 parent=MISSING:t1_hxowvwv speaker=24]
+BODY:
+[20368] It's baffling how shortsighted you people are..
+[END R4573]
+
+[R4574 C 2022-02-20 parent=MISSING:t1_hxpz33g speaker=25]
+BODY:
+[20369] Any wine enabled anti-cheat will be run in usermode and will be inherently inferior to the kernel level anti-cheat on windows, its not just an issue with EAC. [20370] The correct solution is to run most of your anti-cheat server side, but companies don't want to do that since it's more expensive.
+[END R4574]
+
+[R4575 C 2022-02-20 parent=MISSING:t1_hxpoe4n speaker=24]
+BODY:
+[20371] I really do think that there's no discussion with people on this sub. [20372] All you see is that valve said they'd do it, and because of that all devs are "obliged" to follow because a very vocal minority wants it. [20373] You all forget what happened when things went south in case of again Witcher, and recent example of outrage when Doom suddenly got invasive DRM. [20374] No one wants to deal with this shit. [20375] It's not worth their time whatever no matter what you or valve tells... [20376] Plus, many off the companies have shareholders to report to, and for them monies is everything. [20377] So again, you people are fucking shortsighted.
+[END R4575]
+
+[R4764 C 2022-02-20 parent=MISSING:t1_hxpw3sm speaker=26]
+BODY:
+[20878] his former studios new mouth piece
+    
+    
+      [20879] I mean, I don't like Tim's actions either but calling him Epic's new mouth piece is a little weird considering Tim was the one who founded the company and helped write Unreal.
+[END R4764]
+
+[R4770 C 2022-02-20 parent=MISSING:t1_hxov8aq speaker=24]
+BODY:
+[20903] When will you people understand that it's not just one email from the dev perspective? [20904] They need to support additional bunch of environments when they'd decide to enable Linux support.. [20905] And seeing the backlash Witcher devs got after Witcher 2 I don't blame anyone for not willing to support this cesspool... [20906] Truth is people brought this on themselves, and now they do it again, "it's just one email, wtf are they thinking..." won't help here.
+[END R4770]
+
+[R4771 C 2022-02-20 parent=R4770 speaker=27]
+BODY:
+[20907] Enabling Linux support in the anticheat via an email to the AC dev that handles everything AC tech related and full-on Linux support with QA etc. [20908] are are two very different things.
+[END R4771]
+
+[R4772 C 2022-02-22 parent=R4770 speaker=28]
+BODY:
+[20909] Valve has already gone on record of taking responsibility for any issues related to games running on proton, Devs dont have to do anything else support wise
+    
+      [20910] Devs simply dont have to support linux unless they actually make a linux native port, then its expected for them
+[END R4772]
+
+[R4773 C 2022-02-20 parent=MISSING:t1_hxpqi2c speaker=2]
+BODY:
+[20911] I think Tim saying that he thinks EAC doesn't protect games from cheaters on Linux is going to put a big damper on it, even on other anticheat platforms. [20912] An Anticheat developer saying a platform isn't safe even when using an Anticheat is about the shittiest thing you can do.
+[END R4773]
+
+=== THREAD t3_1u5qagn | root=R4519 ===
+
+[R4519 P 2026-06-14 parent=- speaker=1]
+TITLE: [20179] Epic Games is hiring a Senior Game Security Engineer for their Anti-Cheat team to champion Linux anti-cheat capabilities while working on OS internals, reverse engineering, and protecting multiplayer games.
+EXTERNAL: https://i.redd.it/9ze44mu43a7h1.png
+BODY:
+[20180] https://www.epicgames.com/site/careers/jobs/6019148004
+[END R4519]
+
+[R4520 C 2026-06-14 parent=UNSPECIFIED speaker=2]
+BODY:
+[20181] Wind of change
+[END R4520]
+
+[R4521 C 2026-06-14 parent=R4520 speaker=3]
+BODY:
+[20182] I'm sure they will want kernel access, just like on Windows. [20183] They can fuck off!
+[END R4521]
+
+[R4522 C 2026-06-14 parent=R4520 speaker=4]
+BODY:
+[20184] Maybe it's because of my reply to Tim Sweeney tweet about steam monopoly that IDC because they support linux /s
+[END R4522]
+
+[R4523 C 2026-06-14 parent=UNSPECIFIED speaker=5]
+BODY:
+[20185] I don't play nor i care about it but Fortnite on Linux
+      
+     [20186] would be a good thing for Linux gaming imo
+/search/?q=Fortnite+Linux+anti+cheat&cId=0c27a853-0c74-4396-8882-33fb9246f0f7&iId=15c77236-1ccc-4d03-ba79-6706186f8b6c
+[END R4523]
+
+[R4524 C 2026-06-14 parent=UNSPECIFIED speaker=6]
+BODY:
+[20187] Would be super good but like I said when the EA job posting happened they are kind of looking for a unicorn. [20188] I'd be splitting this sort of role in two, I'd be looking for someone with a Linux background who deeply understands security foundations engineering and config and I'd be looking for a separate person who understands gaming anti-cheat development and reverse engineering
+      
+    [20189] . [20190] I'd bet quite a substantial amount of money there is no one who fills this specific job spec enough to do the level of work required.
+[20191] /search/?q=game+anti+cheat+reverse+engineering&cId=bd7e969b-0346-4878-a3f5-42f534217b2c&iId=a1c4b2bf-7e49-4f3d-8c9c-dbadd440523f
+[END R4524]
+
+[R4525 C 2026-06-14 parent=R4524 speaker=7]
+BODY:
+[20192] Don't be ridiculous, how else should lil Timmy compete with GabeN for the most money?
+[END R4525]
+
+[R4526 C 2026-06-14 parent=UNSPECIFIED speaker=8]
+BODY:
+[20193] Well well well, how the turntables
+[END R4526]
+
+[R4527 C 2026-06-14 parent=UNSPECIFIED speaker=9]
+BODY:
+[20194] I guess that recent Steam Survey showing that 11% of English-speaking users were running Linux (not to mention all the other circumstantial evidence) passed whatever internal threshold was required
+[END R4527]
+
+[R4528 C 2026-06-14 parent=R4527 speaker=10]
+BODY:
+[20195] I wouldn't be surprised if the barrier was just over 10%
+[END R4528]
+
+[R4529 C 2026-06-14 parent=UNSPECIFIED speaker=11]
+BODY:
+[20196] It's going to be interesting to see this play out as they suddenly reverse course and start acting like they've always been nothing but pro-Linux.
+[END R4529]
+
+[R4530 C 2026-06-14 parent=UNSPECIFIED speaker=12]
+BODY:
+[20197] I bet Tim doesn’t know about this lmao
+[END R4530]
+
+[R4531 C 2026-06-14 parent=R4530 speaker=13]
+BODY:
+[20198] I need a ”Sweeney finds out about Linux support” version of the Hitler video
+[END R4531]
+
+[R4532 C 2026-06-14 parent=UNSPECIFIED speaker=14]
+BODY:
+[20199] I will believe it when I see it
+[END R4532]
+
+[R4533 C 2026-06-14 parent=UNSPECIFIED speaker=15]
+BODY:
+[20200] An official epic games native linux launcher for regular games would be cool to start off with.
+[END R4533]
+
+[R4534 C 2026-06-14 parent=R4533 speaker=16]
+BODY:
+[20201] Yeah, a Linux native epic games store would be cool. [20202] This way I can test the free epic games more easily on the steam deck before buying them on steam, if I like them. [20203] 🤣
+[END R4534]
+
+[R4535 C 2026-06-14 parent=UNSPECIFIED speaker=17]
+BODY:
+[20204] I don't play Fortnite as much as i have before (like 3-4 years ago) but if this is going to result into Fortnite and Easy anti cheat compatibility i am all in for it
+[END R4535]
+
+[R4536 C 2026-06-14 parent=UNSPECIFIED speaker=18]
+BODY:
+[20205] While I dislike Epic Games, this could still be big. [20206] A big player developing an anti-cheat for Linux? [20207] That means that they see Linux as a serious platform (in terms of gaming).
+[END R4536]
+
+[R4537 C 2026-06-14 parent=UNSPECIFIED speaker=19]
+BODY:
+[20208] Why do I interpret this to mean "get us kernel level access" lol
+[END R4537]
+
+[R4538 C 2026-06-14 parent=UNSPECIFIED speaker=20]
+BODY:
+[20209] … has hell frozen over?
+[END R4538]
+
+[R4539 C 2026-06-15 parent=UNSPECIFIED speaker=21]
+BODY:
+[20210] Yea it's really annoying so see Sweeney crying on X every other day about anti-competitive app stores and platforms while simultaneously not doing anything do get them out of these restrictive platforms.
+[END R4539]
+
+[R4540 C 2026-06-15 parent=UNSPECIFIED speaker=22]
+BODY:
+[20211] By "championing", do they mean "convincing the kernel devs to allow a closed-source application to have full supervisor access to the entire memory, above the users themselves"?
+[END R4540]
+
+[R4541 C 2026-06-14 parent=UNSPECIFIED speaker=23]
+BODY:
+[20212] I wish they’d start with the Unreal Engine Editor for Linux support. [20213] The current state is… less than ideal.
+[END R4541]
+
+[R4542 C 2026-06-15 parent=UNSPECIFIED speaker=24]
+BODY:
+[20214] 
+https://preview.redd.it/epic-games-is-hiring-a-senior-game-security-engineer-for-v0-qy2cockofc7h1.jpeg?width=659&format=pjpg&auto=webp&s=d0f666912ccab4daeb1c190229977a2038d574f0
+[END R4542]
+
+[R4543 C 2026-06-16 parent=UNSPECIFIED speaker=25]
+BODY:
+[20215] Fuck Epic Games!
+    
+      [20216] Their trash does not touch privileged mode or the kernel.
+[END R4543]
+
+[R4544 C 2026-06-14 parent=UNSPECIFIED speaker=26]
+BODY:
+[20217] This is really good. [20218] They license out their anti-cheat, so far more games then just Fortnite are using it. [20219] So that means all those games using it will suddenly have a much stronger Linux anti-cheat, and therefore will no longer be able to fall behind the excuse of not supporting Linux via proton because of "cheaters".
+[END R4544]
+
+=== THREAD t3_1tfint4 | root=MISSING ===
+
+[R4081 C 2026-05-17 parent=UNSPECIFIED speaker=1]
+BODY:
+[18639] Because the publishers decided to do it.
+    
+      [18640] Nothing is broken, everything works as expected - they block any non-approved platform.
+[END R4081]
+
+[R4082 C 2026-05-17 parent=MISSING:t1_om9qb0g speaker=2]
+BODY:
+[18641] Companies like Epic have a rather stupid incentive to not support Linux, as that'd bring more traffic to Steam via devices that support SteamOS, Valves Linux Distro, such as the Steam Deck and the upcoming Steam Machine.
+    
+      [18642] This is probably the #1 reason why Fortnite doesn't support Linux yet. [18643] Unreal Engine natively supports Linux. [18644] Easy Anti-Cheat supports Linux. [18645] Epic just doesn't want to enable the toggle for it.
+[END R4082]
+
+[R4083 C 2026-05-17 parent=UNSPECIFIED speaker=3]
+BODY:
+[18646] Anticheat is fundamentally at odds with the openness of the FOSS ecosystem. [18647] Because you control everything, it's also easy to feed bogus data to anticheats, even in the kernel. [18648] That makes anticheat a lot less effective than on Windows.
+    
+      [18649] It's easier on Windows because they can check secure boot, and generally trust the NT kernel. [18650] They  have at least something they can trust about the operating system. [18651] The tradeoff? [18652] You're not allowed to run any unapproved driver or the game refuses to launch, even benign things. [18653] Because the driver could be used to bypass the anticheat.
+    
+      [18654] On Linux you can modify the kernel's source code however you wish. [18655] You can patch the GPU driver to render walls semi transparent. [18656] There's no solution other than reducing freedoms by say, only allowing the game to run on an unmodified official SteamOS build, or a handful of approved kernels. [18657] New feature not in the approved kernel that makes games 20% faster? [18658] Though luck.
+    
+      [18659] It's kind of gameover already anyway with DMA cheats, the only real solution is server-side anticheat looking for anomalous behaviour. [18660] Because as it turns out, you can't exactly trust the hardware either, if you can even prove you're running on real hardware to begin with.
+[END R4083]
+
+[R4084 C 2026-05-17 parent=R4083 speaker=4]
+BODY:
+[18661] Even the "official" kernel builds, who's to say you didn't build your own faking the name?
+[END R4084]
+
+[R4085 C 2026-05-17 parent=R4084 speaker=3]
+BODY:
+[18662] I was implying secure boot/TPM would be used to prove authenticity, you wouldn't rely on just a name.
+[END R4085]
+
+[R4086 C 2026-05-17 parent=UNSPECIFIED speaker=5]
+BODY:
+[18663] You won't be able to play games with kernel-level anticheat - League of Legends, Valorant, Battlefield 6, Delta Force, Apex Legends. [18664] That's my list for me so far.
+[END R4086]
+
+[R4087 C 2026-05-17 parent=UNSPECIFIED speaker=6]
+BODY:
+[18665] Real simple, the developers are ACTIVELY ensuring the anti cheat software is broken on other platforms than Windows.
+    
+      [18666] So you can say they are anti developing.
+[END R4087]
+
+[R4088 C 2026-05-17 parent=UNSPECIFIED speaker=7]
+BODY:
+[18667] https://areweanticheatyet.com/
+https://areweanticheatyet.com/
+[END R4088]
+
+[R4089 C 2026-05-17 parent=UNSPECIFIED speaker=8]
+BODY:
+[18668] Simply because the publishers don't want to allow it.In general, if you wanna play any competitive games by EA, Activision, Riot, Epic,... [18669] chances are you'll never be able to use Linux.Or at least not until Linux becomes a significant part of the desktop market share, forcing these companies to finally support it, which let's be honest, will likely never happen.
+[END R4089]
+
+[R4090 C 2026-05-17 parent=MISSING:t1_om9os2j speaker=9]
+BODY:
+[18670] Indeed … I started wth Mint and now I’m on Nobara. [18671] No way I’m touching Arch yet.
+    
+      [18672] I think if Epic Games would embrace Linux the gaming industry will enter a new chapter
+[END R4090]
+
+[R4091 C 2026-05-17 parent=MISSING:t1_om9os2j speaker=7]
+BODY:
+[18673] I would say, switch to CachyOS instead of EOS
+[END R4091]
+
+[R4092 C 2026-05-17 parent=MISSING:t1_om9omxw speaker=4]
+BODY:
+[18674] They didn't even go with arch, they went with a derivative.
+[END R4092]
+
+=== THREAD t3_1p0xydh | root=R4729 ===
+
+[R4729 P 2025-11-19 parent=- speaker=1]
+TITLE: [20767] Linux and Anti Cheat?
+BODY:
+[20768] Do you guys think that anti cheat developers or Valve themselves will start to work on linux and anti cheat? [20769] Like how the steam deck can’t play certain online multiplayer games because of steam os and linux with some of the anti cheat softwares. [20770] Just a thought, online gaming and multiplayer probably isn’t a main factor for most people buying a steam machine but it is still a pc.
+[END R4729]
+
+[R4730 C 2025-11-19 parent=UNSPECIFIED speaker=2]
+BODY:
+[20771] Publishers. [20772] Not devs. [20773] Blame the suits, not the people.
+    
+      [20774] It is entirely the publisher’s decision. [20775] Valve can court them, grow market share big enough that they can’t ignore but at the end of the day, it’s the publisher’s choice and their choice alone.
+    
+      [20776] If anything, the publishers refusing to support Linux paints a very clear target on their backs that tells us, the consumers who not to buy from because they care significantly more about exploiting the customer than they ever will about producing a flippin video game.
+    
+      [20777] We’ve seen the numbers. [20778] Publishers won’t be able to hide behind charts and spreadsheets for much longer. [20779] Indies have had nearly every week for the past 2 and a half months where they jest keep breaking records and selling tons of copies with very small teams of actual developers.
+    
+      [20780] We’ll see what the publishers do but they will not fold unless they are forced to. [20781] Just like how Sony was forced to backtrack on helldivers and then restructured leadership after the whole psn account bs thing.
+    
+      [20782] We’re on track for better days on Linux though. [20783] Hell, we’re already there. [20784] It’ll only get better every year and sometimes even few months.
+[END R4730]
+
+[R4731 C 2025-11-19 parent=R4730 speaker=1]
+BODY:
+[20785] Youre right i completely forget that it is the publishers when it comes to this. [20786] Hopefully with the success of the steam deck a more at home system will put more pressure on these publishers and anti cheat developers to work with linux.
+[END R4731]
+
+[R4732 C 2025-11-19 parent=R4731 speaker=3]
+BODY:
+[20787] Loss of monies is what puts pressure on these publishers. [20788] Stop giving them your money on ALL platforms. [20789] Steam, PS, XBOX.
+[END R4732]
+
+[R4733 C 2025-11-19 parent=UNSPECIFIED speaker=4]
+BODY:
+[20790] It all depends on the device’s sales. [20791] In the end, they will definitely find a solution for Linux-steamOS, but strong sales will speed up their progress in fixing the issue.
+[END R4733]
+
+[R4734 C 2025-11-19 parent=UNSPECIFIED speaker=3]
+BODY:
+[20792] It's not because of SteamOS and Linux. [20793] Apex Legends worked perfectly fine on SteamOS and Linux until some corporate fuck decided it shouldn't. [20794] Some game devs publishers are hostile towards Linux. [20795] You want this fixed? [20796] Stop giving hostile studios your money. [20797] Stop hoping for Valve devs to fix this. [20798] Stop hoping for Proton Devs to fix this. [20799] Stop hoping for WINE devs to fix this.
+[END R4734]
+
+[R4735 C 2025-11-19 parent=UNSPECIFIED speaker=5]
+BODY:
+[20800] Already 2% of steam users are gaming on Linux. [20801] That's a lot of people who can not play games with kernel based anticheats. [20802] If we higher this number the publisher will hopefully change their stupid anticheat softwares. [20803] Because there is absolutely no reason why they should use kernel level software. [20804] That is completely their choice and we as customers must show that the demand is there
+[END R4735]
+
+[R4736 C 2025-11-19 parent=UNSPECIFIED speaker=6]
+BODY:
+[20805] Valve did push Anti cheat compatibility for Linux in // with Steamdeck availability: so most of them are linux compatible and Valve has added a way to reflect that on proton. [20806] For server anticheat it is an opt in if anticheat version is high enough.
+    
+      [20807] in the list:
+    
+      [20808] https://areweanticheatyet.com/table/3/?search=&sortOrder=desc&sortBy=status
+    
+      [20809] All "denied" are publisher denied games that technically works, have an anti cheat that runs on linux, yet publisher opt for default that is "NO compatibility".Market share is the lever here ... [20810] without market share, publisher won't care ..That's why the steam machine and steam frame (in a lower margin) can help boost those numbers. [20811] If they are high enough publisher will care
+    
+      [20812] For games that don't work cause kernel anti cheat ..They could switch to a server anti cheat (in worst case they could limit to "Linux users together") or even use Valve server anti-cheat if Valve makes them a good price for handling that. [20813] but Valve need market share to push that.As a side note : I doubt other consoles have kernel anticheat .. [20814] I doubt switch2 or Playstation are using Kernel anti cheat .. [20815] cause they would have to be developed for the machine. [20816] So it is possible , there is just not enough incentive for publisher to mind.
+[20817] https://areweanticheatyet.com/table/3/?search=&sortOrder=desc&sortBy=status
+[END R4736]
+
+[R4737 C 2025-11-19 parent=UNSPECIFIED speaker=7]
+BODY:
+[20818] I wrote about the issues recently
+https://www.gamingonlinux.com/2025/11/anti-cheat-will-still-be-one-of-the-biggest-problems-for-the-new-steam-machine/
+[END R4737]
+
+[R4738 C 2025-11-20 parent=UNSPECIFIED speaker=8]
+BODY:
+[20819] Got arc raiders recently, installed on Ubuntu, click on run, games opens no BS, same for helldiver's and almost all games I have,battlefield in the other hand won't even open - saw a video today of cheaters in the new cod and some people being able to tell they were console players - I can't even think of how on earth do you get cheats working on a console - Games need better anticheat systems that don't require you to use a specific system or mess around with the BIOS and still aren't good enough to stop them, things done in the server side of things because locally people will always have the freedom to do whatever they want with their devices and potentially exploit things
+[END R4738]
+
+[R4739 C 2025-11-19 parent=UNSPECIFIED speaker=9]
+BODY:
+[20820] The biggest issue with anti-cheat systems currently used is that they require kernel-level access and unless they open the code, the hooks would not be allowed.
+[END R4739]
+
+[R4740 C 2025-11-20 parent=R4739 speaker=10]
+BODY:
+[20821] Not entirely true, you could build private/proprietary kernel modules (like nVidida) but then the user has to install them manually or a specific Distro needs to ship it.
+[END R4740]
+
+=== THREAD t3_1p3p92o | root=R4703 ===
+
+[R4703 P 2025-11-22 parent=- speaker=1]
+TITLE: [20713] steam machine, linux, and anti-cheat
+BODY:
+[20714] do you think if the steam machine does well enough it'll force anti cheats to allow linux? [20715] ive recently switched to omarchy on my laptop and I love it, the only thing stopping me from putting it on my main pc, my most played games are rust and battlefield. [20716] I can only hope some changes come soon, but what do you guys think?
+[END R4703]
+
+[R4704 C 2025-11-22 parent=UNSPECIFIED speaker=2]
+BODY:
+[20717] Free yourself. [20718] I freed myself and stopped playing BF, because I didn't have the freedom to choose my OS. [20719] After that, I discovered how many wonderful old and new games I could play.
+[END R4704]
+
+[R4705 C 2025-11-22 parent=UNSPECIFIED speaker=3]
+BODY:
+[20720] I wrote about the topic a bit recently https://www.gamingonlinux.com/2025/11/anti-cheat-will-still-be-one-of-the-biggest-problems-for-the-new-steam-machine/
+https://www.gamingonlinux.com/2025/11/anti-cheat-will-still-be-one-of-the-biggest-problems-for-the-new-steam-machine/
+[END R4705]
+
+[R4706 C 2025-11-22 parent=R4705 speaker=1]
+BODY:
+[20721] I had seen what Alistair the rust dev had said, it seems weird to me they refuse linux while they have such a massive cheater problem on rust, I have no idea for sure but many server admins have claimed something like 1 in 4 people are at least using esp.
+[END R4706]
+
+[R4707 C 2025-11-24 parent=UNSPECIFIED speaker=4]
+BODY:
+[20722] Isn't it the game companies that need convincing? [20723] EAC for instance already supports Linux, it's the game companies using it that have chosen not to support it.
+[END R4707]
+
+[R4708 C 2025-11-24 parent=R4707 speaker=1]
+BODY:
+[20724] ya, its devs refusing to enable anti cheat for linux.
+[END R4708]
+
+[R4709 C 2025-11-22 parent=UNSPECIFIED speaker=5]
+BODY:
+[20725] I think the Steam Machine can help tip the scale further, as Windows' choices on its next big OS is already making people move to Linux.
+    
+      [20726] The scale being market share. [20727] Game companies need monetary incentives to make anything a worthwhile investment, and they wouldn't actively do it for small groups, and on the scale of operating systems, Windows is the big cut of cheese you'd rather invest in, because of its monetary value.
+    
+      [20728] However, if that piece is going to shrink, while Linux gets bigger, it'll make devs eventually invest into Linux too.
+    
+      [20729] tl;dr: as long as income outweighs the investment
+[END R4709]
+
+[R4710 C 2025-11-22 parent=UNSPECIFIED speaker=6]
+BODY:
+[20730] The steam deck in its lifetime already caused some devs to consider it, and with both the Frame and the GabeCube also coming to market, it would be a safer bet to assume that more games would enable it than wouldn't.
+[END R4710]
+
+[R4711 C 2025-11-22 parent=UNSPECIFIED speaker=7]
+BODY:
+[20731] there is already Anticheat in Linux
+    
+      [20732] like VAC, EAC or Battleye
+[END R4711]
+
+[R4712 C 2025-11-22 parent=R4711 speaker=8]
+BODY:
+[20733] Yeah devs are to stubborn or lazy or whatever to make it work
+[END R4712]
+
+[R4713 C 2025-11-22 parent=UNSPECIFIED speaker=9]
+BODY:
+[20734] my turn to post this tomorrow
+[END R4713]
+
+[R4714 C 2025-11-22 parent=UNSPECIFIED speaker=10]
+BODY:
+[20735] I think Valve announcing the Machine several months away already gives Devs a chance to consider looking into adding support before the hardware actually releases.
+    
+      [20736] Aside from that, maybe Valve can improve their own Linux-supporting anti-cheat so that developers are happy to use that instead of the current mess of kernel level options.
+[END R4714]
+
+[R4715 C 2025-11-22 parent=UNSPECIFIED speaker=11]
+BODY:
+[20737] I think companies need to figure out if it's worth it. [20738] With Windows 11 still so poorly developed, the end of Windows 10, and now the arrival of Steam hardware, I think some companies might consider it. [20739] As soon as one person takes the plunge and proves it works, everyone else will follow.
+    
+      [20740] It's only a matter of time (and market share).
+[END R4715]
+
+[R4716 C 2025-11-22 parent=UNSPECIFIED speaker=12]
+BODY:
+[20741] The Steam Machine itself is not likely to sell in sufficient volume.  [20742] But it's another step along the road.
+    
+      [20743] NB: Kernel level anti-cheats in the current form are something that we absolutely don't want allowed into Linux.
+[END R4716]
+
+[R4717 C 2025-11-22 parent=R4716 speaker=13]
+BODY:
+[20744] It doesn’t even work, cheaters everywhere anyway lol
+[END R4717]
+
+[R4718 C 2025-11-22 parent=UNSPECIFIED speaker=14]
+BODY:
+[20745] Next we will see posts to beg for online subscriptions... [20746] Just tie accounts to credit cards and be done with it
+[END R4718]
+
+[R4719 C 2025-11-22 parent=UNSPECIFIED speaker=15]
+BODY:
+[20747] Anti cheats work on Linux, you are confused because there are half a dozen games whose devs constantly update their games for it to not work on Linux, literally the opposite of their jobs
+    
+      [20748] It's not an anticheat problem nor a Linux problem, go talk with those devs
+[END R4719]
+
+[R4720 C 2025-11-22 parent=UNSPECIFIED speaker=16]
+BODY:
+[20749] After the crowdstrike situation Microsoft is moving away from supporting kernel level programs, anticheat included. [20750] It'll die off in a year or 2 as devolopers won't continue to pump resources into something that'll fall apart that soon.
+[END R4720]
+
+[R4721 C 2025-11-22 parent=UNSPECIFIED speaker=17]
+BODY:
+[20751] No. [20752] I certainly wish it was different, but maintaining Anti-Cheat measures for Linux will remain unattractive for developers, at least for the foreseeable future, and regardless of how well the Steam Machine does.
+[END R4721]
+
+[R4722 C 2025-11-22 parent=UNSPECIFIED speaker=18]
+BODY:
+[20753] I would not like it in linux, but they are free to fork SteamOS and get to an agreement with the devs about it.
+[END R4722]
+
+[R4723 C 2025-11-22 parent=UNSPECIFIED speaker=19]
+BODY:
+[20754] What a crazy world, people asking to have their computers hacked just to play an online game.
+[END R4723]
+
+[R4724 C 2025-11-22 parent=UNSPECIFIED speaker=20]
+BODY:
+[20755] Short answer? [20756] No.
+    
+      [20757] Long answer? [20758] Fuck no; there's not enough money in it for the developers.
+    
+      [20759] Both answers make me cry.
+[END R4724]
+
+[R4725 C 2025-11-22 parent=UNSPECIFIED speaker=21]
+BODY:
+[20760] I dunno about the steam machine itself but it'll eventually happen as more of the pc gaming base moves to linux. [20761] It’s more a matter of when at this point.
+[END R4725]
+
+[R4726 C 2025-11-22 parent=UNSPECIFIED speaker=22]
+BODY:
+[20762] If Linux became more mainstream and there will be more money to take, industry will do all they can to push this malware bs to Linux first before actually tackling the problem. [20763] But I hope Valve will stay strong. [20764] Unfortunately, there are already hangers working on steam deck but not on Linux and this is very concerning.
+[END R4726]
+
+[R4727 C 2025-11-22 parent=UNSPECIFIED speaker=23]
+BODY:
+[20765] Normalizing and enabling companies to require a kernel module for userspace programs would be bad for everyone
+[END R4727]
+
+[R4728 C 2025-11-22 parent=UNSPECIFIED speaker=24]
+BODY:
+[20766] at this point modern public matchmaking just doesn't seem worth the trouble to play, I'd rather have private servers hosted by friends
+[END R4728]
+
+=== THREAD t3_xofh84 | root=R4777 ===
+
+[R4777 P 2022-09-26 parent=- speaker=1]
+TITLE: [20917] How can gaming on Linux overcome the anti-cheat issue?
+BODY:
+[20918] I've recently picked up a Steam Deck and, while working around the immutable filesystem has been a bit of a learning curve, I've been really impressed how well Proton has handled non-native games.
+    
+      [20919] However, it seems to me that the majority of games which have zero playability on Linux are those which implement an anti-cheat which isn't native or compatible with Linux.  [20920] I'm just wondering what everyone's thoughts are on how this can be overcome?
+    
+      [20921] The obvious answer would be that the anti-cheat developers should implement Linux support.  [20922] However, without some kind of government intervention (unlikely, as desktop OS monopoly hasn't been a hot topic in the halls of power for decades now), it will require a business incentive.
+    
+      [20923] With the release of the Steam Deck, I think that the business value of Linux support is highlighted in a big way.  [20924] But I also feel as though we're yet to see real incentive for companies to provide Linux support in games which have no focus on controller-based gameplay.
+    
+      [20925] Do you think that someone will eventually figure out how to implement a compatibility layer for these kernel-level anti-cheat softwares?  [20926] In the same way that Proton brought widespread compatibility in the first instance?
+[END R4777]
+
+[R4778 C 2022-09-26 parent=MISSING:t1_ipyg49e speaker=1]
+BODY:
+[20927] I don't think that's such a great solution.
+    
+      [20928] What if all of my friends are playing a title which doesn't work on Linux?  [20929] That would essentially self-exclude me from my own friend group.
+    
+      [20930] Personally, I'd rather have a good leisure-time experience than dogmatically use Linux even if that means I can't play certain titles.
+[END R4778]
+
+[R4779 C 2022-09-26 parent=R4778 speaker=2]
+BODY:
+[20931] Unfortunately that's the reality for being a Linux gamer, for now.
+    
+      [20932] I just don't play games that don't run well on Linux. [20933] It's a shame that cuts me out from some games with friends, but I'd rather not support what exists to keep me down.
+[END R4779]
+
+[R4780 C 2022-09-26 parent=UNSPECIFIED speaker=3]
+BODY:
+[20934] There is three main points:
+    
+        
+      
+      [20935] Marketshare
+    
+    
+      
+      [20936] Marketshare
+    
+    
+      
+      [20937] Marketshare
+    
+    
+      
+      [20938] And a few minor things too.
+[END R4780]
+
+[R4782 C 2022-09-26 parent=R4780 speaker=4]
+BODY:
+[20940] Well there is a counter to that which is money. [20941] Big Daddy Valve if they see any return for the Steam deck they will continue giving money to the platform. [20942] Now normally that means things through their own store but who knows, maybe Valve will organise 3rd party games to come to Steam just for Linux through Proton. [20943] Like I can't see any reason why they couldn't do deals with Microsoft for ActiBlizz games to be on Steam as well as their own store just for a platform they don't support as long as Valve takes responsibility for part of it. [20944] Or throwing a few quid at Destiny2 for support. [20945] Really anything to reduce friction
+[END R4782]
+
+[R4781 C 2022-09-26 parent=MISSING:t1_ipym4ix speaker=5]
+BODY:
+[20939] Not unlike the marketshare...
+[END R4781]
+
+[R4783 C 2022-09-26 parent=UNSPECIFIED speaker=6]
+BODY:
+[20946] I don't think there will ever be a compatibility layer for kernel-level anti-cheat software. [20947] What would have to happen instead, in my opinion, is for Linux to continue growing its marketshare until it's financially sensible for big publishers to start developing with Linux in mind.
+[END R4783]
+
+[R4784 C 2022-09-27 parent=R4783 speaker=7]
+BODY:
+[20948] The biggest issue is that Kernel-level anti-cheat shouldn't exist...  [20949] It's just a major vulnerability vector from an IPSEC standpoint...
+[END R4784]
+
+[R4785 C 2022-09-26 parent=UNSPECIFIED speaker=8]
+BODY:
+[20950] However, it seems to me that the majority of games which have zero playability on Linux are those which implement an anti-cheat which isn't native or compatible with Linux.
+    
+    
+      [20951] Isn't that basically a matter of the developer checking a box to allow Proton's anti-cheat version?
+    
+      
+      [20952] these kernel-level anti-cheat softwares?
+    
+    
+      [20953] Ohhhh, you meant those.
+    
+      [20954] Yeah, I have no interest in installing rootkits in order to play a game.
+    
+      [20955] I guess if for some reason I felt a driving need to interact with that kind of bullshit, I'd build/buy a purpose machine for that (Windows PC or console), and jail that fuck on the network, so it has access to the internet and nothing else. [20956] Don't want that trash on my home network.
+[END R4785]
+
+[R4786 C 2022-09-26 parent=UNSPECIFIED speaker=9]
+BODY:
+[20957] Simplest path for this to happen: everybody has a steam deck.
+[END R4786]
+
+[R4787 C 2022-09-26 parent=UNSPECIFIED speaker=10]
+BODY:
+[20958] server side Anti Cheats can be very good if done properly. [20959] wish more games used server side anti cheats.
+[END R4787]
+
+[R4788 C 2022-09-26 parent=UNSPECIFIED speaker=4]
+BODY:
+[20960] Just widespread adoption of the platform enough to not make business sense enough to avoid it. [20961] And that has always really been the answer even before Proton and the Steam deck...etc. [20962] What I guess will eventually happen is they will make kernel level anti-cheats that are on Linux but interfaced using Proton. [20963] So like EAC currently just redirects the EAC calls to the native Linux EAC version (to put it really simply). [20964] For the anti-cheat down the line it will call the same native system but that native system would have a more robust design than the current anti-cheats on Linux.
+    
+      [20965] That being said I still think every anti-cheat developer is doing it wrong and server side anti-cheat systems are always going to be the future of the field. [20966] That userside anti-cheats are good enough to stop the initial hack but then detecting inhuman behaviours on the server side should just be handled better even if they take time to train those behaviours. [20967] VACnet for instance is still one of the coolest things to happen in a long time and it's good in conjunction with VAC. [20968] Not that CSGO doesn't have cheaters but there is a good balance.
+[END R4788]
+
+[R4789 C 2022-09-26 parent=UNSPECIFIED speaker=11]
+BODY:
+[20969] I personally don't play games that don't run on Linux.
+[END R4789]
+
+[R4790 C 2022-09-26 parent=UNSPECIFIED speaker=12]
+BODY:
+[20970] Anti-cheat is just an excuse for bad game design.
+    
+      [20971] They keep using new and more aggressive technologies to anti-cheat, however most online games are full of cheaters. [20972] They even have hardware devices for cheating.
+    
+      [20973] So, not implementing them for Linux, or banning/blocking Linux user, is just because we are very few and they simply don't care.
+[END R4790]
+
+[R4791 C 2022-09-26 parent=UNSPECIFIED speaker=13]
+BODY:
+[20974] The thing is that this kind of software has no certainty of working without explicit support. [20975] It's software that has detecting workarounds like these as its purpose. [20976] It would just lead to random bans
+[END R4791]
+
+[R4792 C 2022-09-26 parent=UNSPECIFIED speaker=14]
+BODY:
+[20977] Even if it would run, I don't want software that behaves basically like malware on my computer.
+    
+      [20978] So I would do the same thing I do now, just ignore those games and play something else.
+[END R4792]
+
+[R4793 C 2022-09-26 parent=UNSPECIFIED speaker=15]
+BODY:
+[20979] The problem is not that Linux does not support this kernel level anti-cheat software. [20980] The actual issue is the anti-cheat software. [20981] After all it creates a huge security issue on the systems which run it and cheaters will still find a way to work-around it.
+    
+      [20982] So instead of getting compatible with it, we should ask publishers and developers for looking to use different techniques. [20983] If games without this kernel-level anti-cheat software get popular, less games will use it and will likely run on Linux without issues.
+[END R4793]
+
+[R4794 C 2022-09-26 parent=UNSPECIFIED speaker=16]
+BODY:
+[20984] More people need to adopt the Linux desktop and/or the Steam Deck needs to sell like crazy for devs and publishers to consider the platform.
+[END R4794]
+
+[R4795 C 2022-09-26 parent=UNSPECIFIED speaker=17]
+BODY:
+[20985] by shaming developpers using them.
+[END R4795]
+
+[R4796 C 2022-09-26 parent=UNSPECIFIED speaker=18]
+BODY:
+[20986] starting to sell Linux laptops in physical stores like a mall center would be a good step
+[END R4796]
+
+[R4797 C 2022-09-26 parent=UNSPECIFIED speaker=19]
+BODY:
+[20987] This problem isn't something that the community can fix at all.
+    
+      [20988] Valve can't fix it either for the most part.  [20989] They can give game companies the tools to fix it but that is about it.
+    
+      [20990] At the end of the days, it's about rather these companies want to change what they are doing to accommodate Linux users or not.  [20991] By and large, that answer is going to be no.  [20992] As long as Linux users are 2% of the market or less than nothing is going to change on a large scale.
+    
+      [20993] Personally I'm really surprised that people would leave Windows for Linux if their main focus is gaming.  [20994] Gaming is always going to be better on a windows machine than a Linux machine.
+[END R4797]
+
+=== THREAD t3_1v85dho | root=R5321 ===
+
+[R5321 P 2026-07-27 parent=- speaker=1]
+TITLE: [23143] Looking for a Capable Laptop for Creative Work, CAD & Adobe ($1800–2300)
+BODY:
+[23144] LAPTOP QUESTIONNAIRECountryUnited StatesBudget1800-2300 (I could stretch this higher if needed for an appropriate machine. [23145] I realize prices are going up)Are you open to refurbs/used options?YesScreen size16" or upWeight limitNonePurposeSome general purpose, but primarily as a business laptop for our Etsy business (digital and handmade products).Form factorStandard/Clamshell (a regular laptop)Intended usageThis computer will need to support Adobe Creative Cloud (mostly Photoshop and Illustrator, with occasional Premiere Pro), AutoCAD, LightBurn, Vectric VCarve/Aspire (occasionally), and Microsoft Office. [23146] I also tend to have many browser tabs open with research and SEO extensions running. [23147] It’s common for multiple applications to be open at the same time, so multitasking performance is important. [23148] I’d like to connect two external monitors (three would be even better), use a docking station, and regularly access files stored on a NAS.Since the laptop will often be used for long work sessions, good cooling and sustained performance are important.Desired battery life5-6 hours (It will be plugged in most of the time, but I’d like enough battery life to move around when needed.)Please list, in order of most important to least important, the priority between Size, Weight, Performance, Battery lifePerformance, longevity/reliability, battery life, size, weightInfo/RequirementsI don’t have anything specific except maybe not Mac. [23149] I was looking at the legion 5i or 7i with 5070i or 5080, with 32g ram, but they seem to have gone up in price recently compared to a few months ago. [23150] I could splurge and get one, but not sure if I should or just wait for a sale. [23151] The other thing is this laptop may be complete overkill for what I need. [23152] I’m not partial to intel I just read it maybe be slightly better for my task than AMD. [23153] My goal is to buy something that will last 5-7 years, so I’d rather spend more once than upgrade again in a few years. [23154] If you think there is a way more appropriate laptop for me let me know.
+[END R5321]
+
+[R5322 C 2026-07-27 parent=UNSPECIFIED speaker=2]
+BODY:
+[23155] Since you are going to need a dedicated gpu, so if you are open to a 15 inch screen, then I would recommend this Lenovo Legion Pro 5i because of the following:
+    
+      [23156] Specs:
+    
+        
+      
+      [23157] Screen: 15.1" WQXGA
+    
+    
+      
+      [23158] CPU: Intel Core Ultra 7 255HX
+    
+    
+      
+      [23159] GPU: NVIDIA GeForce RTX 5070
+    
+    
+      
+      [23160] Ram: 16GB RAM
+    
+    
+      
+      [23161] Storage: 1TB SSD.
+    
+    
+      
+      [23162] Why I am recommending it:
+    
+        
+      
+      [23163] Great heat management which is the main concern to have with most high end gaming laptops.
+    
+    
+      
+      [23164] Premium build quality : Aluminum chassis provides a solid, premium feel and added durability.
+    
+    
+      
+      [23165] Up to 5 hours of battery life, which is decent for a high-performance gaming laptop, allowing for moderate usage away from a power source.
+    
+    
+      
+      [23166] Powerful GPU and CPU for Photoshop, Illustrator, Premiere Pro, AutoCAD, LightBurn, Vectric VCarve/Aspire , and Microsoft Office..
+    
+    
+      
+      [23167] Please note I'm using affiliate links which means I'll receive a small percent of the purchase if you use this link at no extra cost to you
+https://www.amazon.com/Lenovo-Legion-5i-Gen-2560x1600/dp/B0FSY39CTL/?tag=lonerim2-20
+[END R5322]
+
+[R5323 C 2026-07-27 parent=UNSPECIFIED speaker=3]
+BODY:
+[23168] This is a very good deal on a 5070ti, 32GB, plus a fantastic hi-res OLED:https://www.bestbuy.com/product/acer-predator-helios-neo-16s-ai-gaming-laptop-16-oled-240hz-intel-core-ultra-9-nvidia-geforce-rtx-5070ti-32gb-1tb-obsidian-black/JJ8V8H38XT
+    
+      [23169] However, for the describes usage, a GPU like that seems like an overkill, you really don't need a 5070ti for intermediate 3D modeling or video editing. [23170] A MacBook Pro would make perfect sense here. [23171] 16" MBP M4 Pro 24GB is available from Apple Certified Refurbished for $2209. [23172] It will last 5-7 years easily and the dependability is in my experience way above windows.
+[23173] https://www.bestbuy.com/product/acer-predator-helios-neo-16s-ai-gaming-laptop-16-oled-240hz-intel-core-ultra-9-nvidia-geforce-rtx-5070ti-32gb-1tb-obsidian-black/JJ8V8H38XT
+https://www.apple.com/shop/refurbished/mac/16-inch-macbook-pro
+[END R5323]

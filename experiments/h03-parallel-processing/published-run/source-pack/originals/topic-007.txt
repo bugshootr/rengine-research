@@ -1,0 +1,1698 @@
+
+=== THREAD t3_1x9s2lu | root=R1265 ===
+
+[R1265 P 2026-10-19 parent=- speaker=1]
+TITLE: How do you daily drive linux ?
+BODY:
+Hello i am a CS student and i am interested in compelitely switching to linux for my work laptop but i have some concerns regarding some windows software such as powerpoint and excel.
+    
+      I already had an old laptop that i dual booted with void linux and loved it but i couldnt quite separate myself with windows .exe software. And i still have concerns over compatibility over windows only software.
+    
+      How do you daily drive linux and use specific windows software such as powerpoint or exel
+    
+      Was the switch easy ?
+    
+      What distro would you recomend ?
+    
+      How do you daily drive linux ?
+[END R1265]
+
+[R1266 C 2026-10-19 parent=UNSPECIFIED speaker=2]
+BODY:
+libreoffice et. al.
+[END R1266]
+
+[R1267 C 2026-10-19 parent=R1266 speaker=1]
+BODY:
+Is it compelitely compatible like i have to do some excel spreadsheets can i with it send it to a windows pc and it will work ??
+[END R1267]
+
+[R1268 C 2026-10-19 parent=R1267 speaker=3]
+BODY:
+Overall it works pretty well to work on excel/word documents with the MS original and Libreoffice. However, there are sometimes nuances in the representation of documents, so that a document written in Libre can suddenly make the page break a line earlier or later when opened in Word, for example. Nothing dealbreaking, but if you want to keep a specific layout that is something you should keep in mind. Another thing are macros: Microsoft uses VBA and Libre Javascript, I believe, so documents with macros are not compatible.
+[END R1268]
+
+[R1269 C 2026-10-19 parent=R1267 speaker=4]
+BODY:
+You can install LibreOffice on your Windows laptop and test compatibility before switching to Linux.
+[END R1269]
+
+[R1270 C 2026-10-19 parent=R1267 speaker=5]
+BODY:
+you can use msoffice via web apps too if you must
+[END R1270]
+
+[R1271 C 2026-10-19 parent=R1267 speaker=6]
+BODY:
+Windows Excel is not fully compatible with iOS Excel. But most of the users have no idea how to even open the functionalities that might be not compatible.
+[END R1271]
+
+[R1272 C 2026-10-19 parent=R1267 speaker=7]
+BODY:
+If you truly want MS Office experience, i would recommend OfficeCraft or Elixir Office.  They have very similar layout.
+[END R1272]
+
+[R1707 C 2026-10-19 parent=R1267 speaker=8]
+BODY:
+install office.
+[END R1707]
+
+[R1708 C 2026-10-20 parent=R1267 speaker=9]
+BODY:
+It is compatible, but not perfectly so. If you can, you should transition to LibreOffice's native formats and only use the older docx and others for the files you already have. Or not...
+    
+      Also you can use Google's office on any browser.
+[END R1708]
+
+[R1709 C 2026-10-19 parent=R1267 speaker=10]
+BODY:
+The only issue is the proprietary docx format. It is supported by LibreOffice but not completely.
+[END R1709]
+
+[R1710 C 2026-10-19 parent=R1267 speaker=11]
+BODY:
+There's also OnlyOffice if you want a closer feel and compatibility to Microsoft's variant.
+    
+      But using Linux doesn't prevent you from using their online 365 suite without installing the application to the OS. If compatibility of the final file is the main concern, use Microsoft office in a browser that is officially supported.
+[END R1710]
+
+[R1711 C 2026-10-19 parent=R1267 speaker=2]
+BODY:
+i'm not sure. but there's also these guys:
+    
+      https://getartcraft.com/apps
+https://getartcraft.com/apps
+[END R1711]
+
+[R1712 C 2026-10-19 parent=R1267 speaker=12]
+BODY:
+M365 also has web versions…
+[END R1712]
+
+[R1273 C 2026-10-19 parent=UNSPECIFIED speaker=13]
+BODY:
+What windows software that you realllllly must have ?
+    
+      Btw , as a CS student , you should be clear about binary files.
+[END R1273]
+
+[R1704 C 2026-10-19 parent=R1273 speaker=1]
+BODY:
+I have to use excel because i have a comptability course
+[END R1704]
+
+[R1705 C 2026-10-19 parent=R1704 speaker=14]
+BODY:
+Use onlyoffice
+[END R1705]
+
+[R1859 C 2026-10-19 parent=R1705 speaker=1]
+BODY:
+Ok thanks
+[END R1859]
+
+[R1706 C 2026-10-19 parent=R1704 speaker=15]
+BODY:
+Excel online, perhaps?
+[END R1706]
+
+[R1858 C 2026-10-19 parent=R1706 speaker=16]
+BODY:
+This is generally the solution. If you have to have an MS office solution, it's all available via browser.
+[END R1858]
+
+[R1274 C 2026-10-19 parent=UNSPECIFIED speaker=17]
+BODY:
+Fellow CS student here (currently finishing a masters).
+    
+      In my case I have been using LibreOffice exclusively for the last 16 years, long before my switch to Linux. I haven't touched nothing from MS office since.
+    
+      
+      Was the switch easy ?
+    
+    
+      If you get used to the open source alternatives already in Windows it is easier. But you still will need to put an effort to adapt. I mean, when you move to a new home you won't expect to instantly be used to everything new, isn't it?
+    
+      
+      What distro would you recomend ?
+    
+    
+      In the end distro does not matter. The differences are nuances that only in very specific cases matter. cue in meme of the gaussian curve
+    
+      
+      How do you daily drive linux ?
+    
+    
+      Use it as a normal PC: get into websites, listen to stuff, play games, do some of my technical work, etc.
+[END R1274]
+
+[R1275 C 2026-10-19 parent=UNSPECIFIED speaker=18]
+BODY:
+How do you daily drive linux and use specific windows software such as powerpoint or exel.
+    
+    
+      I have used Linux and Ubuntu, in parallel, on separate computers for two decades because I need Linux-incompatible (Microsoft Office, SolidWorks/CNC) applications to fully satisfy my use case.
+    
+      Microsoft Office does not run natively on Linux or work with compatibility layers like WINE.
+    
+      If you want to use Linux but need to use Microsoft Office applications you have five options:
+    
+        
+      
+      Run the online MS 365 version. The online version is not as full-featured as the installed version (macro support and so on) and does not appear to meet your needs.
+    
+    
+      
+      Run the installed version in Windows using a traditional "full-Windows" virtual machine.
+    
+    
+      
+      Run the installed version in WinBoat (a specialized limited-purpose QEME/KVM virtual machine) that integrates individual Windows applications into a distribution's UI/Menu system. WinBoat is still in development but shows promise and my understanding is the WinBoat will run Microsoft Office applications.
+    
+    
+      
+      Run Windows and Linux in a dual-boot environment.
+    
+    
+      
+      Run Windows and Linux on separate computers.
+    
+    
+      
+      I don't know whether any of the options will work for you.
+    
+      You should also check with your school to see if Linux is supported for use with school systems more generally. Many schools require Windows and/or Windows applications for test proctoring and other purposes.
+    
+      
+      What distro would you recomend ?
+    
+    
+      You might want to use the distribution that is used by your CS Department for instruction.  It never hurts to be on the same page with your instructors and your curriculum.
+    
+      
+      How do you daily drive linux ?
+    
+    
+      In parallel with Windows on separate computers.  My Windows and Ubuntu desktops are side-by-side and I move back and forth between them all day.  My laptop (sitting around at night, travel) uses Ubuntu.
+    
+      
+      Is [LibreOffice] compelitely compatible like i have to do some excel spreadsheets can i with it send it to a windows pc and it will work ??
+    
+    
+      Microsoft Office and LibreOffice have significantly different feature sets.  Feature Comparison: LibreOffice - Microsoft Office -- Document Foundation Wiki.
+    
+      Depending on the features you need, LibreOffice might or might not work well for you. Review the differences and make an informed decision based on your use case and the features you use.
+    
+      My best and good luck.
+https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web
+https://wiki.documentfoundation.org/Feature_Comparison%3A_LibreOffice_-_Microsoft_Office
+[END R1275]
+
+[R1276 C 2026-10-19 parent=UNSPECIFIED speaker=19]
+BODY:
+How do you daily drive linux and use specific windows software such as powerpoint or excel
+    
+    
+      You don't.   You use alternatives.
+    
+      If you need Windows software, use Windows. You can have a 2nd PC, or dual boot.  Or run either as a VM inside the other.
+[END R1276]
+
+[R1277 C 2026-10-19 parent=UNSPECIFIED speaker=6]
+BODY:
+You won't get MS Office fully working. But actually you don't even have MS Office fully working on Mac.
+    
+      The question is - what do you need from Excel or PowerPoint. If just basic stuff, then you're good. Actually I did my entire university degree on Linux and I wasn't even using LibreOffice - LaTeX was default tool for documents and presentations, and I was using Matlab (and later I switched to Python) instead of Excel.
+[END R1277]
+
+[R1278 C 2026-10-19 parent=UNSPECIFIED speaker=20]
+BODY:
+How do you daily drive linux and use specific windows software 
+    
+    
+      Steam uses Proton by default.
+    
+      
+      such as powerpoint or exel
+    
+    
+      I'd upgraded from that to LibreOffice a year before discovering Linux (and two years before LO existed).
+    
+      
+      Was the switch easy ?
+    
+    
+      Super easy. It was so much better than XP Pro.
+    
+      
+      What distro would you recomend ?
+    
+    
+      I've put friends and family on Linux Mint, haven't tested most distros.
+    
+      
+      How do you daily drive linux ? 
+    
+    
+      Hands at 10 and 2.
+    
+      ..... I do it by nobody forcing me to use Windows. It works great, except at work.
+[END R1278]
+
+[R1279 C 2026-10-19 parent=UNSPECIFIED speaker=21]
+BODY:
+How do you use specific windows software
+    
+    
+      I don't. OnlyOffice and WPS have worked fine for me when I was in college, no need for MS Office. For video games I use Steam and Bottles (which will be able to run most Windows software). Most popular/good software is open source and cross-platform so there's no compatibility issues.
+    
+      I do have one company-provided work machine which runs Windows in a VM, as one of our projects is behind 20 years of technical debt and uses Windows build tools and Windows server. But a VM I remote into is sufficient in this case and the host OS (where I actually work) is Aurora Linux.
+    
+      
+      Was the switch easy ?
+    
+    
+      In some ways yes, in some no. I switched when Windows 10 was released and back then switching wasn't as smooth (desktop environments and GUI software lacked polish, even "stable" distros like Ubuntu would constantly break after updating, only half the video games were playable, people still relied on Windows-only standards since macOS wasn't as popular and Android/iOS weren't viable as work machines). I endured because I would rather suffer with janky software than forfeit privacy in the most personal device I can possibly have.
+    
+      The situation vastly improved in the last few years to the point I now consider some Linux distros easier to use than Windows. I mean, I used to be the only person in my friend group that uses Linux, but now several of my completely non-tech friends use distros like Bazzite, Fedora and SteamOS instead of Windows.
+    
+      
+      Recommended distro?
+    
+    
+      I personally use Bazzite and Aurora. I would recommend anything that is atomic/immutable since there's less maintenance headache.
+    
+      
+      How do you daily drive linux ?
+    
+    
+      I just use it like a normal OS. It's on my gaming, personal and work devices.
+https://flathub.org/en/apps/org.onlyoffice.desktopeditors
+https://flathub.org/en/apps/com.wps.Office
+https://flathub.org/en/apps/com.usebottles.bottles
+[END R1279]
+
+[R1280 C 2026-10-19 parent=UNSPECIFIED speaker=22]
+BODY:
+If you work or studies require MS Windows software , you must have MS Windows of at least one machine. If you have only one machine then you need to use MS Windows , but you can install a Linux system on an External hard disc. Please read up how to do so.
+[END R1280]
+
+[R1281 C 2026-10-19 parent=UNSPECIFIED speaker=23]
+BODY:
+PowerPoint and Excel are your least problem. Just use LibreOffice. If you receive actual Documents incompatible with LibreOffice,something I haven't experienced during the last 10 years, you could still use Microsoft Office 365 online. All the applications are available as web applications.
+    
+      Typical trouble you may face in your daily work is:
+    
+        
+      
+      PowerSave modes (Suspend2Ram, Suspend2Disk) may fail, depending on your hardware
+    
+    
+      
+      while IPSec-Tunnels, OpenVPN or Wireguard work very well, proprietary VPN clients can be true pests (PaloAlto Global Protect for example)
+    
+    
+      
+      WebCams and other (cheap) hardware can mean pain; check before buying what is working well with linux.
+    
+    
+      
+      I'd always recommend an beginner friendly distro to people new to linux, since they do a lot of preconfiguration which might be very overwhelming for beginners. My distro of choice would be either KUbuntu or Fedora. Both are very well suited for beginners and have huge user-bases. You'll easily find help and you won't spend most of your time with setting up a working OS.
+    
+      Even as an experienced user, KUbuntu and Fedora will work just fine. As soon as you discover the power of the command line and adapt workflows using the shell, distros won't matter too much to you. If you're used to (K)Ubuntu, Debian will feel just like home.
+[END R1281]
+
+[R1282 C 2026-10-19 parent=UNSPECIFIED speaker=24]
+BODY:
+I suppose it might sound shocking to Linux tyros, but I have a job remembering which OS I use.
+    
+      Linux and Windows for simple day to day use seem almost the same unless I have to dive into "settings" or something.
+    
+      Even the file system is simple a folder or two on the taskbars.
+    
+      I use Openoffice. I did have Office, and in my opinion its a little easier and more "polished", but I started off on it and I ditched it when I had to pay or use a Microsoft account. I dislike doing either.
+    
+      A tad difficult if you are a student meeting deadlines. I recall when I was a student I used to get side tracked trying to sort out computer problems when trying to write up projects and the like. Often I would waste hours that were in the end pretty none productive and I would have been better finding a work around instead.
+    
+      So personally I would recommend you stick to what you are used to if deadlines are tight, if not are you on the right course anyway? :-)
+    
+      Of course if you know other Openoffice users and can compare notes, then go for it. Asking someone is more productive than chasing help files around.
+    
+      I "daily drive" Linux the same way I do Windoze, I put the mouse pointer on some juicy tidbit and press the button.
+    
+      Simples :-)
+[END R1282]
+
+[R1283 C 2026-10-19 parent=UNSPECIFIED speaker=25]
+BODY:
+I daily drive Linux.
+    
+      It can be easy. Some distros and desktop environments are really made to just work.
+    
+      I think it's more important to get on Linux with an easy distro and desktop environment than trying to pick the perfect one. Once you get even the smallest amount of Linux experience, other distros will become much more accessible to you and it'll become much easier to make a good choice.
+    
+      I think Linux then gets even easier if you decide to put in the time to learn how Linux works. You can manage all your software with a GUI, but I like knowing how a package manager works, for example.
+    
+      It's very hard to make the switch without a certain mindset shift, though. Linux has its own ecosystem. Some Microsoft stuff runs on Linux (with a Linux version or a compatibility layer), some native Linux software replaces Microsoft software. While some people genuinely need a specific Windows software, many don't. We recognize that ecosystems are just a thing when it comes to Windows, MacOS, Android, iOS, Playstation, Xbox, etc., but sometimes Linux is given a hard time for it.
+[END R1283]
+
+[R1284 C 2026-10-19 parent=UNSPECIFIED speaker=26]
+BODY:
+Just use alternatives or run Windows in a VM. Distros like Omarchy have a one-click install for a Windows VM. I'm sure others do as well.
+[END R1284]
+
+[R1285 C 2026-10-19 parent=UNSPECIFIED speaker=27]
+BODY:
+Windows compatibility?  F*ck that.  Do you ask your Microsoft Windows to be compatible with MacOS and run its executables?  Or those of UNIX, BSD, Linux, or MacOS?
+    
+      Anyway, switch was pretty damn easy.  I switched from UNIX to Linux in 1998.
+    
+      
+      What distro would you recomend ?
+    
+    
+      Debian
+    
+      
+      How do you daily drive linux ?
+    
+    
+      Run all kinds of stuff.  Browser, "desktop" - of sorts (just X and WM), lots of server stuff (web servers, mail servers, list server, DNS servers, ssh servers, much etc.), tons of utility stuff, VMs, much etc.  Pretty much anything and everything I want or need, and with tons more available if I ever want/need.
+[END R1285]
+
+[R1286 C 2026-10-20 parent=UNSPECIFIED speaker=28]
+BODY:
+Use the web based versions of the apps that come with office365, you might even have them for free through school. Google docs and libreoffice are also compatible with office but when you get into some very niche features you may find formatting issues, compatibility, etc. If you keep it simple then you don't really need the desktop versions. As a CS student I would expect you to be doing more things programmatically, as opposed to using office tools, and Linux is better for programming. I daily drive Ubuntu (and used it all through grad school) because it's a better dev environment.
+[END R1286]
+
+[R1287 C 2026-10-19 parent=UNSPECIFIED speaker=29]
+BODY:
+Google Sheets and LibreOffice Calc both can edit Excel documents, and Google Slides and LibreOffice Impress both can make Powerpoint presentations (although the Google programs mangle the formatting of documents pretty often).
+    
+      Of the issues I actually did have when I migrated from Windows to Linux, basic office productivity software was not one of them.
+    
+      I cannot recommend you a specific distro without knowing what kinds of software you want on your machine and how you want to use it, but in general I recommend people who have never used a "different" operating system to try something like Ubuntu first, dip your toes in before doing a cannonball.
+[END R1287]
+
+[R1288 C 2026-10-19 parent=UNSPECIFIED speaker=30]
+BODY:
+İ use gimp as a photo editing tool its great, but you should know this when you switch to linux go with linux alternatives that means dont try to use adobe software or microsoft office or something. Use libre office tools, gimp or another variants so you wont go into problems. About some games they need kernel level anti cheat so they wont work on linux. Most of singleplayer games are supported. Wine is a tool to run .exe files in linux it supports well too. But like i said when switch to linux go use linux alternatives not windows apps.
+[END R1288]
+
+[R1289 C 2026-10-19 parent=UNSPECIFIED speaker=31]
+BODY:
+Softmaker Office has excellent compatibility with Microsoft Office, better than LibreOffice does, although LO is generally fine for everyday stuff.
+    
+      Being a CS student also means you can eventually replace spreadsheets with more robust and field related tools like Python w/ numpy etc (using .venv), Jupyter (using docker), and sqlite. You can still use SoftMaker's spreadsheets for quick stuff where you want a grid obviously.
+    
+      For CS, Linux is king, so getting used to more powerful workflows now will do you well when you need it in the field.
+    
+      I only use Windows when I need Solidworks, but that's only because it's required of me atm. Swapping to Linux has been a real joy, although with some growing pains (nothing too bad though).
+    
+      I use Pop OS on 3 machines, soon to be 4. I can play games on it, do engineering/programming work on it, but wacom tablet support for painting/drawing is in development (soon to release). I'm looking forward to Rebelle painting having their Linux app, then my wife will be on Linux too.
+[END R1289]
+
+[R1290 C 2026-10-19 parent=UNSPECIFIED speaker=32]
+BODY:
+Switched to Libre office for home office needs.
+    
+      Firefox for browsing.
+    
+      Steam + Heroic Launcher + Lutris for gaming.
+    
+      Plenty of other software for other niche uses. The point really is get off of Windows ecosystem. If you try to use Linux like a windows machine, clinging to Microsoft proprietary software, you are going to have a bad time most likely.
+    
+      When it comes to office suites though Libre or Open office are perfectly viable alternatives with compatible file types with Windows suite.
+[END R1290]
+
+[R1713 C 2026-10-19 parent=UNSPECIFIED speaker=33]
+BODY:
+Back when I was still working and switched to linux I had to have MS office, no choices. I dual booted. After about a year I switched to running win in a VM with virtualbox. Now retired and as a +30 year word/excel user the best look-a-like I've found is softmaker office. Not free, but you get what you pay for, there is a free version with less features.
+[END R1713]
+
+[R1714 C 2026-10-19 parent=UNSPECIFIED speaker=34]
+BODY:
+Don't worry about office at all. I've been a CS student and never needed MS Office. If you are really, REALLY anxious, you can always run the original MS Office (as opposed to LibreOffice, OnlyOffice/EuroOffice, SoftmakerOffice, MS Office webapps, or even Artcraft office (Wordcraft, Gridcraft, etc)) on Linux via WinBoat. 
+    
+      Recommended distro: Fedora.
+[END R1714]
+
+[R1715 C 2026-10-19 parent=UNSPECIFIED speaker=35]
+BODY:
+If actual Word and PowerPoint are required, you might be out of luck outside of some kind of virtualization layer.
+    
+      There are alternatives that are pretty close now, and even Google's apps are pretty close.
+    
+      But if you're dealing with corporate infrastructure stuff, then your options are severely limited.
+[END R1715]
+
+[R1716 C 2026-10-19 parent=UNSPECIFIED speaker=36]
+BODY:
+Linux has alternatives for most things. It isn't at prominent now, but I used to shop for Linux compatible computer devices.
+    
+      As for Windows needs, I still have Windows in a virtual machine. I use Virtualbox. It allows access to USB devices if needed. You can allow or disallow network access.
+[END R1716]
+
+[R1717 C 2026-10-19 parent=UNSPECIFIED speaker=37]
+BODY:
+If there are situations where you really need to use Excel or Powerpoint then you run Windows and do what you need to do.
+    
+      No one operating system will meet all of your needs all of the time.
+    
+      If you want to switch to Linux for daily use, just do that and see how it works out for you.
+[END R1717]
+
+[R1718 C 2026-10-19 parent=UNSPECIFIED speaker=38]
+BODY:
+I turn on my computer and use Libre Office.
+    
+      I basically started out with Linux, switched to Windows for gaming for a while and I am now back to Linux (and macOS to have a small and long lasting notebook)
+    
+      I am fine with Debian, most people here might find it boring.
+[END R1718]
+
+[R1719 C 2026-10-19 parent=UNSPECIFIED speaker=39]
+BODY:
+You can use Wordcraft (https://github.com/storytold/wordcraft) as an equivalent to Word, and Gridcraft (https://github.com/storytold/gridcraft) as an equivalent to Excel.
+https://github.com/storytold/wordcraft
+https://github.com/storytold/gridcraft
+[END R1719]
+
+[R1720 C 2026-10-20 parent=UNSPECIFIED speaker=40]
+BODY:
+I just use Libreoffice, though sometimes I begrudgingly use google docs, for text files I need to be able to access from anywhere, since I don't have time or Internet bandwidth to spear to set something up.
+[END R1720]
+
+[R1861 C 2026-10-19 parent=UNSPECIFIED speaker=41]
+BODY:
+Boot up
+    
+      Login
+    
+      Use computer
+    
+      Run into something I'm not familiar with? Research it, its purpose, if it fits my use case.
+    
+      Add to my use case or not and carry on.
+    
+      Boot up Counter Strike.
+[END R1861]
+
+[R1862 C 2026-10-19 parent=UNSPECIFIED speaker=42]
+BODY:
+I have no need for Windows specific software, and libreoffice works fine on the rare occasion i need to open a doc or spreadsheet. Have been daily driving for years
+[END R1862]
+
+[R1863 C 2026-10-19 parent=UNSPECIFIED speaker=43]
+BODY:
+Linux is not windows.
+[END R1863]
+
+[R1864 C 2026-10-19 parent=UNSPECIFIED speaker=44]
+BODY:
+WPS office (even tho proprietary) has perfect compatibility with MS one
+    
+      Anyhow many job opportunities open up if you daily drive Linux sysadmin etc
+[END R1864]
+
+[R1865 C 2026-10-19 parent=UNSPECIFIED speaker=45]
+BODY:
+You can use microsoft apps online, even free to some degree i believe from one drive, or google apps in drive through browser aswell
+[END R1865]
+
+=== THREAD t3_rjf4e1 | root=R1781 ===
+
+[R1781 P 2021-12-18 parent=- speaker=1]
+TITLE: Experience: An account manager using Linux as daily driver.
+BODY:
+TL/DR: i tried using Fedora as my daily driver for work but felt forced returning to windows over small yet (for my use case) significant shortcomings.
+    
+      First off:
+    
+      I didn't write this post with the goal of complaining about Linux. I wrote this to share my experiences and maybe hear about other peoples experiences and solutions for what i encountered. I'm still hoping i can return to Linux before I'm forced on windows 11
+    
+      In no way is this meant to start a toxic discussion.
+    
+      As the title suggests, it's important to know that i don't have a tech job. I'm not a developer, nor do i have much interest in, even partially, becoming one. I'm an account manager. I'm in a very limited manner familiar with the terminal but that's not where i live.
+    
+      It's also important to know that my problems are not by default related to Linux, Fedora or Gnome
+    
+      Minimal context:
+    
+      Some time ago i changed jobs and had the luck that my employer lets me choose my own laptop and OS. I'm not a fan of either Windows or MacOS for their attitude and how it reflex in their products so i decided to go with Fedora for my work laptop. I'm using Linux on my personal desktop since several years and for this use case it's working fantastic.
+    
+      So i installed Fedora on my laptop and everything worked right from the start and i was kinda impressed how far Linux desktop has come.
+    
+      This was my setup:
+    
+        
+      
+      Evolution for mail - works perfectly with O365
+    
+    
+      
+      LibreOffice is also a pretty impressive alternative to MS Office.
+    
+    
+      
+      MS Teams has a Linux client so that was largely covered.
+    
+    
+      
+      Insync for onedrive. It works better than the this onedrive
+    
+    
+      
+      For a short time i was happy but then the cracks became clear.
+    
+      
+    
+        
+      
+      Evolution:
+    
+        
+      
+      It kept messing up my email signature. In outlook you can copy/paste a signature and have it working. In Evolution that's not working it seems and it messed up the icons in my signature when sending out mails.
+    
+    
+      
+      no integration with MS Teams. Teams meetings need to be planned via the MS Teams app.
+    
+    
+      
+      Also integration. You can't join an MS Teams meeting directly from Evolution. The URL in the invite opens in the browser i believe.
+    
+    
+      
+    
+      
+      LibreOffice:
+    
+        
+      
+      Fonts.
+    
+        
+      
+      LO Writer you can install the MS Fonts. Change default fonts and you're good to go.
+    
+    
+      
+      LO Calc for some reason is unable to change the default fonts without creating a new template. This is pretty weird since well, it's still LO and Writer allows to change it ...
+    
+    
+      
+    
+      
+      LO Writer has some formatting differences compared to Word that are annoying. Something with how pictures are presented in between text.
+    
+    
+      
+      LO Calc here i think that, given the time to get used to the differences this could be a worthy alternative to Excel.The only real "issue" i had here are the default fonts and the "format as table" (i found it but it's buried pretty deep.
+    
+    
+      
+      LO Impress works pretty well but somehow it manages to mess up the location of certain pictograms in presentations. When working this is really annoying
+    
+    
+      
+    
+      
+      MS Teams for Linux:
+    
+        
+      
+      if the file you want to share in a meeting is not on Onedrive you're shit out of luck. You can't even share your desktop.
+    
+    
+      
+      This is not something that i care about but maybe others do but you can't blur your background on Linux.
+    
+    
+      
+    
+      
+      For completeness:
+    
+        
+      
+      For email apart from Evolution i also tried O365 webapp, Springmail and Thunderbird with DavMail.
+    
+        
+      
+      O365 webapp: webapps piss me off. I don't know why to be honest.
+    
+    
+      
+      Springmail doesn't have a calendar function and for some reason i didn't manage to create meetings with other people directly from Gnome Calendar.It also does not allow to add a signature only default templates or RAW html.
+    
+    
+      
+      Thunderbird for email works perfect but lightning looks dated AF and doesn't handle calendar colors. Also, same problem with signatures as evolution.
+    
+    
+      
+    
+      
+      For office suit i also tried OnlyOffice and WPS Office. But LibreOffice has far more features. I also believe there was something with not all systems fonts being usable due to them being flatpaks.
+    
+    
+      
+      I currently have returned to Windows 10 on my work laptop. I know that all these things sound like small inconveniences but i ran into them several times per day during 1,5 months.
+[END R1781]
+
+[R1782 C 2021-12-18 parent=UNSPECIFIED speaker=2]
+BODY:
+It's good that you're trying/testing Linux applications to see if they can replace the equivalent Microsoft versions, since that can help let the devs know what's not working. In truth if everything I used was related to Microsoft products, then I would probably just continue to use Windows since anything else is likely to be subpar (unless you're willing to deal with the quirks and workarounds). It would be probably be a similar experience trying to use a different OS in a completely Apple or Linux ecosystem, although it would probably be easier in a Linux ecosystem since the applications tend to be free/open (unlike many on MacOS and Windows).
+[END R1782]
+
+[R1783 C 2021-12-18 parent=MISSING:t1_hp3fz5a speaker=2]
+BODY:
+I'm guessing Microsoft makes versions of their software for MacOS, which would make it easier to use MacOS in your situation (I'm not very familiar with MacOS though). Linux tries to play nice when other OS's are in a Linux ecosystem, but unfortunately many times those other OS ecosystems do not return the favor.
+[END R1783]
+
+[R1784 C 2021-12-18 parent=UNSPECIFIED speaker=3]
+BODY:
+Everything related to Microsoft I use it online in the browser and works great unless is some complicated excel stuff, I think even teams will work and let you share a tab.
+    
+      Your choose of distro and desktop is great, fedora is a powerful distro that let's you do almos anything and is quite hard to break, gnome although is not as configurable as I would like it to be it just looks awesome and for the time I tried it I couldn't break it, the combination of both with a good wallpaper feels very minimalistic, simple yet useful.
+[END R1784]
+
+[R1785 C 2021-12-18 parent=MISSING:t1_hp3g56d speaker=3]
+BODY:
+Linix is not for everyone and not for every occasion, you are already a Linix user, don't force it, if it has to come it will come.
+[END R1785]
+
+[R1786 C 2021-12-18 parent=UNSPECIFIED speaker=4]
+BODY:
+I'm an account manager. I'm in a very limited manner familiar with the terminal but that's not where i live.
+    
+    
+      Migrating to Linux is not as simple as geeks would like to think, especially with vertical software and work flow dependencies. Before considering a distro evaluate how to satisfy work flows and needs with cross-platform and alternate tool chains. There is no sense in looking for a distro if the tools are vertical and available only in Windows.
+    
+      Consider a distro that is more generic. Fedora is intended for the bleeding edge and geek crowd. Not unusable, but the 6 month life cycle is exhausting for people who want to use computers as tools and a means to an end.
+    
+      Consider a distro with long term support. That will reduce the administration overhead because patches will be almost all security fixes rather than feature updates.
+    
+      Consider getting help from a local person. Otherwise post new threads focusing only on one migration problem at a time. That will garnish better replies and help.
+    
+      I have been using computers for almost 40 years, Linux for more than 20 years, and at home using Linux as my sole driver since 2009. I have been through the personal migration challenges as well doing so professionally for hire. Migrating is easy for some people and difficult for others.
+    
+      Good luck!
+[END R1786]
+
+[R1787 C 2021-12-19 parent=UNSPECIFIED speaker=5]
+BODY:
+Fedora: Fedora is fine, but you'd want to switch x11 if you use screensharing. Pipewire and Wayland are always getting better, but apps like Zoom on Flatpak or Teamviewer still hasn't updated for Wayland. I'd honestly just recommend using Ubuntu Budgie, Zorin, or Mint.
+    
+      Flatpak in general: consider giving more permissions via Flatseal. Here is the reference for what you can do with it.
+    
+      OneDrive: I prefer using onedriver, or just using syncthing since I have an always-on shitty Windows 7 laptop at office. The main issue is just that it uses a database file to store the files in cache, which will apparently be reworked eventually. That's why I prefer syncthing.
+    
+      Email: I just use Outlook online, but my mail do have a web front-end, and I just store all the archive in said Windows 7 laptop. If I don't have that device, I suppose I could always use Outlook via Winapps but honestly, I just want to keep the devices that is actually mine to be clean from email archives.
+    
+      And while it is rather passive aggressive, I do think that Betterbird gets close enough to Outlook, looking at the feature table.
+    
+      Office: I use WPS Office. The main issue for me is that copy-paste is messed up unless you downgrade with sudo flatpak update --commit=b3f30fbce539ef1da5656bbf3ee813ffec6b663a9499c535138db42314c613d7 com.wps.Office && flatpak mask com.wps.Office.
+    
+      Fonts, I just use flatseal to allow access to /usr/local/share/fonts and the rest of my home (which is fine since I also use flatseal to disable network access for WPS). I also tried out Softmaker's FreeOffice, and it's fine, but I don't like that it generates a folder in my $HOME.
+    
+      PDF: I use PDF with MasterPDF4 as system app and 5 as Flatpak. I have both, because I can't afford to pay, and only MasterPDF4 has text and image editing completely free. If I have the money, I'd buy either MasterPDF5 or Qoopa PDF Studio.
+    
+      Online meeting: I just use web app. I do have Zoom installed as Flatpak, but I rarely ever needed to open it. For Teams, potentially it's a Flatpak issue. Again, while most people would caution against, I'd recommend allowing session bus access and home access via Flatseal as that's what allowed Plasma to pick up on Brave Flatpak's menubar.
+    
+      "Worst case": I use Winapps and Teamviewer when something I need to do is too much of a hassle to do on Linux or otherwise can't be done.
+    
+      The only issue with Winapps is that it's too taxing on my aging machine laptop, which is why it's a less resort, when I need things like macros and such. For my home PC, I just have it set up in case the JP games I want to play have some stupid dependencies that I don't want to deal with.
+    
+      Teamviewer in general helps, though, since it allows me to access office resources even when working from home. My co-worker even borrows it when they similarly need to print or access other resources and it became like a shared device between everyone in the team.
+    
+      Overall, I understand the feeling, but I think it's possible to make it work. It was a journey of a year to find how to make it work for my usecase, but honestly, I'm just so much happier without having to deal with Windows' BS.
+    
+      I'd recommend exploring your options on a secondary machine. That's what I did too. The only time I'd consider moving from Linux now is if work gives me Mac, which isn't in the card for me yet with only having 2 years of experience in administration.
+https://flathub.org/apps/details/com.github.tchx84.Flatseal
+https://docs.flatpak.org/en/latest/sandbox-permissions-reference.html
+https://github.com/jstaf/onedriver
+https://github.com/kozec/syncthing-gtk
+https://www.betterbird.eu/#featuretable
+https://com.wps.Office
+https://www.linuxuprising.com/2019/04/download-master-pdf-editor-4-for-linux.html
+https://github.com/Fmstrat/winapps/
+[END R1787]
+
+[R1788 C 2021-12-19 parent=UNSPECIFIED speaker=6]
+BODY:
+You should try Mailspring instead of Evolution. I just sent myself a Teams invite link and it popped open an "use xdg-open" dialogue in my browser and immediately opened the Teams app. I only have a personal account (which the regular Teams app doesn't support), if I were signed into a business account on the Teams app I don't even think I would have had to do that much (because I had to create the link in the browser because it's a personal account and not a school or organization account.
+    
+      You should really try it. Mailspring is the best email client I've tried for Linux.
+[END R1788]
+
+[R1789 C 2021-12-18 parent=UNSPECIFIED speaker=7]
+BODY:
+I've left Reddit because it does not respect its users or their privacy. Private companies can't be trusted with control over public communities. Lemmy is an open source, federated alternative that I highly recommend if you want a more private and ethical option. Join Lemmy here: https://join-lemmy.org/instances this message was mass deleted/edited with redact.dev
+https://join-lemmy.org/instances
+[END R1789]
+
+[R1790 C 2021-12-21 parent=MISSING:t1_hp4w6ys speaker=8]
+BODY:
+Nope! Although an excellent mail only client ..
+    
+      First, it lacks Calendar support. Don't know why they built a very good looking email client with no calendar support. I still have to use the webmail for that. This has been a feature request from 2018/19, If i remember correctly.
+    
+      Next, and this is big.. everyday i would get a connection error and have to reconfigure the o365 email account.
+    
+      I gave up after doing this for 5 straight days!
+[END R1790]
+
+[R1791 C 2021-12-18 parent=UNSPECIFIED speaker=9]
+BODY:
+Thanks for trying and writing about your experiences, super detailed and helpful.
+[END R1791]
+
+[R1792 C 2021-12-19 parent=UNSPECIFIED speaker=10]
+BODY:
+What version of libreoffice are you running? If its 7.2, you should try the 7.3 beta and that might fix your issues. Or, if not, raise bug request on their website. I'm sure someone will look into it, a sample of error with a test document would also be nice.
+    
+      Should take you no more than 5-10 minutes for a single bug request
+[END R1792]
+
+[R1793 C 2021-12-19 parent=UNSPECIFIED speaker=11]
+BODY:
+I can confirm that the Linux teams client doesn't let you change backgrounds, but I have no problem sharing/uploading local files or even pasting in screenshots.
+[END R1793]
+
+[R1794 C 2021-12-19 parent=UNSPECIFIED speaker=12]
+BODY:
+Teams for linux is really horrible. Also, avoid wayland(fedora default) for any screen sharing needs for now. For O365 stuff, I feel the webapp is the best thing.
+    
+      Other than that yes, things are not as streamlined as over windows. Can't blame you.
+[END R1794]
+
+[R1795 C 2021-12-19 parent=UNSPECIFIED speaker=13]
+BODY:
+Remember MS Teams for Linux is a 'nominal' effort by MS to Linux users. They really want you to use Teams on a Windows OS
+    
+      Signatures  with images should be avoided, unless all (and I mean all!) your recipients use exactly the same software. As images can contain malware, we 'sanitize' signatures and request our correspondents to only use text signatures.
+[END R1795]
+
+[R1796 C 2021-12-19 parent=UNSPECIFIED speaker=14]
+BODY:
+Why i am saying that MS has not embraced Linux until they ship a fully functioning Office version for Linux.
+[END R1796]
+
+[R1797 C 2021-12-19 parent=UNSPECIFIED speaker=15]
+BODY:
+My work laptop runs Ubuntu and there sharing the Desktop works as expected. I am running X, maybe you're on Wayland and that doesn't work yet?
+[END R1797]
+
+=== THREAD t3_1xi6l1j | root=R1070 ===
+
+[R1070 P 2026-10-29 parent=- speaker=1]
+TITLE: Academics running Linux as your daily driver, where are you?
+BODY:
+I just started my PhD in Engineering at an R1 university, and I’m surprised by how little Linux I see around me. I always thought that research was where I’d find people running it on their desktops and laptops. So far, I’m the only person in my whole department (as far as I have explored) using Linux as my only OS on a laptop. There is HPC running Linux but thats obvisous. Granted, my field is not computer engineering, but I am in computational materials and mechanics, for which I thought I would have some of my cohorts running Linux.
+    
+      Honestly, it’s starting to get to me. Being the odd one out has me tempted to just switch to Windows or Mac and blend in.
+    
+      So if you’re using Linux as your main OS in academia, I’d love to hear about it! Possibly, show us your workstation (the physical setup, not just a desktop screenshot) and tell us what you use it for. I could use a little inspiration to stay the course. :D
+[END R1070]
+
+[R1071 C 2026-10-29 parent=UNSPECIFIED speaker=2]
+BODY:
+My 2 cents, if you can do your things without any issues on Linux then I guess stick with it.
+[END R1071]
+
+[R1072 C 2026-10-29 parent=R1071 speaker=1]
+BODY:
+I guess, I will soon hit a roadblock. Everyone is using MS office. Even my collaborator is using MS office for writing papers. Can't ask them to switch to Latex.
+[END R1072]
+
+[R1073 C 2026-10-29 parent=UNSPECIFIED speaker=3]
+BODY:
+Hi, a PhD graduate here. My university used Linux a lot for our department and we had a large Linux cluster set up where we could run the experiments. However, not everyone ran Linux. Some people used Macs and some used Windows.
+    
+      A lot of it comes partially from the research you want to do and software available. In my case, I had everything I needed on Linux. But there could be some particular software, like a prorgrammator software for some controllers that is only available on Windows. I've also ran into an issue at one point where I was working on a project with a group of researchers and the project used some Windows-specific software, which was inconvenient.
+    
+      One of my collegues also used Linux initially, but then switched to windows and used WSL
+      
+     instead because he found that it just worked better for him. I, however, got my whole PhD on Linux, including presenting at conferences and defending my dissertation. I did my presentations in LaTex with Beamer
+      
+    . Found a template I really liked and just used it for everything. I found it very convenient for drawing some figures I needed.
+    
+      So, if you find that Linux gives you everything you need, then just keep using it as you were. Why are you even bothering with what people around you are using? It's meaningless unless you are doing some group project and have issues with file sharing.
+/search/?q=WSL+Windows+Subsystem+for+Linux&cId=67b4e53a-a8b7-49ae-b9d0-acb0e01c9cbe&iId=5e79f243-9b63-4756-92b8-fc928d346937
+/search/?q=LaTeX+Beamer+presentations&cId=f378a1b1-67a4-49c3-a39c-d84f4ecf7088&iId=0facab1f-f77b-4100-8f71-24a9c1f3de33
+[END R1073]
+
+[R1074 C 2026-10-29 parent=R1073 speaker=1]
+BODY:
+I did my whole masters in Linux. But PhD is littl6bit more complicated and collaborative works are getting in the way
+[END R1074]
+
+[R1075 C 2026-10-29 parent=UNSPECIFIED speaker=4]
+BODY:
+Robotics here: almost everybody using Linux.
+    
+      I guess it depends on the particular niche
+[END R1075]
+
+[R1076 C 2026-10-31 parent=R1075 speaker=1]
+BODY:
+I was once in a room with a robotics team in another university and every one of them ran Ubuntu. I figured that were not by choice. My guess is they were also forced to use Ubuntu, because of how robotics depends on tools that are Linux first.
+[END R1076]
+
+[R1077 C 2026-10-29 parent=UNSPECIFIED speaker=5]
+BODY:
+There's a good amount of linux people in computer science and mathematics. I'm a postdoc in computational math and will pretty regularly see people in my field with it. Personally, my main desktop is Fedora Workstation, and I have a small mini-PC (UM880) with Fedora Server + tailscale as a remote dev box. Of course, the cluster is linux too.
+    
+      But, many PhD programs directly provide students with hardware. Same with faculty. Hence, most people end up with MacBooks. Everywhere I've worked long-term, including right now, is officially apple, with a Windows option that nearly no one exercises.
+    
+      As for whether you should stick with it, as long as what you need for your program runs, do whatever you want! I'm told it's harder in engineering due to the software culture of that field.
+    
+      
+      Honestly, it’s starting to get to me. Being the odd one out has me tempted to just switch to Windows or Mac and blend in.
+    
+    
+      Does choice of OS actually matter as far as blending in? My friend, go to the socials. No one will care what OS you run.
+[END R1077]
+
+[R1078 C 2026-10-29 parent=UNSPECIFIED speaker=6]
+BODY:
+Im strolling into class surrounded by MacBooks with an x220 with a USB wifi adapter running Linux. Nobody has said anything, not that I care.
+[END R1078]
+
+[R1079 C 2026-10-29 parent=R1078 speaker=1]
+BODY:
+It's not that they say anything directly about which OS/device I use. But they do complain when I edit the collaborative doc file in the web version or LibreOffice, and formatting gets messy.
+[END R1079]
+
+[R1080 C 2026-11-01 parent=UNSPECIFIED speaker=7]
+BODY:
+The problem is Microsoft Office. If I am to collaborate with others in my institution I need to be able to open Word, Excel, and PowerPoint files. And I need Outlook because our IT dept has basically locked down every protocol to access email except MAPI. 
+    
+      Yes, MS apps have browser versions but it’s not worth expending 150% effort to have 80-90% the UX of native apps. Libre Office is ok but not great if trying to collaborate with others. 
+    
+      My solution has been to have one computer for routine office work running either Win11 or MacOS and a separate Linux box for coding and development.
+[END R1080]
+
+[R1081 C 2026-11-01 parent=R1080 speaker=1]
+BODY:
+Same here. Microsoft is too deep into the administrative system of my uni. Also, my PI is MS office guy and wants everything exclusively in MS office format.
+[END R1081]
+
+[R1082 C 2026-10-29 parent=UNSPECIFIED speaker=8]
+BODY:
+I'm a prof in ML, I use Linux, make slides in beamer, and obsidian for notes. Luckily latex is the standard in the field :).
+    
+      I've found that hdmi or usbc works nearly always for connecting to a screen.
+    
+      Signing PDF docs digitally is something that I need to do often, that was/is a pain, but fixable.
+    
+      For doc files i use libre office, or, teams as an app or in the browser, because that's what the university uses 😅
+[END R1082]
+
+[R1083 C 2026-10-29 parent=R1082 speaker=1]
+BODY:
+Hi Professor, I think you can use Firefox for signing PDFs. They have added this functionality recently. Also I believe Gnome Papers PDF reader has added digital signing (not that type where you place phsyical sign image on pdf, but the cryptographic signature).
+    
+      My PI and collaborators unfortunately depends on MS office. I can't force them to use Latex. I once mentioned latex to my labmates and they looked terrified. My whole university runs in MS infrastructure like teams, outlook etc.
+    
+      I use a Thinkpad which is Ubuntu certified. So everything in Linux works perfectly. No hardware compatibility issue.
+    
+      But collaborative endeavors is prooving to be very difficult to continue on my laptop running Linux where most thing I do is writing.
+[END R1083]
+
+[R1084 C 2026-10-29 parent=UNSPECIFIED speaker=9]
+BODY:
+Why exactly does running a different operating system than other people make you feel left out? That seems like some kind of personal issue with comparing yourself to others. I have literally never once thought about what operating systems my colleagues in my physics PhD program use in my five years doing it.
+    
+      If you like Linux, keep using it. If not, switch to something else you like more. Don’t make it more complicated.
+[END R1084]
+
+[R1085 C 2026-10-30 parent=UNSPECIFIED speaker=10]
+BODY:
+Physics professor here, my research is in computational condensed matter physics. I currently use Fedora KDE as my daily driver, and know several Linux users in my community, but the majority in my department too is on Windows.
+    
+      I switched to Linux back in the infamous Windows ME era, and mostly used it as my main platform since then. But when I worked at a research institute I had to use a Windows laptop for some specific projects, and for various reasons I picked up a MacBook as my mainly driver for several years, and at some point I was trying out FreeBSD as my daily driver too.
+    
+      But right now I'm mostly happy with my ThinkPad + Fedora combo as my laptop, combined with a beefy desktop computer for numerical simulations (mostly NVIDIA/CUDA).
+[END R1085]
+
+[R1086 C 2026-10-30 parent=R1085 speaker=1]
+BODY:
+That's great Professor. I am also running ThinkPad + Ubuntu. I see a lot of physics people using Linux.
+[END R1086]
+
+[R1087 C 2026-10-29 parent=UNSPECIFIED speaker=11]
+BODY:
+well unfortunately windoss has the highest support for engineering software, that's why most engineers who use cad,cam, simulation software, etc, use windows, it just supports everything.
+[END R1087]
+
+[R1088 C 2026-10-29 parent=R1087 speaker=1]
+BODY:
+My field is heavily dependent on tools which are Linux first, such as Lammps, FEnicS etc. And even then I see people do everything at their power to avoid Linux. They use PuTTY or whatever software for SSHing into HPC!
+[END R1088]
+
+[R1089 C 2026-11-01 parent=UNSPECIFIED speaker=12]
+BODY:
+My partner is a Linux user. She felt a bit like you as she was attaining her Masters last year. She wrote her thesis in LaTeX and had to use out-of-date instructions from GitHub to format it in a way that her university would accept, but she did it! We're heading up to UBCO in Kelowna, CA where she'll get her PhD. Super excited for her.
+[END R1089]
+
+[R1090 C 2026-11-03 parent=UNSPECIFIED speaker=13]
+BODY:
+I go to a t20 engineering program and have not had any issues. I switched because I was tired of the bloatware and my laptop is getting older and less capable. I have to boot back into Windows ​for proctored exams and quizzes sometimes that's it. I do miss Windows though especially after having a windows work laptop over the summer.
+[END R1090]
+
+[R1091 C 2026-10-29 parent=UNSPECIFIED speaker=14]
+BODY:
+I use linux and some of my colleagues do. Many more use Mac. Very few use windows. Mac became popular in academia because of its unix underpinnings.
+[END R1091]
+
+[R1092 C 2026-10-29 parent=UNSPECIFIED speaker=15]
+BODY:
+Social scientist here. I used Linux from year 2 of college (2005) to 2024. At that point I switched to Mac.
+    
+      I made the switch because I was we spending too much time fixing issues or trying to configure printers etc.
+    
+      I still use all the insights I learned using Linux. I still keep a Linux laptop for browsing/tinkering… but at this point I need stuff to just work so I can keep my work rolling
+[END R1092]
+
+[R1093 C 2026-10-30 parent=UNSPECIFIED speaker=16]
+BODY:
+I spent years using Linux only in the classroom. The administration worshipped me but the other professors complained because they wanted to teach proprietary packages from vendors like Autodesk, Adobe, Matlab, LabVIEW etc.
+[END R1093]
+
+[R1094 C 2026-10-30 parent=R1093 speaker=1]
+BODY:
+How did you get around that? MATLAB can be solved easily. But industry-standard CAD software is pretty lacking on Linux.
+[END R1094]
+
+[R1095 C 2026-10-29 parent=UNSPECIFIED speaker=17]
+BODY:
+CS/math professor. Ubuntu running sway desktop. I can tolerate macOS but Linux is just so much easier and nicer.
+[END R1095]
+
+=== THREAD t3_1thib1o | root=R1677 ===
+
+[R1677 P 2026-05-19 parent=- speaker=1]
+TITLE: Switching to Linux as daily driver
+BODY:
+A recent YT video about installing games on Linux (specifically CachyOS, that i honestly didn't know existed... there's so many distros now!?) caught my attention and got me pondering an actual switch. I guess it got pushed by YT cause i've been following Valve's news lately, with their Steam Machine, Proton etc and naturally their push for Linux Gaming.
+    
+      Anyway, switching to Linux has been in the back of my mind for a long time. I have always been curious about it and have started playing around with Linux (without going super deep, mind) ever since i got the courage to "risk breaking my PC" by installing shit on it on my own, around early 2000s. Today i am 42 years old engineer, a husband and dad, but also a geek and a big gamer. I am getting really sick of Microsoft's bullshit, the crazy bloat Windows is nowadays, eating tons of RAM to just run the OS, the constant enshitification of the OS (i am still using Win10, refusing to switch to that pile of shite Win11), the constant risk of viruses etc. However, me being a big time gamer as a main hobby and the general "dependence" on windows-based software has kept me away from really making the switch to Linux for now as my daily driver for my main PC. I use Linux on my travel PC since it's way lighter and better than Windows nowadays for simple travel tasks (mails, maps, banking, simple office type tasks, etc usual things), but i haven't really bothered installing it on my main PC for a good while. I have to admit, i hadn't realised how far Linux has actually gone in terms of gaming.
+    
+      Reading through some posts and watching a few videos, it seems like it's almost there... but is it really?
+    
+      I will list my main uses-cases for my home PC here, with some comments and questions:
+    
+        
+      
+      General use - web, office, whatever - seems pretty much set to me. Compatibility with MS Office files is not 100% seamless and the tools like OpenOffice are maybe a bit less sophisticated than MS Office but it's good enough. Which is the "best" office solution nowadays? I remember using Libre Office and Open Office and i know that the EU is building it's own Office thing right now...
+    
+    
+      
+      Photo editing - my second hobby is photography, so i use Adobe Lightroom a lot. I believe there's no native Linux port ? What's the best way to run LR on Linux ? I know there are some alternatives, some are even free/open source, but so far i haven't found anything that can really replace LR in a definitive way. Any suggestions, if running LR doesn't work well for now?
+    
+    
+      
+      Gaming - the big blocker for me - Years ago, when i was playing around with Debian, there was no Proton, Wine was a young thing and wasn't really... great. All in all, gaming on Linux was not worth it. As i said earlier, things seem to have changed A LOT since then. What's even more encouraging is that Valve are building their whole hardware branch on Linux, and them being the biggest company in PC gaming, i believe things will only get better from now on. Maybe companies will start writing native Linux editions of their games too one day... In the meantime, there are a few questions still tho
+    
+        
+      
+      Compatibility through Proton vs SteamOS - the official SteamOS page claims they have over 18k games compatible now... but does that also mean they are all compatible with any Linux+Proton setup too?
+    
+    
+      
+      New games compatibility - Since Proton, if i understand correctly, is a layer that "translates" windows code and sits between games and the OS, it itself needs to be updated to support new releases? Is it case-by-case or more broader compatibility sweeps? Can games be compatible right "out of the box" ? How fast does the project move, currently?
+    
+    
+      
+      ARM vs x64 - I know Valve's main focus is on ARM architecture, since their HW runs on it... is the x64 version of Proton affected negatively by that? (Held back, slower, etc)
+    
+    
+      
+      Multiplayer and anti-cheat - The big one, i guess. The last few years i've been playing more MP than SP games so this is a big concern for me. I found some info about Steam "working hard" on anti-cheat integration in their HW AND Proton, but no real dates or anything solid. I also found this site - https://www.gamingonlinux.com/anticheat/ - according to which Squad, Deadlock and Arc Raiders, Broken Arrow (games i currently play) should work with Proton, however Foxhole (another one i play) is not on the list at all... And i don't even know how reliable the site is. So, what's the general situation currently, with MP games and anti-cheat? Does it generally work, not work, "works but it's complicated", ... ?
+    
+    
+      
+      Performance - from what i see on YT, performance is actually impressive (sometimes better than windows?), but still - what should i expect?
+    
+    
+      
+    
+      
+      Other Windows software - Other than office, games and Lightroom for photos, i have many other applications for random shit like focus stacking, home design, digital document signing etc. If there's no native Linux version available, is it possible nowadays to run any Windows-based software on Linux through an emulator of sorts, similar to games through Proton ?
+    
+    
+      
+      I'd appreciate some genuine answers, not "rtfm" (i will rtfm when/if i get to setting up, don't worry 😛)
+[END R1677]
+
+[R1678 C 2026-05-19 parent=UNSPECIFIED speaker=2]
+BODY:
+there's so many distros now!?
+    
+    
+      There being hundreds of active distros isn't something new. You just haven't heard of most of them.
+    
+      Most popular ones however are based on fedora, arch or debian.
+[END R1678]
+
+[R1679 C 2026-05-19 parent=UNSPECIFIED speaker=3]
+BODY:
+did someone mention foxhole? tell you what, i play foxhole myself on colonial side, and im on cachyos too, it work flawlessly. check protondb.com to findout which game running well on linux using proton
+http://protondb.com
+[END R1679]
+
+[R1680 C 2026-05-19 parent=UNSPECIFIED speaker=4]
+BODY:
+Let me add some comments as well:
+    
+      For general use, most major web browsers have a native Linux version. There's also OnlyOffice, which is very similar in user interface and most of the basic functionality to Microsoft Word/Excel/PowerPoint, and is primarily designed for the Microsoft formats like docx.
+    
+      New games mostly run exactly as intended on launch day. I played Resident Evil 9: Requiem as well as Pragmata on release day.
+    
+      Proton is mostly a translation layer for certain Windows-specific function calls. Some parts of Proton has been integrated into the Linux kernel as I understand it, which has greatly improved performance and compatibility. Most games are completely plug and play these days. Older games like Knights of the Old Republic actually tend to require fewer workarounds compared to Windows these days.
+    
+      Performance is similar enough between Windows and CachyOS that I can't tell the difference on my i5 14600K and RX 9070 XT, but modern Nvidia GPUs tend to suffer slightly more.
+    
+      If you want to make the switch, your best bet to ditch Windows-only productivity software and find Linux-compatible alternatives instead. This means you have to make some effort at researching issues whenever you encounter something new, but I find that most work cases have a Linux alternative these days.
+    
+      The KDE desktop environment will probably feel very familiar to you coming from Windows as well, the default settings are pretty much how Windows 7 worked with slightly different theming.
+[END R1680]
+
+[R1681 C 2026-05-19 parent=R1680 speaker=1]
+BODY:
+The UI is not a bother for me, i have used Linux on and off for goofing and geeking, during the years. I use it on my travel PC too.
+    
+      It's more general availability of things that's a question. I do enjoy tinkering and configuring stuff, even tho i am not a software developer myself i still am an engineer and guess it's part of my natural curiosity... but i won't be able to go rewrite actual applications to fix something unless i end up with a lot of free time on my hands, which won't be any time soon 😛
+    
+      Anyway, your reply sounds very promising, i'll probably get a dual boot going soon enough and see how it goes.
+    
+      I am curious tho - if you (and others) say that performance is similar to Windows... why is that the case? Linux is generally lighter than Windows and is supposed to be more optimised... Is it specifically with gaming that ultimately the performance is similar? On my travel PC at least (which has limited resources), Fedora runs better than Win10... Is it the whole Proton layer, emulation etc that ends up eating up performance?
+[END R1681]
+
+[R1682 C 2026-05-19 parent=R1681 speaker=5]
+BODY:
+Best to dual boot as a transition. It's what I'm doing and I'm really enjoying it. I haven't booted into Windows since.
+    
+      I also have ai to help teach me troubleshooting and maintenance of cachyos, just force it to use cachyos wiki as a first source.
+    
+      After learning more and more about cachyos and its benefits which includes gaming (ryzen x3d and AMD GPU works best on Linux!)... I can't ever see myself going back to windows.
+[END R1682]
+
+[R1683 C 2026-05-19 parent=R1681 speaker=6]
+BODY:
+if you (and others) say that performance is similar to Windows... why is that the case
+    
+    
+      To oversimplify it: Linux gets more performance out of being lighter, but running a game through a translation layer like Proton or Wine can take away those gains and then some.
+    
+      This is why often you’ll get better performance with CachyOS on Linux native games than Windows, but even games run through Proton get pretty close nowadays. I’ve made the switch and the differences have been marginal enough I’ll take that trade off for not dealing with Microslop. I still have my original Windows drive in a dual boot though for kernel level anti-cheat games though I honestly haven’t booted into Windows since I installed Cachy.
+[END R1683]
+
+[R1684 C 2026-05-19 parent=R1681 speaker=4]
+BODY:
+Gaming performance is largely dictated by GPU throughput, and the overall performance profile of a Radeon GPU running the Mesa drivers is largely the same as the official Windows drivers. Most games run within +/- 10% of the Windows performance, which you're simply not going to notice. I have noticed that CPU-limited games like Stellaris, HOI4, and Victoria 3 tend to run appreciably better, but that might be because they have actual Linux versions.
+[END R1684]
+
+[R1685 C 2026-05-19 parent=UNSPECIFIED speaker=7]
+BODY:
+General use and gaming (aside of kernel anticheat games) are pretty much solved. The only sticky point is Adobe (though there have been some breakthroughs of getting Ps to work), I feel like if you can retrain for the better alternatives and just deal with the % to which they're not all the way there yet, you're golden.
+    
+      I'm a game developer who used to be way more on the art side but now is more focused on programming, I can do everything I need no problem. The only thing is I haven't adjusted to Krita instead of Ps, but honestly it's not like I particularly tried. I'm basically using it and looking up things as I bump into them or something isn't how I expected. When I get more free time, or need to work on art again, I'll do some proper research on it and maybe other alternatives.
+[END R1685]
+
+[R1686 C 2026-05-20 parent=R1685 speaker=1]
+BODY:
+It's kinda lame that Adobe are being dicks about Linux, since they have native MacOS versions of their software... and afaik MacOS is based on UNIX... similar to Linux being based on UNIX.
+    
+      I suppose things have diverged significantly already, but still... if they can make a Windows and "Unix-based" version, it shouldn't be all that hard to make a Linux one too?
+[END R1686]
+
+[R1687 C 2026-05-20 parent=R1686 speaker=7]
+BODY:
+Yeah, it's probably that they're getting paid for not porting it to Linux.
+[END R1687]
+
+[R1688 C 2026-05-20 parent=UNSPECIFIED speaker=8]
+BODY:
+I just switched to Cachy about a month ago, after trying Ubuntu first. I can address a couple questions on the gaming side.
+    
+      As far as anti-cheat goes, anything with kernel level anti-cheat, that doesn't give you an option to run without it, won't work. One example I know about this is Easy Anticheat, its kernel level and will be blocked.
+    
+      One game you mentioned is Arc Raiders, I play it and it runs great.
+    
+      Steam does a lot of heavy lifting, but bottles is also useful for running Windows programs. It might actually be worth looking into for getting Lightroom running. It lets you build a container with a lot of specific windows dependencies available to add with a click, like visual basic or .NET versions.
+    
+      Someone said modern Nvidia cards suffer, but Nvidia actually publishes drivers for Linux. I've got a 3080ti (which isn't particularly modern anymore) but I get similar or better performance on most games.
+    
+      The only software I've not been able to run is Minecraft Bedrock/Windows edition. This is largely because it is only available as a .wpm package, so I can't even try to load it using bottles. Java version works fine though, and I've seen but not tried that the Android version of Bedrock works great.
+[END R1688]
+
+[R1689 C 2026-05-20 parent=R1688 speaker=1]
+BODY:
+Thanks for the feedback.
+    
+      I am a bit puzzled - you say Easy Anticheat doesn't work, but Arc Raiders does. According to https://areweanticheatyet.com/?search=arc+ra&sortOrder=&sortBy= it does work and it does use Easy Anticheat. Same with Squad, for exemple.
+    
+      Are there specific versions of Easy Anticheat that don't work?
+https://areweanticheatyet.com/?search=arc+ra&sortOrder=&sortBy=
+[END R1689]
+
+[R1690 C 2026-05-20 parent=R1689 speaker=8]
+BODY:
+Wow TIL
+    
+      EAC is Linux/Proton compatible but the developer has to enable that functionality, by default it's off. So I guess it will depend on if the developer thinks its worth support Linux and Steam Deck users.
+    
+      I'll be honest, this was one of those cases where if it works you don't look twice, but you notice if it doesn't.
+[END R1690]
+
+[R1691 C 2026-05-19 parent=UNSPECIFIED speaker=9]
+BODY:
+ARM vs x64 - I know Valve's main focus is on ARM architecture, since their HW runs on it... is the x64 version of Proton affected negatively by that? (Held back, slower, etc)
+    
+    
+      No it isn't. The Steam Machine is a commodity x86-64 machine and so are 99% of the games on Steam. Basically, pretty much the only games that aren't x86(-64) are probably Mac ports for Apple Silicon. Afaik, of their hardware that can run games, only the Steam Frame is ARM.
+[END R1691]
+
+[R1692 C 2026-05-19 parent=R1691 speaker=10]
+BODY:
+Oh i thought steam machine was arm too, good to know
+[END R1692]
+
+[R1693 C 2026-05-19 parent=R1692 speaker=11]
+BODY:
+Nope, just the headset
+[END R1693]
+
+[R1694 C 2026-05-19 parent=UNSPECIFIED speaker=12]
+BODY:
+Photo editing - my second hobby is photography, so i use Adobe Lightroom a lot. I believe there's no native Linux port ? What's the best way to run LR on Linux
+    
+    
+      The open source stuff like Darktable has gotten a lot better.  You're best off making a real effort to switch (the workfkow has some differences) rather than try to make adobe work.  Photo stuff kept me on windows for a long time too.
+    
+      
+       i have many other applications for random shit like focus stacking, home design, digital document signing etc. If there's no native Linux version available, is it possible nowadays to run any Windows-based software on Linux through an emulator of sorts, similar to games through Proton ?
+    
+    
+      The only almost sure thing is a VM (which isn't sure for things like anti-cheat).  focus stacking i think the main software work fine in wine or you can just do this https://peterfalkingham.com/2024/04/29/an-excellent-free-and-open-source-focus-stacking-solution/
+    
+      doc signing there are lots of software solutions and online services depending on your sutuation.  can't speak to home design.
+https://peterfalkingham.com/2024/04/29/an-excellent-free-and-open-source-focus-stacking-solution/
+[END R1694]
+
+[R1695 C 2026-05-20 parent=R1694 speaker=8]
+BODY:
+Bottles works great for a lot of Windows software, particularly older non-steam games.
+    
+      Cachyos has a built in Windows vm software now called winboat that makes booting up a Windows VM incredibly easy, but the little I've messed with its definitely not a good option for gaming. I didn't mess with it too much, it might have some PCI pass through option that I overlooked.
+[END R1695]
+
+[R1696 C 2026-05-19 parent=UNSPECIFIED speaker=13]
+BODY:
+Currently dual booting Cachyos and win 11. I have been slowly finding solutions for each of the functions I typically use my desktop for and its all progressing smoothly enough. Over time I am spending more time on Cachyos.
+    
+      Its taken some adjustment but its very refreshing and honestly makes me feel like I own my pc again. I just installed an SSD and installed Cachy on that. When the dust settles I will have to figure out how to install/move it all to the NVMe my win 11 on on of course :)
+    
+      Using an NVidia 3050 I think. No issues so far at all :)
+[END R1696]
+
+[R1697 C 2026-05-19 parent=UNSPECIFIED speaker=14]
+BODY:
+We have a lot in common. Took the plunge recently and switched to cachyos. Had a lot of problems but Claude helped me iron all of them.
+    
+      Today I tried pirated Forza horizon 6, but it doesn't work.
+[END R1697]
+
+[R1698 C 2026-05-20 parent=UNSPECIFIED speaker=15]
+BODY:
+General use = LibreOffice should be sufficient for daily use
+    
+    
+      
+      Photo editing = You can run Adobe Lightroom CC on Wine or use an alternative:Darktable,RawTherapee,RapidRAW
+    
+    
+      
+      
+      Compatibility through Proton vs SteamOS - the official SteamOS page claims they have over 18k games compatible now... but does that also mean they are all compatible with any Linux+Proton setup too?
+    
+    
+      Yes and no,most games should work with the latest Proton versions but there will be others that only work with specific versions or require options...check ProtonDB
+    
+      
+      New games compatibility - Since Proton, if i understand correctly, is a layer that "translates" windows code and sits between games and the OS, it itself needs to be updated to support new releases? Is it case-by-case or more broader compatibility sweeps? Can games be compatible right "out of the box" ? How fast does the project move, currently?
+    
+    
+      If you've configured everything correctly,most (modern) games should work out of the box
+    
+      
+      Multiplayer and anti-cheat - The big one, i guess. The last few years i've been playing more MP than SP games so this is a big concern for me
+    
+    
+      OK:
+    
+        
+      
+      Easy Anti Cheat
+    
+    
+      
+      BattleEye
+    
+    
+      
+      NO BUENO:
+    
+        
+      
+      Riot Vanguard
+    
+    
+      
+      EA AntiCheat
+    
+    
+      
+      Ricochet Anti-Cheat
+    
+    
+      
+      nProtect GameGuard
+    
+    
+      
+      Anti-Cheat_Expert (ACE)
+https://github.com/sander110419/lightroom-cc-on-linux
+https://www.darktable.org/
+https://rawtherapee.com/
+https://github.com/CyberTimon/RapidRAW
+https://www.protondb.com/
+https://wiki.cachyos.org/configuration/gaming/
+https://www.easy.ac/
+https://www.battleye.com/
+https://en.wikipedia.org/wiki/Riot_Vanguard
+https://www.pcgamingwiki.com/wiki/EA_Javelin
+https://www.pcgamingwiki.com/wiki/Ricochet_Anti-Cheat
+https://www.pcgamingwiki.com/wiki/NProtect_GameGuard
+https://en.wikipedia.org/wiki/Anti-Cheat_Expert
+https://github.com/CyberTimon/RapidRAW#rapidraw
+[END R1698]
+
+[R1699 C 2026-05-19 parent=UNSPECIFIED speaker=10]
+BODY:
+I installed cachyOS ~ 2months ago, only following the prompts of the installer, gaming worked out of the box for me with KDE plasma and ran better than on windows (r5 7600 & rtx2070Super), only tinkering i had to do was download an app to let me download custom proton versions for a spdcific game that wouldn't work without it, that's about it.
+[END R1699]
+
+[R1700 C 2026-05-19 parent=UNSPECIFIED speaker=16]
+BODY:
+winboat is decent for ms office
+[END R1700]
+
+[R1701 C 2026-05-19 parent=UNSPECIFIED speaker=17]
+BODY:
+Does nobody write their own posts anymore?
+[END R1701]
+
+=== THREAD t3_1i716fu | root=MISSING ===
+
+[R0792 C 2025-01-22 parent=UNSPECIFIED speaker=1]
+BODY:
+I've always had 1 machine running Linux since I got exposed to it in my university studies around 2+ decades ago. Linux has always fascinated me and I've tried almost all the main distros through out those years because Linux was just a lab machine experiment for me.
+    
+      Through out those same years, I've grown fond of CorelDraw and use it for all my personal art projects. I've tried Inkscape and Illustrstor but kept coming back to the work flows I've always been used to with CorelDraw.
+    
+      Today, I only keep 1 Windows machine and it's just for CorelDraw, I just use Linux for everything in my main gaming rig, use a vanilla Steam Deck at times and use a Mac for work. It feels like having the best of all worlds everyday for me and I love where we are in terms of computing choices today.
+[END R0792]
+
+[R0793 C 2025-01-22 parent=UNSPECIFIED speaker=2]
+BODY:
+Not feeling "prepared" enough. Then I have an F and just switched overnight out of desperation with my laptop overheating a lot on Windows.
+[END R0793]
+
+[R0794 C 2025-01-22 parent=UNSPECIFIED speaker=3]
+BODY:
+Weird kernel issue i had with it back then, around mid 2023 my linux setup lagged REALLY badly then i went back to Windows
+    
+      Around end of 2024 i decided to give fedora a try, the kernel lag issue is still there probably because of my shitty laptop, i tried fixing it and nobody was having the same issue as mine NOT even a single forum mentioned it to the point i tried making a question about it in Reddit just in case people had this issue before but then i discovered that the lag issue disappeared after when i restarted it, like i have to turn it on then immediately restart it as soonest the linux kernel starts
+    
+      That's where i start sticking to linux but i forgot fedora consistently update their kernel every few weeks and the lag issue I'm facing is getting impossible to get rid off, even restarting forcefully on boot doesn't work anymore
+    
+      So i switched to debian and sadly the weird kernel issue is still there, though when i hibernate debian it no longer had that laggy issue now and then i dont have to restart on boot, hopefully i won't deal with kernel issue again in debian 13 because of the new kernel
+[END R0794]
+
+[R0795 C 2025-01-22 parent=UNSPECIFIED speaker=4]
+BODY:
+I was using a program called MathCad tons which is only available on windows.I did switch to Linux when I wasn’t using it anymore, but was forced to switch out of it after about 5-6 months due to compatibility issues. I had problems as my colleagues use adobe and MS office a lot, so not having easy access to these became a burden and it was not worth it. I went to mac as a middle ground as the terminal is very very similar.
+    
+      Currently my main machines are Macs, I have a windows desktop with NVIDIA cards for using CUDA, and I have a Pi 4B and an older laptop running Linux. On the laptop I run peppermint, which is so much fun as it is sooo lightweight! Love it! It’s the crappiest laptop ever and runs basic tasks as fast as a normal computer!
+    
+      Tbh I enjoy all three OSs, with windows being the one I like the least. Too much bloatware and problems updating.
+[END R0795]
+
+[R0796 C 2025-01-22 parent=UNSPECIFIED speaker=5]
+BODY:
+I actually started using Linux in 1994 off and on. I was In Windows more. Then in 2007 I started dual booting staying in Linux more than Windows. Then I started doing photography and I really needed Photoshop and Lightroom for that. I pretty much had to dump Linux because Gimp just wasn't working for me and shooting wedding photos every weekend. Then in 2017, the company I was shooting weddings for went belly up and the photography thing slowed to a crawl. I was shooting weddings on my own but I was lucky to get one or two per month and I couldn't make ends meet like that. So I found a full-time job by 2018. At that time, I installed Linux Mint 18.3. a week later, 19.0 came out and I was pretty much done with windows. Been using Linux ever since.
+[END R0796]
+
+[R0797 C 2025-01-22 parent=UNSPECIFIED speaker=6]
+BODY:
+Gaming in general, but nowadays the gaming scene is good enough for me, i don't play/care about online games so i finally made the change.
+    
+      Had to left some games behind, but i felt great about it.
+[END R0797]
+
+[R0798 C 2025-01-22 parent=UNSPECIFIED speaker=7]
+BODY:
+I had a PC and wanted to be able to game without issue.
+    
+      Now, I’ve got a school laptop that needs battery and snappiness. It was annoying as hell to set it up and switch, but now I’ve done it, I could never see myself going back. It’s been only like a month, too.
+    
+      Which sucks because my speakers don’t quite work right and Spotify won’t react to media keys and howdy facial recognition doesn’t work exactly right. But I get 6 more hours of battery compared to windows.
+[END R0798]
+
+[R0799 C 2025-01-22 parent=UNSPECIFIED speaker=8]
+BODY:
+I had Linux installed on my servers and on a few other computers as well, I played around with Linux as a desktop, but it wasn’t on my main computers. In the early days, I’d use knoppix to recover windows machines. When Microsoft first announced they were ending support for windows 10, I went full in, and I installed Fedora kde on all my main pc’s. I had already been using it on secondary computers of mine. I haven’t looked back since.
+[END R0799]
+
+[R0800 C 2025-01-22 parent=UNSPECIFIED speaker=9]
+BODY:
+Started to use Linux as Livedisc tools for a while. Had worked on readying myself with adopting as many opensource apps as possible. Wanted to switch but the addiction holding me back at the time was the SecondLife virtual world. It was beginning to have a Linux client but lacked voice support. Once an update fixed that my main rig was converted over in a day or so of backups and preparation. My main rig has been Linux ever since
+[END R0800]
+
+[R0801 C 2025-01-22 parent=UNSPECIFIED speaker=10]
+BODY:
+Gaming but then I got less into gaming. I recently installed a dual boot of w7 for xenoverse 2 tho, so yes, in the end I still folded for a game. Full circle stuff. I still use arch for everything else and do pretty much everything not to have that installation of w7 touch the internet. It consumes extra time but security and all. Just because I can say it, I use arch btw 😂😂
+[END R0801]
+
+[R0802 C 2025-01-22 parent=UNSPECIFIED speaker=11]
+BODY:
+I started my path in Linux in 2006, after 5 years due to studies I had to return to Windows, it was W7 if I remember correctly... to use AutoCAD. Then I stayed updated to W10 for convenience and well, it was going well... and when W11 came out I decided that I had to go back to the Penguin path and I've been on Linux for 1 year now.
+[END R0802]
+
+[R0803 C 2025-01-22 parent=UNSPECIFIED speaker=12]
+BODY:
+Because i couldn't find a good pdf reader, okular's highlighter sucks, in windows there is xodo and acrobat, but, after the recent windows update, laptop started to freeze frequently, so 5 days ago, i came back,in here everything is better,except a good pdf reader
+[END R0803]
+
+[R0804 C 2025-01-22 parent=UNSPECIFIED speaker=13]
+BODY:
+Please leave league behind.
+    
+      I did so too.
+    
+      It is toxic and nobody needs this in their life.
+    
+      there are so many amazing games that run perfectly on Linux that you can play instead of wasting your life on league.
+[END R0804]
+
+[R0805 C 2025-01-22 parent=UNSPECIFIED speaker=14]
+BODY:
+Gaming was a big one as well as SSD limitations. Now have a bit more money so a second large SSD with a dedicated Linux install as well as Proton is easier to use than Windows makes Linux more viable.
+[END R0805]
+
+[R0806 C 2025-01-22 parent=UNSPECIFIED speaker=15]
+BODY:
+Same as years ago when I got my Macs (sold by now). German Tax declaration is a jungle you can only tackle with (Windows) software.
+    
+      The Mac was powerful enough to run a Windows VM and later on, Tax software appeared in MacOS versions and today, web services for it are available. Tax softwares of various trades run via Wine since ages, but they require frequent updates which used to fail when not run on Windows natively. This seems to work since 2 or 3 years, but I just use the Windows I have installed for that purpose.
+    
+      When MacOS became ever more a limited extension of an iPhone (which I only had one of and I didn't particularly like it) I sold my Macs and dual boot Linux with Windows (10, 11)  since.
+    
+      There are a couple more of rarely used apps that I continue to use on Windows, like updating my TomTom navigation software maps (for our old in-dash system in our van) - software does run via Wine, but it needs to detect an SD-card change, which is not going to happen under Linux.
+    
+      I could run all this in a VM, but I keep my existing dual-boot. So I can also run the odd game that won't run with Proton - e.g. Forza Horizon 5 which refuses to run without Microsoft login (grrrr!!!) and would otherwise work really well via Proton.
+[END R0806]
+
+[R0807 C 2025-01-22 parent=UNSPECIFIED speaker=16]
+BODY:
+Nothing, I have multiple computers, anything I need Windows for happens on my gaming desktop, everything else like daily usage happens on my Linux desktop/server.
+[END R0807]
+
+[R0808 C 2025-01-22 parent=UNSPECIFIED speaker=17]
+BODY:
+Nothing. I use whatever OS best matches the requirements of my task. There is zero reason to use Linux if its not the best tool for your job.
+[END R0808]
+
+[R0809 C 2025-01-22 parent=UNSPECIFIED speaker=18]
+BODY:
+My problem was a MS compatible office suite. So when StarOffice 3.1 came out in 1996, I was finally able to switch over completely.
+[END R0809]
+
+[R0810 C 2025-01-22 parent=UNSPECIFIED speaker=19]
+BODY:
+What held you back from switching to linux for a long time?
+    
+    
+      Use case.
+    
+      My use case (which includes personal preference), points me to using both Linux and Windows.   I've used the two operating systems in parallel, on separate computers, for two decades.
+    
+      Operating system choice need not be binary. I believe in "follow your use case" and have never understood the urge to cram use case into the confines of a particular operating system.  To me, that seems to be the equivalent of stubbornly pounding a square peg into a round hole.
+    
+      I currently run Windows 11 on my desktop "workhorse" (M365 collaboration, SolidWorks, T&A applications, Linux applications in WSL), LMDE 6 (Linux Mint Debian Edition) on my "personal" laptop (personal productivity applications), and Windows 11 on my "relax" laptop (lightweight Steam games).
+[END R0810]
+
+[R0811 C 2025-01-22 parent=UNSPECIFIED speaker=20]
+BODY:
+When I first tried to switch in 2003, I couldn't get the distros I initially picked (gentoo and debian) installed even with help. I was then recommended Red Hat, which installed no problem, but promptly switched back when I found out I couldn't (easily) install software outside of the package manager. At the time, on Windows, the best way to install software was to know what you wanted (eg: Winamp) go to their official website, download the installer and install. I couldn't wrap my head around how things worked on Linux in 2003. Between 2003 and 2007 I discovered open source software and slowly switched to using oss software almost exclusively on Windows. After that I was ready and switched, all ready to mostly rely on the package manager and with a much greater appreciation for how things worked.
+[END R0811]
+
+=== THREAD t3_1rngoo2 | root=R0812 ===
+
+[R0812 P 2026-03-07 parent=- speaker=1]
+TITLE: Windows vs Linux: Can a "normal" person actually switch yet?
+EXTERNAL: https://i.redd.it/in02lriexnng1.png
+BODY:
+I’ve always been curious about Linux but never fully committed to switching.
+    
+      Every few months I’ll see someone online saying they moved to Linux and never looked back. Faster system, fewer background processes, way more control over everything.
+    
+      It always sounds great.
+    
+      But then I think about how most people actually use their computers.
+    
+      Browsers with twenty tabs open, Discord running in the background, random apps installed over the years, maybe a few games, maybe some work software that absolutely refuses to cooperate anywhere except Windows.
+    
+      That’s where the question gets interesting.
+    
+      A friend of mine actually tried switching last year just to see how it would go. Installing Linux itself wasn’t the problem. That part was surprisingly smooth.
+    
+      The real friction showed up later.
+    
+      Some apps behaved differently, a few things needed workarounds, and gaming was a bit hit or miss depending on the title. Nothing impossible to fix, but definitely more effort than the average person wants to deal with.
+    
+      Meanwhile Windows just kind of works for most people by default, even if it’s messy sometimes.
+    
+      That said, Linux does feel like it’s slowly getting easier every year. Distros are more polished, drivers are better, and things like Proton have helped a lot with gaming.
+    
+      So the gap seems smaller than it used to be.
+    
+      But I still wonder where the tipping point is.
+    
+      Could someone who isn’t super technical actually switch to Linux today and be fine, or would they end up reinstalling Windows a week later?
+    
+      Curious how many people here have actually tried making the switch.
+[END R0812]
+
+[R0813 C 2026-03-07 parent=UNSPECIFIED speaker=2]
+BODY:
+I use macos, windows, and linux. Each one shines at some things, but for a 'normal person' it is just hard to beat the smooth experience that is macos. If I didn't need some of the Windows-only work apps, I'd give it up in a heartbeat.
+[END R0813]
+
+[R0814 C 2026-03-07 parent=UNSPECIFIED speaker=3]
+BODY:
+it is easier for a windows user to use linux mint than windows 11
+    
+      I think that says it all really.
+[END R0814]
+
+[R0815 C 2026-03-08 parent=R0814 speaker=1]
+BODY:
+I will switch completely soon
+[END R0815]
+
+[R0816 C 2026-03-07 parent=UNSPECIFIED speaker=4]
+BODY:
+With some (free) tech support yes.
+    
+      Just like a lot of people wouldn't/couldn't install windows on their own.
+    
+      But Linux Mint is a winner.
+[END R0816]
+
+[R0817 C 2026-03-08 parent=R0816 speaker=1]
+BODY:
+I might switch fully soon
+[END R0817]
+
+[R0818 C 2026-03-07 parent=UNSPECIFIED speaker=5]
+BODY:
+I am a complete normie who switched to Ubuntu because screw Microsoft and big tech. I use my pc for web browsing, text editing, and casual gaming. It was completely frictionless. I actually grew fond of Gnome and prefer it over Windows desktop. I guess that with Zorin and Mint, some normies would not even notice it is not Windows.
+[END R0818]
+
+[R0819 C 2026-03-07 parent=UNSPECIFIED speaker=6]
+BODY:
+Linux is just a kernel from Linus Torvalds. The operating systems that use this component are: Android, ChromeOS, CMC, WRT, Busybox, GNU...
+    
+      You can't compare whole operating system like modern Windows vs a kernel, it's dumb.
+[END R0819]
+
+[R0820 C 2026-03-08 parent=R0819 speaker=7]
+BODY:
+As long as Linux advocates maintain this attitude, one might conclude that ‘ordinary’ Windows users have no need to bother switching to Linux (or whatever suitable distribution you recommend).
+[END R0820]
+
+[R0821 C 2026-03-08 parent=R0819 speaker=8]
+BODY:
+You managed to provide a useless explanation and look arrogant by doing so. Kudos!
+[END R0821]
+
+[R0822 C 2026-03-07 parent=UNSPECIFIED speaker=9]
+BODY:
+Honestly, using Windows as a frequent Mac user makes it feel clunky and weird in many aspects. I use a lot fo FOSS apps so I would probably be in better hands than most Mac users.
+    
+      From my perspective having had to use Windows occasionally, if I was forced to use Windows and Linux, I would probably just use Linux as distros like Ubuntu/Mint would have enough people willing to help online that I would be ok. I don't game and I am relatively simple for the roots and I could branch out as long as I can be made aware of good alternatives. I like my Mac, but since Windows is annoying for me, I feel like I would rather put my annoyance into something FOSS oriented and away from the GAFAM
+[END R0822]
+
+[R0823 C 2026-03-07 parent=UNSPECIFIED speaker=10]
+BODY:
+It depends on what you use. Linux on it's own is far better and easier to use then Windows. But most programs are not designed for it. Your friend's experience is a good example of this. Currently I don't recommend Linux to many people, but I think it's a great hobby. Since it has a bunch of great OSs once you understand it. I've used Mint for over 5 years, Thankfully the few programs I use have Linux support.
+[END R0823]
+
+[R0824 C 2026-03-07 parent=UNSPECIFIED speaker=11]
+BODY:
+I’m watching the LinusTechTips video right now and its really interesting to me out the gate that the somewhat experienced user and the less experienced reddit user are doing fine but the guy who is approaching it as an average user is not. The lesson I think, use Reddit or use the forum for your distro.
+[END R0824]
+
+[R0825 C 2026-03-07 parent=UNSPECIFIED speaker=12]
+BODY:
+I tried to describe it to my friend as the following (I have to say that I’m from Germany and in my group of age pretty much everyone learned driving a car with Manual gear): „you learned to drive an automatic gear, but we both know, that driving manual is more fun, even if you need to make more effort than driving an automatic.“ And it seems that Most people seem to understand it that way 😀
+[END R0825]
+
+[R0826 C 2026-03-07 parent=UNSPECIFIED speaker=13]
+BODY:
+Linux has for a long time been easier to install than windows and it has for an even longer time been easier to use provided one chooses one of the "beginner" distributions. The main hurdle for a windows user is to unlearn windows habits like installing apps from the net and that drives are designated as a, b, c....
+[END R0826]
+
+[R0827 C 2026-03-07 parent=UNSPECIFIED speaker=14]
+BODY:
+I think depends highly on the individual usage profile, tech enthusiasm and spend potential.
+    
+      If you only use "mainstream" applications like web browsing, mail, taking notes, you could easily switch today. But then, you could as easily switch to a macbook for a vastly better user experience, and their use would not be impeded by Apples walled garden.
+    
+      imho, the strength of linux is its openness and heterogeneity. it would require giving up at least part of this strength to offer a platform that is standardized and uniform enough to capture the consumer market and, in consequence, the consumer. I don't think I want that for linux.
+[END R0827]
+
+[R0828 C 2026-03-07 parent=UNSPECIFIED speaker=15]
+BODY:
+I switched to Linux in 2007 but I have Autism, so I'm not a good example. My friend who introduced me to Linux has ADHD and anxiety I think, so he's not a good example, either. But to say that we're not normal would be highly offensive.
+    
+      I recommend Linux to everybody when it comes up in conversation, which is very rare IRL.
+[END R0828]
+
+[R0829 C 2026-03-08 parent=UNSPECIFIED speaker=16]
+BODY:
+Honestly the process of switching to Linux is easy in itself. Installing (and using) something like Linux Mint - which I would recommend to everyone who reads this and thinks about giving Linux a shot - is easier than Windows in my opinion. You burn the .iso file, which you download from your distro's website, to a USB with a software like Rufus or Ventoy, and boot from the USB. You then just have to click through a graphical installer that is easy to use, honestly easier than Windows because you don't have to de-select it spying on you 10 times (after which it spies on you anyways) or login with some online account, if you have ever installed Windows yourself.
+    
+      Using Linux isn't hard, but a bit different, you have to re-lean how some things work. For example you install software through a software manager that works like an App Store on your phone. All of this is graphical though, with distros like Mint you do not have to touch the terminal. If it is feasable to switch - I think - depends on the software that you use. For general use and gaming most software exists on Linux, for example Discord, Steam, and Spotify. Some games don't work due to their anti-cheat, you can check on ProtonDB.com (Steam) and AreWeAntiCheatYet.com (non-Steam) if your favourite games work.
+    
+      Microsoft Office doesn't work, but you can use the web browser version if that is enough for you. Alternatively most distros come with LibreOffice, an open source office suite that can also edit Word & Excel files. Adobe Software doesn't work either, but I would say this is just a good opportunity to get out of their anti consumer subscription bs. There are some great open source alternatives like Gimp or Krita for image editing, Kdenlive is a good video editing software, and Davinci Resolve works on Linux, too.
+http://ProtonDB.com
+http://AreWeAntiCheatYet.com
+[END R0829]
+
+[R0830 C 2026-03-08 parent=UNSPECIFIED speaker=17]
+BODY:
+Yes, I gave my sister a laptop with only Linux Mint on it like half a year ago now and she's used it daily for everything and says she absolutely loves it. I think as long as you don't listen to the general distro advice out there and instead pick something mundane like Mint then you'll generally have a good time as a Windows to Linux convert.
+    
+      Personally I've been using Linux since 2014 and it's way more approachable now than it ever has been before. Not to mention so many games and things just kinda work out of the box. It's pretty amazing really. Hell even my 55 year old father uses a Linux computer to browse the web and stuff now (I showed him how to use it of course).
+[END R0830]
+
+[R0831 C 2026-03-08 parent=UNSPECIFIED speaker=18]
+BODY:
+Yes acutally
+[END R0831]
+
+[R0832 C 2026-03-08 parent=UNSPECIFIED speaker=19]
+BODY:
+Nowadays I know a bit to mess around with it, but I was probably pretty average person with computer experience a few months ago and I really never ran into any major problems. Use a popular distro so it's easier to google answers to your questions, know things are different, do a little bit of research, be prepared for mistakes (use snapshots), don't jump in the deep end your first time swimming, and take precautions if you copy and paste code from random people or ai.
+[END R0832]
+
+[R0833 C 2026-03-08 parent=UNSPECIFIED speaker=20]
+BODY:
+Linux users are like the jehovahs witnesses of the tech community
+[END R0833]
+
+[R0834 C 2026-03-08 parent=UNSPECIFIED speaker=21]
+BODY:
+https://zorin.com/os/
+    
+      You'd be shocked how simple and smooth your experience can be
+https://zorin.com/os/
+[END R0834]
+
+[R0835 C 2026-03-08 parent=UNSPECIFIED speaker=22]
+BODY:
+The "windows just works" statement is always said with cognitive bias. I've used Windows for over 30 years as a gamer and enthusiast. I have tons of stories of spending hours troubleshooting issues with games that should by all rights "just work". Not to mention the reason I got into IT was because I had a penchant for fixing things that should "just work".
+[END R0835]
+
+=== THREAD t3_1yje5uy | root=R1124 ===
+
+[R1124 P 2026-12-12 parent=- speaker=1]
+TITLE: reporting in with first year
+EXTERNAL: https://i.redd.it/1z7jckm4277i1.png
+BODY:
+a year ago, after win11/ms nagged me a final time with its intrusiveness, i decided to finally try to switch to linux.
+    
+      bought a fresh nvm to try and test without any fear to destroy anything from my win installation. after some reading i boiled it down to bazzite and cachyos, bazzite was my first choice - immutable was a nice concept, but very soon i felt the limitations of it and not even after three days i installed cachy.
+    
+      well, and here we are, a year later - haven't really used my win11 drive since (i keep it updated though)
+    
+      i ran into way less problems than i anticipated, like 99.9% went smooth and worked. sure, i'm not a real amateur, using PCs for 30 years now and linux on servers (mostly ubuntu/debian), tried desktop linux on VMs a few times, but this was my first step into really using it on a daily basis as my main and i won't go back.
+    
+      (sorry, no ricing, i have mostly FF maximized or a game open, so no use for fancy stuff)
+[END R1124]
+
+[R1125 C 2026-12-13 parent=UNSPECIFIED speaker=2]
+BODY:
+Source for Wallpaper, please 😬
+[END R1125]
+
+[R1126 C 2026-12-13 parent=UNSPECIFIED speaker=3]
+BODY:
+Same here, I only use windows for games that require Kernel level Anti cheat
+[END R1126]
+
+[R1127 C 2026-12-12 parent=UNSPECIFIED speaker=4]
+BODY:
+What kind of limitations did you run into on Bazzite? (as in, what were you trying to do that you couldn't do as a result of the read-only root)
+    
+      just curious
+[END R1127]
+
+[R1128 C 2026-12-13 parent=UNSPECIFIED speaker=5]
+BODY:
+I'm in the same boat as you my system is nearing 10 months of usage. The hurdle for me, was regarding choosing what apps worked for my usecase and maintaining the system and just trying out what worked for me - did I really need windows apps running or could I do without? A lifesaver was when I began using chatgpts codex as a way of helping with the terminal. It's like having an autistic super expert willing to help you at all times, minor or major annoyances, just tell it to fix it, and it does it.
+[END R1128]
+
+[R1129 C 2026-12-13 parent=UNSPECIFIED speaker=6]
+BODY:
+Buenos días, cuando decís que puede haber problemas o dificultades a la hora de usar cachyOS, ¿a que os referís?, yo llevo con el medio año y todo lo que no he sabido hacer o he tenido dudas me lo ha hecho CLAUDE desde la terminal en segundos. No sé si se me escapa algo en cuando a seguridad o a configuración en si del sistema, cuando decís que es difícil o que tiene limitaciones pienso que algo se me escapa o hago mal, un saludo
+[END R1129]
+
+[R1130 C 2026-12-12 parent=UNSPECIFIED speaker=7]
+BODY:
+
+https://external-preview.redd.it/4GejJWQIOPx1s5j8Elck7reYm8lEwp2_dsDzBc5hakA.gif?auto=webp&s=c55dd6e33e79ed6b942153db15d589fb343eba1f
+[END R1130]
+
+[R1131 C 2026-12-13 parent=UNSPECIFIED speaker=8]
+BODY:
+Report back again in a decade ⏳
+[END R1131]

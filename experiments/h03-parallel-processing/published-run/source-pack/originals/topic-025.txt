@@ -1,0 +1,1986 @@
+
+=== THREAD t3_1yiebwl | root=R1963 ===
+
+[R1963 P 2026-12-11 parent=- speaker=1]
+TITLE: One week with Bazzite – and honestly, I'm never going back to Windows
+BODY:
+So, it's been about a week since I made the switch from Windows to Bazzite, and I thought I'd share my experience so far.
+    
+      First of all, I'm genuinely surprised by how much I'm enjoying this.
+    
+      My reasons for leaving Windows were a combination of things.I was getting increasingly tired of Windows and Microslop, the recurring issues with Windows updates and drivers, and the general system resource usage.
+    
+      I was also curious about Linux, especially when it came to gaming and streaming on Twitch.I'd experimented with a few Linux distributions in the past, but never seriously committed to one.
+    
+      Enter Bazzite.
+    
+      I've spent most of this first week installing the everyday applications I'm used to having on Windows, getting my setup sorted out, and doing some gaming.
+    
+      And wow. Just.. WOW.
+    
+      Some of the things that have impressed me the most:
+    
+        
+      
+      Gaming: The experience has been fantastic. I honestly didn't expect things to work this smoothly.
+    
+    
+      
+      Xbox games: This was a really pleasant surprise, too. I'm using Ferestre to run my Xbox Store games, and it actually works. Without a hitch! Being able to access and play games from my Xbox library on Linux is a pretty big bonus.
+    
+    
+      
+      Flatpak: Installing and managing applications has been surprisingly easy, when I'm not using the Bazzar.
+    
+    
+      
+      Hardware support: Almost everything has worked out of the box. I did run into some installation issues related to my NVIDIA RTX GPU, but once those were sorted out things have been running beautifully.
+    
+    
+      
+      Stability: The system feels solid and I've had a really positive experience so far.
+    
+    
+      
+      Resource usage: Even my idle system resource usage is lower than it was on Windows. That's something I really appreciate.
+    
+    
+      
+      There's definitely been a learning curve but that's actually part of the fun. I enjoy learning how things work under the hood, discovering new tools, and figuring out how to do things the Linux way.
+    
+      Do I miss Windows?
+    
+      Honestly, no. Not even a little.
+    
+      There are still a few things I'm working on finding proper replacements for.Video2X is one example, as I haven't found a solution I'm genuinely happy with yet.
+    
+      Looking ahead there are still plenty of things I want to explore.
+    
+      I haven't really got around to my AI-related stuff yet. I use AI tools for music production and creating artwork, and I'm looking forward to getting those workflows running on Bazzite as well.
+    
+      I also have some other creative applications to get sorted out, so there's still plenty to tinker with.
+    
+      And here's something I didn't expect to say after just one week:
+    
+      I didn't switch to Linux because I wanted a new hobby. I switched because I wanted an operating system that lets me use my computer the way I want.
+    
+      Bazzite has delivered on that expectation and then some.
+    
+      I'm genuinely impressed, and if my first week is anything to go by, I think I've found my new home.
+    
+      I'm never going back to Windows.
+    
+      Huge thanks to everyone involved in making Bazzite what it is today 🙏
+    
+      EDIT: I forgot to mention one rather ironic detail: I'm actually a former Microsoft technician. I've spent years working with Windows and the Microsoft ecosystem, which makes this switch to Linux somewhat interesting, even to me. 😂
+[END R1963]
+
+[R1964 C 2026-12-11 parent=UNSPECIFIED speaker=2]
+BODY:
+If I had known Linux was this easy, I would have switched years ago.
+    
+      Though my son (who is a computer science student and long-time linux bro) says I don't get my cult information packet until I install something called "Arch Linux."
+[END R1964]
+
+[R1965 C 2026-12-11 parent=R1964 speaker=1]
+BODY:
+Yeah, I hear ya' - feel just the same as you
+[END R1965]
+
+[R1966 C 2026-12-11 parent=UNSPECIFIED speaker=3]
+BODY:
+Xbox games: This was a really pleasant surprise, too. I'm using Ferestre to run my Xbox Store games, and it actually works. Without a hitch! Being able to access and play games from my Xbox library on Linux is a pretty big bonus.
+    
+    
+      If you're in the "Xbox ecosystem",you might also be interested in these:
+    
+        
+      
+      Nexus Launcher (similar to Ferestre)
+    
+    
+      
+      Greenlight
+    
+    
+      
+      XStreamingDesktop
+    
+    
+      
+      Better xCloud 
+    
+    
+      
+      
+      Flatpak: Installing and managing applications has been surprisingly easy, when I'm not using the Bazzar.
+    
+    
+      Yep,you'll install most apps through Bazaar (Flathub) and for the AppImages,no forget to use Gear Lever to integrate them into the system
+    
+      There are still a few things I'm working on finding proper replacements for.
+    
+      
+      Video2X is one example, as I haven't found a solution I'm genuinely happy with yet.
+    
+    
+      Video2X is available in AppImage format and you can also run it in a container (or Distrobox)
+    
+      
+      I haven't really got around to my AI-related stuff yet. I use AI tools for music production and creating artwork, and I'm looking forward to getting those workflows running on Bazzite as well.
+    
+    
+      If you're a dev,check Bazzite-DX
+https://github.com/domsvoboda/nexus-launcher
+https://flathub.org/es/apps/io.github.unknownskl.greenlight
+https://flathub.org/es/apps/io.github.Geocld.XStreamingDesktop
+https://better-xcloud.github.io/
+https://docs.bazzite.gg/Installing_and_Managing_Software/AppImage/
+https://flathub.org/es/apps/it.mijorus.gearlever
+https://github.com/k4yt3x/video2x#:~:text=Other%20distros%3A%20Video2X%2Dx86_64.AppImage%20on%20the%20releases%20page
+https://docs.video2x.org/running/container.html
+https://docs.bazzite.gg/Installing_and_Managing_Software/Distrobox/
+https://dev.bazzite.gg/
+[END R1966]
+
+[R1967 C 2026-12-11 parent=R1966 speaker=1]
+BODY:
+Thank you for this - really helpful, and will definitely check the Bazzite-DX.I mainly develop small apps for my Google Pixel for personal use, for instance right now I'm trying to make the best overall command center app for sending WOL, remote desktop, turning stuff like Sunshine on/off, etc. - hopefully soon it'll be my main entry to my secondary machine that is going to run Linux as well, when I get the last parts for it.
+    
+      I did try to run Video2X through a container, unfortunaely it's not able to run my custom GLSL shader, so that's kind of a dealbreaker for me, as I'm restoring old footage from when I was a kid, and such.
+    
+      I might look into the Nexus Launcher if Ferestre give me any grief - so far though it's been pretty solid.
+    
+      I already use Sunshine to stream the games to the livingroom Google TV Streamer - but that doesn't work with Xbox games, or..?I really don't want to do cloud game streaming, if I can avoid it, but if I need to I will check out the Better xCloud
+[END R1967]
+
+[R1968 C 2026-12-11 parent=R1967 speaker=3]
+BODY:
+I mainly develop small apps for my Google Pixel for personal use, for instance right now I'm trying to make the best overall command center app for sending WOL, remote desktop, turning stuff like Sunshine on/off, etc.
+    
+    
+      Maybe this app can give you some ideas
+    
+        
+      
+      Couchside
+    
+    
+      
+      NOTE: The entire project is open-source but the official app builds are 7-day trial
+    
+      
+      I did try to run Video2X through a container, unfortunaely it's not able to run my custom GLSL shader, so that's kind of a dealbreaker for me, as I'm restoring old footage from when I was a kid, and such.
+    
+    
+      If your GPU is AMD,would be something like:
+    
+      
+      docker run --gpus all -it --rm -v path/to/your/videos:/videos -v path/to/your/shader/folder:/shaders:ro ghcr.io/k4yt3x/video2x:latest -i /videos/input_file.mp4 -o /videos/output_file.mp4 -p libplacebo -w 3840 -h 2160 --libplacebo-shader /shaders/your_custom_shader.glsl
+    
+    
+      The other option would be to setup a container in Distrobox,follow the installation guide and then export the binary to Bazzite
+    
+      
+      I already use Sunshine to stream the games
+    
+    
+      Bazzite also lets you install an alternative:
+    
+        
+      
+      Punktfunk (check the plugins)
+    
+    
+       
+      
+      
+    
+      
+    
+      NOTE: The Android/iOS apps are paid but you can use Moonlight/Artemis without problems
+    
+      
+      I really don't want to do cloud game streaming, if I can avoid it, but if I need to I will check out the Better xCloud
+    
+    
+      Ignore them if you don't have an Xbox Series console for Remote Play
+https://github.com/emerytech/couchside
+https://github.com/emerytech/couchside#:~:text=Free%207%2Dday%20trial%20with%20every%20feature%20unlocked%2C%20then%20a%20one%2Dtime%20unlock%20(%244.99%20summer%20launch%20price).%20Prefer%20to%20build%20it%20yourself%3F%20The%20app%27s%20full%20source%20is%20right%20here%3A%20clone%20this%20repo%20and%20run%20it%20on%20your%20own%20device%20for%20personal%20use%20(see%20app/LICENSE)
+https://docs.video2x.org/running/container.html#:~:text=Make%20sure%20your,standard%2Dtest.mp4
+http://ghcr.io/k4yt3x/video2x:latest
+https://docs.video2x.org/building/linux.html
+https://punktfunk.unom.io/en/
+https://docs.punktfunk.unom.io/docs/plugins
+https://preview.redd.it/one-week-with-bazzite-and-honestly-im-never-going-back-to-v0-fezb1ccte07i1.png?width=1330&format=png&auto=webp&s=3a2c715edf8ae9e49aa1563571c26747a89018d3
+[END R1968]
+
+[R1969 C 2026-12-11 parent=UNSPECIFIED speaker=4]
+BODY:
+I've been now over one year Windows free because of Bazzite.  It hit the right balance for me between stability, low maintenance and driver updates.
+[END R1969]
+
+[R1970 C 2026-12-11 parent=R1969 speaker=1]
+BODY:
+That is actually also the vibe I'm getting with Bazzite, and if that is the case, well, then I'm home-free :)
+[END R1970]
+
+[R1971 C 2026-12-11 parent=UNSPECIFIED speaker=5]
+BODY:
+Being a former Microsoft Dev is the icing on the cake.
+[END R1971]
+
+[R1972 C 2026-12-11 parent=R1971 speaker=6]
+BODY:
+I first heard about it from my Microsoft dev friend who was using it lol
+[END R1972]
+
+[R1973 C 2026-12-11 parent=UNSPECIFIED speaker=7]
+BODY:
+have on my old gaming desktop and moved to cachyos for my primary desktop. both are great imho
+[END R1973]
+
+[R1974 C 2026-12-11 parent=R1973 speaker=1]
+BODY:
+My son also uses the computer for gaming on weekends, so I guess I'll stick with Bazzite for compatibility reasons.
+    
+      From what I understand competitive gaming should also be possible on Bazzite, either already or hopefully soon, depending on the game.
+    
+      But hey, one thing is certain - Linux has definitely converted me. I'm not going back to Windows! 😁
+[END R1974]
+
+[R1975 C 2026-12-11 parent=R1973 speaker=1]
+BODY:
+Question:My old PC hardware (I recently upgraded CPU and GPU) are being repurposed for running a Linux machine with the purpose of running a local AI agent, OBS stream machine, and running old retro games (MAME, Amiga emulation - only games I officially own, of course)
+    
+      Do you have any recommendations for a Linux distro to use for this - or should I just stay in the Bazzite ecosystem?
+[END R1975]
+
+[R1976 C 2026-12-11 parent=R1973 speaker=8]
+BODY:
+That's a catchy combo
+[END R1976]
+
+[R1977 C 2026-12-11 parent=R1973 speaker=9]
+BODY:
+Ive tested both recvently and was actually getting better frames (averaged) in Bazzite over Cachy (which i never expected).  And this is on Nvidia
+[END R1977]
+
+[R1978 C 2026-12-11 parent=UNSPECIFIED speaker=10]
+BODY:
+Question for you as I am a noob… regarding what you said about your xbox games, is there a way to buy GTA VI for xbox and play from Bazzite? Or do I have to pay for cloud gaming?
+[END R1978]
+
+[R1979 C 2026-12-11 parent=R1978 speaker=1]
+BODY:
+I honestly think you need cloud gaming, as the games I am able to play from the Xbox Store are restricted to the games that are official cross-platform play and/or bought on the PC Xbox store
+    
+      Maybe when the game is launched on PC you'd probably be able to run it as a "native" Xbox PC game through Ferestre
+[END R1979]
+
+[R1980 C 2026-12-11 parent=UNSPECIFIED speaker=11]
+BODY:
+I love it too but I found quite a few issues. My main now is the audio crackling.
+[END R1980]
+
+[R1981 C 2026-12-11 parent=R1980 speaker=1]
+BODY:
+I really haven't had any issues regardin audio, other than it took a bit of fiddling to figure out how to separate the HDMI audio output for  my secondary display  from the DP audio output for my primary display
+[END R1981]
+
+[R1982 C 2026-12-11 parent=UNSPECIFIED speaker=12]
+BODY:
+Is ferestre essentially like xodus?
+[END R1982]
+
+[R1983 C 2026-12-11 parent=R1982 speaker=1]
+BODY:
+I don't know xodus, unfortunately, so I can't say.But it's plug-n-play - just login with your Xbox account, and you're good to go.
+[END R1983]
+
+[R1984 C 2026-12-11 parent=UNSPECIFIED speaker=13]
+BODY:
+Very Good choice dude and i feel the same. I've switched for the same reasons since February !
+[END R1984]
+
+[R1985 C 2026-12-11 parent=UNSPECIFIED speaker=14]
+BODY:
+Welcome to the club.
+[END R1985]
+
+[R1986 C 2026-12-11 parent=UNSPECIFIED speaker=15]
+BODY:
+I use Bazzite on my main PC. I mostly went with Bazzite because I already use Fedora on everything else. I have to move a few things around but overall it works well.
+[END R1986]
+
+[R1987 C 2026-12-11 parent=UNSPECIFIED speaker=16]
+BODY:
+One of us! One of us!
+[END R1987]
+
+[R1988 C 2026-12-13 parent=UNSPECIFIED speaker=17]
+BODY:
+The biggest takeaway I have since switching to Bazzite is that Starfield is actually stable. Like holy fuck the solution to Starfield being a crash fest was Linux.
+[END R1988]
+
+=== THREAD t3_1wb36tv | root=R1421 ===
+
+[R1421 P 2026-09-08 parent=- speaker=1]
+TITLE: first time using linux as a daily driver, what is going on?!?!
+BODY:
+recently i got a new pc. its an old hp prebuilt from 2017, but to my suprise it actually came pre-installed with bazzite instead of windows! i was not too happy but i already have a steam deck, so im open to learning. it's gone pretty bad. idk if its the pc being a bit old or if its linux but opening any app or steam game takes way longer than normal, i think 3-4 minutes for a steam game and 1-2 minutes for an app like firefox. and plus, i checked and apparently im on bazzite version 43 which i believe is a little behind? and every time i turn the thing on i get a notification telling me "your system hasnt updated in over a month. try installing updates manually or rebooting the system." but idk how to install updates manually and restarting doesnt work??? and plus there's this weird "/" drive that's full for some reason and im lost to what the hell it is?? and i also really want the oxygen theme that i've been seeing thrown around but i have no idea how to install that either. help please???
+[END R1421]
+
+[R1422 C 2026-09-09 parent=UNSPECIFIED speaker=2]
+BODY:
+idk. Something about the whole thing smells fishy. I'd do a clean install with bazzite or windows or whatever suits you.
+[END R1422]
+
+[R1423 C 2026-09-09 parent=R1422 speaker=1]
+BODY:
+i dont really wanna do that because i've spent a whole lotta time setting this up and im still not done so. but if it comes to it i may have to end up doing that
+[END R1423]
+
+[R1424 C 2026-09-08 parent=UNSPECIFIED speaker=3]
+BODY:
+U can update in konsole (the command prompt box) type , ujust update , when it is done , restart
+    
+      https://docs.bazzite.gg/
+https://docs.bazzite.gg/
+[END R1424]
+
+[R1425 C 2026-09-09 parent=R1424 speaker=1]
+BODY:
+yep i did this i think it worked. but weirdly when it finished booting it sent me to a terminal every time i tried to turn it on. to stop it i had to go into the boot options (same thing to install linux, hit f9 over and over) and select fedora, specifically the second option under uefi options i think it was. it was strange but the thing  works as normal now so...
+[END R1425]
+
+[R1426 C 2026-09-09 parent=R1425 speaker=4]
+BODY:
+that’s the grub you are seeing i think? did you see ostree 0 and ostree 1?
+    
+      here you can go back and update if something breaks  ostree 1 is the previous and 0 current  if you don’t touch it it will automatically boot into recent and you don’t need to do anything just wait
+[END R1426]
+
+[R1427 C 2026-09-08 parent=UNSPECIFIED speaker=5]
+BODY:
+Go to the start menu. Type “konsole” and once you open the terminal, type “ujust update” without the quotes. It will update and prompt you to restart. That’s it. 
+    
+      The / is your OS folder, it’s red because you can’t delete it (I think) and is called the root directory. (I think) It’s very similar to MacOS or any other Unix operating systems.
+[END R1427]
+
+[R1428 C 2026-09-09 parent=R1427 speaker=1]
+BODY:
+oh good i havent ever used macos either. but i think i get what you mean, its like system32 on windows or something? its where everything installs
+[END R1428]
+
+[R1429 C 2026-09-08 parent=UNSPECIFIED speaker=6]
+BODY:
+“There’s this weird ‘/‘ drive”
+    
+      That gave me a good laugh
+[END R1429]
+
+[R1430 C 2026-09-09 parent=R1429 speaker=1]
+BODY:
+my knowledge on linux is the same as a speck of sand on the atlantic ocean floor so
+[END R1430]
+
+[R1431 C 2026-09-09 parent=R1430 speaker=7]
+BODY:
+Some info about that specific aspect: https://www.geeksforgeeks.org/linux-unix/linux-file-hierarchy-structure/
+    
+      edit: Beware though that Bazzite has some specialities because of its "immutable" system core, e.g. the "always full" root directory (the "weird '/' drive"). But these are just a few deviations from other Linux systems that shouldn't bother you as a normal user.
+https://www.geeksforgeeks.org/linux-unix/linux-file-hierarchy-structure/
+[END R1431]
+
+[R1432 C 2026-09-08 parent=UNSPECIFIED speaker=8]
+BODY:
+What are the specs like? Storage drive, CPU, etc. It'll help give an idea of what proportion of the slowness is just the hardware
+[END R1432]
+
+[R1433 C 2026-09-09 parent=R1432 speaker=1]
+BODY:
+i genuinely have no idea. it was a gift not a purchase, and that person that gifted it to me has had it for like 8-9 years iirc. all i do know is that it has a 1tb drive (idk whether its ssd or hdd) and an nvidia gpu. its an hp pavillion something something something, it has a green metallic hp logo. im used to going on task manager on windows to check, but this is linux so im lost.
+[END R1433]
+
+[R1434 C 2026-09-09 parent=R1433 speaker=8]
+BODY:
+These instructions assume you have the basic "recommended" flavour of Bazzite, that comes with a desktop environment called KDE, which is very similar to Windows. You may instead have Gnome, which is more similar to Mac OS, or you may have gaming mode, which includes KDE behind but boots you straight into Steam by default. If you have Gnome, the instructions are entirely invalid (i think). If you have gaming mode, you'll just need to find the option to switch to desktop mode before following the steps.
+    
+      For most of the basics (CPU, graphics card, memory), you can do essentially like in Windows. In the Start menu (not the real KDE name but the thing that opens when you press the Windows button), type "about" and you should get an option for "About this system" that will lead you to the settings and give you those.
+    
+      As for the storage, you will need to open the KDE Partition Manager. It's got a bunch of advanced things you can do in there, but you just want to look at the top left, where the model name(s) of your storage device(s) should be listed. Then googling that model name should tell you whether it's an SSD or a hard drive.
+[END R1434]
+
+[R1435 C 2026-09-09 parent=UNSPECIFIED speaker=9]
+BODY:
+It’s from 2017, so it’s pretty dated, but 1-2 minutes to open Firefox is a bit much. Even if the operating system was on a mechanical drive. If you launch the disks app and you should be able to click on the properties of you drive(s). Once you have the model number you can google to see what you are working with.
+[END R1435]
+
+[R1436 C 2026-09-09 parent=R1435 speaker=1]
+BODY:
+thanks for this! i found the drive its a toshiba dt01aca100. i know nothing about the stuff im looking at but google is my friend so thanks
+[END R1436]
+
+[R1437 C 2026-09-09 parent=R1436 speaker=9]
+BODY:
+That is a mechanical drive, so, super slow. Even in 2017 it was outdated. An SSD will speed things up a lot, but it’s not going to work miracles on a 10 year old PC either.
+[END R1437]
+
+[R1438 C 2026-09-08 parent=UNSPECIFIED speaker=10]
+BODY:
+Personally, I note what hardware devices/drivers are present then destroy all partitions and start from scratch, new or used
+    
+        
+      
+      Download the Bazzite ISO. You need to pick the hardware being used https://bazzite.gg
+    
+    
+      
+      Use this to format the USB drive: https://etcher.balena.io/ (dont use it in Windows)
+    
+    
+      
+      Use this to install the boot manager onto the USB:
+    
+    
+      
+      https://pendrivelinux.com/yumi-multiboot-usb-creator/#yumi-py
+    
+        
+      
+      Use that tool to add the ISOs you want
+    
+    
+      
+      During Bazzite setup, choose the KDE Plasma UI. That's needed to use the Oxygen theme:
+    
+      https://itsfoss.com/news/kde-plasma-oxygen-air-comeback/
+    
+      Later, make that boot USB with a few more Linux distros to try out - you can run them right off the USB, no install.  Try Linux Mint Cinnamon for all-purpose (Ubuntu-based), the Debian-based one called Linux Mint LMDE, and Tails (https://tails.net/install/index.en.html)
+https://bazzite.gg
+https://etcher.balena.io/
+https://pendrivelinux.com/yumi-multiboot-usb-creator/#yumi-py
+https://itsfoss.com/news/kde-plasma-oxygen-air-comeback/
+https://tails.net/install/index.en.html
+[END R1438]
+
+[R1439 C 2026-09-09 parent=R1438 speaker=1]
+BODY:
+wait huh why? is it to select kde because i think im using that already. its the one with the same layout as the steam deck's default desktop mode right? because thats what my computer looks like just with a bazzite logo in the taskbar instead of a steam deck logo and no return to gaming mode button on the desktop
+[END R1439]
+
+[R1440 C 2026-09-09 parent=R1439 speaker=10]
+BODY:
+Yup, SteamOS uses the KDE Plasma interface
+    
+      That said, keep in mind that SteamOS is based off of, that is to say it uses, the kernel by Arch Linux. Bazzite is using the Fedora Linux kernel. So if you wanted to download programs, just check which is compatible
+[END R1440]
+
+[R1441 C 2026-09-08 parent=UNSPECIFIED speaker=11]
+BODY:
+Join the discord for live help 
+    
+      Open console, ujust update to update the system, then just type reboot to reboot
+[END R1441]
+
+[R1442 C 2026-09-09 parent=UNSPECIFIED speaker=12]
+BODY:
+Copy your files to an external drive, then wipe the drives and do a clean install.
+    
+      Also, the full "/" drive is where the OS and other critical programs are.
+[END R1442]
+
+[R1443 C 2026-09-10 parent=UNSPECIFIED speaker=13]
+BODY:
+What are the specs? Gpu, cpu, ram, how old is it exactly? Also, have you updated the drivers? You shouldn't need to do it manually, but that's probably a big reason it's laggy. If it does take overly long to oprn anything, then doing a fresh install of bazzite could solve things; but that being said, it could also be the hardware is too low for the system; like trying to install Windows 10 on a system from 2010.
+    
+      Edit: Also, that directory will always show as full, it's a system only directory. Unlike windows, it splits the 3 primary directories up, and that particular one is everything the os needs to operate.
+[END R1443]
+
+[R1444 C 2026-09-10 parent=UNSPECIFIED speaker=14]
+BODY:
+Dire un portatile del 2017 , se dici che processore e scheda grafica ha può essere anche normale che ti va così lento se il pc é na monnezza
+[END R1444]
+
+[R1445 C 2026-09-10 parent=UNSPECIFIED speaker=15]
+BODY:
+Make sure you dont have any updates pinned. This happend to me and what was keeping my boot drive full. Google the commands to unpin and remove unused updates then run the update command afterwards
+[END R1445]
+
+[R1446 C 2026-09-10 parent=UNSPECIFIED speaker=16]
+BODY:
+Sounds like you're using a HDD as your main drive. I suggest getting a SSD if you can (probably a sata 2.5in drive) then install latest version of bazzite and migrate all of your files over to it. That should make it butterly smooth
+[END R1446]
+
+=== THREAD t3_1wjvghe | root=R0385 ===
+
+[R0385 P 2026-09-18 parent=- speaker=1]
+TITLE: Quick 1 Month Review of Linux mint as a lifelong Windows User
+BODY:
+My Home screen setup
+    
+      This will be quick review with some recommendations for my Linux Mint Cinnamon Edition Version 23
+    
+      My background : Lifelong windows user, never even touched any other operating system on desktop, not even mac. I mainly used to use my laptop for Youtube, Netflix and maybe a little bit of Valorant.
+    
+      Why I switched : My gaming laptop with 16GB RAM and Ryzen 5 4600H and GTX 1650Ti was struggling to search for files....and open search menu, searching for  application on search menu was taking 3 minutes, also my PC could barely run Valorant even on  the lowest settings.
+    
+      Why Mint : I like reliable stuff (I drive a Honda and I love my Honda), I literally searched "Most reliable Linux Distro" and mint came up everywhere
+    
+      Installation Process : EVEN SIMPLER THAN FRIKIN WINDOWS, it took me less time to install linux mint than it took me to do a fresh install of windows (I tried formatting my laptop before completly moving over to windows). Installation was super simple and it also installed a lot of good to have applications which I would have struggled a lot to install on my own.... EVERYTHING JUST WORKSS!! I didnt have do click the terminal a single time during my initial installation and i loved it, i was done within 30 mins, I liked the useful tips which were given during install, i would have never figured how good Libre Office was, if it was not mentioned in the carousel during installation (Later i switched to OnlyOffice because the UI is very similar to Windows.)
+    
+      Mint Review : Honestly a plesant suprise, 80% of the stuff works at par with windows or better than windows.Pros :
+    
+        
+      
+      Super fast searching for files and apps across the os and everything just works
+    
+    
+      
+      Everything just works... no crashes, no reboots required, no restarts etc
+    
+    
+      
+      Most applications run faster than windows
+    
+    
+      
+      RAM consumption has reduced by 7-10GB
+    
+    
+      
+      Laptop runs cooler and quiter (I had to tweak AMD CPU configurations a little but it was doable)
+    
+    
+      
+      I know linux community doesnt like LLMs much but they realllly help out a rookie like me initially and unironically my Co pilot was able to solve my linux queries faster than it ever solved any of my windows queries (Your own LLM likes linux ....Microsoft)
+    
+    
+      
+      Prices are cheaper,...? I dont know why but prices on Amazon are cheaper than what i get on Windows and Android even for the same items and same account
+    
+    
+      
+      I cannot play valorant
+    
+    
+      
+      I have started playing indie games like Factorio on Steam
+    
+    
+      
+      STEAM frikkin works so well
+    
+    
+      
+      I do use selenium and Java for practicing work related stuff and all of that works flawlessly
+    
+    
+      
+      OnlyOffice works like a charm, honestly even better than the Microsoft office suite
+    
+    
+      
+      Google chrome and all the extensions work out of the box very reliable
+    
+    
+      
+      I felt a certain way when i saw the unzipping speeds on linux.
+    
+    
+      
+      TickTick application also works very well
+    
+    
+      
+      Cons:
+    
+        
+      
+      Why cant i install applications on my Harddrive? I am forced to install everything on my 256GB SSD, I mean linux apps are small in size and I have about 190GB left after installing everything I need but still... my HDD sits empty with just a few photos and videos
+    
+    
+      
+      The toolbar is a mess on mint, I liked the windows one much better, why do i need to add an applet just to see what applications are open
+    
+    
+      
+      Also the applet for Wifi and Battery is also a mess, why is the bluetooth applet also not a part of the same
+    
+    
+      
+      If i use a secondary monitor, my icons wont slide over to the another monitor, nor will the app appear as open in the other monitor.
+    
+    
+      
+      I hate the concept of panel Edit mode, the drag and drop UI of windows is much better
+    
+    
+      
+      The menu works but the UI and forced segregation of apps is unnecessary and I cant even figure out a way to remove it
+    
+    
+      
+      I cannot play valorant
+    
+    
+      
+      I cannot just add icons on the desktop as simply as windows.
+    
+    
+      
+      What is flatpak, canon conical, etc, I just stick to the software manager for now
+    
+    
+      
+      Wallpapers need work to be applied, they get streched weirdly if they are not exactly in 16:9
+    
+    
+      
+      This was my short review of linux mint, honestly considering the fact that I am not paying anything for this software so I should'nt be complaining much but I would really would'nt mind paying 10-20$ for a OS like this, I have my squabbles about the UI but I think it can be fixed
+    
+      Verdict : I am sticking for now, I dont see myself going back to windows as 99% of my workflow just works fine or better in linux mint
+[END R0385]
+
+[R0386 C 2026-09-18 parent=UNSPECIFIED speaker=2]
+BODY:
+Why cant i install applications on my Harddrive? You can..your hardrive partition must be mounted on a directory with read/write access and you need to add an executable directory to your path,
+[END R0386]
+
+[R0387 C 2026-09-19 parent=R0386 speaker=1]
+BODY:
+I just could not do it , even basic stuff like chrome wont install even after mounting via the disks application
+[END R0387]
+
+[R0388 C 2026-09-18 parent=UNSPECIFIED speaker=3]
+BODY:
+Why cant i install applications on my Harddrive?
+    
+    
+      You can. Don't do it. You really need to know what you are doing if you venture outside the Linux File System, and if you really know what you are doing you would know not to even consider doing something like this.
+    
+      Linux File System is a hierarchical system where everything is resides in its proper place. This ensures the system knows where to find everything, eliminates duplication of files, etc.
+    
+      An exception are the “containered” packages (Appimages, flatpaks, Snaps). These can outside the LFS standard. I use a lot of Appimages, and all of them reside on separate physical drive from my Linux system.
+    
+      
+      I hate the concept of panel Edit mode, the drag and drop UI of windows is much better
+    
+    
+      This suggests you are using Cinnamon, and this is one thing I dislike about it. Fortunately for me it isn’t something I do or have to do often.
+https://tecadmin.net/linux-file-system/
+[END R0388]
+
+[R0389 C 2026-09-19 parent=R0388 speaker=1]
+BODY:
+Also I can manage just fine with 256GB storage for now, current linux reminds me of windows XP days when 128 GB storage was massive and you could fit all your apps within 64gb with windows
+[END R0389]
+
+[R0390 C 2026-09-19 parent=R0388 speaker=1]
+BODY:
+My friend who uses Mac explained me how the file system works, apparently file systems on linux are  similar to that on a mac
+[END R0390]
+
+[R0391 C 2026-09-18 parent=UNSPECIFIED speaker=4]
+BODY:
+The apps not sliding over to your other monitor, right click on your desktop then go to I think it's display settings and move the second monitor to the correct position. I've never had problems nothing applications between windows
+[END R0391]
+
+[R0392 C 2026-09-18 parent=UNSPECIFIED speaker=5]
+BODY:
+The OP's comment about Amazon prices being cheaper when you're browsing from Linux is intriguing. Presumably the website is looking at your User-Agent, which would probably differ between Windows in Linux, even if you're using the same browser.
+    
+      But it's strange that it would do that when, as the OP noted, the account didn't change.
+[END R0392]
+
+[R0393 C 2026-09-19 parent=R0392 speaker=1]
+BODY:
+I have been researching that, iOS is most expensive and comparable to Windows, Android is cheaper, Linux is the cheapest yet
+[END R0393]
+
+[R0394 C 2026-09-19 parent=R0393 speaker=1]
+BODY:
+provided the price difference is not massive, but it is there nonetheless
+[END R0394]
+
+[R0395 C 2026-09-18 parent=UNSPECIFIED speaker=6]
+BODY:
+Ohhh, man .... after reading your cons list ..... you would so love kde. 🙂
+    
+      Here is an idea, maybe for later down the line: install LMDE
+      
+    , ditch cinnamon, install kde with wayland
+      
+    , slap in a liquorix kernel
+      
+    , enjoy. 😉 Don't get me wrong, mint is good enough as it is, but kde vs cinnamon is a vast qol improment, imo.
+/search/?q=linux+mint+LMDE+edition&cId=6935b588-e0e2-4722-925f-983638308eab&iId=948d154f-6c85-4a68-b155-552a1d1812e6
+/search/?q=linux+mint+wayland+display+server&cId=5ad0aa44-6b0a-471f-a5a6-a8eda8e29be8&iId=1d1ef4f6-2f30-42dc-adf4-2c00625b62bd
+/search/?q=linux+mint+liquorix+kernel&cId=7c160a28-6b9a-495e-879b-9586e057cb37&iId=9a88d65e-404b-4e46-a17d-c347951b33ed
+[END R0395]
+
+[R0396 C 2026-09-18 parent=R0395 speaker=1]
+BODY:
+What is KDE? is it a distro?
+[END R0396]
+
+[R0397 C 2026-09-18 parent=UNSPECIFIED speaker=7]
+BODY:
+Searching files for a 3 minutes? Did you turn off indexing? Or how many files you had in one directory? Thousands? Or what disk you use? HDD 5400rpm or at least regular SATA SSD?
+[END R0397]
+
+[R0398 C 2026-09-19 parent=R0397 speaker=1]
+BODY:
+I have massive selenium and java projects, which often have thousands of files
+[END R0398]
+
+[R0399 C 2026-09-19 parent=R0397 speaker=1]
+BODY:
+I used to read my SSD, also one more issue on windows i failed to mention.
+    
+      suppose i search of a item named car on windows...
+    
+      it will return a list of items that contain the word car in a random order it finds it in, for example the entries will look like
+    
+      Metrocar Carrington Career
+    
+      and so on and in the middle somewhere eventually I'll get Car...
+    
+      on linux i get
+    
+      Car Career Carrington Metrocar
+[END R0399]
+
+[R0400 C 2026-09-19 parent=UNSPECIFIED speaker=8]
+BODY:
+For the app to appear open in other monitor:Right click your Grouped Window List applet on panel -> Applet Preferences -> Configure
+    
+      Then in the General Behavior section select show windows "From all monitors".
+    
+      Repeat for other monitor's Grouped Window List applet settings too
+[END R0400]
+
+[R0401 C 2026-09-19 parent=R0400 speaker=1]
+BODY:
+let me try that
+[END R0401]
+
+[R0402 C 2026-09-18 parent=UNSPECIFIED speaker=9]
+BODY:
+/forums.linuxmint.com is your friend.
+[END R0402]
+
+[R0403 C 2026-09-18 parent=UNSPECIFIED speaker=10]
+BODY:
+If you want your applications on your hdd, move /home to your hdd.  It is better this way anyway, because if something happens to the OS, you just re-install the OS back to the SSD and re-point it to your /home directory on your hdd and it is like it didn't happen.  There are some very good step by step tutorials on YouTube of how to do this.
+[END R0403]
+
+[R0404 C 2026-09-18 parent=UNSPECIFIED speaker=11]
+BODY:
+Here's my review.
+    
+      Pros
+    
+      Excellent in every way
+    
+      Cons
+    
+      I feel stupid for not switching years ago
+[END R0404]
+
+[R0405 C 2026-09-19 parent=UNSPECIFIED speaker=12]
+BODY:
+The Amazon price difference is really, really interesting. Hadn't even thought to check that.
+[END R0405]
+
+[R0406 C 2026-09-25 parent=UNSPECIFIED speaker=13]
+BODY:
+i just switched from bazzite to mint and mint seems a lot better and less restricting so now i'm dual booting mint and windows 11 on 2 separate drives to keep it simple.
+[END R0406]
+
+[R0407 C 2026-10-02 parent=UNSPECIFIED speaker=14]
+BODY:
+The menu and Taskbar, all is selectable. Try the Cairo dock.
+    
+      Or the simple way, the menu is an "Applet".
+[END R0407]
+
+[R0408 C 2026-09-19 parent=MISSING:t1_pan0ahg speaker=1]
+BODY:
+I am using the original cinnamon desktop that came with mint, i just changed the theme
+[END R0408]
+
+=== THREAD t3_1tp59yl | root=R0567 ===
+
+[R0567 P 2026-05-27 parent=- speaker=1]
+TITLE: I’ve been a diehard macOS user for 37 years — just made the switch to Linux Mint
+EXTERNAL: https://www.reddit.com/gallery/1tp59yl
+BODY:
+Long post ahead.
+    
+      I’ve been using macOS since before it was OS X, when it was still called System 7. Over the years I have owned over 30 Macs from many generations. I still use macOS at work, and many apps I love to death are still on it so I know I won’t be giving it up fully anytime soon.
+    
+      But for my home computer use I have fully switched to Linux Mint Cinnamon, and I couldn’t be happier right now. I have dabbled with different Linux distros over the years but it never stuck because learning terminal commands beyond the super basics seemed too hard and complicated and intimidating to me. So after these brief flirtations I would always return to the familiar world of macOS.
+    
+      My current exploration of Linux Mint started because someone at work was giving away a free 21.5-inch iMac (2014) with 8GB of RAM and a 1Tb Fusion Drive. I took it, figuring I could use it as a server or something. But it was super slow. Even just rebooting or launching Safari took many minutes. After a while I got fed up and stuck it under my desk to gather dust. Some months later I heard about Linux Mint XFCE and wondered if it might breathe new life into that old iMac. So I downloaded LMXFCE and used Balena Etcher to make a bootable flash drive. Installed it to the base iMac, and proceeded to be quite impressed at how much faster and more useful it seemed than macOS on that older hardware. It still was no speed demon; Linux Mint was running off a 2014-laptop class 5400 rpm spinning disk hard drive and only had 8GB of ram. But it was useable and afforded access to modern, updated web browsers.
+    
+      That inspired me to look for a larger, better Mac in Craigslist to install Linux Mint to and get a better feel for it. I found a guy selling a 2012 iMac 27-inch with 16Gb of RAM and a 750 Gb SSD, a config that must have cost a cool $4k back in 2012, now selling for $150. Installed Linux Mint Cinnamon to that iMac and wow, that impressed me even more. Modern OS, very clean, big 27-inch display, running Linux Mint from SSD. This now converted a 14-year-old iMac into a proper workstation for daily non-pro computer use. I installed Chromium browser with ublock ad blocker, Feishin to play my Navidrome music library, VLC for videos, and Guake Terminal for instant access to a terminal shell by pressing F12. Everything felt fast and responsive and smooth enough for regular computer use. That old 27-inch iMac is now my current main desktop workstation at home. Linux Mint Cinnamon provides everything I need in a useful desktop OS, nothing I don’t need.
+    
+      There was one more piece to the puzzle: a portable, lightweight Linux Mint device for doing Terminal stuff or managing my Homelab from the couch or on trips. Back to Craigslist I went, and found someone selling a 2019-era Lenovo Thinkpad X1 Carbon Gen7 with 16Gb of RAM and 256Gb SSD, Intel i5 quad-core processor, 14-inch FHD display, carbon fiber + magnesium alloy body. Only 2.4 lbs and 0.6 inches thick. My research said these models were prized as excellent Linux Mint portables, and the keyboard was famous for being one of the best to type on in a laptop. The price seemed really cheap, so I pulled the trigger on that X1 Carbon. As soon as it arrived I immediately erased Windows 11 and installed Linux Mint on the main SSD. This has now become my default portable. I have a MacBook Pro M4 from work, but at home I much prefer to use my Linux Mint X1 Carbon as a super light MacBook alternative. It’s light enough to carry anywhere.
+    
+      That’s my Linux Mint Journey so far. Happy to be here.
+    
+      TL; DR: Mac user of 37 years now switched to Linux Mint Cinnamon for home computer use, couldn’t be happier.
+[END R0567]
+
+[R0568 C 2026-05-27 parent=UNSPECIFIED speaker=2]
+BODY:
+Zorin
+      
+     is also a very comfortable transition from mac os
+/search/?q=Zorin+OS+macOS+transition&cId=8e0a6e90-697b-4f5d-98d8-788f62535e7d&iId=c07a2851-7ba5-4ee7-81c6-ac2954cbe6c9
+[END R0568]
+
+[R0569 C 2026-05-27 parent=R0568 speaker=1]
+BODY:
+Ah, well, see I’ve got a 21.5-inch 2014 iMac that I can use as a test bed for distro hopping
+      
+     and checking out recommendations like this. Thanks! ;)
+/search/?q=distro+hopping+Linux&cId=4fba8d65-9f61-4063-8ea9-96bfbe1b331e&iId=a4af86ca-df18-41c3-800f-78747cfe8c64
+[END R0569]
+
+[R0570 C 2026-05-27 parent=UNSPECIFIED speaker=3]
+BODY:
+I'm a pre-Mac Apple II user from the mid 1980s and now prefer Linux Mint and Windows IoT LTSC over MacOS.
+[END R0570]
+
+[R0571 C 2026-05-27 parent=R0570 speaker=1]
+BODY:
+Welcome, fellow traveler from the 80's "fight back for the Mac" days! We true believers who bleed six colors if you cut us open have to stick together. ;)
+[END R0571]
+
+[R0572 C 2026-05-27 parent=UNSPECIFIED speaker=4]
+BODY:
+Mint looks like it belongs on an iMac, so clean and such a high end screen.
+    
+      FWIW you can pull the Fusion drive and use an adapter board to mount a regular SSD + normal SATA spinning drive if you want, it's a weird connector but it's some sort of standard, I think the adapter cost me about £10.
+[END R0572]
+
+[R0573 C 2026-05-27 parent=R0572 speaker=1]
+BODY:
+Thanks, that’s awesome! I just connected an external SanDisk 1TB SSD to the 21.5 inch iMac and now it’s purring like a kitten. :)
+[END R0573]
+
+[R0574 C 2026-05-27 parent=UNSPECIFIED speaker=5]
+BODY:
+When you were a Mac user did you embed yourself in Apple's services and apps ecosystem (photos, facetime, iCloud etc). If so, how did you manage the transition away from this?
+    
+      I'm not an Apple user, but I have relatives who are. When I've suggested putting Linux on their ageing/slowing Macs their main concern is losing access to some Apple services/apps - especially Apple Photos.
+[END R0574]
+
+[R0575 C 2026-05-27 parent=R0574 speaker=1]
+BODY:
+It's a good question, with no easy answer. If someone is locked in to the ecosystem because they use and rely on those services every single day, in ways big and small, overtly and underneath the surface, then transitioning away is a big challenge for most non-techie people.
+    
+      In my case, I have been exploring the world outside of the walled garden for quite some time now. Instead of an iPad, I chose to get a Samsung tablet. Which required me to research ways of bridging the gap across platforms.
+    
+      - Use Dropbox instead of iCloud for files so they can be accessed from whichever platform.
+    
+      - I stopped using the Apple Notes app and started using Joplin so that I could have my notes accessible across different platforms and devices, synced via Dropbox and encrypted for security and privacy.
+    
+      - I set up an Ubuntu Homelab so that I could experiment with self-hosted services such as Jellyfin (media server), Navidrome (music server), and Immich (open source Photos alternative). I still take photos on my iPhone, an they still sync to my iCloud Photo library. But I also sync my Photos to my Immich Photo library on my Homelab, and that way I can access my photos from other platforms and devices.
+    
+      - Navidrome is also a really nice alternative and change of pace from the Music app, and gives me access to obscure music that simply isn't available on music streaming platforms.
+    
+      - Right now one big gap for me is that I love the Pixelmator Pro image editor on the Mac, and I am still searching for a suitable Linux alternative. GIMP just doesn't cut it for me, so far. But the search continues.
+    
+      So is it possible to find open source alternatives to familiar services within the ecosystem? Yes, but it takes quite a bit of research and extra work. One of the big advantages of the ecosystem is how seamless it is, how frictionless and smoothly it all just works. You can get close to that in the Linux world, but some services are easier to find alternatives for than others.
+[END R0575]
+
+[R0576 C 2026-05-28 parent=UNSPECIFIED speaker=6]
+BODY:
+I just installed LMDE7 on a iMac (Retina 5K, 27-inch, Late 2015) I was given for free by my neighbor just to take it off his hands. It’s a beautiful display, the only problem with it is that its 1 Tb disk is a spinning harddrive and I don’t know if it’s possible to replace it with an SSD. Also, the wireless Apple keyboard only works once I am logged in so I need another keyboard to do that.
+[END R0576]
+
+[R0577 C 2026-05-28 parent=R0576 speaker=1]
+BODY:
+It's very possible to add an SSD to this model:
+    
+      https://www.ifixit.com/Guide/How+to+Add+An+SSD+To+The+27-Inch+iMac+(Late+2015)/67309
+https://www.ifixit.com/Guide/How+to+Add+An+SSD+To+The+27-Inch+iMac+(Late+2015)/67309
+[END R0577]
+
+[R0578 C 2026-05-28 parent=UNSPECIFIED speaker=7]
+BODY:
+Since you like MacOS I feel like you would love Pop_OS Cosmic
+[END R0578]
+
+[R0579 C 2026-05-28 parent=R0578 speaker=1]
+BODY:
+Thanks! I'll add it to the list of distros to check out. :)
+[END R0579]
+
+[R0580 C 2026-05-28 parent=UNSPECIFIED speaker=8]
+BODY:
+Welcome you still have brew though not everything's avalible
+[END R0580]
+
+[R0581 C 2026-05-28 parent=UNSPECIFIED speaker=9]
+BODY:
+i have 2 mac minis and 3 macbook pros running mint ❤️👍
+[END R0581]
+
+[R0582 C 2026-05-28 parent=R0581 speaker=1]
+BODY:
+Wow, that's a lot of Macs! What are the specific tasks for each one in your fleet?
+[END R0582]
+
+[R0583 C 2026-05-27 parent=UNSPECIFIED speaker=10]
+BODY:
+I also have a 2012 27" imac gathering dust. Maybe I'll refresh it with some Mint.
+[END R0583]
+
+[R0584 C 2026-05-27 parent=R0583 speaker=11]
+BODY:
+do it!! i have a 2013 27" with kubuntu on it and it's a glorious multimedia machine.  running games might be tough with the super old graphics cards in them but it'll eat up pretty much anything else you throw at it.  just shoot for an SSD if you can, external if need be.
+[END R0584]
+
+[R0585 C 2026-05-27 parent=UNSPECIFIED speaker=12]
+BODY:
+ThinkPad
+      
+     and Linux is chef's kiss
+/search/?q=ThinkPad+Linux&cId=5d8797b9-d00b-4f70-bb7b-8eb37c864fe2&iId=954afd5e-da90-456b-8aac-0f0517067f38
+[END R0585]
+
+[R0586 C 2026-05-27 parent=R0585 speaker=13]
+BODY:
+I have a P52 and a P14s gen 5 both running LMDE 😁
+[END R0586]
+
+[R0587 C 2026-05-27 parent=UNSPECIFIED speaker=14]
+BODY:
+I've still got my M1 Mac, but abandoned it and went to using Linux Mint. I'm beginning to find MacOS irritating and awkward to use of late and using US tech is also a factor in switching.
+    
+      I used Ubuntu for a while twenty years ago, so it was still familiar.
+[END R0587]
+
+[R0588 C 2026-05-28 parent=UNSPECIFIED speaker=15]
+BODY:
+Interesting to hear someone moving from mac. I moved from windows after they were complaining that i wasnt paying enough for the server they were uploading my stuff to without my consent.Ive migrated to linux since and its a breath of fresh air. Feels like how windows used to be when it was good and the customization is limitless.
+    
+      Didnt think mac users would have an excuse to switch so its interesting to hear. Never liked mac personally.The main OS players systems turning to sludge over time seems purposeful. I dont think i will ever go back.
+    
+      AI for all its faults does pretty good for queries so i can ask whatever annoying question that has been asked a thousand times (or never) and nobody gets annoyed, and gaming on linux has improved a lot recently.
+    
+      Its a good time to switch.
+[END R0588]
+
+[R0589 C 2026-05-27 parent=UNSPECIFIED speaker=16]
+BODY:
+Yeah I used macs for like 5 years, it was nice but very expensive. Now I am linux user for many years even profesionaly with all my work. I can do everything I want on linux and if ther is something I need proprietary app I have a windows virtual machine for that which I use only once a year now. I have an old thinkpad x270 as a daily machine it is super fast with xubuntu and xfce I love to work on it. It just works. And it is super cheap.
+[END R0589]
+
+[R0590 C 2026-05-27 parent=UNSPECIFIED speaker=17]
+BODY:
+One of us!
+[END R0590]
+
+[R0591 C 2026-05-27 parent=UNSPECIFIED speaker=18]
+BODY:
+Last year I bought a cheap (almost not used) iMac 27" Retina from late 2015 with 24 Gb RAM. I added 1 Tb Nvme for my Linux Mint and kept the original 1 Tb drive for backup.
+[END R0591]
+
+[R0592 C 2026-05-27 parent=UNSPECIFIED speaker=19]
+BODY:
+I've made a few Mac purchases over the years. I'd be a whole lot richer if I'd sunk that money into Apple stock instead, LOL.
+[END R0592]
+
+=== THREAD t3_1ugznel | root=R1657 ===
+
+[R1657 P 2026-06-27 parent=- speaker=1]
+TITLE: My First 100 Days on Linux
+EXTERNAL: https://i.redd.it/o9bqfqci2t9h1.png
+BODY:
+I was primarily inspired by the LTT Linux Challenge, along with the recent improvements to NTSYNC, gaming performance, and compatibility with my GPU, to finally make the switch from Windows to Linux. I chose CachyOS.
+    
+      And I've got to say... wow.
+    
+      I actually tried Linux about a year ago, starting with Bazzite back when I still had my RTX 3070. My experience wasn't great. Most games had heavy stuttering, performance was poor, and I ran into enough issues that I ended up deleting the partition and going back to Windows after only a short time.
+    
+      This time was completely different.
+    
+      I boot my PC, click Play, and games just work. Performance has been almost identical to Windows from my admittedly rough testing. I really like how straightforward the whole system feels. Whenever I want to update, I click the little Cachy update icon on my second monitor, let it do its thing for a minute or two, maybe reboot if there's a kernel update, and then I'm right back where I left off.
+    
+      I did keep a separate 500 GB SSD with Windows installed, though. Linux is my daily OS, and around 90% of the games I play work perfectly, but my friend group likes jumping between lots of different games. Some of them still use kernel level anti cheat or anti cheat systems that simply don't work on Linux.
+    
+      So far those have included:
+    
+        
+      
+      Escape from Tarkov
+    
+    
+      
+      League of Legends
+    
+    
+      
+      Valorant
+    
+    
+      
+      Arena Breakout
+    
+    
+      
+      Rainbow Six Siege
+    
+    
+      
+      For those games, I simply made a shortcut in KDE that reboots directly into my Windows installation. It's a pretty painless workaround.
+    
+      Ironically, the few times I've had to switch back to Windows reminded me why I left in the first place.
+    
+      I'd reboot into Windows, immediately get hit with a mandatory update, and sit there watching spinning dots for five minutes before I could even use my PC. Then I'd want to add a startup application, only to realize it's somehow more awkward than doing the exact same thing in KDE. OBS would randomly stop working, AMD Adrenalin's ReLive wouldn't work properly, and after I finally finished playing and shut the PC down... another update screen.
+    
+      Seriously?
+    
+      So far I haven't had any issue on CachyOS that I'd call game breaking or OS breaking.
+    
+      The biggest problem I had happened about 20 days in. I changed my system font, and somehow broke KDE's Fonts settings page. It would instantly crash every time I opened it. Thankfully, it wasn't difficult to fix with a bit of troubleshooting and a few GPT prompts.
+    
+      I've also run into a handful of Proton related issues, but that's more on Valve than the distro itself, and several of the problems I originally encountered have already been fixed through updates.
+    
+      That's probably my favorite thing about Linux so far.
+    
+      Updates actually feel meaningful.
+    
+      On Windows, updates usually feel invisible unless they break something. On CachyOS, I regularly notice small improvements, whether it's a new feature, smoother frame times, better stability, or just little quality of life changes. It feels like the platform is constantly moving forward.
+    
+      Overall, after 100 days, I have no reason to switch back to Windows full time.
+    
+      I'm genuinely happy with the move, and I'm excited to see where Linux gaming is another six months from now. Development moves so quickly that looking back even half a year already feels ancient.
+    Games I've Played
+        
+      
+      Warframe
+    
+    
+      
+      SPT (Single Player Tarkov)
+    
+    
+      
+      Path of Exile 2
+    
+    
+      
+      Rocket League
+    
+    
+      
+      Deadlock
+    
+    
+      
+      Cyberpunk 2077
+    
+    
+      
+      Garry's Mod
+    
+    
+      
+      Cult of the Lamb
+    
+    
+      
+      Terraria (Vanilla and Modded)
+    
+    
+      
+      Counter-Strike 2
+    
+    
+      
+      Forza Horizon 6
+    
+    
+      
+      Wuthering Waves
+    
+    
+      
+      Zenless Zone Zero
+    
+    
+      
+      Honkai: Star Rail
+    
+    
+      
+      Arknights: Endfield
+    
+    
+      
+      Project Zomboid
+    
+    
+      
+      Schedule I
+    
+    
+      
+      Cities: Skylines II
+    
+    
+      
+      Diablo IV
+    
+    
+      
+      Dead by Daylight
+    
+    
+      
+      Civilization VI
+[END R1657]
+
+[R1658 C 2026-06-27 parent=UNSPECIFIED speaker=2]
+BODY:
+Yay, I finally installed CachyOS
+      
+     on my last gaming PC it took me 20 minutes to download, boot key, disable secure boot, install and tadaa.
+    
+      Installed yay, tjen steam and tada could play without issues.
+    
+      I think you've expereinced faster reload times in Warframe as btrfs
+      
+     or ext4 are way better than ntfs
+/search/?q=CachyOS+Linux+gaming&cId=56c0614a-fc9e-418d-a380-96b16c751016&iId=4892aa71-825d-4e69-a27e-a82ab8f81696
+/search/?q=btrfs+Linux+gaming+performance&cId=2f395522-e7b3-44fb-be95-fccc5e34a97d&iId=b7a170d3-67ae-4221-b532-b9f10ed33c1b
+[END R1658]
+
+[R1659 C 2026-06-27 parent=R1658 speaker=1]
+BODY:
+All of my games are installed on the 2TB ext4 SSD listed in the fastfetch in the install, the boot drive i only use for programs and some small storage, and the 2 hard drives (1TB each) i  use for bulk storage that i can share between windows and Linux.
+    
+      and yeah, people often joke that it takes 200 terminal commands to install a browser but honestly, installing Cachy takes WAYYY less time than it does to install Windows, like i wanted  to switch another one of my Windows PCs that i have to Cachy, i plugged in the USB, got into the live ISO, installed it in like less than 10 minutes total with all of the downloads, and boom, its done, on Windows it takes 10 minutes just to get into the actual install screen, and then another 10 minutes for it to actually install, and then even after that you have to get drivers and do another Windows update because for some reason everything isnt installed on first install
+[END R1659]
+
+[R1660 C 2026-06-27 parent=R1659 speaker=2]
+BODY:
+Yeah windows is so tiringly slow. It doesn't looks like a modern distro anymore. It's so stupid with AI everywhere...
+[END R1660]
+
+[R1661 C 2026-06-27 parent=R1658 speaker=3]
+BODY:
+Just a small PSA, you can still enable secure boot to use cachyos, it's pretty simple.
+    
+      And then dual boot with Windows, best of both worlds
+[END R1661]
+
+[R1662 C 2026-06-27 parent=R1661 speaker=4]
+BODY:
+I used ventoy so I never encountered this problem. I guess u need to disable secure boot while installing cachyos and then renable it?
+[END R1662]
+
+[R1663 C 2026-06-27 parent=UNSPECIFIED speaker=5]
+BODY:
+Can you share your fastfetch config please?
+[END R1663]
+
+[R1664 C 2026-06-27 parent=R1663 speaker=1]
+BODY:
+ofc!
+    
+      https://drop.bluecatz.net/s/DiByzkrtQFLWa2X
+    
+      This is my own self hosted file sharing server (nextcloud) so thats why it looks like that
+    
+      (forgot that if you want the pokemon sprites that you need https://gitlab.com/phoneybadger/pokemon-colorscripts )
+https://drop.bluecatz.net/s/DiByzkrtQFLWa2X
+https://gitlab.com/phoneybadger/pokemon-colorscripts
+[END R1664]
+
+[R1665 C 2026-06-27 parent=R1664 speaker=5]
+BODY:
+looks great thanks, just a question, how do i shorten the system name so it doesn't cut through the border?
+https://preview.redd.it/my-first-100-days-on-linux-v0-v07l8jufbt9h1.png?width=1231&format=png&auto=webp&s=c09c95f865b41a5686ee4f2fc4abcc01fe5674b9
+[END R1665]
+
+[R1798 C 2026-06-27 parent=R1665 speaker=1]
+BODY:
+emm, i am not sure, i think you can instead of doing
+    
+      "key": "║ {icon} \u001b[s{sysname}\u001b[u\u001b[10C║{$3}║{$2}"
+    
+      you can do
+    
+      "key": "║ {icon} \u001b[s{name:0:12}\u001b[u\u001b[10C║{$3}║{$2}"
+    
+      And it should be short
+[END R1798]
+
+[R1799 C 2026-06-27 parent=R1665 speaker=6]
+BODY:
+I did a bit of digging, and your issue is the format for the OS module.I shortened it by turning
+    
+      "key": "║ {icon} \u001b[s{sysname}\u001b[u\u001b[10C║{$3}║{$2}"
+    
+      into
+    
+      "key": "║ {icon} \u001b[s{sysname}\u001b[u\u001b[10C║{$3}║{$2}","format": "{pretty-name}"
+    
+      in the json file. I essentially added a comma on the "key" line and then added a new line for the format property. I found {pretty-name} do be a good and concise option, as it's a more concise form of the OS name--so for you it'd be "Fedora" instead of "Fedora Linux". But everyone has opinions, so here is the fastfetch documentation on the variables you could add. Just add a space and then the {variable}. For example, if you felt strongly about the version number you could do, "format": "{pretty-name} {version}".
+https://github.com/fastfetch-cli/fastfetch-wiki/blob/master/Json-Schema.md#51247-property-json-config--modules--modules-items--anyof--item-1--oneof--operating-system
+[END R1799]
+
+[R1666 C 2026-06-27 parent=R1664 speaker=5]
+BODY:
+thanks a lot, i really can't configure it myself.
+[END R1666]
+
+[R1667 C 2026-06-27 parent=UNSPECIFIED speaker=7]
+BODY:
+You should avoid games with kernel level anticheat
+      
+     for a whole different reason than not running on Linux or having to dual boot. They are literal paid-for malware.
+/search/?q=kernel+level+anticheat+Linux+gaming&cId=7ceeb1e3-8193-46b2-8de6-213b36c8a988&iId=bdae8a64-783c-49d0-8068-eeff6b348ec1
+[END R1667]
+
+[R1668 C 2026-06-27 parent=R1667 speaker=1]
+BODY:
+While it would be nice to have a world without them, i don't really have much of a choice when it comes to playing games with friends, its just one of those things that you have to deal with, i cant just go and abandon them each time they want to play something
+[END R1668]
+
+[R1669 C 2026-06-27 parent=R1668 speaker=7]
+BODY:
+You and your friends can always play something else, there are too many titles to choose from to justify demanding one of the bad ones. Explain to them that you do not feel comfortable willingly installing malware to your system and that the shouldn't either. This is the only way out of this dystopian hell.
+[END R1669]
+
+[R1833 C 2026-06-27 parent=R1669 speaker=1]
+BODY:
+For a lot of people, games are primarily a social activity. If five of my friends want to play Rainbow Six or Valorant, telling them "just play something else because I don't want to install the anti cheat" isn't a realistic expectation. The game itself often isn't the important part, spending time with friends is.
+    
+      Everyone has a different risk tolerance. I'm happy to daily drive Linux
+      
+    , but I'll reboot into Windows for the handful of games that require it so I can play with friends. That tradeoff is worth it to me.
+/search/?q=daily+drive+Linux+gaming&cId=23719e5c-a1b7-4127-bd0f-285cb6232ed3&iId=f6daf5ac-d16d-4166-938d-087ecbc6f4a2
+[END R1833]
+
+[R1834 C 2026-06-27 parent=R1669 speaker=8]
+BODY:
+This is the most obnoxious ‘Linux guy’ answer imaginable. Thankfully answers like this are far more infrequent than in years past but still, lmao.
+[END R1834]
+
+[R1670 C 2026-06-29 parent=UNSPECIFIED speaker=9]
+BODY:
+we need a tut for the cmd  and the pixel photo u add pls
+[END R1670]
+
+[R1671 C 2026-06-29 parent=R1670 speaker=1]
+BODY:
+https://www.reddit.com/r/linux_gaming/comments/1ugznel/comment/ou3vebx/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+https://www.reddit.com/r/linux_gaming/comments/1ugznel/comment/ou3vebx/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+[END R1671]
+
+[R1672 C 2026-06-30 parent=R1671 speaker=9]
+BODY:
+i am new to linux so idk how to use this file so i can use the config
+[END R1672]
+
+[R1673 C 2026-06-27 parent=UNSPECIFIED speaker=4]
+BODY:
+same for me completely switched to cachyos about 9 months ago. I do have windows on a separate ssd and have Limine setup to manage my dual boot. Its there only to play valorant if I feel like it which has been less and less every month. I havent booted into windows since 2 months now. The only headache I enountered was setting up the windows dual boot. Which wouldnt be a problem if windows was installed first as windows always likes to f things up for some reason.
+[END R1673]
+
+[R1674 C 2026-06-27 parent=UNSPECIFIED speaker=10]
+BODY:
+Ok
+[END R1674]
+
+[R1675 C 2026-06-27 parent=UNSPECIFIED speaker=11]
+BODY:
+You will regret keeping that Windows SSD by month three. KDE crashing from a font swap is the most Linux thing possible though.
+[END R1675]
+
+[R1676 C 2026-06-30 parent=MISSING:t1_ouotyax speaker=1]
+BODY:
+https://www.reddit.com/r/linux_gaming/comments/1ugznel/comment/ou3vebx/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+https://www.reddit.com/r/linux_gaming/comments/1ugznel/comment/ou3vebx/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+[END R1676]
+
+=== THREAD t3_1yj8ldx | root=R0612 ===
+
+[R0612 P 2026-12-12 parent=- speaker=1]
+TITLE: Is it yime for me to switch to Linux
+EXTERNAL: https://i.redd.it/9nx5zj6cv57i1.jpeg
+BODY:
+I have a Intel Core i7-14700F 14th Gen 32GB 1TB SSD RTX 5070 and i just got it not even 2 weeks ago. I already went through the window slop setup process which didn't work at first btw until I completely unplugged my router. I always try to debloat everything i have but with the constant windows update fuck ups and apparently the Nvidia app it feels like a every day chore. Ive been thinking bout switching to bazzite but my problem is that I run my own business and do college work and gaming all on one computer and some programs are windows only like photoshop, excel, etc etc. I was also worried about the Nvidia drivers on linux but i heard it is a lot more usable now than it previously was. Im honestly just looking for advice even if you have any suggestions to make my windows experience a little better. Anything would help.  Pic is unrelated
+[END R0612]
+
+[R0613 C 2026-12-12 parent=UNSPECIFIED speaker=2]
+BODY:
+Get a USB drive with around 64 GB and make it into a bootable USB drive with something like bazzite or mint and try it out for a bit. Give it the ol' test drive.
+[END R0613]
+
+[R0614 C 2026-12-12 parent=R0613 speaker=1]
+BODY:
+Good idea. I used Linux before on my homelab and a virtual machine but ya i should test drive it.
+[END R0614]
+
+[R0615 C 2026-12-12 parent=R0613 speaker=3]
+BODY:
+64gb is overkill. around 8-10 is fine.
+[END R0615]
+
+[R0616 C 2026-12-12 parent=R0615 speaker=4]
+BODY:
+Yeah, install Ventoy on the USB, throw some distros on it (8GB allows around 2 to 3 ISOs), test them out and pick what you like the most
+[END R0616]
+
+[R0617 C 2026-12-12 parent=UNSPECIFIED speaker=5]
+BODY:
+Instead of going with a super bloated version of windows and trying to debloat it you could install enterprise iot ltsc which doesn't come with any of the bloat and you just add back what you need?
+    
+      That has been much better for me than zoicwares removewindowsai or the chris titus utility.
+[END R0617]
+
+[R0618 C 2026-12-12 parent=R0617 speaker=1]
+BODY:
+I actually been trying to find one but ive been so busy i just forgot to keep searching  thank you for the tip
+[END R0618]
+
+[R0619 C 2026-12-12 parent=UNSPECIFIED speaker=6]
+BODY:
+There's no need to choose one over the other. Install Linux in a separate drive or partition and configure a dual boot.
+    
+      I'm not the best source of information in regard to which distro to use, but for what it's worth since my dual boot setup with CachyOS I only booted windows when I needed to design something in Solidworks.
+[END R0619]
+
+[R0620 C 2026-12-12 parent=R0619 speaker=1]
+BODY:
+Funny thing is I was gonna do that. Take my old ssd out the old pc and into the new and dual boot but the gpu is blocking the slot and im disabled so I can't do that much physical hardware stuff and i have no one to help so just booting windows was plan b.
+[END R0620]
+
+[R0621 C 2026-12-12 parent=R0620 speaker=6]
+BODY:
+You could just create a separate partition on the drive that's already installed (that's what I did), especially since you probably don't have years of stuff to backup or delete if it's a 2 week-old installation, you shouldn't have any issues. There's a lot of tutorials on how to do it, but it's actually pretty straightforward.
+    
+      Also, something else I forgot to add before: I also had lots of problems with windows 10 updates, like for example it would break my audio every single time and I had to reinstall the driver provided by the motherboard manufacturer. I installed Simplewall (free, lightweight firewall), you can set it in whitelist mode and it will block internet access to everything, including windows updates and telemetry, unless you allow it. It doesn't even need to run in the background, you just need it to be open when you've got to allow internet access to an application for the first time.
+    
+      Of course, only do that if you don't need the latest security patches and such.
+[END R0621]
+
+[R0622 C 2026-12-12 parent=UNSPECIFIED speaker=7]
+BODY:
+use whatever fulfils your use case the best, it does not matter
+    
+      I recommend you try out freebsd though, it is the most popular alternative to windows
+[END R0622]
+
+[R0623 C 2026-12-12 parent=R0622 speaker=8]
+BODY:
+💀
+[END R0623]
+
+[R0624 C 2026-12-12 parent=R0622 speaker=9]
+BODY:
+freebsd distro is the most popular alternative to windows? that's wild
+[END R0624]
+
+[R0625 C 2026-12-12 parent=R0622 speaker=10]
+BODY:
+The only BSD that has any games or ability to run them okay is macOS
+[END R0625]
+
+[R0626 C 2026-12-12 parent=R0625 speaker=9]
+BODY:
+macOS is not bsd. It's an apple creation that uses a lot of bsd code. It's misleading to call it bsd. It has lots of Apple proprietary stuff. It has a hybrid bsd/mach approach from what I've read.
+[END R0626]
+
+[R0627 C 2026-12-12 parent=R0622 speaker=11]
+BODY:
+I feel compelled to warn you off of FreeBSD, OP, if for no other reason than you built a gaming rig. Windows or Bazzite (Linux) are your best options.
+[END R0627]
+
+[R0628 C 2026-12-12 parent=UNSPECIFIED speaker=12]
+BODY:
+If you use Photoshop, then yeah, you need to stick with Windows unless you are willing to try different programs.
+[END R0628]
+
+[R0629 C 2026-12-12 parent=R0628 speaker=1]
+BODY:
+Which honestly sucks. I know people say GIMP is great but ij my experience photoshop is just better
+[END R0629]
+
+[R0630 C 2026-12-12 parent=R0629 speaker=13]
+BODY:
+Krita is probably a better alternative than GIMP
+[END R0630]
+
+[R0631 C 2026-12-12 parent=UNSPECIFIED speaker=3]
+BODY:
+brother fedora kde edition is very good. i have been using it for the past months, its been buttery smooth, but i highly advise you to try out other distros and settle whats good for you.
+[END R0631]
+
+[R0632 C 2026-12-12 parent=R0631 speaker=1]
+BODY:
+That's what's great about this era we have so many options to choose from and most are great
+[END R0632]
+
+[R0633 C 2026-12-12 parent=UNSPECIFIED speaker=14]
+BODY:
+I have a 5070, i5-14400f and I use Arch btwLinux is a game changer
+[END R0633]
+
+[R0634 C 2026-12-12 parent=R0633 speaker=1]
+BODY:
+Btw
+[END R0634]
+
+[R0635 C 2026-12-12 parent=UNSPECIFIED speaker=15]
+BODY:
+
+https://external-preview.redd.it/QbXmHq7hoSUxPnZzuE6kT0sehcm1wDJvTe7px5K75jA.gif?auto=webp&s=a487f6ed3b143aaeceedfad1bb326e5f5b839214
+[END R0635]
+
+[R0636 C 2026-12-12 parent=UNSPECIFIED speaker=16]
+BODY:
+"I always try to debloat everything i have"
+    
+      So you turned this machine into a chore, then are complaining that it's a chore. 
+    
+      This is 100% a self-inflicted wound. Install Windows. Let Windows do updates when it wants. Let Nvidia do updates when it wants. Just use the machine.
+    
+      Changing OS's won't fix your underlying problem of making things harder on yourself than it needs to be.
+[END R0636]
+
+[R0637 C 2026-12-12 parent=R0636 speaker=1]
+BODY:
+I mean that's true but before I did I was getting black screens and notifications from random apps. I totally understand it's a self inflicted problem but it doesn't help when windows purposefully makes it harder.
+[END R0637]
+
+=== THREAD t3_1v2rq25 | root=R1551 ===
+
+[R1551 P 2026-07-21 parent=- speaker=1]
+TITLE: First Linux Distro for daily driving
+BODY:
+After listening to the latest WAN show, I am motivated to try daily driving Linux. What distros do you guys reccomend for beginners? I mainly game and code for school/personal projects. My top 3 games are Escape from Tarkov (+Arena), Minecraft, and ROR2. I’d also like to continue to use VSCode as my code editor, or if not possible, something as close to VSCode as possible. Any information/recommendations are welcome! Thank you :)
+[END R1551]
+
+[R1552 C 2026-07-21 parent=UNSPECIFIED speaker=2]
+BODY:
+Linux Mint. It just works without any BS. If you want to dive into the console to make changes under the hood, you always can, but its not necessary.
+[END R1552]
+
+[R1553 C 2026-07-21 parent=MISSING:t1_oyyfdjr speaker=3]
+BODY:
+This kind of comments are mind boggling to me. I've switched to Linux 14 months ago. I have an Nvidia GPU. I do everything Linux, browsing, coding, photo editing, gaming, 3D printing. I have not encountered a single problem whatsoever. It's stable and delivers. I realise my case is anecdotal but this comment makes it sound like there is a very specific mix of obscure parameters that you need to be aware of before even trying to switch to Linux.
+    
+      I just went on the Mint website, yoinked the first torrent at the top and installed.
+    
+      Guess i wasn't aware it was complicated and unstable so I had a great time with it instead.
+    
+      Friendly reminder that for most of us noobies, Mint just works out of the box.
+[END R1553]
+
+[R1554 C 2026-07-21 parent=MISSING:t1_oyyfdjr speaker=2]
+BODY:
+I don't really know what Wayland is. I did some brief googleing and I'm still not quite sure what it is or what it does, or if I'm even using it. That said, I've been on Mint for years now and have never encountered an issue. That's why I said what I said. Its just my opinion and you're free to disagree and point out all the flaws with Mint if you want. If Wayland is problematic, would you mind explaining what it does and why its important?
+[END R1554]
+
+[R1555 C 2026-07-21 parent=UNSPECIFIED speaker=4]
+BODY:
+Fedora for 1 reason: they are a stable distro that actively tries to stay closer to the most recent versions of the upstream software. Hence, in my personal experience, that distro is better for newer hardware. It is also directly supported by NVIDIA, who have an official repo from which to download and install GPU drivers for that distro.
+[END R1555]
+
+[R1556 C 2026-07-21 parent=R1555 speaker=5]
+BODY:
++1 for Fedora for that same reason. You don't get somebody's "flavor" of gnome for example, you just get gnome
+[END R1556]
+
+[R1557 C 2026-07-24 parent=R1556 speaker=6]
+BODY:
+Although I'd probably recommend KDE Plasma for someone new coming from windows
+[END R1557]
+
+[R1558 C 2026-07-21 parent=UNSPECIFIED speaker=7]
+BODY:
+Linux Mint
+    
+    
+      
+      Ubuntu for Gnome or Kubuntu for KDE Plasma which is more Windows-like
+    
+    
+      
+      Zorin OS
+    
+    
+      
+      Fedora Desktop Edition
+    
+    
+      
+      Those would be my personal pics for user friendly beginner OSs
+[END R1558]
+
+[R1559 C 2026-07-21 parent=MISSING:t1_oyxj6r4 speaker=8]
+BODY:
+To add: stable means that the look and feel of software only changes if you make a big upgrade. Under the hood, the interfaces for the software stays the same.
+    
+      Stable does not mean less crashes! Sometimes it comes with it because it moves slowly, and some bugs are fixed before they backport them.
+[END R1559]
+
+[R1560 C 2026-07-21 parent=MISSING:t1_oyxj6r4 speaker=9]
+BODY:
+Even on newer hardware I would recommend mint first, fedoras setup is too weird for newcomers, IMO, because of their obsession with the "no third party software". I'm a big fan of the Mint->Cachyos pipeline that I'm noticing a lot.
+[END R1560]
+
+[R1561 C 2026-07-21 parent=UNSPECIFIED speaker=10]
+BODY:
+When I started using Linux, the most common answer to this question was “choose the distro, that is closest to you guru use”. I reckon, this is still true.
+[END R1561]
+
+[R1562 C 2026-07-21 parent=R1561 speaker=2]
+BODY:
+We might be their closest guru lol.
+[END R1562]
+
+[R1563 C 2026-07-21 parent=UNSPECIFIED speaker=11]
+BODY:
+I always recommend Ubuntu, simply because of the massive quantity of online resources. It's been around for a couple of decades at this point so there's almost always going to be a tutorial for whatever you want to do.
+    
+      Tarkov might be tricky as Kernel level anti-cheat has issues. Java minecraft will work perfectly. Not sure about ROR2.
+[END R1563]
+
+[R1564 C 2026-07-21 parent=UNSPECIFIED speaker=9]
+BODY:
+You will have to dual boot for tarkov. Big anti cheat games are basically the only games I ever have even a little bit of trouble with these days. Try to separate your windows onto a seperate drive, if it's possible, as windows will cannibalize the other partitions fairly frequently. I like dual booting, personally, because it keeps the icky anticheat software in its own sandbox away from my "real" PC.
+[END R1564]
+
+[R1565 C 2026-07-22 parent=R1564 speaker=1]
+BODY:
+I kinda feared this was the answer. But I also expected it, since I’ll have to do that to play Valorant when I go back to school for esports
+[END R1565]
+
+[R1566 C 2026-07-21 parent=UNSPECIFIED speaker=12]
+BODY:
+Fedora KDE
+[END R1566]
+
+[R1567 C 2026-07-21 parent=UNSPECIFIED speaker=13]
+BODY:
+I like openSUSE ! Rolling and stable.
+[END R1567]
+
+[R1568 C 2026-07-21 parent=UNSPECIFIED speaker=14]
+BODY:
+I like fedora based stuff but litterally everything will have issues of some kind so just play around with them until you find something that works well enough
+[END R1568]
+
+[R1569 C 2026-07-21 parent=UNSPECIFIED speaker=15]
+BODY:
+Personally, I went with cachyos honestly has had very few problems. In fact my windows dual boot  has had a similar number of issues recently.
+[END R1569]
+
+[R1570 C 2026-07-22 parent=UNSPECIFIED speaker=16]
+BODY:
+This isn’t the popular answer but I think there’s only three real options:Debian- the stable one. It will never break but packages will be pretty oldsFedora - this is the one I’d recommend for beginners, it’s modern and feature rich. Overall good.Arch - bleeding edge and you’ll have to install everything yourself.
+    
+      I’d also look into NixOS eventually if you’re comfortable with Linux, it’s a real step up.
+    
+      I wouldn’t recommend any other distros because most are just a derivative of Arch or Debian (like Ubuntu).
+[END R1570]
+
+[R1571 C 2026-07-21 parent=UNSPECIFIED speaker=17]
+BODY:
+Bazzite is very turn key and I found it to just work of the box. I do strongly recommend for beginners. Steam and other game launchers are included of the box and vscode can easily be installed.
+    
+      If you want something a little more tinker friendly but still beginner friendly that I found to also work well is Fedora with KDE. I have found any issue I have had is solveable by searching Fedora + issue.
+[END R1571]
+
+[R1572 C 2026-07-21 parent=R1571 speaker=18]
+BODY:
+I just started using Bazzite, and as much as I like it, the whole Atomic concept might be a bit confusing for some people, and the fact the some apps pretty much have to be run in containers (distrobox).
+    
+      Good tradeoff for basically having a setup that's impossible to fuck up, though.
+[END R1572]
+
+[R1573 C 2026-07-21 parent=R1572 speaker=17]
+BODY:
+I started to find the atomic natural limiting as well so moved to Fedora but for a new comer I still recommend Bazzite as the atomic natural plus the rest of the destro makes it really turn key and in my opinion a great everyday distro for the average person who just wants a computer to do computer things.
+[END R1573]
+
+[R1574 C 2026-07-21 parent=UNSPECIFIED speaker=19]
+BODY:
+Fedora. Fairly up to date and quite stable.
+[END R1574]
+
+=== THREAD t3_1pmnz19 | root=R1010 ===
+
+[R1010 P 2025-12-14 parent=- speaker=1]
+TITLE: I daily drived linux for almost half a year, here are my honest thoughts
+BODY:
+So, as the title said. I've used cachyos for 3 months, than i switched to pop!_os for a month, cause i wanted to try out something new, but then i went back to cachyos for the last two months. During this time I was dual booting with ubuntu studio for making my music (i really went all in). My honest thoughts: It was a good experience. In my opinion not better, than windows 10, but much better than 11. I rarely encountered bugs, and even one time, when my screen frooze on cachyos, a restart fixed it. With pop!_os i had a great time, it was really user friendly, and had a great ui design, but i wanted to go back to kde (i havent encountered any bugs on popos). And on ubuntu studio, my experience was really great. The whole system felt really smooth, and polished. I liked it a lot, and i recommend to everyone, that wants to get into music production and doesnt have a budget, cause honestly, ardour and the lsp vsts were one if not the best free tools that ive used so far. And also, with gaming i also had a great time. Basically every single player game worked without any problem, and most of the multiplayer games that i play (team fortress 2, counter strike 3) was also running without a problem. But, in my opinion linux gaming still needs to improve on anticheat support (i know, that its not the linux developers' fault, but still). Honestly, i really encourage everyone, to try out linux, or dual boot it for some time.
+[END R1010]
+
+[R1011 C 2025-12-16 parent=UNSPECIFIED speaker=2]
+BODY:
+What are your specs? I typically find many people complaining but one comment called my attention, it said that many people complaining about bugs typically use old hardware. I want to know if that is true.
+[END R1011]
+
+[R1012 C 2025-12-16 parent=R1011 speaker=1]
+BODY:
+I have an rtx3060, with an 11th gen Intel(R) Core(TM) i5-11400F @ 2.60Ghz processor but tbh not the bugs made me switch, i just needed FaceIT (for cs2), and softwares that i like to use just simply doesnt work on linux (mostly vsts, like LABS, ect), and actually, i necountered more glitches on windows 11, than on linux
+[END R1012]
+
+[R1013 C 2025-12-14 parent=UNSPECIFIED speaker=3]
+BODY:
+for the anticheat stuff, there are no promises but valve did say in an interview that because they made the gabecube (steam machine) they do want to make it easy for AC devs in the future to allow better anti cheat to be developed for linux (source: https://thisweekinvideogames.com/news/valve-addresses-anti-cheat-steam-machine-concerns-and-is-working-towards-support/ )
+    
+      with how much work they done with proton tbh i believe them that it will get much better in the coming years
+https://thisweekinvideogames.com/news/valve-addresses-anti-cheat-steam-machine-concerns-and-is-working-towards-support/
+[END R1013]
+
+[R1014 C 2025-12-14 parent=R1013 speaker=4]
+BODY:
+this was the most exciting part of the steamdeck and gabecube for me. more linux will lead to better linux
+[END R1014]
+
+[R1015 C 2025-12-14 parent=UNSPECIFIED speaker=5]
+BODY:
+not better, than windows 10, but much better than 11
+    
+    
+      Not sure what that means given the two are virtually identical except for the window dressing (i.e. tweaks to the appearance).  Performance between the two version are near identical.  If not for the random hardware requirements, Win 11 would be just another version with people flooding to it. Now, longer term, as AI sneaks in, that may change, but my use of Win 11 has been not much different from Win 10.  BTW, my CPU isn't supported, but the Rufus bypass enabled me to install Win 11 over a year ago and have experienced no problems.
+    
+      I have a second computer dual booting between Mint and Win 11.  It serves as a media server, runs Docker, and downloads podcasts.  I've never gone back to Win 11 on it as Mint does everything I need (albeit more complex to setup networking and other things than Windows).  So, I'm definately not a Linux hater.
+[END R1015]
+
+[R1016 C 2025-12-16 parent=R1015 speaker=6]
+BODY:
+Similar experience with Windows 11 Pro beyond Ai and annoying updates.  Although, I did not move to Windows 11 Pro until after year 1 and I delay updates for one week in my setting.  Things have been generally peaceful since 2023.
+    
+      Other factors: I mostly game on the PS5 console and the few games I do play on my desktop are CS2 and Forza Horizon 5.  No overclocking and keep it in balanced mode.  I turned off Recall in the group policy.
+[END R1016]
+
+[R1017 C 2025-12-14 parent=R1015 speaker=7]
+BODY:
+People saying windows 11 is terrible is hilarious. This happens literally every single windows release. People cry and bitch about how terrible it is then when the new windows get announced they claim they will never leave.
+[END R1017]
+
+[R1018 C 2025-12-15 parent=R1017 speaker=8]
+BODY:
+I'm not crying or complaining; it's strange to worry about operating systems; there are more important things in life. But I install Windows 10 and Windows 11 side by side on my hardware (5600x, 32GB, rx9060xt), both on separate nvme, and then compare user interface performance. Windows 11 is riddled with microlags and annoying interface delays compared to Windows 10. And the startup times for programs and games, as well as the frame rate in games, are practically identical, I agree. It's just that there's a general feeling of sluggishness in Windows 11 due to the janky interface. As far as I understand, this can be explained by changes in the rendering of graphic elements, although I don't know the correct term. Eventually, I got fed up with all this and installed Fedora Workstation. The interface speed is much more pleasant, despite the quirks of GNOME :-)
+[END R1018]
+
+[R1019 C 2025-12-15 parent=R1017 speaker=9]
+BODY:
+So, Windows 11 is perfect and has no issues? It's Microsoft's finest work..? Because boy, do I heavily disagree with that. lol
+    
+      Windows XP and 7 were the only good versions and everything else was pretty bad. Imo, 11 is shaping up to be the worst one if the shenanigans continue.
+    
+      But to each their own. If you love it, who am I to say you're wrong, I suppose....
+[END R1019]
+
+[R1132 C 2025-12-15 parent=R1019 speaker=7]
+BODY:
+Never said I love it and never said it was perfect and had no issues. I am not sure where you grabbed that from.
+[END R1132]
+
+[R1133 C 2025-12-15 parent=R1019 speaker=10]
+BODY:
+Always find it funny when people say XP was good. Try using  XP pre-SP2, those rose coloured glasses hit hard but they got there in the end. 7 was pretty good on release but that's mostly because all the major bugs had been ironed out in Vista which left a pretty polished state for 7 to release on.
+[END R1133]
+
+[R1134 C 2025-12-15 parent=R1019 speaker=11]
+BODY:
+Windows XP and 7 were the only good versions and everything else was pretty bad.
+    
+    
+      What, no love for Windows 2000?
+    
+      
+      Imo, 11 is shaping up to be the worst one if the shenanigans continue.
+    
+    
+      In a world that has seen Windows ME and Windows 8, that's a bold prediction to make. Don't get me wrong, I'm not saying that Windows 11 isn't a steaming turd, just that there's a lot of work that Microsoft has to do in order to reach those depths.
+[END R1134]
+
+[R1020 C 2025-12-15 parent=R1017 speaker=12]
+BODY:
+Yeah hilarious like the fact one is AI slop and ad loaded without the possibility of local account without calling the terminal for a bypass, yeah completely identical.
+[END R1020]
+
+[R1122 C 2025-12-15 parent=R1020 speaker=7]
+BODY:
+Did I even hint that anything was identical? What are you on about.
+[END R1122]
+
+[R1123 C 2025-12-15 parent=R1020 speaker=5]
+BODY:
+Maybe one day I'll see all these ads everyone is whining about.  Been using Win 11 for a couple years and have yet to see an ad.  Possibly because I'm using Pro (???) is the only reason I can think of.
+[END R1123]
+
+[R1021 C 2025-12-16 parent=R1015 speaker=13]
+BODY:
+Well the last Windows i actually liked was 8.1. I hated 10, but the performance diff between 11 and 10 is huge. My computer can run God of War Raganarok but not launch the start menu in time? Great update for sure. Win 11 is not just worse UX than ever, that was to be expected looking at Windows track record. But it is the less performant Windows has ever been. I’ve been daily driving Linux for almost decade only booting Windows to game but 11 is so cumbersome that I prefer to take the FPS hit than boot Windows again.
+[END R1021]
+
+[R1022 C 2025-12-16 parent=R1021 speaker=5]
+BODY:
+That is interesting because Win 8 seems to be the most hated of all Windows versions.
+    
+      I didn't notice ANY difference in performance between 10 and 11 and it sounds like your experience is the exception (i.e. I've not heard too many others complain about performance either).
+    
+      But, glad you found a solution in Linux.  I keep cheering on its improving.  This is the first year I found it able to install all my devices and perform my desired functions on my secondary machine, so the future is looking bright.
+[END R1022]
+
+[R1023 C 2025-12-18 parent=UNSPECIFIED speaker=14]
+BODY:
+You can install multiple Desktop Enviroments on a OS, you dont have to switch distros and install a completly new one.
+[END R1023]
+
+[R1024 C 2025-12-18 parent=R1023 speaker=1]
+BODY:
+I switched, cause i wanted to try something ubuntu based, and i also tried gnome on cachyos
+[END R1024]
+
+[R1025 C 2025-12-18 parent=R1024 speaker=14]
+BODY:
+Ah ok. i wrote it because: „but i wanted switch back to KDE“
+[END R1025]
+
+[R1026 C 2025-12-14 parent=UNSPECIFIED speaker=15]
+BODY:
+What is counter strike 3?
+[END R1026]
+
+[R1027 C 2025-12-14 parent=R1026 speaker=16]
+BODY:
+Counter strike 2 just typo i suppose.Or technically it is 3 if you go major software (counterstrike source, counterstrike global offensive, counter strike 2... I feel like i missed one...)
+[END R1027]
+
+[R1028 C 2025-12-14 parent=R1027 speaker=15]
+BODY:
+Lol ok You missed 1.6
+[END R1028]
+
+[R1135 C 2025-12-14 parent=R1028 speaker=16]
+BODY:
+Right, so it's cs go was 3 already.
+    
+      It's really just the meme valve can't count to 3 in disguise
+[END R1135]
+
+=== THREAD t3_1tjcebf | root=R1989 ===
+
+[R1989 P 2026-05-21 parent=- speaker=1]
+TITLE: I went back to windows after a year of Linux (but I'll probably be back again)
+BODY:
+I started using Arch Linux last year exclusively without any kind of dual boot on my PC. I want to share my experience. I have used ubuntu while in college and I'm a dev so I'm no stranger to linux or terminals. I'm extremely comfortable with tinkering. And Arch wasn't that difficult for me to pickup and start using. It was a very smooth onboarding process.
+    
+      As an operating system for daily use as well as for gaming, linux is great! I have no complaints, and I loved how snappy everything was. It just gets out of the way as most people say. I even used a few not so well known brands of 2.4ghz wireless controllers and headsets and they were just plug and play!
+    
+      The nvidia situation for me personally wasn't that bad. I only play single player titles and I just cap fps, and so while I know I'm not hitting the peak fps of my card, I didn't really care as long as I'm getting a solid 60 fps with all the settings turned up.
+    
+      So why did I leave then?
+    
+        
+      
+      Too much fiddling - I love tinkering, but I feel like I was doing it a lot more here for every game. Proton, heroic, proton GE, swapping between them to fix issues. It worked most of the time, but having to add launch commands to each games for HDR, for Reshade, for mods. Games with launchers/overlays conflict or crash sometimes in linux because of reshade, which I have to use to fix or add HDR via renodx (example, gta V enhanced) Or to fix some weird issues by referring to protondb.
+    
+    
+      
+      VR - I love flight sims like DCS and I love playing them in VR. But I feel the VR ecosystem is not mature in linux yet. I know it's on me because I'm layering jank on top of jank (proton, and then VR on top of it). My headset is lying dormant because the few times I tried I didn't have a good experience. I tried options like WiVrn that everyone recommends but even there it's too much fiddling, to get an experience similar to the one I had in windows. I'm aware that things will improve after the release of Steam Frame, but it's not there now.
+    
+    
+      
+      That said, I will be back. I have limited storage space, so can't dual boot right now, but I'll definitely be dual booting again or even switch fully back to linux once the above situation improves.  For now, I am using windows 11 with a debloat script to remove all the annoying stuff.
+    
+      My PC specs: 16GB Ram, Ryzen 7 5700x, RTX 4070
+[END R1989]
+
+[R1990 C 2026-05-21 parent=UNSPECIFIED speaker=2]
+BODY:
+Interesting. VR was the last thing keeping me dual booting, but I started using WiVRn a year ago and deleted my Windows install last August. I found VR on Linux, with WiVRn/WayVR, to be more reliable than it was on Windows using the combination of Pico Connect, VD and Steam Link.
+[END R1990]
+
+[R1991 C 2026-05-21 parent=R1990 speaker=1]
+BODY:
+Glad you have a good experience. I will come back again after sometime and maybe I will have better luck
+[END R1991]
+
+[R1992 C 2026-05-21 parent=UNSPECIFIED speaker=3]
+BODY:
+Not sure how you ran into so much trouble with wivrn. I literally just have to set the proton version in the games properties and connect with the app from the headset and it just works, really surprised how well it's doing actually
+[END R1992]
+
+[R1993 C 2026-05-21 parent=R1992 speaker=1]
+BODY:
+Yeah, perhaps an issue with configuration on my end? I don't know, I followed all the instructions, but I just couldn't get the same smooth experience via WiVrn like I did with Virtual Desktop
+[END R1993]
+
+[R1994 C 2026-05-21 parent=UNSPECIFIED speaker=4]
+BODY:
+it sounds like you should use CachyOS. its Arch Linux on easy mode. Especialy for gaming.
+[END R1994]
+
+[R1995 C 2026-05-21 parent=R1994 speaker=1]
+BODY:
+I found Arch Linux itself to be quite easy :) so I don't think cachy will drastically improve or change anything for me.
+[END R1995]
+
+[R1996 C 2026-05-21 parent=R1995 speaker=5]
+BODY:
+CachyOS for one, has its own proton version pre-installed with a few community tweaks to video games even though I'm stubborn and prefer manually tweaking/using Proton GE lol.
+[END R1996]
+
+[R1997 C 2026-05-21 parent=R1994 speaker=6]
+BODY:
+Nothing in this post says about any Arch-specific issues...
+[END R1997]
+
+[R1998 C 2026-05-21 parent=R1997 speaker=7]
+BODY:
+LA LA LA LA CAN'T HEAR YOU LA LA LA USE CACHY OS LA LA LA
+[END R1998]
+
+[R1999 C 2026-05-21 parent=R1994 speaker=8]
+BODY:
+I was on cachy and left after just over a month for the same reasons as op and would switch back if VR support was better.
+[END R1999]
+
+[R2000 C 2026-05-21 parent=UNSPECIFIED speaker=9]
+BODY:
+I did that a while ago, for practically the same reason, but what really pushed me over is the blue screen of death, i didn't even try to solve it, stayed on windows for about a month then back to arch full time, i actually had more problem on windows than i had on Linux, and windows problems were a nightmare to try solving
+[END R2000]
+
+[R2001 C 2026-05-21 parent=UNSPECIFIED speaker=10]
+BODY:
+I haven't switched yet, but I'm finding that Windows involves a lot of fiddling around, especially if you want to play games released in the early 2000s or prior.
+[END R2001]
+
+[R2002 C 2026-05-21 parent=R2001 speaker=11]
+BODY:
+That is the start, once you can spot where you are fiddling in Windows through the layer of familiarity, that is when it clicks.
+    
+      Just one difference, you are fiddling for yourself, not to fight some corporation sabotaging your efforts.
+[END R2002]
+
+[R2003 C 2026-05-21 parent=UNSPECIFIED speaker=12]
+BODY:
+If pne cannot fully switch, then need to settle on dual booting for a while, but it’s always inproving on linux!
+    
+      As for proton, I’m just using GE with no issues, but did some tinkering with second game drive and kinda crashed my system, but seems my Fedora upgrade from 43 to 44 was faulty.
+    
+      Remember trying Arch and actually spending more tike on OS than gaming or whatever 😄 like I did not feel the OS was ready for me and everything I want from it…so at one point was very overwhelmed…
+[END R2003]
+
+[R2004 C 2026-05-21 parent=R2003 speaker=1]
+BODY:
+Yes, I know it's always improving! For example KDE's HDR implementation is well done from my limited technical knowledge of HDR. My issues were mostly with the tweaking required at the proton/wayland/gamescope layer. But I do look forward to dual booting again
+[END R2004]
+
+[R2005 C 2026-05-21 parent=R2004 speaker=12]
+BODY:
+Tbh, my only issues is running wine at the moment, possibly I lack knowledge on the use. Last time I used it was 10+ years ago on my macbook to run some games 😄 was awful and complex back then for me, but now it sounds more user friendly
+[END R2005]
+
+[R2006 C 2026-05-23 parent=UNSPECIFIED speaker=13]
+BODY:
+For me VR (with a quest 3) works as well as it does on windows. With a cable that is. Most of the time the problem is not of my PC but my headset refusing to acknowledge that my pc exists and I had the same issue in windows. The only problem with VR is that there are some games that just refuse to work and if I am not mistaken the lack of re projection
+[END R2006]
+
+[R2007 C 2026-05-25 parent=UNSPECIFIED speaker=14]
+BODY:
+I would say check Nobara OS, also check the new GOverlay (a lot of features easing gaming process). Use Steam for steam and non steam it will just work, heroic for epic and gog, Faugus for everything else, only three launchers, while on Windows will be more than that. But if you use gamepass, you will have to stuck with Windows.
+[END R2007]
+
+[R2008 C 2026-05-26 parent=UNSPECIFIED speaker=15]
+BODY:
+Sounds like you need a distro that doesn’t require as much tinkering. Try fedora KDE.
+    
+      Regarding VR. I think the steam frame will change this drastically. So I don’t think you’ll be on windows for long.
+[END R2008]
+
+[R2009 C 2026-05-21 parent=UNSPECIFIED speaker=16]
+BODY:
+Tool like Goverlay will reduce the amount of launch argument by games so it should make things easier
+[END R2009]
+
+[R2010 C 2026-05-21 parent=UNSPECIFIED speaker=17]
+BODY:
+I did the same switch and oddly enough, for me W11 is better than ever due to EU's ruling that made it somewhat usable. The most annoying issue for me was BTRFS bugging out and the DE(s)' UI being mostly bad (Gnome has too much padding and wasted empty space, KDE is nice but it lacks polish)
+    
+      
+      HDR
+    
+    
+      Hence why I just stopped bothering with HDR at all.
+    
+      
+      too much fiddling
+    
+    
+      The situation is especially dire for modding, not because some Linux innate complexity (though there are some mods that just straight up won't work) but there are no (good?) mod managers to the point I had to make one myself ffs
+    
+      
+      Games with launchers/overlays conflict
+    
+    
+      Mass effect legendary edition and that awful EA Launcher joined the chat
+    
+      Source: ex arch user, linux user for the past 10y
+[END R2010]
+
+[R2011 C 2026-05-21 parent=R2010 speaker=1]
+BODY:
+Yeah, I had invested in an OLED monitor recently so it would be defeating the point of getting that display if I dont use HDR. Agree with all of your points!
+[END R2011]
+
+[R2012 C 2026-05-21 parent=R2011 speaker=17]
+BODY:
+Actually, HDR on OLED (any display, the tech isn't there yet for smaller screens) is quite bad so I never turn on even on windows since it reduces the already low peak brightness
+[END R2012]
+
+[R2013 C 2026-05-21 parent=UNSPECIFIED speaker=18]
+BODY:
+I tryed also arch when i disovered Linux then i found peace- devuan
+[END R2013]
+
+[R2014 C 2026-05-21 parent=UNSPECIFIED speaker=19]
+BODY:
+went for nobara when i switched 2 years ago now and haven't really had to fiddle with anything for games in over a year at this point. for steam i leave it on proton experimental ,  for other launchers i use ge latest.   that said i don't worry about hdr ,  its nice but not nessessary for me tho last i knew it was a pretty simple command to just add to launch options n then check a box. never had any crashing due to overlays issues so much as early on i had issues opening them which has since seemed fixed tho could be game dependant.
+    
+      reshade  there is a thing called leshad for it now for linux i didn't mess with reshade often in windows tho so i haven't tried it myself.
+    
+      mods-wise things can be fiddly i guess but when i tried to mod tcg card game sim it wasn't all that hard ,  no different than manually doing it in windows like i had for games for decades
+    
+      VR-wise i can't speak to since i haven't felt like jumping down that rabbit hole , i've got a quest2 in the closet i haven't touched in years , even before switching to linux since i get motion sick in vr anyway ,  a shame really
+    
+      at the end of the day you gotta use what works best for you but its possible you might've had better luck at least in some areas with a more gaming focused distro . not to say you'd Need to use one but it sounds like you'd prefer something with less fiddling which going with something pre-configured could help with
+[END R2014]
+
+=== THREAD t3_1uvczpd | root=R2346 ===
+
+[R2346 P 2026-07-13 parent=- speaker=1]
+TITLE: What made you switch back to Windows from Linux?
+BODY:
+In my case, compatibility ng mga apps na ginagamit sa work for my work pc. My gaming PC is still on CachyOS pero I'm planning to switch back na din dahil sa wala na rin ako time to mess around with it.
+[END R2346]
+
+[R2347 C 2026-07-13 parent=UNSPECIFIED speaker=2]
+BODY:
+Tried Ubuntu, Kali before. Bumalik lng ako kasi for app compatibility reasons saka familiarity of windows, saka hirap ako mag install ng simpleng drivers sa Ubuntu, need tlga hard coded sa terminal 😅
+[END R2347]
+
+[R2348 C 2026-07-13 parent=UNSPECIFIED speaker=3]
+BODY:
+Gaming. Though you can just dual-boot like I do.
+[END R2348]

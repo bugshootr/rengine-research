@@ -1,0 +1,1707 @@
+
+=== THREAD t3_1yjnz40 | root=R2116 ===
+
+[R2116 P 2026-12-13 parent=- speaker=1]
+TITLE: I just switched to Windows after years of MacBooks. Need some help transitioning
+BODY:
+I have been using MacBooks exclusively since I started using laptops. I wanted more out of my laptop such as 2-in-1 feature, touchscreen, being able to play games, etc hence the decision to move to Windows.
+    
+      It’s been a day so far and it’s definitely been a learning curve… I spent a good hour or so on updates (which i thought was weird because I literally just got the thing, shouldn’t it be up to date already?), deleting unnecessary apps (I believe called bloatware? Don’t think I’m finished yet bc i don’t want to accidentally delete something that’s actually important), and then the rest of my time on customizing (I’ve downloaded Rainmaster to add some widgets that are very similar to IOS).
+    
+      Obviously I have a long way to go but I wanted to ask what are some things one should do with a new Windows laptop? How can I make this transition smoother? Would appreciate any and all suggestions and advice!!!
+    
+      For more info: I got the Lenovo Thinkpad X1 2in1 gen 11 with Windows 11. I plan to use this for work, personal, drawing, making music (lightly), and gameplay.
+    
+      Also scrolled through Reddit and found SO many more posts of people switching from windows to Mac and practically nothing about people who have switched from Mac to Windows 😅 which makes me a little nervous about my decision but I really do love these features I mentioned at the beginning so I’m willing to buckle down and learn!
+[END R2116]
+
+[R2117 C 2026-12-13 parent=UNSPECIFIED speaker=2]
+BODY:
+I spent a good hour or so on updates (which i thought was weird because I literally just got the thing, shouldn’t it be up to date already?)
+    
+    
+      The machine gets imaged (loaded with an operating system and software) at the factory then turned off and put in a box and shipped to a warehouse/reseller.  Depending on how long it spends before being purchased, multiple updates can come and go between when it was imaged from the factory and when it actually starts being used.
+    
+      To get around having to wait for updates to load during the OOBE (Out Of Box Experience) in the future, Shift & F10 followed by the command oobe\bypassnro in the window that pops up to skip having to connect to wifi/ethernet during the OOBE which in turn avoids getting stuck doing updates for however long it takes.
+    
+      
+      Lenovo Thinkpad X1 2in1 gen 11 with Windows 11
+    
+    
+      Lovely machine. One of the few 2 in 1 machines that I actually like.
+    
+      EDIT: thanks to u/XMRoot for pointing out that oobe\bypassnro is deprecated.
+    
+      Anyone looking to do the OOBE bypass should use: start ms-cxh:localonly
+/user/XMRoot/
+[END R2117]
+
+[R2118 C 2026-12-13 parent=R2117 speaker=1]
+BODY:
+Ah, definitely good to know for next time. Thank you. Probably should’ve made this post BEFORE starting it up 🥲 oh well. ya live n ya learn.
+    
+      I’ve been really excited about this laptop for some time now so I appreciate the affirming on it being a good machine :)
+[END R2118]
+
+[R2119 C 2026-12-13 parent=R2117 speaker=3]
+BODY:
+bypassnro command was removed in more recent builds of Windows 11.  They need to run this command instead:
+    start ms-cxh:localonly
+      or disable it manually via the registry and then reboot:
+    reg add HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\OOBE /v BypassNRO /t REG_DWORD /d 1 /f
+shutdown /r /t 0
+[END R2119]
+
+[R2120 C 2026-12-13 parent=R2119 speaker=2]
+BODY:
+Good to know, I'll edit my previous comment.
+[END R2120]
+
+[R2121 C 2026-12-13 parent=UNSPECIFIED speaker=3]
+BODY:
+If you want your Mac Island & Dock back install this:https://windhawk.net/mods/mac-island-dock
+    
+      If you want your little animations back install this too:https://windhawk.net/mods/macos-minimize-animation
+https://windhawk.net/mods/mac-island-dock
+https://windhawk.net/mods/macos-minimize-animation
+[END R2121]
+
+[R2122 C 2026-12-13 parent=UNSPECIFIED speaker=3]
+BODY:
+ExplorerPatcher fixes the Windows 11 taskbar:https://github.com/valinet/ExplorerPatcher/releases/tag/26100.9711.71.3
+    
+      There are also tools to change the look & functionality of the start menu but the Windows 10/11 Start Menu used to be worse and has evolved plus that is more to help people who have used Windows for ages and demand to have their original start menu back.  We are creatures of habbit.  Start11 is one such example if you want to see what I'm talking about.
+https://github.com/valinet/ExplorerPatcher/releases/tag/26100.9711.71.3
+https://www.stardock.com/products/start11/
+[END R2122]
+
+[R2123 C 2026-12-13 parent=UNSPECIFIED speaker=3]
+BODY:
+For debloating there are tons of options.  Don't go trusting any old powershell script though.  Also a lot of people might recommend AtlasOS but it as some issues.  It has come a long way but it's still in beta and can cause some issues so I'd steer clear of that for now. There are a number of tried and true options.  Here is a pair of such options that together will do you well:W10Privacy (it works on Windows 11 despite the name) and WinAero TweakerI recommend these because I will share config files for them so you can import over 100 settings in one go rather than having to spend hours manually deciding.  I use these for certain systems because I can use those config file and script the process which is handy for friends and associates especially when new Windows updates keep coming around that undo some settings.
+https://www.w10privacy.de/english-home/
+https://winaerotweaker.com/
+[END R2123]
+
+[R2124 C 2026-12-13 parent=UNSPECIFIED speaker=3]
+BODY:
+It's likely been sitting on a shelf for months and when it was brand new they imaged the disk with an system image that was likely months old at that point.  Speaking of updates and dealing with bloat I disable telemetry and make tweaks before I ever connect it to the internet.  As soon as you connect to the internet even before you get to your desktop as you are going through the OOBE or just sitting at a login screen it's already downloading and installing apps you don't need.
+    
+      I'd install Windows 10 Enterprise IoT LTSC 2021 or even better Linux on it depending on what I'm using it for.
+[END R2124]
+
+[R2125 C 2026-12-13 parent=R2124 speaker=1]
+BODY:
+What makes Windows 10 better than windows 11? Would I then have to uninstall Windows 11?
+    
+      I’ve heard a lot of good things about Linux but while the vast possibilities for customization sound lovely, it also seems a bit daunting as well… and I’ve always been under the impression that you have to have some modicum of programming experience to use Linux properly.
+[END R2125]
+
+[R2126 C 2026-12-13 parent=R2125 speaker=4]
+BODY:
+unless you have a good reason, you dont need to swap to windows 10 ltsc. you also dont really need to know how to program to use linux (i dont know how to and i use it just fine)
+[END R2126]
+
+[R2127 C 2026-12-13 parent=R2125 speaker=3]
+BODY:
+Windows has been on a downward trajectory for more than a decade in a few ways, one key one has been privacy.  Windows 7 was the last great version of Windows.  10 was salvageable,  11 is trash.  They've managed to be on an oscillating cadence of good & bad released consistently for over 30 years now.  95 good, 98 bad, 98 SE good, ME bad, 2000/XP good (this is when NT replaced the home versions so I'm able to combine those two), Vista bad, 7 good, 8 bad, 10 Okay, 11 very bad.Getting back to the privacy aspect the tale end of Windows 7 is when they started introducing spyware or what they call telemetry where it reports back to M$ servers.  It was only a few updates near the end and if you were in the know you simply didn't install them.  Windows 8 was the first version that came with it built in and it's only been getting worse ever since.  Having an Enterprise build cuts down on that as well as some other nasty things like sending you new and untested updates using your system as a guinea pig.  They still do some telemetry with Enterprise but they provide ways for businesses to stop it and change other deal breaker "features" as well because they can't risk losing all their Enterprise clientele so they give them an out.  This is generally done through group policy although as I mentioned earlier there are tools you as the little guy can you that help make short work of it since you don't have a whole IT department to manage your group policy and more.Another more recent introduction on that downward trajectory which is a bit in line with those guinea pig updates I mentioned is vibe coded windows updates that break things or even brick peoples computers.  If you are on the high end versions of Windows like Windows Pro for Workstations or Enterprise you are on an entirely different branch of updates and avoid all the B$.Unfortunately on some occasions Windows reverts settings even if you change them via group policy or directly in the registry M$ will revert them through occasional updates which irritates me.  If I specified something I want it to stay that way.  I don't want to have to waste time every time certain updates come out to make sure Microslop didn't change them again.
+[END R2127]
+
+[R2128 C 2026-12-13 parent=R2125 speaker=3]
+BODY:
+MacOS is practically Linux under the hood.  OSX was BSD to begin with which is nix.  Apple has slowly rewritten all parts of it over the past decade just so they don't have to use the Berkley software license.  Yes you would replace Windows 11 with 10 or with Linux.  You have a recovery partition built into your SSD, so if you end up installing a different OS don't delete those first partitions except for the Windows and Windows EFI partitions.  If you open up disk management and shared a picture of that we could tell you which partitions to keep for when the time comes.  I normally delete all of them to recover all the space as I know I'm never going back but in your case keep the recovery partition so if you change your mind or ever want to go back you have an easy way to restore the system back to day 0.  Plus there are diagnostics tools in there too.Getting back to your questions, no you don't uninstall an OS.  You can upgrade or downgrade them but I would never advise you do that.  It's never as clean of an install as just deleting the whole OS partition and installing a fresh copy in it's place.  Before you do all that you should just kick the tires on the new computer for at least a few days to get a feel for it.  Learn the hotkeys and hardware features if any.  Get a feel for the battery life.  Making a big change like changing the OS will bring new drivers and with all that can be big changes in performance (different types of performance from overall, I/O or even Wifi signal strength and bandwidth) and battery life among other things in either direction.  This way you get a baseline for that system before you go changing things so you know if things have gotten better, worse, or if something is missing all together (maybe a driver needs to be installed).What you should do now is debloat it, I'll make a separate comment on your post about that and I'll keep it short for once.  I'd also suggest switching your version to Windows 11 Pro for Workstations.  This gives you half of the benefits of Enterprise Editions (like protection from most of the bad and all of the experimental updates) without actually having to change any software.  All you have to do is change your product key and reboot.  Also go to power options and disable fast boot.  That sounds like a good feature by name but it's bad news and can cause problems.  Actually skip it you can disable that through one of the tweaks I'll mention on the debloater tools.  You should have done the debloating and tweaking before ever connecting the system to the internet, and as well that would have been the perfect time to also change to Win 11 Pro for Workstations as that dictates what update channel you're on.  The second best time to do that stuff is now.  Once you've played around a bit you could also restore the system already and start over from square one armed with your new found knowledge and tools in hand.So to change the version just change your product key.  You can right click on "This PC" which you don't have a shortcut for on your Desktop YET but you will, in the mean time you can find it on the sidebar on the left of any folder via file explorer.  You right click on it and you click properties.  You can also get to the same place by going to Settings => System => About.   Once there just scroll down to the bottom of the about page and there is an option for "Product Key and Activation".  On that page is a button to labeled "change" to change your product Key.  Go to r/Piracy to get a product key or conversely you could just go to r/MAS_Activator and use Mas Grave script to change your Windows version without actually having a key.  or you could message me and I'll give you one.  If you use Mas Grave you can actually change your version to any number of Enterprise builds including Windows 11 IoT Enterprise but it won't be a true copy clean copy of Enterprise but it will at least shield you from the B$ updates in perpetuity.
+    
+      If it makes you feel better you can display your original product key first by pasting this line of power shell into a power shell terminal:
+    (Get-WmiObject -query 'select * from SoftwareLicensingService').OA3xOriginalProductKey
+      It's not really necisarry as you have your original Windows key baked into your firmware (UEFI) as well.
+    
+      As for Linux it's awesome!  It's tried, it's true, it's stable.  It's also efficient.  Most of the mainstream distros are very user friendly and have tons of support online.  No you don't need to be a programmer.  Those people are mostly just talking about the terminal.  You had a terminal in OSX but you probably never used it.  You should use it, it's powerful and is often the fastest way to get things done. The Linux terminal is more powerful than Windows which is one of the main reasons Microsoft released WSL (WSL is essentially a Linux container running inside of Windows you can use)  With that said I could give you some commands that you could paste into your linux terminal and it would make your whole system look like MacOS if you ever decide to make the jump to Linux.  You could setup a virtual machine and install Linux in that to get a feel for it first before you bother to install it.  That way you could check out some of the distros and other things first.  Microsoft has a built in hypervisor but I'd recommend using VMware Workstation Pro which is now fromm since Broadcom bought VMware.  Yeesh I should leave you with a quote...
+    
+      Brevity is the soul of wit.  - Shakespeare
+/r/Piracy/
+/r/MAS_Activator/
+[END R2128]
+
+[R2129 C 2026-12-13 parent=R2124 speaker=5]
+BODY:
+recommending enterprise ltsc to a mac user
+[END R2129]
+
+[R2130 C 2026-12-13 parent=R2129 speaker=3]
+BODY:
+What's the problem with that?
+[END R2130]
+
+[R2317 C 2026-12-13 parent=R2130 speaker=5]
+BODY:
+no microsoft store or xbox app out of the box is rough when they switched for gaming, and telling someone fresh off macos to track down an enterprise iso is a lot
+[END R2317]
+
+[R2131 C 2026-12-13 parent=UNSPECIFIED speaker=6]
+BODY:
+When you buy a house, car, computer, whatever STOP MESSING WITH IT for a month or two. You aren't familiar with what you need, yet you are removing programs, installing random widget crap, trying to make it work like something it isn't, etc. When you complain about random issues later it's usually from these garbage widget type programs targeted at people like yourself. They want to be installed so they can harvest your resources and data.
+    
+      A Windows laptop works the way a computer should. Once you realize you have upgraded from a Fisher Price toy to a real machine things will make more sense. It gives you all the rope to hang yourself.
+[END R2131]
+
+[R2132 C 2026-12-13 parent=R2131 speaker=1]
+BODY:
+Chill daddy, damn
+    
+      Edit: like fr, is everything okay at home? All this aggression over a post about PCs is giving you are unhappy in life. Sound advice if didn’t come out of an unwashed asshole.
+[END R2132]
+
+[R2133 C 2026-12-13 parent=R2131 speaker=3]
+BODY:
+You were right until you got to that second little paragraph.  You should've stopped while you were ahead.
+[END R2133]
+
+[R2134 C 2026-12-13 parent=R2133 speaker=6]
+BODY:
+There's a reason majority of the world PC's are windows.
+    
+      Linux is still niche and there should be nothing you can't do on Windows with WSL that you have to have a Linux machine for. The only times I come across it is poorly designed drivers for niche devices. Otherwise windows works well for 99% of tasks and WSL in windows works well for 99% of the 1%.
+[END R2134]
+
+[R2318 C 2026-12-13 parent=R2134 speaker=3]
+BODY:
+Those marketshare numbers are changing and the single biggest marketer of Desktop Linux and MacOS is ironically Microslop.  As for WSL you are way off.
+[END R2318]
+
+[R2135 C 2026-12-13 parent=UNSPECIFIED speaker=7]
+BODY:
+Nobody will say it, so I will, as a lifelong Windows user. MacOS is perfectly fine for most people's use case. The reason so many people go from Windows to Mac is twofold: Windows is more computer than they need, and the Apple ecosystem is more vertically integrated than Windows.
+    
+      The reason you don't see many Mac users going to Windows is because once you buy into the Applesphere, it's really hard to get out of it. Apple has spent years and billions of dollars building a cage around their ecosystem. A few airpods in, and swapping to Windows becomes painful, even if it would be better for your use case.
+    
+      My recommendation is to sit back on widgets and addons to make it more "Mac-like" and just try the Windows experience. There's a reason Windows does the things it does, and it's had decades to refine that experience. But, at the end of the day, it's your PC so do with it what you want.
+    
+      But as I said at the opening: MacOS is all the computer that most people need. My mother is a tremendous use case. She was a lifelong Windows user, can navigate the interface fine, has no issues at all. She visits websites, watches YouTube, and records some demo videos for her piano students.
+    
+      She discovered an iPad and it changed her life. It does all the things she needs it to do with simplicity.
+    
+      Anyone who says the PC is superior, full stop, is just blowing hot air. PC is much better for gamers and power users, but casual computing - what most people ACTUALLY DO - is where the Applesphere is king.
+    
+      Oh, right, the tradeoff. Apple charges way more for less capability, 'cause you're buying into the ecosystem. That's how they getcha.
+[END R2135]
+
+[R2136 C 2026-12-13 parent=R2135 speaker=1]
+BODY:
+Thanks for the explanation and recommendation! Do you have any pointers for leaning into the Windows experience? I only tried out the widgets bc a friend had shared it with me and I didn’t have much to start with. Thanks again!
+[END R2136]
+
+[R2137 C 2026-12-13 parent=R2136 speaker=7]
+BODY:
+Feel free to share your specific use cases, and I can try to give guidance. What exactly are you having trouble with?
+[END R2137]
+
+[R2138 C 2026-12-13 parent=UNSPECIFIED speaker=8]
+BODY:
+These days people are switching to Linux. Try Omarchy 4.6 (just released)! Arch based, Hyprland and Quickshell stable and sane presets. Installs really fast, user friendly, lightweight, games great, AI agentic baked in, great community all around. Learn more about it:
+    
+        
+      
+      What's Coming in Omarchy 4.6: Fortnite, Secure Boot and New Apps
+https://omarchy.org/
+https://www.youtube.com/watch?v=74M8eBqHb9I
+[END R2138]
+
+=== THREAD t3_1is46uk | root=MISSING ===
+
+[R2485 C 2025-02-18 parent=UNSPECIFIED speaker=1]
+BODY:
+Linux, Mac, Windows, Bsd are just tools, use the one that works better with you.
+    
+      I use switch to Linux because windows was making my life hell, updates I didn’t agree on, the fear I got a virus every time my laptop got slow, plenty of background processes that I would never use. The switch wasn’t easy, I had plenty of software I had bought that I couldn’t use anymore like the Affinity software, but it was a 100% worth it.
+    
+      Will I ever come back to windows? I don’t know, at least not for the time being, but If I had to for work related issues I’ll ultimately buy an old windows laptop, not touching my main machine.
+    
+      I’ll also consider buying a mac, share some similarities due to the unix system. As I said before choose whatever works for you!
+[END R2485]
+
+[R2486 C 2025-02-18 parent=UNSPECIFIED speaker=2]
+BODY:
+Houdini has a Linux version as well as Davinci. The VFX industry runs on Linux. I use Maya and Blender and Davinci and Mari on Linux and I prefer it here over Windows. If photoshop is the dealbreaker here then go ahead and switch back to windows if it is so important to you.
+[END R2486]
+
+[R2487 C 2025-02-18 parent=R2486 speaker=3]
+BODY:
+I love this energy
+[END R2487]
+
+[R2488 C 2025-02-18 parent=R2487 speaker=2]
+BODY:
+Literally if Zbrush comes to Linux, then I’m kicking my Windows install, heck maybe my MacBook to the curb.
+[END R2488]
+
+[R2489 C 2025-02-18 parent=UNSPECIFIED speaker=4]
+BODY:
+I think I read every reason you need to stay with Windows.
+    
+      Us guys think you're already bound to use Windows unless you learn to use Virtual Machines.
+    
+      Share your workflow so we have a better idea.
+    
+      Thanks!
+[END R2489]
+
+[R2490 C 2025-02-18 parent=MISSING:t1_mddsbyx speaker=4]
+BODY:
+What software do you use for your workflow to do all those technical things.
+    
+      Linux can do many of the things you're use to.  You just need to be willing to learn the curve.
+    
+      You haven't shared much about the software you need to use so I vote to stay with Windows.
+    
+      Wine works but it's a pain in the ass if you're depending on it for workflow and such.  I wouldn't trust unless you regularly back up your data frequently.
+[END R2490]
+
+[R2491 C 2025-02-18 parent=UNSPECIFIED speaker=5]
+BODY:
+There is a fork of Photopea available on KDE, which does all the works (except AI) similar to PhotoShop.
+[END R2491]
+
+[R2492 C 2025-02-18 parent=UNSPECIFIED speaker=6]
+BODY:
+I have wanted to use some application like Davinci Resolve instead of Shotcut
+https://preview.redd.it/should-i-switch-back-to-windows-after-years-of-linux-v0-5dxwi539rtje1.png?width=1038&format=png&auto=webp&s=56775507c2e38786a7803602d0b2caf5b5bd840d
+[END R2492]
+
+[R2493 C 2025-02-18 parent=UNSPECIFIED speaker=7]
+BODY:
+I would switch to Windows.
+    
+      This is a Linux group and I'm a Linux guy but its just an OS.  If the software you need is on Windows, that should be an easy decision.  Windows doesn't cost all that much.
+    
+      Seriously,don't waste your life on OS politics.  Get what you need to do stuff.  That's what life is all about.
+[END R2493]
+
+[R2494 C 2025-02-18 parent=UNSPECIFIED speaker=8]
+BODY:
+I mean if you can't work on your machine then you should switch. yk that photoshop doesn't work on linux and gimp isn't as good as photoshop.
+[END R2494]
+
+[R2495 C 2025-02-18 parent=UNSPECIFIED speaker=9]
+BODY:
+It is possible for my workflow to continue, but for some things I wish were on Linux, I am unfortuantely bound to use Windows. Let me know what you guys think.
+    
+    
+      A thought:  If you need to run Windows to satisfy your use case, but miss particular Linux applications, you might want to look into running those applications on Windows using WSL.
+    
+      WSL2 is a simple subset of Hyper-V (a direct hardware access VM using a Type 1 hypervisor) that allows a user to run the Linux kernel, a stripped-down (system utilities but no DE or applications) distribution, and specific, user-installed Linux applications, without the need for a full distribution running in a separate VM or dual booting.
+    
+      WSL2 uses Ubuntu by default (Canonical and Microsoft collaborated on development). Applications are installed from Ubuntu repositories via the command line, and once installed, are integrated into the Windows UI and Windows menu system, running as if the Linux applications were Windows applications.
+    
+      I use WSL2/Ubuntu on my Windows computers. I need both Windows and Linux applications to full satisfy my use case, and with a year of use under my belt, I've found that WSL2 is solid tool for users like me who need to run specific Linux applications on Windows computers to fully satisfy my use case.
+    
+      WSL might be a viable option for you.
+    
+      Resources:
+    
+        
+      
+      What is Windows Subsystem for Linux | Microsoft Learn
+    
+    
+      
+      Install WSL | Microsoft Learn
+https://learn.microsoft.com/en-us/windows/wsl/about
+https://learn.microsoft.com/en-us/windows/wsl/install
+[END R2495]
+
+[R2496 C 2025-02-18 parent=UNSPECIFIED speaker=10]
+BODY:
+You can have a Windows computer to do your work and Linux for whatever personal thing.  Or just move completely to Windows.  Do whatever makes it easy for you.
+[END R2496]
+
+[R2497 C 2025-02-18 parent=UNSPECIFIED speaker=11]
+BODY:
+I have to use Windows at work for a few analytical instruments that require it and almost every time I do, Windows does something that infuriates me.  On one machine we had to disable all updates because, without asking first, Windows 10 decided to automatically update to Windows 11 which broke the proprietary driver for the the analytical instrument attached.  We lost an entire day fixing it.  On another machine, Windows started downloading and installing updates; again without asking first.  It took almost an hour and we missed an important deadline to deliver analytical results from that instrument.  Then there are the ads in the start menu and on the lock screen.  The weather app opens a huge panel full of nonsense unrelated to the weather.
+    
+      If you want to return to the hot mess that is Windows that is your prerogative but as a long time Linux user, I suspect you'll be back soon.  A better solution for you may be to setup WinApps.
+    
+      https://github.com/Fmstrat/winapps
+https://github.com/Fmstrat/winapps
+[END R2497]
+
+[R2498 C 2025-02-18 parent=UNSPECIFIED speaker=12]
+BODY:
+Davinci Resolve has a Linux version and older versions of Photoshop runs on Wine.
+[END R2498]
+
+[R2499 C 2025-02-18 parent=UNSPECIFIED speaker=13]
+BODY:
+I’m moving away from Windows cause it just feels like it constantly has a bunch of “ads” for Teams, Edge, Copilots but at the end of the day I still game on it cause that’s where a lot of the games are. If macOS is an option I’d honestly pick Mac over Windows at this point.
+[END R2499]
+
+[R2500 C 2025-02-18 parent=R2499 speaker=14]
+BODY:
+Win 11 Iot LTSC  version my man!
+    
+      You install this and it has no bloatware, no TPM requirements, lower specs needed, easy local install, no AI, not even Edge! With 10 years support.
+https://www.microsoft.com/en-us/evalcenter/evaluate-windows-11-iot-enterprise-ltsc
+[END R2500]
+
+[R2501 C 2025-02-18 parent=UNSPECIFIED speaker=15]
+BODY:
+Try using bottles and install the application before switching to Windows. Otherwise try and dual boot. Windows unfortunately has just been getting worse with Microsoft's bullshit ways such as tpm2 requirements, constant force on using microsoft account, privacy issues etc.
+[END R2501]
+
+[R2502 C 2025-02-18 parent=UNSPECIFIED speaker=16]
+BODY:
+If you can, consider buying another computer for windows.  It’s just a tool. Use it when you have to and move on.   I keep win 10 on an old cheap laptop and need to use it every once in a while.  For me it’s better than dual boot and easier than vm.
+[END R2502]
+
+[R2503 C 2025-02-18 parent=UNSPECIFIED speaker=17]
+BODY:
+Tangential but WSL is actually good now. You can still run a lot of your life in a Linuxy way from Windows.
+    
+      I don't do it these days because I don't need Windows for anything, but I did for a while and it was OK.
+[END R2503]
+
+=== THREAD t3_1lsmqf9 | root=R2516 ===
+
+[R2516 P 2025-07-05 parent=- speaker=1]
+TITLE: I want to switch back to windows.
+BODY:
+[SOLVED]
+      BEFORE ANYONE TELLS ME HOW TO FIX MY ISSUE AND STICK TO LINUX
+    
+      I did try Linux, really i did. I tried my best to make linux behave the way i wanted too but it just would not do it. I used Mint which is beginner friendly and even then i sucked at it, i cannot even do basic stuff like opening up an exe file. I am not a tech savvy dude which is why i am switching back to windows.
+    
+      I have sat for 3 hours now, literally crying at this point cuz trying to find tutorials for dunces like me is a literal nightmare, let alone trying to actually follow them. I am begging for any one to help me to switch back to windows.
+    
+      Update: I have setup windows. I'll leave instruction on how to do it for those people that will follow my footsteps.
+    
+      1: Take a photo of these instructions as well as instructions further down the line. Setting windows includes restarting your pc so you won't be able to always read this on your pc. It's also recommended that you read through everything before you start so you won't feel lost and think "wait what's next!?"
+    
+      2: Grab your usb which has at least 8gb but recommend for at least 10gb just in case. Put the usb in the pc and see whether you can access it. The usb should be empty but if it isn't you can format by right clicking on the usb in the files explorer and clicking "format", then follow the instructions on the screen. Note: The files on the usb will be wiped when formatting so make sure you either won't miss those files or back them somewhere. I personally backed everything up on a hard drive.
+    
+      2: Grab all the files needed. The ones you'll need is the windows file itself, a Linux file which you used to setup Linux in the first place (in case something goes wrong and you need to revert back) and a Ventoy file. The windows file is here. The ventoy file is here. For ventoy you'll specifically need the tar.gz file.
+    
+      3: Setup Ventoy. I followed the instruction which you can find here.
+    
+      4: If you run into the "how do i boot?" while reading the Ventoy tutorial keep reading otherwise you can skip step 4. The way you do it is either by restarting or turning your pc off and on again. If linux tells something along the lines of "remove usb device then press enter" you can press enter without removing  the device since we are setting windows, not linux. During the setup you should find at the bottom of the screen something that mentions boot device or boot menu. Choose that one by pressing on the button which corresponds to that action. Usually it's F4, F8, F10, F11, or F12 but can also be Delete (Del) or Escape (Esc).
+    
+      5: Choose the windows ISO file that you have on your usb. You can move the selection with your arrows, enter to choose and escape to go back.
+    
+      6: Follow the instructions on screen. From here you should find the usual like "choose driver", "setup keyboard" etc. It's fairly straightforward from here on and you can treat it like you are setting windows on a new computer. If you have an account you can login or setup a new account. I had an account already so i chose to login.
+    
+      7: (Optional) Deal with all the bloat. Microsoft as a company sucks so they like to install a bunch of bloat in your pc. If you want to get rid of them there are resources here and here.
+    
+      Errors that i ran into and solutions
+    
+      Error: Blue screen of death with "violation of policy"
+    
+      Answer: That can be a secure boot error. You would need to access BIOS setting. The way you do it is by following step 4 but instead of choosing "boot menu" you'll choose "BIOS". Scan through all the files till you find "Bypass CPU/TPM/SecureBoot" or simple "Secure boot". If  "Bypass CPU/TPM/SecureBoot" choose on, if "Secure boot"  choose off.
+    
+      Error: Cannot see the driver when on the "select drive" windows setup.
+    
+      Answer: Go to BIOS and find a VMD setting, mine was VMD controller. If it's on turn it off and you should see AHCI. Save the settings and try to boot up again following steps 4 and beyond.
+[END R2516]
+
+[R2517 C 2025-07-05 parent=UNSPECIFIED speaker=2]
+BODY:
+Didn't you even try it on a USB pen and went full windows delete?????
+[END R2517]
+
+[R2518 C 2025-07-06 parent=R2517 speaker=1]
+BODY:
+Yep, full windows delete. A reckless action ;)
+[END R2518]
+
+[R2519 C 2025-07-06 parent=R2518 speaker=3]
+BODY:
+not "reckless", but yes, I often recommend using the Mint (or Debian) Live-USB versions for a while before an install.
+    
+      I hope you get windows back and working the way you like it.  But, i encourage you to try the "live-usb" or "virtual machine" approach.
+    
+      Many people can't make the switch from mac to win AND FEEL COMFORTABLE.
+    
+      as u/Lamented_Llama said - many of us who have used DOS/Win/Mac/Linux/Unix for years (myself on and off for all) are fully aware we don't "know it all".
+    
+      The best "teacher" in life is often (and depressingly) our failures and then not giving up....oh, the embarrassing failures (speaking for myself...)
+    
+      the more you learn, the better your questions become - feel free to ask them (and don't feed the trolls)
+/user/Lamented_Llama/
+[END R2519]
+
+[R2520 C 2025-07-05 parent=UNSPECIFIED speaker=4]
+BODY:
+Well, Linux can't execute an exe file natively.
+    
+      That said, one way to install Windows on your computer is to use a tool called Ventoy. This tool lets you create a bootable USB drive where you will need to put the Windows ISO file.
+    
+      After that you will need to boot your computer from the USB, select the Windows ISO file and continue with the installation on your computer.
+[END R2520]
+
+[R2521 C 2025-07-05 parent=UNSPECIFIED speaker=5]
+BODY:
+Adaptation is meant to be uncomfortable. If you want to switch back to Windows it's pretty easy.
+    
+        
+      
+      Download the Windows ISO and boot files to a USB stick.
+    
+    
+      
+      https://support.microsoft.com/en-us/windows/create-installation-media-for-windows-99a58364-8c02-206f-aa6f-40c3b507420d
+    
+      2) Open up your BIOS to boot from the USB.
+    
+      Google: "brand of computer bios boot from USB" for instructions.
+    
+      3) Follow the prompts given from the installation media.
+https://support.microsoft.com/en-us/windows/create-installation-media-for-windows-99a58364-8c02-206f-aa6f-40c3b507420d
+[END R2521]
+
+[R2522 C 2025-07-06 parent=UNSPECIFIED speaker=6]
+BODY:
+You went into this with a pretty wrong mindset.
+    
+      You wouldn't buy a Mac, then say you can't do "basic stuff" like opening an exe file, nor would you try the same thing on an Android device.
+    
+      This is not basic stuff, this is you trying to open a sliding door by kicking it. It can be done but that's not what it's for and how you use a sliding door.
+    
+      The fact that you even consider opening exe files "basic" means you don't understand anything about what an operating system is.
+    
+      Linux is not Windows. It's built entirely differently, and has it's own ecosystem of programs, executables and various mechanisms that make your computer work. You're expecting Windows out of something that isn't Windows. This is never going to work and make you like it so in that case, go use Windows. There's nothing wrong with that. If you want to run exe files you use Windows, that's it.
+    
+      Linux doesn't have executables, it has packages that you download from "app store" like programs or the terminal. Unlike with exe files, you don't browse shady websites to download programs, then run installers, you just download and install programs with a mechanic built into Linux. So you see how entirely off you were.
+    
+      You're meant to use Linux programs on Linux, and while Linux can indeed run windows executables, that's not an easy thing to do, and doesn't work 100% of the time, it's just there as a last ditch option for some added compatibility, not a baseline means of using the operating system.
+    
+      Anyway...
+    
+      Put a USB in your computer, any that you don't mind losing because it will delete all your data!!!Download Ventoy (linux tar.gz), download Windows ISO file, extract the Ventoy archive (right click extract from the file manager - the file should be in the downloads folder), then open the extracted folder and run "VentoyGUI.x86_64". It will ask you for your password since it doesn't have permissions to run otherwise.  Select your USB device in the program and let it do it's thing. When it's finished, it will create a Ventoy USB, and it'll show as a drive in the file manager. Then copy the Windows ISO file to the newly created Ventoy USB via the Mint file manager.
+    
+      Then Boot the computer from the USB. Every motherboard is different in this, check how to do it on yours.
+    
+      Then, when the Ventoy boots, select the Windows ISO and continue the installation of Windows from there.
+https://www.ventoy.net/en/download.html
+[END R2522]
+
+[R2523 C 2025-07-05 parent=UNSPECIFIED speaker=7]
+BODY:
+https://support.microsoft.com/en-us/windows/reinstall-windows-with-the-installation-media-d8369486-3e33-7d9c-dccc-859e2b022fc7
+    
+      This is from Microsoft's website.  Hopefully that helps!
+https://support.microsoft.com/en-us/windows/reinstall-windows-with-the-installation-media-d8369486-3e33-7d9c-dccc-859e2b022fc7
+[END R2523]
+
+[R2524 C 2025-07-05 parent=UNSPECIFIED speaker=8]
+BODY:
+You're not a dunce just because you don't understand everything about Linux, I've been using it for over 10 years and I don't know it all. If someone tells you that you need to know everything then they are flat wrong.
+    
+    
+      
+      Unless you are doing some really specific stuff that doesn't have programs for Linux then there is probably a way of doing it. Just remember that you might not be able to use the exact program you use on windows but there is likely an equivalent program for Linux.
+    
+    
+      
+      Don't feel bad just because you didn't get it right away, and don't think you have to just use one or the other. I have windows, Linux and Mac's that I use everyday for different things. If you want to learn more about Linux then I would just get a cheap computer so that you can install and learn Linux at your own pace.
+    
+    
+      
+      If you want to reinstall windows on your main PC then just search "install windows on PC", you will find plenty of guides. I hope you wrote down your Windows Key or have it saved to your Microsoft account otherwise you might have to buy it or see if you can recover it from the manufacturer.
+[END R2524]
+
+[R2525 C 2025-07-05 parent=UNSPECIFIED speaker=9]
+BODY:
+3 hours?  Oh the horror.....
+[END R2525]
+
+[R2526 C 2025-07-05 parent=R2525 speaker=1]
+BODY:
+Yep it is truly, horror. Never thought an OS would give me tears but here we are.
+    
+      I was just walking in circles and getting to dead ends. Tried to get an app or software that will make usb bootable but it didn't registrate my usb, same as the different ones. So i can't really do anything. Can't even open up a file like i could on windows.
+[END R2526]
+
+[R2527 C 2025-07-05 parent=R2526 speaker=9]
+BODY:
+Give it some time.   Calm down.  Stop trying to open exe files and accomplish your goals.
+    
+      3 hours is nothing.  If that is the maximum amount of time you can give something I would question your ability to learn new things at all.
+[END R2527]
+
+[R2528 C 2025-07-05 parent=UNSPECIFIED speaker=10]
+BODY:
+linux mint is not beginner friendly  , btw - if you whant to open exe. file on Linux  , go back to windows my friend , im so sory for you ! No offence !
+[END R2528]
+
+[R2529 C 2025-07-05 parent=UNSPECIFIED speaker=11]
+BODY:
+So you are telling me you were unable to google something like "linux mint for completee beginners"?
+    
+      There is a 1,5 hour 7 part introduction course youtube you can not avoid to find and you rather spend 3 hours iddling around doing nonsense?
+    
+      Complete Linux Mint Tutorial: Getting To Know The Desktop (Cinnamon)
+    
+      How did you survive Windows so far?
+https://www.youtube.com/watch?v=kUC9RbrS0q0&list=PLrW4kXWyzgoKKLkdHTH8E5v_JboLeAITi
+[END R2529]
+
+[R2530 C 2025-07-05 parent=UNSPECIFIED speaker=12]
+BODY:
+.exe is Windows. Gotta type wine program.exe to make it do stuff.
+    
+      Or else use a front end like bottles.
+    
+      Anyway, search internet for windows 11 iso, it'll take you to Microsoft's site. Try to find the version your pc uses because that's the kind you have a license for.
+    
+      Download the file, DD it to a USB drive, boot to the drive. You'll need at least 16gb drive. Probably windows home, btw.
+[END R2530]
+
+[R2531 C 2025-07-05 parent=UNSPECIFIED speaker=13]
+BODY:
+I am begging for any one to help me to switch back to windows.
+    
+    
+      Installing Windows using an Ubuntu or other Linux computer as the starting point is tricky because the Linux tools frequently don't work well.  For that reason, I am going to give you a way to install Windows 11 from a USB prepared on a friend or family member's Windows computer.  You will need a USB to do so, and that is just a fact of life.
+    
+      Here's how:
+    
+      Find a friend or family member with a Windows computer who is willing to let you use the computer for 30-45 minutes.
+    
+      (1) On the borrowed Windows computer, go to Microsoft's Download Windows 11 website, scroll down to "Create Windows installation media", and click on the "Download Tool Now" button.  (If you want to install Windows 10 instead of Windows 11, go to Download Windows 10.
+    
+      Microsoft will download a small executable file ("mediacreationtool") into the Windows computer's Downloads folder.
+    
+      (2) On the borrowed Windows computer, follow the instructions "Using the tool to create installation media to install Windows 10 on a different PC". Read the instructions, of course. You will need a USB at least 16GB.
+    
+      (3) Windows will download the Windows ISO on to the USB and set up the USB so that the USB will boot into the Windows installation process. The MediaCreationTool will make no changes to the Windows computer used to create the installation USB.
+    
+      IMPORTANT: At some point in the USB setup process, you will be asked whether you want to use the settings for the computer to create the installation USB. Be sure to uncheck that box. If the box is checked, the USB will be set up to install the edition used on the borrowed computer. If the box is not checked, the USB will be set up to allow you to select which edition is correct for your computer.
+    
+      (4) At that point, thank your friend or family member, and boot from the USB on your computer. Your computer will boot into the Windows installation process and allow you to install a clean copy of Windows on your computer.
+    
+      (5) Follow the installation process.
+    
+      I recommend using what is called a "Custom Installation".  The reason I recommend a "Custom Installation" is that Linux partitions are different that Windows partitions, and the best way to deal with that is to wipe the disk clean as part of the Windows installation. Doing that, you will remove any Linux artifacts from the drive onto which you are installing Windows.
+    
+      You might want to review Microsoft's "How to: Perform a Custom Installation of Windows 11 and Windows 10 or - Microsoft Community" beforehand.
+    
+      A few steps into the installation process, you will be given the option to choose "Custom Installation". Do so.
+    
+      When you select "Custom Installation", you will be taken to a screen that lists all existing partitions on the disk on which you will be installing Windows.
+    
+      Image: 976b8189-cd89-4f13-89c4-04f9f8f2b622 (1024×768)
+    
+      Delete all of the partitions on that disk, one by one, until the *entire* disk is listed as "Unallocated Space".
+    
+      At that point you can proceed with the rest of the Windows installation process.
+    
+      That should get you where you want to be. I've used this method many times. It always works.
+    
+      My best and good luck.
+https://www.microsoft.com/en-us/software-download/windows11?msockid=3b792eaa839e637e0ab7388a825962f2
+https://www.microsoft.com/en-us/software-download/windows10
+https://answers.microsoft.com/en-us/windows/forum/all/how-to-perform-a-custom-installation-of-windows-11/38adfa8c-32f8-4354-8c53-13b5f2cf7e44
+https://filestore.community.support.microsoft.com/api/images/976b8189-cd89-4f13-89c4-04f9f8f2b622
+[END R2531]
+
+[R2532 C 2025-07-05 parent=UNSPECIFIED speaker=14]
+BODY:
+If you gave it a try then who cares what everyone else thinks. Linux isn't for everyone and I'm not going to pretend it is.
+[END R2532]
+
+[R2533 C 2025-07-05 parent=UNSPECIFIED speaker=15]
+BODY:
+Lol hilarious that the first thing I mentioned is opening a exe wich is doable with wine by the way. Exe are windows exclusive. Linux uses a different system, so naturally you cannot open a exe in Linux wig out running wine. Maybe do a bit of research. Literally just download wine and run the exe. There’s bottles to sandbox all ur exe programs as well.
+[END R2533]
+
+[R2534 C 2025-07-06 parent=UNSPECIFIED speaker=16]
+BODY:
+That's ok too.
+    
+      Download and install ventoy on linux:
+    
+      https://youtube.com/watch?v=oGPVBR96Md0&pp=0gcJCfwAo7VqN5tD
+    
+      Download windows iso and put it on usb
+    
+      Backup your important files to external disk.
+    
+      Boot from usb, choose os you want to install ...
+    
+      Notes, optional:
+    
+      I usually choose exfat file system for ventoy usb.
+    
+      Steam on linux can run exe files, (add shortcut, set compatibility to 'protonfix experimental)
+https://youtube.com/watch?v=oGPVBR96Md0&pp=0gcJCfwAo7VqN5tD
+[END R2534]
+
+[R2535 C 2025-07-05 parent=UNSPECIFIED speaker=17]
+BODY:
+"literally crying"... About an OS 🤦
+[END R2535]
+
+[R2536 C 2025-07-05 parent=UNSPECIFIED speaker=18]
+BODY:
+Over dramatic much? It's just an OS mate. Not for you? Perfectly fine, just use windows. No one is pointing a gun at your head.
+[END R2536]
+
+[R2537 C 2025-07-05 parent=R2536 speaker=1]
+BODY:
+I have done a complete install of Linux so windows has been wiped from my pc. So i am trying to install windows on Linux mint but i have not found a good tutorial on how to do it.
+    
+      Sorry for the over-dramatic behavior but i am truly desparate right now for a solution.
+[END R2537]
+
+[R2538 C 2025-07-05 parent=R2537 speaker=19]
+BODY:
+You need to get a USB with windows on it... From there, put the usb in computer, then go into bios and boot from the usb, and reinstall windows! pretty easy!
+[END R2538]
+
+[R2539 C 2025-07-05 parent=MISSING:t1_n1jtej9 speaker=1]
+BODY:
+I can't seem to open up the etcher file. I've tried to double click but nothing happened, as well as when trying to open with wine or archive manager.
+[END R2539]
+
+[R2540 C 2025-07-05 parent=R2539 speaker=20]
+BODY:
+Right click on it, go to properties, then set it as executable.
+[END R2540]
+
+=== THREAD t3_1nv2ova | root=R5096 ===
+
+[R5096 P 2025-10-01 parent=- speaker=1]
+TITLE: Linux for creatives - after Win10 (Adobe/CSP)
+BODY:
+Hi everyone
+    
+      as many, I am currently still running win10. And my old system doesn't support Win11. On a technical level, the old system could use an update, but is all I really need.
+    
+      So I began looking into Linux.
+    
+        
+      
+      Most of my software should already run natively: LibreOffice, Firefox, Thunderbird. Bitdefender? Not sure - Or are other safety software better for Linux? Microsoft Teams? - I heard that it works ? Discord - ? Steam for sure Blender - ?
+    
+    
+      
+      The problem: I work as an independent artist from home, using Adobe PS CS6 for a few check-ups. But primarily Clip Studio paint. I also have the Affinity suit, but not installed on Win yet - All of those don't offer a Linux installer. Which I really would have expected from CSP and affinity at least.
+    
+    
+      
+      Adobe Acrobat ? Haven't thought of that one yet.
+    
+      So my creative programs don't run natively. But I heard that you can work around that with WINE?I don't know how complicated that is or how well it works. I heard that some functions might not be working anymore if I use WINE to run these?
+    
+      3) As for games:Steam works I think, so do all games that come with Steam work too?
+    
+      4) How does WINE interact with software? Does it decrease the performance? Do parts not work anymore?I havent seen it run yet, can it be run automatically or do I have to open it before I run CSP every time? Which would be a chore in my workflow.
+    
+      5) Does the distro (Linux version?) make much of a difference here?Does Linux support all Hardware if I upgrade to a newer system or are there problems too that I should know?
+    
+      - I really wish there was a core Linux installation that everyone just start with and from there you can pick what you want to install/ add or not. ^^ At best with a small tutorial for the important parts included, so that you dont have to piece it together on the web.
+    
+      6) Are drivers a problem? For example for a drawing tablet/2nd monitor like a Wacom or Huion Camvas pro?Are Linux drivers different from Win drivers?
+[END R5096]
+
+[R5097 C 2025-10-01 parent=UNSPECIFIED speaker=2]
+BODY:
+Honestly, if your life depends on Windows applications, then you stay on Windows, simple as that. But here we go:
+    
+        
+      
+      Everything works here, Teams can be done through the browser just fine for most use cases, this applies to the entire MS 365 online kit.
+    
+    
+      
+      Unless you're in for a full week of configuring hacks and then maintaining Clip Studio and the Affinity suit not just as an artist, but as both a sysdev and a QA tester, no, I do not recommend Linux.Adobe Acrobat is awful for PDF viewing, it's bloatware. However, I presume you're using it to also electronically sign documents and some forms are bound to it. If an alternative doesn't work, and even then it's risky, you might have to setup a Virtual Machine, like WinApps just for Acrobat to properly sign off stuff.
+    
+    
+      
+      95% of games work, 80% of games work quite well, but popular multiplayer online is off limits until anticheat devs comply with the Linux community standards, i.e. show your code if you want kernel access.
+    
+    
+      
+      And this is the killer of the idea: First, you have to use WINE hacks, or Bottles to get Clip Studio and Affinity suite to be launch at all, be usable, and then behave themselves as to not freeze or stutter from your workflow. And that's not even getting into drawing pad hardware support which is also a can of worms, it may work out of the box, or you may to have hack Windows drivers into the Bottles environment for a flickering screen.
+    
+    
+      
+      Operating systems based on Linux are called Linux distributions, because they are operating systems distributing the Linux kernel. The kernel being the code that communicates directly with the hardware and manages it. The operating system also consists of far greater overhead on top of the kernel, consisting of several layers of software up to the graphical interface you're interacting with - the Desktop Environment. That makes the full operating system that distributes the Linux kernel.Different names of Linux distros are all their own operating systems in one way or another, and many are derivative from each other.Trivia aside, your best bet is really Ubuntu Studio and Linux Mint as you will be looking for community support to make things work, with enough struggle.
+    
+    
+      
+      My advice: backup everything, especially your configs, and instead Get a Windows 10 LTSC ISO - use Windows Utility Tool to get to MicroWin and strip down that ISO. Install Win10 LTSC - then use the tool again to debloat, get all the software you want and get security updates until 2032. Make sure you pull Windows 10 from a massgrave.
+https://github.com/ChrisTitusTech/winutil
+https://github.com/massgravel
+[END R5097]
+
+[R5098 C 2025-10-01 parent=R5097 speaker=1]
+BODY:
+I didn't know about the extended enterprise support for Win10.I have to check how exactly that works, but it sounds good from a first read.
+    
+      -Utility seems to be a program that allows you to actually personalize win10, yes?- And massgrave is for the iso file I assume? I still have my working OEM version. So I am not entirely sure if I need it or if there is an advantage to doing it that way.
+[END R5098]
+
+[R5099 C 2025-10-01 parent=R5098 speaker=2]
+BODY:
+Yes, it's meant for debloating and tweaking some of the deeper configurations.
+    
+    
+      
+      Massgrave is for post install, get the ISO here. - LTSC iso is likely different from your OEM version.
+    
+    
+      
+      You can also further customize your install here.
+https://www.microsoft.com/en-us/evalcenter/download-windows-10-enterprise
+https://schneegans.de/windows/unattend-generator/
+[END R5099]
+
+[R5244 C 2025-10-01 parent=R5099 speaker=1]
+BODY:
+Is the Win utility something that is run AFTER the installation of WIN or do you use that on an installer file beforehand? Last time I installed was a decade ago with a CD ^^
+[END R5244]
+
+[R5100 C 2025-10-01 parent=UNSPECIFIED speaker=3]
+BODY:
+I'll help you with most of your woes as best as I can with what I know. Some of this info may either be outdated or inaccurate, so I encourage you to do your own research and experimentation as well.
+    
+        
+      
+      You're correct, LibeOffice, Firefox and Thunderbird exist on Linux. So do Discord (although I recommend grabbing Vesktop) and Steam exist natively for Linux. Microsoft Teams had a native Linux version years ago, but it was never updated by Microsoft, so your only option for it and any other part of the Microsoft 365 Suite is to use them through the Browser. Bitdefender I'm not aware of having a Linux version. Anti-virus' aren't really common on Linux, partly due to how its designed and how you should get your software. Most Distributions offer a software manager to download trusted versions of software, instead of downloading random executables from the web.
+    
+    
+      
+      I'm sure you're already aware most Adobe Products don't work on Linux, however, I do believe CS6 may work. I remember running it a while ago via Wine (though it didn't have proper support for pen pressure). Checking the WineHQ Database unfortunately tells me that CSP does not currently run on Linux, even via Wine. Same with Affinity Photo, it looks like. The only thing I can really recommend here is dual-booting for these applications, or switching to an alternative Program like GIMP or Krita, though I can definitely understand why that is not an option if you have your well-established process and tooling. Do check out AlternativeTo if you are up for trying something new.
+    
+    
+      
+      Adobe Acrobat doesn't exist on Linux, but there are several PDF Readers and Editors out there. Most of the time Distros will come with one by default, but you can always grab a different one.
+    
+      Using any compatibility layer, such as WINE, will always incur a slight bit of overhead, though not necessary a performance loss, as some actions may be faster than Windows. However, in most cases this is all rather minor. Most applications I've run through WINE ran about the same as on Windows, though these were never particularly performance hungry applications.
+    
+      3. Most games on Steam, or even outside of Steam, should work, though there are a few things to look out for. A few games, mainly competitive multiplayer titles, use Kernel-Level Anti-Cheat, which basically checks all it can of what its running on. Obviously it expects to run on Windows, so if what it finds doesn't match 100%, it throws you out. Most Anti-Cheats do offer Linux support, so check AreWeAntiCheatYet if you want to see if a game you want to play actually works properly with it. Additionally, ProtonDB can tell you if and how well Steam games run on Linux.
+    
+      4. I've already addressed most of this in the section before 3, so I'll go into the other part of your question. Most of the time, after installation, they should just show up in your start menu and desktop like normal applications. Ideally you wouldn't even know they're run through a compatibility layer.
+    
+      5. This somewhat depends. The major differences between Distros are two things: What software it ships with, and how often that software is updated. Something like Debian or its derivatives (Ubuntu, Linux Mint/LMDE, PopOS) tend to only get a major update every few months or years, while something like Fedora or Arch tends to update very often, often daily. Now comes the part that answers your question: Most of the time, hardware support is part of the Kernel itself, aka what makes a Linux Distribution a Linux Distribution. Usually, if you have very recently released hardware, its better to have a newer Kernel so your hardware is actually supported by it. As a result, Distributions that update more often tend to come with newer Kernels, meaning you get improved hardware support. However, unless something major happens or you have literally the newest hardware available on the market, it doesn't matter if your kernel is a few versions behind. So, TL;DR pick whichever you think looks nicest.
+    
+      Believe it or not, there are plenty of Distros that do this. A lot of Distros let you pick what you want when you install them. I know that Debian and CachyOS do this, but there may be more. Arch Linux is most famous for this, but I would not recommend it to a newcomer unless they really wanted to get into the nitty gritty of Linux. It has a very nice Wiki for how to install it and how to tune everything to be as perfect for your setup as you want, but again, maybe do that after you've gotten used to using Linux in any way first. You can always go to another Distro later down the line.
+    
+      Most Distros let you trial-run them before you install them, so it's a perfect opportunity to see if they do what you want them to.
+    
+      6. I myself use an XP-Pen Artist 12 and it works flawlessly. Checking Huions website, they do seem to have Linux Drivers available (although only for Debian-based Distributions). It appears Wacom does not offer Linux Drivers, though they may be part of the Kernel itself. Drivers are fundamentally different on Linux, and most of the time you don't need to go out of your way to install them, as they're often part of the Kernel. Certain Proprietary drivers, such as the Nvidia Graphics Driver or certain WiFi Cards have licensing attached to them that make them incompatible with the Kernel, so they need to be installed separately.
+    
+      TL;DR
+    
+        
+      
+      Yes, except Teams.
+    
+    
+      
+      No, maybe look for alternatives if you can on AlternativeTo
+    
+    
+      
+      Yes, check ProtonDB and AreWeAntiCheatYet
+    
+    
+      
+      Depends, but should be invisible to you if done right.
+    
+    
+      
+      Go for whatever looks nice and is new enough for your hardware.
+    
+    
+      
+      Depends, but most major brands should support Linux. Drivers are usually in the Kernel and don't need to be installed, unless they do.
+    
+    
+      
+      Important Links
+    
+        
+      
+      AlternativeTo
+    
+    
+      
+      WineHQ Database
+    
+    
+      
+      ProtonDB
+    
+    
+      
+      AreWeAntiCheatYet
+https://appdb.winehq.org/
+https://appdb.winehq.org/objectManager.php?sClass=application&iId=15102
+https://appdb.winehq.org/objectManager.php?sClass=application&iId=18332
+https://alternativeto.net/
+https://areweanticheatyet.com
+https://www.protondb.com/
+https://alternativeto.net/
+https://www.protondb.com/
+https://areweanticheatyet.com/
+https://alternativeto.net/
+https://appdb.winehq.org/
+https://www.protondb.com/
+https://areweanticheatyet.com/
+[END R5100]
+
+[R5101 C 2025-10-01 parent=R5100 speaker=3]
+BODY:
+Extended to cover your added Question #6
+[END R5101]
+
+[R5102 C 2025-10-02 parent=UNSPECIFIED speaker=4]
+BODY:
+Will add my 2 cents here as well since I do quite of variety of media work.
+    
+        
+      
+      sounds like LTSC for win 10 is your best bet, however if you're willing to find alternatives then it's actually not too bad
+    
+    
+      
+      Libre, yes; Firefox, yes; Thunderbird, yes; M$ 365, online; Discord, yes; Steam, yup; Blender, yes
+    
+    
+      
+      fun fact, teams only works on my Linux rigs. My windows laptop can't access the microphone for teams lol.
+    
+    
+      
+      anti-virus is nice, but so long as you're not an idiot and check links beforehand, you should be fine. Look into Clam AV if you really want it.
+    
+    
+      
+      In theory Clip Studio can run using Lutris/Bottles/Proton, but it's going to be a pain. Krita however has been wonderful to use.
+    
+    
+      
+      Adobe has to be run in a virtual machine unfortunately, like kernel level anti-cheat games they're considered hostile to open-source communities.
+    
+    
+      
+      For PDF editing or writing notes, xournal++ is my go-to. There's a windows version too if you'd like to try it out.
+    
+    
+      
+      The big note-taking app Obsidian also runs Linux natively.
+    
+    
+      
+      Blender is really nice on Linux, Unity once installed is usually smooth sailing.
+    
+    
+      
+      Film editing is done in Kdenlive or DaVinci Resolve.
+    
+    
+      
+      When using WINE systems, generally you're using an application like Steam/Lutris/Bottles to launch windows apps and it'll auto-launch the compatibility layer for you.
+    
+    
+      
+      Distros aren't too different under the hood. In your case, stability and ease-of-use are going to be your priority so choosing anything Debian or Ubuntu based will save headaches with the sheer amount of help-guides.
+    
+    
+      
+      Any distro with GNOME DE (desktop environment) typically has Wacom drivers pre-installed. Pop OS 22.04 is the distro I use, which uses a heavily modified version of GNOME. No issues setting up my intuous tablet at all, was literally plug 'n play.
+    
+    
+      
+      If drivers are missing for your specific model, Wacom has instructions on how to install them and set it up.
+    
+    
+      
+      Just remember Linux is highly customizable, with enough time and effort you could make 1 distro look and mostly acts as completely different one. All depends on how steep you want the learning curve to be. Personally, I just set things to dark mode, set a background, and tweak the terminal colours before calling it a day.
+    
+    
+      REMEMBER GOOGLE IS YOUR FRIEND, READ THE MANUAL CAUSE THEY ACTUALLY DO SOMETHING HERE!!!
+[END R5102]
+
+[R5103 C 2025-10-01 parent=UNSPECIFIED speaker=5]
+BODY:
+If you wanna switch to Linux as a designer, you should do it slowly. Start with dual boot to have access to your windows apps and games, then try to get the equivalent in Linux to an specific task learn it on your spare time and move forward. I did it 7 years ago, I was Adobe dependant and now I only use open source or free to achieve the same things. It is not as convenient as in windows (you are probably going to need one or two apps to achieve some things, but I got used to it and now I'm Linux only and I do designs and videos. BUT if you heavily rely on windows for jobs you should stick to it as much as you can
+[END R5103]
+
+[R5104 C 2025-10-01 parent=UNSPECIFIED speaker=6]
+BODY:
+Try Krita, Kdenlive and GIMP in your current OS.
+    
+      If they work well for you, then make the change.
+    
+      Almost all games work perfect. See ProtonDB.
+    
+      Almost all tablets are supported out of the box. The only problematic hardware is usually USB wifi adapters, or specialized hardware like laser cutters.
+    
+      Every distro is different. You can try a bunch of them easily with Ventoy.
+https://krita.org
+https://kdenlive.org/
+https://www.gimp.org/
+https://www.protondb.com/
+https://ventoy.net/en/index.html
+[END R5104]
+
+[R5105 C 2025-10-01 parent=UNSPECIFIED speaker=7]
+BODY:
+If all else fails there’s also the option of running Windows in a virtual machine for the applications that run only on it.
+[END R5105]
+
+[R5106 C 2025-10-02 parent=UNSPECIFIED speaker=8]
+BODY:
+Adobe products don't run on Wine.
+    
+      As to your question, Wine works by translating Windows system calls to Linux system calls. Therefore it should run at normal speed because it is not a virtual machine. However not all software works on wine, particularly most Adobe and Microsoft programs don't work on wine
+[END R5106]
+
+=== THREAD t3_1afy88d | root=R5324 ===
+
+[R5324 P 2024-02-01 parent=- speaker=1]
+TITLE: Running Adobe apps on Linux
+BODY:
+Heya, tldr. I used Linux for about two years and now I can't because I actually have a job that requires me to use Adobe Software... That's it. I'm fucking tired of using Windows but I can't ditch it since I need most Adobe Software.
+    
+      A year ago everyone just told me to use a VM which isn't a solution. And I can't do a GPU passthru so that's that. Dual partitions also doesn't solve it because I'm still having to use windows, and also it always corrupts my grub so that's also not an option.
+    
+      Now we are in 2024. Is there a way to just open the adobe suite on Linux? I don't need nor-want an official version (god knows I'm not giving adobe, that stain on the earth of a company a cent). I don't even mind using other programs as long as I can open and edit the same .indd .psd and .ai I  do when I'm on the office.
+    
+      What are my options here? Hopefully now staying on windows 11 I hope.
+[END R5324]
+
+[R5325 C 2024-02-01 parent=UNSPECIFIED speaker=2]
+BODY:
+Why can't you use a VM?
+[END R5325]
+
+[R5326 C 2024-02-01 parent=R5325 speaker=1]
+BODY:
+"And I can't do a GPU passthru so that's that"Any VM I make can barely run windows, much less any adobe software no matter how much CPU/Memory I alocate to it. It's sluggish to the point of not being viable for even browsing the web.
+    
+      And my machine is pretty decent, so it's not like it can't run basic tasks like that.
+[END R5326]
+
+[R5327 C 2024-02-01 parent=R5326 speaker=3]
+BODY:
+I don't use it to run Adobe apps but a VM barely running Windows? That's not right.
+    
+      QEMU/KVM runs Windows very very well. I am quite sure you can pass through too I just never needed it.
+[END R5327]
+
+[R5328 C 2024-02-01 parent=UNSPECIFIED speaker=4]
+BODY:
+Install a virtual machine in linux with a Windows10 install stripped back so it can only run Adobe products and nothing else.
+[END R5328]
+
+[R5329 C 2024-02-01 parent=R5328 speaker=1]
+BODY:
+"And I can't do a GPU passthru so that's that"
+    
+      Can't, any VM I make can barely run windows, much less any adobe software no matter how much CPU/Memory I alocate to it.
+[END R5329]
+
+[R5330 C 2024-02-01 parent=UNSPECIFIED speaker=5]
+BODY:
+Not any of the recent ones no. You'll have to find alternatives to get them to work.
+[END R5330]
+
+[R5331 C 2024-02-01 parent=UNSPECIFIED speaker=6]
+BODY:
+Depends. Things haven't gotten much better in the past year. Those who have done no research outside of trying to run an installer once will as always be happy to tell you that running Adobe software or Office in Wine is impossible, but they're wrong and have always been. The vast majority of Adobe software works in Wine... so long as you're willing to put in some time to troubleshoot and fiddle around with Winetricks and third party scripts before you get things working. The unfortunate truth about Wine is that while it is an extremely powerful tool for using Windows software on Linux, it has never been one that "just works". If you just try running the executable and give up the moment something doesn't work, you're not going to get a lot out of Wine.
+    
+      So here's the deal. Photoshop 2023 works. Premiere Pro CS3 works. After Effects 2014 works. Lightroom 2015 works. Acrobat Pro 2023 works Flash CS6 works. InDesign 2015 works. Illustrator 2017 works. Etc. These apps will almost never work out of the box, but there are many guides you can find online that explain how to get them working. If you think it's worth the time and trouble, go for it. For many people it isn't, which is why they'll just use VMs. As someone who cares about performance tho, I always use Wine and am pretty happy about the results.
+    
+      EDIT: Ah, you said you don't mind using other programs as long as the file formats are supported. That makes things a bit easier. Both of the major graphic editors on Linux, Krita and GIMP, have full support for PSD. Inkscape can import AI files, but can't export. Inkscape 0.46 supported AI export, but it's now recommended to export as SVG, which can be imported in Adobe Illustrator. INDD unfortunately isn't supported by anything as far as I can tell.
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=41345
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=10023
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=35604
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=34490
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=41757
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=26404
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=33079
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=35376
+[END R5331]
+
+[R5332 C 2025-01-13 parent=MISSING:t1_kodmce4 speaker=7]
+BODY:
+Davinci Resolve its really good video editor that works on windows, linux, and mac and is better in alot of ways too. I wish lightroom had such a good alternative as premiere does
+[END R5332]
+
+[R5333 C 2024-02-01 parent=MISSING:t1_kodmce4 speaker=8]
+BODY:
+How about this?
+    
+      https://www.bandshed.net/avlinux/
+https://www.bandshed.net/avlinux/
+[END R5333]
+
+[R5334 C 2024-02-01 parent=UNSPECIFIED speaker=9]
+BODY:
+This question comes up quite often, and there are several solutions, depending on which one you choose. However, it is necessary to be able to carry it through to the end, which requires more experience.
+    
+      The first solution you won't want, but it's the best. I wouldn't work for a company that uses Adobe anymore. In IT, there are so many opportunities today that you can really choose a lot and not the other way around. But that depends on your country and opportunities.
+    
+      VM without passthrough can be used for Adobe. But you need at least 32GB, otherwise it may crash. Preferably KVM, or VMware, not VirtualBox.
+    
+      Setting up dualboot grub2 is simple. If Windows updates are causing you problems, you have it set up wrong. Check out my videos on YouTube on GitHub, how to set it up (under my same nickname). That seems to me the simplest for beginners.
+    
+      Most Adobe applications now run online through a browser, so a lot of things can be done through that, including Photoshop. Of course, it will never be professional, but sometimes it's enough. After all, similar today, even office Word and Excel run perfectly online.
+    
+      Old Photoshop runs through Wine, but that won't be for you. Alternative apps also support some of the mentioned formats, but I wouldn't do that in a job that requires it. The last is then a remote desktop to a separate running machine and a Remmina connection to it.
+[END R5334]
+
+[R5335 C 2024-06-04 parent=UNSPECIFIED speaker=10]
+BODY:
+I have news for you. Let's cover some basics and then a real perspective of what you CAN do. Yes, I've been there, and years ago I was lucky to FULLY configure the Adobe apps I needed on my Linux machine, but things have changed a lot. I went back to Windows for very specific reasons, and only 2 years ago wanted to fully go back to Linux, oh boy... I was up for some surprises.
+    
+      2022/2023/2024 are entirely different things compared to 5, 7, 10 years ago, this is just the truth. I tried installing the apps I needed, Adobe InDesign became the main problem, and after loosing hours and hours I managed to get very limited results, you CAN get many Adobe apps, yes, but you will be stuck with old versions. And trust me (or not, it's up to you), following weird tutorials on the web that supposedly work for newer versions proved to be a waste of time, be it with winetricks or other available wizards and helpers, I remained there looking at the screen seeing how these things supposedly analyzed my system. Try if you want to, but be ready to waste time without decent, or any... results.
+    
+      (I'm getting there, just let me get this out of the way first)
+    
+      I tried to set a VM in many diff ways, passthru, kvm, etc., no luck, there was always some performance sacrifice. If I'm to run software via VM and needing a super powerful machine, it makes better sense to just buy a Windows or Mac box.
+    
+      What changed the game for me is having limited Adobe versions installed, and then needing to read or export for newer versions. You just can't stay up to date using Linux, it's impossible, specially when it's about Adobe Indesign.
+    
+      Ok, I came up with this: first, getting all the software I could run on my Linux box to stay in this ecosystem as long as I wanted to. Then, using a virtual machine on a VHD, and booting using VENTOY, isn't this the same? NO. Ventoy can be put on your system, extra hard disk, or just an USB, it's just a bootloader. This way you can boot Ventoy and then tell it to boot your Windows VHD machine, this will run a full version of whatever you install there without the need to boot another OS first. The virtualization is handled directly between your computer and the virtual hard drive, you will instantly see the benefits of preserved performance, memory, etc.
+    
+      If you read my post just as I read yours, you understand you can achieve what you want to some extent, but it's Adobe InDesign the one who will get in your way limiting your options.
+[END R5335]
+
+[R5336 C 2026-01-27 parent=UNSPECIFIED speaker=11]
+BODY:
+i want to use arch linux what recent version of adobe photoshop can i use on a Vm and how these VM  actually work? When im starting Photoshop does win11 boot up and its laggy and i need to wait for PS to open up? also i can use substance painter, Premiere Pro and After Effects?
+[END R5336]
+
+[R5337 C 2024-02-01 parent=UNSPECIFIED speaker=12]
+BODY:
+✻ Smokey says: always mention your distro, some hardware details, and any error messages, when posting technical queries! :)
+    
+      Comments, questions or suggestions regarding this autoresponse? Please send them here.
+    
+      I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+programs
+/message/compose/?to=/r/linux4noobs
+[END R5337]
+
+[R5338 C 2024-02-01 parent=UNSPECIFIED speaker=13]
+BODY:
+give up its impossible
+[END R5338]
+
+[R5339 C 2024-02-01 parent=UNSPECIFIED speaker=14]
+BODY:
+If you don't mind older versions: Indesign 2015, Photoshop CS4 work.
+    
+      Maybe a VM or VFIO pass-through works well too.
+[END R5339]
+
+[R5340 C 2024-02-01 parent=UNSPECIFIED speaker=15]
+BODY:
+I don't know if it's possible but maybe run windows from a USB ssd?
+[END R5340]
+
+[R5341 C 2024-02-02 parent=UNSPECIFIED speaker=16]
+BODY:
+With these requirements, it looks like you only have two options: Get a secondary computer with Windows (Or a Mac) , or ditch Adobe all toghether.
+[END R5341]
+
+[R5342 C 2024-02-01 parent=UNSPECIFIED speaker=17]
+BODY:
+I use adobe professionally inside of a vm for print design and prepress.  But it isn't like I'm using it 8 hours a day 5 days a week.  If I was, then perhaps the occasional freezing might annoy me more than using windows would.  Doubtful, but maybe.
+    
+      If I was going to do that, I'd either have a separate computer with win10 on it, or I'd put win10 on a separate ssd and I would choose which OS (or drive) to boot into from the BIOS.
+    
+      Maybe it would be an issue to me if I was doing video editing, but indesign, illustrator and photoshop work doesn't require or gain a lot from a gpu or direct access to it.  Having a decent amount of ram for the vm does make a difference, though.  I have mine set at 16 gb, which is more than enough... although I have plenty more on that machine that I could share with the vm, but it wouldn't ever get used for just adobe print design usage. 8gb would likely be fine as well.
+    
+      In case it isn't obvious by my response... I'm not expecting everything to run as smoothly as it would on raw Windows.  But considering how flaky windows with a virus program can get, it can be similar.  I think this is mostly an issue of expectations.  I started in the field back in the 90's.  So having it on the vm like I now do, is about as good or better than what I have experienced through out most of my professional experience.  Extremely so back in the pre OSX days on a mac.
+    
+      TLDR:  it is what it is...  don't like it?  complain to Adobe, but as they have said many times, they don't care at all.
+[END R5342]
+
+[R5343 C 2024-02-01 parent=R5342 speaker=1]
+BODY:
+"TLDR: it is what it is... don't like it? complain to Adobe, but as they have said many times, they don't care at all."
+    
+      That's why I'm not buying the official product. (Not that I could)
+[END R5343]
+
+[R5344 C 2024-02-01 parent=MISSING:t1_koe6dv7 speaker=1]
+BODY:
+I am using Adobe Software on Windows.
+    
+      Marketing agencies will never use Linux because most workers and managers can barely understand a file manager, and will just spout stuff that makes them "look" like they know anything about tech.
+    
+      Like insisting that it's worth investing on a Machine 2x the price with the Apple logo because "it's better for editing" but when you ask why they just blink and say "it just is".
+    
+      If we have this attitude of "you can't daily pet each animal" nobody would ever try Linux, or deviate from whatever is the first option.
+[END R5344]
+
+=== THREAD t3_1vm6y0x | root=R5542 ===
+
+[R5542 P 2026-08-12 parent=- speaker=1]
+TITLE: hello linux masters, can i run adobe software on linux?
+BODY:
+i hope its possible because i want to move from windows 11 which is complete fucking trash to linux, maybe ubuntu because i heard about it the most
+[END R5542]
+
+[R5543 C 2026-08-12 parent=UNSPECIFIED speaker=2]
+BODY:
+Technically, it’s possible, but in practice you won’t like the process
+[END R5543]
+
+[R5544 C 2026-08-12 parent=UNSPECIFIED speaker=3]
+BODY:
+No.
+    
+      There have been some strides recently, but Adobe suite is so tied to Windows workings, that it is very hard and unstable.
+    
+      Adobe comes with the trash that is Windows, unfortunately.
+[END R5544]
+
+[R5545 C 2026-08-12 parent=R5544 speaker=4]
+BODY:
+I wonder if something like this could also be used to get Adobe working?https://www.reddit.com/r/Bazzite/comments/1v8skya/open_source_xsync_v10_xbox_games_on_bazzite/
+https://www.reddit.com/r/Bazzite/comments/1v8skya/open_source_xsync_v10_xbox_games_on_bazzite/
+[END R5545]
+
+[R5546 C 2026-08-12 parent=R5545 speaker=5]
+BODY:
+Unfortunately Adobe never released InDesign for the Xbox 360.
+    
+      There are already working PC emulators and VMs, they're just a lot slower and more annoying to deal with than running code natively.
+[END R5546]
+
+[R5547 C 2026-08-12 parent=UNSPECIFIED speaker=6]
+BODY:
+Virtual Machine is the only way to do it afaik. Winboat is the easiest way. No GPU hardware acceleration yet, but it's in the works
+[END R5547]
+
+[R5548 C 2026-08-12 parent=UNSPECIFIED speaker=7]
+BODY:
+Before posting alternatives, people should ask why he use Adobe Software... If he needs it because of work with clients or in a workplace that use Adobe, you cannot force everyone else to switch with you.
+    
+      Personally, I bought a Mac Mini to quit Windows (my PC now runs Bazzite) and I really try to convince people to swap to the best Adobe alternative which is Affinity but yeah, it doesn't have a Linux built either.
+    
+      Adobe is the worst kind of monopoly because it's a monopoly that you can't decide to switch and where you can't afford to have some compatibility issues with your files between people.
+[END R5548]
+
+[R5549 C 2026-08-12 parent=UNSPECIFIED speaker=8]
+BODY:
+If you rely on anything Adobe or MS Office, stick with Windows or dual boot...
+[END R5549]
+
+[R5550 C 2026-08-12 parent=R5549 speaker=9]
+BODY:
+Or get a Mac. They are more affordable these days and the operating system is light years beyond Windows.
+[END R5550]
+
+[R5551 C 2026-08-12 parent=UNSPECIFIED speaker=10]
+BODY:
+Adobe Photoshop and other standard Adobe applications are not compatible with Linux, even using compatibility layers and workarounds.
+    
+      You will need to find alternative applications or figure out a way to run Windows -- VM, dual boot or (as I have done for two decades) on a separate computer.
+[END R5551]
+
+[R5552 C 2026-08-12 parent=UNSPECIFIED speaker=11]
+BODY:
+Not at this time. Adobe's coding is so shitty, wine has difficulty making windows calls.
+[END R5552]
+
+[R5553 C 2026-11-03 parent=UNSPECIFIED speaker=12]
+BODY:
+I just installed Kubuntu on an SSD I've had for a while. I decided to do it because there's a new Neutron project that lets you install Adobe on Linux, and it's really great.
+[END R5553]
+
+[R5554 C 2026-08-12 parent=UNSPECIFIED speaker=13]
+BODY:
+✻ Smokey says: always mention your distro, some hardware details, and any error messages, when posting technical queries! :)
+    
+      Comments, questions or suggestions regarding this autoresponse? Please send them here.
+    
+      I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+Meganoob
+/message/compose/?to=/r/linux4noobs
+[END R5554]
+
+[R5555 C 2026-08-12 parent=UNSPECIFIED speaker=14]
+BODY:
+No dual boot for Adobe
+    
+      You can try a VM but you’ll need lots of ram and if you’re using specific plugins and workflow it will fail at some point.
+[END R5555]
+
+[R5556 C 2026-08-12 parent=UNSPECIFIED speaker=15]
+BODY:
+No. There was a time, years ago, that Adobe developed and supported Acrobat Reader for Linux. Worked great. Then one day, for reasons I still haven't discovered, Adobe dropped support and further development.
+    
+      That was the end of Adobe's presence on Linux.
+    
+      You can probably run them in a virtual machine or even Wine.
+    
+      But directly? No.
+[END R5556]
+
+[R5557 C 2026-08-12 parent=UNSPECIFIED speaker=16]
+BODY:
+Hi, I know your pain, I was a paint.net user for 15 years.
+    
+      What I ended up doing was going through every effect on a spreadsheet and slowly figured out where they were in Gimp and Pinta. I also tweaked gimps / pintas UI to be like Paint.net.
+    
+      I did this long before I switched as it allowed me to get work done while I figured I out.
+    
+      That being said do you need Adobe for work? You are gonna wanna dual boot in that case.
+[END R5557]
+
+[R5558 C 2026-08-12 parent=UNSPECIFIED speaker=17]
+BODY:
+You have 3 options.
+    
+        
+      
+      Use winboat it is a containerised vm that makes the application look and feel like it’s a normal app running on Linux
+    
+    
+      
+      Use a vm
+    
+    
+      
+      Dual boot
+    
+    
+      
+      I’d recommend at least trying winboat. I don’t have much experience with it. Haven’t had a reason to use it all that much but seems like a really cool project.
+[END R5558]
+
+[R5559 C 2026-08-12 parent=UNSPECIFIED speaker=18]
+BODY:
+no
+[END R5559]
+
+[R5560 C 2026-08-12 parent=UNSPECIFIED speaker=19]
+BODY:
+Not really, no. If using specific Adobe programs is a requirement, due to clients or something, then you should stay on Windows. Otherwise there are a lot of potential alternatives to choose from, with most of them also available for Windows, so you can try them first.
+    
+      These are all free or freemium ($).
+    Photoshop
+        
+      
+      GIMP
+    
+    
+      
+      Krita
+    
+    
+      
+      PixiEditor
+    
+    
+      Illustrator
+        
+      
+      Inkscape
+    
+    
+      
+      PixiEditor
+    
+    
+      InDesign
+        
+      
+      Scribus
+    
+    
+      Premiere Pro
+        
+      
+      KDEnlive
+    
+    
+      
+      Shotcut
+    
+    
+      
+      OpenShot
+    
+    
+      
+      Cinelerra (HV or GG)
+    
+    
+      
+      Blender (yes, it's actually a competent video editor)
+    
+    
+      
+      Shutter Encoder (Media Encoder, really)
+    
+    
+      
+      DaVinci Resolve $
+    
+    
+      After Effects
+        
+      
+      Friction
+    
+    
+      
+      Glaxnimate
+    
+    
+      
+      Blender
+    
+    
+      
+      DaVinci Resolve Fusion $
+    
+    
+      Lightroom
+        
+      
+      darktable: Probably the overall most powerful editing features of any raw editor. All-in-one solution, with a library similar to Lightroom. The editing workflow is completely different, however, being more like color grading in Final Cut Pro or DaVinci Resolve.
+    
+    
+      
+      RawTherapee: The mad scientist's raw editor, with some very powerful and intricate tools. A bit more Lightroom-like in its workflow.
+    
+    
+      
+      ART (Another RawTherapee): Started as a simplified fork of RawTherapee, but has added its own powerful and unique features since. With CTL scripts you can even create your own tools.
+    
+    
+      
+      vkdt: New-ish raw editor from the original darktable developer. Fully node-based and can also handle video. Probably not for the faint of heart and may not have all the tools you want, but what is there works well and is extremely fast.
+    
+    
+      
+      Filmulator: A great little editor with a unique concept, that's easy to use. As the name suggests, it emulates (part of) the process of developing analog film.
+    
+    
+      
+      LightZone: Back from the almost-dead, version 5.0 was released recently. Not the most advanced, perhaps, but has some interesting features and a flexible processing pipeline.
+    
+    
+      
+      RapidRAW: Aims to be a relatively simple and streamlined option for those that don't need the extensive control some other editors provide. Somewhat new and under heavy development, so the results you get today may not be what you get tomorrow.
+    
+    
+      
+      Safelight: An editor built around a concept of extensibility and customisation. Still very new, so expect some rough edges and missing features.
+    
+    
+      
+      Since not all of them have library management, you may want to also use digiKam as DAM (digital asset manager).
+    
+      My darktable beginner guide: https://notebook.stereofictional.com/how-to-get-started-with-darktable-2026-edition
+    
+      Tutorial for both RawTherapee and ART: https://www.youtube.com/watch?v=o4-T0laAf0E
+https://www.gimp.org/
+https://krita.org/en/
+https://pixieditor.net/
+https://inkscape.org/
+https://pixieditor.net/
+https://www.scribus.net/
+https://kdenlive.org/
+https://www.shotcut.org/
+https://www.openshot.org/
+https://en.wikipedia.org/wiki/Cinelerra
+https://www.blender.org/
+https://www.shutterencoder.com/
+https://www.blackmagicdesign.com/products/davinciresolve
+https://friction.graphics/
+https://glaxnimate.org/
+https://www.blender.org/
+https://www.blackmagicdesign.com/products/davinciresolve/fusion
+https://www.darktable.org/
+https://rawtherapee.com/
+https://artraweditor.github.io/
+https://jo.dreggn.org/vkdt/readme.html
+https://filmulator.org
+https://github.com/ktgw0316/LightZone/
+https://getrapidraw.com/
+https://anthonyreimche.github.io/SafeLight/site/
+https://www.digikam.org/
+https://notebook.stereofictional.com/how-to-get-started-with-darktable-2026-edition
+https://www.youtube.com/watch?v=o4-T0laAf0E
+[END R5560]
+
+[R5561 C 2026-08-12 parent=UNSPECIFIED speaker=20]
+BODY:
+Linux did a hell lot of work in creating an environment for windows programs you work Called wine. A large number of windows programs do work in Linux. Adobe has under hand dealings with Microsoft. They just don't behave well in wine. Their software throws lot of tantrums.
+    
+      Hence people say you will find it irritating
+[END R5561]
+
+[R5562 C 2026-08-12 parent=R5561 speaker=5]
+BODY:
+Nah. Considering it also works on the Mac, I think it's less about having a sweetheart deal and more about all of their custom anti-piracy features freaking out in WINE.
+[END R5562]
+
+[R5563 C 2026-08-12 parent=UNSPECIFIED speaker=21]
+BODY:
+Short answer is NO!. Adobe is coded to run only on MS Windows, with exception of Adobe Reader which allows opening of Adobe documents on Linux.
+[END R5563]
+
+[R5564 C 2026-08-12 parent=R5563 speaker=22]
+BODY:
+Adobe is coded to run only on MS Windows
+    
+    
+      It runs on MacOS as well.
+[END R5564]
+
+[R5565 C 2026-08-12 parent=UNSPECIFIED speaker=23]
+BODY:
+Why? When there is affinity suite working on linux (appimage) and it's free
+[END R5565]
+
+[R5566 C 2026-08-12 parent=UNSPECIFIED speaker=24]
+BODY:
+Depending on your needs - have a look at photopea.com.
+    
+      It's a browser based Photoshop "clone". It doesn't cover everything that PS does and doesn't scale well for very large files (from what I gathered - not a PS or photopea user myself), but basic functionality is free.
+[END R5566]
+
+=== THREAD t3_ympu6s | root=R5463 ===
+
+[R5463 P 2022-11-05 parent=- speaker=1]
+TITLE: Running Adobe's shit on my new Linux PC?
+BODY:
+I got a new PC recently and decided to switch to a linux distro because I was sick of Microsoft's bullshit. Problem is I'm also an animator who works with Flash Animate but there's no linux version of the Adobe suite apparently.
+    
+      So my question is, is it possible to run or even install Flash on a linux distro? I know about wine but I have no clue if it works for non-game software.
+[END R5463]
+
+[R5464 C 2022-11-05 parent=UNSPECIFIED speaker=2]
+BODY:
+Problem is I'm also an animator who works with Flash Animate but there's no linux version of the Adobe suite apparently.
+    
+    
+      It sounds like you didn't really think this decision through? Adobe software is notoriously finicky, Wine might work with the software but there's a good chance an update will break something, if you're using a legitimate license this could be an issue.
+    
+      It might have been better as an animator to move to MacOS considering how well the platform is suited to content creators. That being said, you're probably going to want to setup a virtual machine of some sort inside Linux. You can install Windows within that VM just to run Adobe and whatever other software you need.
+[END R5464]
+
+[R5465 C 2022-11-05 parent=R5464 speaker=3]
+BODY:
+I think VM is the way to go too.
+    
+      I have to use MS Office for work, but want to use Linux as much as possible. So I basically have Windows in a window, and it works pretty seemlessly. Takes some tinkering to get everything to work at first, but after that it's pretty hassle free. I'm using QEMU/KVM.
+[END R5465]
+
+[R5466 C 2022-11-05 parent=R5464 speaker=1]
+BODY:
+For the sake of argument, let's say I'm using Flash in a less than legitimate manner and don't update it. Will it work then?
+    
+      Also it's not that I didn't think it through, it's more that I desperately wanted to stop using Windows.
+[END R5466]
+
+[R5467 C 2022-11-05 parent=R5466 speaker=4]
+BODY:
+I think it genuinely doesn't work properly in Wine (or even in Crossover Office). It's not just a DRM issue.
+    
+      Unfortunately your options for running it "on Linux" are more or less limited to a VM, which doesn't really take Windows BS out of the way entirely.
+    
+      Is there any alternative software that can support your workflow?
+[END R5467]
+
+[R5468 C 2022-11-05 parent=R5466 speaker=2]
+BODY:
+For the sake of argument, let's say I'm using Flash in a less than legitimate manner and don't update it. Will it work then?
+    
+    
+      You can try using Wine and see if it works with whatever version you're running, but I'd suggest a VM just for ease of use... and get an official release if this is your profession...
+[END R5468]
+
+[R5469 C 2022-11-05 parent=MISSING:t1_iv5aarh speaker=5]
+BODY:
+This is the right answer, period.
+[END R5469]
+
+[R5470 C 2022-11-05 parent=R5469 speaker=6]
+BODY:
+Or buy a second computer! 😉
+[END R5470]
+
+[R5471 C 2022-11-05 parent=UNSPECIFIED speaker=7]
+BODY:
+That's a hard no.
+    
+      I'd get an AMDGPU and use the Adobe Shit in a macOS VM. Unlike Windows, macOS is a very sane operating system and can be configured to be very comfortable for a Linux user with some effort.
+[END R5471]
+
+[R5472 C 2022-11-05 parent=UNSPECIFIED speaker=8]
+BODY:
+Dual boot or start looking for VFIO GPU passthrough....
+[END R5472]
+
+[R5473 C 2022-11-05 parent=R5472 speaker=9]
+BODY:
+Or virtual machine.
+[END R5473]
+
+[R5474 C 2022-11-05 parent=UNSPECIFIED speaker=10]
+BODY:
+You can run Wine which is a compatibility layer that allows you to run windows programs, some work, some dont but according to winehq adobe flash animate works:
+    
+      https://appdb.winehq.org/objectManager.php?sClass=version&iId=26404
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=26404
+[END R5474]
+
+[R5475 C 2022-11-05 parent=UNSPECIFIED speaker=11]
+BODY:
+winapps
+    
+      basically running software in a vm and connecting to it through rdp
+    
+      never used it myself, doesnt sound pretty
+https://github.com/Fmstrat/winapps
+[END R5475]
+
+[R5476 C 2022-11-05 parent=UNSPECIFIED speaker=12]
+BODY:
+Yes, try wine or use a Windows VM (use KVM for best performance).
+    
+      I know switching workflows involves pain and sometimes is not possible in a team, but if you are "sick of Microsoft's bullshit" take a few moments and see if Krita's Vector mode can work for you. Krita is now sponsored by Intel so it is not some orphaned open source kludge, but a decent professional tool.
+    
+      https://krita.org/en/
+    
+      Or opentoonz which is used by Studio Ghibli.
+    
+      https://opentoonz.github.io/e/
+    
+      Then you could get rid of "Adobe's bullshit" as well...
+https://krita.org/en/
+https://opentoonz.github.io/e/
+[END R5476]
+
+[R5477 C 2022-11-05 parent=UNSPECIFIED speaker=13]
+BODY:
+I use a Windows VM for photography, Photoshop and Lightroom. That might work well for you.
+[END R5477]
+
+[R5478 C 2022-11-06 parent=UNSPECIFIED speaker=14]
+BODY:
+If you must use Adobe, you are better off with Windows. Personally, I despise all things Adobe and have found reasonable FOSS equivalents, but some rely on Adobe for work and can't control that. You have two options:
+    
+        
+      
+      Use Windows as primary OS or in dual-boot.
+    
+    
+      
+      Run Windows in a VM under Linux and use Adobe there.
+    
+    
+      
+      #2 works well if your machine is robust and has a good amount of RAM.
+[END R5478]
+
+[R5479 C 2022-11-06 parent=UNSPECIFIED speaker=15]
+BODY:
+why you still on flash though? even adobe abandoned it because of how dangerous it is
+[END R5479]
+
+[R5480 C 2022-11-05 parent=UNSPECIFIED speaker=16]
+BODY:
+That's why I got a Mac.  Adobe runs on it and I still get a unix shell and reasonable reliability.  Still prefer Linux, but it's better than Windows
+[END R5480]
+
+[R5481 C 2022-11-06 parent=UNSPECIFIED speaker=17]
+BODY:
+God, such terrible advice here.
+[END R5481]
+
+[R5482 C 2022-11-05 parent=UNSPECIFIED speaker=18]
+BODY:
+Second drive with Windows
+[END R5482]
+
+[R5483 C 2022-11-05 parent=UNSPECIFIED speaker=19]
+BODY:
+I might be wrong but I don't think animate is a heavy program, you can just ude it in a vm.
+[END R5483]
+
+[R5484 C 2022-11-06 parent=UNSPECIFIED speaker=20]
+BODY:
+Sadly you will have to dualboot Windows, or use just Windows
+[END R5484]
+
+=== THREAD t3_1ohmbhq | root=R5266 ===
+
+[R5266 P 2025-10-27 parent=- speaker=1]
+TITLE: Linux and Adobe Software
+BODY:
+Hi everyone. With recent Microsoft and Windows 11 news, I've finally been pushed over my very thin edge to switch over to Linux. However, I'm a professional film editor and exclusively use Adobe Creative Cloud with my team. I don't frequently do super resource intensive projects, but do sometimes need to crack open After Effects and do motion tracking for simple visual effects (think blocking out reflective surfaces or darkening windows for accurate times of day).
+    
+      I know Adobe and Linux do not play well together, so what would be the recommended path to get Adobe up and running on a Linux machine? Would WINE work here? Or am I looking at having two OSes on the same build? Or some other solution I don't know about? [the solution of finally severing my ties to Adobe as well sadly aren't feasible right now. Trust me, I would if I could] Any help would be GREATLY appreciated.
+    
+      Edit: Thanks everyone. Looks like my initial instinct was right and I'll be dual booting for this build.
+[END R5266]
+
+[R5267 C 2025-10-27 parent=UNSPECIFIED speaker=2]
+BODY:
+Dual-booting is the simplest solution.
+[END R5267]
+
+[R5268 C 2025-11-16 parent=R5267 speaker=3]
+BODY:
+That's what I'm starting to think, I'm new to Linux and I wanted to send Windows to I forget but this thing about not being able to use design software like Adobe has me anchored to Windows
+[END R5268]
+
+[R5269 C 2025-10-27 parent=UNSPECIFIED speaker=4]
+BODY:
+Wine can run some old versions of Adobe Software, but that won't work in your case.
+    
+      Considering that this is your primary activity on the PC, if you feel DaVinci Resolve and Kdenlive don't cut it for a migration of your workflow, you should stick to Windows or consider a Mac.
+    
+      You can run a Windows virtual machine with GPU passthrough, but the hassle makes little sense if it's a thing that will be running all the time. It's a good strategy if you use this kind of software occasionally, though.
+[END R5269]
+
+[R5270 C 2025-10-27 parent=UNSPECIFIED speaker=5]
+BODY:
+Dual boot. I do it just for Adobe Creative Suite.
+[END R5270]
+
+[R5271 C 2025-11-12 parent=R5270 speaker=6]
+BODY:
+Are you able to ‘manage’ the files on the linux side after? Like if I were to upload to gdrive, and login on linus access the pdf / mpeg exports etc?
+[END R5271]
+
+[R5272 C 2025-11-12 parent=R5271 speaker=5]
+BODY:
+Linux can do files on NTFS formatted drives but Windows doesn't see the Linux drives. With dual boot, I have NTFS drives with files used by both systems. Of course, programs do not work across operating systems.
+[END R5272]
+
+[R5273 C 2025-10-27 parent=UNSPECIFIED speaker=7]
+BODY:
+what would be the recommended path to get Adobe up and running on a Linux machine?
+    
+    
+      You simply don't. Dual boot would be your solution.
+[END R5273]
+
+[R5274 C 2025-10-27 parent=UNSPECIFIED speaker=8]
+BODY:
+Dual boot or buy a Mac if you absolutely require Adobe in a professional capacity.
+[END R5274]
+
+[R5275 C 2025-10-27 parent=UNSPECIFIED speaker=9]
+BODY:
+However, I'm a professional film editor and exclusively use Adobe Creative Cloud with my team.
+    
+    
+      If this is for professional work, buy a Mac of some sort, like a Mac Mini, they're cheap and powerful machines, then you can just use your current windows PC for Linux and keep work/personal data separate.
+[END R5275]
+
+[R5276 C 2025-10-27 parent=UNSPECIFIED speaker=10]
+BODY:
+I would just run it in a virtual machine.
+[END R5276]

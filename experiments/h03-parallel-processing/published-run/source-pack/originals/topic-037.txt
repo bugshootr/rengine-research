@@ -1,0 +1,1691 @@
+
+=== THREAD t3_1yh6cdp | root=R4056 ===
+
+[R4056 P 2026-12-10 parent=- speaker=1]
+TITLE: Linux Support EasyAntiCheat V2
+BODY:
+Please add support for Linux. There is kernel level anticheat available now for Linux. Its a no brainer.
+[END R4056]
+
+[R4057 C 2026-12-10 parent=UNSPECIFIED speaker=2]
+BODY:
+I would insta delete Windows if iRacing was 100% working on Linux (even with Proton quirks, etc).
+    
+      Then only SimHub needed a version for Linux and we are eating good.
+    
+      Even though Windows is really pushing for performance right now, Linux is just a breath of fresh air, that I would move straight away and probably never return.
+[END R4057]
+
+[R4058 C 2026-12-10 parent=R4057 speaker=3]
+BODY:
+Same same! IRacing the only thing stopping me ditching windows!
+[END R4058]
+
+[R4059 C 2026-12-10 parent=R4057 speaker=4]
+BODY:
+Btw, SimHub already works really well through this script: it installs SimHub on top of a patched version of Wine (Wine Sangria) with the WinUSB / COM / PnP stack implemented. So wheels like the GT Neo / Conspit 300GT, Cube Controls, Pokornyi, DIY active pedals, motion, bass shakers, and many others work great using the script, including plugins like AZOM, ASTR, SimEngine, etc.
+    
+      https://github.com/srounce/linux-simracing-utils
+https://github.com/srounce/linux-simracing-utils
+[END R4059]
+
+[R4060 C 2026-12-10 parent=R4059 speaker=2]
+BODY:
+Wow Thanks for this!! I think I had found this a while ago, but because I already moved from Cachy to Win11 again didn't took much into consideration.
+    
+      I have a Moza setup (R5) so if SimHub didn´t work I have BoxFlat, but SimHub with AZOM is goated.
+[END R4060]
+
+[R4232 C 2026-12-10 parent=R4060 speaker=4]
+BODY:
+The creator of AZOM plugin is actually one of the maintainers. So practically every Moza device will work well on Linux with the script.
+[END R4232]
+
+[R4061 C 2026-12-10 parent=R4057 speaker=5]
+BODY:
+Same boat here. The Oasis plugin to rescue WMR is even available on Linux, iRacing is the only thing stopping me.
+[END R4061]
+
+[R4062 C 2026-12-10 parent=R4057 speaker=6]
+BODY:
+You forgot about the wheel/pedal software/drivers.
+[END R4062]
+
+[R4063 C 2026-12-10 parent=R4062 speaker=2]
+BODY:
+At least Moza has drivers directly into the Kernel. Logitech also has it and I think Fanatec too.
+    
+      Any firmware you can use a Win11 Vm to perform the upgrades.
+[END R4063]
+
+[R4064 C 2026-12-10 parent=UNSPECIFIED speaker=7]
+BODY:
+PLEASE, this is my last computer on windows.  Let it die.
+[END R4064]
+
+[R4065 C 2026-12-10 parent=R4064 speaker=8]
+BODY:
+Amen brother
+[END R4065]
+
+[R4066 C 2026-12-10 parent=UNSPECIFIED speaker=9]
+BODY:
+Actually, there is reason to not support it atm:
+    
+      https://x.com/GloriousEggroll/status/2128288830914535438?a=Gj693QxA1MXqP6dRK2A&s=20
+    
+      The person they're using their proton fork to support Fortnite with is doing exactly what GE told their team not to do and it's likely just out of spite to Valve.
+    
+      This is a power play on Tim Sweeney's part. I would much rather them work in tandem with Valve to make sure if they did add EACv2 it was done with Steam's intentions in mind, and not rushed while Tim Sweeney is on whatever he's on right now.
+https://x.com/GloriousEggroll/status/2128288830914535438?a=Gj693QxA1MXqP6dRK2A&s=20
+[END R4066]
+
+[R4067 C 2026-12-10 parent=R4066 speaker=4]
+BODY:
+What he's commenting on doesn't have to do with EAC v2 itself, but rather with the Proton-GE compatibility layer for running Fortnite itself (Epic could even fork the Steam Runtime, though I think the press would say something like "Epic is using Steam tech in its games on Linux", the media would be all over that). EAC v2 is independent of a specific version of Proton or the runtime (or the lack thereof, in this case).
+    
+      Anyway, the iRacing devs just need to migrate to EAC v2; iRacing offline itself already runs very well with Dan Fraser's script (it would actually be great to upstream those patches to Proton-GE).
+[END R4067]
+
+[R4068 C 2026-12-11 parent=R4067 speaker=10]
+BODY:
+There’s really only one actual fix in my script (it’s now an application).  That was upstreamed directly to WINE 6 months or so ago.  My proton tool has the additional SMP work but that’s not required to run iRacing.  That work is still being developed to upstream to DXVK etc to allow easier merging and reduce or even remove maintenance.
+    
+      EAC v2 is still in a testing phase and it’s Fortnite only.  I have reached out about more information from Epic but I’ve had no response, though to be fair they’ve only opened contact to distro maintainers.  It could be months before the testing phase is over and then it could be some time before v2 is offered out to EAC/EOS using companies.
+[END R4068]
+
+[R4069 C 2026-12-10 parent=R4067 speaker=9]
+BODY:
+I think more of my issue is the fact that they are, very up front, anti Steam in a lot of ways. Which they’re using the work of constantly.
+    
+      And seemingly rather than working with them, epic seems determined to take everyone else’s stuff and treat it like their own.
+    
+      So, I would say right now, if you’re end goal is simply “iRacing on Linux” sure. Fine. Push it.
+    
+      But I kinda wanna use SteamOS when it gets Nvidia support for my iRacing build. Like that’s all that’s gonna be there lol. So yeah. Idk. I’m just wary of epic right now. Maybe overly so. But I feel with Tim’s insane responses lately, I’m kinda in the right.
+[END R4069]
+
+[R4070 C 2026-12-10 parent=R4067 speaker=11]
+BODY:
+Dan is so dreamy!
+[END R4070]
+
+[R4071 C 2026-12-10 parent=R4067 speaker=9]
+BODY:
+You are correct, but my statement was more that Epic wasn’t doing things properly to begin with, not about EAC V2 itself, I guess
+[END R4071]
+
+[R4072 C 2026-12-10 parent=R4067 speaker=1]
+BODY:
+Thanks for adding this important piece of information. It seems as if this user has missed the entire point of my post which is voicing support for iRacing on Linux....
+[END R4072]
+
+[R4073 C 2026-12-10 parent=R4066 speaker=9]
+BODY:
+I would like for iRacing to be on linux, but not at the detriment to the linux community.
+[END R4073]
+
+[R4074 C 2026-12-10 parent=R4073 speaker=1]
+BODY:
+even EA is working on it
+[END R4074]
+
+[R4075 C 2026-12-10 parent=R4066 speaker=1]
+BODY:
+It should be in the works for future plans in my opinion. And as far as I know it isn't.
+[END R4075]
+
+[R4076 C 2026-12-10 parent=R4066 speaker=12]
+BODY:
+This may only be relevant if iRacing doesn’t run on GE Proton which is unlikely. GE proton can work on most games.
+[END R4076]
+
+[R4077 C 2026-12-10 parent=R4076 speaker=9]
+BODY:
+The issue is that EAC is an Epic Platform through EOS and I don’t trust Tim Sweeney. Simple as that.
+    
+      IRacing worked on Proton Experimental like 2 years ago back when I was testing out stuff for wheelbases being added to the kernel by Jacketus. I’m not doing the capitals but yeah. So I know it works. I am just wary of EACv2 atm. Because Tim is, by all accounts, having a pretty big meltdown. And has been for like 2 months if not a year.
+[END R4077]
+
+[R4078 C 2026-12-10 parent=R4066 speaker=13]
+BODY:
+running it without the steam linux runtime is a common mistake llms make lol
+[END R4078]
+
+[R4079 C 2026-12-10 parent=UNSPECIFIED speaker=14]
+BODY:
+Pleaseeee
+[END R4079]
+
+[R4080 C 2026-12-10 parent=UNSPECIFIED speaker=15]
+BODY:
+I second that request.
+[END R4080]
+
+=== THREAD t3_1yi10gl | root=R4631 ===
+
+[R4631 P 2026-12-11 parent=- speaker=1]
+TITLE: Darling works better than Wine ever did, starting to think all the years using wine-lol/wine-lol-ge were just wasted and the focus should have always been on the mac version... Exact same performance as Windows, no delay on the launcher, 1 command installation.
+EXTERNAL: https://i.redd.it/eouyzrjqhu6i1.png
+BODY:
+I know it can get you a 3 day suspension, but come on, does anyone remember the last patches before Vanguard became a thing? 5 minute artificial delay on the launcher so some chromium bs would work, the broken fonts, broken full screen, shitty audio, OS cursor in the game, significantly worse performance, etc, this thing just popped out of nowhere, run 1 command and it works flawlessly.
+    
+      30 minutes to compile on a 10 year old cpu (i5 7600), the wine builds from the AUR-git used to take way longer.
+[END R4631]
+
+[R4632 C 2026-12-11 parent=UNSPECIFIED speaker=2]
+BODY:
+This is pretty amazing, I would love to access other mainstream macOS games that way!
+    
+      But it also seems like it's way too late as gaming companies moved away from Mac over the years :(
+[END R4632]
+
+[R4633 C 2026-12-11 parent=R4632 speaker=1]
+BODY:
+It's still an amazing project with great potential for stuff like Photoshop /adobe in general/ and other professional programs, those have always been better on MacOs to begin with..
+[END R4633]
+
+[R4634 C 2026-12-11 parent=UNSPECIFIED speaker=3]
+BODY:
+The last few patches was rough indeed, but its also good to remember that they stopped maintaining wine-lol when Vanguard was announced.
+    
+      Anyway, i hope one day we can play lol on Linux again, without getting banned.
+[END R4634]
+
+[R4635 C 2026-12-11 parent=R4634 speaker=4]
+BODY:
+it would be cool if riot just let us access trough the mac version, but i doubt it given how protective they are of their games, but who knows maybe they surprise us next year
+[END R4635]
+
+[R4636 C 2026-12-11 parent=R4635 speaker=5]
+BODY:
+Linux is growing more each day, they'll have to take a look at us at some point, like Fortnite did
+[END R4636]
+
+[R4637 C 2026-12-11 parent=R4634 speaker=6]
+BODY:
+Heroes of the Storm is getting revived and Blizz has been pretty linux friendly without actively supporting it. Dota2 runs natively. There are alternatives.
+    
+      That being said, I'm not a moba player and never have been, so maybe LoL has some special sauce that makes it worth the headache?
+[END R4637]
+
+[R4638 C 2026-12-12 parent=R4634 speaker=7]
+BODY:
+considering that now you can play fortnite in linux with only a few tweaks, i think is just a matter of time
+[END R4638]
+
+[R4639 C 2026-12-11 parent=UNSPECIFIED speaker=8]
+BODY:
+No man, thx.
+    
+      I quite heavy drugs.
+[END R4639]
+
+[R4640 C 2026-12-11 parent=R4639 speaker=9]
+BODY:
+Yes, you very heavy drugs.
+[END R4640]
+
+[R4641 C 2026-12-12 parent=R4639 speaker=10]
+BODY:
+Quit*
+[END R4641]
+
+[R4642 C 2026-12-11 parent=UNSPECIFIED speaker=11]
+BODY:
+the 5 minute delay was actually fixed before vanguard arrived
+[END R4642]
+
+[R4643 C 2026-12-11 parent=UNSPECIFIED speaker=12]
+BODY:
+MacOS is unix-based after all and on top of that it uses more open-source software tech in their OS. Heck, their kernel i believe is open-source.
+    
+      Windows is the complete opposite.
+    
+      MacOS is 2 steps away from Linux, Windows is 2000.
+[END R4643]
+
+[R4644 C 2026-12-11 parent=R4643 speaker=13]
+BODY:
+MacOS is unix-based after all
+    
+    
+      Ironically yes, since Mac OS X they merged FreeBSD and 4.3BSD onto XNU. more important distinction is that Darwin was always POSIX compliant.
+    
+      
+      Heck, their kernel i believe is open-source
+    
+    
+      it is; https://github.com/apple-oss-distributions/xnu
+    
+      (Replying because I have no clue why you're being downvoted so I assume people are ill informed.)
+https://github.com/apple-oss-distributions/xnu
+[END R4644]
+
+[R4645 C 2026-12-11 parent=R4644 speaker=12]
+BODY:
+It's probably because of my chest line at the end
+    
+      "Windows is 2000", thought it was funny
+[END R4645]
+
+[R4646 C 2026-12-11 parent=R4643 speaker=14]
+BODY:
+No, it's 11 nowadays.
+[END R4646]
+
+[R4647 C 2026-12-11 parent=UNSPECIFIED speaker=15]
+BODY:
+Is this safe to do on my main account or are the giving bans?
+[END R4647]
+
+[R4648 C 2026-12-11 parent=R4647 speaker=1]
+BODY:
+Some people have gotten 3 day suspensions
+[END R4648]
+
+[R4649 C 2026-12-11 parent=R4647 speaker=16]
+BODY:
+You should use a brand new account just in case, we never know when riot might update something detection-related and permaban everyone again
+[END R4649]
+
+[R4650 C 2026-12-11 parent=UNSPECIFIED speaker=17]
+BODY:
+Do you have a link for a guide of the installation steps ?
+[END R4650]
+
+[R4651 C 2026-12-11 parent=R4650 speaker=1]
+BODY:
+There is a script on their github that does everything automatically. It even tells you how to setup a Fedora container if you are on another distro so you don't have different versions of stuff or different package names.
+    
+      GitHub - lucannez64/darling-lol: Experimental Darling runtime patches and tools for testing the macOS League client on Linux · GitHub
+https://github.com/lucannez64/darling-lol
+[END R4651]
+
+[R4652 C 2026-12-11 parent=UNSPECIFIED speaker=18]
+BODY:
+I wonder how long this will work... If they drop support for x86 machines like Apple already has.
+    
+      Unless you're running Linux on ARM I suppose
+[END R4652]
+
+[R4653 C 2026-12-11 parent=R4652 speaker=1]
+BODY:
+League on Mac is x86 only afaik, if you run it on apple silicon it just uses Rosetta. Even for other software, the older x86 versions will be archived, idk, i think it's a great project with lots of potential. Wine/Proton got lot's of attention and dev time due to Valve, this is still just community only (and a really small one at that), and it feels waayyy better than Wine when it was community only.
+[END R4653]
+
+[R4654 C 2026-12-11 parent=R4653 speaker=18]
+BODY:
+Oh the software is great but I mean for a live service game like LoL in the next couple years they will either move to Apple Silicon or drop Mac support. Apple is removing Rosetta from new versions.
+[END R4654]
+
+[R4655 C 2026-12-11 parent=UNSPECIFIED speaker=19]
+BODY:
+I used to play lol in linux with wine on lutris, and since vanguard came wine and proton has got so much better, i wonder how would be the performance now days with proton.
+    
+      I have beeing checking the darling lol github for when the bans get lower. But thinking maybe create kamikase accounts for arams
+[END R4655]
+
+[R4656 C 2026-12-11 parent=UNSPECIFIED speaker=20]
+BODY:
+do they actually follow through on the bans?
+[END R4656]
+
+=== THREAD t3_1yhgj7d | root=R2574 ===
+
+[R2574 P 2026-12-10 parent=- speaker=1]
+TITLE: The main issues people complained about with linux are all getting 'solved'
+BODY:
+GPU overclocking was fixed for nvidia GPUs earlier (LACT 0.9.0 introduced proper curve undervolting)
+    
+      Software availability is improving in general thanks to bigger market share (making companies more willing to officially support in) in addition to the ability to get linux support via vibecoding.
+    
+      Invasive kernel level anticheat is coming (already works with fortnite). EAC linux V2 actually opted for a much safer approach in terms of kernel access by using an eBPF module so if it wasn't for the fact that it requires you giving it root access it would be much safer than the windows version.
+    
+      OCCT did improve their ram stresstesting tests which you can also run on linux. It's still not as good as the windows option (especially if you don't pay for their shitty subscription) but it was at least a step in the right direction.
+[END R2574]
+
+[R2575 C 2026-12-10 parent=UNSPECIFIED speaker=2]
+BODY:
+This is a very narrow view from a workstation gaming perspective.
+    
+      99.99% use cases for Linux are not this :)
+[END R2575]
+
+[R2576 C 2026-12-10 parent=R2575 speaker=1]
+BODY:
+Different people have different things that stop them from completely ditching windows.
+    
+      I am going to try solidcraft now.
+[END R2576]
+
+[R2577 C 2026-12-10 parent=R2576 speaker=2]
+BODY:
+Best OS for the job I say.
+    
+      Sometimes that's Windows, sometimes that's MacOS, sometimes that's Linux.
+    
+      I wouldn’t get too annoyed about accepting them all. Most people who work in the IT industry would probably agree.
+    
+      There are plenty of people that moan about bloat and metrics in home versions of Windows and then will go and install a Linux distro with every package you can imagine without knowing what they require.
+    
+      Likewise, a headless version of Windows server administered by powershell can be pretty refined nowadays.
+[END R2577]
+
+[R2645 C 2026-12-10 parent=R2577 speaker=3]
+BODY:
+Me too!
+[END R2645]
+
+[R2578 C 2026-12-10 parent=UNSPECIFIED speaker=4]
+BODY:
+Still no desire to join the clusterfuck that is Linux when W11 just works perfectly well for me
+    
+      Vibecoded apps as a draw though, that brought a chuckle from me.
+[END R2578]
+
+[R2579 C 2026-12-11 parent=R2578 speaker=5]
+BODY:
+the "clusterfuck" ddescription may be a projection of the win11 environment actually.at least try to understand the basics of something before having an opinion.
+[END R2579]
+
+[R2580 C 2026-12-10 parent=R2578 speaker=6]
+BODY:
+Can I ask why you feel the need to call Linux a “clusterfuck”? What about it makes you say that?
+[END R2580]
+
+[R2581 C 2026-12-10 parent=R2580 speaker=7]
+BODY:
+I mean that is, and has always been, pretty much the intentional modus operandi of GNU/Linux.
+    
+      For any benefits that may bring, it also deserves the perjorative.
+[END R2581]
+
+[R2582 C 2026-12-10 parent=R2580 speaker=4]
+BODY:
+Any given distro is a disparate collection of projects thrown together
+[END R2582]
+
+[R2698 C 2026-12-10 parent=R2582 speaker=6]
+BODY:
+Yes, and? Do you not think the same is true of Microsoft?
+    
+      Just because they are under one corporate roof doesn’t mean all the teams communicate effectively with each other.
+    
+      The teams working on Office, Co-Pilot, the widgets, etc are very likely different teams. They are a collection of disparate projects that are only united by a corporate roof.
+    
+      Any large enough undertaking is a collection of disparate projects connected only by the extent that they communicate and depend on each other.
+    
+      If you’ve seen Oppenheimer for example, you have the physicists doing their work in Los Alamos, the various mining and refinement operations for the raw materials, then the unsung engineers who built the damn thing based on the physicists specifications, etc.
+[END R2698]
+
+[R2583 C 2026-12-10 parent=UNSPECIFIED speaker=8]
+BODY:
+I don't get why this gets discussed so often: live and let live. Use whatever works for you man. We are all allowed to have preferences.
+[END R2583]
+
+[R2584 C 2026-12-10 parent=UNSPECIFIED speaker=9]
+BODY:
+It's fine for a good number of use cases.  Ultimately, depends if you want to switch and want to learn something new
+[END R2584]
+
+[R2585 C 2026-12-10 parent=R2584 speaker=10]
+BODY:
+having a way back makes a difference when you're learning, especially if it's your only computer. You can be interested in switching and still need everything working for tomorrow morning, so keeping your current setup intact while you try things takes some pressure off
+[END R2585]
+
+[R2586 C 2026-12-10 parent=R2585 speaker=9]
+BODY:
+That's right if it's your only computer.  First time I played around with Linux I was completely lost.  I didn't pick the easiest distro to start with, granted, and thankfully most let you kick the tires before committing to installing
+[END R2586]
+
+[R2587 C 2026-12-10 parent=UNSPECIFIED speaker=11]
+BODY:
+The trouble I have is some games take too much of a performance hit for me to really be okay with it. Every Linux distro I’ve used is far better than Windows UNTIL I try and play certain games, especially those that force ray tracing. If they addressed that and/or Proton performance hits, or things like the DX12 performance hit, I’d switch that very day
+[END R2587]
+
+=== THREAD t3_1xleqdj | root=R8169 ===
+
+[R8169 P 2026-11-01 parent=- speaker=1]
+TITLE: Has linux improved drastically in the past 2 years for me to return to it?
+BODY:
+Hey so the past 2 years i had spent a significant amount of time (8 months) daily driviing linux as i was tired of windows, and for the most part I liked it! but the things that made me wanna sepukku were alot in windows, so I'm gonna list them here as you guys if you'd know if they have improved or not, as im thinking of switching back:
+    
+      KDE WAYLAND SUPPORT: this was a huuuuge one. I liked playing elden ring but because how garbage wayland was significant stuttering and bad performance on rtx 4070 which made me kill myself. To play this one game i would need to swtich to x11 which is insane.
+    
+      Davinci resolve: Installing it was fine but I found attempting to do voiceovers completely retarded and they never worked (sorry I dont remember that much, what i remember was that it had quite a few bugs like teh voice over one and just freezing for no reason.
+    
+      Games: some games just straight up didnt work (delisted games) I would put them on lutris to play but half the time it didnt have some sort of windows vulkan or something and I would need to manually wait around for it.
+    
+      If these have improved based on what you guys said. I will most likely come back. Thanks everyone!
+[END R8169]
+
+[R8170 C 2026-11-01 parent=UNSPECIFIED speaker=2]
+BODY:
+Don't use lutris, use heroic, much better experience.
+    
+      Wayland support rocks now.
+    
+      I can't speak to Davinchi.
+    
+      CachyOS would be worth checking out.
+[END R8170]
+
+[R8171 C 2026-11-01 parent=R8170 speaker=1]
+BODY:
+okay sure heroic, ill use that if you guys recommend. now to see if davinci has improved haha. thank you for your response
+[END R8171]
+
+[R8172 C 2026-11-01 parent=R8171 speaker=3]
+BODY:
+Just use Steam. You can add non-Steam games to it if you have any. You don't really need Lutris/Heroic etc these days.
+[END R8172]
+
+[R8361 C 2026-11-01 parent=R8172 speaker=2]
+BODY:
+You can but I find it messy, so I use both.
+[END R8361]
+
+[R8173 C 2026-11-01 parent=UNSPECIFIED speaker=4]
+BODY:
+Wayland is definitely maturing, as well as Proton but don't expect perfection
+    
+      If you expect everything to work, you will be disappointed
+    
+      I mean, expecting to wake every morning and vlc working, that is madness
+[END R8173]
+
+[R8174 C 2026-11-01 parent=R8173 speaker=5]
+BODY:
+They're also trying to run non-native software through a compatibility layer. Expecting it work flawlessly every time is unrealistic, IMO. Using only native applications has far fewer problems overall.
+[END R8174]
+
+[R8175 C 2026-11-01 parent=UNSPECIFIED speaker=6]
+BODY:
+Well, NVIDIA's Vulkan driver for DX12 games is meh. Elden Ring still stutters and doesn't have good frame pacing. It's not Wayland's fault; it's NVIDIA's fault.
+    
+      As for game launchers, don't bother switching. Whether you use Steam or Heroic, they're both using Proton under the hood, so you won't gain anything by switching between them.and can u list the games that dosent work it would be nice to see something that dont work on linux lol at least not anti cheat games
+[END R8175]
+
+[R8176 C 2026-11-01 parent=R8175 speaker=1]
+BODY:
+Ah okay i understand now, I guess maybe ill keep holding onto windows then until i get a second PC or something. Knowing Nvidia I doubt they would fix anything
+[END R8176]
+
+[R8177 C 2026-11-01 parent=UNSPECIFIED speaker=7]
+BODY:
+Davinci is officially supported on Rocky Linux and works fine on Ubuntu/Debian, so Linux support in general has improved.
+    
+      What you may have problems with, is the free version codecs on Linux:https://linuxvox.com/blog/davinci-resolve-on-linux/
+https://linuxvox.com/blog/davinci-resolve-on-linux/
+[END R8177]
+
+[R8178 C 2026-11-01 parent=UNSPECIFIED speaker=8]
+BODY:
+elden ring
+    
+    
+      I'm unsure about kde+wayland+nvidia+elden as a unique intersection, but you might not have experienced "ntsync" which yields massive performance uplift for wine/proton gaming in general.
+[END R8178]
+
+[R8179 C 2026-11-01 parent=UNSPECIFIED speaker=9]
+BODY:
+Was going to flame the poster (IYKYK).  Try it, it's not the kind of software actively fighting against your freedoms.
+[END R8179]
+
+[R8180 C 2026-11-01 parent=UNSPECIFIED speaker=10]
+BODY:
+No.  Please stay away.
+[END R8180]
+
+[R8181 C 2026-11-01 parent=UNSPECIFIED speaker=11]
+BODY:
+No.
+[END R8181]
+
+=== THREAD t3_1v86rqa | root=R2149 ===
+
+[R2149 P 2026-07-27 parent=- speaker=1]
+TITLE: Regret switching back to Windows from Linux, but hey at least i can play RL
+EXTERNAL: https://i.redd.it/7saj7j1y2tfh1.jpeg
+BODY:
+wish epic hops on the Linux switch too
+[END R2149]
+
+[R2150 C 2026-07-27 parent=UNSPECIFIED speaker=2]
+BODY:
+I thought rocket league works on linux? Epic is unlikely to officially support it, their CEO is against it
+[END R2150]
+
+[R2151 C 2026-07-27 parent=R2150 speaker=3]
+BODY:
+ProtonDB says it's Platinum. Not sure why it doesn't work for OP.
+[END R2151]
+
+[R2152 C 2026-07-27 parent=R2150 speaker=4]
+BODY:
+Source?
+[END R2152]
+
+[R2153 C 2026-07-27 parent=R2152 speaker=5]
+BODY:
+There isn't any, because he isn't against Linux.  People confuse not wanting to currently support it due to small market share, and other issues that come with it like decrease in anti-cheating security, as being the same thing as being against it.
+[END R2153]
+
+[R2319 C 2026-07-27 parent=R2153 speaker=2]
+BODY:
+He once said leaving windows to linux is like moving to Canada because you don’t like US politics. Pretty clear he will does not support any of Valves push towards linux compatibility and opposes them on anything.
+[END R2319]
+
+[R2154 C 2026-07-27 parent=R2150 speaker=6]
+BODY:
+He posted this on linux subreddit and said it was due to his hardware not running it on linux well.
+[END R2154]
+
+[R2155 C 2026-07-27 parent=UNSPECIFIED speaker=7]
+BODY:
+Heroic game launcher It's the best way to manage and play your Epic library on Linux, even if they backport the official Windows launcher to Linux, Heroic will still be better.
+[END R2155]
+
+[R2156 C 2026-10-23 parent=UNSPECIFIED speaker=8]
+BODY:
+guess what
+[END R2156]
+
+[R2157 C 2026-11-27 parent=UNSPECIFIED speaker=9]
+BODY:
+so theres heroic games launcher and the offical launcher which are both on linux
+[END R2157]
+
+=== THREAD t3_1yivdzp | root=R4166 ===
+
+[R4166 P 2026-12-12 parent=- speaker=1]
+TITLE: They could have added linux support without disabling the anti-cheat entirely
+BODY:
+But I guess we have to live with an ungodly amount of aimbotters now. Fun.Seeing even one team straight up god mode cheating was a new low to experience.
+    
+      Good job, Epig Games. Should've fired all but the dudes who know how to actually use Claude. You ain't getting anything done. Utterly awful season.
+    
+      Note:Linux is great, this just refers to the update now allowing Linux as well, meaning they messed something up to make the whole thing not work at all. Ultra lazy coding or the intern going "Claude, make the anti-cheat work with Linux, make no mistakes" and reviewing absolutely nothing.
+[END R4166]
+
+[R4167 C 2026-12-12 parent=UNSPECIFIED speaker=2]
+BODY:
+Most intelligent Linux hater
+[END R4167]
+
+[R4168 C 2026-12-12 parent=R4167 speaker=1]
+BODY:
+I don't hate it. Used it exclusively for half a year even. It's just insane how almost every match is full of cheaters now right after they dropped that update. Since that's the most relevant part pointing at it, I figured that's the reason (allowing Linux, meaning they fucked up something with the anti-cheat, really badly). I can only get beamed out of the sky so often before it gets really annoying. I don't believe for a second that almost every match has some dude who never misses a single headshot even mid-grapple.
+[END R4168]
+
+[R4169 C 2026-12-12 parent=R4168 speaker=2]
+BODY:
+It's been like that for multiple seasons. The whole treasure hunt had arguably more cheaters and that was pre Linux
+[END R4169]
+
+[R4170 C 2026-12-12 parent=UNSPECIFIED speaker=3]
+BODY:
+I promise you, you didn't run into cheaters. you just ran into people way better than you. the chances of finding a cheater is EXTREMELY low
+[END R4170]
+
+[R4171 C 2026-12-12 parent=R4170 speaker=1]
+BODY:
+If you're in low bronze, sure. Good for you. Was nice as well when they just dropped ranked I I could actually play a few matches without getting instant beamed across the map.Shame they caught up again and now plat's already a hard wall with people that make tournament players look like bots.
+    
+      And yeah, I bet the dudes who hacked the lobby so they were the only ones able to damage anyone were just that good. LMAO
+[END R4171]
+
+[R4172 C 2026-12-12 parent=R4171 speaker=3]
+BODY:
+I've been unreal every single season and I have absolutely no idea wtf you're on about
+    
+      that's called lag & desync, not hacking..
+[END R4172]
+
+[R4173 C 2026-12-12 parent=UNSPECIFIED speaker=4]
+BODY:
+There is an anti cheat..?
+[END R4173]
+
+[R4174 C 2026-12-12 parent=UNSPECIFIED speaker=5]
+BODY:
+There is anti cheat what are you talking about
+[END R4174]
+
+[R4175 C 2026-12-12 parent=R4174 speaker=1]
+BODY:
+I'd think that as well if I only booted up the game but didn't play.
+[END R4175]
+
+[R4176 C 2026-12-12 parent=UNSPECIFIED speaker=6]
+BODY:
+Didnt report the cheaters? You're helping them avoid being caught.
+    
+      Don't have video evidence? Probably skill issues.
+[END R4176]
+
+[R4177 C 2026-12-12 parent=R4176 speaker=1]
+BODY:
+No one said anything about not reporting them. 1/10 bait
+[END R4177]
+
+[R4178 C 2026-12-12 parent=UNSPECIFIED speaker=7]
+BODY:
+Dude, there is clearly anti-cheat in Fortnite for Linux. There 8s quite a lot of discussion in the Linux community about how invasive it is.
+    
+      Are there cheaters, yes. Far fewer than you realise. I've probably spent 200+ hours tweaking my control settings and the same again in aim training and thats not that unusual in a competative game.. I'm not even good enough to make money, but still get accused of cheating occasionally.
+    
+      Yes, I've seen cheaters. Probably around 10 times (if you end up in high level matches, it become harder to tell) in the last 2000 matches ove played in BR.
+    
+      I do report. But nothing has happened yet. This is things like wall hack and being sniped when the other player could jot know where I was.
+[END R4178]
+
+[R4179 C 2026-12-12 parent=UNSPECIFIED speaker=8]
+BODY:
+It's pretty constant now that there's wall hacks and aimbotters. If you spectate, it's kinda shocking. Never used to be this bad.
+[END R4179]
+
+[R4180 C 2026-12-12 parent=R4179 speaker=1]
+BODY:
+Yeah, it's straight up insane how common cheating is now. The weirdest ones are those that have absolutely godly aim without missing a single headshot, see they killed a TTV and suddenly they miss 9/10 shots like a bot. Like wow ???
+[END R4180]
+
+[R4181 C 2026-12-12 parent=R4180 speaker=8]
+BODY:
+My favorite is when I die and spectate, they run through a few more teams with snappy perfect aim and I'm like ... oh, ok, i see what's going on ... then they go find a room and stand perfectly still for a few seconds before emerging and never hitting another shot.
+    
+      I always assume that's the cheat going off.
+[END R4181]
+
+[R4329 C 2026-12-12 parent=R4181 speaker=1]
+BODY:
+They're probably just trying to push their KDR without making it "too obvious". Weird af, they're already caught and the first human moderator to review it would instantly ban them. But cheaters aren't exactly known for their intelligence, after all.
+[END R4329]
+
+=== THREAD t3_1hd97lo | root=R1195 ===
+
+[R1195 P 2024-12-13 parent=- speaker=1]
+TITLE: [Cinnamon] My first Linux Daily Driver, after a year.
+EXTERNAL: https://www.reddit.com/gallery/1hd97lo
+BODY:
+
+[END R1195]
+
+[R1196 C 2024-12-13 parent=UNSPECIFIED speaker=1]
+BODY:
+Hello everyone.
+    
+      It has been a year, since I started to use this System.Since then, I already tried different kinds of Distributions, but this one stayed.It's still mostly used for 2000s era Video Games and such, for most of my games, I use a Wine frontend named Lutris, the rest are played through Steam.It served me reliably so far, with no issues, though what is there to break.
+    
+      The name of the Theme, is "Semabe".https://www.gnome-look.org/p/2025684
+https://www.gnome-look.org/p/2025684
+[END R1196]
+
+[R1197 C 2024-12-13 parent=R1196 speaker=2]
+BODY:
+Glad you found the distribution for you! Don't mind the distro elitist jerks that roam the linux community online... They're idiots, run what makes you happy.
+[END R1197]
+
+[R1198 C 2024-12-13 parent=R1197 speaker=1]
+BODY:
+Thank you, I appreciate your words.I wouldn't say myself, that they are idiots, the reasons may vary.I do use different Distros on my other Computers, this is my secondary one.To me, Linux is a tool, one that is very good at the things, that it's capable of,that could be said about other Operating Systems as well.
+[END R1198]
+
+[R1199 C 2024-12-13 parent=UNSPECIFIED speaker=3]
+BODY:
+If you came up to me and said that's heavily skinned Windows XP, I would've believed you. Great rice.
+[END R1199]
+
+[R1200 C 2024-12-13 parent=R1199 speaker=1]
+BODY:
+Thank you, I appreciate it.
+[END R1200]
+
+[R1201 C 2024-12-13 parent=UNSPECIFIED speaker=4]
+BODY:
+Do all these games work? Man I miss Neighbours from Hell 🥲🥲
+[END R1201]
+
+[R1202 C 2024-12-13 parent=R1201 speaker=1]
+BODY:
+They do, though Lutris may not be up to date Wine wise, it still works well with older titles.
+[END R1202]
+
+[R1203 C 2024-12-13 parent=UNSPECIFIED speaker=5]
+BODY:
+Nice break from all those hyper-minimalist tiling WM rices.
+    
+      If 1280x1024 gets a bit cramped for you and want to stay hip ('cause it's hip to be square, geddit?!), I would suggest grabbing something with 1600x1200 resolution like a Dell 2007FPb.
+[END R1203]
+
+[R1204 C 2024-12-13 parent=R1203 speaker=1]
+BODY:
+Thank you for your words.Well, I do not mind, I mostly use a 1600x900 Monitor (a Fujitsu L20T) for my main Machines.This monitor belonged to a relative of mine, and I inherited it.Thank you for the recommendation also, Dell Monitors are well worth it usually.
+[END R1204]
+
+[R1205 C 2024-12-13 parent=UNSPECIFIED speaker=6]
+BODY:
+Early 2000s DeviantArt Windows XP vibes... I take my hat off to you, sir.
+[END R1205]
+
+[R1206 C 2024-12-13 parent=R1205 speaker=1]
+BODY:
+Thank you for your words.It does have that resemblance, yes.
+[END R1206]
+
+[R1207 C 2024-12-13 parent=UNSPECIFIED speaker=7]
+BODY:
+directly from 2008
+[END R1207]
+
+[R1208 C 2024-12-13 parent=R1207 speaker=1]
+BODY:
+The interesting thing is, that I chose that year for this build, actually.
+[END R1208]
+
+[R1209 C 2024-12-13 parent=UNSPECIFIED speaker=8]
+BODY:
+Nice
+[END R1209]
+
+[R1210 C 2024-12-13 parent=UNSPECIFIED speaker=9]
+BODY:
+insane windows xp vibes
+[END R1210]
+
+[R1211 C 2024-12-13 parent=UNSPECIFIED speaker=10]
+BODY:
+Gives me Windows XP vibes! Overall, looking at this setup really takes me back to 2000's.
+    
+      Pretty nice setup tho! But yea, I do mostly play Steam and FOSS games, but I might get Lutris in the near future (if I ever want to play Non-Steam games anyway).
+[END R1211]
+
+[R1212 C 2024-12-13 parent=R1211 speaker=1]
+BODY:
+Thank you, I chose Lutris, because it works well for older Video Games.Perhaps, that is what I could mostly recommend it for.
+[END R1212]
+
+[R1213 C 2024-12-13 parent=UNSPECIFIED speaker=11]
+BODY:
+Absolutely based taste in games !
+[END R1213]
+
+[R1214 C 2024-12-13 parent=R1213 speaker=1]
+BODY:
+Thank you for your words.
+[END R1214]
+
+[R1215 C 2024-12-13 parent=UNSPECIFIED speaker=12]
+BODY:
+Stronghold Crusader, remains arguably the best RTS I played ever (or might be just nostalgia speaking)
+[END R1215]
+
+[R1216 C 2024-12-13 parent=UNSPECIFIED speaker=13]
+BODY:
+Maybe gnome getting rid of desktop icons was a good thing
+[END R1216]
+
+[R1217 C 2024-12-13 parent=UNSPECIFIED speaker=14]
+BODY:
+have you heard of peter pan syndrome...? dude you need to get over it you are never gonna be in that time again
+[END R1217]
+
+[R1218 C 2024-12-15 parent=UNSPECIFIED speaker=15]
+BODY:
+This actually made me tear up it's so good, could you please be an absolute bro and share the dotfiles you used?
+[END R1218]
+
+[R1219 C 2024-12-15 parent=R1218 speaker=1]
+BODY:
+Well, for the Themes that I used for this.The main theme itself, is called "Semabe Legacy Grey Opaque".You can find it here on this page, under the Legacy option:https://www.gnome-look.org/p/2025684
+    
+      The Icons are Mint-X Orange, with some of them being replaced.
+    
+      The Cursor theme is "Neutrality":https://www.gnome-look.org/p/2146575
+    
+      The rest are made through the System settings, I tried to do this the simplest way.I hope this answers your question.
+https://www.gnome-look.org/p/2025684
+https://www.gnome-look.org/p/2146575
+[END R1219]
+
+[R1220 C 2024-12-13 parent=UNSPECIFIED speaker=16]
+BODY:
+Late 2000s core.
+[END R1220]
+
+=== THREAD t3_1x0j4t3 | root=R5369 ===
+
+[R5369 P 2026-10-08 parent=- speaker=1]
+TITLE: Adobe Fireworks CS6 running on Linux?
+BODY:
+Does anyone have foolproof methods to get Adobe Fireworks CS6 running on Linux?
+    
+      I ran into some Photoshop CS6 tweak featuring a custom Wine installation script, but FW at least isn't working for me (Ubuntu). Bottles could be one approach, haven't looked into it just yet.
+[END R5369]
+
+[R5370 C 2026-10-16 parent=UNSPECIFIED speaker=2]
+BODY:
+Id give Bottles a try. Its the cleanest and easiest way. Just make sure to use the sys-wine runner and set up the dependencies (corefonts and msxml6 according to Gemini) in your prefix's settings. Ill give it a try myself if I can find my CS6 files and post results.
+[END R5370]
+
+[R5371 C 2026-10-16 parent=R5370 speaker=1]
+BODY:
+I'd be quite interested on results yeah. How to make FW run on Linux, what are the steps and tricks to make it happen.
+[END R5371]
+
+[R5372 C 2026-10-09 parent=UNSPECIFIED speaker=3]
+BODY:
+Hell I’d be frickin delighted if they’d just fix the 30-day trial bug for us PAYING CUSTOMERS. I used to work for Macromedia. I wrote much of the Fireworks user guide. I’d like to be able to run a program that they’ll still let me install, but that won’t last more than 30 days if I do. Fuck Adobe. Macromedia actually gave a shit about their customers.
+[END R5372]
+
+[R5373 C 2026-10-09 parent=R5372 speaker=1]
+BODY:
+I salute your work. I still rock Fireworks 8 since its latest Macromedia version and it works on Wine.
+    
+      I'm dedicated to get FWCS6 + loads of extensions working on my Ubuntu, now Im thinking installing Virtualbox Windows enviroment. One benefit there is that I could take snapshot of trial version and reset clock everytime i boot up Virtualbox
+[END R5373]
+
+[R5374 C 2026-10-09 parent=UNSPECIFIED speaker=4]
+BODY:
+Can you get .exes running on Linux with Wine or something? If so you can get a portable version of CS6 from an old blog called rexingnet. First result when you search "Adobe Fireworks Portable" on Google. You have to wait about an hour on the ad link page but it then takes you to MediaFire. The password to download the file is on the blog post. I've been using this version on Windows and it works perfectly.
+[END R5374]
+
+[R5375 C 2026-10-10 parent=R5374 speaker=1]
+BODY:
+One hella shady download method, but I anyway downloaded.
+    
+      It starts ok but crashes right away if I do anything so there is something happening on the Wine thats not working. Previously I was stuck on the installing process, but this portable version seems to get me one step closer if I crank some Wine settings and hope for the best.
+[END R5375]
+
+[R5376 C 2026-10-16 parent=R5375 speaker=2]
+BODY:
+According to Gemini, the FW portable should work on Bottles. It says you could set up 'corefont' and 'msxml6' dependencies on Bottles if the installation breaks.
+[END R5376]
+
+[R5377 C 2026-10-10 parent=UNSPECIFIED speaker=5]
+BODY:
+I've been using OTAmaya for the last year. It's inspired from Fireworks CS6. It's not FOSS, but free for personnal use. I can do 90% of what I did in Fireworks.
+    
+      Before that I ran Fireworks 9 in Bottles.
+    
+      https://www.otadev.fr/otamaya
+https://www.otadev.fr/otamaya
+[END R5377]
+
+[R5378 C 2026-10-22 parent=UNSPECIFIED speaker=6]
+BODY:
+Fireworks was a software I always liked. If I remember right the problem running the CS5 or CS6 version on Wine was that we cannot drag anything. I was never able to find a fix for that.
+[END R5378]
+
+=== THREAD t3_1pqn4np | root=R8252 ===
+
+[R8252 P 2025-12-19 parent=- speaker=1]
+TITLE: Took a year on Linux to get stable 😅
+EXTERNAL: https://i.redd.it/u32jnvtvc68g1.png
+BODY:
+Meanwhile it just worked on Windows all this time where users don't have to wait for 1/4th of its life gone before they can use it on Linux
+[END R8252]
+
+[R8253 C 2025-12-19 parent=UNSPECIFIED speaker=2]
+BODY:
+This is 100% an Nvidia problem. They keep important parts of code proprietary and then drag their asses to make it compatible with Linux. Just use AMD and you’ll have fantastic support. Fuck Nvidia anyway and their AI nonsense and price hiking.
+[END R8253]
+
+[R8254 C 2025-12-19 parent=R8253 speaker=1]
+BODY:
+Chris Titus famous Linux user and YouTuber gave up on AMD as the GPUs won't work more than 50% usage halving fps. No matter the kernel or distro. He went team green.
+    
+      Some users want ray tracing and dlss so how is this NOT a Linux issue then?
+    
+      You miss the point. Windows it worked. You all praised Linux as a perfect windows replacement with no bugs at all in every comment and YouTube video. He installs Linux and has issues. It worked fine before.
+    
+      You can't say well it's Nvidias problem my is is still better with a smile
+[END R8254]
+
+[R8255 C 2025-12-19 parent=R8254 speaker=2]
+BODY:
+No one here claims it works without issue. Every Linux issue will definitely tell you how we get aggravated at this and that. That being said, drivers that aren’t open sourced can’t be blamed on Linux. AMD works without issues for the majority of applications. If you need gaming then just dual boot Windows for gaming.
+[END R8255]
+
+[R8365 C 2025-12-21 parent=R8255 speaker=3]
+BODY:
+He's going off second hand info. Amdgpu + mesa drivers are pretty much unbeatable if you want to run Linux.
+[END R8365]
+
+[R8256 C 2025-12-19 parent=UNSPECIFIED speaker=4]
+BODY:
+How is this a Linux problem? If you downloaded a game and played it on Windows and it was full of bugs would you blame Windows or the game developer?
+[END R8256]
+
+[R8257 C 2025-12-19 parent=UNSPECIFIED speaker=5]
+BODY:
+Yeah, this is why we don't like Nvidia
+[END R8257]
+
+[R8258 C 2025-12-19 parent=UNSPECIFIED speaker=6]
+BODY:
+Bro what. This is a NVIDIA sucks moment not Linux. And they’re dropping support for older GPUs!?!
+[END R8258]
+
+[R8259 C 2025-12-20 parent=MISSING:t1_nuy7ryk speaker=7]
+BODY:
+last i checked radeon hd 2000 are still supported, 18 years ago
+    
+      hd 7000 (12 ish ago) should be using the modern drivers
+[END R8259]
+
+[R8260 C 2025-12-19 parent=UNSPECIFIED speaker=8]
+BODY:
+You know that the 590 drivers on windows also released just a few weeks ago right? Source This isn't driver support for the rtx 50 series, we've been on the 580 drivers before this iirc, it's just the naming scheme nvidia is using for their drivers. A rtx 50 series GPU would have just worked for quite some time now, cause linux driver support was around for quite some time now AFAIK.
+    
+      Edit: Read up on it a bit more, and it seems, that support for those GPUs has been around since summer on linux
+https://www.nvidia.com/en-us/drivers/details/258749/
+[END R8260]
+
+[R8261 C 2025-12-19 parent=UNSPECIFIED speaker=9]
+BODY:
+Perhaps they already fixed the RTD3 bug which got introduced after 525.85.05 driver. The last working driver was released 1065 days ago.
+    
+        
+      
+      "GPU seemingly cycles between the active power state into the suspended state for about a second, and then back into the active state again for about 10+ seconds."
+    
+    
+      
+      "DId some more digging, it appears that my device will enter D3cold about every 20 seconds but immediately return to D0. I tested this without my display service (sddm) running in a TTY environment only."
+    
+    
+      
+      https://forums.developer.nvidia.com/t/nvidia-gpu-fails-to-power-off-prime-razer-blade-14-2022/250023
+https://forums.developer.nvidia.com/t/nvidia-gpu-fails-to-power-off-prime-razer-blade-14-2022/250023
+[END R8261]
+
+[R8262 C 2025-12-20 parent=UNSPECIFIED speaker=10]
+BODY:
+This is NVIDIAs problem
+[END R8262]
+
+[R8263 C 2025-12-20 parent=UNSPECIFIED speaker=11]
+BODY:
+The original post content no longer exists here. The author used Redact to remove it, exercising their right to control their data & privacy.
+    
+      Aware deer merciful grandfather water pause otter apparatus detail
+https://redact.dev/reddit
+[END R8263]
+
+[R8264 C 2025-12-21 parent=UNSPECIFIED speaker=12]
+BODY:
+Linux kernel api changes rather drastically so compared to windows and Mac developing and maintaining proprietary drivers is more work. Probably even when they call it stable it supports only Ubuntu lts kernel version or so.
+[END R8264]
+
+=== THREAD t3_1yim0zw | root=R3375 ===
+
+[R3375 P 2026-12-11 parent=- speaker=1]
+TITLE: this laptop is literal torture, worse than waterboarding.
+EXTERNAL: https://www.reddit.com/gallery/1yim0zw
+BODY:
+on the old linux kernels like 8 months ago or something it worked and booted normally but now due to a hardware issue probably regarding the internal gpu, it boots normally into the dell logo, then the arch logo then some texts, yk systemctls and then it just blacks out, turns off, the only solution is nomodeset but in nomodeset its also literal torture, am i doomed from the start? is it over? sorry for the shitty description but i cant post videos so you have to bear with me, i believe its either insprion 13 or 14.
+[END R3375]
+
+[R3376 C 2026-12-11 parent=UNSPECIFIED speaker=2]
+BODY:
+If you haven't performed an inspection, cleaning and replace the factory thermal paste, that's the 1st place to start. Even with a Linux distro the Braswell N3060 will struggle with 4GB of memory as a 8GB stick of DDR3L will make a significant difference. Also if it still has the HDD performance and simple operations will struggle compared to a SSD upgrade..
+[END R3376]
+
+[R3377 C 2026-12-11 parent=R3376 speaker=1]
+BODY:
+i cleaned it and inspected it, i ended up breaking one of the screws, i do plan on replacing the thermal paste once i convince my dad to drive me to the industrial street, i maybe will upgrade the ram or cpu in the future if i get any money
+[END R3377]
+
+[R3378 C 2026-12-12 parent=R3377 speaker=3]
+BODY:
+The CPU is soldered so no changing that.
+[END R3378]
+
+[R3379 C 2026-12-11 parent=R3376 speaker=4]
+BODY:
+these cpu's dont come with fan's though
+[END R3379]
+
+[R3380 C 2026-12-11 parent=R3379 speaker=2]
+BODY:
+https://youtu.be/aYfjrLQznYs
+    
+      And this model was notorious for dust buildup and thermal paste turning to powder.
+https://youtu.be/aYfjrLQznYs
+[END R3380]
+
+[R3381 C 2026-12-11 parent=UNSPECIFIED speaker=5]
+BODY:
+It’s a celeron, man. It was over before it began.
+[END R3381]
+
+[R3382 C 2026-12-12 parent=R3381 speaker=6]
+BODY:
+yeah combined with software rendering from nomodeset, that poor chip is fighting for its life
+[END R3382]
+
+[R3383 C 2026-12-12 parent=UNSPECIFIED speaker=7]
+BODY:
+please put an SSD on that thing. even a weak dual core celeron is waiting on that HDD to do anything.
+[END R3383]
+
+[R3384 C 2026-12-11 parent=UNSPECIFIED speaker=8]
+BODY:
+Upgrade to a SSD and 8GB memory (for dual channel fun). You could get HHD caddy to replace the DVD drive, using the 500GB mechanical drive as extra storage. Then you might be able to play some old school emulator games.
+[END R3384]
+
+[R3385 C 2026-12-11 parent=R3384 speaker=8]
+BODY:
+Sorry, guess this unit only has one memory slot, shop for something else.
+[END R3385]
+
+[R3386 C 2026-12-11 parent=UNSPECIFIED speaker=9]
+BODY:
+when was last time system worked perfectly?
+    
+    
+      
+      what happened between then and now?
+[END R3386]
+
+[R3387 C 2026-12-11 parent=R3386 speaker=1]
+BODY:
+like 8-6 months ago i switched it to linux mint xfce and it performed decently
+    
+    
+      
+      the linux kernel updated probably causing this issue since the issue is the driver not being able to mount the kernerl and getting a complete shutdown during the systemctl screen before booting into the greeter.
+[END R3387]
+
+[R3388 C 2026-12-12 parent=R3387 speaker=9]
+BODY:
+Your /boot partition is probably completely full with every single kernel leftover from previous updates. That's why latest update crashed when it couldn't write newest kernel to boot.
+    
+      Hit TAB/SHIFT to being up Grub menu on boot and pick previous kernel that did work properly. When boot has completed, verify that all drivers loaded properly. Then sudo apt-get purge newest kernel that crashed and all older ones than 2nd-newest one you're running.
+    
+      I only keep 2 kernels laying around. One previous failsafe known-good for rescuing in case something like this happens.
+[END R3388]
+
+[R3389 C 2026-12-11 parent=UNSPECIFIED speaker=10]
+BODY:
+I don’t think you’ll game on there try FreeBSD it fixed some support issues for me
+[END R3389]
+
+[R3390 C 2026-12-11 parent=R3389 speaker=1]
+BODY:
+gaming on a 12 year old machine? bro im not crazy i jist use it for coding my crappy python/javascript/C scripts
+[END R3390]
+
+[R3391 C 2026-12-11 parent=R3390 speaker=10]
+BODY:
+I mean I play some games on my t520 and it’s 15yo
+[END R3391]
+
+[R3392 C 2026-12-11 parent=R3389 speaker=11]
+BODY:
+even i know the limits of my pos 17 year old laptop even with gpu+cpu upgrade
+    
+      the only productive thing I do on it is the vector art
+[END R3392]
+
+[R3393 C 2026-12-11 parent=R3389 speaker=12]
+BODY:
+This thing probably couldn't give a SNES emulator playable framerates.
+[END R3393]
+
+[R3394 C 2026-12-12 parent=R3393 speaker=13]
+BODY:
+Utter bs, when SNES emulators came, 512mb of DDR (not 2, 3, 4, or 5) was considered high end and single core CPUs clocked around 800mhz
+[END R3394]
+
+[R3395 C 2026-12-11 parent=UNSPECIFIED speaker=14]
+BODY:
+You could switch to the LTS kernel, which one are you on now? A bunch of GPU's don't really work right with ones past 6.18.xxx .
+    
+      P.S. I like to keep timeshift backups of working configs before updating. I delete the previous one when I make a new one just before updating. With EXT4 it's a bit of a data hog, so I only keep the one.
+http://6.18.xxx
+[END R3395]
+
+[R3396 C 2026-12-12 parent=UNSPECIFIED speaker=15]
+BODY:
+don't wanna be this guy but linux with xfce might be a lifesaver here
+[END R3396]
+
+[R3397 C 2026-12-11 parent=UNSPECIFIED speaker=16]
+BODY:
+Have you tried a distro that has dedicated legacy hardware support? LCOS and Void run on devices that have trouble with everything else.
+[END R3397]
+
+[R3398 C 2026-12-12 parent=R3397 speaker=17]
+BODY:
+AntiX is nice too.
+[END R3398]
+
+[R3399 C 2026-12-12 parent=R3398 speaker=16]
+BODY:
+I had problems with antiX and MX Linux that I didn't have with LCOS and Void. No idea why, but it has been consistent when it comes to older hardware.
+[END R3399]
+
+[R3400 C 2026-12-13 parent=UNSPECIFIED speaker=18]
+BODY:
+I have an HP Stream with similar specs and it's decent, though I don't know what surprises Dell might have baked into yours.  Try Tiny Core Linux.
+[END R3400]
+
+=== THREAD t3_1tdaa05 | root=MISSING ===
+
+[R2349 C 2026-05-14 parent=UNSPECIFIED speaker=1]
+BODY:
+Sounds like a bad usb drive... Have you tried reflashing your Windows ISO onto a new usb drive?
+[END R2349]
+
+[R2350 C 2026-05-14 parent=UNSPECIFIED speaker=2]
+BODY:
+try making the installer on a windows computer. public library?
+[END R2350]
+
+[R2351 C 2026-05-14 parent=UNSPECIFIED speaker=3]
+BODY:
+I think there are Windows virtual machines you can use, like just download and open up in virtualbox or whatever to test dev builds of stuff on Windows. You can get one of those and use it to run the Windows Installation Media Creation Tool. Works just fine.
+[END R2351]
+
+[R2352 C 2026-05-14 parent=UNSPECIFIED speaker=4]
+BODY:
+I hope your problem is fixed.
+[END R2352]
+
+[R2353 C 2026-05-14 parent=UNSPECIFIED speaker=5]
+BODY:
+Might need to flash the USB again and from a windows machine or USB is dead and need another. A small one doesn't cost much.
+[END R2353]
+
+[R2354 C 2026-05-14 parent=MISSING:t1_olu036m speaker=5]
+BODY:
+Ok fair enough. I'm the opposite of you rn. I put Linux mint on my old laptop to try it out. Pretty nice, but I won't main it 😅
+[END R2354]
+
+[R2355 C 2026-05-14 parent=UNSPECIFIED speaker=6]
+BODY:
+Ther is a way to relfash a USB in Linux I done it once
+[END R2355]
+
+[R2356 C 2026-05-14 parent=UNSPECIFIED speaker=7]
+BODY:
+What about linux is giving you trouble? I see you saying you dont like it and that its confusing. What im wondering is if the problem you are having with linux is more or less complicated of a fix than the issue you are having getting windows working. Not looking for an argument. Genuine curiosity.
+    
+      I made the mistake of accidently deleting windows altogether when installing linux for the first time, so im not a really savvy user. I have landed on Fedora as my daily driver and love the hell out of it. Been using it for two years now. Perhaps the brilliant folks here (probably not me) can help with overcoming the things that are causing confusion. Might help you retain some hairs at least 😜.
+[END R2356]
+
+[R2357 C 2026-05-14 parent=UNSPECIFIED speaker=8]
+BODY:
+Yea make sure you are able to switch back if you try linux but it's a bit late for that now.
+[END R2357]
+
+[R2358 C 2026-05-15 parent=UNSPECIFIED speaker=9]
+BODY:
+I am literally on the verge of breaking my usb drive and killing someone i cant get back into windows my specs are
+    
+    
+      lol.  Calm down kiddo.
+[END R2358]
+
+[R2359 C 2026-05-16 parent=UNSPECIFIED speaker=10]
+BODY:
+After writing the installation media, did you plug the USB back in while Windows was still booted? This happened to me personally: Windows corrupts its own installation media if it tries to read it afterwards, and it will try to read any USB as sson as they get plugged in. Granted, my corrupted media usually failed at an earlier stage (it would not recognize the drives) but still, might be worth mentioning
+[END R2359]
+
+[R2360 C 2026-05-14 parent=UNSPECIFIED speaker=11]
+BODY:
+Switches to completely different OS, finds it "confusing"...🙄
+[END R2360]
+
+[R2361 C 2026-05-14 parent=UNSPECIFIED speaker=12]
+BODY:
+have you considered another Linux distro though? there's more than one "falvor" of Linux, CachyOS could fit you better for example
+    
+      what exactly did you find confusing about Bazzite? (haven't used that one myself so I'm curious about your experience)
+    
+      Cachy treated me very well since I installed it 80 days ago, had no trouble with it
+[END R2361]
+
+[R2362 C 2026-05-14 parent=UNSPECIFIED speaker=13]
+BODY:
+It would probably help if you included either of the errors you're seeing. As it is, it could be almost anything getting in your way.
+    
+      Also, please include some punctuation in your future messages. My eyes just kind of glazed over partway through your single sentence. I had to just start imagining punctuation marks where they should have been to keep reading it.
+[END R2362]
+
+=== THREAD t3_1wu1tm8 | root=R1723 ===
+
+[R1723 P 2026-09-30 parent=- speaker=1]
+TITLE: PS5 Linux users: how's the daily driver experience?
+BODY:
+Hello! I'd like to know more about how the experience of running Linux on the PS5 has been for those who have access to it. I was thinking about building a PC with a BC-250, but if the PS5 experience is stable, I think it would be more worth it to use the console instead.
+[END R1723]
+
+[R1724 C 2026-09-30 parent=UNSPECIFIED speaker=2]
+BODY:
+It'd be better to buy an open platform outright instead of mangling one that's user-hostile.
+    
+      Great for repairability too, if your CPU/GPU/whatever dies, you just plop in a new one, not so much on a console.
+[END R1724]
+
+[R1725 C 2026-09-30 parent=R1724 speaker=1]
+BODY:
+Thing is, PC parts prices are out of control right now, and hardware / performance-wise, the PS5 is pretty capable.
+[END R1725]
+
+[R1726 C 2026-09-30 parent=R1725 speaker=2]
+BODY:
+PC parts prices are out of control right now
+    
+    
+      PS5 is a PC, just a very locked down one.
+    
+      It suffers the exact same pricing and availability issues, just had a bit of delay as SONY had stock for a while.
+    
+      You can build a capable PC for about the same price as you can grab a PS5 Pro.
+[END R1726]
+
+[R1860 C 2026-10-08 parent=R1726 speaker=3]
+BODY:
+Nobady is buying 800-900ps5pro usless comment
+[END R1860]
+
+[R1727 C 2026-09-30 parent=UNSPECIFIED speaker=4]
+BODY:
+I don't know the answer but I think till date ps5 cant100% function like a PC using Linux.
+[END R1727]
+
+[R1728 C 2026-09-30 parent=UNSPECIFIED speaker=5]
+BODY:
+Idk about daily driving it unless you already have a ps5 that can do it.
+[END R1728]
+
+[R1729 C 2026-10-29 parent=UNSPECIFIED speaker=6]
+BODY:
+I'm a bit late to this, but I have been using my PS5 as my only PC for almost a week as of writing this. The experience is great. I have made a whole post about this.
+    
+      https://www.reddit.com/r/PS5_Jailbreak/s/3YK9K3OTc0
+https://www.reddit.com/r/PS5_Jailbreak/s/3YK9K3OTc0
+[END R1729]
+
+[R1730 C 2026-09-30 parent=UNSPECIFIED speaker=7]
+BODY:
+BC250 is easier to deal with.
+[END R1730]
+
+[R1731 C 2026-09-30 parent=R1730 speaker=8]
+BODY:
+I came here for this comment. And it cost a fraction
+[END R1731]
+
+[R1732 C 2026-09-30 parent=R1731 speaker=7]
+BODY:
+Exactly, I build mine and it cost less than buying a used PS5 on marketplace which may or may not support the latest JB.
+    
+      Overclock to 3.8Ghz and 1970Mhz respectively with all cores and CU unlocked and can easily rip free games without thinking about incompatibility or whatsoever (except online games with Denuvo of course) with the current state of Steam OS/Bazzite. I played Spiderman 2 at 80fps lock and Motogp 2026 120fps lock on board with a "base spec PS5 APU" thanks to LSFG VK 2.0 and FSR4 (r9 fork) which you can only dream on retail PS5. Let's not talk about about emulator which works like a charm, because Linux.
+    
+      After 13.60 JB was released I was so excited to try the latest fpkg support on my phat PS5 then for whetever legal reason they decided to hold the kstuff support for fw13.60 which they promised to support upon release which for me deemed the JB useless cause instead of messing with "some games work, some might not" you should just keep your PS5 on retail to play GTA6 legally then rip everything else for free on BC250.
+    
+      No need to mess with kernel panic bs or system freeze. We're not living in an era where console is getting cheaper but its the exact opposite.
+[END R1732]
+
+[R1733 C 2026-10-03 parent=R1730 speaker=9]
+BODY:
+Yeah, but it's still more expensive than a PS5 turned into a free PC.
+[END R1733]
+
+=== THREAD t3_qvn3ql | root=R5517 ===
+
+[R5517 P 2021-11-17 parent=- speaker=1]
+TITLE: Adobe VM Linux Experience?
+BODY:
+Hi all! I have very limited experience with linux but recent win11 news and just, putting up with win10 has got me to start actually looking into it.
+    
+      I'm a designer, and as much as I enjoy using open source alternatives, our industry standard is very much locked and dependent on Adobe products (indesign, photoshop, after effects). I've looked into my options and I think VM is my best bet at running these apps. Before I fully commit to this though, I wanted to know if there were any obscure issues that popped up from using something like VMWare or Virtualbox with adobe apps? Or otherwise, anything to keep in mind?
+[END R5517]
+
+[R5518 C 2021-11-17 parent=UNSPECIFIED speaker=2]
+BODY:
+I run a VM for adobe / Autodesk, a normal vm will have no / bad gpu acceleration and high input latency. You can use gpu passthrough with a second gpu and give the windows VM direct control over a gpu. This is what I do and it works really well. There's a subreddit for it r/vfio
+    
+      https://wiki.archlinux.org/title/PCI_passthrough_via_OVMF
+/r/vfio/
+https://wiki.archlinux.org/title/PCI_passthrough_via_OVMF
+[END R5518]
+
+[R5519 C 2021-11-18 parent=R5518 speaker=1]
+BODY:
+Oh this seems exciting, will definitely give it a shot, thank you so much!
+[END R5519]
+
+[R5520 C 2021-11-18 parent=R5519 speaker=2]
+BODY:
+One thing you need to know, all AMD gpu's before rx6000 are effected by the reset bug, making them really bad for pass-through. So for your VM pass-through GPU use either nvidia or an AMD rx6000 series or newer
+[END R5520]
+
+[R5521 C 2021-11-17 parent=MISSING:t1_hkxh0me speaker=3]
+BODY:
+KVMs offer close to zero performamce hit. The only thing you need is a bit of technical skill. I have used After Effects on a VM and it worked flawlessly.
+    
+      I'd also recommend to have at least 32GB of ram for adobe, as they are notorious RAM hogs and you'd want at least 20 gigs for the VM.
+    
+      If you want, you can even pass your GPU through to the KVM to game with close to zero performance loss.
+    
+      What you are saying is misinformation and probably a result of using VirtualBox, which does make the performance rubbish as it's a software VM.
+    
+      Nevertheless, I'd not recommend running your entire workflow through a VM unless you really really want to switch to linux. Hassle, and a lot of tinkering.
+[END R5521]
+
+[R5522 C 2021-11-18 parent=R5521 speaker=1]
+BODY:
+Good to know! Thank you for the reply, I'm coming from a lot of time on outdated laptops so my workflow tends to be pretty light anyway, but these are defs helpful.
+[END R5522]
+
+[R5523 C 2021-11-17 parent=MISSING:t1_hkxh0me speaker=1]
+BODY:
+thanks!
+[END R5523]
+
+[R5524 C 2021-11-17 parent=MISSING:t1_hkz5nn6 speaker=3]
+BODY:
+PS works on wine with semi-minor visual glitches. Others dont.
+[END R5524]
+
+[R5525 C 2021-11-18 parent=R5524 speaker=1]
+BODY:
+Ah good to know, I looked through Wine compatibility and was worried since some of the more obscure (but still essential) apps like indesign weren't supported up to the more modern editions (2018+), but this sounds like its worth at least a go.
+[END R5525]
+
+=== THREAD t3_1w9w26h | root=R4798 ===
+
+[R4798 P 2026-09-07 parent=- speaker=1]
+TITLE: Designers who uses linux and VM for adobe products is it reliable?
+BODY:
+For context im a graphic designer / video editor (tho im using davinci for video editing) and for the past 10 years i've been switching from windows to linux on an off. now i want to migrate to linux for good but im not sure if its a smart choice.
+    
+      here's my device spec:
+    
+      Win 11
+    
+      Processor	AMD Ryzen 5 5600X 6-Core Processor              (3.70 GHz)
+    
+      Installed RAM	32.0 GB
+    
+      System type	64-bit operating system, x64-based processor
+[END R4798]
+
+[R4799 C 2026-09-07 parent=UNSPECIFIED speaker=2]
+BODY:
+I tried. You’ll have poor performance and some plugins are just impossible to run.
+    
+      Dual boot it will make your life easier.
+[END R4799]
+
+[R4800 C 2026-09-07 parent=UNSPECIFIED speaker=3]
+BODY:
+You can try qemu + kvm VM
+    
+      it is very low level and almost talks to hardware
+[END R4800]
+
+[R4801 C 2026-09-07 parent=UNSPECIFIED speaker=4]
+BODY:
+most professionals that rely on adobe products to make a living are doing it on windows (bare metal) and either not using linux at all, dual booting, or using linux in a VM on windows.
+    
+      running windows products in a VM with linux as the host is likely not going to be sufficient for professional needs... at the very least you would need a dual GPU  setup so you could devote an entire GPU to the windows VM.
+[END R4801]
+
+[R4802 C 2026-09-07 parent=UNSPECIFIED speaker=5]
+BODY:
+Adobe software will not work in Linux unless you use a VM. Me? I dual boot.
+[END R4802]
+
+[R4803 C 2026-09-07 parent=UNSPECIFIED speaker=6]
+BODY:
+I don't use Adobe, but I'm a sys admin in a creative space.
+    
+      It's pretty much Windows or MacOS for you. Never installed Adobe in a VM, but we have some Windows and Mac Haters, and even them prefer to run Adobe in either of those.
+    
+      I'm not saying it's not possible, but VM take up RAM and you will miss that RAM when editing videos.
+[END R4803]
+
+=== THREAD t3_1v8s87k | root=R6562 ===
+
+[R6562 P 2026-07-28 parent=- speaker=1]
+TITLE: OneDrive syncing old files
+BODY:
+Hey folks,
+    
+      It looks like we've had a staff member plug an old laptop in, and OneDrive has helpfully synced files and folders back into the main company site library which was cleaned up and archived some time ago.I can see which files are affected - they all say they were created a week ago, but modified sometime before that. I've also got a consistent username in Created by.
+    
+      They're scattered all over a deeply nested folder structure... The library has 294000 items. Yup...
+    
+      Is this a job for PowerShell? Any clever ways in Purvue to identify the files affected?
+[END R6562]
+
+[R6563 C 2026-07-28 parent=UNSPECIFIED speaker=2]
+BODY:
+Be wary with whatever cleanup method you use, there's a chance that files syncd back over existing files, creating a "new" version on top of the "newer" version.
+    
+      There is a pathway to recovery using powershell, but it is a complex and lengthy process, likely days to process that many files.
+    
+      Maybe reach out to ms to restore the library back to prior to resync happened, but then you will loose any legit files created since then.
+    
+      Good luck 👍
+[END R6563]
+
+[R6564 C 2026-07-28 parent=R6563 speaker=1]
+BODY:
+Thanks. I hadn't considered that this might have synced versions... It sounds like it has been a week since it happened. I'll need to build a filter and paginate it so the powershell doesn't time out, for that many files... They should just pay an intern to clean them out... /s
+[END R6564]
+
+[R6565 C 2026-07-28 parent=R6564 speaker=2]
+BODY:
+Yes exactly. The files which synced back to the library metadata should show modified by as the user who synced. With a filter on that name and a combo of modified/created then you should do ok with powershell, likely with pnp module.
+    
+      You will have to batch it so that you don't trigger sp limit throttling, and likely set up logging and resume as it will run for a few days, particularly if you implement some file version analysis and clean up.
+    
+      Haha, poor intern! That sounds like punishing an innocent party for somebody else's mistake! 🤣
+[END R6565]
+
+[R6566 C 2026-08-05 parent=UNSPECIFIED speaker=1]
+BODY:
+I thought I should come back here and record the outcome of this issue, in case anyone else hits it.
+    
+      Because I had a specific set of folders/files I knew had been synced incorrectly, I was able to run a Purview audit search to find the affected files. I adjusted the settings on the audit until I had the exact time/days/user affected, and a clean list of files/folders.
+    
+      I checked a selection of those manually, and discovered that OneDrive had synced a huge tree of empty folders - there were only 20 files affected, and 12 of those were in the user's OneDrive. The company is a contractor, and they have massive sets of tender documents and a very deep tree of folders from the main contractors - 22000 folders were synced...
+    
+      Given I had a clean list from Purview, I was able to write a PnP Powershell to remove the folders, once they'd been checked by the business team. I know PowerShell well enough, but in this case I vibe-coded the solution using Codex, then reviewed the code before testing with a -whatif, then running it safely - I copied the mess over to a different library so I could check it again manually.
+    
+      Sorted!
+[END R6566]
+
+[R6567 C 2026-07-28 parent=UNSPECIFIED speaker=3]
+BODY:
+I would recommend using "Restore this library" feature or get a PITR done to the previous day "within 14 days" by contacting Microsoft support and that's it.
+[END R6567]
+
+[R6568 C 2026-07-28 parent=R6567 speaker=1]
+BODY:
+Sadly it was a week ago, and they'd lose a weeks worth of work so that's not an option.
+[END R6568]
+
+[R6569 C 2026-07-28 parent=R6568 speaker=3]
+BODY:
+In such a case, you can use pnp powershell.
+    
+      Logic: Created date greater than modified date, it should get you all such files. You can add additional filter like created by that specific user.
+    
+      Get-PNPfile should do the task in loop.
+[END R6569]
+
+[R6570 C 2026-07-28 parent=UNSPECIFIED speaker=4]
+BODY:
+Guess you could powershell the audit logs for that user syncing around that time and feed that into a script to delete the bad files.
+[END R6570]
+
+[R6571 C 2026-07-28 parent=R6570 speaker=1]
+BODY:
+That's what I was hoping to do, even just a scan of all the files looking for files that match is taking hours...I'll try the audit logs next. Cheers.
+[END R6571]
+
+[R6572 C 2026-07-28 parent=UNSPECIFIED speaker=5]
+BODY:
+Why not take the hit and restore the document library back to the state it was before the sync? how many files have been modified since then?
+[END R6572]
+
+[R6573 C 2026-07-28 parent=R6572 speaker=1]
+BODY:
+It would mean losing a week of work across the team. I've raised it with the owner as a last resort
+[END R6573]
+
+[R6574 C 2026-07-30 parent=UNSPECIFIED speaker=6]
+BODY:
+The good news is you've got a clear signature to work with (consistent username + timestamp window), so this is solvable without touching all 294k items directly.
+    
+      Echoing the others: check if you're still inside the 14-day window for a Microsoft-initiated restore of the library to a point-in-time before the sync happened. That's by far the cleanest fix if it's available, since it sidesteps any risk of files having synced on top of existing ones and creating messy version stacks.
+    
+      If you're outside that window, pull the audit logs (Purview/Unified Audit Log if you've got it, otherwise the SharePoint recycle bin and version history) filtered by that user and the timeframe. You can script identification using Created By + CreatedDateTime, cross-reference against Modified dates to catch the overwrite cases specifically, and stage deletions in batches rather than one giant run against 294k items. Test on a small folder subset first since nested structures like this always have edge cases that break naive scripts.
+    
+      One thing worth double-checking before you run anything: version history on SharePoint libraries is your safety net here. If versioning was enabled, even overwritten "newer" files likely have recoverable prior versions, so it's worth confirming that before you assume anything's actually lost.
+    
+      Full disclosure, I work at FabSoft, which makes AI File Pro, and this exact scenario (stale local syncs dumping outdated files back into a cleaned-up library) is part of why we built classification that flags files by actual content and metadata rather than trusting folder placement or file dates, since as you've found, those get unreliable fast once someone's laptop reintroduces old data.
+[END R6574]
+
+=== THREAD t3_y0f3pm | root=R6758 ===
+
+[R6758 P 2022-10-10 parent=- speaker=1]
+TITLE: Linux File Server + VPN
+BODY:
+Hello everyone,
+    
+      we have a small office with 8 persons, each with their own laptop or desktop computer. I would like to setup a simple file server, accessible from the internet through a VPN so they can work while out of the office.
+    
+      Normaly i manage Windows Servers, and basicaly have no experience with Linux, but i think this is a perfect opportunity to try and dive into it. I have an old hardware to use - Dell PowerEdge T110  (Xeon X3450, 12GBRAM, 320GB HDD) and set of goals:
+    
+        
+      
+      Linux based File server, accessible from Windows client computers, with file access restricted based on user permissions
+    
+    
+      
+      VPN server on the same machine, accessible from the internet, with the ability of multiple-user connection at any one time
+    
+    
+      
+      I would like to ask for some directions in this regard. It doesn't have to be anything fancy with newest functionality. I would prefer the opposite - simple and stable distro, prefferably with graphical user interface instead of just command line / console and simple enough but robust File server + VPN server on top of that.
+    
+      I would like to get a "step by step" for beginners, maybe some links which i can follow and read in the process.
+    
+      Thanks in advance for any help i can get. I'm actually really looking forward into this :)
+    
+      ------------------------------------------------------------------------------------------------------------------------------------------------
+    
+      EDIT:
+    
+      For future reference:I ended up using TrueNAS Core + Tailscale installed in a Jail advertising local network's subnet IP
+    
+      TueNAS Core Documentation:https://www.truenas.com/docs/core/
+    
+      Tailscale in Jail How-to:https://www.truenas.com/community/threads/howto-install-tailscale-in-a-jail.98910/
+    
+      Tailscale subnet routing:https://tailscale.com/kb/1019/subnets/
+    
+      Thanks everyone!
+[END R6758]
+
+[R6759 C 2022-10-10 parent=UNSPECIFIED speaker=2]
+BODY:
+Another method is r/tailscale, r/zerotier or r/netbird and bypass VPN client configs.
+/r/tailscale/
+/r/zerotier/
+/r/netbird/
+[END R6759]
+
+[R6760 C 2022-10-11 parent=R6759 speaker=1]
+BODY:
+Looks interesting, i'll definitely check them out. Could you please elaborate on the bypassing VPN client configs? Not sure what you mean by that.
+[END R6760]
+
+[R6761 C 2022-10-11 parent=R6760 speaker=2]
+BODY:
+Each of those wares come with a program that installs a virtual network adapter on all machines that want to be part of a network. Think SD-WAN.
+    
+      I've not tried them all but you can enable/disable the virtual adapter in case you don't always want to be on that network. The software allows bridging of internet and other networks. It's pretty much seamless.
+    
+      I've never used it with your specific use case but I've used it to SSH into devices behind routers and I was tethered via my cell phone. Worked perfectly.
+    
+      FYI there is no port forwarding involved with this scenario. Literally plug and play.
+[END R6761]
+
+[R6839 C 2022-10-12 parent=R6761 speaker=1]
+BODY:
+I understand now. If it's that easy, then i think i have a solution. Thank you very much for sharing.
+[END R6839]
+
+[R6762 C 2022-10-27 parent=UNSPECIFIED speaker=1]
+BODY:
+For future reference:
+    
+      I ended up using TrueNAS Core + Tailscale installed in a Jail advertising local network's subnet IP
+    
+      TueNAS Core Documentation:https://www.truenas.com/docs/core/
+    
+      Tailscale in Jail How-to:https://www.truenas.com/community/threads/howto-install-tailscale-in-a-jail.98910/
+    
+      Tailscale subnet routing:https://tailscale.com/kb/1019/subnets/
+    
+      Thanks everyone!
+https://www.truenas.com/docs/core/
+https://www.truenas.com/community/threads/howto-install-tailscale-in-a-jail.98910/
+https://tailscale.com/kb/1019/subnets/
+[END R6762]
+
+[R6763 C 2022-10-12 parent=UNSPECIFIED speaker=1]
+BODY:
+So .. after doing some research i'm on the road to choose from 2 possible setups with some variables:
+    
+      
+    
+        
+      
+      Debian server + SMB + Tailscale (variables - Ubuntu server, ZeroTier)
+    
+    
+      
+      TrueNAS + OpenVPN (variables  - Tailscale)
+    
+    
+      
+      
+    
+      What do you guys think?
+[END R6763]
+
+[R6764 C 2022-10-10 parent=UNSPECIFIED speaker=3]
+BODY:
+You really don't want the VPN on the same machine, nor is it necessary. Something like OpenVPN can run on a Raspberry Pi or some other minimalistic hardware.
+[END R6764]
+
+[R6765 C 2022-10-11 parent=R6764 speaker=1]
+BODY:
+Could you tell me the reasons behind this? Why would i want to buy another HW just for VPN, if i can set it up on the machine that i already have?
+[END R6765]
+
+[R6766 C 2022-10-11 parent=R6765 speaker=3]
+BODY:
+Opening up ports on any kind of file server, or any server that hosts business-critical or sensitive data is a bad idea. In part, particularly as you are new to Linux, poor configuration of Samba or some other daemon may mean exposing the system to attacks, and in part because, like it or not, even the best-tested software can have vulnerabilities.
+    
+      By moving the VPN to separate hardware, it's handling all the routing, and since its acting purely as a VPN server/host/gateway without any other functionality, it's a much easier system to secure and a much smaller surface area for attack. Segregation is critical to security, and you lose that when you're using your file server as a VPN server (and thus effectively as a router).
+    
+      Whether you're running Linux, Windows, BSD or something else, avoid putting mission critical servers that host data directly on the Internet unless you really really really understand how to lock down those systems (firewalls and so forth).
+[END R6766]
+
+[R6837 C 2022-10-12 parent=R6766 speaker=1]
+BODY:
+Oh i see. I thought you were reffering to something only Linux-related. Thanks for explaining.
+[END R6837]

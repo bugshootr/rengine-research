@@ -1,0 +1,2101 @@
+{
+  "batch": "batch-005.txt",
+  "claims": [
+    [
+      "Comentatorul percepe Recall drept doar o parte a problemelor de transparență privind procesele Windows care rulează fără știrea utilizatorului.",
+      [
+        [
+          "R0721",
+          "b",
+          "So much stuff is done behind the scenes without knowledge of the user"
+        ]
+      ]
+    ],
+    [
+      "Un laptop Ubuntu cumpărat pe eBay și creșterea graduală a timpului petrecut pe Linux au permis autorului să abandoneze Windows 11/macOS și să aprecieze confidențialitatea; nu a devenit însă programator bun prin simpla utilizare Linux.",
+      [
+        [
+          "R0722",
+          "b",
+          "I slowly made myself use it more and more"
+        ]
+      ]
+    ],
+    [
+      "Contraexemplu privind valoarea AI Windows: un utilizator cu experiență redusă spune că Copilot l-a ajutat să creeze software propriu de organizare.",
+      [
+        [
+          "R0724",
+          "b",
+          "It helped me create a full fledged software"
+        ]
+      ]
+    ],
+    [
+      "Autorul atribuie încercarea Linux unei actualizări forțate Windows 10 care i-a întrerupt o sesiune de reverse engineering de 12 ore și i-a pierdut munca.",
+      [
+        [
+          "R0725",
+          "b",
+          "in the middle of a 12-hour reverse engineering session"
+        ]
+      ]
+    ],
+    [
+      "Autorul a trecut de la Ubuntu, perceput ca prea restrictiv, la Gentoo pentru control asupra compilării, acceptând circa șase ore pentru Chromium și opt ore pentru emerge world.",
+      [
+        [
+          "R0725",
+          "b",
+          "spending 6 hours compiling chromium"
+        ]
+      ]
+    ],
+    [
+      "Autorul păstrează dual boot Windows pentru instrumente native de reverse engineering și analiză, precum IDA Pro, Cheat Engine, debuggere proprietare și executarea malware Windows în mediul său nativ.",
+      [
+        [
+          "R0725",
+          "b",
+          "a lot of the good reverse engineering and game hacking tools are still windows-native"
+        ]
+      ]
+    ],
+    [
+      "Preocupările de confidențialitate în cercetarea de securitate și introducerea Cortana/Copilot au întărit decizia migrării.",
+      [
+        [
+          "R0725",
+          "b",
+          "the real breaking point was when microsoft started shoving cortana"
+        ]
+      ]
+    ],
+    [
+      "Istoric: costul prohibitiv al licenței Windows și refuzul pirateriei au motivat adoptarea Ubuntu Dapper Drake prin CD/DVD gratuit primit în 2006; dual boot a devenit inutil în câteva luni.",
+      [
+        [
+          "R0726",
+          "b",
+          "in a couple of months I stopped dual booting"
+        ]
+      ]
+    ],
+    [
+      "Lipsa traducerilor în unele aplicații Linux a fost remediată personal prin contribuții de traduceri pe Launchpad.",
+      [
+        [
+          "R0726",
+          "b",
+          "there was a way to contribute the strings on Launchpad"
+        ]
+      ]
+    ],
+    [
+      "Istoric: după deteriorarea instalării Windows 7 prin mutarea fișierelor C: pe un HDD nou și teama de costul cheii, autorul a instalat Ubuntu, a trecut ulterior la Arch și atribuie experienței Linux trei locuri de muncă IT.",
+      [
+        [
+          "R0727",
+          "b",
+          "now it’s gotten me 3 different IT jobs"
+        ]
+      ]
+    ],
+    [
+      "În 2010, Mint s-a instalat cu succes pe PC construit din piese vechi, după erori de memorie la instalarea Windows; autorul a rămas pe Linux.",
+      [
+        [
+          "R0729",
+          "b",
+          "it installed perfectly (no memory problems)"
+        ]
+      ]
+    ],
+    [
+      "Istoric: pe PC-uri asamblate din componente recuperate, autorul a avut dificultăți de drivere în ambele sisteme, dar considera depanarea Linux mai structurată, cu console TTY, loguri și instrumente accesibile.",
+      [
+        [
+          "R0730",
+          "b",
+          "if it failed, it failed in a structured way that was easier to troubleshoot"
+        ]
+      ]
+    ],
+    [
+      "Autorul relatează sprijin comunitar Linux mai bun când întrebările includeau pașii efectuați și simptome concrete; percepea forumurile Windows ca pline de scam-uri și malware.",
+      [
+        [
+          "R0730",
+          "b",
+          "they supported intelligent questions"
+        ]
+      ]
+    ],
+    [
+      "Istoric: în perioada instalărilor Slackware de pe dischete, instrumentele de rețea Linux mai bune decât MS-DOS au motivat utilizarea.",
+      [
+        [
+          "R0731",
+          "b",
+          "Linus had better network tools than MS-DOS"
+        ]
+      ]
+    ],
+    [
+      "În 2005, un utilizator în vârstă fără experiență Ubuntu nu se descurca după ce fiul îi instalase sistemul; un prieten cu experiență Unix a învățat Ubuntu pe un PC separat pentru a-l ajuta.",
+      [
+        [
+          "R0732",
+          "b",
+          "my friend was hopelessly lost"
+        ]
+      ]
+    ],
+    [
+      "După câteva luni, persoana care oferea asistență a apreciat Ubuntu și folosește încă Ubuntu pe desktop, Mint pe laptop pentru uz general, și Windows pentru nevoile rămase.",
+      [
+        [
+          "R0732",
+          "b",
+          "I continue to use Windows to fully satisfy my use case"
+        ]
+      ]
+    ],
+    [
+      "Istoric: malware-ul, adware-ul, vulnerabilitățile IE și BSOD-urile repetate pe Windows 98 au motivat adoptarea Slackware.",
+      [
+        [
+          "R0733",
+          "b",
+          "multiple cycles of installing various antivirus software"
+        ]
+      ]
+    ],
+    [
+      "Istoric: lipsa driverului CD-ROM în LiveCD a impus instalarea Slackware de pe circa 20 de dischete și recompilarea kernelului pentru driver, înainte de folosirea CD-urilor cu pachete.",
+      [
+        [
+          "R0733",
+          "b",
+          "they were only available as a kernel module installed after the fact"
+        ]
+      ]
+    ],
+    [
+      "Autorul a trecut ulterior la distribuții cu rezolvare automată a dependențelor, precum Ubuntu, pentru economie de timp.",
+      [
+        [
+          "R0733",
+          "b",
+          "handled dependencies automatically"
+        ]
+      ]
+    ],
+    [
+      "În utilizarea mai recentă, Sway/Wayland cu kanshi gestionează bine mai multe monitoare pentru autor, contrastând cu dificultățile istorice ale driverelor GPU și configurării Xorg.",
+      [
+        [
+          "R0733",
+          "b",
+          "It works excellently with multiple displays using kanshi"
+        ]
+      ]
+    ],
+    [
+      "Istoric: configurarea dificilă Trumpet Winsock în Windows 3.0 a motivat trecerea la Linux.",
+      [
+        [
+          "R0734",
+          "b",
+          "configuring Trumpet Winsock on Windows 3.0 was really painful"
+        ]
+      ]
+    ],
+    [
+      "Lipsa resurselor financiare și imposibilitatea de a rula Windows pe calculatorul primit după voluntariat au determinat folosirea Linux.",
+      [
+        [
+          "R0736",
+          "b",
+          "It wouldn’t run windows. Linux it is"
+        ]
+      ]
+    ],
+    [
+      "Introducerea Copilot și dorința de a înțelege mediul Ubuntu folosit profesional prin WSL au motivat migrarea.",
+      [
+        [
+          "R0737",
+          "b",
+          "for work we code in Ubuntu inside WSL"
+        ]
+      ]
+    ],
+    [
+      "Istoric: disponibilitatea jocurilor Loki (Quake III) în retail și activitățile școlare bazate pe învățarea Linux au încurajat adoptarea; autorul a rămas pe Arch și instalează Mint pentru familie.",
+      [
+        [
+          "R0739",
+          "b",
+          "I put mint on computers for the wife and kids"
+        ]
+      ]
+    ],
+    [
+      "Istoric: un crash Office/Windows a corupt toate versiunile de rezervă ale unui raport universitar, conform autorului, care le salvase fără a închide Office.",
+      [
+        [
+          "R0741",
+          "b",
+          "that crash killed every damn backup copy of the file"
+        ]
+      ]
+    ],
+    [
+      "StarOffice a permis trecerea la Linux după pierderea raportului; Windows rămâne pentru CAD și alte activități ocazionale.",
+      [
+        [
+          "R0741",
+          "b",
+          "I immediately installed StarOffice on the Linux box"
+        ]
+      ]
+    ],
+    [
+      "Autorul afirmă că și-a păstrat datele dorite timp de aproape 30 de ani după migrare.",
+      [
+        [
+          "R0741",
+          "b",
+          "I still have all the data I've generated"
+        ]
+      ]
+    ],
+    [
+      "După Windows 11, un începător a ales CachyOS KDE pentru familiaritate și a testat mai multe DE-uri prin reinstalări complete din lipsă de cunoștințe privind configurarea.",
+      [
+        [
+          "R0742",
+          "b",
+          "I formatted each time to pick a new one"
+        ]
+      ]
+    ],
+    [
+      "CachyOS a servit ca introducere funcțională, iar dorința de a înțelege componentele a motivat trecerea la Arch+Hyprland.",
+      [
+        [
+          "R0742",
+          "b",
+          "CachyOS had served me well as a solid intro"
+        ]
+      ]
+    ],
+    [
+      "În prima săptămână, autorul a învățat structura fișierelor, managerii de pachete și a preferat Limine față de GRUB/rEFInd pentru configurabilitate și răspuns rapid.",
+      [
+        [
+          "R0742",
+          "b",
+          "just gaining general familiarity with how the files are structured"
+        ]
+      ]
+    ],
+    [
+      "Arch Wiki, inclusiv subarticole adaptate configurației, a permis instalarea Arch+Hyprland cu SDDM în câteva ore, deși TTY-ul părea intimidant.",
+      [
+        [
+          "R0742",
+          "b",
+          "a couple of hours later I was at the end of the install process"
+        ]
+      ]
+    ],
+    [
+      "Tiling-ul Hyprland, scurtăturile și reguli precum deschiderea Discord pe workspace 5 au îmbunătățit fluxul de lucru perceput al autorului.",
+      [
+        [
+          "R0742",
+          "b",
+          "Discord automatically opens on workspace-5"
+        ]
+      ]
+    ],
+    [
+      "Autorul a învățat prin identificarea componentelor lipsă (login/logout/launcher), instalarea și explorarea configurațiilor, inclusiv Waybar și rofi.",
+      [
+        [
+          "R0742",
+          "b",
+          "Find out I'm missing some package"
+        ]
+      ]
+    ],
+    [
+      "Configurarea greșită Plymouth a făcut sistemul nebootabil de două ori; autorul a reparat configurația pornind USB-ul CachyOS și montând instalarea Arch.",
+      [
+        [
+          "R0742",
+          "b",
+          "Twice during setting this up I had to boot from my CachyOS USB"
+        ]
+      ]
+    ],
+    [
+      "Autorul a renunțat la display manager în favoarea autologin TTY după ce a înțeles rolul acestuia.",
+      [
+        [
+          "R0742",
+          "b",
+          "using TTY to autologin"
+        ]
+      ]
+    ],
+    [
+      "Wallpapers animate testate prin Mpvpaper și AWWW îl distrăgeau în spatele terminalului transparent, astfel că a revenit la Hyprpaper.",
+      [
+        [
+          "R0742",
+          "b",
+          "ultimately found a bit too distracting"
+        ]
+      ]
+    ],
+    [
+      "După circa două săptămâni, autorul s-a acomodat cu navigarea Neovim; combinația editorului și workspace-urilor Hyprland a făcut Windows să pară mai lent în utilizare.",
+      [
+        [
+          "R0742",
+          "b",
+          "by about the second week I was pretty comfortable"
+        ]
+      ]
+    ],
+    [
+      "Zsh/PowerLevel10k duplica promptul la redimensionarea terminalului, remediat temporar cu Ctrl+L; Fish/Foot cu Tide avea aceeași problemă, dar Starship a eliminat-o.",
+      [
+        [
+          "R0742",
+          "b",
+          "the same duplication of the prompt was occurring"
+        ]
+      ]
+    ],
+    [
+      "Autorul percepe Fish/Foot ca rapide la pornire și răspuns, după testarea alternativelor de shell și terminal.",
+      [
+        [
+          "R0742",
+          "b",
+          "they're definitely snappy"
+        ]
+      ]
+    ],
+    [
+      "Pentru backup-ul configurațiilor, autorul a creat un repository dotfiles, un script de reload la salvarea configurației și un script de instalare prin symlink-uri.",
+      [
+        [
+          "R0742",
+          "b",
+          "an install script that symlinks out all my config files"
+        ]
+      ]
+    ],
+    [
+      "După o lună de experimentare, personalizarea și învățarea componentelor au fost pentru autor beneficii ale migrării, cu interes ulterior pentru NixOS, tmux și bash.",
+      [
+        [
+          "R0742",
+          "b",
+          "Linux is a blast. I've had a lot of fun figuring things out"
+        ]
+      ]
+    ],
+    [
+      "Un fost utilizator exclusiv Windows a adoptat direct Arch+i3 și recomandă învățarea prin confruntarea imediată cu dificultățile.",
+      [
+        [
+          "R0745",
+          "b",
+          "jumped into arch with i3"
+        ]
+      ]
+    ],
+    [
+      "Un alt utilizator preferă setările implicite CachyOS KDE, fără personalizare avansată.",
+      [
+        [
+          "R0746",
+          "b",
+          "i just use default settings on CachyOS KDE"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul sugerează GNU Guix pentru explorare avansată, avertizând asupra restricțiilor software liber din repo-uri și indicând compilarea, Flatpak, repo-uri suplimentare și Distrobox drept soluții posibile.",
+      [
+        [
+          "R0749",
+          "b",
+          "the free software restrictions from repos will be annoying"
+        ]
+      ]
+    ],
+    [
+      "Autorul revenea la Windows în perioada Windows 7, dar a rămas pe Linux după apariția Windows 10.",
+      [
+        [
+          "R0751",
+          "b",
+          "with the arrival of Win10, I stayed on linux"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul ar reconsidera dual boot Windows dacă ar reapărea interfața Windows 7/Office vechi cu drivere actualizate.",
+      [
+        [
+          "R0752",
+          "b",
+          "then i would maybe actually dual boot with windows again"
+        ]
+      ]
+    ],
+    [
+      "După ani pe Linux, fluxul de lucru al autorului este adaptat acestuia; absența gamingului online și a dependenței Adobe elimină motivele de revenire.",
+      [
+        [
+          "R0753",
+          "b",
+          "I'm not an online gamer, nor do I use the Adobe Suite"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul propune Lotus SmartSuite 97/99 ca aplicație utilizabilă pe Linux și Windows, fără detalii de compatibilitate.",
+      [
+        [
+          "R0754",
+          "b",
+          "lotus Smartsuite 99 or 97 on Linux and windows"
+        ]
+      ]
+    ],
+    [
+      "Autorul declară că toate sarcinile sale Windows sunt acoperite pe Linux, perceput mai rapid și stabil.",
+      [
+        [
+          "R0755",
+          "b",
+          "much more snappier and stable"
+        ]
+      ]
+    ],
+    [
+      "Un comentator semnalează obligația utilizării Windows la serviciu, chiar dacă preferă alt sistem.",
+      [
+        [
+          "R0756",
+          "b",
+          "being forced to use Winblow$$ for work"
+        ]
+      ]
+    ],
+    [
+      "În jurul anului 2010, utilizatorul a fost obligat să treacă de la Linux la Windows la un startup favorabil open source, pentru Altium și export CAD 3D; invocă dependența DirectX.",
+      [
+        [
+          "R0757",
+          "b",
+          "Altium which (still!) only runs on Windows"
+        ]
+      ]
+    ],
+    [
+      "Autorul folosește Windows pe stația de lucru chiar când depanarea vizează dispozitive cu Linux intern, din cauza fluxului impus de departamentul de testare.",
+      [
+        [
+          "R0757",
+          "b",
+          "largely thanks to stupid design decision by the testing department"
+        ]
+      ]
+    ],
+    [
+      "Politica angajatorului poate permite sau împiedica Linux: autorul a avut libertate de alegere inclusiv Gentoo în două joburi, dar la cel actual nu, folosind Linux acasă.",
+      [
+        [
+          "R0758",
+          "b",
+          "My current job though, Linux is like a swear word"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator folosește Steam Machine și Steam Deck zilnic, dar păstrează Surface Windows din cauza Fusion 360 și Orca Slicer.",
+      [
+        [
+          "R0759",
+          "b",
+          "If Fusion360 and Orca Slicer worked on Linux"
+        ]
+      ]
+    ],
+    [
+      "Fusion 360 pornește pe Linux la autor, însă autentificarea prin browser Chrome nu redirecționează login-ul în aplicație.",
+      [
+        [
+          "R0759",
+          "b",
+          "logged into chrome just wouldnt log me into fusion"
+        ]
+      ]
+    ],
+    [
+      "Lipsa timpului și răbdării pentru configurarea Wine/Bottles, plus răspunsuri comunitare percepute drept ostile, au împiedicat autorul să adopte Linux.",
+      [
+        [
+          "R0761",
+          "b",
+          "didn't have the time nor patience to figure out how to get wine or bottles to work"
+        ]
+      ]
+    ],
+    [
+      "Autorul ar dori Linux, dar descurajarea din partea comunității îi reduce disponibilitatea de a cere ajutor și a continua.",
+      [
+        [
+          "R0761",
+          "b",
+          "everyone online had the same attitude your comment did"
+        ]
+      ]
+    ],
+    [
+      "Pentru pedala TONEX, al cărei software este descris ca disponibil doar Windows/macOS, utilizatorul folosește Windows într-o VM pregătită anterior, fără Wine.",
+      [
+        [
+          "R0762",
+          "b",
+          "I bought a TONEX pedal a few months ago"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator raportează revenire la Windows în 2005, dar nu în 2025, fără a preciza diferențele.",
+      [
+        [
+          "R0763",
+          "b",
+          "No in 2025"
+        ]
+      ]
+    ],
+    [
+      "Autorul a alternat Linux/Windows: a renunțat la Windows în era Windows 7, a revenit la Windows 10 odată cu un PC nou și creșterea gamingului, apoi a migrat din nou la anunțul Windows 11.",
+      [
+        [
+          "R0764",
+          "b",
+          "I did switch back at W10 release"
+        ]
+      ]
+    ],
+    [
+      "Utilizatorul obligat să folosească Windows 11 la serviciu reclamă reclame în Office, trei ore de setup și revenirea repetată la browserul Microsoft după selectarea Chrome, inclusiv linkurile Teams.",
+      [
+        [
+          "R0766",
+          "b",
+          "it kept opening in Explore after I changed to Chrome"
+        ]
+      ]
+    ],
+    [
+      "După două migrări nereușite, autorul a rămas pe Linux după identificarea preferinței pentru Arch și derivate.",
+      [
+        [
+          "R0768",
+          "b",
+          "i switched 2 times before staying on linux"
+        ]
+      ]
+    ],
+    [
+      "Soția comentatorului a revenit la Windows deoarece șabloanele Office ale angajatorului se stricau în LibreOffice și alte suite open source.",
+      [
+        [
+          "R0769",
+          "b",
+          "the templates needed at work break in other oss office products"
+        ]
+      ]
+    ],
+    [
+      "În timpul proiectului de absolvire, se recomandă amânarea migrării complete și familiarizarea cu Mint prin VM ori dual boot.",
+      [
+        [
+          "R0770",
+          "b",
+          "running Mint in a VM until you have enough experience"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul avertizează să nu fie efectuată migrarea în mijlocul unui proiect critic și amintește o actualizare OS/2 întreruptă de curent, cu reinstalare de circa trei ore, dar date intacte și backup-uri.",
+      [
+        [
+          "R0773",
+          "b",
+          "I lost power midway through the second floppy disk"
+        ]
+      ]
+    ],
+    [
+      "Pentru proiecte importante se recomandă backup regulat în două locuri externe, unul pe mediu detașabil, celălalt în cloud.",
+      [
+        [
+          "R0773",
+          "b",
+          "two remote sets of backups for your graduation projects"
+        ]
+      ]
+    ],
+    [
+      "Se recomandă un calculator vechi ieftin separat pentru experimentarea Mint fără a risca sistemul principal.",
+      [
+        [
+          "R0774",
+          "b",
+          "Install Mint, have a ball with no risk"
+        ]
+      ]
+    ],
+    [
+      "Un participant la grup Linux de colegiu recomandă instalare Mint standalone pe SSD extern USB 3.x, selectat din BIOS, pentru păstrarea intactă a Windows și reutilizarea SSD-ului dacă migrarea nu convine.",
+      [
+        [
+          "R0775",
+          "b",
+          "a external USB 3.x SSD"
+        ]
+      ]
+    ],
+    [
+      "Utilizatorul Linux din 2002 avertizează că instalarea inițială se poate strica prin personalizare excesivă; recomandă backup și trecerea de la configurare estetică la lucru efectiv și actualizări.",
+      [
+        [
+          "R0776",
+          "b",
+          "The first install a lot times goes sideways if you tinker with it a lot"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul recomandă Timeshift ca instrument de recuperare.",
+      [
+        [
+          "R0777",
+          "b",
+          "'Timeshift' is your friend."
+        ]
+      ]
+    ],
+    [
+      "În cinci ani de Linux, comentatorul raportează doar două probleme minore rezolvate rapid prin informații online sau întrebări pe forum, deși recomandă amânarea migrării până după proiect.",
+      [
+        [
+          "R0778",
+          "b",
+          "only had very minor issues twice"
+        ]
+      ]
+    ],
+    [
+      "Windows îi strica proiectul Unity autorului; după migrarea completă a discurilor de la NTFS la ext4, a avut unele regrete inițiale, ulterior preferând Mint.",
+      [
+        [
+          "R0779",
+          "b",
+          "fully switching my drives from NTFS to EXT4"
+        ]
+      ]
+    ],
+    [
+      "Autorul întâmpină dificultăți NVIDIA cu Unity pe Mint și intenționează să treacă la Radeon, dar consideră inconvenientul tolerabil comparativ cu întreținerea Windows.",
+      [
+        [
+          "R0779",
+          "b",
+          "Nvidia is a pain with Unity a bit"
+        ]
+      ]
+    ],
+    [
+      "Gamingul i se pare îmbunătățit pe Mint; SSD-ul Windows de rezervă pentru simulatoare a rămas neutilizat.",
+      [
+        [
+          "R0779",
+          "b",
+          "I haven’t even touched the drive"
+        ]
+      ]
+    ],
+    [
+      "Un exemplu indirect de laptop furat cu proiect universitar fără backup motivează recomandarea copiilor redundante și a separării experimentării Linux de proiectele critice.",
+      [
+        [
+          "R0780",
+          "b",
+          "No backups. No recovery."
+        ]
+      ]
+    ],
+    [
+      "Comentatorul sugerează posibilitatea revenirii la Windows dacă Linux nu satisface nevoile, fără a considera migrarea ireversibilă.",
+      [
+        [
+          "R0781",
+          "b",
+          "you just switch back to Windows"
+        ]
+      ]
+    ],
+    [
+      "Funcționarea în live environment este considerată un indiciu, nu o garanție, al funcționării după instalare; utilizatorul trebuie să accepte metode de lucru diferite.",
+      [
+        [
+          "R0782",
+          "b",
+          "you find it doesn't work. If you already tried the live environment"
+        ]
+      ]
+    ],
+    [
+      "Autorul folosește Mint XFCE pe laptop de 15 ani, separat de PC Windows 11 cu trei monitoare pentru serviciu; uneori nu pornește Windows în weekend.",
+      [
+        [
+          "R0783",
+          "b",
+          "Mint Xfce on a fifteen year old laptop"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul raportează zero probleme după migrare fără experiență prealabilă, chiar și după personalizare extinsă; regretă doar amânarea migrării.",
+      [
+        [
+          "R0784",
+          "b",
+          "Went in blind, zero issues."
+        ]
+      ]
+    ],
+    [
+      "Un utilizator testează Mint pe laptop vechi ieftin pentru identificarea limitărilor înainte de migrare.",
+      [
+        [
+          "R0785",
+          "b",
+          "see what limitations you encounter"
+        ]
+      ]
+    ],
+    [
+      "În migrarea istorică 2005–2009, utilizatorul a învățat gradual prin dual boot, sistem Linux separat și testarea fiecărui scenariu problematic.",
+      [
+        [
+          "R0787",
+          "b",
+          "dual boot for a while so I can learn"
+        ]
+      ]
+    ],
+    [
+      "Autorul recomandă exersarea recuperării într-un mediu de test, exemplificând configurarea driverelor AMD ROCm; consideră trecerea spontană la unelte native Linux indicator al adaptării.",
+      [
+        [
+          "R0787",
+          "b",
+          "setting up the AMD rocm drivers were a good test case for me"
+        ]
+      ]
+    ],
+    [
+      "Fostul utilizator exclusiv Microsoft a început cu VM-uri Linux, apoi Mint când Copilot/Recall au devenit inacceptabile; a păstrat USB Windows de rezervă, reducând teama de migrare.",
+      [
+        [
+          "R0788",
+          "b",
+          "the safety blanket of having a windows usb at the ready"
+        ]
+      ]
+    ],
+    [
+      "După Mint, Ubuntu, Debian, openSUSE și Arch, utilizatorul s-a stabilit pe Manjaro, cu aplicații native sau alternative FOSS pentru nevoi.",
+      [
+        [
+          "R0788",
+          "b",
+          "Everything worked or had a dedicated foss alternative"
+        ]
+      ]
+    ],
+    [
+      "Autorul raportează probleme ocazionale rezolvate cu ajutor comunitar pe forumuri/Reddit, avertizând asupra experienței cu forumurile Arch.",
+      [
+        [
+          "R0788",
+          "b",
+          "(for the most part) (avoid arch)"
+        ]
+      ]
+    ],
+    [
+      "Se recomandă înlocuirea fizică a SSD-ului cu unul nou pentru testarea Linux, păstrând discul Windows intact, sau folosirea unui PC vechi.",
+      [
+        [
+          "R0789",
+          "b",
+          "then install linux into that new ssd"
+        ]
+      ]
+    ],
+    [
+      "Autorul actualizează Fedora zilnic fără probleme raportate și programează frecvent în PHP, SQL, Python și Rust.",
+      [
+        [
+          "R0791",
+          "b",
+          "update daily and have never had a problem"
+        ]
+      ]
+    ],
+    [
+      "După două decenii de experimentare Linux, utilizatorul păstrează un PC Windows exclusiv pentru CorelDraw, ale cărui fluxuri îi sunt preferabile Inkscape/Illustrator; folosește Linux pentru gaming și Mac la serviciu.",
+      [
+        [
+          "R0792",
+          "b",
+          "just for CorelDraw"
+        ]
+      ]
+    ],
+    [
+      "Supraîncălzirea laptopului în Windows a determinat migrarea peste noapte, deși autorul nu se simțea pregătit.",
+      [
+        [
+          "R0793",
+          "b",
+          "my laptop overheating a lot on Windows"
+        ]
+      ]
+    ],
+    [
+      "În 2023, lag sever atribuit kernelului a determinat revenirea la Windows; în Fedora la finalul lui 2024, același lag dispărea temporar după repornire imediat după pornire.",
+      [
+        [
+          "R0794",
+          "b",
+          "the lag issue disappeared after when i restarted it"
+        ]
+      ]
+    ],
+    [
+      "Autorul nu a găsit alți utilizatori cu problema sa; actualizările kernelului Fedora au făcut inutil workaround-ul restart.",
+      [
+        [
+          "R0794",
+          "b",
+          "even restarting forcefully on boot doesn't work anymore"
+        ]
+      ]
+    ],
+    [
+      "Pe Debian, lagul a persistat, dar hibernarea a eliminat simptomele pentru autor, fără confirmarea cauzei.",
+      [
+        [
+          "R0794",
+          "b",
+          "when i hibernate debian it no longer had that laggy issue"
+        ]
+      ]
+    ],
+    [
+      "Mathcad a fost inițial barieră Windows-only; după ce nu l-a mai folosit, autorul a migrat la Linux, dar a abandonat după 5–6 luni din cauza colaborării Adobe/MS Office.",
+      [
+        [
+          "R0795",
+          "b",
+          "was forced to switch out of it after about 5-6 months"
+        ]
+      ]
+    ],
+    [
+      "Autorul a ales Mac drept compromis pentru compatibilitate și terminal similar, păstrând desktop Windows cu NVIDIA pentru CUDA.",
+      [
+        [
+          "R0795",
+          "b",
+          "a windows desktop with NVIDIA cards for using CUDA"
+        ]
+      ]
+    ],
+    [
+      "Peppermint Linux face laptopul vechi foarte slab suficient de rapid pentru sarcini de bază, conform autorului.",
+      [
+        [
+          "R0795",
+          "b",
+          "runs basic tasks as fast as a normal computer"
+        ]
+      ]
+    ],
+    [
+      "În activitatea de fotografie de nuntă, GIMP nu i-a satisfăcut nevoile și dependența Photoshop/Lightroom a forțat abandonarea Linux; după reducerea activității și schimbarea jobului, a revenit la Mint 18.3/19 în 2018.",
+      [
+        [
+          "R0796",
+          "b",
+          "I pretty much had to dump Linux because Gimp just wasn't working for me"
+        ]
+      ]
+    ],
+    [
+      "Gamingul a amânat migrarea, dar compatibilitatea actuală suficientă și lipsa interesului pentru jocuri online au permis trecerea, acceptând pierderea unor titluri.",
+      [
+        [
+          "R0797",
+          "b",
+          "Had to left some games behind"
+        ]
+      ]
+    ],
+    [
+      "Pe laptopul pentru școală, configurarea Linux a fost dificilă, dar utilizatorul raportează după o lună șase ore suplimentare de autonomie față de Windows.",
+      [
+        [
+          "R0798",
+          "b",
+          "I get 6 more hours of battery compared to windows"
+        ]
+      ]
+    ],
+    [
+      "Autorul tolerează difuzoare parțial nefuncționale, taste media care nu controlează Spotify și recunoaștere facială Howdy imperfectă în schimbul autonomiei.",
+      [
+        [
+          "R0798",
+          "b",
+          "Spotify won’t react to media keys"
+        ]
+      ]
+    ],
+    [
+      "După experiență pe servere, calculatoare secundare și recuperarea Windows cu Knoppix, anunțul EOL Windows 10 a declanșat instalarea Fedora KDE pe toate PC-urile principale.",
+      [
+        [
+          "R0799",
+          "b",
+          "I had already been using it on secondary computers of mine"
+        ]
+      ]
+    ],
+    [
+      "Adoptarea prealabilă a aplicațiilor open source și adăugarea suportului vocal clientului Linux Second Life au eliminat ultima barieră; migrarea a necesitat circa o zi de backup și pregătire.",
+      [
+        [
+          "R0800",
+          "b",
+          "Once an update fixed that my main rig was converted over"
+        ]
+      ]
+    ],
+    [
+      "Reducerea interesului pentru gaming a permis folosirea Arch, dar Xenoverse 2 a motivat dual boot Windows 7; autorul menține instalarea offline din motive de securitate, cu cost de timp.",
+      [
+        [
+          "R0801",
+          "b",
+          "not to have that installation of w7 touch the internet"
+        ]
+      ]
+    ],
+    [
+      "AutoCAD necesar studiilor a forțat revenirea la Windows la cinci ani după adoptarea Linux în 2006; Windows 10 a fost păstrat din comoditate, iar Windows 11 a declanșat revenirea la Linux.",
+      [
+        [
+          "R0802",
+          "b",
+          "to use AutoCAD"
+        ]
+      ]
+    ],
+    [
+      "Lipsa unui cititor PDF potrivit a determinat revenirea la Windows: autorul prefera Xodo/Acrobat și critica highlighting-ul Okular; după freeze-uri Windows provocate de update, a revenit la Linux cu cinci zile înaintea relatării.",
+      [
+        [
+          "R0803",
+          "b",
+          "okular's highlighter sucks"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul sugerează înlocuirea jocului League of Legends cu titluri compatibile Linux, declarând că a renunțat și el la League.",
+      [
+        [
+          "R0804",
+          "b",
+          "I did so too."
+        ]
+      ]
+    ],
+    [
+      "Gamingul și spațiul SSD limitat au amânat migrarea; un SSD secundar mare dedicat Linux și folosirea facilă a Proton au îmbunătățit viabilitatea.",
+      [
+        [
+          "R0805",
+          "b",
+          "SSD limitations"
+        ]
+      ]
+    ],
+    [
+      "Software-ul fiscal german era o barieră; autorul a folosit anterior VM Windows pe Mac, apoi variante native/web; actualizările prin Wine eșuau anterior, posibil îmbunătățite de 2–3 ani, dar păstrează Windows.",
+      [
+        [
+          "R0806",
+          "b",
+          "they require frequent updates which used to fail"
+        ]
+      ]
+    ],
+    [
+      "Software-ul TomTom pentru actualizarea hărților navigației auto rulează prin Wine, dar autorul susține că nu detectează schimbarea cardului SD, necesitând Windows.",
+      [
+        [
+          "R0806",
+          "b",
+          "it needs to detect an SD-card change"
+        ]
+      ]
+    ],
+    [
+      "Forza Horizon 5 ar funcționa bine prin Proton în experiența autorului, dar autentificarea Microsoft împiedică rularea, fiind un motiv suplimentar pentru dual boot.",
+      [
+        [
+          "R0806",
+          "b",
+          "refuses to run without Microsoft login"
+        ]
+      ]
+    ],
+    [
+      "Autorul împarte sarcinile între desktop Windows pentru gaming/nevoi Windows și desktop/server Linux pentru uz zilnic.",
+      [
+        [
+          "R0807",
+          "b",
+          "everything else like daily usage happens on my Linux desktop/server"
+        ]
+      ]
+    ],
+    [
+      "Istoric: apariția StarOffice 3.1 în 1996 a rezolvat nevoia de suită Office compatibilă Microsoft și a permis migrarea integrală.",
+      [
+        [
+          "R0809",
+          "b",
+          "when StarOffice 3.1 came out in 1996"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator combină sisteme separate de două decenii: Windows 11 pentru colaborare M365, SolidWorks, T&A și WSL, LMDE 6 pe laptop personal, Windows pe laptop pentru jocuri Steam ușoare.",
+      [
+        [
+          "R0810",
+          "b",
+          "M365 collaboration, SolidWorks, T&A applications"
+        ]
+      ]
+    ],
+    [
+      "În 2003, instalarea Gentoo/Debian a eșuat chiar cu ajutor; Red Hat s-a instalat, dar dificultatea instalării software-ului în afara managerului de pachete a determinat revenirea la Windows.",
+      [
+        [
+          "R0811",
+          "b",
+          "I couldn't (easily) install software outside of the package manager"
+        ]
+      ]
+    ],
+    [
+      "Între 2003 și 2007, trecerea graduală la aplicații open source pe Windows a pregătit migrarea reușită și acceptarea managerului de pachete.",
+      [
+        [
+          "R0811",
+          "b",
+          "almost exclusively on Windows"
+        ]
+      ]
+    ],
+    [
+      "Caz indirect: instalarea Linux la un prieten a decurs ușor, dar dificultățile au apărut ulterior, prin comportament diferit al aplicațiilor, workaround-uri și gaming dependent de titlu.",
+      [
+        [
+          "R0812",
+          "b",
+          "The real friction showed up later."
+        ]
+      ]
+    ],
+    [
+      "Autorul preferă experiența macOS pentru utilizatori obișnuiți, dar păstrează Windows din cauza unor aplicații profesionale exclusive.",
+      [
+        [
+          "R0813",
+          "b",
+          "If I didn't need some of the Windows-only work apps"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul consideră Mint mai ușor de utilizat pentru un utilizator Windows decât Windows 11, fără exemple.",
+      [
+        [
+          "R0814",
+          "b",
+          "easier for a windows user to use linux mint"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul consideră posibilă migrarea utilizatorilor obișnuiți cu suport tehnic gratuit și Mint, observând că mulți nu pot instala nici Windows singuri.",
+      [
+        [
+          "R0816",
+          "b",
+          "With some (free) tech support yes."
+        ]
+      ]
+    ],
+    [
+      "Un utilizator fără experiență tehnică a migrat fără dificultăți la Ubuntu pentru browsing, editare text și gaming casual, ajungând să prefere GNOME interfeței Windows.",
+      [
+        [
+          "R0818",
+          "b",
+          "It was completely frictionless."
+        ]
+      ]
+    ],
+    [
+      "Comentatorul consideră atitudinea percepută a susținătorilor Linux un factor care descurajează utilizatorii Windows obișnuiți.",
+      [
+        [
+          "R0820",
+          "b",
+          "As long as Linux advocates maintain this attitude"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator Mac consideră că aplicațiile FOSS deja folosite, lipsa gamingului și suportul online Ubuntu/Mint ar facilita o eventuală migrare Linux.",
+      [
+        [
+          "R0822",
+          "b",
+          "I use a lot fo FOSS apps"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator Mint de peste cinci ani are puține aplicații, toate cu suport Linux; nu recomandă Linux multor persoane din cauza incompatibilității programelor.",
+      [
+        [
+          "R0823",
+          "b",
+          "Thankfully the few programs I use have Linux support"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul observă într-un videoclip LinusTechTips dificultăți mai mari pentru participantul care abordează Linux ca utilizator obișnuit; recomandă forumurile distribuției și Reddit.",
+      [
+        [
+          "R0824",
+          "b",
+          "use Reddit or use the forum for your distro"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul explică efortul suplimentar și controlul Linux prin analogia transmisiei manuale față de cea automată.",
+      [
+        [
+          "R0825",
+          "b",
+          "you need to make more effort than driving an automatic"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul consideră dezvățarea obiceiurilor Windows, cum ar fi descărcarea installerelor de pe web și literele unităților, principala dificultate a migrării spre distribuții accesibile.",
+      [
+        [
+          "R0826",
+          "b",
+          "unlearn windows habits like installing apps from the net"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul consideră migrarea dependentă de profilul de utilizare, interesul tehnic și buget; browsing, email și notițele ar fi scenarii ușoare.",
+      [
+        [
+          "R0827",
+          "b",
+          "depends highly on the individual usage profile"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul identifică un compromis între diversitatea/deschiderea Linux și uniformizarea necesară unei platforme pentru consumatori.",
+      [
+        [
+          "R0827",
+          "b",
+          "its openness and heterogeneity"
+        ]
+      ]
+    ],
+    [
+      "Pentru Mint se recomandă ISO oficial, Rufus/Ventoy și installer grafic, descris ca mai simplu decât Windows de comentator.",
+      [
+        [
+          "R0829",
+          "b",
+          "click through a graphical installer"
+        ]
+      ]
+    ],
+    [
+      "Managerul software grafic similar unui app store reduce nevoia de terminal pe Mint, conform comentatorului.",
+      [
+        [
+          "R0829",
+          "b",
+          "with distros like Mint you do not have to touch the terminal"
+        ]
+      ]
+    ],
+    [
+      "Se recomandă verificarea jocurilor prin ProtonDB și AreWeAntiCheatYet înaintea migrării, deoarece unele anti-cheat-uri împiedică rularea.",
+      [
+        [
+          "R0829",
+          "b",
+          "Some games don't work due to their anti-cheat"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul propune Office web sau LibreOffice pentru Word/Excel și Discord, Steam, Spotify pentru uz general, în funcție de necesități.",
+      [
+        [
+          "R0829",
+          "b",
+          "you can use the web browser version if that is enough for you"
+        ]
+      ]
+    ],
+    [
+      "Ca alternative Adobe, comentatorul propune GIMP/Krita pentru imagini, Kdenlive și DaVinci Resolve pentru video, fără a garanta paritatea funcțională.",
+      [
+        [
+          "R0829",
+          "b",
+          "Gimp or Krita for image editing"
+        ]
+      ]
+    ],
+    [
+      "Sora autorului folosește zilnic un laptop Mint primit cu circa șase luni înainte și este mulțumită; tatăl de 55 ani folosește Linux pentru browsing după instruire.",
+      [
+        [
+          "R0830",
+          "b",
+          "she's used it daily for everything"
+        ]
+      ]
+    ],
+    [
+      "Autorul, utilizator Linux din 2014, observă accesibilitate și gaming mult îmbunătățite față de începuturi.",
+      [
+        [
+          "R0830",
+          "b",
+          "it's way more approachable now"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator inițial cu experiență medie raportează lipsa problemelor majore; recomandă distribuții populare pentru depanare, documentare, snapshots și prudență la comenzi copiate de pe internet/AI.",
+      [
+        [
+          "R0832",
+          "b",
+          "be prepared for mistakes (use snapshots)"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul sugerează Zorin pentru experiență simplă și fluidă.",
+      [
+        [
+          "R0834",
+          "b",
+          "You'd be shocked how simple and smooth"
+        ]
+      ]
+    ],
+    [
+      "Un gamer Windows de peste 30 de ani contrazice ideea că Windows funcționează mereu fără efort, raportând ore de depanare a jocurilor.",
+      [
+        [
+          "R0835",
+          "b",
+          "spending hours troubleshooting issues with games"
+        ]
+      ]
+    ],
+    [
+      "După patru ani de alternare, autorul preferă Windows pentru gaming pe hardware-ul său; WSL îi acoperă munca, dar este mai lent decât Linux bare metal, iar dual boot este incomod.",
+      [
+        [
+          "R0841",
+          "b",
+          "the speed is not great compared to bare metal Linux"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul atribuie dificultățile gaming Linux driverelor NVIDIA, inclusiv incompatibilități și consum de memorie în DX12; costul upgrade-ului împiedică trecerea la AMD.",
+      [
+        [
+          "R0842",
+          "b",
+          "lots of memory usage problems especially in DX12 games"
+        ]
+      ]
+    ],
+    [
+      "Contraexemplu NVIDIA: utilizatorul declară zero probleme pe Fedora 45 KDE/Wayland cu RTX 4080 Super, drivere proprietare și Secure Boot activ, pentru jocurile Steam la 1440p.",
+      [
+        [
+          "R0843",
+          "b",
+          "I'm not having any issues whatsoever @ 1440p."
+        ]
+      ]
+    ],
+    [
+      "Configurarea NAS a eșuat pe Windows pentru autor în pofida software-ului producătorului; pe Linux a reușit prin autentificare.",
+      [
+        [
+          "R0846",
+          "b",
+          "switched back to Linux, signed in and Boom it's done"
+        ]
+      ]
+    ],
+    [
+      "Utilizatorul cu hardware integral AMD nu vede nevoi Windows; ar reconsidera cu NVIDIA dacă nu ar dori intervenții manuale.",
+      [
+        [
+          "R0847",
+          "b",
+          "If I would have a NVIDIA grafic I would maybe choose W11"
+        ]
+      ]
+    ],
+    [
+      "Utilizatorul RTX 5070 a eliminat Windows după ce acesta i-ar fi stricat bootloader-ul dual boot; folosește Xbox pentru jocuri cu anti-cheat.",
+      [
+        [
+          "R0848",
+          "b",
+          "Windows decided to nuke the bootloader"
+        ]
+      ]
+    ],
+    [
+      "După migrarea de acasă din 2008, autorul a reinstalat repetat Windows deoarece SolidWorks și aplicațiile Autodesk necesare nu funcționau pe Linux.",
+      [
+        [
+          "R0850",
+          "b",
+          "continually forced to reinstate windows"
+        ]
+      ]
+    ],
+    [
+      "Se recomandă al doilea disc pentru dual boot și alegerea sistemului în funcție de sarcină.",
+      [
+        [
+          "R0851",
+          "b",
+          "just get a second drive and run them in dual boot"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator a revenit la Windows după pierderea interesului pentru noul OS, apreciind simplitatea Windows.",
+      [
+        [
+          "R0853",
+          "b",
+          "I got bored with a new OS. Windows is simple."
+        ]
+      ]
+    ],
+    [
+      "Autorul folosește Linux pe servere, router OpenWRT și handheld Fedora, dar preferă Windows/macOS ca desktop zilnic deoarece nu dorește limitarea la software predominant open source.",
+      [
+        [
+          "R0854",
+          "b",
+          "I don't want to restrict myself to mostly open-source software"
+        ]
+      ]
+    ],
+    [
+      "Autorul a revenit la Windows invocând buguri și inconsistențe Linux și preferința pentru aplicațiile native Windows.",
+      [
+        [
+          "R0855",
+          "b",
+          "Linux has so many bugs and inconsistencies"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator consideră libertatea și posibilitățile Linux suficiente pentru a elimina dorința de revenire la Windows.",
+      [
+        [
+          "R0856",
+          "b",
+          "i can do a lot more and have more freedom with Linux"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator a revenit la Windows din cauza driverelor și compatibilității jocurilor.",
+      [
+        [
+          "R0857",
+          "b",
+          "i went back because of drivers and games support"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul identifică instalarea și gestionarea driverelor NVIDIA și utilizarea excesivă a terminalului ca bariere pentru utilizatori obișnuiți.",
+      [
+        [
+          "R0858",
+          "b",
+          "too much faffing with the terminal for normies"
+        ]
+      ]
+    ],
+    [
+      "După încercarea majorității distribuțiilor DistroWatch pe hardware real din 2018, autorul a revenit exclusiv la Windows 11 și păstrează Linux în VM ca hobby.",
+      [
+        [
+          "R0860",
+          "b",
+          "here I am today running only Windows 11"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator Linux din 1995 menține două sisteme Debian și preferă Linux pentru servere/appliance, dar Windows 11 pentru desktop.",
+      [
+        [
+          "R0899",
+          "b",
+          "I prefer Windows 11 and it works great for what I need it to do"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul susține că aplicația Copilot poate fi dezinstalată complet și folosește serviciul în browserul Edge.",
+      [
+        [
+          "R0900",
+          "b",
+          "you can completely Uninstall CoPilot"
+        ]
+      ]
+    ],
+    [
+      "Recall a fost declanșatorul final al migrării pentru un comentator.",
+      [
+        [
+          "R0901",
+          "b",
+          "that Recall \"feature\" was the final straw for me"
+        ]
+      ]
+    ],
+    [
+      "Un comentator nu poate migra din cauza numeroaselor aplicații Windows-exclusive de care depinde și consideră multe neajunsuri Windows relativ ușor de remediat.",
+      [
+        [
+          "R0902",
+          "b",
+          "every second program i use is windows exclusive"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul respinge necesitatea remedierii repetitive a problemelor Windows chiar dacă soluțiile sunt simple.",
+      [
+        [
+          "R0903",
+          "b",
+          "I don't regularly want \"very fixable\" shit thrown at me"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul exprimă îngrijorarea că funcțiile de captură continuă a ecranului pot compromite confidențialitatea persoanelor vulnerabile; consecințele invocate sunt speculative.",
+      [
+        [
+          "R0905",
+          "b",
+          "a function to constantly screenshot"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul afirmă existența unei aplicații Copilot pentru Linux, fără precizarea naturii sau verificării acesteia.",
+      [
+        [
+          "R0907",
+          "b",
+          "there's a copilot app for linux"
+        ]
+      ]
+    ],
+    [
+      "Un pensionar de 60 de ani a folosit ChatGPT pentru învățarea VM-urilor și sistemelor vechi izolate, apoi a adoptat Linux pe calculatoarele vechi pentru uz zilnic, deși unele componente rămân prea dificile.",
+      [
+        [
+          "R0908",
+          "b",
+          "there are still components of it that are way beyond my abilities"
+        ]
+      ]
+    ],
+    [
+      "Autorul percepe îmbunătățiri importante după upgrade RAM, SSD și instalare Linux pe laptop vechi, dar planifică un PC Windows nou pentru gaming.",
+      [
+        [
+          "R0908",
+          "b",
+          "upgrade the ram on an old laptop and put an SSD in there"
+        ]
+      ]
+    ],
+    [
+      "Istoric: un utilizator amintește dificultatea configurării manuale a parametrilor X în anii 1990.",
+      [
+        [
+          "R0909",
+          "b",
+          "configure X frame tables by hand"
+        ]
+      ]
+    ],
+    [
+      "Istoric: pentru alt utilizator, menținerea liniei de comandă funcționale era deja dificilă, iar X părea prea complicat.",
+      [
+        [
+          "R0910",
+          "b",
+          "X seemed too complicated for the supposed benefits"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul păstrează dual boot pentru Cheat Engine și instrumente similare.",
+      [
+        [
+          "R0911",
+          "b",
+          "I dual boot for cheatengine"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul confirmă costul prohibitiv Windows în perioada dischetelor și disponibilitatea internetului ca avantaj pentru Linux.",
+      [
+        [
+          "R0912",
+          "b",
+          "Windows was too rich for my blood"
+        ]
+      ]
+    ],
+    [
+      "Autorul cazului cu mutarea fișierelor C: recunoaște retrospectiv că reinstalarea Windows ar fi fost posibilă fără costurile anticipate, dar experiența Linux i-a schimbat cariera și interesele.",
+      [
+        [
+          "R0914",
+          "b",
+          "could have just done a full reinstall without issues"
+        ]
+      ]
+    ],
+    [
+      "Un gamer a migrat integral în februarie și raportează majoritatea jocurilor funcționale datorită Proton; incompatibilitățile rămase vizează mai ales PvP competitiv, de care nu este interesat.",
+      [
+        [
+          "R0996",
+          "b",
+          "mostly competative PVP games which I don't really play"
+        ]
+      ]
+    ],
+    [
+      "Utilizatorului îi lipsesc Paint și uneori Word; KolourPaint și LibreOffice sunt înlocuitori acceptabili, dar percepuți inferiori.",
+      [
+        [
+          "R0997",
+          "b",
+          "kolourpaint and libreoffice are okay substitutes"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator declară că nu a mai folosit Windows din 2003.",
+      [
+        [
+          "R2325",
+          "b",
+          "I have not touched Windows again since 2003"
+        ]
+      ]
+    ],
+    [
+      "Politica angajatorului de trecere la Microsoft Entra ID și permiterea doar a laptopurilor Windows în LAN va obliga autorul să revină la Windows.",
+      [
+        [
+          "R2326",
+          "b",
+          "Only valid notebooks allowed in company lan"
+        ]
+      ]
+    ],
+    [
+      "După Windows 11 Pro, Bazzite și Fedora, autorul a revenit la Windows 11 IoT din cauza anti-cheat Wardogs, deși aprecia Fedora GNOME și consideră IoT mai puțin încărcat.",
+      [
+        [
+          "R2327",
+          "b",
+          "anti-cheat in Wardogs"
+        ]
+      ]
+    ],
+    [
+      "După șase luni pe Linux în 2021, autorul a revenit la Windows 10 din cauza jocurilor indisponibile; în 2024 a migrat din nou, iar progresul Proton i-a satisfăcut nevoile de gaming.",
+      [
+        [
+          "R2328",
+          "b",
+          "once I got tired of not being able to play games"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator Linux permanent de șapte ani păstra dual boot pentru overclocking, dificil pe Linux la acel moment, și a eliminat Windows după apariția Proton.",
+      [
+        [
+          "R2329",
+          "b",
+          "back then oc was really hard to do in Linux"
+        ]
+      ]
+    ],
+    [
+      "Un freelancer din muzică a alternat Windows/Linux/Mac și a ales macOS din cauza ecosistemului profesional, colaborării prin proiecte Logic și preferințelor audio; consideră Linux nepotrivit pentru propriul domeniu.",
+      [
+        [
+          "R2330",
+          "b",
+          "here's a Logic project for you"
+        ]
+      ]
+    ],
+    [
+      "Autorul păstrează Linux pentru experimentare pe mini-PC și Steam Machine/Deck, nu pentru activitatea profesională muzicală.",
+      [
+        [
+          "R2330",
+          "b",
+          "Linux is a non-starter, but it is fun to mess with"
+        ]
+      ]
+    ],
+    [
+      "GTA Online și anti-cheat-ul său Windows-only pentru multiplayer sunt singurul motiv declarat al revenirii la Windows; autorul intenționează să revină la Debian după abandonarea jocului.",
+      [
+        [
+          "R2332",
+          "b",
+          "Only reason I switched my main PC back was to play GTA Online"
+        ]
+      ]
+    ],
+    [
+      "Autorul a revenit repetat la Windows pentru software preferat și gaming; dual boot este incomod din cauza celor două reporniri necesare pentru o oră de joc.",
+      [
+        [
+          "R2333",
+          "b",
+          "everytime I want to game for an hour"
+        ]
+      ]
+    ],
+    [
+      "Autorul a revenit de mai multe ori la Windows deoarece depanarea Linux îl împiedica să folosească efectiv calculatorul.",
+      [
+        [
+          "R2334",
+          "b",
+          "tired of fixing random shit instead of actually using my computer"
+        ]
+      ]
+    ],
+    [
+      "Autorul alternează sistemele din motive de compatibilitate: preferă controlul Linux, dar consideră Windows mai simplu pentru un PC dedicat gamingului, chiar cu progresul Proton; serverele sale rămân Linux.",
+      [
+        [
+          "R2336",
+          "b",
+          "still more headache than just running Windows for those things"
+        ]
+      ]
+    ],
+    [
+      "Un începător păstrează Windows în dual boot pentru software piratat, nu pentru gaming; jocurile sale rulează ușor mai bine pe Linux, conform relatării.",
+      [
+        [
+          "R2337",
+          "b",
+          "for the games I play they all run even slightly better on Linux"
+        ]
+      ]
+    ],
+    [
+      "Autorul raportează rezolvarea problemelor sale Windows prin migrare și identifică multiplayer-ul drept excepție la funcționarea bună pe Linux.",
+      [
+        [
+          "R2338",
+          "b",
+          "Other than gaming multiplier it runs amazing"
+        ]
+      ]
+    ],
+    [
+      "Un potențial migrant consideră casca sa VR compatibilă doar cu Windows, ceea ce îl împiedică să încerce gaming Linux.",
+      [
+        [
+          "R2339",
+          "b",
+          "my VR set will only work on Windows"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator tehnic combină sisteme deoarece unele proiecte necesită Windows, altele Linux, preferând Linux pentru serverul casnic.",
+      [
+        [
+          "R2340",
+          "b",
+          "a project here and there that's only available on windows"
+        ]
+      ]
+    ],
+    [
+      "Autorul declară migrarea în 2001 fără revenire ulterioară.",
+      [
+        [
+          "R2341",
+          "b",
+          "Switched in 2001. Never came back."
+        ]
+      ]
+    ],
+    [
+      "După migrarea în 2019, Steam și găsirea workaround-urilor au permis autorului să joace inclusiv jocuri modate și să elimine Windows, fluxul Linux devenind familiar.",
+      [
+        [
+          "R2344",
+          "b",
+          "I play Many games on Linux even with MODs"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul observă că lipsa instrumentelor CAD profesionale privește un domeniu specific, nu neapărat utilizatorii obișnuiți.",
+      [
+        [
+          "R2427",
+          "b",
+          "This is a niche product."
+        ]
+      ]
+    ],
+    [
+      "Comentatorul consideră că majoritatea inconvenientelor sale Windows 11 aparțin platformei Windows în general, deși preferă Windows 10.",
+      [
+        [
+          "R2429",
+          "b",
+          "more of a windows thing, not specifically 11"
+        ]
+      ]
+    ],
+    [
+      "Pentru gaming fără interes tehnic, comentatorul recomandă Windows, argumentând că Proton rulează jocuri Windows pe o platformă secundară, cu posibile dificultăți comparativ cu rularea nativă.",
+      [
+        [
+          "R2432",
+          "b",
+          "that's not the target platform the games were made for"
+        ]
+      ]
+    ],
+    [
+      "Utilizatorul preferă Windows pe laptop pentru gaming și WSL pentru sarcinile Linux.",
+      [
+        [
+          "R2434",
+          "b",
+          "with WSL I can still do Linux stuff on it"
+        ]
+      ]
+    ],
+    [
+      "Autorul a renunțat la Linux pentru muncă creativă, editare documente și traducere/localizare multimedia din cauza alternativelor software insuficiente și fragmentării distribuțiilor.",
+      [
+        [
+          "R2435",
+          "b",
+          "I gave up on it for creative work"
+        ]
+      ]
+    ],
+    [
+      "Același autor păstrează Linux pentru sarcini specifice, inclusiv dispozitiv 2-în-1 și mini-PC de rezervă pentru videoconferințe Zoom.",
+      [
+        [
+          "R2435",
+          "b",
+          "backup Zoom videoconferencing"
+        ]
+      ]
+    ],
+    [
+      "Ștergerea accidentală a partiției Windows a determinat renunțarea la sistemul personal, dar autorul încă folosește Windows la școală și pe alt PC.",
+      [
+        [
+          "R2436",
+          "b",
+          "Ever since I accidentally wiped my windows partition"
+        ]
+      ]
+    ],
+    [
+      "Un inginer software a abandonat Linux desktop după ani de Gentoo din cauza defecțiunilor driverului NVIDIA la actualizări, depanate prin browserul Lynx; a ales macOS pentru productivitate Unix-like, folosind PS5 pentru gaming.",
+      [
+        [
+          "R2437",
+          "b",
+          "due to an Nvidia driver update breakage through a Lynx browser"
+        ]
+      ]
+    ],
+    [
+      "Revenirea la Windows a fost determinată de dependența de terminal, aplicații exclusive deja cumpărate și lipsa unei alternative 1:1 la Paint.NET.",
+      [
+        [
+          "R2439",
+          "b",
+          "Paint.Net was a freakishly big thing I missed"
+        ]
+      ]
+    ],
+    [
+      "Pentru autor, după muncă timpul disponibil și dorința de utilizare imediată depășesc beneficiile învățării unui OS nou; Windows LTSC reduce nevoia de debloating.",
+      [
+        [
+          "R2439",
+          "b",
+          "i dont want to learn a new OS"
+        ]
+      ]
+    ],
+    [
+      "Autorul a revenit la Windows pe PC-ul de gaming pentru instalarea și funcționarea directă a jocurilor, dar menține Debian pe serverul casnic.",
+      [
+        [
+          "R2440",
+          "b",
+          "it's nice to just be able to install games on Windows"
+        ]
+      ]
+    ],
+    [
+      "Autorul păstrează o partiție Windows mică pentru analizarea, repararea și scanarea discurilor externe NTFS mari, operațiuni percepute ca dificile pe Linux.",
+      [
+        [
+          "R2441",
+          "b",
+          "analizar reparar y scanest discos duros muy masivos"
+        ]
+      ]
+    ],
+    [
+      "După migrarea de acum doi ani, utilizatorul pornește Windows în dual boot aproximativ de două ori pe an pentru necesități punctuale.",
+      [
+        [
+          "R2442",
+          "b",
+          "I dual boot like twice a year"
+        ]
+      ]
+    ],
+    [
+      "Autorul alternează sistemele din 1999, în funcție de activitățile de moment.",
+      [
+        [
+          "R2443",
+          "b",
+          "It all depends on what I'm into at the time"
+        ]
+      ]
+    ],
+    [
+      "Utilizatorul păstrează Windows/macOS/Linux, dar progresul Linux l-a făcut sistemul său principal.",
+      [
+        [
+          "R2445",
+          "b",
+          "the advancements in Linux have made it much more useable"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator Mac pentru sarcini generale alternează Windows/Linux pe PC-ul de gaming: Windows funcționează bine în cazul său, iar Linux are posibile defecțiuni, unele jocuri mai lente și incompatibilități anti-cheat.",
+      [
+        [
+          "R2448",
+          "b",
+          "some games run a bit worse"
+        ]
+      ]
+    ],
+    [
+      "Autorul a rămas pe Linux 25 de ani, folosind Windows la muncă fără a dori revenirea acasă.",
+      [
+        [
+          "R2450",
+          "b",
+          "I stayed with Linux for the last 25 years"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul raportează alternarea Linux–Windows–Linux, fără detalii privind cauzele.",
+      [
+        [
+          "R2451",
+          "b",
+          "From linux to windows and then back to linux"
+        ]
+      ]
+    ]
+  ],
+  "none": [
+    "R0723",
+    "R0728",
+    "R0735",
+    "R0738",
+    "R0740",
+    "R0743",
+    "R0744",
+    "R0747",
+    "R0748",
+    "R0750",
+    "R0760",
+    "R0765",
+    "R0767",
+    "R0771",
+    "R0772",
+    "R0786",
+    "R0790",
+    "R0808",
+    "R0815",
+    "R0817",
+    "R0819",
+    "R0821",
+    "R0828",
+    "R0831",
+    "R0833",
+    "R0837",
+    "R0838",
+    "R0839",
+    "R0840",
+    "R0844",
+    "R0845",
+    "R0849",
+    "R0852",
+    "R0859",
+    "R0904",
+    "R0906",
+    "R0913",
+    "R0915",
+    "R0916",
+    "R0917",
+    "R0918",
+    "R0919",
+    "R0920",
+    "R2320",
+    "R2321",
+    "R2322",
+    "R2323",
+    "R2324",
+    "R2331",
+    "R2335",
+    "R2342",
+    "R2343",
+    "R2428",
+    "R2431",
+    "R2433",
+    "R2438",
+    "R2444",
+    "R2446",
+    "R2447",
+    "R2449"
+  ],
+  "pending": [
+    "R0836",
+    "R2430"
+  ]
+}

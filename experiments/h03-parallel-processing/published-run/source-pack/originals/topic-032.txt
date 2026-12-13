@@ -1,0 +1,1881 @@
+
+=== THREAD t3_1yh63kj | root=R4093 ===
+
+[R4093 P 2026-12-10 parent=- speaker=1]
+TITLE: Has Fedora team considered adding NVIDIA signing keys to improve anti cheat compatibility?
+BODY:
+I've been wondering whether the Fedora team has discussed adding NVIDIA signing keys to improve compatibility with epic games?
+    
+      Would Bazzite be the better alternative for someone who wants a Fedora based experience with better anti cheat compatibility?
+[END R4093]
+
+[R4094 C 2026-12-10 parent=UNSPECIFIED speaker=2]
+BODY:
+I'm a Fedora maintainer, and I have a fair amount of experience with Secure Boot signing, but I don't speak for the project.
+    
+      As far as I know, Fedora's kernel developers expect the Nova drivers to be ready Very Soon, at which point EAC2 will probably work because the kernel and modules are signed with an accepted key. That's the main point, and we could just stop there.
+    
+      But if we were to talk about adding keys: Nothing that's available could reasonably be added. There's no such thing as "NVIDIA signing keys". There are only keys that specific projects are using to sign drivers. Bazzite builds and signs drivers, so in theory Bazzite's keys could be trusted by Fedora's "shim" and then users would be relieved of the step of adding keys to their MOK. But I would not advocate for that, because those keys are stored in a GitHub secret, which is not a safe place for signing keys.
+    
+      I built properly secure signing infrastructure for NVIDIA drivers: https://gordonmessmer.codeberg.page/dev-blog/2026/04/10/signed-code-stack.html
+    
+      And you could use those without the need for your own local signing key or akmods:
+    
+      https://project-resistor.codeberg.page/2026/07/05/installing-nvidia-kernel-module.html
+    
+      The main problem is that it's hard to get users to choose things that are good over things that are widely used. Many people use RPM Fusion, and merely offering something that is technically better does not mean they will choose it over the thing that they know many people already use.
+    
+      And that's *especially* true when you talk about something that's more secure, because security is incredibly difficult to understand or evaluate.
+https://gordonmessmer.codeberg.page/dev-blog/2026/04/10/signed-code-stack.html
+https://project-resistor.codeberg.page/2026/07/05/installing-nvidia-kernel-module.html
+[END R4094]
+
+[R4095 C 2026-12-10 parent=R4094 speaker=3]
+BODY:
+Yes, Nova will solve everything. It's only available for GSP-capable cards though (I think RTX 20 and newer).
+    
+      Nova is being worked on heavily by NVIDIA developers (https://github.com/NVIDIA/nova). They will discontinue their own kernel driver afterwards.
+    
+      Some hopeful estimates put Nova at 6 months. Others 1-1.5 years.
+    
+      When Nova is done, they also need to port all userspace components to talk to Nova. That means stuff like the Vulkan/OpenGL libraries, CUDA, etc.
+    
+      And then a Fedora release must upgrade to the kernel that merges the Nova driver. Which usually requires waiting for another Fedora release.
+    
+      Either way, I am doing my best to calm down and not scream that I want this 5 years ago. Finally a kernel driver for NVIDIA.
+https://github.com/NVIDIA/nova
+[END R4095]
+
+[R4096 C 2026-12-10 parent=R4095 speaker=2]
+BODY:
+Yeah, that's why I stood up infrastructure to build and sign NVIDIA's OpenRM driver.
+    
+      Never could convince users to adopt it though.
+[END R4096]
+
+[R4097 C 2026-12-10 parent=R4095 speaker=4]
+BODY:
+Nova is being worked on heavily by NVIDIA developers (https://github.com/NVIDIA/nova). They will discontinue their own kernel driver afterwards.
+    
+    
+      Hello, is "Nvidia open kernel module" (like the one I see a bit everywhere for RTX cards) the same as "kernel driver"?
+https://github.com/NVIDIA/nova
+[END R4097]
+
+[R4098 C 2026-12-10 parent=R4094 speaker=5]
+BODY:
+Forgive me I'm a newcomer to linux, would you're procedure be more robust than RPM & akmods? I've had akmods fail on me a few times at boot after updates when I first started using rpm but it hasn't in awhile, and I might be willing to give this a try since this is practically in the tree, if I'm understanding that right?
+[END R4098]
+
+[R4099 C 2026-12-10 parent=R4094 speaker=6]
+BODY:
+So regarding adoption, I had no idea you were doing this. 
+    
+      This would have to be on official Fedora docs so that people who tell new users what to do, see the docs and then point them to that.
+    
+      A person who doesn't come on Reddit, etc., would need to see this in a GUI. RPM Fusion is offered after installation as a toggle with "third party repos". And even then there hardly is an explanation of what that means and what it actually enables. 
+    
+      Like it or not, if you don't put a feature right in front of a user's nose, they won't know it's there and they won't use it.
+[END R4099]
+
+[R4100 C 2026-12-10 parent=R4094 speaker=7]
+BODY:
+I was thinking about Project Resistor! Is there a chance Fedora might adopt this or can they not ship built modules! As far as I know openSUSE does somehow.
+[END R4100]
+
+[R4101 C 2026-12-10 parent=R4094 speaker=5]
+BODY:
+I tried doing this, but it does not work with Fedora 45
+[END R4101]
+
+[R4102 C 2026-12-10 parent=UNSPECIFIED speaker=8]
+BODY:
+Fedora doesn't ship Nvidia drivers.
+[END R4102]
+
+[R4103 C 2026-12-10 parent=R4102 speaker=9]
+BODY:
+They don’t need to ship them by default so much as make them available. Could be in a separate repo even.
+    
+      Until then best option is to use the universal blue kernel and NVIDIA module.
+[END R4103]
+
+[R4104 C 2026-12-10 parent=R4103 speaker=10]
+BODY:
+Reinventing rpmfusion
+[END R4104]
+
+[R4281 C 2026-12-10 parent=R4104 speaker=9]
+BODY:
+RPMFusion has said they won’t be signing their kernel modules so not really?
+[END R4281]
+
+[R4282 C 2026-12-10 parent=R4104 speaker=11]
+BODY:
+Nope RPM Fusion doesn't sign their Nvidia drivers
+[END R4282]
+
+[R4105 C 2026-12-10 parent=R4103 speaker=12]
+BODY:
+A separate repo maintained by Fedora would be "shipped by Fedora"
+[END R4105]
+
+[R4106 C 2026-12-10 parent=UNSPECIFIED speaker=13]
+BODY:
+Right now I think the issue is that Fedora have a hardline stance against shipping proprietary software. The Nvidia drivers are proprietary and not shipped by the maintainers and thus can not be signed by them. They also don't ship the full version of FFMPEG with proprietary codecs.
+[END R4106]
+
+[R4107 C 2026-12-10 parent=R4106 speaker=14]
+BODY:
+The kernel module itself is open source. The user mode drivers are proprietary but those don't need to be signed, so those are not necessary Fedora to ship.
+    
+      Also the issue with codecs isn't that they're proprietary. They're not. They're patented though. Fedora ships them when their patents expire, which is 25-30 years.
+[END R4107]
+
+[R4108 C 2026-12-10 parent=R4107 speaker=15]
+BODY:
+Last I checked Fedora doesn't support any out of tree kernel module. Nvidia doesn't build drivers for specific distros so adding a key wouldn't solve anything either.
+    
+      Nova is the long term solution here.
+[END R4108]
+
+[R4109 C 2026-12-10 parent=R4107 speaker=12]
+BODY:
+Patented = proprietary, a free license is not compatible with patents
+[END R4109]
+
+[R4110 C 2026-12-10 parent=UNSPECIFIED speaker=16]
+BODY:
+I finally got Fortnite working on Fedora 45 KDE with Secure Boot enabled! Here's what I had to do in my case:
+    
+      My setup:
+    
+        
+      
+      Fedora 45 KDE (Wayland)
+    
+    
+      
+      NVIDIA GTX 1660 Super
+    
+    
+      
+      NVIDIA driver 620.73.04
+    
+    
+      
+      Secure Boot enabled
+    
+    
+      
+      RPM Fusion NVIDIA drivers
+    
+    
+      
+      The main issue: Epic Games Launcher complained that my system had an unrecognized MOK enrolled. My NVIDIA and v4l2loopback kernel modules were signed with a locally generated RPM Fusion/akmods key ("fedora_1791994262_8c09e401"), which wasn't on Epic's list of recognized signing keys.
+    
+      What I did to fix it:
+    
+        
+      
+      Switched to Universal Blue signed kernel modules. I pulled the prebuilt RPMs from the official Universal Blue "akmods-nvidia-open:main-45" and "akmods:main-45" container images, matching my exact running kernel version ("7.3.6-300.fc45.x86_64").
+    
+    
+      
+      Verified the images with Cosign. I used the official Universal Blue public key and Cosign v3.1.2 to verify the image signatures before extracting the RPMs.
+    
+    
+      
+      Installed the Universal Blue signing certificate. I installed "ublue-os-akmods-addons" and enrolled the "akmods-ublue.der" certificate using "mokutil".
+    
+    
+      
+      Replaced the old kernel modules. I swapped the existing NVIDIA and v4l2loopback kernel-specific packages for the Universal Blue signed versions. Both modules now reported "ublue kernel" as their signer.
+    
+    
+      
+      Removed the old local MOK. After confirming the new modules were working, I ran: "sudo mokutil --delete /etc/pki/akmods/certs/fedora_1791994262_8c09e401.der"
+    
+      Then I rebooted, entered MOK Manager, selected Delete MOK, and confirmed the removal using the temporary password.
+    
+    
+      
+      Final verification:
+    
+        
+      
+      Secure Boot: still enabled.
+    
+    
+      
+      Fedora Secure Boot CA: enrolled.
+    
+    
+      
+      Universal Blue signing certificate: enrolled.
+    
+    
+      
+      Old RPM Fusion/akmods local certificate: successfully removed.
+    
+    
+      
+      "modinfo -F signer nvidia": "ublue kernel".
+    
+    
+      
+      "modinfo -F signer v4l2loopback": "ublue kernel".
+    
+    
+      
+      "nvidia-smi": working correctly, GTX 1660 Super detected.
+    
+    
+      
+      After that, I launched Fortnite again and it worked!
+    
+      Important: I still have older kernels installed, and their NVIDIA/v4l2loopback modules are signed with the old key. I kept the new kernel ("7.3.6-300.fc45.x86_64") as the default boot kernel.
+    
+      Hopefully this helps other Fedora users running into the MOK / Easy Anti-Cheat issue. The key takeaway is that replacing the locally signed modules with modules signed by a recognized key wasn't enough by itself: I also had to remove the old, unrecognized MOK.
+[END R4110]
+
+[R4111 C 2026-12-10 parent=R4110 speaker=17]
+BODY:
+Thank you for this! I only understood about a third of it but this definitely helps. If I can get it working my kids will be happy that I can play fortnite with them again :)
+[END R4111]
+
+[R4112 C 2026-12-10 parent=UNSPECIFIED speaker=18]
+BODY:
+There’s already Fedora setup steps on their website, no?
+[END R4112]
+
+[R4113 C 2026-12-10 parent=R4112 speaker=11]
+BODY:
+But by default EAC don't support any module that's signed with your own key, ie any akmod
+[END R4113]
+
+[R4114 C 2026-12-10 parent=UNSPECIFIED speaker=19]
+BODY:
+Use Bazzite.
+[END R4114]
+
+[R4115 C 2026-12-10 parent=UNSPECIFIED speaker=20]
+BODY:
+You don’t have to use Bazzite, but they publish their OGC kernel for use in Fedora.
+[END R4115]
+
+[R4116 C 2026-12-10 parent=UNSPECIFIED speaker=21]
+BODY:
+Nobara would be the way to go.
+[END R4116]
+
+=== THREAD t3_1yhwis1 | root=R4314 ===
+
+[R4314 P 2026-12-10 parent=- speaker=1]
+TITLE: Limitations of Easy Anti Cheat Kernel
+BODY:
+I have been using CachyOS from around January and I am in Love with Linux Just because of CachyOS.
+    
+      Recently EAC 2.0 support is added in a dedicated CachyOS kernel. I am thinking of using that Kernel as my primary kernel but i am little scared. I just want to know what limitations I will face if I switch to EAC kernel.
+    
+      I do game dev, some self hosting(docker and VMs), Please don't judge me and some vibe coding for my custom tools and applications to make my life easy but i am damm sure that I have never ever touched the kernel part of the Linux. I also Dual Boot windows (Only for Work).
+    
+      So, Can someone please tell me what are the limitation I will face if I make EAC kernel my primary boot kernel.
+    
+        
+      
+      Some of the Things I am worried about are:
+    
+    
+      
+      Will I be able to boot in Different Kernel (by the way secure boot is off currently)
+    
+    
+      
+      Will I be able to boot to windows
+    
+    
+      
+      Will I face any issue with Vibe Coded Stuff (no kernel access).
+    
+    
+      
+      One last thing, Please Don't roast me for Vibe Coding. 99% of my Project are Open Source with AI disclaimer and I don't take credit for any of the code that i have wrote using AI.
+    
+      Edit: Thank you very much everyone for clearing my doubts. I guess Now i only have to switch my Boot manager to Limine (GRUB currently) and follow the CachyOS Documentation for EAC setup.
+[END R4314]
+
+[R4315 C 2026-12-10 parent=UNSPECIFIED speaker=2]
+BODY:
+For me its DKMS. My headset does not work until Cachy signs and ships that with EAC. Its already in the repo. Your other concerns are all good. It'll work. Probably doing the same if thev can include xone-dkms.
+[END R4315]
+
+[R4316 C 2026-12-10 parent=R4315 speaker=1]
+BODY:
+Can you please give me an overview of DKMS, I don't know much.
+[END R4316]
+
+[R4317 C 2026-12-10 parent=R4316 speaker=2]
+BODY:
+Lazy google reponse:
+    
+      "DKMS (Dynamic Kernel Module Support) is a Linux framework that builds and installs kernel modules whose source code is outside the main kernel tree. It can automatically rebuild those modules when you install a new kernel; matching kernel headers are typically required."
+    
+      So with EAC these need to be signed by Cachy to be included.
+[END R4317]
+
+[R4446 C 2026-12-10 parent=R4317 speaker=1]
+BODY:
+ya already done that but thank you for the help.
+[END R4446]
+
+[R4318 C 2026-12-10 parent=UNSPECIFIED speaker=3]
+BODY:
+You can boot a different kernel but not run EAC on it. You need secure boot. You can boot to windows.
+[END R4318]
+
+[R4319 C 2026-12-10 parent=UNSPECIFIED speaker=4]
+BODY:
+As long as all your Kernels are signed for secure boot you can select any of them while booting, you also said secure boot is off so it’ll work anyway.
+    
+      You’ll also be able to boot into Windows, even with Secure Boot, because Microsoft is basically the inventor of Secure Boot itself and provides the keys out of the box.
+    
+      You’ll face some issues if you’re using dkms modules since they need to be turned off for EAC to work. If you’re not using them anyway you’ll get no problems I think.
+[END R4319]
+
+[R4320 C 2026-12-11 parent=UNSPECIFIED speaker=5]
+BODY:
+I'd say keep 2 kernels. It's easier just to do quick reboot into eac kernel than dealing with potential problems of some. But to answer you:
+    
+        
+      
+      Can boot into windows
+    
+    
+      
+      Can change kernels if needed
+    
+    
+      
+      You shouldn't run into problems with AI stuff
+    
+    
+      
+      Will need to enable secure boot tho. And AFAIK virtual box DKMS module is not signed, but am not super kept up on this, so might not be correct on this one
+[END R4320]
+
+[R4321 C 2026-12-10 parent=UNSPECIFIED speaker=6]
+BODY:
+I was wondering the same thing I’m on bazzite but switching over the cachyos because it’s faster os system
+[END R4321]
+
+[R4322 C 2026-12-11 parent=R4321 speaker=7]
+BODY:
+Not really.
+[END R4322]
+
+[R4323 C 2026-12-11 parent=UNSPECIFIED speaker=8]
+BODY:
+For your case I think there is no problem, and from what you're writing, I think you didn't use any dkms. So no problem.
+    
+      Now the one that maybe a problem is the VMs one I think, if I'm remembering right, the eac kernel didn't include qemu. The question is, is your VMs module already upstream in the kernel (no problem at all) or need out of tree module (you can't use it with eac kernel).
+    
+      Anyway, you still can boot other kernel if it indeed happens to you
+[END R4323]
+
+[R4324 C 2026-12-11 parent=UNSPECIFIED speaker=9]
+BODY:
+All your work will run as usual under EAC, as others mentioned you'll turn secure boot on to set it up
+[END R4324]
+
+[R4325 C 2026-12-11 parent=UNSPECIFIED speaker=10]
+BODY:
+You shouldnt notice a difference, secure boot will need to be on. Secure boot wont affect diddly unless you chose grub and missed the extra steps to make it work with secure boot
+[END R4325]
+
+[R4326 C 2026-12-10 parent=UNSPECIFIED speaker=11]
+BODY:
+These questions are quite basic for any AI agent to answer. You know you can do that right?
+[END R4326]
+
+[R4327 C 2026-12-10 parent=R4326 speaker=1]
+BODY:
+Agree but I need opinions from the actual experienced users who use the OS daily. an AI might give me the right answer but AI doesn't use the OS it doesn't know what problems a user can face, not 100%
+[END R4327]
+
+[R4328 C 2026-12-10 parent=R4327 speaker=11]
+BODY:
+Not trying to be derogatory but the answers here are the exact answer the AI would have given you, ngl.
+[END R4328]
+
+=== THREAD t3_1yh28mj | root=R8135 ===
+
+[R8135 P 2026-12-09 parent=- speaker=1]
+TITLE: Linux (or KDE) still have a lot of work to do. Yikes.
+BODY:
+Ok MAYBE it is something just with the Nvidia drivers? But it was fine until I decided I had to make the change to scaling in KDE. It half did it leaving only the original area with wallpaper and clickable for menus and the rest covered by black. Session > log off did nothing so then I did the KB combo to switch to a tty and then switched back and it was fine. Switched to a tty again and back and now just a black screen with mouse cursor and can’t switch to ttys again or anything. I’d treat this just as a one time fluke but it had happened before when I was doing other things a couple weeks ago. Like wtf? I can ssh in and restart the window manager but can’t do anything locally. This is latest fedora.
+[END R8135]
+
+[R8136 C 2026-12-10 parent=UNSPECIFIED speaker=2]
+BODY:
+Since you can still ssh in, this smells like the NVIDIA driver and the Wayland session disagreeing after the scaling change. Check that modesetting is on with: cat /sys/module/nvidia_drm/parameters/modeset. If it says N, run sudo grubby --update-kernel=ALL --args="nvidia-drm.modeset=1", reboot, and see if it repeats. While it is hung, journalctl -b -u sddm and journalctl --user -b -g kwin over ssh should show what kwin choked on.
+[END R8136]
+
+[R8137 C 2026-12-10 parent=R8136 speaker=1]
+BODY:
+So does Wayland kill being able to go into tty sessions now? It also happened changing the refresh rate before. I do t remember X being able to do that back in the day.
+    
+      I do have crashes that show up from KDE Wayland or whatever I am just not looking forward trying to fill it out in bugzilla.
+[END R8137]
+
+[R8138 C 2026-12-10 parent=UNSPECIFIED speaker=3]
+BODY:
+Which GPU and drivers are you using? Both are important to mention, because there's a number of different Nvidia drivers out there, and different GPUs have different levels of support.
+[END R8138]
+
+[R8139 C 2026-12-10 parent=R8138 speaker=1]
+BODY:
+The ones from rpmfusion. Nvidia 5070.
+[END R8139]
+
+[R8140 C 2026-12-10 parent=R8139 speaker=3]
+BODY:
+Do you know the version number of the rpmfusion drivers?
+[END R8140]
+
+[R8225 C 2026-12-10 parent=R8140 speaker=1]
+BODY:
+nvidia-container-toolkit-0:1.20.2-1.x86_64nvidia-container-toolkit-base-0:1.20.2-1.x86_64nvidia-gpu-firmware-0:20261124-1.fc45.noarchnvidia-modprobe-3:620.73.04-1.fc45.x86_64nvidia-persistenced-3:620.73.04-1.fc45.x86_64nvidia-settings-3:620.73.04-1.fc45.x86_64
+[END R8225]
+
+[R8141 C 2026-12-10 parent=UNSPECIFIED speaker=4]
+BODY:
+Gotta love Nvidia.
+[END R8141]
+
+=== THREAD t3_1xkpvu2 | root=R2599 ===
+
+[R2599 P 2026-11-01 parent=- speaker=1]
+TITLE: Issues with migrating to Linux
+BODY:
+Hey everyone!
+    
+      Last month I gave it a try to daily run Linux (specificaly Ubuntu 26.04 LTS) on a secondary laptop I have around to test if its viable to switch my main laptop to it. I expected to have some issues, but not the issues I actually did.
+    
+      Just for background, Im well acquintaied with linux, I use it daily (in WSL) for various tasks at work, so im quite comfortable with the terminal and how the OS works. But daily driving it came with another set of issues that you dont see when using it in terminal-only for work
+    
+      First annoyance. Im lazy I dont want to type my password every time. Not for login, not for anything that required admin/root. Windows hello is a godsent. I can either use face recognition, fingerprint or a 4-digit PIN to login. And if something needs admin rights, its just a popup with YES/NO option. Having to enter my password every time to login after sleep or doing anything that needs sudo in terminal get annoying really fast! Apart from actually setting a 4-digit password (which of course I dont want), is there an alternative to it?
+    
+      Second annoyance. I couldn't make the GPUs switch properly. I have an integrated Intel UHD 620 and a secondary Nvidia MX150. Under windows, the switching just works when I fire a game or something graphics intensive. I can also manually control which app uses which GPU. In (at least the Ubuntu 26.04 LTS) I couldn't make it work that way. The best I managed was to select from the terminal which GPU would be active, reboot that that one worked. But to switch again needed a reboot. Unless im missing something, this just sucks.
+    
+      Third annoyance. Something I didnt expect in the slightest. The latest Ubuntu LTS has moved the diplay manager from X11 to Wayland. And aparently, Wayland does not have any support for screensavers!! From a bit of a digging I did, it does not have any provision that allows screen savers to even exist in any meaningful way! Sorry what??!! Maybe Im the odd one out here, but my PCs at home stay on and I have multiple screensavers that are part of the home decoration. I dont want just an off screen.
+[END R2599]
+
+[R2600 C 2026-11-01 parent=UNSPECIFIED speaker=2]
+BODY:
+On my machines (I have a lot), I always use Luks encryption on the entire drive, that's what I consider my password, and it's not a short password, more like Correct Battery Staple Horse 1472 Inquisition. Some of the machines I don't do anything but browsing with, I can use a USB thumb drive to decrypt Luks
+    
+      Most of the laptops have 'Howdy' installed, that works like Windows Hello, you can authenticate the account and sudo by looking at the camera.
+    
+      Some have a fingerprint reader, you can authenticate and use sudo with a fingerprint scan.
+    
+      You can easily edit sudoers files to not require a password for sudo. You shouldn't do that.
+    
+      You can still run Xscreensaver under Wayland, but you'll need some helper scripts, or when you want them, just start manually.
+[END R2600]
+
+[R2601 C 2026-11-01 parent=UNSPECIFIED speaker=3]
+BODY:
+The login solution is easy, just set up a yubikey and use the key to log in. Windows Hello is pretty much security theater and gives questionable minimal protection in my opinion. You can set up a much stronger setup on Linux.
+[END R2601]
+
+[R2602 C 2026-11-01 parent=R2601 speaker=1]
+BODY:
+Yeah but that means having an extra hw key right? I just want a pin for ease of use instead of a password. I can see having to type my whole password for serious stuff but for login it easier to have the 4 digit pin.
+[END R2602]
+
+[R2603 C 2026-11-01 parent=R2602 speaker=3]
+BODY:
+A pin and a password are the same things though. You can set up the yubikey with a pin if you like.
+[END R2603]
+
+[R2604 C 2026-11-01 parent=UNSPECIFIED speaker=4]
+BODY:
+4-digit PIN to login.
+    
+    
+      I vaguely recall some guides on how to have a normal password AND an alternative PIN.   But i never really looked into them or the limits of the feature.
+    
+      It is possible to set a blank password.  (not a good idea)
+[END R2604]
+
+[R2605 C 2026-11-01 parent=R2604 speaker=1]
+BODY:
+Yeah exactly. I don’t want to compromise on security, I just want the ease of use I’m used to.
+[END R2605]
+
+[R2606 C 2026-11-01 parent=UNSPECIFIED speaker=5]
+BODY:
+You can edit the sudoers file to avoid entering your password all of the time.
+[END R2606]
+
+[R2607 C 2026-11-01 parent=UNSPECIFIED speaker=6]
+BODY:
+Alright, so, liinux isn't for you then.
+    
+      Some of the things you don't like are the things that most would consider linux better, like access escalation, passwords, security, etc.
+    
+      You essentially want linux to be a clone of windows and have zero trade offs.
+    
+      The screen saver issue is silly at best. If you can't move past that, then Linux isn't ever going to make you happy. It almost sounds troll-ish.
+    
+      "I need a screen saver as art in my home.." Dude what?
+    
+      Just use windows if that's what works for you.
+[END R2607]
+
+[R2608 C 2026-11-01 parent=R2607 speaker=1]
+BODY:
+Of course I want the ease of use I’m used to, isn’t that the point? And of course I don’t want to give up on features I’m used to.
+    
+      If Linux wants to attract more uses, they should have at least feature parity with window/Mac to make it attractive.
+[END R2608]
+
+[R2609 C 2026-11-01 parent=UNSPECIFIED speaker=7]
+BODY:
+For 2, you can run individual programs with the environment variables __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia __VK_LAYER_NV_optimus=NVIDIA_only to have it run on the NVIDIA GPU instead. Make sure you have the proprietary NVIDIA drivers installed (specifically nvidia-driver-580).
+    
+      For 3, you can use xscreensaver, but on Wayland, it does not lock your screen. It basically just displays an animation when your PC is idle. GNOME also doesn't support the protocols needed for it to work, so you'll have to use one of the compositors that support the idle protocol here instead.
+https://wayland.app/protocols/ext-idle-notify-v1#compositor-support
+[END R2609]
+
+[R2610 C 2026-11-01 parent=UNSPECIFIED speaker=8]
+BODY:
+Not having a password makes any software able to modify your entire system, which is a supreme security risk.
+    
+      Just use a simple password: raredude
+    
+      Use the dGPU for everything: https://gitlab.com/es20490446e/prime-all
+    
+      Screensavers can exist on Wayland, because they are just a regular window. Maybe they require a bit of manual tweaking for launching them, in the form of systemd service.
+https://gitlab.com/es20490446e/prime-all
+[END R2610]
+
+[R2611 C 2026-11-01 parent=UNSPECIFIED speaker=9]
+BODY:
+Assuming your threat model is not concerned about evil maid style local attacks you can set a 4 digit pin as a PW. I have used one in Linux for over 25 years now. For me I just have to keep my kids out and they have their own Linux machines. 
+    
+      You should never allow remote access such as via SSH via PW anyway, ED25519 keys instead.
+[END R2611]
+
+[R2612 C 2026-11-01 parent=UNSPECIFIED speaker=10]
+BODY:
+It is my understanding that your first issue can be addressed with a Yubikey. Both login and sudo.
+    
+      https://linuxvox.com/blog/yubikey-linux/
+    
+      I can't advise on the second issue.
+    
+      For the last it seems it is possible with a bit of DIY.
+    
+      https://circuitshelter.com/posts/run-custom-screensaver-on-modern-gnome-desktops/
+    
+      It seems the Wayland developers or the Gnome developers or both made this silly decision for everyone.
+https://linuxvox.com/blog/yubikey-linux/
+https://circuitshelter.com/posts/run-custom-screensaver-on-modern-gnome-desktops/
+[END R2612]
+
+[R2613 C 2026-11-01 parent=UNSPECIFIED speaker=11]
+BODY:
+I scanned your message for "NVIDIA" and there's where I stopped reading.
+[END R2613]
+
+=== THREAD t3_1ulbkdl | root=R7180 ===
+
+[R7180 P 2026-07-02 parent=- speaker=1]
+TITLE: PSA: Secure and consistent fingerprint login solution for Linux
+BODY:
+I have been going in circles trying to find a secure fingerprint authentication for Linux which works with fprintd. Needless to say, finding a good one from reputed brand is hard, especially in a small laptop-friendly form factor. At last, I found https://www.amazon.com/dp/B0H2GRH9CD
+    
+      This is not exactly a fingerprint device but it's a bio FIDO2 key which works well with pam_u2f on nearly all Linux systems (Fedora/Arch/Cachy/Ubuntu/Debian and friends). With this, the fingerprint is scanned and saved in the device itself while U2F is used to authenticate with PAM. This is far more secure, with the bonus benefit of being able to use it to authenticate with banking and various online accounts.
+[END R7180]
+
+[R7181 C 2026-07-02 parent=UNSPECIFIED speaker=2]
+BODY:
+Nearly all Linux systems list is missing Debian derivatives.
+[END R7181]
+
+[R7182 C 2026-07-03 parent=R7181 speaker=1]
+BODY:
+Added, i am fairly certain i tested on ubuntu at one point. Given that pamu2f is widely supported, no reason for it to not work on debian and children/friends.
+[END R7182]
+
+[R7183 C 2026-07-02 parent=UNSPECIFIED speaker=3]
+BODY:
+I've never felt that fingerprint auth was all that great of an idea when used as the only source of auth. Now if used along side other things like a password or pin, then it is useful like a FIDO2 key or TOTP.
+    
+      The other downside of fingerprints is that you can't change them.
+[END R7183]
+
+[R7184 C 2026-07-02 parent=R7183 speaker=1]
+BODY:
+It's ok to think that but most folks aren't in this boat. Nearly all operating systems have secure fingerprint login and it's a tradeoff between convenience and security. Fido2 certified bio  keys are very secure in general as they are brute-force proof and on chip fingerprint storage is arguably much more secure than a using a fingerprint sensor from questionable brand.
+    
+      Since this is fido2 key, you can also enforce pin login via pam config.
+[END R7184]
+
+[R7185 C 2026-07-02 parent=R7183 speaker=4]
+BODY:
+The other downside of fingerprints is that you can't change them.
+    
+    
+      Most humans have 10 to choose from...
+[END R7185]
+
+[R7186 C 2026-07-02 parent=R7185 speaker=3]
+BODY:
+If you are going that way, you are missing 10 others.
+    
+      With how many data breaches there have been and will be, 10 or 20 is not enough.
+[END R7186]
+
+[R7187 C 2026-07-03 parent=R7185 speaker=5]
+BODY:
+I bet you scrotal prints are unique
+[END R7187]
+
+[R7188 C 2026-07-04 parent=R7185 speaker=6]
+BODY:
+It is more fundamental than that and goes to the heart of why biometric tokens should never be used as primary security factors.
+    
+      While your fingerprints, face, eyes or even DNA are unique to you they are in no way exclusive to you. You leave multiple copies of them everywhere you go, on sufaces, cameras, even your shedding skin. That means anyone can compromise them and as you are unable to change them you are fsckd. 
+    
+      So no. Biometric authentication should never be used as a primary security factor. If you must use it, use it in combination with others like something you posses and something you know.
+[END R7188]
+
+[R7189 C 2026-07-02 parent=R7183 speaker=7]
+BODY:
+Of the three factors, bio is universally considered the worst.
+[END R7189]
+
+[R7190 C 2026-07-03 parent=R7183 speaker=8]
+BODY:
+There are a variety of ways to make fingerprints secure, useful and convenient, the trick is having it unlock a second password, that can be weaker, combined with strict enforcable lockouts.
+    
+      For example a normal secure long password, and as a secondary primary for ease of access a fingerprint and pick an emoji. Easy to remember and quick to access, gated behind fingerprint. But it needs a strict lockout, one or two guesses before only the normal full password is accepted. Using just the fingerprint and emoji is sufficient for login. Of course the password thats unlocked can be anything and as complex as desired, but too much defeats the purpose.
+    
+      Most desktop hardware could achieve the lockout and offline attack resistance by mixing in TPM operations. Dont know of any existing foss software that implements this though.
+    
+      Its a niche threat model that needs to protect against an attacker )with your physical device )with your finger or otherwise able to fool the sensor )with the password/emoji your fingerprint unlocks access to
+[END R7190]
+
+[R7191 C 2026-07-02 parent=UNSPECIFIED speaker=9]
+BODY:
+I wish Gnome would just disable fingerprint on first login instead of logging in and making you enter your password for your keychain. Other than that, fingerprint just works on Fedora Workstation with a reader that supports linux. It's great as a second authentication method and works well for sudo and pkexec.
+[END R7191]
+
+[R7192 C 2026-07-03 parent=UNSPECIFIED speaker=10]
+BODY:
+Last time I used it in ubuntu, even if it authed you into a session, it still wanted the password anytime you performed a user level action.
+    
+      But maybe I had it set up wrong.
+[END R7192]
+
+[R7193 C 2026-07-04 parent=R7192 speaker=1]
+BODY:
+that's a gnome keyring issue and solutions are scarce. Simplest one is to disable password on keyring (less secure). I don't save anything sensitive in keyring because all my passwords are in bitwarden anyway. I just disable keyring usage for chrome/firefox.
+[END R7193]
+
+[R7194 C 2026-07-19 parent=UNSPECIFIED speaker=11]
+BODY:
+Why not use Yobikey instead
+[END R7194]
+
+[R7195 C 2026-07-20 parent=R7194 speaker=1]
+BODY:
+what happen when laptop is stolen with yubikey attached OR how fun is it to insert yubikey everytime? This is plug in and forget it and your laptop can't be unlocked if stolen.
+[END R7195]
+
+[R7196 C 2026-10-16 parent=UNSPECIFIED speaker=12]
+BODY:
+This might not be the most wonderful answer to this problem, but:I have a fingerprint sensor which has no support, so I decided to play a bit with gemini and gpt and tried to let them work out the fingerprint sensor
+    
+      and.. it worked!
+    
+      You can find everything on this repohttps://github.com/pierspad/REA-FS
+    
+      Let them work and barely fix them when they get stuck.
+    
+      I got my synaptics 06cb:00dc working in less than a day and I was starting from scratch (the "quality" of the LLM you use might be crucial to find a proper solution)
+    
+      feel free to send PRs if you find anything else interesting/useful to RE it more quickly
+https://github.com/pierspad/REA-FS
+[END R7196]
+
+[R7197 C 2026-07-02 parent=UNSPECIFIED speaker=13]
+BODY:
+My fingers aren't secure enough, so I use my penis.
+[END R7197]
+
+[R7198 C 2026-07-02 parent=R7197 speaker=14]
+BODY:
+True. No one will ever get a hold of that.
+[END R7198]
+
+[R7199 C 2026-07-02 parent=R7197 speaker=15]
+BODY:
+I can't imagine the inconvenience of having to whip out your dong every time you want to unlock your laptop on a train though.
+[END R7199]
+
+[R7200 C 2026-07-03 parent=R7199 speaker=16]
+BODY:
+"Relax everyone, it's for Pam"
+[END R7200]
+
+[R7201 C 2026-07-02 parent=MISSING:t1_ov31orx speaker=1]
+BODY:
+try this one, you won't be disappointed. Configuring pam_u2f is quite well documented. This fido2 bio key is a good buy even from securing online accounts perspective, it being a great fingerprint login solution is just an awesome addon.
+[END R7201]
+
+[R7202 C 2026-07-02 parent=MISSING:t1_ov31orx speaker=17]
+BODY:
+I have a box of 05ba:000a's (DigitalPersona, Inc. Fingerprint Reader) and I've given them out to family and friends to use on Linux and Windows. I love mine - always use it for login and sudo.
+    
+      I note though that its driver needs to be installed manually on Windows
+[END R7202]
+
+[R7203 C 2026-07-02 parent=MISSING:t1_ov31orx speaker=18]
+BODY:
+The one on my T14 just worked. Was very surprised on how simple it was.
+[END R7203]
+
+[R7204 C 2026-07-02 parent=R7203 speaker=19]
+BODY:
+Mine is very hit or miss (T14 Gen 7). Sometimes it'll recognize my fingerprint, sometimes I have to type in my password.
+[END R7204]
+
+=== THREAD t3_16a5yu1 | root=R7506 ===
+
+[R7506 P 2023-09-04 parent=- speaker=1]
+TITLE: Looking for a solution to use the fingerprint sensor instead of passwords in the terminal (for sudo, etc.)
+BODY:
+I've seen people talk about being able to use fingerprints to login, but I intend to use that instead of entering passwords in terminal prompts. Is that possible?
+[END R7506]
+
+[R7507 C 2023-09-04 parent=UNSPECIFIED speaker=2]
+BODY:
+Find a PAM module for your sensor
+    
+      Maybe https://wiki.archlinux.org/title/Fprint
+    
+      Where are you working anyway, fort knox?
+    
+      It's so much easier to give yourself NOPASSWD in sudoers
+https://wiki.archlinux.org/title/Fprint
+[END R7507]
+
+[R7508 C 2023-09-05 parent=R7507 speaker=3]
+BODY:
+No, don't do that! Using a password is a basic security protection against problems such as malware, hacking, mistakes, or a poorly-written script. Giving yourself unlimited NOPASSWD is a huge security violation of the security model in Linux.
+[END R7508]
+
+[R7509 C 2023-09-05 parent=R7508 speaker=4]
+BODY:
+If malware can run as my user I've already lost.
+    
+      I don't give a shit about my system configs, I definitely give a shit about my documents.
+[END R7509]
+
+[R7589 C 2023-09-05 parent=R7509 speaker=5]
+BODY:
+This is a shit take. Yes you don't want your documents compromised, but you also don't want something malicious hanging out in your system undetected and you don't want to be a vector for someone to laterally traverse your network. It's better to see evidence of blocked access attempts in your logs as malware pokes around than to go ahead and give it the keys to the kingdom.
+[END R7589]
+
+[R7590 C 2023-09-05 parent=R7509 speaker=3]
+BODY:
+Well, it's up to you. Ensure that you excellent backups including long-term incremental ones (which everyone should do anyway) for the day when you go, "Oops!"
+[END R7590]
+
+[R7510 C 2023-09-04 parent=R7507 speaker=1]
+BODY:
+Nah, I do not want to disable password prompts, and yes Fprintd seems to be the answer.
+https://fprint.freedesktop.org
+[END R7510]
+
+[R7511 C 2023-09-05 parent=R7507 speaker=1]
+BODY:
+I made massive progress with Fprintd, and I have the below contents in a few files under /etc/pam.d:
+    #%PAM-1.0
+
+auth            required        pam_securetty.so
+auth            requisite       pam_nologin.so
+auth            include         system-local-login
+account         include         system-local-login
+session         include         system-local-login
+      This works great with sudo and su, but for i3lock, it starts with a regular password prompt, and then accepts a fingerprint scan. Is there anything I'm missing there?
+[END R7511]
+
+[R7512 C 2023-09-05 parent=R7511 speaker=6]
+BODY:
+It will work for any prompt. Just that i3lock doesn't have any code to deal with fingerprints. But as long as it works, it works. Programs dont need to know how they authenticate, PAM does that for them.
+[END R7512]
+
+[R7513 C 2023-09-05 parent=R7507 speaker=7]
+BODY:
+Malware: "Hello there!"
+[END R7513]
+
+[R7514 C 2023-09-04 parent=UNSPECIFIED speaker=8]
+BODY:
+c'mon, i just did a search using the words "fingerprint for sudo"
+    
+      https://askubuntu.com/questions/1015416/use-fingerprint-authentication-not-only-for-login
+https://askubuntu.com/questions/1015416/use-fingerprint-authentication-not-only-for-login
+[END R7514]
+
+[R7515 C 2023-09-04 parent=R7514 speaker=1]
+BODY:
+Yeah, I came across that before posting this question here. I do not use Ubuntu, nor do I use Gnome. It appeared that the only answer over there was very specific to both.
+[END R7515]
+
+[R7516 C 2023-09-04 parent=R7515 speaker=8]
+BODY:
+what do you use ?
+[END R7516]
+
+[R7591 C 2023-09-04 parent=R7516 speaker=1]
+BODY:
+I use a relatively lightweight setup with Void Linux and i3wm running on X11 with an absolutely controlled set of software packages.
+    
+      Fprintd seems to be showing some hope. I'll keep progressing and report back here.
+https://github.com/myTerminal/dotfiles/blob/master/.setup/docs/install-void.md
+https://github.com/myTerminal/dotfiles/blob/master/.setup/forge-config.lisp
+https://fprint.freedesktop.org
+[END R7591]
+
+[R7517 C 2023-09-05 parent=UNSPECIFIED speaker=9]
+BODY:
+Well, read the freakin manual then.
+    
+      The arch wiki entry is literally the third search result for me.
+    
+      https://letmegooglethat.com/?q=linux+sudo+fingerprint+
+https://letmegooglethat.com/?q=linux+sudo+fingerprint+
+[END R7517]
+
+=== THREAD t3_1jxbxtc | root=R7441 ===
+
+[R7441 P 2025-04-12 parent=- speaker=1]
+TITLE: Linux and fingerprint sensor
+BODY:
+Biometrics is a great tool to have in the modern day digital life. Most of the high end laptops comes with FP sensor. I know some of our base consider it a luxury. But I consider it a convenience.
+    
+      What are the best distros and laptops with good FP support? Why does linux give so little importance to FP sensor? How long will it take for Linux has default support for FP sensor?
+[END R7441]
+
+[R7442 C 2025-04-12 parent=UNSPECIFIED speaker=2]
+BODY:
+How long will it take for Linux has default support for FP sensor? Why does linux give so little importance to FP sensor?
+    
+    
+      Most sensors manufactureres don't have linux drivers for most of their sensors.
+    
+      
+      What are the best distros and laptops with good FP support?
+    
+    
+      Gnome supports it, KDE too. So not sure what the question is about.
+    
+      As for laptops, it's down to the individual sensor. You must do your homework.
+    
+      
+      But I consider it a convenience.
+    
+    
+      That's a personal thing. On linux, it's a nuisance as you have to move your hand of the keyboard/mouse. I guess for the casual user it's fine, but for productivity it's a pain. I disabled mine the first month after I got my first ThinkPad with a supported sensor (7 years ago now). I manage a number of laptops for our users, eventually they all had them disabled.
+[END R7442]
+
+[R7443 C 2025-04-12 parent=R7442 speaker=3]
+BODY:
+I can agree with that. My job gave me a laptop with a fingerprint sensor, but since it's docked most of the time, I never even use the thing.
+[END R7443]
+
+[R7444 C 2025-04-14 parent=UNSPECIFIED speaker=4]
+BODY:
+using Linux on the laptop seems like the actual anti-pattern here. Keep linux on your server, use a standard laptop or MacBook as your local laptop, log into the remote Linux server over ssh, etc., you can still use the local auth method of your choice with full support from the OS (Windows, macOS). This seems like a better solution. Not really any point of having Linux on your laptop.
+[END R7444]
+
+[R7445 C 2025-04-16 parent=R7444 speaker=1]
+BODY:
+You are bonkers. I have been on linux desktop for 10+ years. It is fast, stable and very fun to use.
+[END R7445]
+
+[R7446 C 2025-04-12 parent=UNSPECIFIED speaker=5]
+BODY:
+My Lenovo laptop has a fingerprint sensor but unfortunately I can't use it because it's a proprietary sensor made by Lenovo with only a driver with a closed source code for windows, the fingerprint depends on the manufacturer of the device if they want to support Linux.
+    
+      All the distros are the same in the fingerprint sensor world, what makes the difference is the desktop environment like GNOME or KDE plasma if it supports the gui to handle it
+    
+      Edit: fprint is a program used to enable the FP sensor if it's supported https://wiki.archlinux.org/title/Fprint There is a list of supported and unsupported FP sensor
+https://wiki.archlinux.org/title/Fprint
+[END R7446]
+
+[R7447 C 2025-04-12 parent=R7446 speaker=6]
+BODY:
+KDE doesn’t seems to support login with fingerprint. Tried it month ago so I switched to gnome.
+[END R7447]
+
+[R7448 C 2025-04-12 parent=R7447 speaker=7]
+BODY:
+SDDM does have some issues with login, but KDE's lock screen works perfectly
+[END R7448]
+
+[R7490 C 2025-04-12 parent=R7448 speaker=6]
+BODY:
+Oh I misunderstood the concept. Thx.
+[END R7490]
+
+[R7449 C 2025-04-12 parent=R7447 speaker=5]
+BODY:
+https://wiki.archlinux.org/title/SDDM#Using_a_fingerprint_reader
+https://wiki.archlinux.org/title/SDDM#Using_a_fingerprint_reader
+[END R7449]
+
+[R7491 C 2025-04-12 parent=R7449 speaker=6]
+BODY:
+Good to know. But it freezes the screen back then so I had to install another Desktop Environment from another tty. I was trying to make it functional ASAP.
+[END R7491]
+
+[R7450 C 2025-04-12 parent=UNSPECIFIED speaker=8]
+BODY:
+There's not many Linux machines sold with this function that I can think of, but pretty sure Dell has put out a few.
+    
+      I would consult the Linux Vendor Firmware Service to point you in the right direction. This is a case of 'you will have to buy a Linux machine if you want that functionality', Windows machines are not going to be supported, they never are for this type of hardware, its all, worryingly for bio metrics, proprietary and closed source.
+[END R7450]
+
+[R7451 C 2025-04-12 parent=R7450 speaker=9]
+BODY:
+My Dell Vostro from about 3 years ago has a supported sensor, but I believe the XPS13 of the same era had a different, unsupported sensor, so it really varies model by model with Dell, and it's probably quite hard finding the detail ahead of purchase.  It wasn't a deal breaker for me, though happy to have it.
+[END R7451]
+
+[R7452 C 2025-04-12 parent=MISSING:t1_mmpjtln speaker=10]
+BODY:
+Worth noting some are SPI (if not most).
+[END R7452]
+
+[R7453 C 2025-04-12 parent=UNSPECIFIED speaker=11]
+BODY:
+Framework with Fedora or Ubuntu work great. They have drivers and firmware and all for it on Linux.
+    
+      Many also run Arch or other distros but Fedora and Ubuntu are officially supported by framework.
+[END R7453]
+
+[R7454 C 2025-04-12 parent=UNSPECIFIED speaker=12]
+BODY:
+So from a remote PC through SSH / samba / PuTTY, we don't even talk anymore.
+    
+      It hadn't crossed my mind to use the fingerprint code, but it would be a real convenience.
+    
+      I don't know if they are as vulnerable to an attack as written keys.
+    
+      Double verification would also be interesting, a short password and SMS from the mobile phone.
+[END R7454]
+
+[R7455 C 2025-04-12 parent=UNSPECIFIED speaker=13]
+BODY:
+I use the fingerprint sensor in my ThinkPad without problems with Linux Mint.
+    
+      Had to do some setup just because of the encrypted home folder, but the hardware worked without problems.
+[END R7455]
+
+[R7456 C 2025-04-12 parent=UNSPECIFIED speaker=14]
+BODY:
+Another thinkpad user.  I use ubuntu, the fingerprint scanner just worked right out of the box.  Its not as accurate/consistent as the one on my phone but its a nice convenience .
+[END R7456]
+
+[R7457 C 2025-04-12 parent=UNSPECIFIED speaker=15]
+BODY:
+Mint usually supports the major brands now.. but no to 4 years ago..MX, well not so good.. it has to be a major brand and in the Debian library.
+[END R7457]
+
+=== THREAD t3_vty1i6 | root=MISSING ===
+
+[R7126 C 2022-07-08 parent=UNSPECIFIED speaker=1]
+BODY:
+no and if you google around, you'll find a hardware list were basically none of them are supported. we're slowly getting software support but last I checked, there's no hardware for it.
+    
+      there might be a bit of unicorn hardware out there but I doubt it's anything manufacturers will build into their gear.
+    
+      it'd be nice though. my laptop has a sensor I'd like to use at some point.
+    
+      I think even the arch wiki has a page on possibly getting something working... maybe. if you're lucky. :/
+    
+      have fun.
+[END R7126]
+
+[R7128 C 2022-07-08 parent=R7126 speaker=2]
+BODY:
+Use a better search like Bing or duckduckgo next time.  googol sucks and was never any good.
+[END R7128]
+
+[R7129 C 2022-07-08 parent=R7128 speaker=3]
+BODY:
+Duckduckgo is okay but Bing has 500 ads you have to scroll past until you get maybe 2 Results.
+[END R7129]
+
+[R7127 C 2022-07-08 parent=MISSING:t1_ifb9x6y speaker=1]
+BODY:
+too expensive for a reader. I'd rather use the one in my laptop or a ubikey.
+[END R7127]
+
+[R7130 C 2022-07-08 parent=UNSPECIFIED speaker=4]
+BODY:
+I recently checked that as well and there was this website... Linuxhardware? lemme look for it.
+    
+      maybe it knows:
+    
+      https://linux-hardware.org/index.php?id=usb:06cb-00df
+    
+      ok I think it's not really a list, but you can look up fingerprint sensors in there to see if they have support, like I did (the link shows you one I have checked).
+    
+      not 100% what you were looking for, but might still help
+https://linux-hardware.org/index.php?id=usb:06cb-00df
+[END R7130]
+
+[R7131 C 2022-07-08 parent=UNSPECIFIED speaker=5]
+BODY:
+Nope.  Yubikey
+[END R7131]
+
+[R7132 C 2023-04-10 parent=R7131 speaker=6]
+BODY:
+How is Yubikey secure? Anyone can touch the yubikey to sign in since it's not using biometrics
+[END R7132]
+
+[R7133 C 2022-07-08 parent=MISSING:t1_ifa8n7m speaker=7]
+BODY:
+Neither are passwords.
+https://xkcd.com/538/
+[END R7133]
+
+[R7134 C 2022-07-08 parent=MISSING:t1_ifa8n7m speaker=8]
+BODY:
+That’s a valid disclaimer , but trying biometrics in Linux is not without its merits. Realistically if the user faced such a difficult fate of dismemberment of death they obviously are not using Pop or asking questions on Reddit.
+[END R7134]
+
+[R7135 C 2022-07-08 parent=UNSPECIFIED speaker=9]
+BODY:
+never tried it but Yubikey have their bio which claims linux, windows and osx support:  https://www.yubico.com/products/yubikey-bio-series/
+https://www.yubico.com/products/yubikey-bio-series/
+[END R7135]
+
+[R7136 C 2022-07-08 parent=R7135 speaker=10]
+BODY:
+I know yubikey has a very good reputation in the business but the fact it's proprietary stuff...
+    
+      I prefer opensource stuff nitrokey.
+[END R7136]
+
+[R7137 C 2022-07-08 parent=UNSPECIFIED speaker=11]
+BODY:
+Not USB, but the finger print readers in many of the newer Thinkpads work in Linux. Though take "work" with a grain of salt. It fails to match my fingerprint about 75% of the time, making it more trouble than it's worth. Especially since if you have fprint authentication enabled, you have to attempt using your fingerprint 3 times or wait for it to time out before you can even attempt to try another authentication method.
+    
+      It's weird though, as I occasionally dual-boot into Windows, and the same reader works nearly 100% of the time. So it's not just the hardware support/driver, but the reader software itself also needs work. I use Fedora 36 if it matters. I haven't tested on other distros.
+[END R7137]
+
+[R7138 C 2022-07-08 parent=R7137 speaker=12]
+BODY:
+It's weird though, as I occasionally dual-boot into Windows, and the same reader works nearly 100% of the time.
+    
+    
+      Now the fingerprint readers on Thinkpads can have very different support depending on the model in your Thinkpad, but some can have two different options for handling fingerprint matching in linux. I have a slightly older Thinkpad and at least one driver option for the reader, the one I use, can do more reliable matching if fingerprints are registered in windows. Then it's done within the reader's chip. Iirc a different driver option did not have the ability to do that.
+    
+      So it can be worth searching if there are other options within your driver or other drivers that have better abilities. I believe I discovered my better driver by searching github for my model reader chip.
+    
+      It's a pain that it's not easier and overall better. Especially with Thinkpads that are supposed to (or use to) have better linux support than some others.
+[END R7138]
+
+[R7139 C 2022-07-08 parent=R7138 speaker=11]
+BODY:
+Thanks, I'll check it out.
+[END R7139]
+
+[R7140 C 2022-07-08 parent=UNSPECIFIED speaker=13]
+BODY:
+I have a Dell Latitude laptop with a fingerprint sensor on it. I haven't tried linux on it yet, so I can't tell you if it works. I'll definitely give it a try though.
+[END R7140]
+
+[R7141 C 2022-07-08 parent=UNSPECIFIED speaker=14]
+BODY:
+Long, very long ago, I used PreciseBiometrics fingerprint readers. They support Linux.
+[END R7141]
+
+[R7142 C 2022-07-08 parent=UNSPECIFIED speaker=15]
+BODY:
+Not sure, but FIDO U2F works on Linux. They are the same as YubiKey, but it's a standard. Not as good as a fingerprint scanner, but it can add some extra security (especially if you put it on a keychain and keep it with you).
+[END R7142]
+
+=== THREAD t3_1dje9nn | root=R7395 ===
+
+[R7395 P 2024-06-19 parent=- speaker=1]
+TITLE: My L14, with working fingerprint reader on Linux
+EXTERNAL: https://www.reddit.com/gallery/1dje9nn
+BODY:
+
+[END R7395]
+
+[R7396 C 2024-06-19 parent=UNSPECIFIED speaker=2]
+BODY:
+How sad is it that we celebrate when the basic functions of our laptops acutally work. Still love Linux though........
+[END R7396]
+
+[R7397 C 2024-06-19 parent=UNSPECIFIED speaker=3]
+BODY:
+how did you get the fingerprint sensor to work ?? I can't make mine work on my T480s
+[END R7397]
+
+[R7398 C 2024-06-19 parent=R7397 speaker=1]
+BODY:
+See my other comment. Edit: Archwiki has some info, and it looks like you may also be able to replace your fingerprint reader with a Synaptics Prometheus like I did. https://wiki.archlinux.org/title/Lenovo_ThinkPad_T480s
+https://wiki.archlinux.org/title/Lenovo_ThinkPad_T480s
+[END R7398]
+
+[R7399 C 2024-06-19 parent=MISSING:t1_l9b9zuu speaker=1]
+BODY:
+Seems to work 99% of the time so far. Very fast, way better than my phone. Yet to see how it works long term or when my fingers are wet or cold etc.
+[END R7399]
+
+[R7400 C 2024-06-19 parent=UNSPECIFIED speaker=1]
+BODY:
+I bought this L14 Gen 1 for only $150 NZD off Facebook Marketplace with AMD Ryzen 5 PRO 4650U, 16Gb mixed speed RAM and a 256GB NVME SSD. (I think they're probably worth $500 - 700 NZD in working condition). It had a very unreliable bottom left touchpad clicker, and an intermittent fan error on startup, mostly when on battery.
+    
+      I removed and opened up the touchpad, cleaning the button contacts and bending the metal a bit (it's not really a button, just some metal that contacts a pad on the PCB). That fixed the touchpad problem. And then reconnecting the fan cable seemed to fix that problem. I also went and put new thermal paste on the CPU.
+    
+      I upgraded the RAM to 64GB DDR4-3200 from AliExpress ($200 NZD) and installed a SK hynix Gold P31 2TB SSD from Amazon ($200 NZD).
+    
+      The fingerprint reader didn't work in Linux. It was showing up on lsusb as 06cb:00be. This is a Synaptics Tudor Fingerprint Reader. It is possible to get this working with the synaTudor project by Popax21, but it'a a bit of an involved process requiring different versions of fprintd etc, and I had trouble getting all the correct versions compiled and installed. https://www.reddit.com/r/Ubuntu/comments/1185rx6/got_synaptic_fp_scanner_synaptics_06cb00be/
+    
+      I instead opted to buy a Synaptics Prometheus fingerprint reader, which has the USB device ID of  06cb:00bd. Unlike the Tudor devices, this one has been supported out of the box for a while. It's the same reader used in many other thinkpads like T590, P53S, T495, T495S, T15, T14, T14S, P14S. There's a few versions that have the same shape PCB, but some of them have an LED on the underside (semicircle shape) and some including a transparent plastic "light pipe". I think these are probably for another model with a hole above the reader to allow you to see the light. There's also a few different models with different colours.
+    
+      The one I bought is: https://www.aliexpress.com/item/1005006735205953.html
+    
+      An example of the one with the LED is this: https://www.aliexpress.com/item/1005007113713924.html
+    
+      Installing it was pretty easy, I removed the battery, small USB daughter board, all the screws around the NVME SSD, and I was able to lift up the motherboard enough to access it without removing the motherboard completely. You need to pry off the little metal cover using a screwdriver or pick on the right side. And then you can lift up the fingerprint reader from the front and pull it out.
+    
+      After installing the new fingerprint reader, I had to go to the Gnome software centre (I'm using Fedora 40 with Gnome 46) and under updates, update the firmware for Synaptics Prometheus Fingerprint Reader and Prometheus Fingerprint Reader Configuration. You can also do this manually using fwupd as per the Arch Wiki: https://wiki.archlinux.org/title/Lenovo_ThinkPad_T14_(AMD)_Gen_1#Fingerprint_sensor
+    
+      As soon as I updated the firmware, I was able to go to Settings > Users and see a fingerprint login option. I enrolled some fingerprints, and it worked immediately. It seems to work really well IMO.
+    
+      The only thing that doesn't work is the camera, and not sure if it's a hardware or software issue yet. I think it should be fully supported. It shows up, but when I try to access it with any application, the application will show a black feed and crash.
+https://www.reddit.com/r/Ubuntu/comments/1185rx6/got_synaptic_fp_scanner_synaptics_06cb00be/
+https://www.aliexpress.com/item/1005006735205953.html
+https://www.aliexpress.com/item/1005007113713924.html
+https://wiki.archlinux.org/title/Lenovo_ThinkPad_T14_(AMD)_Gen_1#Fingerprint_sensor
+[END R7400]
+
+[R7401 C 2025-06-06 parent=R7400 speaker=4]
+BODY:
+I wanted to make my fingerprint sensor work, tried a lot of different things and nothing worked. Your post saved the day! Btw your link to aliexpress still works, Im buying it right now
+[END R7401]
+
+[R7402 C 2025-08-09 parent=R7400 speaker=5]
+BODY:
+Hi, do you remember the part number or FRU for the one with LED? The auction has ended and there is no way to know
+[END R7402]
+
+[R7403 C 2025-08-14 parent=R7402 speaker=1]
+BODY:
+01AY940, 01AY941, 01LW329, SC50F54350https://www.aliexpress.com/item/1005008562126763.htmlhttps://www.aliexpress.com/item/1005008558100973.html
+https://www.aliexpress.com/item/1005008562126763.html
+https://www.aliexpress.com/item/1005008558100973.html
+[END R7403]
+
+[R7485 C 2025-08-14 parent=R7403 speaker=5]
+BODY:
+Thank you!
+[END R7485]
+
+[R7404 C 2026-01-17 parent=R7400 speaker=6]
+BODY:
+so I bought the reader that you linked to (the one without an LED), but after installing it I found that it  shows up as Tudor (06cb:00be), same as the one that came with the machine. In fact, it looks almost identical to what I pulled out, even down to the markings. I’m also not getting any options to update the firmware  .
+https://preview.redd.it/my-l14-with-working-fingerprint-reader-on-linux-v0-dwp1hh6qczdg1.jpeg?width=1827&format=pjpg&auto=webp&s=e227ed4757a51c6c04af84a6bfd551569c8b95fb
+[END R7404]
+
+[R7405 C 2024-06-19 parent=UNSPECIFIED speaker=7]
+BODY:
+My X395 fingerprint reader also works under Linux as well as the T440p one. Only dumb thing is when logging in I have to first press enter and then scan (current Kubuntu LTS). But I can get used to that. Had troubles with X220 thought so I don't use it on that.
+[END R7405]
+
+[R7406 C 2024-06-20 parent=UNSPECIFIED speaker=8]
+BODY:
+FWIW, the standard reader works on my L13 with Linux Mint. Also works fine with Windows 11, as does the facial recognition.
+    
+      I used fprintd, and more or less followed the guide at https://forums.linuxmint.com/viewtopic.php?t=408129
+https://forums.linuxmint.com/viewtopic.php?t=408129
+[END R7406]
+
+[R7407 C 2024-06-20 parent=R7406 speaker=1]
+BODY:
+Is yours also a Synaptics Tudor (06cb:00be)?
+[END R7407]
+
+[R7408 C 2024-06-20 parent=R7407 speaker=8]
+BODY:
+Guess not; seems like I have this, from lsusb:
+    
+      Bus 003 Device 004: ID 06cb:00bd Synaptics, Inc. Prometheus MIS Touch Fingerprint Reader
+[END R7408]
+
+[R7487 C 2024-06-20 parent=R7408 speaker=1]
+BODY:
+Yep, that's the one which I replaced mine with. It looks like some models of L13 came with the Tudor like the L14
+[END R7487]
+
+[R7409 C 2024-06-20 parent=R7407 speaker=8]
+BODY:
+running lsusb, I get
+    
+      ID 06cb:00bd Synaptics, Inc  Prometheus MIS Touch Fingerprint Reader
+[END R7409]
+
+[R7410 C 2025-06-16 parent=UNSPECIFIED speaker=4]
+BODY:
+I know its old topic, but I bought fingerprint reader with ID 06cb:00bd which should work without, but it just does not want to cooperare in both linux and windows. What is weird imo, it is recognised in Windows but no matter which driver I try it does not work (error 43). I previously had goodix one and it was fine on windows. Am I doing something wrong or maybe it is broken or sth (bought from aliexpress)?
+[END R7410]
+
+[R7411 C 2025-06-18 parent=R7410 speaker=1]
+BODY:
+Did you remember to update the fingerprint reader firmware?
+[END R7411]
+
+[R7412 C 2025-06-18 parent=R7411 speaker=4]
+BODY:
+I tried with fwupgmgr (there was update available) but it ended up with error 'failed to write-firmware: error status: 0x5ae'
+[END R7412]
+
+[R7486 C 2025-06-18 parent=R7412 speaker=1]
+BODY:
+Not sure about the error. Definitely needs to be updated for it to work - maybe try one from a different seller.
+[END R7486]
+
+=== THREAD t3_1yg0nl7 | root=R7571 ===
+
+[R7571 P 2026-12-08 parent=- speaker=1]
+TITLE: Laptop Fingerprint Mod
+BODY:
+I have been running bazzite on my desktop and laptop for a while now and am pretty happy overall.
+    
+      I have an LG gram laptop and the fingerprint sensor is unsupported in libfprint, at least thats the official line. I found a work around in github (was for omarchy but I guess works on any linux) and put a fresh nvme drive in the laptop and installed Fedora 45 so I could experiment.
+    
+      I got the fingerprint working by running the github python script to change the current version supported Elan fingerprint reader to the older one in my laptop (they are identical from a driver perspective apparently):
+    
+      https://github.com/omacom/omarchy/discussions/5191
+    
+      The only mod to the python script I had to make was to change the directory from 'lib' to 'lib64' to reflect Fedora 45 (and thus bazzite) location for 'libfprint-2.xxxxx'
+    
+      All working so happy days.
+    
+      I now want to incorporate this change in bazzite and do it in a way that either it will survive updates or automatically re-activate after an update. I'm not a programmer and certainly not a linux expert, I would appreciate any guidance to how I can do this on an immutable OS like bazzite.
+[END R7571]
+
+[R7572 C 2026-12-12 parent=UNSPECIFIED speaker=1]
+BODY:
+Well I tried to get the Github script working on Bazzite but I couldn't get it to work. I have put Ultramarine on the laptop and the script works fine, so for now I will keep this setup. Have got most things setup, still mostly using flathub apps same as I did on Bazzite (they just work).
+    
+      Now for the tricky part to install steam/lutris/proton. Not sure on whether to use flatpaks still or maybe leverage off the mutable OS and install from rpm?
+[END R7572]
+
+[R7573 C 2026-12-08 parent=UNSPECIFIED speaker=2]
+BODY:
+Related:
+    
+        
+      
+      elan-fingerprint-linux
+    
+    
+      
+      
+      The version of libfprint available in official repositories does not support all recent Elan sensors. These scripts compile and install the community branch elanmoc2 of libfprint, and automatically inject your sensor ID into the source code if needed.
+https://github.com/navycrow/elan-fingerprint-linux#bazzite-and-other-fedora-atomic--immutable-systems
+https://gitlab.freedesktop.org/Depau/libfprint/
+[END R7573]
+
+[R7574 C 2026-12-08 parent=R7573 speaker=1]
+BODY:
+Legend, thank you sir.
+[END R7574]
+
+[R7575 C 2026-12-09 parent=R7574 speaker=1]
+BODY:
+I spoke too soon, this did not work for me, fingerprint sensor is not enabled by script. I suspect given the age of the repo it has not been tested on bazzite/fedora 45.
+[END R7575]
+
+[R7595 C 2026-12-10 parent=R7575 speaker=1]
+BODY:
+I tested the script on a fedora 45 kde install and it worked fine, so its compatible with with later versions just doesn't seem to work for bazzite.
+[END R7595]
+
+[R7576 C 2026-12-08 parent=UNSPECIFIED speaker=3]
+BODY:
+Open a bug report or submit a PR, if this is an issue many people will have it might make sense to upstream it.
+[END R7576]
+
+[R7577 C 2026-12-09 parent=UNSPECIFIED speaker=4]
+BODY:
+go for it bro, we will support you, bazzite is growing at a rapid rate as the major gaming distro
+[END R7577]
+
+=== THREAD t3_1md4zc0 | root=R7389 ===
+
+[R7389 P 2025-07-30 parent=- speaker=1]
+TITLE: Fingerprint Recognition
+BODY:
+I have a laptop with a built in fingerprint sensor and if I were to switch to linux, can I still use it to login instead of typing the password?
+    
+      Is there any app i need to install or code i need to type or does it depend on the distro?
+    
+      I have a Dell inspirion 14
+[END R7389]
+
+[R7390 C 2025-07-30 parent=UNSPECIFIED speaker=2]
+BODY:
+https://duckduckgo.com/?q=%22your+fingerprint+device%22+%2Blinux&atb=v453-1&ia=web
+https://duckduckgo.com/?q=%22your+fingerprint+device%22+%2Blinux&atb=v453-1&ia=web
+[END R7390]
+
+[R7391 C 2025-07-30 parent=UNSPECIFIED speaker=3]
+BODY:
+depends on the hardware and what distro your using. for example, i had to switch to arch and use some stuff from asus linux group to get all the features working on my laptop.  ubuntu for example audio was so broken it could mess up the laptop. it would try to play bass thru the tweeters.
+[END R7391]
+
+[R7392 C 2025-07-30 parent=UNSPECIFIED speaker=4]
+BODY:
+My 4 year old dell vostro 14 has a supported sensor.  But I know some dell xps machines don't.
+    
+      It's a bit of a lottery.
+[END R7392]
+
+[R7393 C 2025-07-30 parent=UNSPECIFIED speaker=5]
+BODY:
+Fedora KDE utilizes my fingerprint sensor flawlessly.  But it depends on your hardware, as others have stated.
+[END R7393]
+
+[R7394 C 2025-07-30 parent=UNSPECIFIED speaker=6]
+BODY:
+I'd used PAM seventeen years ago, but haven't bothered since.
+[END R7394]
+
+=== THREAD t3_1u2xuxg | root=R7108 ===
+
+[R7108 P 2026-06-11 parent=- speaker=1]
+TITLE: Desktop USB Fingerprint Scanners
+BODY:
+Does anyone use a USB fingerprint scanner with their desktop Linux PC? If so, what has been your experience? Do only certain brands work? Was it mostly plug & play on a scanner-friendly distro? Any experiences or resources are appreciated. Thanks.
+    
+      Edit: I'm not worried about the distro. I know my distro supports them. I'm wondering how picky I need to be when buying a scanner.
+[END R7108]
+
+[R7109 C 2026-06-11 parent=UNSPECIFIED speaker=2]
+BODY:
+I would worry less about finding a fingerprint friendly distro and more about finding a reader with linux drivers.
+    
+      From there, there are libraries to support fingerprint authentication.
+[END R7109]
+
+[R7110 C 2026-06-11 parent=UNSPECIFIED speaker=3]
+BODY:
+✻ Smokey says: always mention your distro, some hardware details, and any error messages, when posting technical queries! :)
+    
+      Comments, questions or suggestions regarding this autoresponse? Please send them here.
+    
+      I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+hardware
+/message/compose/?to=/r/linux4noobs
+[END R7110]
+
+[R7111 C 2026-06-11 parent=UNSPECIFIED speaker=4]
+BODY:
+It depends on the hardware and desktop environment more than the distro.  My laptop has a fingerprint reader specifically selected because it supports both Windows and Linux. For my desktop, I recently bought the reader linked below after trying and failing with cheaper readers. It so far has worked out of the box on Fedora 44 and Ubuntu 26.04.
+    
+      https://thinkpenguin.com/gnu-linux/optical-usb-fingerprint-reader-gnulinux-edition-tpe-f4500
+https://thinkpenguin.com/gnu-linux/optical-usb-fingerprint-reader-gnulinux-edition-tpe-f4500
+[END R7111]
+
+[R7112 C 2026-07-04 parent=R7111 speaker=5]
+BODY:
+I bought a HID one and learnt that capacitive readers are just so much more consistent and nice looking..
+[END R7112]
+
+[R7113 C 2026-06-11 parent=UNSPECIFIED speaker=6]
+BODY:
+A while ago I did plug in an external USB one because my daughter wanted to use it, it worked fine but I couldn't tell you the make/model as she took it with her when she moved out.
+    
+      The problem is I find it no quicker than typing a password.
+[END R7113]
+
+[R7114 C 2026-06-11 parent=UNSPECIFIED speaker=7]
+BODY:
+Wait until you actually realize the distribution really never matters. 😉
+[END R7114]
+
+[R7115 C 2026-06-12 parent=MISSING:t1_or110xr speaker=1]
+BODY:
+This is a common problem with Linux software. When I came across this while searching, I thought, "OK, this website from 1997 can't possibly contain any relevant information."
+[END R7115]
+
+[R7116 C 2026-06-11 parent=MISSING:t1_or110xr speaker=4]
+BODY:
+This is not very helpful for someone looking to buy a fingerprint reader.
+[END R7116]
+
+[R7157 C 2026-06-12 parent=MISSING:t1_or1gwig speaker=1]
+BODY:
+I don't know what you just said.
+[END R7157]
+
+[R7162 C 2026-06-12 parent=MISSING:t1_or6252i speaker=1]
+BODY:
+My point is that I had no way of knowing if this retro ass website has up to date information.
+[END R7162]
+
+=== THREAD t3_1vxywwo | root=R0490 ===
+
+[R0490 P 2026-08-25 parent=- speaker=1]
+TITLE: I decided to switch fully to Linux and have a couple questions.
+BODY:
+I decided to stop dual booting due to everything I need just working on Linux. I currently have W11 on a 500GB m.2 and I'm going to reinstall Linux onto it.
+    
+      Now, I got two other 2tb m.2 drives and want to use them as storage for certain things. How hard is it to keep personal files and programs on another drive while keeping Linux system on another?
+    
+      The other question is, how hard is it to reinstall windows at a later date if I need to? Is it just creating a thumb drive for it?
+[END R0490]
+
+[R0491 C 2026-08-25 parent=UNSPECIFIED speaker=2]
+BODY:
+Yup reinstall Windows is easy just download the window 11 iso and you use Microsoft boot media creation tool or use Rufus or etcher
+[END R0491]
+
+[R0492 C 2026-08-25 parent=R0491 speaker=1]
+BODY:
+Oh neat, thank you!
+[END R0492]
+
+[R0493 C 2026-08-25 parent=R0492 speaker=3]
+BODY:
+Unless you are in a laptop, in which case please make sure that you have the proper reinstall media for your laptop.
+[END R0493]
+
+[R0494 C 2026-08-26 parent=R0492 speaker=4]
+BODY:
+You can actually just burn Ventoy to a USB stick then just copy your ISO of multiple OS's or versions and they all just pop up in a menu when you boot the stick. Select the one OS option you want and away you go. Keep W11 and multiple Linux etc
+    
+      If you need Win...WinpodX is I believe a new way to run windows on Linux and uses some kinda black magic that makes it near instant and by application. I haven't tried it yet but sounds is cool
+[END R0494]
+
+[R0495 C 2026-08-25 parent=UNSPECIFIED speaker=5]
+BODY:
+the most difficult part could be licensing it again. if your device came with windows pre installed, the licence might be stored as an msdm key on the motherboard itself. you can check with rw-everything or on linux, check inside /sys/firmware/acpi/tables/msdm. if it's there, you're good.
+    
+      you'll want to make sure you don't wipe the bios in a way that erases the msdm or change the hardware too much in the in-between times. that needs repair shop style equipment, none of the inbuilt factory reset methods should do that. you'll also want to make sure that you put exactly the same edition of windows back on again.
+    
+      you might be able to link the license to your Microsoft account in settings->system->activation-> "add Microsoft account" for an extra backup.
+    
+      you'll probably want to make sure you've got your chipset, network and storage drivers backed up as well, if you can't get online during the reinstall it'll be a bunch of pain.
+    
+      also, windows is going to make it even harder to get a local account to login with during install. if that matters to you it's worth preparing for that fight beforehand.
+[END R0495]
+
+[R0496 C 2026-08-25 parent=R0495 speaker=1]
+BODY:
+I have w11 pro hooked to my Microsoft account.
+    
+      So I need to back certain things up or they won't work for Linux or do you mean if I didn't have a key again for windows Id want to do that?
+[END R0496]
+
+[R0497 C 2026-08-25 parent=R0496 speaker=5]
+BODY:
+that's good, licensing can be a pain if it goes wrong.
+    
+      for drivers, I'm just talking about windows at the moment. if you need special drivers to access the network that aren't bundled with windows, it's worth making sure you'll have them available during the reinstall so you can get online.
+    
+      probably a nothing burger, just a thing to be aware of.
+[END R0497]
+
+[R0498 C 2026-08-25 parent=UNSPECIFIED speaker=6]
+BODY:
+By default, your documents, images, videos etc. will all go in the Home folder, which is on the same drive you install Linux on. You can set Home to be on its own partition on another drive if you want, so your data and the OS are on separate drives.
+[END R0498]
+
+[R0499 C 2026-08-25 parent=R0498 speaker=1]
+BODY:
+And I can install flatpaks into it?
+[END R0499]
+
+[R0500 C 2026-08-25 parent=R0499 speaker=6]
+BODY:
+Yes, Linux doesn't care which drive partitions are on, as long as they're mounted and permissions are right.
+[END R0500]
+
+[R0662 C 2026-08-25 parent=R0500 speaker=1]
+BODY:
+Thank you!
+[END R0662]
+
+[R0501 C 2026-08-25 parent=UNSPECIFIED speaker=7]
+BODY:
+Storing personal files on a different ssd would be extremely easy. Just mount the ssd to you user's home directory (specify the mount point as /home/<username-you-will-be-using> for the second ssd).
+    
+      Storing applications on a seperate drive wouldn't be as easy since depending upon how you install, the files get stored in different places.
+[END R0501]
+
+[R0502 C 2026-08-25 parent=UNSPECIFIED speaker=8]
+BODY:
+✻ Smokey says: always mention your distro, some hardware details, and any error messages, when posting technical queries! :)
+    
+      Comments, questions or suggestions regarding this autoresponse? Please send them here.
+    
+      I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+Meganoob
+/message/compose/?to=/r/linux4noobs
+[END R0502]
+
+[R0503 C 2026-08-25 parent=UNSPECIFIED speaker=9]
+BODY:
+Now, I got two other 2tb m.2 drives and want to use them as storage for certain things. How hard is it to keep personal files and programs on another drive while keeping Linux system on another?
+    
+    
+      Personal files can be put wherever you want them. Programs, however, are installed in /bin or /usr/bin, and you can't move them. There are package formats like AppImages where you can put them where you want, but generally, Linux apps are expected to be installed where the package manager decides to put them.
+    
+      You can do things to move around the configuration and caches of those programs, but not the applications themselves.
+    
+      
+      The other question is, how hard is it to reinstall windows at a later date if I need to? Is it just creating a thumb drive for it?
+    
+    
+      It's not difficult, but you should make a point of backing up/recording things like your serial numbers and licence keys, just in case. Most Windows licences are mapped to a physical machine, and/or the key will be online in your Outlook account (if you registered one with Windows), but if anything goes wrong, it's a good idea to have the key handy so you can register if necessary.
+[END R0503]
+
+[R0504 C 2026-08-25 parent=UNSPECIFIED speaker=10]
+BODY:
+To avoid issues with drivers, and to avoid having to reinstall anything if you decide to reinstall Windows, I would use something like Macrium Reflect's free program to create a disk image of your Windows system so you can restore it to exactly where you left off before you switched to Linux. Create a Macrium Reflect boot drive, create a disk image of your entire C: partition on an external drive (or an internal one if you have sufficient space) formatted as NTFS.
+[END R0504]
+
+[R0505 C 2026-08-25 parent=UNSPECIFIED speaker=11]
+BODY:
+Both are easy.
+    
+      An USB formatted with Ventoy can install almost any OS, including Windows.
+[END R0505]
+
+[R0506 C 2026-08-26 parent=UNSPECIFIED speaker=4]
+BODY:
+Linux normally saves all your data in your HOME folder...which can be moved to any drive.  So a system drive can be the 500Gb and 2TB is HOME and data
+[END R0506]
+
+[R0507 C 2026-08-25 parent=MISSING:t1_p5sr9to speaker=1]
+BODY:
+I'm just new to all this and after 2 weeks I just like linux. I honestly have no idea about any of that.
+[END R0507]
+
+=== THREAD t3_1u8m36w | root=R2834 ===
+
+[R2834 P 2026-06-17 parent=- speaker=1]
+TITLE: My hard drive is read-only after migrating to Linux
+BODY:
+I got tired of Windows and since I'd already had some experience using linux in high school I decided to ditch windows. I've got a SSD (KINGSTON SA400S37480G (SBFKKB.3)) and a HDD (WDC WD5000LPCX-24C6HT0 (02.01A02)), my windows was installed on the SSD and my HDD was used to storage college files, movies etc. Based on this I decided only to format and install linux on my ssd, since my backups are on my HDD.
+    
+      Installed Mint 22.3 and I'm really enjoying it, but when I tried to put files on my HDD after it was mounted, I couldn't. I used the "mkdir" command and it said I couldn't create any folders because the HDD was set to read-only, and apart from that, the owner was "root". I managed to change ownership to my user and tried a few different methods to fix the issue, but was unable to. Now I'm wondering: is the problem occuring because I had my HDD "attached" to a windows system before? Will I have to do a backup of my backups and format my HDD?
+    
+      Thanks in advance!!
+    
+      EDIT: I was mounting the disc through the file manager, now I set up a mountpoint and used the command with -o rw and got the following error:
+    
+      The disk contains an unclean file system (0, 0).
+    
+      Metadata kept in Windows cache, refused to mount.
+    
+      Falling back to read-only mount because the NTFS partition is in an
+    
+      unsafe state. Please resume and shutdown Windows fully (no hibernation
+    
+      or fast restarting.)
+    
+      Could not mount read-write, trying read-only
+    
+      EDIT2(SOLVED): I installed the nftsprogs package and used the following command
+    
+      ntfsfix -b -d /dev/sdb1
+[END R2834]
+
+[R2835 C 2026-06-17 parent=UNSPECIFIED speaker=2]
+BODY:
+Let me guess, it's an NTFS partition...
+[END R2835]
+
+[R2836 C 2026-06-17 parent=R2835 speaker=1]
+BODY:
+yep
+[END R2836]
+
+[R2837 C 2026-06-18 parent=R2836 speaker=3]
+BODY:
+NTFS is a pain in the afternoon and why we avoid it.
+[END R2837]
+
+[R2838 C 2026-06-17 parent=UNSPECIFIED speaker=4]
+BODY:
+What was the command you used to mount your HDD?  You may need to add -o rw To the command.  May also help to have ntfsprogs installed if something is wrong with the file system.
+[END R2838]
+
+[R2839 C 2026-06-17 parent=R2838 speaker=1]
+BODY:
+i was just clicking on it in the file manager, but now i setup a mount point and tried running the command and got a new error, i'm gonna edit the post now :\
+[END R2839]
+
+[R2840 C 2026-06-17 parent=R2839 speaker=4]
+BODY:
+Yeah so here's where that ntfsprogs package will come in handy.  If you don't have access to windows install with sudo apt update && sudo apt install ntfsprogs And then man ntfsprogs Will give you the rundown on how to use.
+    
+      If you have access to windows use a windows utility to fix.
+[END R2840]
+
+[R2951 C 2026-06-17 parent=R2840 speaker=1]
+BODY:
+you're a life savior, thanks!! this fixed it for me
+[END R2951]
+
+[R2841 C 2026-06-18 parent=UNSPECIFIED speaker=5]
+BODY:
+The minute you're sure you're not going back to Windows, get ahold of some temporary storage, copy your stuff off, and format that HDD in a non-Windows file format. You'll be glad you did. Little things like this unclean state will come up fairly often. If you want to hedge your bets, something like exfat is r/w by both Linux and Windows, though it's not the ideal filesystem for much of anything aside from compatibility. ext4/btrfs/etc will be better behaved, more robust against damage, and easier to manage in the non-Windows world.
+/r/w/
+[END R2841]
+
+[R2842 C 2026-06-17 parent=UNSPECIFIED speaker=6]
+BODY:
+✻ Smokey says: always mention your distro, some hardware details, and any error messages, when posting technical queries! :)
+    
+      Comments, questions or suggestions regarding this autoresponse? Please send them here.
+    
+      I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+hardware
+/message/compose/?to=/r/linux4noobs
+[END R2842]
+
+[R2843 C 2026-06-19 parent=UNSPECIFIED speaker=7]
+BODY:
+the disk has file system errors.
+    
+      the best thing to do is log back into windows an run the windows disk repair utility.
+[END R2843]
+
+[R2844 C 2026-06-18 parent=UNSPECIFIED speaker=8]
+BODY:
+Since you are with Mint, your SSD should have been formatted in the EXT4 format for the partition you used for Mint.
+    
+      Other partitions you use exclusively for Linux on a home PC should be either Ext4 or BTRFS ideally.
+    
+      There are other file systems supported by Linux, but for a regular PC with Mint, stick with these.
+    
+      If you want to share a drive with Windows, you could use exFAT.  Although, I believe there is better support for NTFS coming in the most recent kernels (and that'll take a while for Mint).
+[END R2844]
+
+=== THREAD t3_1of0u26 | root=R5292 ===
+
+[R5292 P 2025-10-24 parent=- speaker=1]
+TITLE: Finally ran out of patience, but I need a CAD program
+BODY:
+So the windows 10 nonsense finally pushed me over the edge and I'm migrating, but I do a lot of 3d design as a hobby. The only thing that won't transfer smoothly to Linux is Fusion. Is there anyone who uses a decent CAD program on Linux? I know blender exists for 3d modeling, but I'm looking for parametric CAD specifically.
+[END R5292]
+
+[R5293 C 2025-10-24 parent=UNSPECIFIED speaker=2]
+BODY:
+There is nothing that compares with fusion, that isn't a web based subscription. Freecad technically exists but feels pretty rough to use.
+    
+      I dual boot. Some people have gotten fusion to work with wine but it's not very stable afaik https://hackaday.com/2024/12/15/running-fusion-360-on-linux-with-wine/
+https://hackaday.com/2024/12/15/running-fusion-360-on-linux-with-wine/
+[END R5293]
+
+[R5294 C 2025-10-24 parent=R5293 speaker=1]
+BODY:
+I was kind of worried that would be the case :/ I don't know if I want to go to the trouble of dualbooting just to use one program, especially with the shitshow win11 has been far as I can tell.
+    
+      I'm willing to learn something with a stupid interface, I just want to be able to use a similar sketch->model workflow and dimensioning tools.
+[END R5294]
+
+[R5295 C 2025-10-24 parent=R5294 speaker=3]
+BODY:
+FreeCAD can get you there... eventually.
+    
+      but my short time playing with solve space i was able to extrude a sold and it seems to have a parametric order of business to how it builds models.
+[END R5295]
+
+[R5296 C 2025-10-24 parent=UNSPECIFIED speaker=4]
+BODY:
+For 3d modelling blender is compatable
+[END R5296]
+
+[R5297 C 2025-10-24 parent=R5296 speaker=1]
+BODY:
+I'm looking for parametric CAD specifically. I know blender exists, the UI was just designed by ferrets on ketamine.
+[END R5297]
+
+[R5298 C 2025-10-24 parent=R5297 speaker=4]
+BODY:
+From inside a black bag in the dark at bottom of a coal mine yes 😉🤣🤣🤣🤣
+[END R5298]
+
+[R5299 C 2025-10-24 parent=UNSPECIFIED speaker=5]
+BODY:
+https://itsfoss.com/cad-software-linux/
+https://itsfoss.com/cad-software-linux/
+[END R5299]
+
+[R5300 C 2025-10-24 parent=R5299 speaker=1]
+BODY:
+Exactly the kind of thing I was looking for. May you see only green lights on your commute.
+[END R5300]
+
+[R5301 C 2025-10-24 parent=R5299 speaker=6]
+BODY:
+FreeCAD has a lot of work before it's up there with Fusion. For example, it doesn't support the timeline model, so if you make a mistake early on, it shits the bed. Something any decent non-FOSS CAD software is designed to support well
+    
+      LibreCAD has a major asterisk with the 2D focus
+    
+      OpenSCAD doesn't have constraints or anything or very good support for paramterized designs w/o pulling in external stuff
+    
+      Can't speak for the others on that list
+[END R5301]
+
+[R5302 C 2025-10-25 parent=UNSPECIFIED speaker=7]
+BODY:
+I could have sworn Fusion had a Linux version (Debian), but maybe I'm wrong, haven't modeled anything for a while now.
+[END R5302]
+
+[R5303 C 2025-10-25 parent=R5302 speaker=1]
+BODY:
+I believe they dropped support and no longer develop it, but I'll see if it's still around
+[END R5303]
+
+[R5304 C 2025-10-24 parent=UNSPECIFIED speaker=6]
+BODY:
+CAD is probably the one thing Linux doesn't really have a good answer for. Either you got web-based solutions, or software that will have you nostalgic for Fusion.
+    
+      You'll have to make a compromise; either in the power of the software, a different approach to CAD (e.g., OpenSCAD) or just having Windows as a dual-boot or in a VM or in WINE or something
+[END R5304]
+
+[R5305 C 2025-10-24 parent=UNSPECIFIED speaker=8]
+BODY:
+I've used FreeCAD and it works quite well. It's definitely not as good as fusion, which I have noticed. But if you're not doing overly advanced work. Its sufficient
+https://wiki.freecad.org/Installing_on_Linux
+[END R5305]
+
+[R5306 C 2025-10-24 parent=UNSPECIFIED speaker=9]
+BODY:
+✻ Smokey says: always mention your distro, some hardware details, and any error messages, when posting technical queries! :)
+    
+      Comments, questions or suggestions regarding this autoresponse? Please send them here.
+    
+      I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+programs
+/message/compose/?to=/r/linux4noobs
+[END R5306]
+
+[R5307 C 2025-10-24 parent=UNSPECIFIED speaker=10]
+BODY:
+Try using Winboat maybe?
+    
+      Winboat is used to run windows software on Linux, so you should be able to use almost any CAD software.
+[END R5307]
+
+[R5308 C 2025-10-24 parent=UNSPECIFIED speaker=3]
+BODY:
+solvespace, which i have not used but seems full featured.
+    
+      i have used FreeCAD and it works but it is NOT user friendly.
+[END R5308]
+
+[R5309 C 2025-10-25 parent=UNSPECIFIED speaker=11]
+BODY:
+I have a bit of a cursed idea for you. Onshape. Its a web based CAD program. I use it to model my 3d prints. Got most of what you have in something like fusion plus easy to install plugins. Else freecad or use winboat to have it spin up a VM but feel like its native under your system
+[END R5309]
+
+[R5310 C 2025-12-21 parent=UNSPECIFIED speaker=12]
+BODY:
+Varicad, Onshape, Plasticity, BricscadShape.
+[END R5310]
+
+[R5311 C 2025-10-24 parent=UNSPECIFIED speaker=13]
+BODY:
+Apparently that's one thing chaining you to Windows.
+[END R5311]
+
+=== THREAD t3_1yjkmm5 | root=R0534 ===
+
+[R0534 P 2026-12-13 parent=- speaker=1]
+TITLE: Switching to Mint in a week or two what am I forgetting?
+BODY:
+I am a college student and I plan on switching the laptop I use for school from Windows to Linux Mint. This will be my first time using Linux. What are some things I should save to transfer over to my new linux account? I am talking about photos, important word documents, passwords saved on my web browser etc. i don’t want to wipe my hard drive then remember I forgot about X important thing.
+[END R0534]
+
+[R0535 C 2026-12-13 parent=UNSPECIFIED speaker=2]
+BODY:
+Have reasonably current backups of everything you actually care about. And not just when you're thinking about installing an OS. ALL THE TIME.
+    
+      If in doubt about something, probably should include it in your backups - at least for now.
+[END R0535]
+
+[R0536 C 2026-12-13 parent=UNSPECIFIED speaker=3]
+BODY:
+you pretty much laid it out, just save important documents, pictures, passwords, etc. If you need to use LibreOffice I recommend the flatpak version so you get more up to date compatibility with office suite for school unless you’re chill with using the web browser version of office365
+[END R0536]
+
+[R0537 C 2026-12-13 parent=UNSPECIFIED speaker=4]
+BODY:
+are you signed into your google account if your using google then check if your passwords are attached to it so you dont have to copy it down somewhere
+[END R0537]
+
+[R0538 C 2026-12-13 parent=UNSPECIFIED speaker=5]
+BODY:
+"passwords saved on my web browser" -- If you haven't got a password manager then get one.  And then you know you can't lose any passwords which are only stored in a browser.
+[END R0538]
+
+[R0539 C 2026-12-13 parent=UNSPECIFIED speaker=6]
+BODY:
+Suggestion:
+    
+      If you have enough room, installment on a separate partition of the drive and boot into it. Once you are satisfied, (few weeks few months?), you can wipe the windows drive....
+[END R0539]
+
+[R0540 C 2026-12-13 parent=UNSPECIFIED speaker=7]
+BODY:
+If it's in your user files, you save it. If it's anywhere else...why?
+[END R0540]
+
+[R0541 C 2026-12-13 parent=UNSPECIFIED speaker=8]
+BODY:
+Anything you cannot download again.
+    
+      Your passwords may be synced with your browser login (if you are logged in), though you can still export+import passwords as a CSV just in case.
+[END R0541]
+
+[R0542 C 2026-12-13 parent=UNSPECIFIED speaker=9]
+BODY:
+Of course all your important things should be backed up. I'm so old that I used to run a weekly backup on tape, but in the modern world the easiest thing is to sign up with a cloud storage service, eg dropbox. Then all your data is available no matter what computer you use, no matter what OS you install, and you don't need to worry if your laptop unexpectedly goes for a swim. But if you don't trust your data to the big corporations (I get it) then a different backup like tapes or external HDDs works as well.
+[END R0542]
+
+[R0543 C 2026-12-13 parent=UNSPECIFIED speaker=10]
+BODY:
+If you have room enough on your drive just install Mint along side windows with dual boot. Linux can easily read-copy-delete all your win files (photos notes docs xls mp3 videos etc) into your Linux system. Most everything except apps. Try for awhile and decide if it's for you.
+[END R0543]
+
+[R0544 C 2026-12-13 parent=UNSPECIFIED speaker=11]
+BODY:
+I used the Mega desktop app too back my stuff up with and used the Linux desktop app to sync it back again.
+[END R0544]
+
+[R0545 C 2026-12-13 parent=UNSPECIFIED speaker=12]
+BODY:
+Just use DVD or CD writer write important thing that you wanted backup it ...after that your worry has gone away.then happy with mint.
+[END R0545]

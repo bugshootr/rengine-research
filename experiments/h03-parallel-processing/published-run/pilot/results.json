@@ -1,0 +1,215 @@
+{
+  "scope": "full corpus load simulation, no inference",
+  "scheduling": [
+    {
+      "workers": 1,
+      "method": "rr",
+      "chars_by_worker": [
+        4087311
+      ],
+      "records_by_worker": [
+        8398
+      ],
+      "ideal_char_load_speedup": 1.0
+    },
+    {
+      "workers": 1,
+      "method": "lpt",
+      "chars_by_worker": [
+        4087311
+      ],
+      "records_by_worker": [
+        8398
+      ],
+      "ideal_char_load_speedup": 1.0
+    },
+    {
+      "workers": 2,
+      "method": "rr",
+      "chars_by_worker": [
+        2056737,
+        2030574
+      ],
+      "records_by_worker": [
+        4398,
+        4000
+      ],
+      "ideal_char_load_speedup": 1.9872793653247838
+    },
+    {
+      "workers": 2,
+      "method": "lpt",
+      "chars_by_worker": [
+        2035994,
+        2051317
+      ],
+      "records_by_worker": [
+        4232,
+        4166
+      ],
+      "ideal_char_load_speedup": 1.9925301647673177
+    },
+    {
+      "workers": 3,
+      "method": "rr",
+      "chars_by_worker": [
+        1400672,
+        1356001,
+        1330638
+      ],
+      "records_by_worker": [
+        2891,
+        2884,
+        2623
+      ],
+      "ideal_char_load_speedup": 2.9181071657033195
+    },
+    {
+      "workers": 3,
+      "method": "lpt",
+      "chars_by_worker": [
+        1392133,
+        1358132,
+        1337046
+      ],
+      "records_by_worker": [
+        3061,
+        2754,
+        2583
+      ],
+      "ideal_char_load_speedup": 2.9360061143583263
+    },
+    {
+      "workers": 4,
+      "method": "rr",
+      "chars_by_worker": [
+        1044565,
+        1041270,
+        1012172,
+        989304
+      ],
+      "records_by_worker": [
+        2218,
+        2039,
+        2180,
+        1961
+      ],
+      "ideal_char_load_speedup": 3.912931220172991
+    },
+    {
+      "workers": 4,
+      "method": "lpt",
+      "chars_by_worker": [
+        1021731,
+        1014351,
+        1028642,
+        1022587
+      ],
+      "records_by_worker": [
+        1884,
+        2126,
+        2258,
+        2130
+      ],
+      "ideal_char_load_speedup": 3.973501956949065
+    },
+    {
+      "workers": 6,
+      "method": "rr",
+      "chars_by_worker": [
+        709556,
+        731360,
+        722540,
+        691116,
+        624641,
+        608098
+      ],
+      "records_by_worker": [
+        1504,
+        1397,
+        1407,
+        1387,
+        1487,
+        1216
+      ],
+      "ideal_char_load_speedup": 5.588644443229053
+    },
+    {
+      "workers": 6,
+      "method": "lpt",
+      "chars_by_worker": [
+        705498,
+        708122,
+        699645,
+        652770,
+        691322,
+        629954
+      ],
+      "records_by_worker": [
+        1449,
+        1409,
+        1407,
+        1385,
+        1435,
+        1313
+      ],
+      "ideal_char_load_speedup": 5.772043517924877
+    },
+    {
+      "workers": 8,
+      "method": "rr",
+      "chars_by_worker": [
+        550227,
+        523404,
+        520296,
+        498054,
+        494338,
+        517866,
+        491876,
+        491250
+      ],
+      "records_by_worker": [
+        1144,
+        1020,
+        1059,
+        982,
+        1074,
+        1019,
+        1121,
+        979
+      ],
+      "ideal_char_load_speedup": 7.428408638616426
+    },
+    {
+      "workers": 8,
+      "method": "lpt",
+      "chars_by_worker": [
+        513484,
+        499240,
+        510007,
+        516211,
+        508287,
+        515139,
+        512492,
+        512451
+      ],
+      "records_by_worker": [
+        1040,
+        1039,
+        1036,
+        1070,
+        933,
+        1050,
+        1085,
+        1145
+      ],
+      "ideal_char_load_speedup": 7.917907599799307
+    }
+  ],
+  "synthetic_tests": [
+    "missing result remains unfinished",
+    "pending retained",
+    "incomplete batch rejected",
+    "unexpected duplicate result rejected"
+  ]
+}

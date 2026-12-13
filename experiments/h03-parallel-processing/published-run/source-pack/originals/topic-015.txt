@@ -1,0 +1,1762 @@
+
+=== THREAD t3_hqentn | root=R7028 ===
+
+[R7028 P 2020-07-13 parent=- speaker=1]
+TITLE: Admins with OneDrive: How does it "mesh" with your local file server?
+BODY:
+I don't have any cloud products but am interested in changing that in order to relieve remote user stress about VPN's, mapped drives, etc.
+    
+      We currently have a Server 2019 file server on prem with dozens of shares, distributed out via a simple logon script (if member of sales, net use g: \fs\sales). Super old school and not ideal, I know, but we're butting heads with admin because they don't want to simplify.
+    
+      SO, if I were to be able to get each user the 1TB OneDrive setup (via O365), what would their experience be? I imagine they'd have to download the OneDrive app, login with their domain credentials, and then they'd see the OneDrive storage amongst their drives in This PC?
+    
+      Is there anyway to "sync" the files from our local file server to OneDrive, so they don't have to VPN in order to access them? I ask because we're running into issues were drive maps aren't holding between logons and they have to rerun the script while VPN'd...which takes a while depending on connection.
+[END R7028]
+
+[R7029 C 2020-07-13 parent=UNSPECIFIED speaker=2]
+BODY:
+First thing to note is that OneDrive should be considered personal storage. If you have some share 'Sales' with a bunch of shared documents used by the sales team, then OneDrive isn't really the place for them. SharePoint is actually what you are describing, and uses the OneDrive client as a synchronisation mechanism so that individual end users can synchronise a shared SharePoint library from their appropriate team site. E.g. you would have a modern team site 'Sales Team' which would have a shared document library, and individual users would synchronise that library to their personal endpoints via their OneDrive client.
+    
+      Another technology you might want to consider is Azure File Sync. This allows you to create a storage account to which you replicate your on-premise file shares. End users may access said files the same way as before (through mapped drives and/or DFS-N shares) but could also access the Azure storage account directly. You could also stand up a second file server in Azure or secondary location with the same shares and have the data replicate down from Azure. This effectively replaces any internal synchronisation mechanism you may have been using for high-availability (e.g. DFS-R or robocopy scripts) and the Azure File Sync agent will replicate that data for you (to the cloud, then out again to all your other file servers).
+https://docs.microsoft.com/en-us/azure/storage/files/storage-sync-files-planning
+[END R7029]
+
+[R7030 C 2020-07-13 parent=R7029 speaker=1]
+BODY:
+I'm thinking that Sharepoint and OneDrive are both included with my O365 Business Standard quote...so in Sharepoint, I would have to "build" a library for sales (that would contain files and folders that sales needs...likely copied over from my local file server) and then any Sales user I define in Sharepoint would get that library added to their OneDrive setup based on their login credentials...correct? But all the while the environment is totally separate from my local file server setup?
+    
+      I'm trying to comprehend cloud and Azure pricing but from what I'm seeing, if I have 300 users and want to give them 500GB-1TB each, that's going to be a hellacious monthly bill...not to mention whatever CPU requirements, and I'm not even sure how an AD sync would work with that.
+[END R7030]
+
+[R7031 C 2020-07-13 parent=R7030 speaker=2]
+BODY:
+So I should probably also add that this is no easy feat. Moving to SharePoint is more than just a change in technology and where your user's data is stored. It's a change in how those users access and work with that data, and how they collaborate with each other. We spent several months transitioning from a legacy document management system to SharePoint Online and frankly most of that time was spent on end-user training more than site creation, data migrations, or technical work. That said, huge emphasis should be placed on the architecture of your SharePoint sites, and that kind of topic would be too much to dive into here. If you've not worked with it before then there would be a lot of reading to do before anything else.
+    
+      Practically speaking you would of course need to ensure your user accounts are in O365/AzureAD and licensed appropriately to use SharePoint. Once you've decided on your SharePoint architecture you'd make a modern team site for 'Sales'. This is tied to an O365 group and users can be assigned to the site via membership of that group (if the site is private) or any user may access it by default if the site is public. You would move your sales data to the document library in that site and end-users would be able to view those documents via a web browser, but also choose to sync them to their endpoint (which, as mentioned, is facilitated via the OneDrive agent). Note as well that any licensed user automatically gets 1TB of OneDrive storage for personal use. Not bad value if you ask me, but then I don't know what your organizations appetite is when it comes to IT costs.
+    
+      This is partly the reason I also mentioned Azure File Sync. You already have a file server with shares set up, so this is by far the easiest of the two to implement. You can also make use of cloud tiering which, simply put, would allow you to store more data in your storage account than your file server could by only keeping the most-used files on your file server. You wouldn't necessarily need user identities in the cloud for this either, because files would be accessed in the normal way.
+https://www.microsoft.com/en-gb/microsoft-365/sharepoint/compare-sharepoint-plans?SilentAuth=1&f=255&MSPPError=-2147217396
+https://docs.microsoft.com/en-us/azure/storage/files/storage-sync-cloud-tiering
+[END R7031]
+
+[R7032 C 2020-07-13 parent=R7029 speaker=3]
+BODY:
+Very much this. ONEDrive for ONE user. SHAREPoint for SHARED files.
+    
+      Sharing from OneDrive can be a nightmare for a number of reasons. Jim shares a file with Sally and their team. Business grows, Jim moves from sales to marketing. Then, Jim leaves the company. Sally's team says they no longer have access to "their team's files". Admin needs to figure out where they were and how to give everyone access.
+    
+      Now think about that in a company with several hundred (or thousand) employees.
+[END R7032]
+
+[R7033 C 2020-07-13 parent=R7032 speaker=4]
+BODY:
+Just keep in mind that SharePoint is horrible for storing a bunch of files many folders deep and syncing them using the OneDrive sync tool. We've had nothing but issues, down to being told by Microsoft support something as insane as the total file path couldn't be longer than around 80 characters if it has spaces or other special characters (anything longer might work but they won't help you when you run into issues, and you will run into issues).
+    
+      It's a major resource hog for the computers, always processing. Constant sync conflicts/multiple copies of files being created due to those sync conflicts. Files being overwritten and data lost by the sync client. Random files/folders that were deleted in SharePoint being recreated by the sync client with the computer name appended to the folder/file names.
+    
+      So if you're looking at doing this, don't. It's a nightmare. And support is awful; they'll simply tell you that SharePoint isn't meant for file storage so you're using it wrong and as a result they won't help you. Or those times where they can't use that excuse they'll ask you for fiddler logs which is typically impossible to get since these issues are always intermittent and you can't run fiddler captures across all your computers 24 hours a day.
+[END R7033]
+
+[R7034 C 2020-07-13 parent=R7032 speaker=5]
+BODY:
+"ONEDrive for ONE user. SHAREPoint for SHARED files."
+    
+      Bingo! Exactly how I explain it to my users!
+[END R7034]
+
+[R7035 C 2020-07-13 parent=R7029 speaker=6]
+BODY:
+Azure File Sync also allows tiering of your data. So you can have 4TB local on fast SSD and the other 80TB cloud only in Azure.
+[END R7035]
+
+[R7036 C 2020-07-14 parent=R7035 speaker=7]
+BODY:
+Oh man that is promising.  If I could scatter some cheap ryzen 3 boxes with 2 tb nvme storage to be localish replicants through that, it could be awesome.
+    
+      If it fails, well Id have a bunch of nvme storage and ryzen3 boxes to play with, lol.
+[END R7036]
+
+[R7037 C 2020-07-13 parent=UNSPECIFIED speaker=8]
+BODY:
+This is a common scenario, have you reviewed "Migrate file shares to SharePoint and OneDrive - Migrate to SharePoint and OneDrive | Microsoft Docs" https://docs.microsoft.com/en-us/sharepointmigration/fileshare-to-odsp-migration-guide
+    
+      Also if you have 150+ licenses, you can reach out to Microsoft FastTrack team and have a migration engineer work out the details.
+https://docs.microsoft.com/en-us/sharepointmigration/fileshare-to-odsp-migration-guide
+[END R7037]
+
+[R7038 C 2020-07-13 parent=R7037 speaker=1]
+BODY:
+We're currently trying to get pricing on relevant O365 products and looking at Business Standard which includes Sharepoint and OneDrive, but we haven't gotten as far as talking with an engineer. We would be buying thru Dell, and have ~300 users.
+    
+      But what is the experience like? I would imagine there's a bit of delay saving/reading files due to the local server and OneDrive "syncing" but would it still block multiple users from working on the same document? I'm not sure if that's something I do or don't want...
+[END R7038]
+
+[R7039 C 2020-07-13 parent=R7038 speaker=8]
+BODY:
+Except documents with Macros, co-authoring works seamless. There is no observable delay or lag as far as user experience is concerned. Btw, how is your identity synchronized today? Do you use Azure AD or another IdP?
+[END R7039]
+
+[R7040 C 2020-07-13 parent=UNSPECIFIED speaker=9]
+BODY:
+Your drive maps should be through group policy not login scripts. Onedrive is for personal storage not to replace a file server.
+[END R7040]
+
+[R7041 C 2020-07-13 parent=R7040 speaker=1]
+BODY:
+Yes, we very much want GP based drive maps, but we have about 30+ shares, and when we brief admin that we want to change the setups and require users to "drill down" through the Sales > Car Sales > Toyota Team folders, vs. having Toyota Team folder as a share, they freak.
+    
+      We also have users who are members of multiple groups, so it's not as easy as a simple 1:1 mapping, which adds in complexity for duplicate drive maps.
+    
+      It's so fubar we can't see the forest for the trees, so we keep with that we have.
+[END R7041]
+
+[R7042 C 2020-07-13 parent=UNSPECIFIED speaker=10]
+BODY:
+Is there anyway to "sync" the files from our local file server to OneDrive
+    
+    
+      OneDrive is a client-to-cloud sync mechanism. Servers are not part of its design.
+    
+      OneDrive can replace personal 'home drives', but not broader shared drives. For that, you need SharePoint. SharePoint libraries can also sync to a local PC with OneDrive. Again, it's not intended to sync with a file server. OneDrive is basically just SharePoint in the back-end, but for a single-user.
+[END R7042]
+
+[R7043 C 2020-07-13 parent=UNSPECIFIED speaker=11]
+BODY:
+One Drive should never be confused with a file server.
+    
+      It'll show up as a separate file system (similar to dropbox/google drive/etc) and not as a drive letter. Try your best to limit sharing from One Drive to "oh I need to send a large file" and "Oh I need to send a secure file" situations. I have seen so many nightmares when users try to use one drive as a network drive.
+    
+      Also last I checked (it's been a while) but when that users AAD/AD account is deleted I believe the drive disappears. I'm sure it's recoverable for a time, but it's still a liability for data protection.
+[END R7043]
+
+[R7044 C 2020-07-13 parent=UNSPECIFIED speaker=4]
+BODY:
+I posted this above as a response to SharePoint but I'll post here as well. Note this applies to OneDrive just as it applies to SharePoint:
+    
+      
+    
+      
+      Just keep in mind that SharePoint is horrible for storing a bunch of files many folders deep and syncing them using the OneDrive sync tool. We've had nothing but issues, down to being told by Microsoft support something as insane as the total file path couldn't be longer than around 80 characters if it has spaces or other special characters (anything longer might work but they won't help you when you run into issues, and you will run into them).
+    
+      It's a major resource hog for the computers, always processing. Constant sync conflicts/multiple copies of files being created due to those sync conflicts. Files being overwritten and data lost by the sync client. Random files/folders that were deleted in SharePoint being recreated by the sync client with the computer name appended to the folder/file names.
+    
+      So if you're looking at doing this, don't. It's a nightmare. And support is awful; they'll simply tell you that SharePoint isn't meant for file storage so you're using it wrong and as a result they won't help you. Or those times where they can't use that excuse they'll ask you for fiddler logs which is typically impossible to get since these issues are always intermittent and you can't run fiddler captures across all your computers 24 hours a day.
+[END R7044]
+
+[R7045 C 2020-07-13 parent=UNSPECIFIED speaker=12]
+BODY:
+Force VPN (whatever your VPN solution is, it has some sort of SSO or certificate based option for this that can include 2FA) and use drive map via user GPO with the 'reconnect' option checked, your drives won't disappear. Even if you do implement sharepoint or azure file sync you'll want to keep your computers domain trusted and controlled, and you should familiarize yourself with drive map GPOs, this will still basically be how you will want to manage your users' shares for them, cloud or on prem.
+[END R7045]
+
+[R7046 C 2020-07-13 parent=UNSPECIFIED speaker=13]
+BODY:
+If you have launched an AzureFileSync,  Has anyone come up with a generic price quote? For instance, you want to eliminate the onsite file Server or make it just a backup server and the users work primary off the AzureFileSync server.  What is the cost per month going to be per user?  Thats always the first question "How much would it be"
+[END R7046]
+
+[R7047 C 2020-07-13 parent=UNSPECIFIED speaker=14]
+BODY:
+Have a look in to onedrive with folder redirection for Desktop/Documents/pictures/favorites etc.
+    
+      This gives a good start to cloud storage and also helps backup/store local data if you aren't protecting at that level already.
+    
+      Also your more mobile users will love being able to open OneDrive on mobile and access their desktop etc.
+[END R7047]
+
+[R7048 C 2020-07-13 parent=UNSPECIFIED speaker=15]
+BODY:
+As stated here OneDrive should be used for personal files only really; we use it with some clients as a redirect for their Documents folder for example. We use either SharePoint or Teams for clients that need group file sharing - outside of the traditional network shares.
+    
+      I personally don't like SharePoint and think its a bit archaic; it is however more useful when you want more than just sharing files, you can build it out with various modules such as wiki, etc).
+    
+      For what you want I would lean more towards Teams. Its got file sharing, integrates with your calendar, and video/chat features that have been invaluable to us and our clients during COVID. Plus it has a lightweight client app you can push out via deployment; or they can simply use the web, like with other Office 365 products.
+[END R7048]
+
+[R7049 C 2020-07-13 parent=UNSPECIFIED speaker=16]
+BODY:
+Is there anyway to "sync" the files from our local file server to OneDrive, so they don't have to VPN in order to access them?
+    
+    
+      OneDrive is personal storage. Sharepoint (aka onedrive) is corporate storage.
+    
+      You want to use 'azure files' if you want your file server accessible from 'the cloud'
+[END R7049]
+
+[R7050 C 2020-07-13 parent=UNSPECIFIED speaker=17]
+BODY:
+Migrating users personal drive from the file-server to onedrive is not an issue. It is a quite simple task and it will also benefit the users that doesn't use their personal drive much and is storing stuff in my documents and their desktop.
+    
+      With an Office 365 subscription you are able to setup onedrive with GPO and set it to automatically sync the above mentioned folders.
+    
+      Sharepoint is not a drop in replacement for a file-server and you will not be able to "mesh" with it. Some data is more suitable for a local file server. All the libraries the users want to sync to their computer takes up space on their hard-drive. They should only sync the libraries/part of they access daily. They have to access the other libraries through their browser.
+    
+      The problem with traditional file servers is that the SMB-protocol breaks down on high latency links. Sharepoint will be an upgrade for remote workers but might feel like a downgrade for the staff working in the main-office where the server resides.
+    
+      If you have issues with drives disappearing make the drive mappings persistent.
+[END R7050]
+
+[R7051 C 2020-07-13 parent=UNSPECIFIED speaker=18]
+BODY:
+I use Sharepoint and the OneDrive client for that.  It works pretty well but occasionally two people will both change a file while offline and then we get a data collision when they get back online which needs to be resolved with a trouble ticket (internal).
+    
+      I don't sync with on-prem.  I killed the internal shares and then uploaded the files to Sharepoint.
+[END R7051]
+
+[R7052 C 2020-07-14 parent=UNSPECIFIED speaker=19]
+BODY:
+We have OneDrive installed on all PCs and have GP in place to sync desktop, documents and pictures to OneDrive, it essentially points those places to OneDrive so the user doesn’t really know. They are still local, they just sync to the cloud. You can also configure with auto login and have files on demand. Files on demand is nice.
+    
+      We have kind of explored migrating some file shares to SharePoint,  it’s hit or miss. You can have GP to sync SP libraries to OneDrive, it would show up as a folder in File Explorer.
+    
+      We are currently migrating all personal drives from our files servers to everyone’s personal OneDrive and it’s saving us about 15tb of space.
+[END R7052]
+
+[R7053 C 2020-07-14 parent=UNSPECIFIED speaker=20]
+BODY:
+Our file access client, WebDrive, is the perfect solution for you. It keeps mappings stable between logouts/logins and restarts. It maps to drive letters so users can interact with folders and files right within Windows Explorer (like My Documents). It also allows using native applications for opening and editing files, etc.
+    
+      You can choose to sync to local PC or not sync to local PC. Default is to not (to not take up the space), but you can choose to by using the Backup feature and choosing "Sync" or by making Folders and Files Available Offline.
+    
+      Please feel free to download a trial or reach out for more information.
+https://www.webdrive.com
+https://www.webdrive.com/download
+[END R7053]
+
+=== THREAD t3_ut5pmz | root=R6844 ===
+
+[R6844 P 2022-05-19 parent=- speaker=1]
+TITLE: Security of company data using VPN to give access to shares on a company file server VS working thru RDP (still using VPN but only for RDP security) on their office desktop or a terminal server.
+BODY:
+I always question what is the safer option. My thinking is giving someone VPN access so they can access file shares opens the door for them easily copy company files within whatever shares they have access to. With RDP you can control whether people have access to the remote resources such as the drives.
+    
+      Putting aside the normal downside of VPN always being a pain to deal with sometimes especially if the users are using public and hotel wifi it seems to me just letting a user VPN into the network and access the shares allows them the freedom to copy stuff from any shares they have access to files to their own computer so we are trusting them not to.
+    
+      With the RDP they can't do that, assuming the access to local resources is disabled in RDP with Group Policy. Obviously the one downside of RDP is that we have to have a free workstation at the office (No big deal if the user already has their own workstation at the office) or having a TS machine which feels like overkill if all you have is 1 or 2 user that are exclusively remote users and do not have their own workstations in the office to RDP into.
+    
+      Any thoughts?
+[END R6844]
+
+[R6845 C 2022-05-19 parent=UNSPECIFIED speaker=2]
+BODY:
+Talk about timely, I'm working on this exact issue today.
+    
+      I work at a company that was two smaller ones that merged. Half of our staff used laptops to connect to shares, run software, etc directly, while the company I was IT for always used a laptop JUST to secure a VPN connection then had users RDP to their office desktop.
+    
+      Now we are turning on MFA and wanting to standardize things, we are struggling which which way to to.  I like the RDP method because it means no company info lives on the laptop.  While the advantage of just the VPN means that they can work offline if they don't actually need any files from the office.
+    
+      One saving grace is that we have bitlocker on all the drives, and the BIOS is password protectetd, so if we lose a laptop it is still fairly secure.
+    
+      Another issue is trying to get 'offline files' to work with users able to sync back their MyDocuments folder (which currently are redirected to a server share).
+[END R6845]
+
+[R6846 C 2022-05-19 parent=R6845 speaker=1]
+BODY:
+Honestly if they have their own office desktops available to them at the office I do think it makes the most sense to use RDP with VPN to remote straight into their office desktop rather than VPN with network drive access. Depends on what applications they use at the office. Obviously poor connections caused by either side can present stability issues with RDP. And no internet access basically cuts them off from all work.
+[END R6846]
+
+[R6847 C 2022-05-19 parent=UNSPECIFIED speaker=3]
+BODY:
+if they have said access why wouldn’t they be able to put the files on their laptops?
+[END R6847]
+
+[R6848 C 2022-05-19 parent=R6847 speaker=1]
+BODY:
+If they were connecting via VPN and given direct access to shared folders on the company file server they can easily copy those files onto their local hard drive and with those files as they wish. If they are using RDP and the IT dept disables the ability for them to access remote resources via RDP which can be done with a group policy it will make copying files much more difficult. Not impossible since they could attach the files they want to email and email them to a personal email account tht they can access from their home computer. But at least everything going can be more easily monitored when its happening on the office desktop since any emails that are sent out on their company email account can be tracked, assuming they are using corporate email services like Exchange.
+[END R6848]
+
+[R6849 C 2022-05-19 parent=R6848 speaker=3]
+BODY:
+i mean, if theyre employees and presumedly on company owned machines, why wouldnt they be able to download what they have access to?
+[END R6849]
+
+[R6999 C 2022-05-19 parent=R6849 speaker=1]
+BODY:
+I guess my feeling is depending on their position they may have access to important company files that if stolen could be an issue. Not all employees are honest.
+    
+      If you are going to connect a company laptop via a straight VPN with access to the network folders you would want to make sure the laptop was set up in such a way that they could not plug external storage into the USB ports so they would not have the ability to copy files off the laptop. Unless of course they need that ability for some reason
+[END R6999]
+
+[R6850 C 2022-05-20 parent=UNSPECIFIED speaker=4]
+BODY:
+Rdp + RD gateway using app portal with AAD Conditional access and MFA?
+[END R6850]
+
+[R6851 C 2022-05-20 parent=R6850 speaker=1]
+BODY:
+But doesn't that means deploying another Windows Server machine whose sole or main role is that of a Remote Desktop Server. For a small business who only has 1 or 2 users that need remote access seems like deploying and maintaining an entire Windows Server machine for RDS seems like overkill especially if the users already have their own workstations in the office.
+[END R6851]
+
+[R6852 C 2022-05-19 parent=UNSPECIFIED speaker=5]
+BODY:
+That’s the old, on-prem way of doing VDI…instead of getting a file server, you could do something like save the document in Azure Blob Storage and instead of a terminal server, have a VM template that treats the blob storage as a file share. You could do the same thing with AWS EC2 and S3, but I’m more familiar with Azure.
+[END R6852]
+
+[R6853 C 2022-05-19 parent=UNSPECIFIED speaker=6]
+BODY:
+I tend to agree with you - either a well-setup RD gateway, or a VPN that's limited to only RDP access solves a lot of problems in terms of non-managed devices accessing the network.
+    
+      One thing you'll have to be a little careful with is the Windows licensing for this. To quote:
+    
+      
+      (v)     Remote access. No more than once every 90 days, you may designate a single user who physically uses the licensed device as the licensed user. The licensed user may access the licensed device from another device using remote access technologies. Other users, at different times, may access the licensed device from another device using remote access technologies, but only on devices separately licensed to run the same or higher edition of this software.
+    
+    
+      I think if I had to support this type of thing, I'd go with a Retail license (OEM won't let you do this!) on a VM on the server, for each user who needs it. Before that, I'd consider just making the WFH people use company-managed devices to hit company resources.
+[END R6853]
+
+=== THREAD t3_ii8g2h | root=R6824 ===
+
+[R6824 P 2020-08-28 parent=- speaker=1]
+TITLE: OneDrive Redirection / VPN / LocalPolicy Question
+BODY:
+Sorry, this may be a bit unusual, we're in an unusual position. We need to do a laptop refresh and because of Covid, everyone is remote. There is one Helpdesk person in the office imaging laptops and throwing them on a bench, Helpdesk then uses LanDesk to remote the user on their current machine and RDPs to the new one so they can establish a cached account to log in with once the laptop is shipped to them. We're doing KnownFolder redirection via GPO for the new laptops to backup their user data to OneDrive. However there's been a large deal of users who haven't logged on and off enough times while the laptop was on the network in the office for it to successfully activate. The GPO will not apply from home via VPN because we don't have SBL set up and can't at the moment. So the policy is never applying remotely.
+    
+      My question is, is there a way to query the users to see who has KnownFolder successfully working? And if they're not working, is there a way I can remotely update local policy for a large set of users to force redirection on since that will actually apply when they initially log on prior to being on the VPN?
+[END R6824]
+
+[R6825 C 2020-08-28 parent=UNSPECIFIED speaker=2]
+BODY:
+Two comments:
+    
+        
+      
+      Regarding the actual redirection, because you're imaging and then immediately shipping the computer off to users outside your network, you're better off setting this as a local policy in your image rather than as a domain policy. This way, the redirection gets applied regardless of whether or not the computer can contact the DC.
+    
+    
+      
+      To check if existing user profiles for redirection, you can use powershell i.e. this script which  is modified from one I wrote a while ago for a somewhat similar purpose.
+    
+    
+      
+      $hostname = hostname
+    
+      $user = $Env:username
+    
+      $Dktp=[Environment]::GetFolderPath("Desktop")
+    
+      $Docs=[Environment]::GetFolderPath("MyDocuments")
+    
+      $Pics=[Environment]::GetFolderPath("MyPictures")
+    
+      $Properties = @{
+    
+      ComputerName = $hostname
+    
+      UserName = $user
+    
+      Desktop_Path = $Dktp
+    
+      MyDocuments_Path = $Docs
+    
+      MyPictures_Path = $Pics
+    
+      }
+    
+      $Results = New-Object psobject -Property $Properties
+    
+      $Results | Export-Csv -NoTypeInformation -NoOverwrite $env:TEMP\userlibraries.csv
+    
+      
+    
+      Set as a logon script (this will need to be run as the user) and this will dump the literal path for each of the specified user libraries (in this case, Documents, Desktop, Pictures) into a CSV which you can either retrieve yourself from the windows temp directory OR you can append a function at the end of the script to have the info emailed to you (though this would get annoying quickly.)
+    
+      
+    
+      Hope this helps.
+[END R6825]
+
+[R6826 C 2020-08-28 parent=UNSPECIFIED speaker=3]
+BODY:
+Since the user already has the laptop at home, I would just send them instructions to sync OneDrive manually. Then update the image to apply the policy via local policy going forward.
+[END R6826]
+
+[R6827 C 2020-08-28 parent=UNSPECIFIED speaker=4]
+BODY:
+Hopefully I am understanding this correctly, but what about doing a gpupdate /force and then maybe a gpresults /r to see if the policy took place?
+[END R6827]
+
+[R6828 C 2020-08-28 parent=R6827 speaker=3]
+BODY:
+I think the issue is that the policy has to apply during login. If you do a GPUpdate /force it will prompt to restart but they don't have SBL VPN so the computer won't connect to the domain controller during login.
+[END R6828]
+
+[R6829 C 2020-08-28 parent=R6828 speaker=1]
+BODY:
+That's exactly what our problem is
+[END R6829]
+
+[R6940 C 2020-08-28 parent=R6829 speaker=3]
+BODY:
+It's been a long time since I had to deal with Cisco ASA but you should totally look into enabling SBL VPN.
+    
+      We use CheckPoint (lol, I know right!?) but it's super easy to enable secure domain login and that totally saved us, well me mostly during COVID.
+[END R6940]
+
+[R6830 C 2020-08-28 parent=R6828 speaker=5]
+BODY:
+Login to a local account, login to the VPN on that local account and then "switch user" before logging into the domain account.
+    
+      Edit. Removed useless suggestion, left only potentially useful suggestion.
+[END R6830]
+
+[R6937 C 2020-08-28 parent=R6830 speaker=1]
+BODY:
+Unfortunately our Cisco AnyConnect isn't configured to allow switch user, I have no idea why not, but it will terminate the user session unfortunately. We've basically shot ourselves in the foot on this one lol.
+[END R6937]
+
+[R6938 C 2020-08-28 parent=R6830 speaker=3]
+BODY:
+No, he states that they don't have Start Before Login configured.
+[END R6938]
+
+[R6939 C 2020-08-28 parent=R6830 speaker=3]
+BODY:
+I know with the VPN product we use that would disconnect the VPN. I don't remember if that works with AnyConnect.
+[END R6939]
+
+[R6831 C 2020-08-28 parent=R6828 speaker=4]
+BODY:
+Kinda a messy way but what if they have the user login to cache their profile, do gpupdate /force, maybe a gpresult, reboot, and then have them login again via RDP? Its extra steps for sure but maybe an idea.
+[END R6831]
+
+[R6935 C 2020-08-28 parent=R6831 speaker=1]
+BODY:
+At this point for users going forward we're modifying the deployment check list to include having the user open OneDrive and turn backup on manually to make sure it enables.
+[END R6935]
+
+[R6936 C 2020-08-28 parent=R6831 speaker=3]
+BODY:
+Are you saying RDP into... what? A terminal server? That would apply the policy to the TS and not the user's laptop.
+[END R6936]
+
+[R6832 C 2020-08-28 parent=UNSPECIFIED speaker=6]
+BODY:
+You could always set up an Always on vpn server/s and assuming the connections are stable you would be good to go. We have deployed this setup for over 20k devices. The next couple weeks will tell us how well it will work at capacity.
+    
+      Testing showed promise. Professortuxedo has some good ideas as well.
+[END R6832]
+
+[R6833 C 2020-08-29 parent=UNSPECIFIED speaker=7]
+BODY:
+I may be waaay off course here... But we moved all user file server files and folders to OneDrive manually... SharePoint migration tool... Then used gpo to log into one drive as user... It was only 3 reg keys to change... Maps my docs, pic, desktop to OneDrive and with files on demand.. No problem with space for smaller sad disks we now use...I know issues you having with VPN etc.. Bit like someone said.. Reg changes could be in image?
+[END R6833]
+
+[R6834 C 2020-08-28 parent=UNSPECIFIED speaker=8]
+BODY:
+So the way you're doing the cached credentials part with someone connecting to a remote session to log into their laptop before shipping it is a little bit wonky to me.
+    
+      What we do is log in as the user with the password that we set via AD in order to cache the credentials. Once the user gets their device we talk them through getting connected to the VPN and changing their password immediately.  We talk to them and give them the cached password while we're speaking to with them on the phone as they are being onboarded.
+    
+      If you do this then logging in and getting their credentials cached and logging in or rebooting in order for your policies to apply would be an issue of the past since you have the credentials to log in as the user.
+    
+      If you really want to have them set their own password then you can do the remote connection dance before you ship it out but you can log in yourselves before having them change that password.
+[END R6834]
+
+[R6835 C 2020-08-28 parent=R6834 speaker=9]
+BODY:
+Yup. We do the same here. Cache the users creds, send it out, have them connect to vpn and change the password. Our users that are only AAD joined can change it themselves at anytime so there are no issues there.
+[END R6835]
+
+[R6836 C 2020-08-29 parent=R6835 speaker=10]
+BODY:
+Same here, but skip the logging in as them (that was our old process). Now we SCCM remote to the machine and share the screen in Teams with the user and have them login. They poke around and check for things like drive mappings, needed apps, etc. Sometimes if it's too late to ship out that day, we'll even have them build their Outlook profile and leave the machine up overnight.
+[END R6836]
+
+=== THREAD t3_1chndtv | root=R6605 ===
+
+[R6605 P 2024-05-01 parent=- speaker=1]
+TITLE: OneDrive Personal sync suddenly blocked by work account?
+BODY:
+I work with a three person company that has a very light tech setup. It's more of a collection of partners who collaborate on individual projects than a true centralized company.
+    
+      They use Exchange Online Plan 1 for email collab, and their laptops sign in using Entra on this 365 tenant. Each user has a personal OneDrive that handles sync & backup for their own documents and desktop folders. This has been working for years.
+    
+      All of a sudden today, users cannot save files from Office apps into their OneDrive. I checked OneDrive client, it is signed in but the sync & backup settings say "You can't select folders to back up in your personal OneDrive because this is a work device."
+    
+      Did MS enable a new default setting, or is it possible an update caused this? I have global admin rights in the tenant; can anybody direct me to the settings I need to change to allow this functionality again?
+    
+      Thank you!
+[END R6605]
+
+[R6606 C 2024-05-01 parent=UNSPECIFIED speaker=2]
+BODY:
+I run two instances of OneDrive, personal (myalias@outlook.com) and work (myalias@companydomain.com).  I have not seen the error message you are referring to, but I have had problems where one of the two will stop functioning properly.  Typically, I just try to uninstall onedrive altogether, then go back to the onedrive.com website and reinstall the latest copy.  This can get a little squirely with Win 11 because OneDrive is baked in, but there's still some overlap and if you can find a clean install for OneDrive, it should install over the top.  You might need to try to find the install for OneDrive for business (even though I'm pretty certain it's the same damn client).
+mailto:myalias@outlook.com
+mailto:myalias@companydomain.com
+[END R6606]
+
+[R6607 C 2024-05-01 parent=R6606 speaker=1]
+BODY:
+There is no OneDrive for Business account, the licenses are Exchange-only. Seems the fact they're signing into Windows with EntraID is flagging the system as a "work computer" and some new setting is preventing personal OneDrive use. I'm just hoping to find where to change that setting in Entra. It just started today after years of working fine, and I'm striking out on web searches...
+[END R6607]
+
+[R6608 C 2024-05-01 parent=UNSPECIFIED speaker=3]
+BODY:
+If you're using Intune and the security baselines, they may have added the "block personal OneDrive" config policy?
+[END R6608]
+
+[R6609 C 2024-05-03 parent=R6608 speaker=1]
+BODY:
+No Intune licenses... I'm guessing this might be a new default setting and I can't figure out how to disable it.
+[END R6609]
+
+[R6610 C 2024-05-06 parent=UNSPECIFIED speaker=4]
+BODY:
+What build of Windows? Can't repro...
+    
+      Can you check HKCU\Software\Microsoft\OneDrive hive for pointers? The regkey you'd use to block it is DisablePersonalSync.
+[END R6610]
+
+[R6611 C 2025-06-04 parent=UNSPECIFIED speaker=5]
+BODY:
+Hi, we currently experienced it as well. I want to share how we were able to solve it although we did a lot of research and asked for Microsoft support, but it seems like they don't have the answers as well.
+    
+        
+      
+      Please note which email you use for your personal OneDrive.
+    
+    
+      
+      Uninstall/Install the OneDrive application.
+    
+    
+      
+      Choose work and school account.
+    
+    
+      
+      Sign in with the email you use for your personal OneDrive.
+    
+    
+      
+      Add your work email after successfully signing in.
+    
+    
+      
+      Let me know if this helps! :)
+[END R6611]
+
+[R6612 C 2025-08-13 parent=UNSPECIFIED speaker=6]
+BODY:
+I found a raw but working solution. Just edit the system foldes properties register path and enter the already existing folder on your lokal OneDrive folder and move all data when asked. Do this for any system folder you want. E.g. change C:\Users\"PersonalAccountName"\Videos to C:\Users\"PersonalAccountName"\OneDrive\Videos
+    
+      Since the local folder names are english and the OneDrive folder names might be localized the best way is to navigate to the destinated OneDrive folder and copy the address and past it in the Path register.
+    
+      You can switch later to the OneDrive settings on backup and you will see the folders are switched on for backup.
+    
+      It would be more nice, if an M365 Business Admin could control this policy by its own without Intune.
+    
+      By the way: In the German version the is an translate error;
+    
+      You can't select folders to back up in your personal OneDrive account because this is a work device
+    
+      Sie können zu sichernde Ordner in ihrem persönlichen OneDrive-Konto auswählen, weil dies ein geschäftliches Geräte ist.
+    
+      Meaning "you can select" in German instead of "you can't select"
+    
+      Cheers
+[END R6612]
+
+[R6613 C 2025-09-16 parent=UNSPECIFIED speaker=7]
+BODY:
+SOLVED! I just had the same thing this morning and fixed it. I am on a work computer with my company OneDrive and my personal OneDrive. I was receiving the same error you got. I have been over my limit on storage for my personal drive for months. I was able to remove and unsync enough files and folders. Once I was back within my storage limit the error went away and now I am using both work and personal OneDrive's on the same machine again.
+[END R6613]
+
+[R6614 C 2024-05-01 parent=UNSPECIFIED speaker=8]
+BODY:
+Are they actually signed into OneDrive with their work email?
+[END R6614]
+
+[R6615 C 2024-05-01 parent=R6614 speaker=1]
+BODY:
+The EOP1 plan doesn't include anything other than Exchange, so there's no way for them to sign in to OneDrive for Business.
+    
+      The only account linked in OneDrive is a personal account. Windows does sign in with the Entra credentials though. I'm thinking Entra is where a new policy or setting might be coming from. (Seems that's why this is considered a "work device" since there is no AD or other setup that would specify that.)
+[END R6615]
+
+[R6616 C 2024-05-01 parent=R6615 speaker=8]
+BODY:
+I knew EXO P1 is Exchange only.  I was wondering if it was actually letting them sign into OneDrive with their personal email or their work email, or if it was rejecting with an error message because they're not licensed for it.  I don't believe you can sync a personal OneDrive to an Entra joined PC.  Normally I'd think it's an Intune policy blocking that, but EXO P1 also doesn't license them for Intune.
+[END R6616]
+
+[R6696 C 2024-05-02 parent=R6616 speaker=1]
+BODY:
+Intune was my first through too. Practically nothing I can do there since there are no licenses, and I still can't find any announcements about a default behavior change.
+[END R6696]
+
+=== THREAD t3_1lcgbiu | root=R6750 ===
+
+[R6750 P 2025-06-16 parent=- speaker=1]
+TITLE: [TX] personal files on OneDrive
+BODY:
+I currently work at a large company, and will be putting in my two weeks in the next couple of days. I have personal files saved on my OneDrive, like tax returns and W2s, and other things like that.
+    
+      What's the most acceptable way to get these files off the company's network and into my personal drive?
+[END R6750]
+
+[R6751 C 2025-06-16 parent=UNSPECIFIED speaker=2]
+BODY:
+Thumb drive or email them to yourself? That's dumb to keep personal information on company network because if they ever fired you they will cut off access before you have time to get anything.
+[END R6751]
+
+[R6752 C 2025-06-16 parent=UNSPECIFIED speaker=3]
+BODY:
+Send a OneDrive share link to your personal email.
+    
+      Log into your personal email and then save them onto your free OneDrive or Google Drive.
+    
+      Ignore the thumb drive recs. That's 2000 ish.
+    
+      And moving forward, never, ever save anything personal onto your work accounts.
+[END R6752]
+
+[R6753 C 2025-06-16 parent=UNSPECIFIED speaker=4]
+BODY:
+Flash drives are perfect for this 👍
+[END R6753]
+
+[R6754 C 2025-06-16 parent=R6753 speaker=5]
+BODY:
+Most tech savvy companies have thumb drive use disabled. Also, OP, don’t store personal files on a company network.
+[END R6754]
+
+[R6755 C 2025-06-16 parent=UNSPECIFIED speaker=6]
+BODY:
+Zip them up and email them to yourself. Thumb drives are probably against company policy if your workplace has any level of IP.
+[END R6755]
+
+[R6756 C 2025-06-16 parent=UNSPECIFIED speaker=7]
+BODY:
+You need to see what your compliance policies allow for and then figure out if you need to ask before you run foul of something.
+    
+      Do not just start using thumb drives, flash drives or emailing yourself things first.
+[END R6756]
+
+[R6757 C 2025-06-16 parent=UNSPECIFIED speaker=8]
+BODY:
+Open a cloud storage account with your personal email credentials (Google Drive, OneDrive, etc.). Log into that in your work computer. Copy the files over to that — directly if you can, or if not, by copying them locally first.
+    
+      Then log out of your personal account (and if it saved your address, delete that too). And if you downloaded the files locally, delete those too.
+[END R6757]
+
+=== THREAD t3_1duh995 | root=R6910 ===
+
+[R6910 P 2024-07-03 parent=- speaker=1]
+TITLE: OneDrive is going to ruin my internship 
+BODY:
+Hello everyone,
+    
+      So basically I'm an engineering student specialized in applied maths and looking forward working in finance. I found a great summer internship in wealth management, the occasion to code in VBA while getting familiar with financial products.
+    
+      My boss asked me to use Excel, VBA (for several macros) and OneDrive. I've been building 3 xlsm files for weeks now. This format makes it mandatory to use the OneDrive app to open my shared files in the Excel local app and run macros (which is impossible in browser). I used 2 OneDrive accounts given by my company to run tests and everything was functional.
+    
+      Everything went smoothly so far. But I discovered today that, since a few weeks and for random accounts, OneDrive app shows shared files as links and open then directly in browser instead of Excel, for some accounts/computers. Thousands of people and businesses have been reporting the issue but there is no fix since late May 2024.
+    
+      I'm halfway through my 2 months internship and had to tell my boss that I was stuck because of OneDrive, and honestly since they are not a "technical person" I feel like they'll just think of me as  dumb and incompetent because it's the intern versus Microsoft.
+    
+      I'm really angry and shocked that such a bug hasn't been fixed for a whole month. Thanks Microsoft 🤡
+[END R6910]
+
+[R6911 C 2024-07-03 parent=UNSPECIFIED speaker=2]
+BODY:
+https://gist.github.com/guwidoe/038398b6be1b16c458365716a921814d
+    
+      May help if that's your issue. However please note it need updateing constantly as onedrive updates often break it.
+    
+      Moveinfg things ouitside oneedrive for whatever you want to do and back later maybe easier (even on a onedrive forced computer (ie not 2 desktops, with 1 in 1 out) thje downloads folder is always out).
+    
+      Good luck. (No idea from your ramble if this is what you mean but some of it saounds like it).
+https://gist.github.com/guwidoe/038398b6be1b16c458365716a921814d
+[END R6911]
+
+[R6912 C 2024-07-03 parent=R6911 speaker=1]
+BODY:
+This is my issue : https://answers.microsoft.com/en-us/msoffice/forum/all/shared-folders-on-onedrive-are-appearing-as-a-link/581e271b-6c49-47e3-84fb-5fbd69cbceca
+https://answers.microsoft.com/en-us/msoffice/forum/all/shared-folders-on-onedrive-are-appearing-as-a-link/581e271b-6c49-47e3-84fb-5fbd69cbceca
+[END R6912]
+
+[R6913 C 2024-07-03 parent=R6912 speaker=2]
+BODY:
+You said you are using VBA right? That code is a way to get the local filename rather than a URL. It sounds like yout issue. Maybe not though?
+[END R6913]
+
+[R7026 C 2024-07-03 parent=R6913 speaker=1]
+BODY:
+It's not the issue
+[END R7026]
+
+[R6914 C 2024-07-04 parent=UNSPECIFIED speaker=3]
+BODY:
+Switch to Dropbox. It offers all the same features as OneDrive and actually works. The issue you are having started a number of weeks ago and there has been no update or resolution from Microsoft. It is a Microsoft issue and you can avoid it with a different platform
+[END R6914]
+
+[R6915 C 2024-07-04 parent=R6914 speaker=1]
+BODY:
+Man I owe you my life, it's working like a charm and even has better features than One Drive, like warning you when someone is already editing the file !
+[END R6915]
+
+[R6916 C 2024-07-04 parent=R6915 speaker=4]
+BODY:
+thats nice to hear man, i was also doubting about using dropbox because i didn't know if it had desktop integration. edit: oh man its so pricey tho lol
+[END R6916]
+
+[R6917 C 2024-07-04 parent=R6914 speaker=1]
+BODY:
+So it also have direct desktop sync and opening in desktop apps ? Even for people you shared the folder with ?
+[END R6917]
+
+[R6918 C 2024-07-04 parent=R6917 speaker=3]
+BODY:
+Yep! Pretty much all the features that make OneDrive stand out have made their way to Dropbox including desktop sync, opening in Office apps, coauthoring in Office apps, auto save, access via Teams, etc.
+[END R6918]
+
+[R6919 C 2024-07-04 parent=UNSPECIFIED speaker=5]
+BODY:
+You should explain to your boss how OneDrive is broken. It's not your fault, it's not your imagination, it's probably going to get fixed, but it's broken. Code it up to use GoogleDrive instead, with documentation for how to go back to OneDrive when/if(!) it gets fixed.
+[END R6919]
+
+[R6920 C 2024-07-04 parent=R6919 speaker=1]
+BODY:
+I have to check if it's even doable with GoogleDrive, especially for the macros. And it won't be practical to use both OneDrive for the rest of the company activity and GoogleDrive for my stuff.
+[END R6920]
+
+[R6921 C 2024-07-10 parent=UNSPECIFIED speaker=6]
+BODY:
+Glad you got it working.  I also had to pivot some a key initiative in our workplace from onedrive to dropbox for this very reason.
+    
+      I worked at a place that lost a good client a few years back when MS pulled the plug on a key sharepoint 365 feature in a project we'd had in planning phase for over a year.  We were in implementation when that was finally discovered and no one discovered while reviewing release notes & such during due diligence, either.  Needless to say, the project was scrapped because it would cost twice as much and take 3 times as long as expected, credibility was lost.
+    
+      My advice to you from this anecdote is, don't expect to rely on SAAS functionality to always be there, always be sure there's a pivotable alternative before investing too much time and effort into an extension of it.
+[END R6921]
+
+[R6922 C 2024-07-11 parent=R6921 speaker=1]
+BODY:
+Yeah SAAS sucks and I'll remember it...
+    
+      As an intern, I'm glad Dropbox is able to replace OneDrive right away for my usage, because I have been recruited to do VBA and Excel, not create a local ERP software or something like that. And if it hadn't been available I think I would have dropped the project, because the VBA code was fully functional for OneDrive without this bug and I wouldn't have time nor motivation to restart.
+[END R6922]
+
+[R6923 C 2024-07-11 parent=R6922 speaker=6]
+BODY:
+That makes it so much easier!  My first IT job (senior year of college) was fixing broken VBA macros in a excel / access to scale up a project but we were using file servers and mapped drives on the company network between a few locations, some of them remote with very slow internet access.  Cloud connected file services would have been a dream come true back then but when I keep learning of how the quality of service and features of certain products like these get slashed it makes me want to stay in the old ways.
+[END R6923]
+
+[R6924 C 2024-07-03 parent=UNSPECIFIED speaker=7]
+BODY:
+Would it work to use instructions that involve opening the files from Excel rather than the OneDrive app?
+[END R6924]
+
+[R6925 C 2024-07-03 parent=R6924 speaker=1]
+BODY:
+I need to try
+[END R6925]
+
+[R6926 C 2024-07-04 parent=UNSPECIFIED speaker=8]
+BODY:
+Can confirm this. All the shared folders and files i have with friends now open in a browser instead of just letting me look at them in windows explorer
+[END R6926]
+
+[R6927 C 2024-07-04 parent=R6926 speaker=1]
+BODY:
+I don't even understand how it's not fixed yet, It's sure that some businesses rely completely on this kind of function for their activity and they are even paying for Microsoft major bugs
+[END R6927]
+
+[R6928 C 2024-07-04 parent=UNSPECIFIED speaker=9]
+BODY:
+I feel for you.  This is a major bug that is completely disrupting my workflow and, anecdotally is affecting thousands of companies.   I am astonished and outraged that Microsoft is taking so long to fix this.  Are they not using OneDrive internally?
+    
+      Several years ago I went through a major effort to migrate from Dropbox to OneDrive, and I would hate to have to go the other way again.
+[END R6928]
+
+[R6929 C 2024-07-04 parent=R6928 speaker=1]
+BODY:
+Thanks man. Dropbox saved me today. But yeah, I don't even understand how it's not a top priority for their team since business rely on them, and pay them 😭
+[END R6929]
+
+[R6930 C 2024-07-05 parent=UNSPECIFIED speaker=10]
+BODY:
+Download the file locally from the web via we browser.
+    
+    
+      
+      Edit/update local file in Excel
+    
+    
+      
+      Upload modified file via webbrowser.
+    
+    
+      
+      Or use rclone to constantly publishing local file to the corporate OneDrive. Don’t forget to backup.
+[END R6930]
+
+[R6931 C 2024-07-05 parent=R6930 speaker=1]
+BODY:
+My files are linked to each other with macros. Not sure this would work + Dropbox just did everything I was asking OneDrive for
+[END R6931]
+
+[R6932 C 2024-07-04 parent=UNSPECIFIED speaker=11]
+BODY:
+OneDrive doesn’t open for me at all and have been getting access denied along with many other users for 2 months now. I had to scrap an entire finals project that I worked on for 3 weeks. Their support has been god awful. Pretty much broke down upon realizing they weren’t going to fix anytime soon
+[END R6932]
+
+[R6933 C 2024-07-04 parent=UNSPECIFIED speaker=12]
+BODY:
+I only use Google sheets for shared spreadsheets but prefer my private ones to be Excel.
+[END R6933]
+
+=== THREAD t3_1vmdau7 | root=R6618 ===
+
+[R6618 P 2026-08-12 parent=- speaker=1]
+TITLE: OneDrive red X sync errors in File Explorer
+EXTERNAL: https://i.redd.it/0sjtkz85yxih1.jpeg
+BODY:
+Hi Everyone, I am having a onedrive syncing issue. would anyone know how to fix this particular issue with red icon sync error in file explorer?
+[END R6618]
+
+[R6619 C 2026-08-12 parent=UNSPECIFIED speaker=2]
+BODY:
+Do a OneDrive reset
+[END R6619]
+
+[R6620 C 2026-08-12 parent=UNSPECIFIED speaker=3]
+BODY:
+Unlink and re-link OneDrive entirely. That's the only way I've found to fix the issue.
+[END R6620]
+
+[R6621 C 2026-08-12 parent=R6620 speaker=1]
+BODY:
+Yeah i tried that it mostly worked but documents folder seems to be stuck with issue.
+[END R6621]
+
+[R6622 C 2026-08-13 parent=R6621 speaker=3]
+BODY:
+One potential issue... you have file types in Documents that can't be uploaded to OneDrive. ex. an outlook archives folder.
+    
+      Personally, I don't backup my Documents for that reason. I just opened up a Documents folder in OneDrive and pinned it on File Explorer so that I use it instead of my local Documents.
+[END R6622]
+
+[R6623 C 2026-08-13 parent=UNSPECIFIED speaker=4]
+BODY:
+So you could be in a world of hurt... Or maybe not :)
+    
+      First:Make sure office.com > OneDrive has the files you think should be there (dates etc). if not, copy them manually out of your local OneDrive folder on your PC, just to prevent any f*ckups in the next step.
+    
+      Next:Follow this OneDrive reset guide: https://support.microsoft.com/en-us/onedrive/reset-onedrive
+    
+      Third:Make sure your OneDrive tray icon is always visible (the one next to the clock on the taskbar thing). Then OneDrive isssues are more visible.
+    
+      Bonus:Also check up on how many files the OneDrive client on your PC is actually keep track of/syncing. If SharePoint and Personal OneDrive is going above 100k files, you need to sync less or clean up folders. 100k files and funny stuff starts to happen. Its not an exact science, but a very very good rule of thumb.
+http://office.com
+https://support.microsoft.com/en-us/onedrive/reset-onedrive
+[END R6623]
+
+[R6624 C 2026-08-12 parent=UNSPECIFIED speaker=5]
+BODY:
+Click on the OneDrive icon in the system tray in the bottom right. What does the error say?
+[END R6624]
+
+[R6625 C 2026-08-12 parent=R6624 speaker=1]
+BODY:
+there is no error message it says backed up and synced.
+[END R6625]
+
+[R6626 C 2026-08-12 parent=R6625 speaker=5]
+BODY:
+What does OneDrive settings tell you?  Any errors listed there?
+[END R6626]
+
+[R6709 C 2026-08-12 parent=R6626 speaker=1]
+BODY:
+
+https://preview.redd.it/onedrive-red-x-sync-errors-in-file-explorer-v0-trmsbqnbgyih1.jpeg?width=3024&format=pjpg&auto=webp&s=62770bd7a3d55bfb5e48c7f2436d3b277e3c81ae
+[END R6709]
+
+[R6710 C 2026-08-12 parent=R6626 speaker=1]
+BODY:
+i notice all his files and folders are not sync in online version.
+[END R6710]
+
+=== THREAD t3_1wbeti5 | root=R6598 ===
+
+[R6598 P 2026-09-09 parent=- speaker=1]
+TITLE: Block OneDrive Sync for specific files
+BODY:
+Hi,
+    
+      I want to block vmdk for automatic upload to OneDrive. I already found the site, where I can configure it. But I still don't know what happens to the already existing files in the OneDrives from our users. Does Microsoft delete the files or do they stay?
+    
+      I couldn't find anything regarding this question so far, that's why I'm asking here now.
+    
+      Thanks in Advance
+[END R6598]
+
+[R6599 C 2026-09-09 parent=UNSPECIFIED speaker=2]
+BODY:
+The existing files stay put. Blocking a file type via Set-SPOTenantSyncClientRestriction stops the sync client from syncing that extension going forward, but it doesn't touch files already in OneDrive. They remain in the cloud and accessible via the web, they just won't sync down to new devices or continue syncing on existing ones after the policy applies.
+    
+      Worth testing on one user before rolling out tenant-wide, since the sync client behavior on the transition can vary slightly depending on client version. If a .vmdk is actively syncing when the policy kicks in, the file stays in the cloud but gets removed from the local folder on next sync cycle.
+[END R6599]
+
+[R6600 C 2026-09-09 parent=UNSPECIFIED speaker=3]
+BODY:
+u/GregB-Sodoc has it, existing files are not touched.
+    
+      One thing to add straight from the doc. The setting blocks upload but not download, so the vmdk files already sitting in OneDrive keep syncing DOWN to machines. What stops is uploading any CHANGE a user makes locally. So your disk space problem does not solve itself, you still have to go clean up whats already there. Its documented at https://learn.microsoft.com/en-us/sharepoint/block-file-types
+    
+      Also the timing will make you think it did not work. MS says roughly 8 hours for the sync client to notice the setting.. Flip it, then go test tomorrow, not in twenty minutes.
+    
+      One catch, users get sync error notifications on the blocked files and they WILL open tickets about it. Worth a heads up email before you turn it on.
+/user/GregB-Sodoc/
+https://learn.microsoft.com/en-us/sharepoint/block-file-types
+[END R6600]
+
+[R6601 C 2026-09-10 parent=R6600 speaker=2]
+BODY:
+Good correction on the upload/download distinction, that's an important nuance I glossed over.
+    
+      The 8-hour delay is worth highlighting separately too. It's the kind of thing that makes admins think the policy silently failed and leads to double configuration or unnecessary rollbacks.
+    
+      The error notification point is probably the most underestimated part in practice. Users don't read the sync error, they just see "something is broken" and open a ticket. A heads-up email before rollout saves a lot of noise.
+[END R6601]
+
+[R6602 C 2026-09-10 parent=UNSPECIFIED speaker=4]
+BODY:
+Hi. Folder level exclusions should be possible now? How to block syncing PowerShell module folders with OneDrive? Can't find intube policy for this.
+[END R6602]
+
+[R6603 C 2026-09-10 parent=UNSPECIFIED speaker=5]
+BODY:
+are you a normal user or an admin who wants to implement this org wide?
+[END R6603]
+
+[R6604 C 2026-09-09 parent=UNSPECIFIED speaker=6]
+BODY:
+Always open a support ticket by Microsoft. This is much faster response
+[END R6604]
+
+=== THREAD t3_1v77t5x | root=R6534 ===
+
+[R6534 P 2026-07-26 parent=- speaker=1]
+TITLE: Long file paths + OneDrive sync
+BODY:
+I'm struggling to get clarity on the behavior of path length limits as it relates to files in Sharepoint while working with them in file explorer via OneDrive sync
+    
+      Sharepoint has 400 character path (URL) limit.
+    
+      Windows in general has a 260 character path limit.
+    
+      My path of files will be C:\Users\Bob\OneDrive - Very Long Company Name Incorporated\Department\Projects\2026\... while working on them through file explorer/OneDrive- which are shortcuts from Sharepoint Online site folders.
+    
+      So it seems 260 is my limiting path length even though the file "lives" in Sharepoint and is <400. Our current problem is users are getting popups of OneDrive sync errors related to paths too long from these OneDrive shortcuts.
+    
+      Now let's bring in the "LongPathsEnabled" registry key. With this enabled, does anyone know if OneDrive sync "honors" this setting, and will not throw up sync errors about path lengths once it's turned on?
+[END R6534]
+
+[R6535 C 2026-07-26 parent=UNSPECIFIED speaker=2]
+BODY:
+LongPathsEnabled helps with Win32 apps that use the Unicode path APIs, but OneDrive's sync engine has its own path length handling that doesn't fully honour it - Microsoft has acknowledged this and it's a known limitation. The practical fix most people land on is shortening the OneDrive folder name in Settings (removing 'Very Long Company Name Incorporated' and replacing it with an abbreviation), which recovers a significant chunk of the 260 character budget before you even get to the file path. Have you checked how many characters your OneDrive root folder name is currently consuming?
+[END R6535]
+
+[R6536 C 2026-07-26 parent=R6535 speaker=3]
+BODY:
+Of the many things that annoys me in windows, this is one of the biggest. The file path limit was annoying back in 2000… Microsofts should have fixed this in their own OS, Explorer, Apps and Office Suite over 10 years ago.
+    
+      That I still have to use 7Zip or other methods to delete/rename stupidly long file paths in the year 2026 is mind blowing to me.
+[END R6536]
+
+[R6537 C 2026-07-26 parent=R6536 speaker=4]
+BODY:
+Explorer has some workarounds for long paths (that ironically depend on short filename generation being enabled), but it can't be made fully long-path compliant without breaking every existing shell extension (because those shell extensions get paths from Explorer, and practically all rely on 260-character MAX_PATH, and this can only be fixed by recompiling them).
+[END R6537]
+
+[R6643 C 2026-07-27 parent=R6537 speaker=5]
+BODY:
+but it can't be made fully long-path compliant without breaking every existing shell extension
+    
+    
+      If this was done 20 years ago, it wouldn't be an issue today.
+    
+      Fucking do it already Microsoft.
+[END R6643]
+
+[R6644 C 2026-07-26 parent=R6537 speaker=6]
+BODY:
+And why anyone would want file paths longer than 256 characters is beyond me. End users need to be educated at that point
+[END R6644]
+
+[R6538 C 2026-07-26 parent=UNSPECIFIED speaker=7]
+BODY:
+The issue on long file paths are two different things you're missing with one root oversight
+    
+      The oversight is is you're doing it all in the context of just Windows file path.
+    
+      Like you say, people can create folders and add files on SharePoint with a longer total path than the 260 characters. If that folder syncs down to Windows, you're going to run into file path length issues.
+    
+      The second is that on OSX you have a limit of, I believe, 1024 characters. So if a Mac user is syncing to that same SharePoint repository, you're going to run into issues.
+    
+      I can't say much on the reg edit that you mentioned. I've actually not with it before
+[END R6538]
+
+[R6539 C 2026-07-26 parent=UNSPECIFIED speaker=8]
+BODY:
+Take a look at Microsoft's official documentation on this topic if you haven't already. There are multiple compounding limitations when syncing the file using the OneDrive client. Make sure you are familiar with all of them, but the most relevant is that the 256 character limit does in fact apply. https://support.microsoft.com/en-us/onedrive/restrictions-and-limitations-in-onedrive-and-sharepoint#filenamepathlengths
+https://support.microsoft.com/en-us/onedrive/restrictions-and-limitations-in-onedrive-and-sharepoint#filenamepathlengths
+[END R6539]
+
+[R6540 C 2026-07-26 parent=UNSPECIFIED speaker=9]
+BODY:
+Excel has a 218 character path limit, so make that your target
+[END R6540]
+
+[R6541 C 2026-11-05 parent=UNSPECIFIED speaker=10]
+BODY:
+What I wrote specifically for this was: https://lieben.nu/liebensraum/2026/07/thorough-reporting-of-a-fileshare-before-migration-to-sharepoint-and-teams/
+    
+      it checks your share for exactly this type of crap beforehand, also for stuff like macro's that reference other files or shares.
+    
+      If you've already gone down the rabbithole and need to remediate long paths in M365, here's another free tool I once wrote for a customer:
+    
+      https://github.com/jflieben/assortedFunctionsV2/tree/main/Sharepoint%20Fixes
+    
+      That one also helps with the excel specific limit of 218
+https://lieben.nu/liebensraum/2026/07/thorough-reporting-of-a-fileshare-before-migration-to-sharepoint-and-teams/
+https://github.com/jflieben/assortedFunctionsV2/tree/main/Sharepoint%20Fixes
+[END R6541]
+
+[R6542 C 2026-07-27 parent=UNSPECIFIED speaker=11]
+BODY:
+We ran into this issue, our business name is "Long Name Business Group" and users started hitting the limit early. We ended up changing our Org Name to "LNBG", and also told users not to nest their document structures too deeply. Did this last year and of course the UI in MS365 has changed - Can't seem to change the org name as easily as you used to be able to.
+[END R6542]
+
+[R6543 C 2026-07-26 parent=MISSING:t1_ozwqcp3 speaker=12]
+BODY:
+How did you rename the folder?
+[END R6543]
+
+[R6544 C 2026-07-26 parent=R6543 speaker=13]
+BODY:
+If it's high enough in the path it can be done pretty easily.
+[END R6544]
+
+=== THREAD t3_1whz833 | root=R6647 ===
+
+[R6647 P 2026-09-16 parent=- speaker=1]
+TITLE: Trying to use OneDrive on a work server...
+EXTERNAL: https://i.redd.it/rcdss7ru9wph1.jpeg
+BODY:
+Character limit on file name/paths for crap stored on shared OneDrive for work... drives me bonkers. Have specific file naming conventions (which I actually appreciate) that make it impossible to be organized or open anything easily... the name of the OneDrive takes up 51 characters by itself...
+[END R6647]
+
+[R6648 C 2026-09-16 parent=UNSPECIFIED speaker=2]
+BODY:
+Ha, are you in AEC? I have the same problem all the time. Other companies send us files nested into deep folder systems, which then add into our folders, plus OneDrive = two thousand character file paths. I'm not sure why Microsoft in the age of cloud storage haven't found a way to increase the limit, but there must be many legacy applications that were written assuming a path would never exceed 260 characters (259 is the visible part including drive prefix, then there's one invisible null character at the end).
+[END R6648]
+
+[R6649 C 2026-09-16 parent=R6648 speaker=1]
+BODY:
+No, but my tinfoil theory is to make it frustrating enough to get people to use their web apps...
+[END R6649]
+
+[R6650 C 2026-09-16 parent=R6649 speaker=3]
+BODY:
+Hanlon’s razor
+[END R6650]
+
+[R6651 C 2026-09-16 parent=R6648 speaker=4]
+BODY:
+It's a legacy compatibility issue, IT can make it so you can use up to 32k letters
+[END R6651]
+
+[R6652 C 2026-09-16 parent=UNSPECIFIED speaker=5]
+BODY:
+How windows still has this problem is beyond me
+[END R6652]
+
+[R6653 C 2026-09-16 parent=R6652 speaker=4]
+BODY:
+Modern windows doesn't, it just exists for backwards compatibility
+[END R6653]
+
+[R6654 C 2026-09-16 parent=R6653 speaker=6]
+BODY:
+long filenames are supported since ntfs3.BUT the application has to support them too.
+    
+      Microsoft’s own applications are notorious for not supporting. Take the normal file-explorer. Still not supporting this in 2026 (that’s why I use an alternative for my windows machine).
+    
+      In conclusion. Modern microsoft still has this problem
+[END R6654]
+
+[R6655 C 2026-09-16 parent=UNSPECIFIED speaker=7]
+BODY:
+It's not a OneDrive problem, it's file explorer, even if you enable long path support file explorer still has the limitation.
+    
+      Using another, 3rd party, file explorer will solve the problem, even though you shouldn't have to do stuff like that!!!
+[END R6655]
+
+[R6656 C 2026-09-16 parent=R6655 speaker=6]
+BODY:
+Microsoft sucks. Why does it still not support long names? Even terminal / powershell does.
+    
+      That’s why I witched to DOpus and never looked back on my windows machine. The bad thing is, now I miss the functionality of dopus in Linux
+[END R6656]
+
+[R6657 C 2026-09-16 parent=R6656 speaker=7]
+BODY:
+Yeah, I'm a sys admin in a mainly MS place and I don't hate on MS as much as some people love to, but the lack of long path support in file explorer is mental when it's supported everywhere else in the OS.
+[END R6657]
+
+[R6658 C 2026-09-16 parent=UNSPECIFIED speaker=8]
+BODY:
+Omg you need more than 128 characters for a full file path name!
+[END R6658]
+
+[R6659 C 2026-09-16 parent=UNSPECIFIED speaker=9]
+BODY:
+Accessing through website still works. Annoying still
+[END R6659]
+
+[R6660 C 2026-09-16 parent=UNSPECIFIED speaker=10]
+BODY:
+Make symlink folder C:/Work to C:/Username/Onedrive/CompanyName/TeamName/DepartmentName/ProjectName. Now you can go that amount of characters deeper.
+[END R6660]
+
+[R6661 C 2026-09-17 parent=UNSPECIFIED speaker=11]
+BODY:
+When you create a file Windows generates a 'file handle' that points to where it will be stored. This is of course evaluated for naming rules...
+    
+      But it doesn't get a NAME until it has been written and the directory is updated. and that final update is only evaluated with local rules for that folder.
+    
+      So if the fully qualified name for that folder is 250 characters long, you can still copy a file into it that has a 100character name.
+    
+      You just can't open it afterwards...
+[END R6661]
+
+[R6662 C 2026-09-16 parent=UNSPECIFIED speaker=12]
+BODY:
+I remember running into this kind of error a very long time ago, got around it by using the DOS name. I don't know if that's still a thing though, but maybe worth checking
+[END R6662]
+
+[R6663 C 2026-09-16 parent=UNSPECIFIED speaker=13]
+BODY:
+Fuck OneDrive. My job makes us use it to and mine just hasn't worked for like two weeks. It keeps saying it's trying to sign me in but then nothing happens.
+[END R6663]
+
+[R6664 C 2026-09-16 parent=UNSPECIFIED speaker=14]
+BODY:
+Mount one of the folders as a separate drive!
+[END R6664]
+
+[R6665 C 2026-09-17 parent=UNSPECIFIED speaker=15]
+BODY:
+If you just want to open the file and don't care about the onedrive sync try to create a network drive pointing to halfway into your OneDrive folder. You do this by left clicking "this pc" and then "add network drive...". You would have to name it; \\localhost\c$\[the rest of your file path after c:]
+    
+      Obviously without the []
+    
+      That way you can treat it as: z:\your_folder\filename.docx
+    
+      Rather than the whole c:\users\your_username\onedrive and so on.
+    
+      This is mostly useful to rename or move things that have somehow gotten over the 260 character limit file, and doesn't fix the issue that OneDrive is limited to 260 character file path in file Explorer or 400 characters sharepoint URL.
+[END R6665]
+
+[R6666 C 2026-09-16 parent=MISSING:t1_pa68phe speaker=4]
+BODY:
+Modern windows has no issue with it, you an change it to allow up to 32k chars
+[END R6666]
+
+[R6667 C 2026-09-16 parent=MISSING:t1_pa68phe speaker=16]
+BODY:
+Depends on the server's preferences. Locally it's no problem.
+[END R6667]
+
+[R6668 C 2026-09-16 parent=MISSING:t1_pa6auki speaker=1]
+BODY:
+I wish... I have zero permissions. I cannot even delete a shortcut off my desktop without filling out an IT support ticket.
+[END R6668]
+
+=== THREAD t3_1quzjys | root=R6902 ===
+
+[R6902 P 2026-02-03 parent=- speaker=1]
+TITLE: OneDrive Sync broken by "File too long" issue
+BODY:
+Hey folks, I'd appreciate any help.
+    
+      I use OneDrive as an Archive for my genealogy project. At some point, I downloaded a file with a long name from the Internet Archive, and I started getting the message:
+    
+      "We cant sync this item because the path is too long
+    
+      "A file or folder can't be uploaded because the path is too long. Please exit OneDrive and shorten the name or path of '[long file path]'
+    
+      "To sync OneDrive to a different location on you Mac, click Run Setup"
+    
+      I'm then forced to quit OneDrive without syncing. I essentially am locked out of my OneDrive until the issue resolves.
+    
+      Here's the issue: no matter what I do, I get the EXACT SAME error. I have already,
+    
+        
+      
+      Shortened the file name at hand by over 100 characters. It is shorter than many other paths I use now.
+    
+    
+      
+      Tried to access and change the file in the Web Browser. It does not exist there.
+    
+    
+      
+      Moved the entire folder containing the file out of my OneDrive and tried to sync.
+    
+    
+      
+      Deleting the file entirely and trying to sync.
+    
+    
+      
+      According to the error message, OneDrive isn't registering the shortened name or that the file has been moved out of OneDrive. I follow the path exactly as it shows in the error message but there are no files it could be referring to anymore. If I try and open OneDrive, it runs a sync, gives me the same error pointing to the same file (with the original, unchanged name), and then forces me to quit.
+    
+      I have so much family history in there! What do I do?
+[END R6902]
+
+[R6903 C 2026-02-05 parent=UNSPECIFIED speaker=2]
+BODY:
+Long path issues are a constant pain. The 250 odd character limit in windows can be modified by a reg fix, but still need to be supported by each individual app. And guess what, File Explorer doesn’t support it! I deal with this a lot with sites moving from cloud to local, Dropbox to Onedrive etc.. best tool is 7Zip which allows you to rename files when Explorer won’t let you.
+[END R6903]
+
+[R6904 C 2026-02-03 parent=UNSPECIFIED speaker=3]
+BODY:
+This has been a really frustrating one for me lately. Especially when you have to explain to clients that it's only happening to some people because they have longer names and then explain how user folder structure works...
+    
+      My current recommendation to save time instead of watching OneDrive calculate 1 billion digits of pi is:
+    
+        
+      
+      Shorten the path in OneDrive Web first. A pretty easy win if you have a Sharepoint shortcut that's causing the problem is to rename the shortcut folder or remove the existing shortcut and add a shortcut a bit deeper in the structure if possible.
+    
+    
+      
+      Remove the OneDrive account completely from the desktop app. I know it takes a lot of time to reindex, but I've spent so much time faffing about trying to fix these issues it's just the most reliable method.
+    
+    
+      
+      Make the changes to the remaining local folders if possible, or if it's a lot of changes, just nuke the outer (bigger?) folders containing the changes (make sure to copy out any unsynced changes first!) 3a. You could also just delete the entire OneDrive folder if you're not precious
+    
+    
+      
+      Re-connect your account and sync to the same folder location again which should hopefully fix it.
+    
+    
+      
+      After writing this it sounds super obvious and I'm probably rambling, but after syncing far too many hours on this, idc...
+    
+      The moment users stop dropping files called "photo i took of a chat containing a picture of a cute dog that bit my friend 3 years ago and will now use as evidence in court.jpeg" 30 layers deep in a sharepoint site will be the day we achieve world peace.
+[END R6904]
+
+[R6905 C 2026-03-15 parent=UNSPECIFIED speaker=4]
+BODY:
+Did you find a fix? I'm having a similar issue, can't change file names.
+[END R6905]
+
+[R6906 C 2026-11-08 parent=UNSPECIFIED speaker=5]
+BODY:
+I'm having the exact same problem. OneDrive suddenly started complaining about a file that hasn't been changed in years, saying that I need to shorten the file path by just one character.
+    
+      I deleted the file both from the cloud and from my PC, but immediately afterwards it started reporting the exact same error for another file.
+    
+      What can I do to fix this?
+[END R6906]
+
+[R6907 C 2026-02-03 parent=MISSING:t1_o3dvif5 speaker=1]
+BODY:
+I'm not seeing it there :( My OneDrive Recycle and my system Trash are empty.
+[END R6907]
+
+[R6908 C 2026-02-03 parent=R6907 speaker=6]
+BODY:
+Did you rename it in the OneDrive app, or on the website?
+[END R6908]
+
+=== THREAD t3_1t158vm | root=R6628 ===
+
+[R6628 P 2026-05-01 parent=- speaker=1]
+TITLE: OneDrive sync issue in Linux Mint.
+BODY:
+Update / Solved:
+      The issue with the OneDrive Linux client has been resolved. The problem was caused by an incorrect selective sync configuration and an unstable initial resync state, which led to unexpected full directory syncing. After properly configuring sync_dir, setting up a correct sync_list filter, and performing a controlled --resync, the client now correctly syncs only the intended LinuxWorkdesk directory. The setup is now stable and running in the background via systemd --monitor, without affecting other local files.
+    
+      Thanks to proper documentation review and iterative debugging, the selective sync behavior is now working as expected.
+    
+      Special thanks to abraunegg u/abraunegg, the developer of the OneDrive Client for Linux, for both the software and for taking the time to comment and guide me toward the correct documentation. Your work made it possible to achieve a clean and reliable OneDrive setup on Linux. thank you very much.
+    
+      -----------------------------------
+    
+      Hello everyone,
+    
+      I recently started my Linux journey with Linux Mint 22.3 “Zena” (Cinnamon edition), and I’m really enjoying it so far. Coming from Windows, I’ve been heavily dependent on Microsoft’s ecosystem for a long time, so adapting to Linux-native workflows has been a learning curve.
+    
+      One area I’m currently struggling with is Microsoft Office and OneDrive integration.
+    
+      LibreOffice works well in general, and I don’t have issues with its functionality. However, as an Office 365 user, the UI and workflow feel quite different, so I’m still adjusting.
+    
+      The main issue I’m facing right now is OneDrive sync on Linux.
+    
+      I’m using the “OneDrive client for Linux” (abraunegg/onedrive) installed via terminal. I was able to complete Microsoft authentication successfully, and the initial sync starts without problems.
+    
+      However, I ran into a serious concern:
+    
+        
+      
+      The client begins syncing everything locally to my SSD
+    
+    
+      
+      I have a large amount of data in OneDrive
+    
+    
+      
+      I want selective sync (not full download), otherwise my system storage will be filled quickly
+    
+    
+      
+      To handle this, I tried configuring a sync filter file to include/exclude specific folders. After restarting the client, it still downloaded everything again.
+    
+      After checking logs, I believe the issue was my configuration syntax being incorrect, so the client ignored it and performed a full sync.
+    
+      Now I’m stuck because I rely heavily on OneDrive for daily work, and I need a reliable way to control syncing properly on Linux.
+    ❓ My questions:
+        
+      
+      What is the correct way to configure selective sync in the abraunegg/onedrive client?
+    
+    
+      
+      Is there a recommended .config / sync_list setup example that works reliably?
+    
+    
+      
+      Or is there a better workflow (or tool) for using OneDrive on Linux without downloading everything locally?
+    
+    
+      
+      Any guidance or examples would be really appreciated.
+[END R6628]
+
+[R6629 C 2026-05-02 parent=UNSPECIFIED speaker=2]
+BODY:
+What is the correct way to configure selective sync in the abraunegg/onedrive client?
+    
+    
+      Perhaps raise a question on GitHub? https://github.com/abraunegg/onedrive/discussions
+    
+      Have you read the documentation? https://github.com/abraunegg/onedrive/blob/master/docs/usage.md#using-client-side-filtering-rules-to-determine-what-should-be-synced-with-microsoft-onedrive
+    
+      https://github.com/abraunegg/onedrive/blob/master/docs/usage.md#performing-a-selective-synchronisation-via-sync_list-file
+https://github.com/abraunegg/onedrive/discussions
+https://github.com/abraunegg/onedrive/blob/master/docs/usage.md#using-client-side-filtering-rules-to-determine-what-should-be-synced-with-microsoft-onedrive
+https://github.com/abraunegg/onedrive/blob/master/docs/usage.md#performing-a-selective-synchronisation-via-sync_list-file
+[END R6629]
+
+[R6630 C 2026-05-02 parent=R6629 speaker=1]
+BODY:
+Thank you so much for replying me, I never imagined, you would come and answer to my problem. I'll try again, as new Linux user, every second I'm learning new things. Thank you once again.
+[END R6630]
+
+[R6631 C 2026-05-02 parent=UNSPECIFIED speaker=3]
+BODY:
+Personnellement j'ai testé Onedrive, Ondriver, RClone,... et aucun n'a fonctionné correctement. Surtout que mon utilisation principale est en ligne de commande et j'avais trop d'erreurs de copie comme par exemple le fichier ne veut pas se copier car il existe déjà sur OneDrive alors que non. J'avais aussi un problème avec l'ouverture du Coffre fort situé dans OneDrive qui ne s'ouvre qu'avec du MFA. En attendant mieux je me contente donc de l'utilisation en web.
+[END R6631]
+
+[R6632 C 2026-05-02 parent=R6631 speaker=1]
+BODY:
+me too, now using online as a web app. Only issue is no option to use offline. Can be downloaded and upload again but that's a extra hassle!
+[END R6632]
+
+[R6633 C 2026-05-02 parent=R6631 speaker=2]
+BODY:
+I would like to know what issues you had ... please let me know
+[END R6633]
+
+[R6634 C 2026-05-01 parent=UNSPECIFIED speaker=4]
+BODY:
+You can use InSync to select which folders/files you want to be saved locally. I mainly use Ubuntu, which has OneDrive built in, and it keeps everything in the cloud, it just mounts it as a local folder, so it doesn't use any space locally.
+[END R6634]
+
+[R6635 C 2026-05-02 parent=R6634 speaker=5]
+BODY:
+Came here to say this. It's not open source or cost-free, but the purchase is a 1-time inexpensive one and it works so well and it's cross-platform.
+[END R6635]
+
+[R6636 C 2026-05-02 parent=R6634 speaker=6]
+BODY:
+As a newbie to Linux also found Insync to be the better option. Works well for me.
+[END R6636]
+
+[R6637 C 2026-05-02 parent=UNSPECIFIED speaker=7]
+BODY:
+I use rclone for this. You dont want to sync, you want remote access. it's not perfect and you have to tweak to the right setting a for cache and polling. But it is what you need.
+    
+      Slowly I have discovered features that could make you use rclone as the Windows client. Like select which folders you want ways remote (no cache), which ones you want always local (sync) or in-between according to use (cache).
+    
+      There are also commands to create the share links. Then you can make them scripts and add them to a context menu so you can rigth-click and select make a share link. At this point I'm the position of wanting to create the whole "friendly interface" tool myself, because I know it is something that most Windows escapees  will need.
+[END R6637]
+
+[R6638 C 2026-05-02 parent=UNSPECIFIED speaker=8]
+BODY:
+Use OneDriver (from Software Manager) instead. It keeps everything online and not locally. Used files will be only cached. I used it with Linux Mint before.
+[END R6638]
+
+[R6639 C 2026-05-02 parent=UNSPECIFIED speaker=9]
+BODY:
+Use RCClone. Chat GpT can help you set it up. It basically mounts a the OneDrive as a Drive into the File Explorer, Nemo, fully online but works beautfiully
+[END R6639]
+
+[R6640 C 2026-05-02 parent=R6639 speaker=10]
+BODY:
+I suppose you mean rclone? Never heard of rcclone... https://rclone.org/ is the best (and free as in beer) option, but being fully cli-based and requesting some mounting setup, it does present a beginner with a steep learning curve. It pays to follow this path anyway :-)
+https://rclone.org/
+[END R6640]
+
+[R6641 C 2026-05-02 parent=R6640 speaker=9]
+BODY:
+You (and others, apparently) made a weird deal about what is obviously a typo. And as i mentioned, as i'm a begninner too, Chat GPT guided me and i set it up in 15 minutes, mostly because the current steps varied from what dated tutorials showed
+[END R6641]
+
+[R6712 C 2026-05-02 parent=R6641 speaker=10]
+BODY:
+what's weird about correcting your typo? in the name of the SW, a typo is a bit problematic. You can, of course, use chatgpt to do your settings -- perhaps it is better to excatly  know what you are doing, but as long as you are happy with it, why not...
+[END R6712]
+
+=== THREAD t3_160aenl | root=R6976 ===
+
+[R6976 P 2023-08-24 parent=- speaker=1]
+TITLE: Linux with Onedrive
+BODY:
+I am very newbie.  I have some older server hardware - Thinkserver TS440 with 8 drives.  I use it as a file server with crazy backups and an Emby server.  As part of the backup, I need to access Onedrive (I have a consumer Office 365 account with 5 x 1tb accounts all shared to my account making it essentially 5tb of cloud storage.  Of that, a good chunk is really cold storage (my old home videos, pictures etc.)  I have maybe 100gb that is really in play.  I also like to add all my photos from my camera, phone, daughter's phone, etc.
+    
+      My issue with Linux is trying to get the Onedrive client to sync and to assign the sync point to a drive other than the home drive.  I am not totally afraid of a CLI but I just can't seem to get the ease of the Onedrive client on Linux.
+    
+      Even with a sync, I think need to setup backups from various points in the Onedrive files structure - eg, incremental backups of the main stuff more frequently than the cold stuff.
+    
+      Any suggestions?
+[END R6976]
+
+[R6977 C 2023-08-24 parent=UNSPECIFIED speaker=2]
+BODY:
+There are 5 reliable ways to access OneDrive on Linux/Unix platforms:
+    
+      * Via the OneDrive Client for Linux - https://github.com/abraunegg/onedrive - this 'syncs' your data, bi-directional operation, open source and free. Supports Personal, Business & SharePoint account types and Shared Folders. A Docker container is also available for all major architectures (x86_64, ARMHF, AARCH64). If you need a GUI for onedrive client management use: https://github.com/bpozdena/OneDriveGUI
+    
+      * Via the 'onedriver' client - https://github.com/jstaf/onedriver - Native file system that only provides the OneDrive 'on-demand' functionality, open source and free. Supports Personal, Business account types. Currently does not support Shared Folders or SharePoint.
+    
+      * Via 'rclone' - https://rclone.org/ - one way sync client, open source and free. Has limitations with SharePoint.
+    
+      * Via non-free clients such as 'insync', 'ExpanDrive'
+    
+      * Via the web browser of your choice
+https://github.com/abraunegg/onedrive
+https://github.com/bpozdena/OneDriveGUI
+https://github.com/jstaf/onedriver
+https://rclone.org/
+[END R6977]
+
+[R6978 C 2024-03-24 parent=R6977 speaker=3]
+BODY:
+OneDrive Client for Linux is a awsome repo. And I want to know how to improve speed download and upload files?
+[END R6978]
+
+[R6979 C 2024-03-24 parent=R6978 speaker=2]
+BODY:
+You have 2 options:
+    
+        
+      
+      Compile v2.5.0-rc1 yourself. Please read https://github.com/abraunegg/onedrive/discussions/2662
+    
+    
+      
+      Wait for v2.5.0 to be released (ETA 4-6 weeks)
+https://github.com/abraunegg/onedrive/discussions/2662
+[END R6979]
+
+[R7055 C 2024-03-25 parent=R6979 speaker=3]
+BODY:
+Thanks for your reply. I will try it.
+[END R7055]
+
+[R7056 C 2024-07-17 parent=R6979 speaker=4]
+BODY:
+Update on release please?
+[END R7056]
+
+[R6980 C 2025-08-04 parent=R6977 speaker=5]
+BODY:
+man sollte evtl. auf die Quelle hinweisen von der man kopiert hat. Quelle: https://wiki.ubuntuusers.de/OneDrive/
+https://wiki.ubuntuusers.de/OneDrive/
+[END R6980]
+
+[R6981 C 2023-08-24 parent=UNSPECIFIED speaker=2]
+BODY:
+My issue with Linux is trying to get the Onedrive client to sync and to assign the sync point to a drive other than the home drive. I am not totally afraid of a CLI but I just can't seem to get the ease of the Onedrive client on Linux.
+    
+    
+      To configure the client correctly, please ensure you read the documentation here: https://github.com/abraunegg/onedrive
+    
+      To configure the client to sync to another location, other than the 'default' (which is your home directory) - that is governed by the 'sync_dir' option and explained in detail here: https://github.com/abraunegg/onedrive/blob/master/docs/USAGE.md#sync_dir
+https://github.com/abraunegg/onedrive
+https://github.com/abraunegg/onedrive/blob/master/docs/USAGE.md#sync_dir
+[END R6981]
+
+[R6982 C 2023-08-24 parent=UNSPECIFIED speaker=6]
+BODY:
+What client are you using for onedrive?
+    
+      Are you using rclone? Have you managed to configure it for your onedrive? I would absolutely recomend it over anything other option.
+    
+      Once you have it running you can sync files with a single command, mount onedrive as a folder in your filesystem, do encryption, compression and everything it is imaginable.
+    
+      If you want more you can add up on top restic. Restic is a dedicate backup solution. it would use rclone as backend for a fully deduplicated encrypted backup that you can run periodically with a cron job or a systemd timer.
+    
+      It is a lot of command line but this is the way of system administration.
+    
+      If you need help on any particular point just ask.
+[END R6982]
+
+[R6983 C 2023-08-24 parent=UNSPECIFIED speaker=7]
+BODY:
+I use this to sync files been one Windows box and a couple Linux hosts and it works great for me: https://github.com/abraunegg/onedrive
+https://github.com/abraunegg/onedrive
+[END R6983]
+
+[R6984 C 2023-08-25 parent=UNSPECIFIED speaker=8]
+BODY:
+Built a alpine linux instance
+    
+    
+      
+      installed  https://github.com/abraunegg/onedrive
+    
+    
+      
+      run a cronjob
+    
+        
+      
+      */30  * * * * /cron/onedrive > /dev/null 2>&1
+    
+    
+      
+    
+      
+      Script:
+    
+        
+      
+      onedrive  --confdir /onedrive/config --syncdir /onedrive/data --single-directory Backups --synchronize > /dev/null 2>&1
+    
+    
+      
+    
+      
+      Every half hour, the /onedrive/data/ folder syncs with cloud instance of Onedrive
+https://github.com/abraunegg/onedrive
+[END R6984]
+
+[R6985 C 2023-08-25 parent=UNSPECIFIED speaker=9]
+BODY:
++1 rclone
+[END R6985]
+
+[R6986 C 2023-08-24 parent=UNSPECIFIED speaker=10]
+BODY:
+Onedrive and Linux don't really go well together. Google Drive is natively supported on most distros though. I have had some luck in the past with an open source sync client on GitHub called onedriver, but you're probably better off switching to a different cloud storage provider in the end.
+[END R6986]
+
+[R6987 C 2023-08-24 parent=R6986 speaker=7]
+BODY:
+Not true, at least for me. https://github.com/abraunegg/onedrive works great.
+https://github.com/abraunegg/onedrive
+[END R6987]
+
+[R6988 C 2023-08-24 parent=R6987 speaker=2]
+BODY:
+Thanks for the recommendation :)
+[END R6988]
+
+=== THREAD t3_1ka4850 | root=R6780 ===
+
+[R6780 P 2025-04-28 parent=- speaker=1]
+TITLE: OneDrive on Linux?
+BODY:
+I am currently on Windows 10, looking to move to Linux, possibly Fedora (I have a family member who is a network analyst by training and a HUGE Fedora fanboy, so he's my tech support). My problem, however, is I have ten years of "stuff"  (screen shots, printed files, and especially lists) in MS OneNote. I use OneNote both on my windows desktop and Android phone. I need to be able to reference that info and continue to add to it. I also have many years of photos in OneDrive, so I would need to continue to use OneDrive. Is there a Linux backup client for OneDrive that works well? What kind of features should I be looking for? Or should I be doing something completely different?
+[END R6780]
+
+[R6781 C 2025-04-29 parent=UNSPECIFIED speaker=2]
+BODY:
+See 3 OneDrive clients for Linux
+https://linuxbsdos.com/2025/03/22/3-onedrive-clients-for-linux/
+[END R6781]
+
+[R6782 C 2025-04-29 parent=UNSPECIFIED speaker=3]
+BODY:
+I've never had any luck with onedrive, nor have I had any luck using rclone, (I think that is what it is called) I eventually moved to a different cloud service. I only use megasync now. They have a native linux client.
+[END R6782]
+
+[R6783 C 2025-04-29 parent=UNSPECIFIED speaker=4]
+BODY:
+I use Insync, It is a paid program that allows you to synchronize your Onedrive files on Linux, it is paid but for the use I give it I consider it money well spent, another option I have used is rsync which what it does is mount your Onedrive as if it were just another storage unit, it is free and simple to configure but if you have a folder with many files (and I mean a couple of thousand) it could be difficult to open it.
+[END R6783]
+
+[R6784 C 2025-04-29 parent=UNSPECIFIED speaker=5]
+BODY:
+Is there a Linux backup client for OneDrive that works well?
+    
+    
+      There are 5 reliable ways to access OneDrive on Linux/Unix/FreeBSD platforms:
+    
+      * Via the OneDrive Client for Linux - https://github.com/abraunegg/onedrive - this 'syncs' your data, bi-directional operation, open source and free. Supports Personal, Business & SharePoint account types and Shared Folders. Client Side Filtering is a major feature so you only sync what you need. A Docker container is also available for all major architectures (i686, x86_64, ARMHF, AARCH64). If you need a GUI for onedrive client management use: https://github.com/bpozdena/OneDriveGUI
+    
+      * Via the 'onedriver' client - https://github.com/jstaf/onedriver - Native file system that only provides the OneDrive 'on-demand' functionality, open source and free. Supports Personal, Business account types. Currently does not support Shared Folders or SharePoint.
+    
+      * Via 'rclone' - https://rclone.org/ - one way sync client, open source and free. Has limitations with SharePoint.
+    
+      * Via non-free clients such as 'insync', 'ExpanDrive'
+    
+      * Via the web browser of your choice
+    
+      Additionally, whilst GNOME46 also includes a capability to access Microsoft OneDrive, it does not provide anywhere near the capabilities of the first three options and is lacklustre at best.
+https://github.com/abraunegg/onedrive
+https://github.com/bpozdena/OneDriveGUI
+https://github.com/jstaf/onedriver
+https://rclone.org/
+[END R6784]
+
+[R6785 C 2025-06-10 parent=R6784 speaker=1]
+BODY:
+Is there a plan to have a package with which to install on Fedora 42, without having to build from source?
+[END R6785]
+
+[R6786 C 2025-06-10 parent=R6785 speaker=5]
+BODY:
+I dont look after packaging - sorry.
+    
+      The client typically gets packaged for Fedora and EPEL refer to: https://koji.fedoraproject.org/koji/packageinfo?packageID=26044
+    
+      A bugzilla ticket was automatically raised: https://bugzilla.redhat.com/show_bug.cgi?id=2370427
+    
+      I will poke the maintainer this morning.
+https://koji.fedoraproject.org/koji/packageinfo?packageID=26044
+https://bugzilla.redhat.com/show_bug.cgi?id=2370427
+[END R6786]
+
+[R6909 C 2025-06-10 parent=R6786 speaker=1]
+BODY:
+OK, thanks. I'm new to this process and didn't know how that worked.
+[END R6909]
+
+[R6787 C 2026-01-07 parent=R6784 speaker=6]
+BODY:
+Found it to be a real pain in the rear to sync today. I'm on Linux Mint 22.1 and onedrive v2.5.9. You have to go to a login link in your browser to authenticate. The browser briefly flashes a page with the URL you need to copy and paste into the terminal window and loads a "you're on the wrong page" in the tab.  There was no way I had time to copy the briefly-flashed URL, so I tried snapping a picture with my cell. It didn't all fit into the picture. I finally bookmarked it in time, then copied the URL from the bookmark manager.
+    
+      If it remains this difficult, I think I'll just learn to live without this utility.
+[END R6787]
+
+[R6788 C 2026-01-13 parent=R6787 speaker=7]
+BODY:
+There's a very easy way to get that URL without bookmarking or taking pictures.  See my comment here: Onedrive GUI login problems : r/linuxquestions
+https://www.reddit.com/r/linuxquestions/comments/1qabord/comment/nz7hqjx/
+[END R6788]
+
+[R6789 C 2025-04-28 parent=UNSPECIFIED speaker=8]
+BODY:
+It's been awhile, but I used to be able to access both one drive and onenote data via the web interface. It's bit clunky, but it used to work.  Haven't tried lately, but it did what I needed it to do until I was able to migrate the data into a more Linux-friendly solution.
+[END R6789]
+
+[R6790 C 2025-04-29 parent=UNSPECIFIED speaker=9]
+BODY:
+I access my One Drive via the browser.
+    
+      Losing Excel and One Drive was one of my big worries about Linux, but I'm transitioning to Libre Office's Calc just fine.
+    
+      Dropbox has a Linux client so I'm using the free plan to test it out.
+    
+      I haven't used Fedora, but if he'd be your tech support that'd probably be a good distro to start! Otherwise go Mint Cinnamon.
+[END R6790]
+
+[R6791 C 2025-10-20 parent=R6790 speaker=10]
+BODY:
+Did you transition successfully?
+[END R6791]
+
+[R6792 C 2025-10-20 parent=R6791 speaker=9]
+BODY:
+Yeah been on Linux ever since :)
+[END R6792]
+
+[R6793 C 2025-11-28 parent=UNSPECIFIED speaker=11]
+BODY:
+What actually the f answer here??It's stupid simple in Fedora, just install it
+    
+      sudo dnf install onedrive
+    
+      One command. Then run it, redirect to login web page, login and use it daily. Is that too simple?
+    
+      Source: https://github.com/abraunegg/onedrive/blob/master/docs/install.md
+https://github.com/abraunegg/onedrive/blob/master/docs/install.md
+[END R6793]
+
+=== THREAD t3_13dvo80 | root=R6705 ===
+
+[R6705 P 2023-05-10 parent=- speaker=1]
+TITLE: OneDrive on Linux Requires Admin Approval - Workarounds?
+BODY:
+Hello,
+    
+      I am trying to use the OneDrive I get from my university on my Fedora 38 laptop. I tried two different programs 1 & 2. But when they redirect me to OneDrive's website, I get an error that the admins have to approve the application. The IT told me they won't do it, so I am looking for possible workarounds. Is there any cloud storage aggregator platform, like a website where you can add different cloud storage services? Then, I might be able to use that client to sync. Or do you have any other ideas what I can do?
+[END R6705]
+
+[R6706 C 2023-05-10 parent=UNSPECIFIED speaker=2]
+BODY:
+The IT told me they won't do it, so I am looking for possible workarounds.
+    
+    
+      This is a security requirement of Microsoft for your organisation to approve application.
+    
+      Now - you tried to use the OneDrive GUI, which is a GUI for the 'onedrive' application I am the developer and maintainer of.
+    
+      Please open a dialog with your IT staff (find someone who looks after IT Security - not Help Desk) and ask them to review:
+    
+        
+      
+      https://github.com/abraunegg/onedrive
+    
+    
+      
+      https://github.com/abraunegg/onedrive/blob/master/docs/application-security.md
+    
+    
+      
+      
+    
+      If they are still unsure, please ask them to contact me via GitHub to have a pragmatic discussion around endorsing the application for use in your University.
+https://github.com/abraunegg/onedrive
+https://github.com/abraunegg/onedrive/blob/master/docs/application-security.md
+[END R6706]
+
+[R6707 C 2023-05-11 parent=R6706 speaker=1]
+BODY:
+Hello, thanks for reaching out!
+    
+      I replied saying that your project is open source and using Microsoft's API so there shouldn't be any security risk. Waiting for their response.
+    
+      Meanwhile, rclone seems to work; so I might stick with it.
+[END R6707]
+
+[R6708 C 2023-05-11 parent=R6707 speaker=2]
+BODY:
+rclone is not a sync client.
+    
+      It is a 1-way copy client, and has major issues with SharePoint. It may clobber (you experience data loss) changes you have made.
+[END R6708]
+
+[R6767 C 2023-05-12 parent=R6708 speaker=1]
+BODY:
+hm... I didn't know that. I am still in the process of downloading everything to my laptop. I will look into it further, thanks!
+[END R6767]

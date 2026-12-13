@@ -1,0 +1,1643 @@
+
+=== THREAD t3_1yjk5c8 | root=R0001 ===
+
+[R0001 P 2026-12-13 parent=- speaker=1]
+TITLE: [1] It happened to me. [2] I get why sometimes it's so hard to switch.
+BODY:
+[3] Let me explain.
+    
+      [4] I have been using Linux since the 90s, but had not fully 100% converted to Linux until the last year because Windows was a corporate requirement.
+    
+      [5] So here we are now happily living with Fedora on everything, and only having a relationship with Microsoft as far as cloud services are concerned. [6] It is lovely.
+    
+      [7] Now most machines seem to take Fedora easily, but Linux can be a bit finicky when it comes to certain hardware.
+    
+      [8] This isn't a new thing, and it isn't even a Linux thing, but it can be a lot more difficult to understand and diagnose with Linux as a new user.
+    
+      [9] Today I took control of my elderly father's digital footprint. [10] I rooted his PC and put a custom distro of Fedora (mine) on it so that I can more effectively, and efficiently serve his IT needs.
+    
+      [11] It took him less than a minute to understand how to open Chrome, and how to find his files, because he is a fairly literate Windows user. [12] He doesn't game. [13] He doesn't do anything complex. [14] It was done, and now I can SSH into the computer whenever he's having a problem.
+    
+      [15] Now, here's the hard part. [16] It was the worst type of install ever. [17] The touch pad didn't work and I had to use the keyboard the entire way. [18] Making matters even worse is that during the install my wireless USB mouse did work, but because it was present during the install it wasn't showing up after the install when I needed to scan for devices.
+    
+      [19] Effectively I had a computer with Fedora on it, but no mouse.
+    
+      [20] Turns out for the touch pad all I had to do was hit F10. [21] Turns out to re-discover my wireless mouse it just required a simple bash command.
+    
+      [22] You know how I resolved all this? [23] ChatGPT. [24] Took 5 minutes. [25] At one point I just took a screen shot on my phone of the output from the CLI and it returned the exact prompt I needed to fix the issue.
+    
+      [26] It was problematic. [27] Normally when I install to Lenovo machines it is seamless but my dad has a cheap Acer and so here we are.
+    
+      [28] My advice to you if you are starting your journey with Linux is to use the terminal for everything, and ask AI.
+    
+      [29] It's what I do.
+[END R0001]
+
+[R0002 C 2026-12-13 parent=UNSPECIFIED speaker=2]
+BODY:
+[30] AI has greatly helped my transition to Linux, and I'm not ashamed to admit it.
+    
+      [31] I wouldn't ever copy/paste any terminal commands from it. [32] But finding information or understanding how to do things? [33] AI is fantastic.
+[END R0002]
+
+[R0003 C 2026-12-13 parent=R0002 speaker=1]
+BODY:
+[34] I copy and paste terminal commands all the time. [35] All the time. [36] I read them first, and understand them, but AI is so accurate if you ask the right question because it just goes to the documentation and gives you the specific command from it with a citation.
+    
+      [37] Like OK. [38] Thank you. [39] I'm good now.
+[END R0003]
+
+[R0004 C 2026-12-13 parent=R0003 speaker=3]
+BODY:
+[40] Same here though I usually understand about 70-80% of the commands. [41] Generally that's enough to recognize if it's trying to get me to do something stupid, but tbh I'm kinda just trusting that it got it right. [42] Though, with a new installation with no personal data on it at the time and a separate Windows drive I can fall back on, it's not a huge risk. 
+    
+      [43] If, for example, the AI gives me bad advice that leads to me encrypting my drive without preparinga recovery key, somehow getting locked out of my drive password, and the BIOS resetting its connection to the tpm chip somehow (just as a weirdly specific hypothetical), then I get that out of the way before putting any crucial data on the drive and it serves as a learning experience so I know what not to do the next time. [44] Hypothetically.
+[END R0004]
+
+[R0005 C 2026-12-13 parent=UNSPECIFIED speaker=4]
+BODY:
+[45] I'm also on the "I despise what AI is doing to the human race but goddamn is it good for solving computer issues quickly" bandwagon
+[END R0005]
+
+[R0006 C 2026-12-13 parent=R0005 speaker=1]
+BODY:
+[46] It's so amazing for general Linux use.
+[END R0006]
+
+[R0007 C 2026-12-13 parent=UNSPECIFIED speaker=5]
+BODY:
+[47] It is hard to comment on some of the OP because you don't specify what a custom version of Fedora means or what hardware you actually installed on.
+    
+      [48] But I agree, I get better information on most issues by asking AI first. [49] Too many here just go with change distro as advice for problems.
+[END R0007]
+
+[R0008 C 2026-12-13 parent=UNSPECIFIED speaker=6]
+BODY:
+[50] I love to give AI a screen shot of a full screen of errors, and it would get it.
+    
+      [51] It did run me into a white screen a couple of days ago, so I had to boot in safe mode, delete the config file we last created to recover. [52] Gemini congratulated me for the effort with recovering.
+    
+      [53] So watch carefully what is done so you can reverse the action if something bad happens.
+[END R0008]
+
+[R0009 C 2026-12-13 parent=UNSPECIFIED speaker=7]
+BODY:
+[54] Try the migration page in our wiki! [55] We also have some migration tips in our sticky.
+    
+      [56] Try this search for more information on this topic.
+    
+      [57] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [58] :)
+    
+      [59] Comments, questions or suggestions regarding this autoresponse? [60] Please send them here.
+    
+      [61] I am a bot, and this action was performed automatically. [62] Please contact the moderators of this subreddit if you have any questions or concerns.
+[63] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R0009]
+
+[R0010 C 2026-12-13 parent=UNSPECIFIED speaker=8]
+BODY:
+[64] I'm quite experienced but of course noone knows everything. [65] AI helps me do the things I know faster and figure out the things I don't know.
+    
+      [66] Of course, I seconguess the responses and it's not unusual that it misunderstands or alucinantes. [67] A small correcting pat and then it spits out the right instructions.
+    
+      [68] Now, one of the master commands that I put in its memory is to not give me code, commands, documents or deep analysis until I ask for it. [69] It's mostly a conversation where we narrow down what I want and when it's clear I ask to generate.
+[END R0010]
+
+[R0011 C 2026-12-13 parent=UNSPECIFIED speaker=9]
+BODY:
+[70] I would not use this advice to rely only on the terminal.  [71] People give up.  [72] Just use linux like you would use any other operating system for your productivity and you will slowly get into everything that linux has to offer.  [73] Just enjoy aspects of linux that pleases you and keep using it.  [74] You will get into the terminal and everything else when you get over your fear of using it.
+[END R0011]
+
+[R0012 C 2026-12-13 parent=UNSPECIFIED speaker=10]
+BODY:
+[75] You can use your distro of choice and run another in a VM if you think your customer/ family member will find that easier.
+    
+      [76] Meanwhile, you can remote in and control everything in a way that's more familiar and comfortable.
+    
+      [77] Hope this helps  👍
+[END R0012]
+
+[R0013 C 2026-12-13 parent=UNSPECIFIED speaker=11]
+BODY:
+[78] >The touch pad didn't work and I had to use the keyboard the entire way. [79] Making matters even worse is that during the install my wireless USB mouse did work, but because it was present during the install it wasn't showing up after the install when I needed to scan for devices.
+    
+      [80] My advice would be, at least for initial installation, if device allows (generally it should) use wired keyboard and mouse, wired internet (to a local router already preconfigured and connected to the internet), one monitor, preferably with either display port, DVI or VGA in order of age of the device and 3.5mm jack audio device. [81] That takes away probably 90% of initial problems related to multiple screens setups, wifi chip not being supported or working without firmware update, blue tooth device not working, audio peripherals not working for the same reason as blue tooth mouse and keyboard. [82] Also don't generally use smartTV as monitor, it can work but it can also introduce above mentioned issues. [83] After that add, test, update whatever to get more fragile things connected working. [84] Well the other big issue for new installs depending on distro are legacy nvidia cards, which happen to be 1000 series or older.
+    
+      [85] My pet peeve is actually internet connection, wired has been remain and will always be better, at least for home use. [86] For laptops and device on the go, fine, but for a desktop or even laptop that only sits at one desk...
+[END R0013]
+
+[R0014 C 2026-12-13 parent=UNSPECIFIED speaker=12]
+BODY:
+[87] I had this experience.  [88] I wanted to run linux on a surface laptop with an ARM chip. [89] Honestly, would not have been possible without AI.
+[END R0014]
+
+=== THREAD t3_1yjjcfn | root=R0015 ===
+
+[R0015 P 2026-12-13 parent=- speaker=1]
+TITLE: [90] My return to Linux has been a breeze...
+BODY:
+[91] I am an old fart and I tried Linux in my youth - jeez I installed Slackware from disquettes on my gf’s 486.
+    
+      [92] So life goes on, I grew comfy with windows because it is what company supports and couple of months ago my personal computer, old as hell says "I cannot anymore...". [93] An old Lenovo yoga that can't be migrated to win11.
+    
+      [94] Somewhere I read "recover your old computer with Linux" and i got a cold sweat through my spine. [95] Go back to have to look manually for drivers? [96] Navigating through a hundred menus to compile and install my core? [97] The hell of the dependent libraries: you update one and then you have to update the other because it depends on the previous and then you have to update I don't know what because it depends on the latter... [98] And like that to infinite...
+    
+      [99] And I have to recognize that I was wrong.
+    
+      [100] Environment has evolved ages.
+    
+      [101] Installation was a breeze.
+    
+      [102] Day to day work is indistinguishable from the easy use of windows.
+    
+      [103] And when I have a problem I open a chrome and ask Gemini "open a terminal and copy and paste this 'sudo xxx -zzz bla bla" - no more having to study a 100 pages manual to tweak a small detail here or there.
+    
+      [104] Sure, if you want to do the jump and nosedive, by all means go ahead, but if you are just a user and the computer is a tool, not the goal, this is a huge relief.
+    
+      [105] To all community out there, "HEY, THANK YOU! [106] YOU GUYS ROCK!"
+[END R0015]
+
+[R0016 C 2026-12-13 parent=UNSPECIFIED speaker=2]
+BODY:
+[107] 286?  [108] Are you sure?  [109] From the start the Linux kernel was 32 bit and 286 is not 32 bit - I believe it could do 24 bit - but most software was 8 or 16 bit at the time (including windows 3)
+    
+      [110] Slackware was my first distro - on a 386DX... [111] circa 1995 (kernel 1.2.13)
+    
+      [112] Haven't stopped using Linux since...but I was still dual booting up to around 2012...  [113] Now - 100% linux..
+[END R0016]
+
+[R0017 C 2026-12-13 parent=R0016 speaker=1]
+BODY:
+[114] You are right, I think it was my gf’s 486
+[END R0017]
+
+[R0018 C 2026-12-13 parent=R0016 speaker=3]
+BODY:
+[115] Yeah, I remember reading the old Torvalds v. [116] Tanenbaum "Linux is Obsolete" debate. [117] At the time, the fact that it required a 486 was actually one of the points of that debate -- at the time, Linux was not portable at all, and this was a technical point against it. [118] Like Tanenbaum said:
+    
+      
+      [119] I don't have figures, but my guess is that the fraction of the 60 million existing PCs that are 386/486 machines as opposed to 8088/286/680x0 etc is small. [120] Among students it is even smaller. [121] Making software free, but only for folks with enough money to buy first class hardware is an interesting concept.
+    
+    
+      [122] But that exact point can be turned against him, as someone else on the thread did:
+    
+      
+      [123] Someone, either here on this newsgroup or over on alt.os.linux, made a very valid observation: the cost of a 16 MHz 386SX system is about $140 more than a comparably equipped (in terms of RAM size, display technology, hard drive space, etc.) 8088 system. [124] Minix is $169. [125] In economic terms, Linux wins if you have to buy Minix.
+    
+    
+      [126] It's kinda fun how OP has the exact opposite experience of Linux running on very old hardware, saving him money by not forcing him to upgrade!
+[END R0018]
+
+[R0019 C 2026-12-13 parent=UNSPECIFIED speaker=4]
+BODY:
+[127] What distro did you install?
+[END R0019]
+
+[R0020 C 2026-12-13 parent=R0019 speaker=1]
+BODY:
+[128] Mint - super easy, no drama - love it
+[END R0020]
+
+[R0021 C 2026-12-13 parent=R0020 speaker=5]
+BODY:
+[129] Yep, when I first decided to try Linux again I went Mint and still have it on my PC. [130] Fedora on my Laptop
+[END R0021]
+
+[R0022 C 2026-12-13 parent=R0020 speaker=6]
+BODY:
+[131] good choice!
+[END R0022]
+
+[R0023 C 2026-12-13 parent=UNSPECIFIED speaker=7]
+BODY:
+[132] Welcome back!
+    
+      [133] What distro did you pick?
+[END R0023]
+
+[R0024 C 2026-12-13 parent=R0023 speaker=1]
+BODY:
+[134] Mint - easy peasy lemon squeezyNo dramas, all drivers detected and work from the install, all good and performance is much better
+[END R0024]
+
+[R0025 C 2026-12-13 parent=UNSPECIFIED speaker=8]
+BODY:
+[135] Yeah. [136] I've tried 4 installations this month - I went with Kubuntu but I enjoyed Linux Mint and Cachy and Fedora honestly I thought they were all very nice. [137] It's wild to me how my printers and monitors just work, no text file editing, very little use of a terminal. [138] Love it.
+    
+      [139] I made this in Linux using FreeCAD piped into Blender via YBTRayTracer as a liason
+https://youtu.be/S9j0dHrf_cw?is=YS34ykb0ip7EKRQl
+[END R0025]
+
+[R0026 C 2026-12-13 parent=UNSPECIFIED speaker=9]
+BODY:
+[140] funny, despite all of AI's flaws (ethical, environmental, etc) it is undoubtedly a great tools to resolve Linux issues. [141] I'm running my homelab now and it has saved me so many times from having to dig through some forum looking for 20 year old solutions...
+[END R0026]
+
+[R0027 C 2026-12-13 parent=UNSPECIFIED speaker=10]
+BODY:
+[142] Welcome back, and thanks for saying 'disquettes.'  That word took me back to the good old days of opening a fresh box of 5.25 floppies.
+[END R0027]
+
+[R0028 C 2026-12-13 parent=R0027 speaker=1]
+BODY:
+[143] Jeez, my first computer (an 8088) was 5 1/4
+[END R0028]
+
+[R0029 C 2026-12-13 parent=UNSPECIFIED speaker=11]
+BODY:
+[144] I first used it in 2009/2010. [145] It wasn't so bad, but you were constantly missing...something, or random shit broke. [146] I liked Windows 7, Windows 10 as well, but the weird ads showing up everywhere and the cracks started to show. [147] Then support ended for Windows 10, and I was forced to use Windows 11 on a work laptop, and I just hated it. [148] I could at least tweak some settings, but too much shit was just annoying. [149] It was also around the time I needed to upgrade my gaming PC, I had a 3080 and I was like fuck it, let's build a new one and make sure everything is Linux compatible. [150] I tried CachyOS with my 3080 and things ran, but the performance was abysmal. [151] So I installed a clean install of Windows 11 on it and gave it to a friend then built my new one and used an AMD 9070XT. [152] Everything has been fine. [153] I use CachyOS. [154] Games just play and run. [155] The install was easy, and I rarely use a terminal. [156] I have it connected to my NAS that I got because of Linux, and I connect to it through Samba through Dolphin and it's just easy. [157] I use the terminal once in a blue moon or to just automate some small task.
+[END R0029]
+
+[R0030 C 2026-12-13 parent=UNSPECIFIED speaker=12]
+BODY:
+[158] i got a cold sweat through my spine.
+    
+    
+      [159] To be honest, after using Linux for a while I'd feel this for any regression of more than five years...
+    
+      [160] Now it does, however, seem easier than ever.  [161] Just this month, I decided to have a quick go with VoxtType - after hurting my shoulder I'm not comfortable typing for too long.
+    
+      [162] Honestly, it is quite unbelievable how fast everything moves along... [163] Although at the same time it can be equally unbelievable at the things that do not move along.
+    
+      [164] Dictated with Voxtype using parakeet-ultra-Q8_0.gguf
+[END R0030]
+
+=== THREAD t3_1sdcx3q | root=R0031 ===
+
+[R0031 P 2026-04-05 parent=- speaker=1]
+TITLE: [165] I tried the switching to Linux for 30 days as well, here is what happened...
+BODY:
+[166] Hello everyone,
+    
+      [167] This is my first post here in the fake Linus sub reddit :)
+    
+      [168] So when I saw the video with Linus taking on the 30 days challenge I decided to give it a try as well, at that time I was on Windows 11.Few days after I was a linux user (yey)I was very happy to find out that my integrated wifi adapter was up and running (I had issues years back and I couldn't figure out), and also nvidia drivers in the repo ^^First thing to do, after update/upgrade was to customize it to look like windows xp (obviously the coolest looking windows ever!)
+     
+      
+      
+    
+      
+    
+      [169] It took me like 3-4 hours to figure it out how to do it, + using my extreme grand master skill level of mspaint (or should I say KolourPaint :D) for tweeks here and there.
+    
+      [170] Next I managed to install all the apps I was using on windows like: brave, steam, epic games, nordvpn, viber, telegram and so on...(it was surprisingly easy)
+     
+      
+      
+    
+      [171] Steam, Epic Games
+     
+      
+      
+    
+      [172] Discord, Telegram, Viber
+    
+      [173] Another great thing (is the performance) is the resources utilization believe it or not... [174] On my Windows 11, after boot just opening the browser with 6-7 tabs it was eating 70-80% of my RAM.
+     
+      
+      
+    
+      [175] Now with opened browser, steam, epic games, viber, telegram, vlc player, nord, it's not getting 60%
+    
+      [176] Also I managed to install n8n + ngrok + ollama server locally (I have a telegram bot to play with... [177] yey)
+     
+      
+      
+    
+      
+    
+      [178] So technically I haven't done exactly 30 days but here is my conclusion...I'm staying on Linux... [179] I have everything here that I had on windows 11. [180] I have better performance now. [181] No more putting some tv show on pause on the vlc player at night, just to find out in the morning that the windows decided to reboot my system just because.
+    
+      [182] PS: to be fair there was 2 programs I couldn't install winamp and utorrent , but I found the alternatives for them Audacious and Transmission it's fine :)
+    
+      [183] --------------------------------------------------
+    
+      [184] PSS: It seems there a lot of question regarding "uh, why are you using kali","uh kali is for this", "kali is for that" "uh kali this, kali that"I'll just add my answer here so it could be seen be everyone and I don't have to answer everyone individually
+    
+      [185] Alright, to be fair I didn't give too much information WHY i picked kali.
+    
+      [186] 1.I can technically be classified as a "new linux user" because I have not used it in a very very very long time and I also didn't used it for that long. [187] The first distro I have ever installed was ubuntu 7.04 feisty fawn (I had an original CD send to me from ubuntu.com . [188] There was a campaign at that time that you place your order for a CD and they send if free of charge [CD and shipping for free]), and used it for about 2-3 months. [189] So I'm a new user or not? [190] :D
+    
+      [191] 2. [192] After ubuntu I was interested in networking (like now) that is why I started using BackTrack (I can't recall which version it was 2 or 3... [193] maybe 4) learning, trying stuff, for about same time 2-3 months. [194] When I saw the video of Linus 30 days linux challage, I was like "f**ck man I used to love BackTrack I'll check if it still exists and give it another go after so many years". [195] Then I discovered the my beloved BackTrack had become Kali, and this is my biggest reason: Nostalgia. [196] Although the quote "the quieter you become the more you will be able to hear" is no longer present in the wallpaper, the awesome looking dragon is still there <3
+    
+      [197] 3. [198] I really hated using windows 11, taking too much resources to do basically nothing. [199] Privacy = 0, I had my system32/host file with a hefty list inside in order to block most of the traffic to microsoft services. [200] I have deleted windows defender (the piece of s**t was just using CPU only to annoy me) several times because after a windows update, it gets installed automatically AGAIN! [201] Then I decided to delete and windows update so no more updates no more windows defender i did that around end of February this year, but it was still using resources unnecessary to me. [202] The only reason I was still using windows 11, it was because of the games! [203] I played games on steam, battlenet and epicgames, I remember what a nightmare was trying to install and configure wine before, and a GPU drivers??? [204] You had to try and install them thru wine because there was no such thing as gpu drivers for linux (or atleast there ware non for my GeForce GT 520)
+    
+      [205] 4. [206] So now the distro came with pre-installed wine and gpu drivers (+ probably some other stuff that have developed over the years of which I'm unaware of). [207] Why 'should' I got to the 'gaming' distros like Bazzite because they are "gaming focused"? [208] My games work perfectly on Kali right now, just because a distro get a sticker like "for gaming, for hacking, for whatever" it doesn't mean you cannot customize it for whatever... [209] linux is highly customizable thanks to the real Linus ;)
+    
+      [210] TLDR: Nostalgia
+[END R0031]
+
+[R0032 C 2026-04-05 parent=UNSPECIFIED speaker=2]
+BODY:
+[211] VLC remembers time stamps and asks you to continue watching next time you reopen the video file.
+[END R0032]
+
+[R0033 C 2026-04-05 parent=R0032 speaker=1]
+BODY:
+[212] mmm you are probably right, but when I watch a tv show/series, I put everything (the whole season) in the playlist and close playlist, so if I pause on S04E05 and I don't make a note of that at night, in the next day I'm like: "ahhh f****, on what season was I, what was the episode about..." and I do have to put some effort to figure out what was the last thing watched...
+[END R0033]
+
+[R0034 C 2026-04-06 parent=R0033 speaker=3]
+BODY:
+[213] Oh dude. [214] If you're using it like that, just run Jellyfin/Emby/Plex on your computer. [215] Technically that's using your desktop as a server, which is generally advised against, but that setup works just fine if your desktop is also what you're using to view everything.
+    
+      [216] Turns your local media hoard into something akin to a streaming service.
+[END R0034]
+
+[R0035 C 2026-04-05 parent=R0033 speaker=4]
+BODY:
+[217] I made this extension for myself, but you can give it a go if you want. [218] Makes a m3u8 in the folder when you pause. [219] You have to activate it when you open VLC (tools section). [220] Works best when the folder contains multiple vids which are alphabetised like SxxExx
+https://github.com/Namyts/vlc-auto-resume
+[END R0035]
+
+[R0036 C 2026-04-06 parent=UNSPECIFIED speaker=5]
+BODY:
+[221] You said you have better performance simply because your system uses less ram? [222] Unused ram is useless. [223] That is not a way to measure performance.
+[END R0036]
+
+[R0037 C 2026-04-06 parent=R0036 speaker=6]
+BODY:
+[224] You are absolutely right.
+    
+      [225] But Linux is faster nonetheless.
+    
+      [226] I also switched and it is way snappier. [227] I also have some numbers: Compiling a dotnet app on windows was around 27 seconds. [228] On Linux it is around 15 seconds. [229] Same for typescript stuff. [230] About twice as fast on linux. [231] (15 vs 7 seconds)
+    
+      [232] And so far less bugs encountered. [233] Windows 11 startmenu was glitching out constantly even on a fresh install. [234] And windows explorer was slow as fuck.
+    
+      [235] What is definitely worse for me now:
+    
+        
+      
+      [236] Microsoft Teams on Linux sucks even more that on Windows. [237] Can't have multiple windows open and noise cancelling is worse even with noisetorch.
+    
+    
+      
+      [238] Sometimes Firefox has a bug, that right click opens the menu on the top left corner of the window instead of where the cursor is. [239] Both might not be the fault of Linux, but I wouldn't have them on Windows, so they are somewhat still Linux problems. [240] But they are minor compared to how much better Linux is in general.
+    
+    
+      
+      [241] I'm using Ubuntu 24.04 on my work PC, Ubuntu 26.04 beta on my private PC and bazzite with gnome shell on the family PC. [242] Work PC was the first I switched last November and family PC was the most recent a month ago.
+    
+      [243] And I will stay on Linux.
+[END R0037]
+
+[R0038 C 2026-04-06 parent=R0036 speaker=1]
+BODY:
+[244] You are 100% right! [245] I apologize, but english is not my first language. [246] I think the proper thing to have said should have been: "I'm getting better resources utilization"
+[END R0038]
+
+[R0039 C 2026-04-06 parent=MISSING:t1_oej9drc speaker=5]
+BODY:
+[247] Just because you have high usage on Windows doesn't mean that you couldn't cut it in half and do the same task. [248] Yes Windows utilizes the resources ut has available, but since when is that a bad thing? [249] Call me when you actually get higher performance in meaningful situations like games.
+[END R0039]
+
+[R0040 C 2026-04-06 parent=MISSING:t1_oej9drc speaker=7]
+BODY:
+[250] That's not really how memory management works. [251] "Unused ram is wasted ram" means that free ram could otherwise be used to speed things up that can be cleared if anything more important needs it later. [252] The job of the operating system is to manage this as efficiently as possible. [253] Having lots of ram used when you're seemingly not doing much isn't a bad thing. [254] Windows for instance will allocate more memory to Chrome depending on how much physical memory your system has but the second you focus on something like a game it will reduce Chrome's allocation to prioritise the game.
+[END R0040]
+
+[R0041 C 2026-04-06 parent=UNSPECIFIED speaker=8]
+BODY:
+[255] Small piece of advice you shouldn’t be using utorrent it’s unsafee qbittorrent all the wayy
+[END R0041]
+
+[R0042 C 2026-04-06 parent=R0041 speaker=1]
+BODY:
+[256] I'm no longer using it,  thanks for the info
+[END R0042]
+
+[R0043 C 2026-04-05 parent=UNSPECIFIED speaker=9]
+BODY:
+[257] What distro is that?
+[END R0043]
+
+[R0044 C 2026-04-05 parent=R0043 speaker=1]
+BODY:
+[258] Kali
+[END R0044]
+
+[R0045 C 2026-04-05 parent=R0044 speaker=10]
+BODY:
+[259] Isn’t kali solely for hacking tests not actually meant to be a daily driver?
+[END R0045]
+
+[R0046 C 2026-04-05 parent=R0044 speaker=11]
+BODY:
+[260] What is your use case? [261] It's quite different to windows.
+[END R0046]
+
+[R0047 C 2026-04-05 parent=R0044 speaker=12]
+BODY:
+[262] Erm, there's no real reason to be using Kali for this.
+[END R0047]
+
+[R0048 C 2026-04-06 parent=UNSPECIFIED speaker=13]
+BODY:
+[263] I wish I could say the same.
+    
+      [264] I've been trying Linux on and off for 10 years now, my first distro was Ubuntu 16.04.
+    
+      [265] I love how fast, simple, and clean everything is, but even now a lot of the games I love don't play very well on it, or perform worse than on Windows. [266] And no, it's not any anti-cheat game, just normal strategy games from the 2000s and remakes of those (Medieval II Total War, DoW DE, and Imperator Rome).
+    
+      [267] I also lose my fingerprint reader and speaker quality when I switch over.
+    
+      [268] I'm even using a Thinkpad.
+    
+      [269] If I ever give up on gaming, which I guess I should at some point, then Linux would be perfect for me.
+[END R0048]
+
+[R0049 C 2026-04-06 parent=R0048 speaker=14]
+BODY:
+[270] Next time you give it a go, make sure to check protondb for any workarounds you might need to apply.
+    
+      [271] Steam should really be managing that for you in an ideal world, but right now it's not.
+    
+      [272] Also any Valve games in the Source engine try to launch an outdated Linux-native version of the game rather than the up-to-date Windows version through Proton, like Linus ran into in part 1.
+[END R0049]
+
+[R0050 C 2026-04-06 parent=R0049 speaker=13]
+BODY:
+[273] Yeah, I tried various versions of Proton and I even added Proton GE, to no avail. [274] On ProtonDB a lot of the games are rated highly and the issues encountered weren't necessarily related to performance.
+    
+      [275] I'm pretty sure it's just Nvidia being worse on Linux.
+[END R0050]
+
+[R0051 C 2026-04-06 parent=UNSPECIFIED speaker=15]
+BODY:
+[276] I'm on Fedora KDE for a month now, nuked my window install 2 week ago and never look back. [277] Out of all my game, only Arknight Endfield need a tinkering step (installing DWProton), the rest was basically just install launcher -> download game -> play. [278] I didn't think it would be that easy.
+    
+      [279] After using it, I can say with confident that Fedora KDE is the best alternative to window as long as you are aware of a few post-installation caveat.
+[END R0051]
+
+[R0052 C 2026-04-06 parent=UNSPECIFIED speaker=16]
+BODY:
+[280] and actually 1% cpu usage when idle. [281] truly 1%
+[END R0052]
+
+[R0053 C 2026-04-06 parent=UNSPECIFIED speaker=17]
+BODY:
+[282] I have also changed completely to Linux at this point using Fedora Workstation everything I did on windows is now working on fedora. [283] Game servers, Jellyfin, audio bookshelf, etc. [284] It has honestly been great so far but not without some hurdles.
+[END R0053]
+
+[R0054 C 2026-04-06 parent=R0053 speaker=18]
+BODY:
+[285] I've been on Linux for a couple years but had to install Windows on a drive to get insta360 studio working.
+    
+      [286] I could get it to launch on Linux, but wine/bottles/etc wouldn't give me hardware acceleration. [287] No amount of troubleshooting would work, even with the Nvidia libs.
+[END R0054]
+
+[R0055 C 2026-04-06 parent=UNSPECIFIED speaker=19]
+BODY:
+[288] I started my Linux challenge yesterday as a long time windows user
+    
+      [289] Using arch linux + KDE plasma
+[END R0055]
+
+=== THREAD t3_1uk5dqf | root=R0056 ===
+
+[R0056 P 2026-06-30 parent=- speaker=1]
+TITLE: [290] After trying to switch to Linux 5 times, I finally understand it.
+BODY:
+[291] I don't know necessarily if this is the right sub for this, but quite a few times I tried to switch to Linux... [292] around 5 times and every single time it felt like a headache and why would I want a headache instead of Windows? [293] I decided for the 6th time to try Linux again, I decided on Nobara this time... [294] and it finally clicked. [295] I finally realized the problem and solution. [296] THE DISTRO. [297] I guess I just never found the distro for me, and I finally stopped trying to move to CachyOS (about 3 tries total) and decided to try Nobara instead.
+    
+      [298] I understand the differences between CachyOS and Nobara are actually very little and I admit to that. [299] But, for some reason in my brain it has been clicking 10x easier for me and I honestly don't exactly know why, but I finally understand when people say "Just use Linux"... [300] I finally get it now. [301] I currently can't think of a reason to switch to Windows again... [302] and it's really quite cool to feel that way genuinely after wanting to move from Windows 11 COUNTLESS times after having it just never click for me.
+    
+      [303] I just wanted to say this somewhere, for anyone who wants to switch to Linux or has tried multiple times like me, keep trying!! [304] If you're like me and you seriously want to switch to Linux, but just can't get it to click, keep trying and looking for a correct distro for you. [305] I do highly recommend Nobara as it feels much simpler to me than even CachyOS. [306] I tried a couple other distro's a year or so back but I can't remember which.
+    
+      [307] All in all, Linux has finally clicked for me and I am so happy to be off of Windows permanently.
+[END R0056]
+
+[R0057 C 2026-06-30 parent=UNSPECIFIED speaker=2]
+BODY:
+[308] The sheer ammount of these posts just makes me think the actual solution is just actually using it for more than 2 days in a row, no matter the distro. [309] People with the same needs be choosing completly different stuff, i can't think of any other reason aside from that, just actually using it for some time, probably could've gotten the same result or even faster if you just stuck with something.
+    
+      [310] Like imagine you teach a kid to ride a bike, it's gonna take a couple days/weeks, you change the bike every single day, and when he learns you think to yoursel " OMG THIS BBIKE IS THE ONE", while the only thing that actually matters is that you used a bike for more than 2 hours, the same would've happened with any bike, it just clicked while you were using that one, not *because* you were using that one.
+[END R0057]
+
+[R0058 C 2026-06-30 parent=R0057 speaker=1]
+BODY:
+[311] It's funny you say that because it clicked with me in less than an hour this time. [312] Every other time, it never did anything for me at any point. [313] I've been on it for about almost 2 days now, and I'm still just as happy as I was within the first hour. [314] It's so strange how it can really do a 180... [315] just a little while ago about 2 weeks ago I tried CachyOS and got frustrated and reinstalled Windows... [316] and they're not even that different but with Nobara I was like omg... [317] I actually really love this??? [318] What's happening?? [319] Hahaha
+[END R0058]
+
+[R0059 C 2026-07-01 parent=R0058 speaker=2]
+BODY:
+[320] it clicked in the hours you used it this time + the previous 5 times you tried, thats my point.. [321] You didn't go in fresh.
+[END R0059]
+
+[R0060 C 2026-07-01 parent=R0057 speaker=3]
+BODY:
+[322] I learnt a lot from sticking with problematic distros, it was frustrating but I'd never appreciate how good Cachy is by comparison if I hadn't tried a lot of... [323] well I won't call them bad, but I will say using some distros for gaming is just a nightmare and you will not have a good time. [324] If I never see another permissions issue in my entire life it will still be too soon.
+[END R0060]
+
+[R0061 C 2026-06-30 parent=UNSPECIFIED speaker=4]
+BODY:
+[325] u had the complete opposite experience as me, thats pretty funny, i ended up sticking to linux because i ditched Nobara for CachyOS.I think my issues with nobara were more that i tried the hardest to stay with GNOME
+      
+     [326] rather than switch to KDE Plasma
+      
+    [327] , which is what i use currently
+    
+      [328] Hope you have a great linux experience, i love the freedom, and thats just a base that comes with any flavour!
+[329] /search/?q=GNOME+desktop+environment&cId=c746780c-38b1-47d1-a4d5-35a464ee0da9&iId=5bad655a-28a7-423e-a0e2-128d62ad663a
+/search/?q=KDE+Plasma+desktop+environment&cId=b2926e4f-bb5a-4823-97ee-c1d5181419be&iId=5a90e107-4dd6-49ed-8970-1c94f92ee77b
+[END R0061]
+
+[R0062 C 2026-06-30 parent=R0061 speaker=5]
+BODY:
+[330] KDE plasma is great. [331] I'm currently running it with Ubuntu. [332] I also have gnome as my back up and hyprland for experimentation. [333] I really like hyprland. [334] Once you figure out and setup your keyboard shortcuts, you wonder why you ever used floating windows. [335] The tiling is amazing and the workspace setups are useful. [336] Unfortunately I kept running into weirdisms with gamescope and the way hyprland does windows and the cursor. [337] Not unsolvable just didnt feel like laboring over it when it's just a few clicks and then I'm over to KDE plasma where I can game easier.
+[END R0062]
+
+[R0063 C 2026-06-30 parent=R0062 speaker=1]
+BODY:
+[338] I remember trying Hyprland once... [339] and I am still a Linux noob but I was a HUUUGE linux noob when I tried Hyprland because of the aesthetic... [340] and I had to reinstall my Linux because I had no idea how to even open anything LOL
+[END R0063]
+
+[R0064 C 2026-06-30 parent=R0061 speaker=1]
+BODY:
+[341] Yeah I actually don't know of what makes them so different in terms of enjoyment, and in reality they aren't really much different from each other (especially when doing KDE for both) but something with Nobara just jives with me. [342] My brain definitely works this way with most things though.
+    
+      [343] ALDI sells peanut butter cups and I love recees, BUT... [344] the ALDI one are just a little bit better that I'd prefer those even though they're made out of the same things basically. [345] That's how I'm seeing it currently I guess, same thing but different even if it's not by much lol.
+[END R0064]
+
+[R0065 C 2026-07-01 parent=R0061 speaker=3]
+BODY:
+[346] Same here. [347] I went through a declining number of issues as i closed in on the right distro for me; starting with an extra stable version of Mint (tonnes of display/gaming issues), a few others, then Nobara (it's a good distro in principal but something about it seemed to constantly be broken or on the verge of breaking) before finally settling on CachyOS for about 18 months now.
+    
+      [348] It's the only distro that has just worked and allowed me to use my 9070 / 5800x on a 4K HDR display at 120hz. [349] Everything else has been half-assed and broken.
+[END R0065]
+
+[R0066 C 2026-07-01 parent=R0065 speaker=1]
+BODY:
+[350] I also use a 4k120hz display (LG C5) with HDMI 2.1 and I have the same experience with the display specifically on Nobara as I did on CachyOS, aka no problems! [351] So, I wonder maybe when you tried it they were just working some kinks out..? [352] Who knows
+[END R0066]
+
+[R0067 C 2026-06-30 parent=R0061 speaker=6]
+BODY:
+[353] Same with me. [354] I had a lot of problems with nobara and have had none with cachy.
+[END R0067]
+
+[R0068 C 2026-06-30 parent=UNSPECIFIED speaker=7]
+BODY:
+[355] Sometimes I need a punch in the face as a reminder that I got lucky, my first Distro was also my Distro of choice (Fedora KDE).
+    
+      [356] Out of question, do you know why you kept trying CashyOS over and over, instead of other Distros?
+    
+      [357] Either way, welcome to Linux-Land. [358] Good to have you here :3
+[END R0068]
+
+[R0069 C 2026-06-30 parent=R0068 speaker=1]
+BODY:
+[359] Mainly kept trying to use CachyOS because it was just getting a lot of Hype and also because I kept being ignorant like "No, it must be good everyone's currently raving about it!!" lol.
+    
+      [360] I never knew the Distro (as a Linux noob) was such a specific thing for people until recently haha
+[END R0069]
+
+[R0070 C 2026-07-01 parent=R0068 speaker=3]
+BODY:
+[361] CachyOS is my favourite and Fedora easily second. [362] It's stable without being years behind basic functionality. [363] If all I wanted was something rock solid to watch youtube and work, I'd pick Fedora. [364] Gaming and high RR etc it just has to be Cachy.
+[END R0070]
+
+[R0071 C 2026-06-30 parent=UNSPECIFIED speaker=8]
+BODY:
+[365] if I may ask, which desktop environment are you using, KDE or Gnome? [366] in my opinion for newcomers that's what makes the biggest difference
+[END R0071]
+
+[R0072 C 2026-06-30 parent=R0071 speaker=1]
+BODY:
+[367] KDE! [368] I wanted to try Gnome when I tried this Nobara install, but I decided KDE anyway and have been enjoying it so far. [369] I believe on a distro in the past I tried Gnome once as I watched a video on it recently and recognized the environment (that's how much of a noob I was, I had no idea of KDE vs Gnome and what it even was/meant lol I just installed Linux and didn't think about what I was doing around a year ago)
+[END R0072]
+
+[R0073 C 2026-06-30 parent=UNSPECIFIED speaker=9]
+BODY:
+[370] Nobara was my first real daily driver that I stuck with for a while. [371] It was a really great environment for learning and gaming on Linux. [372] I do have the opposite trajectory, I've been using cachyOS for over a year now at least, but that's because I figured out that I personally really like rolling release models.
+[END R0073]
+
+[R0074 C 2026-07-01 parent=R0073 speaker=1]
+BODY:
+[373] To be honest, it might have just taken me to use Nobara to eventually try out CachyOS again one day and enjoy it more! [374] Maybe one day I'll see and if not I'll just head back to Nobara.
+[END R0074]
+
+[R0075 C 2026-07-01 parent=R0073 speaker=3]
+BODY:
+[375] There are so many bug and performance fixes if you're using a modern gpu/cpu/display that rolling release is more or less essential imo. [376] I never want to read 30 pages of forum posts from a decade ago on screen tearing and my GPU not downclocking on idle ever again.
+[END R0075]
+
+[R0076 C 2026-07-01 parent=UNSPECIFIED speaker=10]
+BODY:
+[377] Distributions are more similar than you think. [378] The only real differences are package management and release cycle. [379] That's it. [380] All else is fluff.
+[END R0076]
+
+[R0077 C 2026-06-30 parent=UNSPECIFIED speaker=6]
+BODY:
+[381] Glad you found the distro for you. [382] I tried mint 3 times, nobara once, and finally cachy, which is what works for me. [383] I had all kinds of issues with nobara, it was super slow and the update utility kept breaking. [384] It took me a couple tries to figure cachy out. [385] Glad it's working great for you!  [386] If I remember right just don't update using terminal as it will pull from regular fedora and can break stuff.
+[END R0077]
+
+[R0078 C 2026-07-01 parent=R0077 speaker=3]
+BODY:
+[387] nobara is such a mess. [388] In the best case scenario you're only ever a month or two away from it self-destructing from a bad update. [389] I would use straight Fedora over nobara any day, the fact that it's the work of basically 1 guy is a huge issue.
+[END R0078]
+
+[R0079 C 2026-07-01 parent=UNSPECIFIED speaker=11]
+BODY:
+[390] I completely dumped Windows in favor of Linux 3 years ago and couldn't be any happier. [391] Unlike you however, I found switching to Fedora Linux (which Nobara is based on) a relatively easy transition for me especially since I chose to install it's KDE Plasma Desktop spin.
+[END R0079]
+
+[R0080 C 2026-07-01 parent=UNSPECIFIED speaker=12]
+BODY:
+[392] Cachy is based on Arch, which in general isn't down for being a distro for newcomers, and while installation might be easier, it's still arch under the hood, which means rolling updates, which means more chance of things breaking that a noob probably can't fix. [393] Fedora's cadence is different and tends to strike an excellent balance between stability, ease of use, and modernity. [394] I feel like you might enjoy Bazzite. [395] It's also Fedora but atomic and very well done. [396] Cachy is amazing for what it's trying to do but living on the cutting edge brings a few cuts once in a while. [397] I appreciate what Nobara s trying to do but I feel like there aren't enough people working on it for me personally to trust it as a daily driver.
+[END R0080]
+
+[R0081 C 2026-07-01 parent=UNSPECIFIED speaker=13]
+BODY:
+[398] Actually CachyOS is Arch based and Nobrara is Fedora based so - although I've used neither - I would say there probably are some significant differences.
+[END R0081]
+
+=== THREAD t3_1yg74qo | root=R0082 ===
+
+[R0082 P 2026-12-08 parent=- speaker=1]
+TITLE: [399] Thinking about switching from Windows 10 to Linux – Looking for advice and real-world experiences
+BODY:
+[400] Hey everyone!
+    
+      [401] I've been thinking about switching from Windows 10 to Linux for a while now, and I'd like to hear some advice and real-world experiences from people who have made the switch.
+    
+      [402] I'm not very experienced with Linux, so before making the move, I want to understand what I'm getting into and whether it's the right choice for me.
+    
+      [403] Why I'm considering Linux:
+    
+      [404] - Windows 10 has reached the end of its regular support, and I don't really want to switch to Windows 11.
+    
+      [405] - My laptop doesn't feel particularly fast, and I've heard that Linux can be lighter on system resources and potentially offer better performance.
+    
+      [406] - I want to dedicate my laptop mainly to programming and productivity.
+    
+      [407] - I'm also genuinely interested in learning Linux and experiencing a different operating system.
+    
+      [408] My laptop specifications:
+    
+      [409] - CPU: Intel Core i5-1035G1
+    
+      [410] - RAM: 16GB
+    
+      [411] - GPU: Intel UHD Graphics
+    
+      [412] - Storage: 256GB NVMe SSD + 500GB HDD
+    
+      [413] My main concerns:
+    
+        
+      
+      [414] The learning curve: I know very little about Linux. [415] I'm not familiar with the terminal, command-line tools, package managers, or how things work under the hood. [416] How difficult was it for you to get comfortable with Linux as a beginner?
+    
+    
+      
+      [417] Choosing a distro: There are so many distributions that I'm not sure which one would suit my needs. [418] I've been considering Linux Mint Cinnamon, but I'm open to other suggestions.
+    
+    
+      
+      [419] Software compatibility: I use several applications regularly, including:
+    
+      [420] - Brave
+    
+      [421] - VLC and PotPlayer
+    
+      [422] - PyCharm
+    
+      [423] - TeamSpeak
+    
+      [424] - V2Ray clients
+    
+      [425] - AudioRelay
+    
+      [426] - Microsoft Word, Excel, and PowerPoint
+    
+      [427] - PDANet+ (mainly for USB tethering)
+    
+      [428] I know most of these have Linux versions or alternatives, but I'm particularly concerned about losing functionality or having to rely on workarounds.
+    
+    
+      
+      [429] Security: How secure is Linux in everyday use? [430] Are there any important security practices a beginner should know?
+    
+    
+      
+      [431] General compatibility: Have you encountered problems with hardware drivers, Wi-Fi, Bluetooth, printers, or other everyday things?
+    
+    
+      
+      [432] A few questions I'd really appreciate your thoughts on:
+    
+      [433] - Would you recommend Linux for someone in my situation?
+    
+      [434] - Is Linux Mint Cinnamon a good starting point?
+    
+      [435] - How noticeable is the performance difference compared to Windows 10 on similar hardware?
+    
+      [436] - What are the biggest disadvantages or frustrations you've experienced after switching?
+    
+      [437] - Would you recommend dual-booting Windows and Linux first, or making a complete switch?
+    
+      [438] I'm not expecting Linux to be perfect, and I'm not looking for people to simply convince me to switch. [439] I'd genuinely appreciate honest opinions, including reasons why I might want to stick with Windows.
+    
+      [440] Thanks in advance!
+[END R0082]
+
+[R0083 C 2026-12-08 parent=UNSPECIFIED speaker=2]
+BODY:
+[441] Rather than trying to deal with a lot of questions piecemeal, let me suggest an approach to thinking about migrating from Windows to Linux:
+    
+      [442] Start with the understanding that Linux is a distinct operating system, using different applications and different workflows than Windows.
+    
+      [443] Almost all problems migrating from Windows to a Linux distribution result from three things: application incompatibility, game incompatibility and hardware incompatibility.
+    
+      [444] Check each of the applications you depend upon to make sure that a Linux-native version is available. [445] If an application does not run native in Linux, then research to make sure that the application works well in a compatibility layer or (if neither) find a Linux alternative application that will work for you.  [446] You will be able to install and test many of the standard Linux alternative applications before you migrate because many are cross-platform.
+    
+      [447] If you need to run Windows applications that don't work with Linux (Microsoft Office applications, for example) and a Linux-compatible alternative (LibreOffice, for example) is not acceptable, you will have to figure out a way to run Windows (dual boot, VM, separate computers).
+    
+      [448] Do the same check for the games you play. [449] Gaming is much improved on Linux but not all Windows games work smoothly. [450] Check Steam games on the ProtonDB. [451] If you use other gaming platforms, check the compatibility databases for those platforms. [452] If you play games that use anti-cheats, you will have to check for that as well.
+    
+      [453] Hardware compatibility can be quirky, even beyond the well-documented issues with NVIDIA. [454] Mainstream hardware usually works, but too many component manufacturers don't provide decent drivers to the kernel. [455] Touchpads, fingerprint readers, gaming mice and controllers, VR and other peripherals can be problem children.
+    
+      [456] After you have looked at those questions, you will be in a position to make an informed decision about whether or not Linux will be a good fit for you. [457] Might be, might not, depending on the applications you use and your hardware.
+    
+      [458] If you decide that Linux is a good fit, then you will need to decide on a distribution.
+    
+      [459] My advice is to look at distributions that are commonly recommended for new Linux users but that is up to you. [460] I try to stay out of "distro wars".
+    
+      [461] You can check distributions that interest you at DistroSea, a website that will allow you to run the distributions you are interested in using an online VM.
+    
+      [462] After you have selected a distribution, the typical next step is to create an installation USB (following the directions for the distribution you have selected) and test the distribution in a "Live" session to see how well the distribution might work for you and whether or not you have any obvious hardware incompatibilities. [463] The "Live" session will not change anything on your computer.
+    
+      [464] If you are satisfied with the "Live" session, the next step is usually to install the distribution in a VM for in-depth testing and evaluation. [465] If it all works out, then you can install the distribution, either alongside Windows (dual boot) or replacing Windows.
+    
+      [466] Bottom line? [467] Focus on your use case (what you do with your computer and the applications you use to do what you do). [468] Take your time. [469] Do a bit of research. [470] Go little by slowly, step by step, testing and thinking at each step.
+    
+      [471] My best and good luck.
+[END R0083]
+
+[R0084 C 2026-12-08 parent=R0083 speaker=1]
+BODY:
+[472] Thank you, it really helped
+[END R0084]
+
+[R0085 C 2026-12-08 parent=UNSPECIFIED speaker=3]
+BODY:
+[473] > How difficult was it for you to get comfortable with Linux as a beginner?
+    
+      [474] everyone has different threshold for 'difficult', 'annoying', 'unbearable', 'stupid'...
+    
+      [475] but i'd say as soon as i logged into browser, and ran my fav game, i was generally fine.
+    
+      [476] > distributions
+    
+      [477] they only differ in a) default desktop environment (you can add more later), and b) version of applications in the appstore and pace of updates. [478] mint cinnamon has retro light desktop and stable applications without breaking.
+    
+      [479] > concerned about losing functionality or having to rely on workarounds
+    
+      [480] refer to alternative.to and yes you will have to adapt. [481] MS office and adobe are not options.
+    
+      [482] > Security
+    
+      [483] not much than windows. [484] it's protection is that not much people run it so malware is not targeted to them so far.
+    
+      [485] also, average linux user is more tech literate and won't run executables they find in emeil
+    
+      [486] > Have you encountered
+    
+      [487] not much. [488] laptops suck as usual. [489] printers often suck, as always. [490] rgb stuff. [491] somehow ms gets drivers but linux does not ))) silly
+    
+      [492] > Would you recommend Linux for someone in my situation?
+    
+      [493] if you are interested and into tech then yes, sure!
+    
+      [494] > Is Linux Mint Cinnamon a good starting point?
+    
+      [495] it is a great starting and finishing point, you can do everything with it
+    
+      [496] > How noticeable is the performance difference compared to Windows 10 on similar hardware?
+    
+      [497] same. [498] you win some performance without system bloat, but lose some with unoptimized drivers. [499] on average PC you won't notice difference. [500] your lack of skills and/or unfamiliar desktop will slow you more. [501] how do you erase word in the terminal?
+    
+      [502] > What are the biggest disadvantages or frustrations you've experienced after switching?
+    
+      [503] total internet dependence, totally different shortcuts in crucial apps like terminal
+    
+      [504] > Would you recommend dual-booting Windows and Linux first, or making a complete switch?
+    
+      [505] first boot from usb without install, see how it works without breaking anything.
+    
+      [506] then you may dual boot.
+    
+      [507] then set windows virtual machine and try working 100% on linux
+http://alternative.to
+[END R0085]
+
+[R0086 C 2026-12-08 parent=R0085 speaker=1]
+BODY:
+[508] Thanks, your answer really helped
+[END R0086]
+
+[R0087 C 2026-12-08 parent=UNSPECIFIED speaker=4]
+BODY:
+[509] Linux mint cinnamon is a good starting point for any Linux journey.
+    
+      [510] For the use case you describe you should not have any major trouble with any distribution.
+    
+      [511] I’d like to encourage you to look at this choice from a different perspective, it might make your choice easier. [512] Distributions differentiate themselves primarily between their update philosophy and desktop environment (DE).
+    
+      [513] Let’s start with the latter. [514] Cinnamon is one of the three available desktop environments for Mint (mate and xfce) being the other two. [515] The DE is responsible for the look and feel of the system. [516] KDE snd Gnome are other examples for DE. [517] I suggest look around at pictures of those and see if any of them looks comfortable to you. [518] cinnamon and kde have a high similarity to Windows in appearance, which can help smooth the transition. [519] You can download the ISO of some distribution with the DE you have chosen. [520] Test drive them in live mode to get a better feel for them.
+    
+      [521] The other difference is release cycle. [522] Linux mint is a point release distributions, meaning it only sees major version updates in fairly long defined intervals. [523] This is great for stability, but less helpful when you are in need of the latest versions of software. [524] The other end of the spectrum, is rolling release dropping updates frequently. [525] But every time an update happens there is the small chance of an incompatibility with another program, causing issues. [526] As a programmer you are familiar with dependency conflicts.
+    
+      [527] You can completely ignore buzz words like “customizabilty” or “optimized for”. [528] The least customizable distribution is still light years ahead of windows in terms of what you can charge (spoiler: everything).
+    
+      [529] If you don’t expect Linux to be just free Windows you ought to be fine. [530] Linux respects your right to make choices, even if they bork your computer. [531] The system treats you as an adult who can make educated decisions, this is the beauty and the struggle of Linux.
+[END R0087]
+
+[R0088 C 2026-12-08 parent=R0087 speaker=1]
+BODY:
+[532] Thanks for the help
+[END R0088]
+
+[R0089 C 2026-12-09 parent=UNSPECIFIED speaker=5]
+BODY:
+[533] I think I've suggested this before: install a Linux Virtual Machine on your Windows 10 host. [534] This way you can "play" with Linux and learn the quirks. [535] Also you can practice the actual installation itself. [536] I use Ubuntu, as it seems to have a great support system.
+[END R0089]
+
+[R0090 C 2026-12-09 parent=UNSPECIFIED speaker=6]
+BODY:
+[537] I'm not very experienced with Linux
+    
+    
+      [538] You are familiar with programming, you will probably be fine. 
+    
+      
+      [539] I've heard that Linux can be lighter on system resources 
+    
+    
+      [540] LTT Comparison video. [541] Consistently almost half. [542] But it won't feel twice as fast. [543] Maybe 50% faster (subjectively). [544] Very noticeable, but don't expect miracles either. 
+    
+      
+      [545] I'm also genuinely interested in learning Linux and experiencing a different operating system.
+    
+    
+      [546] Then you are very well prepped already. 
+    
+      
+      [547] My laptop specifications:
+    
+    
+      [548] I run Debian and sway on a gen 4 i5 CPU with 16GB. 
+    
+      
+      [549] The learning curve: I know very little about Linux. [550] I'm not familiar with the terminal, command-line tools, package managers, or how things work under the hood. [551] How difficult was it for you to get comfortable with Linux as a beginner?
+    
+    
+      [552] If you are interested, can program and have a concept of understanding of how a computer works: Comfortable. [553] Not very, but still. 
+    
+      
+      [554] Choosing a distro: 
+    
+    
+      [555] Mint is a good starting point. [556] You didn't ask for gaming, so Mint it is. [557] The desktop environment is more important. [558] Since productivity is a priority. [559] Start with cinnamon, then KDE, then have a look at regolith (sway based, maybe it runs on mint, but dangerous), sway, niri, hyperland. [560] The last three are tiling managers. [561] Normally I don't recommend them, but the combination of programming + clean working is the use case for it.
+    
+      
+      [562] I know most of these have Linux versions or alternatives, but I'm particularly concerned about losing functionality or having to rely on workarounds.
+    
+    
+      [563] You will end up with a few workarounds. [564] Like you have them now. [565] If you use python instead of creating monstrous excel macro abominations, you will probably be fine, LibreOffice is good. 
+    
+      
+      [566] Security: 
+    
+    
+      [567] It's a non-issue. [568] Just like it isn't on windows, if you use your brain. 
+    
+      
+      [569] General compatibility: Have you encountered problems with hardware drivers, Wi-Fi, Bluetooth, printers, or other everyday things?
+    
+    
+      [570] Bluetooth can be a bit of a hassle. [571] Highly depends on the hardware. [572] Some people have zero problems other feel the urge to slam a hammer on the keyboard. [573] In general almost all problems can be solved, unsolvable problems exist, just like on windows. 
+    
+      
+      [574] Would you recommend Linux for someone in my situation?
+    
+    
+      [575] Yes absolutely 
+    
+      
+      [576] ..... 
+    
+    
+      [577] Answered above 
+    
+      
+      [578] What are the biggest disadvantages or frustrations you've experienced after switching?
+    
+    
+      [579] Me? [580] None. 
+    
+      
+      [581] Would you recommend dual-booting Windows and Linux first, or making a complete switch?
+    
+    
+      [582] I dual booted for 3 years and booted win 3 times then. [583] It's important to make a switch. [584] To move everything on a day x. [585] Before I tried dual boot and thought I will switch over time. [586] I never booted Linux. [587] But after the switch I never booted Windows. 
+    
+      
+      [588] I'm not expecting Linux to be perfect, and I'm not looking for people to simply convince me to switch. 
+    
+    
+      [589] You are perfectly ready and better prepped than 90% of the switches. [590] Start with a live system (ventoy is often recommended for trying various distros) and play around a bit. [591] Try your standard office programs, open the terminal. [592] Move around (cd) and look at stuff (ls, ll), find the fstab file and open it (nano), find the pip config and check it out. [593] Once you are comfortable (10 mins to 1h), move your data to an external drive and go. [594] Users/yourUser/AppData goes to /home/youUser/<the dot folders = hidden folders>.
+[END R0090]
+
+[R0091 C 2026-12-09 parent=R0090 speaker=6]
+BODY:
+[595] As you see, we're super toxic.
+[END R0091]
+
+[R0092 C 2026-12-09 parent=UNSPECIFIED speaker=7]
+BODY:
+[596] Almost any distro that has a live usb option will work for youI prefer Mint  because 9/10 OOB it just works, especially with newer versions.  [597] It's based on Ubuntu but there are things about ubuntu that I personally don't like that mint "fixes". [598] You'll learn more about that later, don't worry about it
+    
+      [599] Go get a 32gb+ thumbdriveDownload Ventoy and image write it to that usb driveNow go download Mint Cinnimon, Mint Mate, Ubuntu, Xubuntu, and Kubuntu and save them to the Ventoy drive
+    
+      [600] Boot from that drive and you can test each version without changing your computer's existing OS
+    
+      [601] Being so new, you just want to figure out which distro and desktop "feels" good to you. [602] Kind of like if you prefer XP, W7, W8, or W10 desktop, start menu, or style. [603] Don't worry about what they do differently, just start using them and see what you like
+    
+      [604] I just installed LMDE7 (another mint variant that is *not based on ubuntu) on an i5 4302y with 8gb ram and it isn't as snappy as w7 was on it, but it's usable and fullfill it's destiny
+    
+      [605] all of those apps you listed should have a linux versionlibreoffice comes installed in most distros and is a full replacement of ms officeserial/tty can be a bit interesting in linux, but ndis (network) teathering should work easily.if you're trying to program arduinos/etc that can be frustrating
+    
+      [606] also, I run a vert-manager copy of w7 and w10 in VM for my windows specific programs that won't run in linux (currently streets and trips and also autocad 16). [607] IT"S SOO EASY, I was intimidated at the mysterious virtual machine idea that I'm sad I didn't do it sooner.
+    
+      [608] GOOD LUCK
+[END R0092]
+
+[R0093 C 2026-12-09 parent=UNSPECIFIED speaker=8]
+BODY:
+[609] I have a Windows laptop that dual boot  Debian on. [610] I have Debian on a separate external nvme connected usb-c so no complaints about speed. [611] If the internal or external drive dies I don't lose both. [612] I would recommend if its in the budget. [613] I like KDE, very customizable. [614] My biggest complaint about Linux is that periodically Bluetooth devices will refuse to connect after an update. [615] This happens on both Fedora and Debian KDE. [616] Sometimes AI can guide me to a fix. [617] Sometimes you have to wait for the devs to correct.
+[END R0093]
+
+[R0094 C 2026-12-09 parent=UNSPECIFIED speaker=9]
+BODY:
+[618] I am user of Foss OSes since 2000 from my experience currently i will recommend LMDE OS as your distro. [619] Also join their Matrix room or forum to ask questions if you have any.
+[END R0094]
+
+[R0095 C 2026-12-09 parent=UNSPECIFIED speaker=10]
+BODY:
+[620] My suggestion will go against what some other people will say but I recommend cachyOS 
+    
+      [621] I’ve only tried arch based distros and Debian based distros and I find my experience on arch based distros to be vastly superior mostly because of pacman (the package manager) I will eventually try fedora to form a opinion on it but cachyos is just so easy 
+    
+      [622] On Debian based distros it is less convenient to install packages from the official repositories. [623] Like if you want brave you have to add the brave repository, if you want librewolf you need the librewolf repository and it just becomes a hassle and updating is not a one click process or one command process like it is on arch. 
+    
+      [624] On cachyos updating is one click and the entire system is updated. [625] If there is not a package in the CachyOS repo (happens every so often) you have flat packs and AUR guis preinstalled to easily install them. [626] You do not need to know any terminal commands to use CachyOS for everyday use. 
+    
+      [627] Also you have the best documentation Par none with the arch wiki and the CachyOS wiki. [628] So if you need to look something up the answer will not be far out of reach.
+    
+      [629] And not to mention it’s up to date with the latest packages and updates so you will have the latest version of everything so if there is a new project that looks interesting there will be no conflicts. [630] And if an update breaks something you can very easily roll back and wait a week or 2 before updating again with the issue hopefully fixed. 
+    
+      [631] It really is not scary at all and you have the most options when it comes to what you can install.
+[END R0095]
+
+[R0096 C 2026-12-10 parent=UNSPECIFIED speaker=11]
+BODY:
+[632] You seem ready.
+    
+      [633] I recommend Fedora.
+    
+      [634] Dual booting is an option but I don't like it. [635] Boot up in a live distro and poke around first....nothing to break.
+    
+      [636] It's does not fell faster than Win10 and I use a very lite desktop environment (XFce)
+    
+      [637] Wifi drivers just don't work as fast with Qualcomm, Mediatek or Realtek wifi cards. [638] For that matter Installing drivers is not as nice on Linux.
+    
+      [639] Battery life can use some work too.
+    
+      [640] I recommend that you 1st accepting that Linux is its own OS. [641] It's not Windows, so judging it on how well it can run windows apps at best is unfair and at worse idiotic. [642] 2nd you can avoid the cli for most simple stuff but you're missing out. [643] 3rd expect you have to deal with codecs, fonts or certificates more so than on windows.
+    
+      [644] The most development I've don on Linux is modifying some C code but I've read that Linux is a better dev environment.
+[END R0096]
+
+[R0097 C 2026-12-10 parent=R0096 speaker=12]
+BODY:
+[645] "For that matter Installing drivers is not as nice on Linux."
+    
+      [646] Err, what? [647] The only driver I installed the last 10 years was for NVidia.
+    
+      [648] Everything else has been covered by the Kernel automatically. [649] What could be nice than having nothing to do to get the hardware running?
+    
+      [650] This is so nice Windows copied the ease of use and coming with a large library of included drivers since many years ago.
+[END R0097]
+
+[R0098 C 2026-12-10 parent=UNSPECIFIED speaker=13]
+BODY:
+[651] Dual boot
+[END R0098]
+
+[R0099 C 2026-12-10 parent=UNSPECIFIED speaker=14]
+BODY:
+[652] Linux mint is just good period, it doesn't havr to be a "starting point", i switched back to it after nine months of distro hopping, its not perfect because its Debian based driverd and kernel packages will be older, but i find something like nobara or cachy os to have problems do to being bleeding edge.
+[END R0099]
+
+[R0100 C 2026-12-12 parent=UNSPECIFIED speaker=15]
+BODY:
+[653] I would call my laptop barely usable with Windows.
+    
+      [654] Feels "high end"  with CashyOS. [655] Like a new laptop really.
+    
+      [656] For the learning curve. [657] I don't think you need to use the terminal at all for casual stuff.
+    
+      [658] 99% of software is installable via the graphical package managers. [659] If not, install Discover and there will be a flatpack probably.
+    
+      [660] I would go with dualboot. [661] Some small IoT version of Windows should be enough for emergency use. [662] Like updating a firmware that requires windows or such.
+    
+      [663] For max performance go with CashyOS. [664] Also battery life is MUCH better for me than with Windows. [665] Like 50-60% less drain in sleep.
+[END R0100]
+
+[R0101 C 2026-12-08 parent=UNSPECIFIED speaker=16]
+BODY:
+[666] Only thing you can do is try it. [667] Windows 10 is not coming back
+[END R0101]
+
+[R0102 C 2026-12-08 parent=R0101 speaker=17]
+BODY:
+[668] This OP. [669] Linux also let's you test out the OS before you install, and you can do a significant amount of stuff in the testing phase.
+    
+      [670] Linux runs well on my 10 yo laptop, but I also only use it for writing, so unsure whether it would be a problem for programming.
+[END R0102]
+
+[R0103 C 2026-12-08 parent=UNSPECIFIED speaker=18]
+BODY:
+[671] Yes, but use a separate drive and don't alter your Windows drive.
+    
+    
+      
+      [672] Plain Ubuntu or Fedora (Gnome or KDE) is easy out of the box. [673] Most distros are variations of those.
+    
+    
+      
+      [674] Huge. [675] Linux flies on anything 4th generation (like i5-4570) or newer.
+    
+    
+      
+      [676] Not everything "just works." You may have to copy and paste into Terminal to do things.
+    
+    
+      
+      [677] As I said, put Linux on a separate drive. [678] A USB SSD is fine as long as it's connected to a USB 3.0 or better port.
+[END R0103]
+
+[R0104 C 2026-12-08 parent=UNSPECIFIED speaker=19]
+BODY:
+[679] Make use of virtualization. [680] Don't go full freestyle with migration until you learn the basics of using a new operating system you hadn't dealt with before. [681] You don't want to be left without a working environment when you get a tango down, and won't be able to access your systems due to lack of knowledge on troubleshooting+recovery experience.
+    
+      [682] Once you get the basics of installing OS, package management,  , don't hesitate to take next step. [683] You will never be prepared enough, never get enough knowledge before migration. [684] Just do it, and learn new things by using OS.
+    
+      [685] Although the list of available linux distributions is loooong, situation isn't that complicated as you imagine,  after all it's an operating system for daily tasks just like the others.But you mentioned that programming is your main reason, thats why you should firstly get some general knowledge about linux distributions and desktop environments, as both are not monolithic as in windows OS.
+    
+      [686] For a programmer rolling type of distribution might be a better choice than a versioned distro, but needs getting more knowledge about package management and maintenance along with debugging and troubleshooting, as you will surely need some older package versions in your programming adventures. [687] Most popular are fedora and arch based derivatives.You might also choose something that sets standards, and is developed toward stability + reliability. [688] Those are RHEL and its derivatives. [689] Read about cons and pros of both types of distros.
+    
+      [690] Choose your Desktop Environment as there are plenty available. [691] By choosing one of popular distros you get also a prepackaged DE that comes with it. [692] Some offer a choice between couple well known DEs. [693] That's why checking them on VMs is fast and easy. [694] Don't forget you're not limited to have only one DE.
+    
+      [695] Performance of every GNU linux is good, but you need to change your thinking from a monolithic type of OS to a component based type of OS. [696] Your choices of init systems and DE impact OS performance the most, but even if you choose systemd - a most common type of init - and heaviest DE it's still going to be rocket fast comparing to even W10.
+    
+      [697] I do not recommend dual booting. [698] Once you choose linux, there are enough ways to launch windows based software on it. [699] Leaving windows on SSD is just a waste of space. [700] Before you switch, don't forget about making backup of your data.
+[END R0104]
+
+[R0105 C 2026-12-08 parent=UNSPECIFIED speaker=20]
+BODY:
+[701] I just recently made this exact switch and it's been pretty easy. [702] I decided to go with fedora kde plasma and the only software that I've needed that didn't have a linux port was Adobe acrobat and I got that running super easily with a rebuilt wine container specialized for it.
+[END R0105]
+
+[R0106 C 2026-12-08 parent=UNSPECIFIED speaker=21]
+BODY:
+[703] Backups backups backups (3-2-1 rule). [704] Then start experimenting. [705] Mint is a good start. [706] See if you can live with it, if not, move back to Windows 10 or 11.
+[END R0106]
+
+[R0107 C 2026-12-08 parent=UNSPECIFIED speaker=22]
+BODY:
+[707] There are many distro's to choose from and some like AnduinOS and Zorin can give you the look and feel of Windows while still being Linux and not being too geeky with terminal commands that you're not familiar with.  [708] That being said, your big issue is going to be applications especially Microsoft Word and Excel.  [709] Some of the other apps you mentioned like Brave have Linux versions but before you think about jumping figure out what apps are Windows only and if there are substitute Linux versions and if there are none, can you live without them.  [710] As far as Office apps goes there's LibreOffice and OnlyOffice and OnlyOffice is the one that has the look and feel of Microsoft that are also free.   [711] The problem that you might face with an Office alternative is whether any of your documents contain Macro's as the alternatives don't handle them well or if all depending on what's involved.  [712] If you're really intent on switching then jump into a distro with both feet and don't look back.  [713] Personally, I chose a differ route on my laptop then dual boot as I was starting from scratch and I'm a retired geek and not afraid of the terminal.  [714] In my case I installed AnduinOS as it can be made to mimic Windows 11 look and feel and I installed Windows 11 and a standalone version of Office in a virtual machine.  [715] AnduinOS is present when I boot up but if I really need a Windows only app I just launch Windows 11 in VM and except for the AnduinOS task bar at the very bottom, Windows 11 is full screen.  [716] If many of my Windows only apps had Linux versions I would jump all the way in but there are many apps that I can't live without.  [717] Such is life.
+[END R0107]
+
+=== THREAD t3_1yj8fjf | root=R0108 ===
+
+[R0108 P 2026-12-12 parent=- speaker=1]
+TITLE: [718] My return to Linux has been a breeze...
+BODY:
+[719] I am an old fart and I tried Linux in my youth - jeez I installed Slackware from disquettes on my 286.
+    
+      [720] So life goes on, I grew comfy with windows because it is what company supports and couple of months ago my personal computer, old as hell says "I cannot anymore...". [721] An old Lenovo yoga that can't be migrated to win11.
+    
+      [722] Somewhere I read "recover your old computer with Linux" and i got a cold sweat through my spine. [723] Go back to have to look manually for drivers? [724] Navigating through a hundred menus to compile and install my core? [725] The hell of the dependent libraries: you update one and then you have to update the other because it depends on the previous and then you have to update I don't know what because it depends on the latter... [726] And like that to infinite...
+    
+      [727] And I have to recognize that I was wrong.
+    
+      [728] Environment has evolved ages.
+    
+      [729] Installation was a breeze.
+    
+      [730] Day to day work is indistinguishable from the easy use of windows.
+    
+      [731] And when I have a problem I open a chrome and ask Gemini "open a terminal and copy and paste this 'sudo xxx -zzz bla bla" - no more having to study a 100 pages manual to tweak a small detail here or there.
+    
+      [732] Sure, if you want to do the jump and nosedive, by all means go ahead, but if you are just a user and the computer is a tool, not the goal, this is a huge relief.
+    
+      [733] To all community out there, "HEY, THANK YOU! [734] YOU GUYS ROCK!"
+[END R0108]
+
+[R0109 C 2026-12-12 parent=UNSPECIFIED speaker=2]
+BODY:
+[735] Which distro you running, big guy? [736] I run Fedora KDE.
+[END R0109]
+
+[R0110 C 2026-12-12 parent=R0109 speaker=1]
+BODY:
+[737] Mint - super vanilla. [738] I just need gnucash, some office apps and that's it. [739] I am a simpleton.
+[END R0110]
+
+[R0111 C 2026-12-12 parent=R0110 speaker=2]
+BODY:
+[740] Nothing wrong with that. [741] :)
+[END R0111]
+
+[R0112 C 2026-12-12 parent=UNSPECIFIED speaker=3]
+BODY:
+[742] It is much better these days.
+    
+      [743] Donate to the distribution you use, they can use the help.
+[END R0112]
+
+[R0113 C 2026-12-12 parent=UNSPECIFIED speaker=4]
+BODY:
+[744] I cannot remember the days I used to daily drive Windows. [745] To be honest Linux has been life change.
+[END R0113]
+
+[R0114 C 2026-12-12 parent=UNSPECIFIED speaker=5]
+BODY:
+[746] Ha!!! [747] I started with Slackware myself back in the day. [748] Had to build the DE from scratch!!!! [749] I completely feel you....I came back to Linux a couple years ago and was blown away by the progress. [750] It's so liberating!
+[END R0114]
+
+[R0115 C 2026-12-12 parent=UNSPECIFIED speaker=6]
+BODY:
+[751] I installed Slackware from disquettes on my 286
+    
+    
+      [752] There was no general purpose linux distribution which could run on 286.
+[END R0115]
+
+[R0116 C 2026-12-12 parent=R0115 speaker=1]
+BODY:
+[753] Is my memory failing me? [754] It was Slackware. [755] I remember that. [756] And the computer of my gf was a 286, I just asked her.
+    
+      [757] Maybe it was another one? [758] I tried Slackware, red hat, Ubuntu, suse... [759] From 94 to 99
+    
+      [760] In 99 I entered the corporate world and then it was windows everywhere
+[END R0116]
+
+[R0117 C 2026-12-12 parent=R0116 speaker=6]
+BODY:
+[761] The CPU is just incapable of that. [762] Just like Windows couldn't run more than 1 active DOS task on 286. [763] I am deliberately not googling for technical reasons but thinking it is maybe because of MMU's presence or features. [764] Hardly because of its 16-bit registers.
+[END R0117]
+
+[R0307 C 2026-12-12 parent=R0117 speaker=1]
+BODY:
+[1565] Ok, help me then... [1566] Was it not Slackware? [1567] Or was it not the 286? [1568] I am genuinely curious
+[END R0307]
+
+[R0118 C 2026-12-12 parent=R0116 speaker=6]
+BODY:
+[765] And yes, there WAS Slackware in 94th. [766] TransAmeritech's CD-ROM with 0.99pl13 kernel and X11 whose modelines you had to count with a calculator in your hand. [767] And of course it had to be on diskettes, too.
+[END R0118]
+
+[R0119 C 2026-12-12 parent=UNSPECIFIED speaker=7]
+BODY:
+[768] I am an old fart and I tried Linux in my youth - jeez I installed Slackware from disquettes on my 286.
+    
+    
+      [769] Oh, the fun! [770] :) There were a bunch of experimental things back then. [771] I even run loadlin and configuring XFree86 was like toying with an atomic bomb.
+    
+      [772] The only source of documentation was /usr/share/doc, asking someone, or reading the actual source code.
+    
+      [773] Indeed, nowadays I feel is harder to install windows than installing linux. [774] Linux wants to collaborate and gives you options; whereas Windows installer asumes it is the only OS in the computer, and focuses more in trying to force you to create a passport user and getting all the telemetry.
+[775] https://en.wikipedia.org/wiki/Loadlin
+[END R0119]
+
+[R0120 C 2026-12-12 parent=R0119 speaker=8]
+BODY:
+[776] It absolutely is harder to install Windows than some Linux distros. [777] The fact that Microslop has taken a page from Apple and pretty much required a working Windows machine just to create Windows installation media alone is enough to make trying to install Windows when you don't already have it a pretty big pain in the ass. [778] They seem to have gone out of their way to make Windows as shitty of an experience as possible.
+[END R0120]
+
+[R0121 C 2026-12-12 parent=UNSPECIFIED speaker=9]
+BODY:
+[779] It's almost too easy
+[END R0121]
+
+[R0122 C 2026-12-12 parent=UNSPECIFIED speaker=10]
+BODY:
+[780] How far could one go back with hardware and a semi modern distro? [781] I have a pc from the early 2000s sitting there and I'm curious...
+[END R0122]
+
+[R0123 C 2026-12-12 parent=R0122 speaker=11]
+BODY:
+[782] Try it!  [783] What's the worse thing that could happen?  [784] I'm going to try to turn an old computer into a server of a sort.  [785] I expect I'm going to learn a LOT.
+[END R0123]
+
+[R0124 C 2026-12-12 parent=UNSPECIFIED speaker=12]
+BODY:
+[786] Try the migration page in our wiki! [787] We also have some migration tips in our sticky.
+    
+      [788] Try this search for more information on this topic.
+    
+      [789] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [790] :)
+    
+      [791] Comments, questions or suggestions regarding this autoresponse? [792] Please send them here.
+    
+      [793] I am a bot, and this action was performed automatically. [794] Please contact the moderators of this subreddit if you have any questions or concerns.
+[795] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R0124]
+
+[R0125 C 2026-12-12 parent=UNSPECIFIED speaker=13]
+BODY:
+[796] Now its much much better
+[END R0125]
+
+[R0126 C 2026-12-12 parent=UNSPECIFIED speaker=14]
+BODY:
+[797] I am an old fart and I tried Linux in my youth 
+    
+    
+      [798] Been there, done that.
+    
+      
+      [799] I installed Slackware from disquettes on my 286
+    
+    
+      [800] I tried SLS and had less than stellar success. [801] TAMU installed ran X, and even had emacs! [802] Unfortunately, it didn't have sound, at least not for me.
+    
+      [803] When Yggdrasil come out, it was the first system were /dev/audio actually worked.
+    
+      [804] Gone are the days of worrying about inodes, using xfontset, having to edit init.rc files with vi so that X would boot.
+    
+      [805] Of course, it's not just Linux, PCs today are a lot more standardised than before. [806] There's no struggling to see if the PC has a Sound Blaster or Adlib, the audio is in the same place on every machine. [807] Users don't need to know the LUNs of SCSI devices, or the addresses/dip switch settings of ISA cards any more.
+    
+      [808] When I install a Linux today, it's usually a graphic installer that only asks user name and password, language settings, wifi password (if installing over wifi), confirms location data (which it gets from the network IP, but which would be wrong), and what applications the user wants installed. [809] Everything other than that is just automated.
+    
+      [810] I spent more time in 1996 trying to get Red Hat's audio to use my left speaker (it used the right one just fine) than it took me to install and configure Mint in 2020.
+    
+      [811] Welcome aboard.
+[END R0126]
+
+[R0127 C 2026-12-12 parent=UNSPECIFIED speaker=15]
+BODY:
+[812] oh dear god do NOT run commands from AI without knowing exactly what they do, i've seen so many horror stories
+[END R0127]
+
+[R0128 C 2026-12-13 parent=UNSPECIFIED speaker=16]
+BODY:
+[813] Haven't heard "286" in Eonz.... [814] Damm
+[END R0128]
+
+[R0129 C 2026-12-13 parent=UNSPECIFIED speaker=17]
+BODY:
+[815] "Day to day work is indistinguishable from the easy use of windows."
+    
+    
+      [816] Near as damn it, without all the data harvesting and bloat too.
+    
+      [817] I see you are using Mint. [818] Great choice!
+[END R0129]
+
+[R0130 C 2026-12-12 parent=UNSPECIFIED speaker=18]
+BODY:
+[819] Try Omarchy 4.6 (just released)? [820] Arch based, Hyprland and Quickshell stable and sane presets. [821] Installs really fast, user friendly, lightweight, games great, AI agentic baked in, great community all around. [822] Learn more about it:
+    
+        
+      
+      [823] What's Coming in Omarchy 4.6: Fortnite, Secure Boot and New Apps
+https://omarchy.org/
+https://www.youtube.com/watch?v=74M8eBqHb9I
+[END R0130]
+
+[R0131 C 2026-12-13 parent=R0130 speaker=19]
+BODY:
+[824] no bro
+[END R0131]
+
+=== THREAD t3_1yg524i | root=R0132 ===
+
+[R0132 P 2026-12-08 parent=- speaker=1]
+TITLE: [825] What made you switch to Linux or what's stopping you
+BODY:
+[826] I've been thinking about trying Linux, but there's always that one thing holding me back: wondering whether all my usual apps and games will work properly. [827] For those who've made the switch, what finally convinced you?
+    
+      [828] And for everyone still on Windows, what's stopping you?
+[END R0132]
+
+[R0133 C 2026-12-08 parent=UNSPECIFIED speaker=2]
+BODY:
+[829] I switched to Linux in February, I stayed for a couple of months
+    
+      [830] Everything was fine, more or less until it wasn't
+    
+      [831] Nvidia drivers and anti cheat are a problem
+    
+      [832] Anti cheat seems to be getting support which is great for Linux
+    
+      [833] Nvidia is WIP
+[END R0133]
+
+[R0134 C 2026-12-08 parent=UNSPECIFIED speaker=3]
+BODY:
+[834] I can tolerate Linux in my homelab for VMs or for a few old laptops I have but I cannot use Linux daily
+    
+      [835] Windows for desktop, Mac for laptop, Linux for homelab. [836] If Mac could game just the same as windows I would switch to Mac, I’m a Mac girlie at heart.
+[END R0134]
+
+[R0135 C 2026-12-08 parent=R0134 speaker=4]
+BODY:
+[837] Yes, I've plenty of Linux VMs on my homelab, but for desktop use there's always weird things that annoy me and take to long to fix. [838] I spend all day working with PCs. [839] Anything in my own time is for my own interest and troubleshooting a desktop environment isn't part of that.
+    
+      [840] Yes I know if I'd invested the time I have into Windows into Linux it would be easy, but at this point I've spent decades using Windows, it's familiar and I know how to deal with all the stuff that annoys people.
+[END R0135]
+
+[R0136 C 2026-12-08 parent=R0135 speaker=3]
+BODY:
+[841] I know how to wrangle windows into not being shitty. [842] I don’t have the time or energy to do that with Linux
+[END R0136]
+
+[R0137 C 2026-12-08 parent=UNSPECIFIED speaker=5]
+BODY:
+[843] Every time I install it I run into some weird ass issue that I have to google my way out of. [844] I've tried Debian, Ubuntu, Raspian, Arch...
+    
+      [845] I love the idea of it, but in practice, deploying it always ends up taking a whole weekend for one reason or another.
+    
+      [846] I DO have a linux server running on an old laptop, and once I got it all set up, great. [847] But that thing has given me such huge headaches. [848] A month or so ago the wifi just stopped working and I had to spend an entire saturday just to get it to work again.
+[END R0137]
+
+[R0138 C 2026-12-08 parent=UNSPECIFIED speaker=6]
+BODY:
+[849] I have WSL so no need to switch to linux
+[END R0138]
+
+[R0139 C 2026-12-08 parent=UNSPECIFIED speaker=7]
+BODY:
+[850] I use linux on most of my servers. [851] Desktop will remain windows. [852] Work stuff hates linux and gaming is still not good enough for my liking.
+[END R0139]
+
+[R0140 C 2026-12-08 parent=UNSPECIFIED speaker=8]
+BODY:
+[853] I used to have it as a daily driver for over 2 years. [854] I see no reason to do this. [855] If I want it for the dev work I have WSL2 to fill in that gap. [856] Windows is what I'm used to, what I know and understand the most, what recognizes any device I plug into, and what doesn't need stupid maintenance all the time. [857] And of course Windows is king for gaming, it's not even remotely close. [858] The only case I would use a Linux as a primary system on one of my personal computers is for old laptops that can't update to Windows 11.
+[END R0140]
+
+[R0141 C 2026-12-08 parent=UNSPECIFIED speaker=9]
+BODY:
+[859] just use both (dual boot), you dont have to switch completely
+    
+      [860] or you can install linux on virtualbox first to test apps you need
+[END R0141]
+
+[R0142 C 2026-12-08 parent=UNSPECIFIED speaker=10]
+BODY:
+[861] Linux for home use. [862] Windows for work.  [863] Have specific programs that only work in Windows.
+[END R0142]
+
+[R0143 C 2026-12-08 parent=UNSPECIFIED speaker=11]
+BODY:
+[864] University used Solaris and Redhat. [865] Wasn't even a choice to make really.
+[END R0143]
+
+[R0144 C 2026-12-08 parent=UNSPECIFIED speaker=12]
+BODY:
+[866] I've been tempted to try linux for more than 25 years... [867] two things holding me back...
+    
+      [868] 1- Convinience and compatibility with apps and games
+    
+      [869] 2- No money motivation because windows always had very easy way to be used without having to pay for it...
+[END R0144]
+
+[R0145 C 2026-12-08 parent=UNSPECIFIED speaker=13]
+BODY:
+[870] For me the switch back from Linux full time is about support for devices. [871] My webcam works at it's most basic but the fundamentals for control do not function. [872] Had issues with my printer getting to work as well as some small issues with my higher end microphone. [873] Finally Windows just has much better HDR support for my fancy display.
+[END R0145]
+
+[R0146 C 2026-12-08 parent=UNSPECIFIED speaker=14]
+BODY:
+[874] OS/2 died.
+[END R0146]
+
+[R0147 C 2026-12-09 parent=UNSPECIFIED speaker=15]
+BODY:
+[875] The toxic community of Linux neckbeards (aka the superior race) is whats keeping me from ever switching to Linux.
+    
+      [876] That and the "Linux is easy, if you want to install a notepad all you need to do is run 3000 lines of code, change permissions to the root user, export the install binary to a batch script, then run a 15 line install command".
+[END R0147]
+
+[R0148 C 2026-12-08 parent=UNSPECIFIED speaker=16]
+BODY:
+[877] Still waiting for iRacing (mostly anticheat) to work
+[END R0148]
+
+[R0149 C 2026-12-08 parent=UNSPECIFIED speaker=17]
+BODY:
+[878] Compatibility and my understanding of the einviorment. [879] And I’m no stranger to terminals. [880] I’ve been using windows and ms dos for well over 20 years. [881] That is nothing I give up easily. [882] Linux for me is like learning a completely new language. [883] I don’t have time for that
+[END R0149]
+
+[R0150 C 2026-12-08 parent=UNSPECIFIED speaker=18]
+BODY:
+[884] Been using Linux for probably 5 years now.  [885] Never had a need for Windows even once.  [886] It's just a better operating system than windows.
+[END R0150]
+
+[R0151 C 2026-12-08 parent=UNSPECIFIED speaker=19]
+BODY:
+[887] I like it in theory but I used too much stuff designed for windows so it’s easier to just deal with windows
+[END R0151]
+
+[R0152 C 2026-12-08 parent=UNSPECIFIED speaker=20]
+BODY:
+[888] Think of it like switching from windows to mac. [889] You don’t expect all your apps to work, but you want to know there’s an alternative for that functionality.
+    
+      [890] Approach Linux like that and it’s way less intimidating. [891] There’s always going to be gaps, and some of those can be filled by using wine/proton.
+    
+      [892] But go into it expecting it to be fully windows compatible but without all the … Microsoft… and you’ll probably be disappointed. [893] Or spend the rest of your days troubleshooting niche issues.
+[END R0152]
+
+[R0153 C 2026-12-08 parent=UNSPECIFIED speaker=21]
+BODY:
+[894] I use windows on my desktop because I like to play games and don't like fighting with graphics drivers, i use windows on my work computer because I don't have a choice, and I use linux on my raspis because that's what they're intended to run.
+    
+      [895] I have an old laptop that I might put Linux on if i ever bother to figure out what's wrong with the fans
+    
+      [896] Mostly i use the "desktop" mode on my android devices and remote in to my Windows desktop from them
+[END R0153]
+
+[R0154 C 2026-12-08 parent=UNSPECIFIED speaker=22]
+BODY:
+[897] My beautiful T530 has new life with mint, immediately got all the light craft stuff and loving it
+[END R0154]
+
+[R0155 C 2026-12-08 parent=UNSPECIFIED speaker=23]
+BODY:
+[898] Mostly time and energy. [899] I have one Linux machine and like it, but my main gaming rig has something like 15 years of debris I need to back up and clean up. [900] To my ADHD brain it is a bit overwhelming, so hasn't happened.
+[END R0155]
+
+[R0156 C 2026-12-08 parent=UNSPECIFIED speaker=24]
+BODY:
+[901] I was bored with windows in 2000 and Linux was new and exciting.
+[END R0156]
+
+[R0157 C 2026-12-08 parent=UNSPECIFIED speaker=25]
+BODY:
+[902] 20+ years ago I went nuts for Linux. [903] Built a couple servers to play movies anywhere in my apartment, built a firewall on a P3 600Mhz OC'd to 1GHz, and dual booted various Linux distros over the years.
+    
+      [904] There are so many things to love about Linux, but I went back fully windows around the time Windows 7 came out.  [905] Powershell was good enough, performance was good enough. [906] The hassle of not trying to figure out weird issues in Linux was the real winner. [907] I never had a package break some random daemon or application like it did all the time for Linux.
+    
+      [908] I'm back now somewhat. [909] Work and my main machine - Windows. [910] Laptop, Mac, and Jellyfin server Ubuntu.
+    
+      [911] Man has Linux, and especially Ubuntu come a long way. [912] I could almost daily drive it again, but I don't want to hunt for the best distro, lose apps I use a lot on Windows, and still have those Linux quirks.
+[END R0157]
+
+=== THREAD t3_1yjjp45 | root=R0158 ===
+
+[R0158 P 2026-12-13 parent=- speaker=1]
+TITLE: [913] Ok, I'm giving up on ubuntu
+BODY:
+[914] I'm trying to set up a small server so I can run jellyfin and immich on a spare laptop I have, I've tried 2 different drives over multiple days of installing, wiping the drive, installing and getting errors in the OS and even getting an install that just didn't even have a terminal. [915] Can someone please tell me if there's a nice, simple distro I can use to host my own media from home please.
+[END R0158]
+
+[R0159 C 2026-12-13 parent=UNSPECIFIED speaker=2]
+BODY:
+[916] Are you trying to use Ubuntu server? [917] If so, that could be half of your issue. [918] By default it has no desktop environment and is raw terminal.
+[END R0159]
+
+[R0160 C 2026-12-13 parent=UNSPECIFIED speaker=3]
+BODY:
+[919] Ubuntu has been nothing but incredibly simple and straightforward. [920] I’m guessing there is some degree of user error or incompatibility here
+[END R0160]
+
+[R0161 C 2026-12-13 parent=UNSPECIFIED speaker=4]
+BODY:
+[921] Keep Ubuntu as your OS, just run immich and Jellyfin from Docker. [922] That's what I do.
+[END R0161]
+
+[R0162 C 2026-12-13 parent=UNSPECIFIED speaker=5]
+BODY:
+[923] Sorry, but is the install media to be trusted?  [924] I've had Ubuntu installs have issues due to the way the install media was setup.  [925] Let rufus do its thing... [926] I think the last time I made the mistake of picking the incorrect of MBR and UEFI/GPT partition type/table.
+[END R0162]
+
+[R0163 C 2026-12-13 parent=R0162 speaker=1]
+BODY:
+[927] I used ventoy
+[END R0163]
+
+[R0164 C 2026-12-13 parent=UNSPECIFIED speaker=6]
+BODY:
+[928] You’ll likely have the same issue with other distros. [929] Best figure out what the problem is and start over.
+[END R0164]
+
+[R0165 C 2026-12-13 parent=UNSPECIFIED speaker=7]
+BODY:
+[930] I’ve been using Debian for several years now. [931] Rock solid and no issues.
+[END R0165]
+
+[R0166 C 2026-12-13 parent=UNSPECIFIED speaker=8]
+BODY:
+[932] Debian is widely supported and very minimal unless you want all of the extras. [933] Anything that can run on Ubuntu can almost certainly run on Debian.
+[END R0166]
+
+[R0167 C 2026-12-13 parent=UNSPECIFIED speaker=9]
+BODY:
+[934] You're gonna have a hard time home serving if you can't install Ubuntu bro. [935] Ask Claude to help you
+[END R0167]
+
+[R0168 C 2026-12-13 parent=R0167 speaker=10]
+BODY:
+[936] OP’s troubles could be an indication of bad installation media.
+    
+      [937] OP, try a different USB drive and see if you can use a utility that verifies the installation media matches the ISO. [938] I had a hard time installing TrueNAS once. [939] I ended up having a bad flash drive. [940] Before creating the boot drive, confirm the ISO matches the posted md5 or sha256 checksum.
+[END R0168]
+
+[R0169 C 2026-12-13 parent=UNSPECIFIED speaker=11]
+BODY:
+[941] Skill issue I’m afraid
+[END R0169]
+
+[R0170 C 2026-12-13 parent=R0169 speaker=12]
+BODY:
+[942] And jank ass hardware that’s probably throwing error codes easily understood when looked up once
+[END R0170]
+
+[R0171 C 2026-12-13 parent=UNSPECIFIED speaker=13]
+BODY:
+[943] Mate not to sound rude, but this is like the very first step.. [944] if you can't install that maybe homelab isn't for you?
+[END R0171]
+
+[R0172 C 2026-12-13 parent=UNSPECIFIED speaker=14]
+BODY:
+[945] What are the steps you are taking to download and then upload the IOS. [946] Are you installing it straight on the machine from the Ubuntu website? [947] Or are you using an external source, downloading and then booting from external?
+[END R0172]
+
+[R0173 C 2026-12-13 parent=R0172 speaker=1]
+BODY:
+[948] Using ventoy with Ubuntu server 26.04.1 on a 64gb USB drive, using all the default settings in the installer, last time I tried it was giving block errors and wouldn't update using Sudo apt upgrade
+[END R0173]
+
+[R0174 C 2026-12-13 parent=R0173 speaker=15]
+BODY:
+[949] If you're getting block errors, your drive is fucked. [950] Those doing happen out of nowhere.
+[END R0174]
+
+[R0175 C 2026-12-13 parent=UNSPECIFIED speaker=16]
+BODY:
+[951] Debian has been my go to for YEARS. [952] It just works and is rock solid. [953] I recommend debian
+[END R0175]
+
+[R0176 C 2026-12-13 parent=UNSPECIFIED speaker=17]
+BODY:
+[954] It’s either you are doing something wrong or you have hardware issues
+[END R0176]
+
+[R0177 C 2026-12-13 parent=UNSPECIFIED speaker=18]
+BODY:
+[955] I’ve switched from using Ubuntu LTS to Almalinux 10.3 on my home server for docker and zfs no regrets so far
+[END R0177]
+
+[R0178 C 2026-12-13 parent=R0177 speaker=1]
+BODY:
+[956] What's that like, does it have a decent desktop environment?
+[END R0178]
+
+[R0179 C 2026-12-13 parent=UNSPECIFIED speaker=19]
+BODY:
+[957] Personally I use Fedora and like it a lot. [958] But no distro will work from corrupted installation media.
+[END R0179]
+
+[R0180 C 2026-12-13 parent=UNSPECIFIED speaker=20]
+BODY:
+[959] Most installer images also have a mem test option in the boot menu. [960] Do this once to rule out bad ram
+[END R0180]
+
+[R0181 C 2026-12-13 parent=UNSPECIFIED speaker=21]
+BODY:
+[961] lol this definitely isn’t a problem with Ubuntu. [962] EBKAC
+[END R0181]
+
+[R0182 C 2026-12-13 parent=R0181 speaker=22]
+BODY:
+[963] I like PICNIC or "Layer 8 Issue"
+[END R0182]
+
+[R0183 C 2026-12-13 parent=UNSPECIFIED speaker=23]
+BODY:
+[964] If you're failing to get Ubuntu installed, what makes you think you'd have more success with a different OS? [965] Ubuntu is the "nice, simple distro".
+[END R0183]

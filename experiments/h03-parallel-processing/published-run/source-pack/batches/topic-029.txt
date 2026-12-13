@@ -1,0 +1,1905 @@
+
+=== THREAD t3_1vwwmvn | root=R2845 ===
+
+[R2845 P 2026-08-24 parent=- speaker=1]
+TITLE: [13489] Need some help migrating my parents to Mint.
+BODY:
+[13490] I’ve tinkered on linux for years, switched to Mint as a daily driver 4 years ago, and have been mostly happy.
+    
+      [13491] After seeing all the success stories on here, I tried to move my parents onto Mint. [13492] It's not going so well. [13493] Unfortunately, my linux problem solving tends to be "around the problem, not through" So I'm asking for help on some of the harder sticking points:
+    
+      [13494] -Syncing music playlists to an Iphone. [13495] I feel like I'm going to end up at "export to Syncthing folder" but even then, exporting a playlist and files from a larger library seems to be a technology lost to time.
+    
+      [13496] -Global interrupt task manager like Ctrl-Alt-Del. [13497] Virtual terminal into kill commands was not an easy sell.
+    
+      [13498] -Microsoft Excel replacement that has closer parity than Libre Office. [13499] Dad is a retired engineer spent a lot of time on Excel, and was immediately annoyed that his muscle memory workflow changed.
+    
+      [13500] -The safest way to set a up a no password user. [13501] Any update requests or password popups causes mom to insta-panic.
+    
+      [13502] The parents are being patient, but I am catching some passive aggressive flack for having to forum dive multiple days to reinvent solutions that were a single button 20 years ago.
+    
+      [13503] Edit: I seem to have triggered some Family IT PTSD in this thread. [13504] Just to be clear, the parents are willing to put some effort into learning and no one has thrown in the towel yet. [13505] I'm more annoyed with my inability to deliver on some pretty basic expectations.
+[END R2845]
+
+[R2846 C 2026-08-24 parent=UNSPECIFIED speaker=2]
+BODY:
+[13506] Please Re-Flair your post if a solution is found. [13507] How to Flair a post? [13508] This allows other users to search for common issues with the SOLVED flair as a filter, leading to those issues being resolved very fast.
+    
+      [13509] I am a bot, and this action was performed automatically. [13510] Please contact the moderators of this subreddit if you have any questions or concerns.
+[13511] https://imgur.com/a/wH3hPrj
+https://www.reddit.com/r/linuxmint/search?q=flair%3ASOLVED+&sort=new&restrict_sr=on&t=all
+/message/compose/?to=/r/linuxmint
+[END R2846]
+
+[R2847 C 2026-08-24 parent=UNSPECIFIED speaker=3]
+BODY:
+[13512] On the excel issue, I am with your dad on LibreOffice. [13513] OnlyOffice is a much better clone for the Excel muscle memory. [13514] Still not exact, but way closer than Libre.
+    
+      [13515] The password thing? [13516] Linux is built with a layer of safety and passwords is part of that. [13517] Users can be set up for a number of things without passwords, but password will be required to install programs, updates, etc. [13518] It is what it is.
+    
+      [13519] I hear what you are trying to do, but some people just resist change. [13520] My father was never good with technology. [13521] He didn’t watch many channels on TV but he paid a lot of money for cable in order to get some of these specialty channels. [13522] Could I have set him up with something for less money? [13523] Likely. [13524] Would I have gotten daily calls about how to get to the channels he wanted or he pushed a wrong button or something? [13525] Also very likely.
+    
+      [13526] Point is that some people are just set in their ways. [13527] Linux is a good operating system, but it isn’t for everyone. [13528] If your parents found life easier with windows, then just put them on windows. [13529] Linux is not Windows and you will run into situations where they hear about a fantastic program that their friend uses but isn’t available on Linux. [13530] Or something else.
+    
+      [13531] If the resistance is strong, it may be time to cave and put them back into Windows.
+[END R2847]
+
+[R2848 C 2026-08-24 parent=R2847 speaker=1]
+BODY:
+[13532] Thanks for the tip on OnlyOffice, I'll give it a look.
+    
+      [13533] They may be annoyed by the linux learning curve, but right now they are even more annoyed with "You will use Copilot and you will like it" crow-baring itself into their Windows experience. [13534] But I would have felt a lot better if I could have stuck the landing with Mint.
+[END R2848]
+
+[R2849 C 2026-08-24 parent=R2848 speaker=3]
+BODY:
+[13535] Oh, by the way, I had a quick thought on the password thing. [13536] If you have your parents accounts to sign in without a password, you get to the desktop, but the system will ask for passwords much more often when they are working. [13537] If they enter a password once when they get into the system, then the only time they should need a password is when updating the system or installing new software.
+    
+      [13538] In my daily workflow, once I am logged in I don’t get asked for a password unless I’m accessing something only “root” has access to or updating/installing.
+    
+      [13539] So while a passwordless login seems like a good solution, it can create more headache in daily usage than expected.
+    
+      [13540] If the issue is having to input a password for updates, turn off the update notification (so they won’t be tempted to click every time an update comes out) and either get on their computer once a week/month to update yourself or have the system auto update on a schedule.
+    
+      [13541] If update frequency is an issue, you can also consider LMDE which receives updates less frequently than Mint main.
+[END R2849]
+
+[R2850 C 2026-08-24 parent=UNSPECIFIED speaker=4]
+BODY:
+[13542] Sounds like they aren't in the right mindset and you are pushing rope up hill.   [13543] I've seen others being successful when the parents were fed up with M$ and wanted a change.   [13544] If the parents don't want the change, then they aren't going to learn it.
+    
+        
+      
+      [13545] How'd they sync to iphone before?    [13546] I ask because if they were on a mac, this is foolish to push them to mint in my opinion.
+    
+    
+      
+      [13547] Global interrupt.   [13548] Why not set a hot key ctr alt del to open system monitor?
+    
+    
+      
+      [13549] Libre doesn't take long, so it goes back to mindset again.   [13550] Unless dad is doing heavy functions / macros, its easy to do the basic calculation functions as in excel.   [13551] Libre is not as good for formatting though (my opinion).  [13552] It can do it, but it's more frustrating than in excel.
+    
+    
+      
+      [13553] Sorry mom.  [13554] Passwords are a thing for all devices.   [13555] Simple is better than none.   [13556] Mom plus digits of address.    [13557] Mom321    I don't see a way around this pwd aspect and I don't know that I'd want her to have ANY admin rights as a user if she's not comfortable with a basic password.   [13558] That screams on clicking thru a bunch of 'allow' screens and installing malware.
+[END R2850]
+
+[R2851 C 2026-08-24 parent=R2850 speaker=1]
+BODY:
+[13559] They've been sandbagging Windows 10 EOL and dreading the Win 11 "upgrade." Plus a strong annoyance at how much copilot leakage there is even in 10 and services. [13560] It seemed like a good time to push a change.
+    
+        
+      
+      [13561] Itunes on windows. [13562] VM doesn't recognize the phone through the usb passthrough. [13563] Haven't tried winboat yet. [13564] I'm a little perplexed that the only music player that will export a playlist to a destination is beets.
+    
+    
+      
+      [13565] Would actually like an interrupt. [13566] We've already had a lockup that froze cinnamon, so system monitor was useless.
+    
+    
+      
+      [13567] I've had a suggestion for OnlyOffice as a closer replacement, I'll take a look.
+    
+    
+      
+      [13568] yeah, I figured.
+[END R2851]
+
+[R2852 C 2026-08-24 parent=R2851 speaker=4]
+BODY:
+[13569] I will say good luck.   [13570] It seems like it was the right time to try an introduction to it.   [13571] If anything, put them back into win10, research the issues for a month or two, and then come back to it.
+    
+      [13572] Even better if you can get a 2nd device setup with the following type of guidance:   "you've had 10+years of learning and getting things setup on the current windows aspect.   [13573] If you want to get away from this windows world, give it a chance and we'll work thru the issues as we find them.  [13574] Try to continue using the new device as your main PC.  [13575] Use the win10 when there are issues"
+    
+      [13576] There's one in my circle that uses Cricut and thus we recommended keeping win10 around and use syncthing to keep files across both devices (with a central device as the 'always on' device).   [13577] Eventually sunset the win10 pc or remove it from all wifi/network access and solely use it for cricut.
+[END R2852]
+
+[R2853 C 2026-08-24 parent=R2851 speaker=5]
+BODY:
+[13578] Would actually like an interrupt. [13579] We've already had a lockup that froze cinnamon, so system monitor was useless.
+    
+    
+      [13580] The next time Cinnamon freezes, press Ctrl+Alt+Escape - this should restart Cinnamon.
+    
+      [13581] If you do choose to set up a hotkey to launch System Monitor I advise you to use something other than Ctrl+Alt+Delete - this shortcut is already assigned to Log Out, and it is something you will want to keep, even if you don't use it.
+    
+      [13582] As for transitioning your parents from Windows to Linux, you have my sympathies. [13583] I doubt I would have undertaken the task, especially knowing the restrictions (e.g., iPhone and Excel) - it has a high potential to be a 'Well, with Windows this' scenario.
+    
+      [13584] That said, I had almost no problems when I switched my mother from macOS to Linux. [13585] I set up a system for her and made it look sort of mac-like; I did not give her user account any administrative privileges, and I update and manage the system for her. [13586] She has been using it for a few years now, and the only real problem is she is prone to saving files anydamnedwhere - this is always a ME (and grep) problem to fix.
+[END R2853]
+
+[R2854 C 2026-08-24 parent=UNSPECIFIED speaker=6]
+BODY:
+[13587] For Excel use FreeOffice or Softmaker Office.
+[END R2854]
+
+[R2855 C 2026-08-24 parent=R2854 speaker=1]
+BODY:
+[13588] Thanks, I'll have a look.
+[END R2855]
+
+[R2856 C 2026-08-24 parent=UNSPECIFIED speaker=7]
+BODY:
+[13589] I recommend FreeOffice from Softmaker GMBH. [13590] It’s highly compatible with MS Office and the price is right.
+[END R2856]
+
+[R2857 C 2026-08-24 parent=R2856 speaker=1]
+BODY:
+[13591] Hadn't heard of Softmaker, I'll have a look. [13592] Thanks.
+[END R2857]
+
+[R2858 C 2026-08-24 parent=R2856 speaker=8]
+BODY:
+[13593] seconding Softmaker. [13594] We needed an excel for an android system that was replacing a windows mobile 6.5 system and new MS Excel for android is Emphatically Not It. [13595] Softmaker is a good fit for cases where Old Excel is Best Excel
+[END R2858]
+
+[R2859 C 2026-08-24 parent=R2858 speaker=1]
+BODY:
+[13596] Cross platform sounds even better. [13597] I'll take a look.
+[END R2859]
+
+[R2860 C 2026-08-24 parent=R2856 speaker=9]
+BODY:
+[13598] or the paid version, softmaker office. [13599] Best look-a-like I've found as a +30 year word/excel user.
+[END R2860]
+
+[R2861 C 2026-08-24 parent=R2860 speaker=7]
+BODY:
+[13600] Yes, same here which is why I recommend it. [13601] LibreOffice does a tremendous amount of things, but for pure compatibility, you cannot beat Softmaker. [13602] And yes, the paid version steps it up to a higher compatibility so if you want track changes, for example, that's the way to go.
+[END R2861]
+
+[R2862 C 2026-08-24 parent=UNSPECIFIED speaker=10]
+BODY:
+[13603] >The parents are being patient, but I am catching some passive aggressive flack for having to forum dive multiple days to reinvent solutions that were a single button 20 years ago.
+    
+      [13604] Would make some wonder why you bothered in the first place
+[END R2862]
+
+[R2863 C 2026-08-25 parent=UNSPECIFIED speaker=11]
+BODY:
+[13605] - for excel i recommend freeoffice or online excel- for less-password environment you can set up a "root user" (never did tho)- closer you have to kill an app is "system monitor", right clock on app you have the kill option
+[END R2863]
+
+[R2864 C 2026-08-25 parent=MISSING:t1_p5lqm8d speaker=1]
+BODY:
+[13606] I may have made it seem like my parents are being obstinate. [13607] They are willing to put some effort in learning. [13608] But they also note that some of this feels like reinventing the wheel.
+    
+      [13609] I'll look into OnlyOffice, it seems like a good candidate. [13610] Mission Center looks useful, but I'm still trying to figure out what to do for an interrupt. [13611] The couple of locks so far also hard froze cinnamon. [13612] I'm wondering if I can force start an extra x session with just mission center in it.
+[END R2864]
+
+=== THREAD t3_1ct2h58 | root=R3359 ===
+
+[R3359 P 2024-05-16 parent=- speaker=1]
+TITLE: [16078] I love Linux but I can't use it because it's draining my battery when suspended.
+BODY:
+[16079] I'm grappling with some issues on my Acer Aspire A514-54G laptop (featuring Intel 11th Gen and NVIDIA MX350). [16080] While I've had my fair share of Linux challenges in the past, this time it's proving particularly vexing. [16081] It seems to stem from Modern Standby, and I'm desperately seeking a workaround.
+    
+      [16082] When I check '/sys/power/mem_sleep', I'm presented with two options: [s2idle] and deep. [16083] Despite attempting to force it into deep (S3), I encounter a persistent black screen upon resuming from sleep. [16084] I've experimented with several different distributions, but none seem to resolve the issue.
+    
+      [16085] Please, help me!
+[END R3359]
+
+[R3360 C 2024-05-16 parent=UNSPECIFIED speaker=2]
+BODY:
+[16086] Please Re-Flair your post if a solution is found. [16087] How to Flair a post? [16088] This allows other users to search for common issues with the SOLVED flair as a filter, leading to those issues being resolved very fast.
+    
+      [16089] I am a bot, and this action was performed automatically. [16090] Please contact the moderators of this subreddit if you have any questions or concerns.
+[16091] https://imgur.com/a/wH3hPrj
+https://www.reddit.com/r/linuxmint/search?q=flair%3ASOLVED+&sort=new&restrict_sr=on&t=all
+/message/compose/?to=/r/linuxmint
+[END R3360]
+
+[R3361 C 2024-05-16 parent=UNSPECIFIED speaker=3]
+BODY:
+[16092] I have the same problem on a dell latitude that is fully linux compatible as it shipped with ubuntu originally and i put Mint on it. [16093] I upgraded the kernel version and installed autocpuconfig and that all helped while using it, but when closing the lid it just drains the laptop. [16094] Been using linux for a long time and Linux has never been great on power mgmt. [16095] nothing has changed.
+[END R3361]
+
+[R3362 C 2024-05-16 parent=UNSPECIFIED speaker=4]
+BODY:
+[16096] I found instructions to add hibernation to the shut down choices. [16097] Suspend doesn't completely turn off the computer, so the battery will continue to drain. [16098] Hibernation on the other hand, saves where you're at, then shuts down completely. [16099] It was a pain to enable it...
+[END R3362]
+
+[R3363 C 2024-05-16 parent=UNSPECIFIED speaker=5]
+BODY:
+[16100] Have you tried turning off modern standby in the BIOS? [16101] That may be blocking the laptop from using S3.
+[END R3363]
+
+[R3364 C 2024-05-16 parent=R3363 speaker=1]
+BODY:
+[16102] I don't have that option on my BIOS settings. [16103] Acer is not great at that
+[END R3364]
+
+[R3365 C 2024-05-16 parent=R3364 speaker=5]
+BODY:
+[16104] Is hybrid graphics on? [16105] Another user said switching to that fixed it.
+[END R3365]
+
+[R3366 C 2024-05-16 parent=R3363 speaker=5]
+BODY:
+[16106] u/mr_futur
+/user/mr_futur/
+[END R3366]
+
+[R3367 C 2024-05-16 parent=UNSPECIFIED speaker=6]
+BODY:
+[16107] Is the only issue that the graphics aren't running? [16108] like can you ssh into the computer? [16109] Do the logs offer any hint?
+[END R3367]
+
+[R3368 C 2024-05-16 parent=UNSPECIFIED speaker=7]
+BODY:
+[16110] I have the exact same laptop and no issue. [16111] Make sure you are using Hybrid graphics or disabling the NVidia GPU when on battery.
+[END R3368]
+
+[R3369 C 2024-05-16 parent=UNSPECIFIED speaker=8]
+BODY:
+[16112] Don’t suspend. [16113] If you are on an SSD it should boot in seconds.
+[END R3369]
+
+[R3370 C 2024-05-16 parent=UNSPECIFIED speaker=9]
+BODY:
+[16114] Are you running a 6.5 kernel, if not, upgrade to it and see if it makes any difference.
+[END R3370]
+
+[R3371 C 2024-05-16 parent=MISSING:t1_l4993og speaker=1]
+BODY:
+[16115] I don't have this problem on Windows. [16116] It suspends and resume from sleep normally and fast.
+[END R3371]
+
+=== THREAD t3_1ct21s7 | root=R3548 ===
+
+[R3548 P 2024-05-16 parent=- speaker=1]
+TITLE: [16850] I love Linux but I can't use it because it's draining my battery when suspended.
+BODY:
+[16851] I'm grappling with some issues on my Acer Aspire A514-54G laptop (featuring Intel 11th Gen and NVIDIA MX350). [16852] While I've had my fair share of Linux challenges in the past, this time it's proving particularly vexing. [16853] It seems to stem from Modern Standby, and I'm desperately seeking a workaround.
+    
+      [16854] When I check '/sys/power/mem_sleep', I'm presented with two options: [s2idle] and deep. [16855] Despite attempting to force it into deep (S3), I encounter a persistent black screen upon resuming from sleep. [16856] I've experimented with several different distributions, but none seem to resolve the issue.
+    
+      [16857] Please, help me!
+[END R3548]
+
+[R3549 C 2024-05-16 parent=UNSPECIFIED speaker=2]
+BODY:
+[16858] Which Kernel are you running?
+[END R3549]
+
+[R3550 C 2024-05-16 parent=R3549 speaker=1]
+BODY:
+[16859] The latest
+[END R3550]
+
+[R3551 C 2024-05-16 parent=R3550 speaker=2]
+BODY:
+[16860] As in your distro, or the latest as in Kernel development? [16861] You still face the same issue on Kernel 6.9?
+[END R3551]
+
+[R3552 C 2024-05-16 parent=UNSPECIFIED speaker=3]
+BODY:
+[16862] as a last resource, consider disabling the nvidia gpu entirely.
+    
+      [16863] btw im in a similar position, my laptop just refuses to hibernate and I don't believe it's ever recovered from s3 sleep, in my case it's a bug with these laptop cpus https://wiki.archlinux.org/title/intel_graphics#Crash/freeze_on_low_power_Intel_CPUs
+    
+      [16864] At this point I believe it's something the hardware vendor would have to implement for your specific model.
+    
+      [16865] And btw, this is not just an issue with linux, this happens on many windows laptops. [16866] still annoying tho
+https://wiki.archlinux.org/title/intel_graphics#Crash/freeze_on_low_power_Intel_CPUs
+[END R3552]
+
+[R3553 C 2024-05-16 parent=UNSPECIFIED speaker=4]
+BODY:
+[16867] A black screen after resuming is a common issue. [16868] Make sure to update your UEFI / BIOS to its latest version. [16869] That has a good chance of solving it.
+    
+      [16870] Beyond this, you will have to internet search your problem with your specs and dig to find what workarounds work to solve the battery issue. [16871] Check archlinux forums to find what already exists. [16872] You can apply most stuff from there to many distros.
+[END R3553]
+
+[R3554 C 2024-05-16 parent=UNSPECIFIED speaker=5]
+BODY:
+[16873] Are you using tlp? [16874] Without it, my fans keep spinning in sleep mode so more battery is used. [16875] Might be the same issue for you. [16876] Power-profiles-daemon, the package that fedora uses for power management, only cares about the cpu and nothing else so the battery life isnt perfect.
+[END R3554]
+
+[R3555 C 2024-05-16 parent=MISSING:t1_l496ltv speaker=6]
+BODY:
+[16877] Bro wanting to suspend your computer is not a huge ask. [16878] OP has a good point.
+[END R3555]
+
+=== THREAD t3_1eat1fr | root=MISSING ===
+
+[R3752 C 2024-07-24 parent=UNSPECIFIED speaker=1]
+BODY:
+[17575] You're probably using s2idle sleep. [17576] You can check that and see if deep sleep is available.
+    
+      [17577] cat /sys/power/mem_sleep
+    
+      [17578] and if it returns
+    
+      [17579] deep [s2idle]
+    
+      [17580] switch to deep with
+    
+      [17581] echo deep | sudo tee /sys/power/mem_sleep
+    
+      [17582] On some systems, you may have to change a sleep setting in BIOS to see or be able to select deep sleep in Linux. [17583] On other systems it's just not possible at all.
+    
+      [17584] If you're stuck with s2idle, you could look into adding sleep hooks that automatically disable wifi (or maybe other things?) before sleep and then reenable on resume.
+    
+      [17585] Using a newer kernel may also help if you're not already on the latest.
+[END R3752]
+
+[R3753 C 2024-07-24 parent=R3752 speaker=2]
+BODY:
+[17586] S3 should be possible… but without knowing which distro OP is using it’s hard to come up with instructions for configuring it.
+[END R3753]
+
+[R3754 C 2024-07-24 parent=UNSPECIFIED speaker=3]
+BODY:
+[17587] I spent some time figuring out the exact same issue with my new Asus laptop (2024 g16) and was successful.  [17588] It was consuming about 8-10% battery per hour in sleep mode in Linux.  [17589] In Windows 11, it would consume about 2% per hour.  [17590] I also had much higher idle power consumption in Linux (13-14W vs 7-8W in Win11).
+    
+        
+      
+      [17591] What year is your laptop?  [17592] And which distribution/version did you install?  [17593] You need to make sure your kernel is up to date with your hardware.  [17594] 2024 model laptop?  [17595] Ubuntu/Mint/PopOS/Debian won't work right unless you install a newer unofficial kernel.  [17596] Fedora should be ok.
+    
+    
+      
+      [17597] I used the Intel-provided sleep test tool here: https://github.com/intel/S0ixSelftestTool
+    
+    
+      
+      [17598] That sleep test tool showed me that my CPU was not reaching low power states at all.  [17599] It blamed the PCIe NVME controller - my SSD was not powering down.
+    
+    
+      
+      [17600] Disabling Intel VMD in the BIOS solved the problem.  [17601] Apparently some laptops ship with VMD enabled by default (it's normally used for setting up multiple SSDs in a RAID configuration, but also works with a single SSD).  [17602] The Linux VMD driver prevents any power management on the SSD.  [17603] Another redditor had the same issue here: https://www.reddit.com/r/archlinux/comments/yes44f/psa_disable_vmd_on_an_intel_laptop_if_you_have/
+https://github.com/intel/S0ixSelftestTool
+https://www.reddit.com/r/archlinux/comments/yes44f/psa_disable_vmd_on_an_intel_laptop_if_you_have/
+[END R3754]
+
+[R3755 C 2024-07-24 parent=UNSPECIFIED speaker=4]
+BODY:
+[17604] TLP https://linrunner.de/tlp/
+    
+    
+      
+      [17605] systemctl suspend https://wiki.archlinux.org/title/Power_management/Suspend_and_hibernate
+https://linrunner.de/tlp/
+https://wiki.archlinux.org/title/Power_management/Suspend_and_hibernate
+[END R3755]
+
+[R3756 C 2024-07-24 parent=UNSPECIFIED speaker=5]
+BODY:
+[17606] hibernation
+https://wiki.archlinux.org/title/Power_management/Suspend_and_hibernate#Hibernation
+[END R3756]
+
+[R3757 C 2024-07-24 parent=R3756 speaker=6]
+BODY:
+[17607] I was gonna say Hybrid Sleep or what ever fancy term Linuxians use. [17608] Why the downvotes everyone? [17609] It's basically shut down with all the benefits of sleep mode
+[END R3757]
+
+[R3758 C 2024-07-24 parent=R3757 speaker=1]
+BODY:
+[17610] Unless you think resuming the system quickly is one of the benefits of sleep mode as I believe most people do.
+[END R3758]
+
+=== THREAD t3_t3mkua | root=R3454 ===
+
+[R3454 P 2022-02-28 parent=- speaker=1]
+TITLE: [16488] Laptop suspends but something is still running as it sleeps "warm" and battery drains fast
+BODY:
+[16489] Did a search before posting and didn't find this issue, but recently (not sure but somewhere in 5.16 kernel) my laptop suspends but is warm to the touch even after an hour. [16490] Battery continues to drain as if there's a process running.
+    
+      [16491] I've quit all my programs so not sure what's going on. [16492] Has anybody seen this issue or have any tips as to trace down what might be running?
+[END R3454]
+
+[R3455 C 2022-02-28 parent=UNSPECIFIED speaker=2]
+BODY:
+[16493] Have you checked if your laptop is able to get into deep sleep, I think you can check using:
+    
+      [16494] cat /sys/power/mem_sleep
+[END R3455]
+
+[R3456 C 2022-02-28 parent=R3455 speaker=1]
+BODY:
+[16495] Yeah, it shows[s2idle] deep
+[END R3456]
+
+[R3457 C 2022-02-28 parent=R3456 speaker=3]
+BODY:
+[16496] change it to deep then, mem_sleep_default=deep in kernel command line iirc.
+[END R3457]
+
+[R3560 C 2022-02-28 parent=R3457 speaker=1]
+BODY:
+[16893] This seems to have worked :)
+[END R3560]
+
+[R3458 C 2022-02-28 parent=UNSPECIFIED speaker=4]
+BODY:
+[16497] As the other commenter suggested, cat /sys/power/mem_sleep will show you which sleep mode is active (the active mode is in square brackets, the modes outside the brackets are other supported modes).
+    
+      [16498] I had the same issue with my laptop, it would default to s2idle which wasn't low power enough. [16499] If that's the problem you're having, you can add mem_sleep_default=deep to your kernel commandline parameters to default to a lower-power suspend state (assuming deep is supported by your machine).
+[END R3458]
+
+[R3459 C 2022-02-28 parent=R3458 speaker=1]
+BODY:
+[16500] mem_sleep_default=deep seems to have worked. [16501] Thank you!
+[END R3459]
+
+[R3460 C 2022-02-28 parent=UNSPECIFIED speaker=5]
+BODY:
+[16502] A couple of days ago a upower update prevented my laptop to suspend on lid closed. [16503] I noticed because I was woken up by a super loud notification sound. [16504] So in the middle of the night, I decided to just make it sleep manually and to investigate later. [16505] (the laptop was plugged in AC)
+    
+      [16506] When I woke up in the morning, the laptop was burning hot. [16507] The smell made me think the laptop burned and was dead. [16508] After a minute I could turn it on again, and the fans helped to cool it down. [16509] I quickly found out the problem was with a upower update, other people having the same issue with the lid, but a new upower update seemed to have fixed everything. [16510] So last night before I went to bed I unplugged my laptop, just to be sure I wouldn't die in a house fire. [16511] I'm exagerating a bit but still...
+    
+      [16512] And then this morning, when I opened my laptop, the battery was drained. [16513] 0%, nothing.
+    
+      [16514] I could charge it normally and as far I can tell the battery is not damaged, but I think we are experiencing the same issue.
+    
+      [16515] Sorry for the not so interesting details
+[END R3460]
+
+[R3461 C 2022-02-28 parent=MISSING:t1_hyto5n3 speaker=1]
+BODY:
+[16516] I was able to suspend using systemctl suspend but laptop still runs warm and resume required a hard power reset.. [16517] it didn't resume with the lid opening. [16518] :(
+[END R3461]
+
+[R3462 C 2022-03-02 parent=MISSING:t1_hz3vv0p speaker=1]
+BODY:
+[16519] So turns out it isn't the kernel. [16520] I downgraded to the LTS kernel and am still having the same problem. [16521] I killed and recreated my swap and also ran a memory test.  [16522] Lastly, even when not logged in, when I suspend I have the same problem. [16523] So it must be a service running at startup. [16524] I did see an odd CPU error from journalctl that said
+    
+      [16525] watchdog: BUG: soft lockup - CPU#5 stuck for 1553s!
+    
+      [16526] But I haven't been able to track down the cause of it.
+    
+      [16527] I'm also seeing output like this:
+    Mar 02 14:55:09 skytouched kernel: intel_pch_thermal 0000:00:12.0: CPU-PCH current temp [51C] higher than the threshold temp [50C], sleep 6 times for 100 ms duration
+      I'm kind of at a loss. [16528] It suspends the first time after reboot just fine but every subsequent time it runs warm so I have no idea what's going on.
+[END R3462]
+
+[R3463 C 2022-03-01 parent=MISSING:t1_hyttz0r speaker=2]
+BODY:
+[16529] The wiki is missing a lot of things, like for example it's very easy having secure boot on Arch using sbctl (https://github.com/Foxboron/sbctl) but current methods on wiki show complex processes that can give user the impression they will brick their device
+https://github.com/Foxboron/sbctl
+[END R3463]
+
+=== THREAD t3_k24okb | root=R3481 ===
+
+[R3481 P 2020-11-27 parent=- speaker=1]
+TITLE: [16585] Battery drain on laptop while suspended
+BODY:
+[16586] I'm running Ubuntu 20.04 on a Dell XPS 13 2-in-1 laptop and I've noticed with the screen closed and Ubuntu suspended, the battery drain seems pretty excessive. [16587] For example, last night I closed the screen with 62% battery life remaining and this morning, less than 8 hours later, it's now at 56%. [16588] The only power options I see are to set Automatic Suspend which is enabled when on battery power after 20 minutes. [16589] Any others out there running Ubuntu on a laptop seeing battery drain while suspended?
+[END R3481]
+
+[R3482 C 2020-11-27 parent=MISSING:t1_gdspnzo speaker=1]
+BODY:
+[16590] This is the result of cat /sys/power/mem_sleep is
+    
+      [16591] [s2idle] deep
+    
+      [16592] I just changed it to deep as you mentioned but had to use sudo -i first (couldn't just add sudo to the echo command, for anyone else that might reference this).
+    
+      [16593] I did some searching around and came across this section in the linux kernel documentation that covers the difference between s2idle and deep. [16594] It mentions that deep is a "state (also referred to as STR or S2RAM), if supported, offers significant energy savings as everything in the system is put into a low-power state, except for memory..."
+    
+      [16595] Appreciate the tip!
+[16596] https://www.kernel.org/doc/html/v4.15/admin-guide/pm/sleep-states.html
+[END R3482]
+
+[R3483 C 2022-04-01 parent=MISSING:t1_gdspnzo speaker=2]
+BODY:
+[16597] That's perfect. [16598] But after the computer restarts, the changes are not saved.I found out that you need add mem_sleep_default=deep to the Kernel boot parameter:- Open the GRUB file: sudo -H gedit /etc/default/grub- Find the line: GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"- Replace it by: GRUB_CMDLINE_LINUX_DEFAULT="quiet splash mem_sleep_default=deep"- Update GRUB file: sudo update-grub
+[END R3483]
+
+[R3484 C 2022-04-30 parent=R3483 speaker=3]
+BODY:
+[16599] Thanks man! [16600] Works now fine for me
+[END R3484]
+
+[R3485 C 2023-01-03 parent=R3483 speaker=4]
+BODY:
+[16601] I tried this. [16602] The value is still s2idle after a reboot.
+    
+      [16603] I also noticed that my grub file had this line:
+    
+      [16604] `GRUB_CMDLINE_LINUX=""`
+    
+      [16605] So I made it also have the default:
+    
+      [16606] `GRUB_CMDLINE_LINUX="mem_sleep_default=deep"`
+    
+      [16607] Still no love.
+[END R3485]
+
+[R3486 C 2021-02-27 parent=MISSING:t1_gdspnzo speaker=5]
+BODY:
+[16608] Why is deep not the default?
+[END R3486]
+
+[R3487 C 2022-08-07 parent=MISSING:t1_ij2id43 speaker=6]
+BODY:
+[16609] You need to change the grub parameter as described above in a different comment, otherwise the mode always resets to the default when rebooting.
+[END R3487]
+
+[R3488 C 2022-09-20 parent=MISSING:t1_gdspnzo speaker=7]
+BODY:
+[16610] Only s2idle is available in my laptop. [16611] Why is that? [16612] How to make the deep mode available? [16613] please help..
+[END R3488]
+
+[R3489 C 2023-01-03 parent=MISSING:t1_gdspnzo speaker=4]
+BODY:
+[16614] I also had to `sudo -i` to get this to work at all.
+    
+      [16615] The value was set and confirmed, but didn't survive a reboot.
+[END R3489]
+
+[R3490 C 2023-08-03 parent=R3489 speaker=2]
+BODY:
+[16616] You just need to add the configuration to the grub file: https://www.reddit.com/r/Ubuntu/comments/k24okb/comment/i30maqy/?utm_source=share&utm_medium=web2x&context=3
+https://www.reddit.com/r/Ubuntu/comments/k24okb/comment/i30maqy/?utm_source=share&utm_medium=web2x&context=3
+[END R3490]
+
+[R3491 C 2020-11-27 parent=MISSING:t1_gds48kh speaker=1]
+BODY:
+[16617] Ah okay, thanks!
+[END R3491]
+
+[R3492 C 2023-05-02 parent=UNSPECIFIED speaker=8]
+BODY:
+[16618] Ubuntu 22.04, Dell Latitude 7420 2-in-1 laptop. [16619] All things are same. [16620] Battery drain while suspend.
+    
+      [16621] root@127:~# echo 'deep' > /sys/power/mem_sleep -bash: echo: write error: Invalid argument
+    
+      [16622] I wrote GRUB_CMDLINE_LINUX_DEFAULT="quiet splash mem_sleep_default=deep" The value is still s2idle after a reboot.
+    
+      [16623] Maybe i need to change something in the bios?
+[END R3492]
+
+[R3493 C 2023-05-25 parent=R3492 speaker=9]
+BODY:
+[16624] echo 'deep' > /sys/power/mem_sleep
+    
+    
+      [16625] Same here, writing to get an answer in the future
+[END R3493]
+
+[R3494 C 2023-07-02 parent=R3492 speaker=10]
+BODY:
+[16626] Hey I just found a solution and while I could only test it out for a few hours it seems to work! [16627] “The - almost too easy - solution is: Set the disk mode from RAID to AHCI in the BIOS.”
+    
+      [16628] https://www.dell.com/community/XPS/XPS-13-9310-Ubuntu-deep-sleep-missing/td-p/7734008/page/6
+https://www.dell.com/community/XPS/XPS-13-9310-Ubuntu-deep-sleep-missing/td-p/7734008/page/6
+[END R3494]
+
+[R3495 C 2023-07-06 parent=R3494 speaker=8]
+BODY:
+[16629] Thank you for sharing. [16630] I have tried and lost 2% for 3 hours. [16631] Doesn't look impressive
+    
+      [16632] upd. [16633] 5% for 7h, well its like the topicstarter
+[END R3495]
+
+[R3496 C 2023-06-04 parent=R3492 speaker=10]
+BODY:
+[16634] Same here, but Im on a Dell XPS 13. [16635] Have you found anything out yet?
+[END R3496]
+
+[R3497 C 2023-06-05 parent=R3496 speaker=8]
+BODY:
+[16636] Nope. [16637] Just i dont using sleep mode. [16638] Im using hibernate. [16639] Fuck Dell and his bios, never will buy Dell again. [16640] 2k23 year, i cant use sleep mode.
+[END R3497]
+
+[R3498 C 2023-08-21 parent=R3496 speaker=11]
+BODY:
+[16641] I'm still on 20.04 on my Dell, but have you tried using an OEM kernel? [16642] For me, this meant using a kernel package that starts with linux-image-oem.
+[END R3498]
+
+[R3499 C 2022-11-25 parent=UNSPECIFIED speaker=12]
+BODY:
+[16643] Unable to update, someone please help. [16644] Tried using vim with sudo access also, but failed. [16645] Please someone help
+    
+      [16646] root@127:~# echo 'deep' > /sys/power/mem_sleep-bash: echo: write error: Invalid argument
+[END R3499]
+
+[R3500 C 2023-01-12 parent=R3499 speaker=13]
+BODY:
+[16647] mem_sleep_default=deep
+    
+    
+      [16648] did you manage to resolve the problem?
+[END R3500]
+
+=== THREAD t3_1ju6qs7 | root=R3689 ===
+
+[R3689 P 2025-04-08 parent=- speaker=1]
+TITLE: [17341] My battery drains like 10% in one hour of suspend
+BODY:
+[17342] Hi,I'm using Ubuntu 24.04 LTS. [17343] After some recent updates (I don't remember exactly what they were — I just followed the update notification), I noticed that my laptop is still using a lot of battery in suspend mode — around 10% in one hour.
+    
+      [17344] Has anyone else experienced this? [17345] Any suggestions on how to fix it?
+    
+      [17346] I'm using Thinkpad X1 Nano Gen 1
+    
+      [17347] Edit:
+    
+      [17348] I tried the suggestion of spxak1 and it works! [17349] "In the bios change suspend mode to Linux (S3)."
+[END R3689]
+
+[R3690 C 2025-04-08 parent=UNSPECIFIED speaker=2]
+BODY:
+[17350] In the bios change suspend mode to Linux (S3). [17351] See how it works.
+[END R3690]
+
+[R3691 C 2025-04-08 parent=R3690 speaker=1]
+BODY:
+[17352] Thank you, I will take a look tonight
+[END R3691]
+
+[R3692 C 2025-04-09 parent=R3690 speaker=1]
+BODY:
+[17353] Thank you! [17354] This works guys! [17355] It drains the battery about 1% in 1 hours.
+[END R3692]
+
+[R3693 C 2025-04-09 parent=R3692 speaker=2]
+BODY:
+[17356] Great, take care.
+[END R3693]
+
+[R3694 C 2025-04-08 parent=R3690 speaker=3]
+BODY:
+[17357] What if you don't have this option?
+[END R3694]
+
+[R3695 C 2025-04-08 parent=R3694 speaker=1]
+BODY:
+[17358] I'm thinking the same
+[END R3695]
+
+[R3696 C 2025-04-08 parent=R3694 speaker=2]
+BODY:
+[17359] ThinkPads do. [17360] Many consumer grade laptops don't and only support SiOx (modern standby) to comply with windows. [17361] If there is an option to select S3, that's the one.
+[END R3696]
+
+[R3832 C 2025-04-09 parent=R3696 speaker=4]
+BODY:
+[17867] My z13 doesnt
+[END R3832]
+
+[R3697 C 2025-04-08 parent=R3694 speaker=5]
+BODY:
+[17362] Change suspend mode to the highest option offered.
+[END R3697]
+
+[R3698 C 2025-04-08 parent=UNSPECIFIED speaker=3]
+BODY:
+[17363] I'm using an Acer Swift 3 and the same happened to me after some updates around 23.04. [17364] I thought it was my fault for installing too much stuff, but after a clean install the problem persists.
+    
+      [17365] Most recommended fixes I found are nvme.noacpi=1 and mem_sleep_default=deep.
+    
+      [17366] The first one did lower my battery drain to 10-20% per night (still a little worse than pre update):
+    
+      [17367] sudo nano /etc/default/grubGRUB_CMDLINE_LINUX_DEFAULT="quiet splash nvme.noacpi=1"sudo update-grubreboot
+    
+      [17368] Try the other option too, in the same place
+[END R3698]
+
+[R3699 C 2025-04-08 parent=R3698 speaker=1]
+BODY:
+[17369] Thank you for your help.
+[END R3699]
+
+[R3700 C 2025-04-08 parent=R3698 speaker=2]
+BODY:
+[17370] Setting noacpi helps with poor acpi implementations in the bios (and Acer is infamous for those), but it may prevent your drive from entering low power state modes when in use. [17371] ThinkPads in general have solid acpi implementations and they don't need such workarounds, especially given the potential impact on battery life.
+[END R3700]
+
+[R3701 C 2025-04-08 parent=R3700 speaker=3]
+BODY:
+[17372] Thanks for clearing it up. [17373] Do you have any idea why an update would induce such battery drain?
+[END R3701]
+
+[R3833 C 2025-04-08 parent=R3701 speaker=2]
+BODY:
+[17868] Possibly the kernel. [17869] It may have a regression or it may be incompatible with a previous working external driver. [17870] Try booting to the previous kernel and see if this makes it better.
+[END R3833]
+
+[R3702 C 2025-04-08 parent=UNSPECIFIED speaker=6]
+BODY:
+[17374] It's because Ubuntu doesn't support hibernate nor suspend-to-hiberbate out of the box. [17375] So your laptop never transitions to hibernate after sleeping for a short time. [17376] Sleep uses a significant amount of power.
+    
+      [17377] You can usually enable hibernate with a few steps, and once working, you can then enable suspended-to-hibernate.
+    
+      [17378] It's just one of Ubuntu's annoying decisions. [17379] Debian and Fedora work by default.
+[17380] https://discourse.ubuntu.com/t/re-visiting-hibernate-on-ubuntu/15953
+[END R3702]
+
+[R3703 C 2025-04-09 parent=R3702 speaker=1]
+BODY:
+[17381] Thank you for the information. [17382] :3
+[END R3703]
+
+[R3704 C 2025-04-09 parent=MISSING:t1_mm6q6id speaker=1]
+BODY:
+[17383] Omg so hibernate and suspend are different? [17384] Which one referring to sleep in windows
+[END R3704]
+
+[R3705 C 2025-04-08 parent=UNSPECIFIED speaker=7]
+BODY:
+[17385] If you have an intel vmd setting in bios, try setting it to disabled.  [17386] The Linux driver for intel vmd (basically your nvme ssd) was causing a ton of battery drain both in sleep and awake mode on my asus laptop.  [17387] Disabling it will make Linux use the normal nvme driver.  [17388] Keep in mind it will break windows installs and needs to be set to boot into safe mode once for windows to reconfigure itself (not an issue for Linux).
+[END R3705]
+
+=== THREAD t3_102uljt | root=R3423 ===
+
+[R3423 P 2023-01-04 parent=- speaker=1]
+TITLE: [16334] Laptop will shutdown some hours after suspend
+BODY:
+[16335] 01/05 edit: I found a workaround by editing my sleep.conf to say:
+    SuspendState=freeze mem standby
+      Unfortunately due to a change in behavior, suspend-then-hibernate does not work how I would want. [16336] So suspend works but I will need to manually hibernate.
+    
+      [16337] TL;DR:
+    
+      [16338] If I put my laptop into suspend, it will shutdown after several hours. [16339] I can keep the laptop completely on or in hibernation mode and those work without issue.
+    
+      [16340] Long story:
+    
+      [16341] My laptop is a Dell XPS 13 9350 and I installed Arch Linux and Sway on it. [16342] Having never had a laptop before I started learning about power management and setting up suspend but I found an issue. [16343] The laptop can stay on for hours but if I instead suspend it, it will shutdown after several hours. [16344] At first I thought it was because I hadn't yet setup hibernation so I did that. [16345] Same problem. [16346] Then I discovered that there is a seperate suspend-then-hibernate option so I tried that. [16347] No go. [16348] I thought it might have been related to the kernel version so I tried linux-lts but the laptop still shuts down.
+    
+      [16349] /etc/suspend.conf
+    snapshot device = /dev/snapshot
+#resume device = ec633abd-f4a6-4d64-80aa-4412d26f7d13
+resume device = 6c21c22e-9311-4bf9-929b-fb28a4e19075
+resume offset = 50309120
+#image size = 350000000
+#suspend loglevel = 2
+#compute checksum = y
+#compress = y
+#encrypt = y
+#early writeout = y
+#splash = y
+      /etc/systemd/logind.conf
+    #  This file is part of systemd.
+[16350] #
+#  systemd is free software; you can redistribute it and/or modify it under the
+#  terms of the GNU Lesser General Public License as published by the Free
+#  Software Foundation; either version 2.1 of the License, or (at your option)
+#  any later version.
+[16351] #
+# Entries in this file show the compile time defaults. [16352] Local configuration
+# should be created by either modifying this file, or by creating "drop-ins" in
+# the logind.conf.d/ subdirectory. [16353] The latter is generally recommended.
+[16354] # Defaults can be restored by simply deleting this file and all drop-ins.
+[16355] #
+# Use 'systemd-analyze cat-config systemd/logind.conf' to display the full config.
+[16356] #
+# See logind.conf(5) for details.
+
+[16357] [Login]
+#NAutoVTs=6
+#ReserveVT=6
+#KillUserProcesses=no
+#KillOnlyUsers=
+#KillExcludeUsers=root
+#InhibitDelayMaxSec=5
+#UserStopDelaySec=10
+#HandlePowerKey=poweroff
+#HandlePowerKeyLongPress=ignore
+#HandleRebootKey=reboot
+#HandleRebootKeyLongPress=poweroff
+#HandleSuspendKey=suspend
+#HandleSuspendKeyLongPress=hibernate
+#HandleHibernateKey=hibernate
+#HandleHibernateKeyLongPress=ignore
+HandleLidSwitch=suspend-then-hibernate
+HandleLidSwitchExternalPower=suspend
+HandleLidSwitchDocked=ignore
+#PowerKeyIgnoreInhibited=no
+#SuspendKeyIgnoreInhibited=no
+#HibernateKeyIgnoreInhibited=no
+#LidSwitchIgnoreInhibited=yes
+#RebootKeyIgnoreInhibited=no
+#HoldoffTimeoutSec=30s
+#IdleAction=suspend
+#IdleActionSec=10min
+#RuntimeDirectorySize=10%
+#RuntimeDirectoryInodesMax=
+#RemoveIPC=yes
+#InhibitorsMax=8192
+#SessionsMax=8192
+#StopIdleSessionSec=infinity
+      /etc/systemd/sleep.conf
+    #  This file is part of systemd.
+[16358] #
+#  systemd is free software; you can redistribute it and/or modify it under the
+#  terms of the GNU Lesser General Public License as published by the Free
+#  Software Foundation; either version 2.1 of the License, or (at your option)
+#  any later version.
+[16359] #
+# Entries in this file show the compile time defaults. [16360] Local configuration
+# should be created by either modifying this file, or by creating "drop-ins" in
+# the sleep.conf.d/ subdirectory. [16361] The latter is generally recommended.
+[16362] # Defaults can be restored by simply deleting this file and all drop-ins.
+[16363] #
+# See systemd-sleep.conf(5) for details.
+
+[16364] [Sleep]
+AllowSuspend=yes
+AllowHibernation=yes
+AllowSuspendThenHibernate=yes
+AllowHybridSleep=yes
+#SuspendMode=
+#SuspendState=mem standby freeze
+#HibernateMode=platform shutdown
+#HibernateState=disk
+#HybridSleepMode=suspend platform shutdown
+#HybridSleepState=disk
+#HibernateDelaySec=120min
+      $ free
+                   total        used        free      shared  buff/cache   available
+Mem:         7969884     1680480     4415276      631396     1874128     5400684
+Swap:       16777212           0    16777212
+      I am not sure how to go about troubleshooting this and like I said, it does take hours before the laptop will shut down after suspend. [16365] Please let me know if you need any additional info. [16366] Also I did already update my BIOS to the latest available version.
+[END R3423]
+
+[R3424 C 2023-01-04 parent=UNSPECIFIED speaker=2]
+BODY:
+[16367] "Laptop shuts down after a few hours in suspend"
+    
+      [16368] That's called 'running out of battery' /s
+[END R3424]
+
+[R3425 C 2023-01-04 parent=R3424 speaker=1]
+BODY:
+[16369] I wish it was that simple.
+[END R3425]
+
+[R3426 C 2024-07-17 parent=UNSPECIFIED speaker=3]
+BODY:
+[16370] having the same problem  , but it solved by systemctl suspend and made acpi script, but don't know what happen yesterday night it stopped working ! [16371] if you have any suggestions can give?
+[END R3426]
+
+[R3427 C 2024-07-17 parent=R3426 speaker=1]
+BODY:
+[16372] Did you already try my workaround I posted at the top?
+[END R3427]
+
+[R3428 C 2024-07-25 parent=R3427 speaker=3]
+BODY:
+[16373] actually freeze state don't work on my laptop , it gets in sleep mode but when it wakes up the laptop display did not get turned on although the laptop get woke up from sleep , understood by indicating light. [16374] can you help with this?
+[END R3428]
+
+[R3557 C 2024-07-26 parent=R3428 speaker=1]
+BODY:
+[16883] I have no idea, sorry.
+[END R3557]
+
+[R3429 C 2023-01-04 parent=UNSPECIFIED speaker=4]
+BODY:
+[16375] I had an issue where my laptop (Lenovo IdeaPad 530S) was waking up from sleep when the lid was closed, and draining a ton of battery, evetually leading to a shutdown. [16376] Could this be related to your issue? [16377] I found out what was going on by looking at journalctl, you can check man journalctl to see the filtering options
+[END R3429]
+
+[R3430 C 2023-01-04 parent=R3429 speaker=1]
+BODY:
+[16378] Don't think so. [16379] When I turn the laptop back on the battery level is close to where it should be. [16380] Also I can just leave the laptop on and it won't shut down until the battery is actually low.
+[END R3430]
+
+[R3431 C 2023-01-04 parent=R3430 speaker=4]
+BODY:
+[16381] Ok so it's not related to the issue I had. [16382] I'd still recommend you look at journalctl since it can be invaluable to solving these types of issues
+[END R3431]
+
+[R3432 C 2023-11-09 parent=UNSPECIFIED speaker=5]
+BODY:
+[16383] Did you fixed it? [16384] I am having the same problem i think, i configure my laptop to mem_sleep_default=deep and now everytime my lap wakes from sleep it reboots after a minute to be exact, it justs kinda like raw reboot, the one pcs performs when you press the button
+[END R3432]
+
+[R3433 C 2023-11-09 parent=R3432 speaker=1]
+BODY:
+[16385] Look at the edit at the top of my post. [16386] Changing the type of suspend worked for me. [16387] I don't use the laptop heavily so I can't comment on the impact on battery life or anything.
+[END R3433]
+
+[R3434 C 2024-10-06 parent=R3432 speaker=3]
+BODY:
+[16388] did you solved the problem?
+[END R3434]
+
+[R3435 C 2025-02-24 parent=R3434 speaker=5]
+BODY:
+[16389] Nope, didnt manage to solve it. [16390] Now I have windows and the same problem persists so it must have to do something with the firmware.
+[END R3435]
+
+[R3558 C 2025-02-24 parent=R3435 speaker=3]
+BODY:
+[16884] nah bruh , did you ever replaced your laptop battery or using third party battery? [16885] actually i solved it on hardware level.
+[END R3558]
+
+[R3436 C 2023-01-05 parent=MISSING:t1_j2vi5kc speaker=1]
+BODY:
+[16391] That does not sound good. [16392] Do we need to stick with actual Linux laptops to have a good ol' S3 standby?
+[END R3436]
+
+[R3437 C 2023-01-05 parent=MISSING:t1_j2vpmwc speaker=1]
+BODY:
+[16393] s2idle [deep]
+    
+      [16394] What is that file?
+[END R3437]
+
+[R3438 C 2023-01-04 parent=MISSING:t1_j2vpmwc speaker=6]
+BODY:
+[16395] That also depends on the firmware/bios, recently laptop manufacturers have removed support for S3 sleep in favour of Modern Standby (called s2idle on linux iirc).
+    
+      [16396] Source: Have a recent laptop on which I had to enable S3 sleep using BIOS injection and now it suspends perfectly.
+[END R3438]
+
+[R3559 C 2023-01-04 parent=R3438 speaker=7]
+BODY:
+[16886] Source: Have a recent laptop on which I had to enable S3 sleep using BIOS injection and now it suspends perfectly.
+    
+    
+      [16887] For anyone wanting to do this, ensure the S3 Implementation in the firmware is proper. [16888] If the laptop is part of a Linux program of a well-regarded laptop line (ThnkPad, Latitude, Elitebook or Linux-specific resellers like System76), and S3 is hidden, it's hidden because it's broken, not out of evil. [16889] Modern hardware supports S3 state less and less, and, if the laptop has proper Linux support, S3 disabled means engineers at that OEM determined the current S3 implementation is not ready for daily use and is more broken than s0ix.
+    
+      [16890] I also did a DSTD override on a Huawei Matebook 16 I then returned to bring back S3, all I got was audoi completely breaking and falling off the bus after resume from S3... [16891] On r/AMDLaptops, the example laptop that was used by the person who wrote the new, popular guide to bring back S3, a current gen Yoga, counts lid open/close actions and power button actuations improperly with S3, so you need to use it with gloves because an incorrect sequence of actions actually causes you to suspend and immediatley resume the laptop when you close the lid and put it away.
+    
+      [16892] Example: this year's ThinkPad T lineup
+/r/AMDLaptops/
+[END R3559]
+
+[R3439 C 2023-01-04 parent=MISSING:t1_j2vpmwc speaker=7]
+BODY:
+[16397] S3 is not available anymore on many, many modern laptops. [16398] if ACPI does not expose the sleep state, Linux will default to s2idle. [16399] Even my 2022 Linux-certified ThinkPad, a device that is widely recommended in laptop threads on this sub (and for good reason, the Linux experience is as good as current hardware gets), has gone this route. [16400] The few couple years before this (and some laptpos this year), it was about shipping broken S3 sleep implementations that you would have to disable and revert to s0ix in BIOS, Lenovo eventually upgraded the BIOS to get rid of the broken S3 sleep functionality that would almost never work right and well-implemented s0ix is better than buggy S3. [16401] With new fixed s0ix, I can leave the pc standby overnight, lose my 4-5% of battery due to the pc not really being sleeping, but it will resume.
+    
+      [16402] Newer hardware in general - the latest CPUs (that you actually want, 2 to 3 year old systems miss out on several vast improvements) don't support this way properly (I know the spec sheet says yes, empirical testing says no), as do not many peripherals, audio cards, touchpads et cetera.
+    
+      [16403] TLDR: Microsoft broke sleep industry-wide and the problem is too widespread now. [16404] We have to resort to using suspend-then-hibernate or just power off when it's going to stay off for days and curse Microsoft for this. [16405] Your pick between this and buying older hardware with much worse performance and efficiency - something has got to give.
+[16406] https://imgur.com/a/Al6XPHZ
+[END R3439]
+
+=== THREAD t3_1hy6cpj | root=R3562 ===
+
+[R3562 P 2025-01-10 parent=- speaker=1]
+TITLE: [16897] What does the Suspend/Sleep mode does in Linux regarding power consumption
+BODY:
+[16898] I am using Fedora Silverblue 41 with a Dell XPS 9350 with the Lunar Lake CPU. [16899] In order to maximize the battery usage, I have been measuring the power consumption with a usb-c power meter connected directly to the usb-c port in the laptop, in different operating modes to understand it's behavior.
+    
+      [16900] Always in idle mode, with the screen on, it consumes around 2-5w depending on the brightness of the LCD/IPS screen, when the display turns off after some idle time, it will go down to around 1-2w, then, after 15min minutes idle, it will automatically enter suspend mode and the power consumption will go to around 0.2w.
+    
+      [16901] Is the CPU really in suspend mode? [16902] I don't understand why the power consumption is not reduced even more, with this power consumption the battery will die in couple of days in suspend mode, on Apple laptops it goes to close to 0w, maybe they way Intel build it's CPUs Suspend or Sleep mode behaves differently? [16903] Or is this a Linux approach to Suspend mode? [16904] I haven't measured Windows, so I don't have that point of view, knowing that this laptop was meant to be used with Windows, any feedback or clarification will be appreciated, thanks
+[END R3562]
+
+[R3563 C 2025-01-10 parent=UNSPECIFIED speaker=2]
+BODY:
+[16905] https://wiki.archlinux.org/title/Power_management/Suspend_and_hibernate is a nice starting point to dig into this topic, your system is intel so you can use the S0ix self test tool mentioned in 3. [16906] Changing suspend method too
+    
+      [16907] Also do you mind using hibernation instead of suspend? [16908] By design the power consumption will be literally zero with hibernation
+https://wiki.archlinux.org/title/Power_management/Suspend_and_hibernate
+[END R3563]
+
+[R3564 C 2025-01-10 parent=R3563 speaker=1]
+BODY:
+[16909] Agree, hibernation would be ideal, but I am using secure boot and an immutable os, those are incompatible with hibernation, thanks for the information
+[END R3564]
+
+[R3565 C 2025-01-11 parent=UNSPECIFIED speaker=3]
+BODY:
+[16910] usb-c power meter connected directly to the usb-c port
+    
+    
+      [16911] That will not present an accurate picture of the systems total power usage. [16912] It is telling you what power is present at the USB interface.
+    
+      [16913] S0idle does not mean the CPU is shut down.
+[END R3565]
+
+[R3566 C 2025-01-11 parent=R3565 speaker=1]
+BODY:
+[16914] I forgot to mention, is not any usb-c port, is the PD port that’s connected to the ac adapter, all the power coming into the laptop is through this port
+[END R3566]
+
+[R3567 C 2025-01-11 parent=R3566 speaker=3]
+BODY:
+[16915] Even that probably isn't accurate.
+    
+      [16916] There's a Battery Management System that draws power while attached to AC.
+[END R3567]
+
+[R3568 C 2025-01-10 parent=UNSPECIFIED speaker=4]
+BODY:
+[16917] My laptop consumes ~0.3W by my calculations in sleep mode so this seems about right
+[END R3568]
+
+[R3569 C 2025-01-10 parent=UNSPECIFIED speaker=5]
+BODY:
+[16918] Are you sure that the Apple readouts are correct?
+    
+      [16919] I ask because I know for sure (I did gear box control software) that the rpm meter in some Porsches is deliberately incorrect at high RPMs because customers complained that the car would go into the red zone if they stomped the accelerator in low gear. [16920] DUH, of course it does! [16921] It’s a sports car! [16922] It goes deep into the red zone for up to ten seconds before it shifts. [16923] That’s perfectly within the spec. [16924] Don’t try to outsmart the engineers! [16925] … But try to sell this to some customers. [16926] The richer they are, …
+[END R3569]
+
+=== THREAD t3_1ihmki9 | root=R3466 ===
+
+[R3466 P 2025-02-04 parent=- speaker=1]
+TITLE: [16534] Is it a good idea to use suspend/hibernate all the time and never shut down my laptop?
+BODY:
+[16535] Can it cause any damage in long term? [16536] As far as I know the only drawbacks to using suspend is a bit of battery usage, and apparently hybrid sleep mode automatically switch to hibernate on low battery
+[END R3466]
+
+[R3467 C 2025-02-04 parent=UNSPECIFIED speaker=2]
+BODY:
+[16537] No, it shouldn't be aproblem. [16538] All my machines are configured to hibernate, and I tend to reboot only when there are kenel security updates.
+    
+      [16539] In my main workstation, where I build and use my hand compiled kernel from git, it mainly hibernates every day and reboot just between stable kernel tags.
+[END R3467]
+
+[R3468 C 2025-02-04 parent=UNSPECIFIED speaker=3]
+BODY:
+[16540] Linux is particularly resilient to never being rebooted, and if you have Livepatch, you don't even need to reboot for a kernel update.
+    
+      [16541] So, it should be fine. [16542] You certainly won't damage anything, although using suspend (instead of hibernate) all the time will potentially shorten the lifespan of some hardware.
+    
+      [16543] However, rebooting does force a reset on the RAM and associated caches. [16544] It's probably a good idea to power down completely every so often. [16545] If you have a modern machine, the boot-up time is so quick that it won't make much of a difference anyway.
+[END R3468]
+
+[R3469 C 2025-02-04 parent=UNSPECIFIED speaker=4]
+BODY:
+[16546] Shouldn't be a problem, though IMO if your boot times are under 30s you should just power down properly, it's still a bit better than hibernation
+[END R3469]
+
+[R3470 C 2026-01-24 parent=R3469 speaker=5]
+BODY:
+[16547] I don't mind rebooting but in daily practice I tend to hybrid suspend because that way I can just continue everything where I left off.
+    
+      [16548] I don't always want to close everything down for the day and if I need to reboot I will do it when I want to
+[END R3470]
+
+[R3471 C 2025-02-04 parent=UNSPECIFIED speaker=6]
+BODY:
+[16549] Nah, been doing exactly that almost 20 years. [16550] Rebooting after kernel update is when I get around to rebooting.
+[END R3471]
+
+[R3472 C 2025-02-05 parent=UNSPECIFIED speaker=7]
+BODY:
+[16551] My desktop sleeps 2200 to 0559 every day - no problems. [16552] The only issue with a laptop would come if it failed to wake up and switch to hibernate - if it worries you, and you'll be off for a while, then you can always just save a session and shut it down.
+[END R3472]
+
+[R3473 C 2025-02-05 parent=UNSPECIFIED speaker=8]
+BODY:
+[16553] I never reboot or shut down any of my computers, regardless of OS. [16554] Except when it's required because of updates and such of course, otherwise they stay running or suspended, and has done so for 25 years.
+[END R3473]
+
+[R3474 C 2025-02-05 parent=UNSPECIFIED speaker=9]
+BODY:
+[16555] It will not cause any damage, so you don't need to worry about that.
+    
+      [16556] However, you should reboot once in a while. [16557] Some system updates like the kernel need a reboot to take effect (there are ways around this, but not worth it for home use). [16558] Turning a machine off and on again is also known to resolve some problems, so it's not to be scoffed at.
+    
+      [16559] I reboot my desktop about once a month, just to ensure that all the security updates are applied. [16560] Other than that it's always sleep mode.
+[END R3474]
+
+[R3475 C 2025-02-05 parent=UNSPECIFIED speaker=10]
+BODY:
+[16561] No issues
+    
+      [16562] Modern laptops however don't always support S3 (suspend-to-RAM), as windows has been pushing for S0iX (software sleep) since win8 and a lot of manufacturers have obliged - Linux can do S0iX, but is less good at this atm (Bluetooth wake doesn't work etc.)
+    
+      [16563] S4 (hibernate) is also often disabled by some distros as default (Debian) - due to the perceived security risk (hibernation file not encrypted)
+[END R3475]
+
+=== THREAD t3_1o8497r | root=R3652 ===
+
+[R3652 P 2025-10-16 parent=- speaker=1]
+TITLE: [17213] Suspend and battery drain, but not if screen turned off..
+BODY:
+[17214] I noticed in my laptop, if I manually suspend Ubuntu Gnome session and then close the lid, and when I open the laptop, battery drained like 5%+. [17215] But if I simply close the lid without suspending it first, battery doesn't drain even 1%, it stays at 100%. [17216] Why is that? [17217] Any downside of just closing the lid?
+[END R3652]
+
+[R3653 C 2025-10-16 parent=UNSPECIFIED speaker=2]
+BODY:
+[17218] I don't have Ubuntu on a laptop so I can't quickly check, but my guess is that you're confusing suspend to RAM and hibernate, and that when you close the lid your system probably hibernates, but won't/can't hibernate if you have already suspended it.
+[END R3653]
+
+[R3654 C 2025-10-16 parent=R3653 speaker=1]
+BODY:
+[17219] Ok, claude.ai says it's supending to RAM, not hibernating..whatever, I'll use the lid close action..
+[END R3654]
+
+[R3655 C 2025-10-16 parent=R3654 speaker=2]
+BODY:
+[17220] Claude is probably correct, b/c it's the default. [17221] It was stupid of me to assume that you have played with the system and configure hibernate. [17222] You would also need swap parition or file which is approx 2x the size of your RAM. [17223] You can check /etc/systemd/logind.conf and look for the value set for HandleLidSwitch. [17224] For hibernate it's HandleLidSwitch=hibernate
+    
+      [17225] I'm assuming hibernate is enabled but check the /etc/default/grub and see if the  resume parameter is set:
+    
+      [17226] GRUB_CMDLINE_LINUX_DEFAULT="quiet splash resume=UUID=<swap-uuid>"
+    
+      [17227] If you have a file what's Ubuntu's defaul, then it's a bit more work I think. [17228] I haven't done this in a while. [17229] I have too much RAM for hibernate to be able to work reliably, and I don't use laptops unless I have to (for work).
+[END R3655]
+
+[R3748 C 2025-10-16 parent=R3655 speaker=1]
+BODY:
+[17561] Claude did mak  Me check a few. [17562] Things.. [17563] Handlelidswitch is suspend.. [17564] And grub doesn't have resume swap uuid..
+[END R3748]
+
+[R3656 C 2025-10-16 parent=R3653 speaker=1]
+BODY:
+[17230] How do I check if it's hibernates, if I close the lid?
+[END R3656]
+
+[R3657 C 2025-10-17 parent=R3656 speaker=3]
+BODY:
+[17231] In the power manager I think there's a setting like "when I close the lid" and some options like "do nothing", "hibernate", "shut down" etc.
+[END R3657]
+
+[R3749 C 2025-10-17 parent=R3657 speaker=1]
+BODY:
+[17565] none is present..
+[END R3749]
+
+[R3658 C 2025-10-16 parent=UNSPECIFIED speaker=3]
+BODY:
+[17232] No I do that all the time.
+[END R3658]
+
+=== THREAD t3_1ifc2z1 | root=R3443 ===
+
+[R3443 P 2025-02-01 parent=- speaker=1]
+TITLE: [16456] whats your battery lifetime in suspend?
+BODY:
+[16457] i've been daily driving a macbook m1 for 3 years now by accident.
+    
+      [16458] whenever i need to quickly pick up some laptop to walk somewhere, my lenovo t14s  is empty, and my macbook isnt, so eventually i just stopped bothering.
+    
+      [16459] the macbook will last about a week with lid closed, the lenovo roughly half a day. [16460] i was wondering, is that maybe an AMD problem, or maybe its a problem with this specific model.
+    
+      [16461] whats everyone elses experience?
+[END R3443]
+
+[R3444 C 2025-02-01 parent=UNSPECIFIED speaker=2]
+BODY:
+[16462] In my xps 15 9550 when the battery was good it would last me several days. [16463] The issue is that it destroys the battery over time. [16464] I recently changed the default to hibernate instead. [16465] Really nice.
+[END R3444]
+
+[R3445 C 2025-02-02 parent=R3444 speaker=1]
+BODY:
+[16466] heard good things about XPS but their latest 13" model has a touchbar instead of keys so thats a huge no
+[END R3445]
+
+[R3446 C 2025-02-01 parent=UNSPECIFIED speaker=3]
+BODY:
+[16467] I'm not sure exactly, but my best guess is that my Lenovo X1 Carbon 11th gen lasts about 3-4 days on suspend. [16468] It might be as long as a week for all I know. [16469] I never specifically paid attention to it. [16470] It definitely lasts much longer than half a day.
+[END R3446]
+
+[R3447 C 2025-02-02 parent=R3446 speaker=1]
+BODY:
+[16471] thats intel right?
+[END R3447]
+
+[R3448 C 2025-02-02 parent=R3447 speaker=3]
+BODY:
+[16472] All X1 Carbons ever made are Intel.
+[END R3448]
+
+[R3449 C 2025-02-01 parent=UNSPECIFIED speaker=4]
+BODY:
+[16473] I have a T550 and a X1carbon 3rd gen that last week's! [16474] No shit. [16475] And that's how they were when I got them used. [16476] Color me astounded. [16477] I'm sure they aren't original, but I don't care to check.
+[END R3449]
+
+[R3450 C 2025-02-02 parent=MISSING:t1_mait6yx speaker=1]
+BODY:
+[16478] runtime is a different story and hugely depends on usage,thats why i asked hibernate. [16479] it should (i think) not depend on anything but kernel compatbility
+[END R3450]
+
+[R3451 C 2025-02-02 parent=UNSPECIFIED speaker=5]
+BODY:
+[16480] Probably a week, but depends on the model I've had a few thinkpads. [16481] I was having a P1 drain very quickly but I went into BIOS and there was actually a sleep mode setting with a Windows and a Linux option. [16482] Changing it to Linux helped dramatically.
+[END R3451]
+
+[R3452 C 2025-02-02 parent=UNSPECIFIED speaker=6]
+BODY:
+[16483] Is it an AMD gen 1? [16484] Those are very buggy on suspend. [16485] Try to set the bios to "windows"suspend mode, and make sure you've got the latest version, they fixed it quite a bit.
+[END R3452]
+
+[R3453 C 2025-02-02 parent=UNSPECIFIED speaker=7]
+BODY:
+[16486] Upstream kernel, firmware, and mesa. [16487] Debian Sid or Debian Stable + Backports.
+[END R3453]
+
+[R3561 C 2025-02-02 parent=MISSING:t1_majauo7 speaker=1]
+BODY:
+[16894] Interesting! [16895] How does that work? [16896] Given that CPU is stopped in hibernate
+[END R3561]
+
+=== THREAD t3_1giujnf | root=R3401 ===
+
+[R3401 P 2024-11-03 parent=- speaker=1]
+TITLE: [16179] What is a normal power draw for a "suspended" laptop? [16180] What is yours like?
+BODY:
+[16181] I have a Thinkpad L14 Gen 3 with 16GB RAM running Debian 12 and I'm running TLP, but I'm interested in this question in general too:
+    
+      [16182] What's a normal power draw for a reasonably modern laptop while it is in the "suspend" state?
+    
+      [16183] And is there much of a difference between "suspend" as activated by Linux and as activated by Windows?
+    
+      [16184] In googling I've seen some pretty bad answers to this question. [16185] For instance, if the draw was really 5w (a number I've seen thrown around), then my machine would be nearly dead by morning if I hit suspend and didn't plug it in, and that's just not the case. [16186] Based loosely on the last 24-ish hours during which I left it suspended and not plugged in (91% now versus 99% when I closed it), with a 62wh battery, the drain can't be much more than 62/100*9 = 5.58 wh consumed over 24 hours = a tiny 0.23W.
+    
+      [16187] Sure enough, this quality post suggests my numbers are in the ballpark, but maybe unrealistically good, since I'm doing even better than the 0.33W reported here for suspend mode:
+    
+      [16188] https://community.frame.work/t/impact-of-ram-density-on-suspend-power-consumption/57664
+    
+      [16189] I upgraded my battery recently, so there's a chance my OS is a little confused about where 99% really starts and ends.
+    
+      [16190] Because I normally plug in my computer every night, I don't think about this issue every day, but I'm currently on the third and final cycle of the recommended "charge to 100%, drain to 5%" housewarming procedure for the new larger battery, so I'm paying much more attention than usual.
+    
+      [16191] What's been your experience?
+[END R3401]
+
+[R3402 C 2024-11-03 parent=MISSING:t1_lv862ud speaker=1]
+BODY:
+[16192] Yeah I think this misinformation comes from people who didn't bother to read past the normal, in-use power draw of RAM which does tend to be 5W.
+[END R3402]
+
+[R3403 C 2025-10-24 parent=UNSPECIFIED speaker=2]
+BODY:
+[16193] Random fact for someone to see. [16194] MacBook Air m4 at brightness 4 only draws 1.7watts watching YouTube with sound on safari. [16195] This is why I left windows simply the efficiency. [16196] Windows will NEVER get their shit together.
+[END R3403]
+
+[R3404 C 2025-10-24 parent=R3403 speaker=1]
+BODY:
+[16197] Ha! [16198] In fairness I hear that Microsoft Surface devices are quite efficient when running Windows. [16199] Which makes sense because, like Apple, they get to control the hardware for once. [16200] Running Linux on a Surface is less efficient although I get the impression Microsofties might be low-key involved in some of the driver support.
+[END R3404]
+
+[R3405 C 2024-11-04 parent=UNSPECIFIED speaker=3]
+BODY:
+[16201] Sadly, Suspend is terrible on Linux compare to Windows and MacOS. [16202] I walked around this issue and make a service for forcing Air Plane Mode when Suspend.
+[END R3405]
+
+[R3406 C 2024-11-04 parent=R3405 speaker=1]
+BODY:
+[16203] Interesting. [16204] 0.2w doesn't seem so bad, but this is a Thinkpad, and Thinkpads and Linux are pretty tight.
+[END R3406]
+
+[R3407 C 2024-11-04 parent=R3406 speaker=3]
+BODY:
+[16205] yeah. [16206] I meant I was using Macbook Pro M3, and the battery is way more damn good. [16207] But overall, Thinkpad with Linux is fine.
+[END R3407]
+
+[R3556 C 2024-11-04 parent=R3407 speaker=1]
+BODY:
+[16879] Haha yes. [16880] I bought this Thinkpad which is about the same size as the 14" macbook pro I was assigned for work, and that was kind of a mistake because instead of having a sort of awesome little unicorn of a machine for personal use, I now have a worse version of my work computer... [16881] but, it's growing on me quite a lot. [16882] Mostly because of Debian and the ability to do stuff like replacing the battery with a bigger one easily.
+[END R3556]
+
+[R3408 C 2024-11-03 parent=UNSPECIFIED speaker=4]
+BODY:
+[16208] Suspended, as in the 'pm-suspend' state, should be close to nothing, just keeps the RAM and some very minimal bus alive so you can press a button to wake it.
+    
+      [16209] An idle computer would obviously use more, disks are spinning and the CPU is awake.
+    
+      [16210] Actual numbers though will vary, you'll need to measure the wattage with something on the power cable for your own use. [16211] If you know how much your battery holds, charge your laptop up fully, disconnect from mains and put it in suspend state, then watch for when the  power LED stops blinking.
+[END R3408]
+
+[R3409 C 2024-11-04 parent=UNSPECIFIED speaker=5]
+BODY:
+[16212] I tested this, and many other power draw numbers, once. [16213] My laptop, in exactly 7 hours, drained very nearly 4.9 Wh, or 0.7W per hour. [16214] This is S3 (Suspend-to-RAM) on a modern gaming laptop with 16 GB of DDR5.
+    
+      [16215] Another fun statistic I tested was that the difference in power draw between the monitor being at 60 Hz and being at 144 Hz (while active) was just under 0.6W no matter the brightness.
+[END R3409]
+
+[R3410 C 2024-11-04 parent=UNSPECIFIED speaker=6]
+BODY:
+[16216] 3-4% battery drop overnight on my t480s on linux
+[END R3410]
+
+=== THREAD t3_1yiwnnt | root=R3800 ===
+
+[R3800 P 2026-12-12 parent=- speaker=1]
+TITLE: [17756] How to suspend Debian system?
+BODY:
+[17757] EDIT: Solved it! [17758] I needed to install the "xfce4-screensaver" package if I wanted my system to lock when I suspend. [17759] If you don't need to lock the system upon suspension, disable it in the power manager settings and voila!
+    
+      [17760] Hello everyone!
+    
+      [17761] I've been on Linux for 4 years, and on Debian for 3. [17762] I have been recently having issues with system suspension ever since I reinstalled Debian with sysVinit as my init system rather than systemd.
+    
+      [17763] My laptop does have official Linux support (ThinkPad X13 Gen 1 AMD) and suspend was working fine when I tested Ubuntu, OpenSuSE Leap, and Debian (with systemd), so I do not think this is a hardware issue.
+    
+      [17764] The system refuses to suspend even if I click "Exit" on XFCE's applications menu and click "suspend" from there, or click the power button on my computer, or close the lid of my computer. [17765] The screen goes black when I close the lid, but when I open the lid again, I am met with a "none of the screen locking features were responding" popup.
+    
+      [17766] Can somebody please help me? [17767] Thank you in advance.
+    
+      [17768] SPECS:
+    
+      [17769] Computer: Lenovo ThinkPad X13 Gen 1 AMD (Ryzen Pro 7 4750U, 1x16 GB DDR4-3200MHz RAM, 1 TB M.2 NVMe SSD)
+    
+      [17770] OS: Debian 13.8 "Trixie" Stable, init system is sysVinit (not systemd)
+[END R3800]
+
+[R3801 C 2026-12-12 parent=UNSPECIFIED speaker=2]
+BODY:
+[17771] Do you have 16GB of swap ?
+[END R3801]
+
+[R3802 C 2026-12-12 parent=R3801 speaker=1]
+BODY:
+[17772] Hi! [17773] Yes I do :-)
+[END R3802]
+
+[R3803 C 2026-12-12 parent=R3802 speaker=2]
+BODY:
+[17774] Did you install elogind ?
+[END R3803]
+
+[R3943 C 2026-12-12 parent=R3803 speaker=1]
+BODY:
+[18224] Yup! [18225] The wiki advised me to do so, so I installed elogind! [18226] :-)
+[END R3943]
+
+[R3804 C 2026-12-12 parent=R3802 speaker=3]
+BODY:
+[17775] You only really need that much swap for full hibernation, since standard suspend just keeps your session in RAM. [17776] I learned that the hard way after wasting an entire Saturday resizing partitions on my laptop just to troubleshoot a missing screen locker. [17777] Still, 16GB of swap is great insurance for when I get reckless with browser tabs
+[END R3804]
+
+[R3942 C 2026-12-12 parent=R3804 speaker=1]
+BODY:
+[18222] Okie thank you for the information! [18223] I have hibernate enabled as well (when the power drops low), so that's why I have 16 GB of swap space :-D
+[END R3942]
+
+[R3805 C 2026-12-12 parent=R3801 speaker=1]
+BODY:
+[17778] Here is my fastfetch, I do see 16 GB of swap space :-)
+https://cf.preview.redd.it/how-to-suspend-debian-system-v0-7u5bk4f2l27i1.png?width=993&format=png&auto=webp&s=d4119da28218c7ecb22aa191e6e3ae52a3351b69
+[END R3805]
+
+=== THREAD t3_1r287hn | root=R3678 ===
+
+[R3678 P 2026-02-11 parent=- speaker=1]
+TITLE: [17307] My laptop suspend not working on Linux
+BODY:
+[17308] Hi everyone,
+    
+      [17309] I just bought an ASUS TUF Gaming F16 (2024) with a Core i5-210H and RTX 4050 because I want to learn programming and use Linux properly.
+    
+      [17310] The problem is that suspend doesn’t work at all. [17311] When I close the lid and open it again, the screen stays completely black. [17312] I’ve tried Fedora, Linux Mint, Ubuntu, and Manjaro, switching the GPU between “dGPU only” and “on-demand,” but nothing helped.
+    
+      [17313] I even read the Arch Wiki documentation and tried some solutions I found here on r/linux4noobs and r/Linux , but I still couldn’t get it to work. [17314] I spent all night yesterday trying to fix it, reading guides, asking ChatGPT, and testing things, but I still have almost no idea what I’m doing. [17315] I’m very new to Linux and really need some guidance.
+    
+      [17316] I’m willing to try any distro or solution, as long as the suspend problem can be fixed.
+    
+      [17317] Someone help me pls...
+[END R3678]
+
+[R3679 C 2026-02-11 parent=UNSPECIFIED speaker=2]
+BODY:
+[17318] Deactivate suspend completely in systemd and use hibernate instead
+[END R3679]
+
+[R3680 C 2026-02-12 parent=R3679 speaker=1]
+BODY:
+[17319] You were like an angel to me. [17320] I’ve been trying to fix this since last night.
+[END R3680]
+
+[R3681 C 2026-02-12 parent=R3680 speaker=2]
+BODY:
+[17321] Hehe you are welcome <3
+[END R3681]
+
+[R3682 C 2026-02-11 parent=UNSPECIFIED speaker=3]
+BODY:
+[17322] For me was nvidia drivers too, for some reason if I let plex media server running it just don’t suspend, just crush the system
+[END R3682]
+
+[R3683 C 2026-02-12 parent=UNSPECIFIED speaker=4]
+BODY:
+[17323] Try alt f7 ? [17324] if that does not work, nuoveau is the only thing left
+[END R3683]
+
+[R3684 C 2026-02-11 parent=UNSPECIFIED speaker=5]
+BODY:
+[17325] nvidia.... [17326] deal with it.
+[END R3684]
+
+[R3685 C 2026-02-11 parent=R3684 speaker=6]
+BODY:
+[17327] it's not nvidia. [17328] it's buggy/incompatible bios.
+[END R3685]
+
+[R3686 C 2026-02-11 parent=UNSPECIFIED speaker=6]
+BODY:
+[17329] Check that your bios is up to date,
+[END R3686]
+
+[R3687 C 2026-02-11 parent=UNSPECIFIED speaker=7]
+BODY:
+[17330] The problem is with the proprietary Nvidia drivers. [17331] I advise you to check if it works with the FOSS Nouveau drivers (it may not solve the issue, since your GPU is pretty recent).
+    
+      [17332] Nvidia has been aware of this issue for about three years if not more. [17333] They had introduced some setting in their proprietary drivers that would enable the GPU to preserve the memory allocations upon switching the power states, but I've never seen if it actually solved the issue for someone — it didn't for me either.
+    
+      [17334] They released the 590.48.01 version of their proprietary driver. [17335] Maybe they've fixed the issue there (I doubt it, but please still try).
+    
+      [17336] You can open a ticket on their developers forum, maybe they'll help you there.
+[17337] https://forums.developer.nvidia.com
+[END R3687]
+
+[R3688 C 2026-02-11 parent=R3687 speaker=6]
+BODY:
+[17338] The problem is with the proprietary Nvidia drivers
+    
+    
+      [17339] this is not the problem. [17340] the problem is buggy/incompatible bios.
+[END R3688]
+
+=== THREAD t3_1cj9vei | root=R3538 ===
+
+[R3538 P 2024-05-03 parent=- speaker=1]
+TITLE: [16810] Laptop with instant on and 2-3 days of standby on battery
+BODY:
+[16811] Hi all,
+    
+      [16812] I am searching for a laptop with at least 2-3 days of standby on battery and (almost) "instant on". [16813] I really don't care if this is achieved through S1-S3 or S0ix (or however M$ calls it :) ).
+    
+      [16814] It will be good if it has at least 13" monitor, but not more than 15".
+    
+      [16815] I am comfortable with any Linux distro, but prefer Fedora, OpenSuSE or Arch.
+    
+      [16816] I am hoping to hear your experiences.
+    
+      [16817] BR, EF
+[END R3538]
+
+[R3539 C 2024-05-03 parent=UNSPECIFIED speaker=2]
+BODY:
+[16818] My M1 Macbook Air running Fedora fits that bill perfectly.
+[END R3539]
+
+[R3540 C 2024-05-03 parent=R3539 speaker=3]
+BODY:
+[16819] ditto. [16820] $649 at best buy or $699 at Walmart right now. [16821] It's not as fast at booting from a cold boot as my System76 Lemur Pro (2020 model) that has coreboot, but it's a fast machine, has phenomenal battery life, and the screen and speakers are much more premium.
+[END R3540]
+
+[R3541 C 2024-05-05 parent=MISSING:t1_l2im291 speaker=1]
+BODY:
+[16822] u/Worth-Paper-360 there is the Asahi page [1] (scroll to bottom) which states what works. [16823] The only thing, which bothers me is the missing microphone, but I saw that it's being worked upon [2], so it should come out in the near future.
+    
+      [16824] [1] https://asahilinux.org/fedora/[2] https://github.com/AsahiLinux/m1n1/pull/381
+/user/Worth-Paper-360/
+https://asahilinux.org/fedora/
+https://github.com/AsahiLinux/m1n1/pull/381
+[END R3541]
+
+[R3542 C 2024-05-06 parent=MISSING:t1_l2im291 speaker=3]
+BODY:
+[16825] At first I was so skeptical, I saw so much negative publicity about the progress of Linux but I was overcome with curiosity so I installed Fedora. [16826] Works fine for my workflow. [16827] I seem to have a preference for running MacOS for the fingerprint sensor.
+[END R3542]
+
+[R3543 C 2024-05-07 parent=MISSING:t1_l2gqsdo speaker=4]
+BODY:
+[16828] Really? [16829] OP said 2-3 days in standby. [16830] Even my 2019 Dell Latitude manages that, easily. [16831] Waking from suspend is also almost instant (not precisely, but maybe a second or two at most, usually the screen is on by the time I finished opening the lid).
+[END R3543]
+
+[R3544 C 2024-05-03 parent=UNSPECIFIED speaker=5]
+BODY:
+[16832] Lenovo 9i 2-in-1 gen 9 fits your description quite well and has a huge ass battery.
+    
+      [16833] I have arch running on it and it handles being in standby or powered off for several days quite nicely
+[END R3544]
+
+[R3546 C 2024-05-04 parent=R3544 speaker=6]
+BODY:
+[16838] Does everything work well on it with Linux? [16839] I was looking at ThinkPads because of their rep for Linux compatibility, but I'd love to have other options.
+[END R3546]
+
+[R3547 C 2024-05-04 parent=R3546 speaker=5]
+BODY:
+[16840] Surprisingly yes. [16841] Even the auto orientation (I'm using KDE, plasma 6, wayland) and support for the pen + gestures in krita etc. [16842] works out of the box.The only thing is the finger print reader, but if you care it can be fixed easily. [16843] Another user described his experience with the device here: https://github.com/JimmyJichi/yoga-9-14imh9-linux
+    
+      [16844] The bass speaker issue is already resolved in the current arch kernels.
+    
+      [16845] About other distros: The internet says that ubuntu and debian (non testing) don't ship drivers for bluetooth and/or wifi yet but you won't encounter that with arch based distros.
+    
+      [16846] As a Bonus: the hardware also perfectly runs waydroid with the zen kernel so that I can use the clips studio paint ansdroid app for creative work.
+    
+      [16847] I have also been looking at the Thinkpad X1 2-in-1 but it is too expensive compared to this device, has inferior battery and the display sucks for creative work.
+    
+      [16848] I am very happy with the device and also the keyboard.
+[16849] https://github.com/JimmyJichi/yoga-9-14imh9-linux
+[END R3547]
+
+[R3659 C 2024-05-04 parent=R3547 speaker=6]
+BODY:
+[17233] Sweet, thank you.
+[END R3659]
+
+[R3545 C 2024-05-05 parent=MISSING:t1_l2m51ln speaker=1]
+BODY:
+[16834] Yes, u/Gythrim , I would also like to hear that. [16835] I was reading reviews about it the other day and some of them mention "poor battery life". [16836] Well, they're using Win, so I believe that Linux is doing better, but some numbers (if you happen to have observed them) would be nice.
+[16837] /user/Gythrim/
+[END R3545]
+
+[R3660 C 2024-05-05 parent=R3545 speaker=5]
+BODY:
+[17234] With the 4k screen @60hz @70-80% brightness and balanced power settings I tend to get 7-8h of battery out of it writing academic papers and doing research via browser.
+    
+      [17235] But I always have a power bank with me anyhow which can push the laptop from 20% to 80% within half an hour.
+[END R3660]
+
+=== THREAD t3_y5ncc0 | root=R3604 ===
+
+[R3604 P 2022-10-16 parent=- speaker=1]
+TITLE: [17060] Automatically suspend/hibernate your computer on critically low battery
+BODY:
+[17061] I had a few "accidents" when my ThinkPad X1 Extreme ran out of battery, effectively causing permanent damage to its full charge capacity. [17062] I could not find a simple-enough way to suspend/hibernate my computer automatically before it happened again, so I wrote a small program with Common Lisp.
+    
+      [17063] I'm bad with names, so I called it power-guard. [17064] It's still a work in progress, but I pretty much have a working solution.
+    
+      [17065] Your valuable feedback is highly appreciated.
+    
+      [17066] PS: I'm still open to more standardized ways of doing it.
+    
+      [17067] EDIT: I don't use a fully-fledged Desktop Environment or even a Display Server. [17068] The system just boots at the console, and I start my i3wm using startx indirectly through a custom script.
+[END R3604]
+
+[R3605 C 2022-10-16 parent=UNSPECIFIED speaker=2]
+BODY:
+[17069] Iirc most power management applications that come with desktop environments do this, for example in kde's power settings screen below
+    
+      [17070] https://userbase.kde.org/images.userbase/thumb/2/2a/PowerDevil2.png/1000px-PowerDevil2.png
+https://userbase.kde.org/images.userbase/thumb/2/2a/PowerDevil2.png/1000px-PowerDevil2.png
+[END R3605]
+
+[R3606 C 2022-10-16 parent=R3605 speaker=1]
+BODY:
+[17071] That's right, but I don't use a DE, which I forgot to mention in my post (updated it now). [17072] I'm sure if you'd use something like KDE, Gnome, XFCE, or even something as lightweight as LXQT, you'll never have this problem.
+[END R3606]
+
+[R3607 C 2022-10-16 parent=R3606 speaker=2]
+BODY:
+[17073] If you're using a wm you can install xfce's power manager and use it if you'd like as well.
+[END R3607]
+
+[R3746 C 2022-10-16 parent=R3607 speaker=1]
+BODY:
+[17556] I do have XFCE installed as a backup graphical environment, but I don't remember what was the last time I even started it. [17557] Good idea though.
+[END R3746]
+
+[R3608 C 2022-10-16 parent=UNSPECIFIED speaker=3]
+BODY:
+[17074] On KDE plasma it's two click away :D
+[END R3608]
+
+[R3609 C 2022-10-16 parent=R3608 speaker=1]
+BODY:
+[17075] Agreed. [17076] I just don't use Desktop Environments anymore and have switched to a tiling Window Manager for several years now. [17077] It started with me trying to avoid a computer mouse (due to my Carpal Tunnel Syndrome), but then I also got addicted to speed. [17078] I still love KDE, more so XFCE, but I figured there's no going back now. [17079] As a matter of fact, sometimes I drop back to the TTY and work from within my Emacs there.
+[END R3609]
+
+[R3610 C 2022-10-16 parent=UNSPECIFIED speaker=4]
+BODY:
+[17080] So you reinvented upower? [17081] It is standardized by freedesktop and used in many desktop environments. [17082] However at least your solution does not depend on dbus, which is good.
+[17083] https://upower.freedesktop.org
+[END R3610]
+
+[R3611 C 2022-10-17 parent=R3610 speaker=1]
+BODY:
+[17084] I did come across it, but that was a lot. [17085] I'm sure it's great, but I wanted to have a solution for a very specific use case and was also hoping I could play around with Common Lisp a little bit more, so there I am. [17086] Currently, I'm trying to make it more seamless to install/use/update/uninstall, and also trying to run tests on the few computers I have.
+    
+      [17087] A big reveal was when I ran it on my Dell Precision T3600 desktop, where it has no battery. [17088] With that scenario handled, I'm sure there are a hundred more coming my way. [17089] If nothing, I'll learn a few things on the way, and who knows fall back to upower? [17090] :)
+[END R3611]
+
+[R3612 C 2022-11-18 parent=R3611 speaker=5]
+BODY:
+[17091] you did really well. [17092] while upower is the 'standard' ... [17093] it has a lot of shortcomings too, that core devs aren't open to have addressed, even when users provide pull/merge requests to that effect. [17094] I'll definitely give power-guard a spin
+[END R3612]
+
+[R3747 C 2022-11-18 parent=R3612 speaker=1]
+BODY:
+[17558] Thanks for your kind words! [17559] I'm flattered. [17560] 😛
+[END R3747]
+
+[R3613 C 2022-10-16 parent=UNSPECIFIED speaker=6]
+BODY:
+[17095] effectively causing permanent damage to its full charge capacity
+    
+    
+      [17096] Does this actually cause permanent damage to the full charge capacity?
+[END R3613]
+
+[R3614 C 2022-10-16 parent=R3613 speaker=1]
+BODY:
+[17097] I had to learn it the hard way too. [17098] I used to think only over-charging was what deteriorated a battery's life, but as it turns out when the battery runs out, it causes over-discharging in a way that it cannot be reversed again. [17099] So you lose a percentage or two. [17100] In my case, I lost over 10% in just a couple of instances.
+[END R3614]
+
+[R3615 C 2022-10-17 parent=R3613 speaker=7]
+BODY:
+[17101] Yes, deep discharging li ion batteries leads to permanent damage to the battery.
+    
+      
+      [17102] When discharged below its safe low voltage (exact number different between manufacturers) some of the copper in the anode copper current collector (a part of the battery) can dissolve into the electrolyte. [17103] The copper ions (atoms?) then in turn can stick on to the anode during charging by chemical reduction and cause dendrites. [17104] The dendrites might cause a short circuit inside the battery.
+    
+    
+      [17105] Electronics Stack exchange
+https://electronics.stackexchange.com/questions/164103/if-li-ion-battery-is-deeply-discharged-is-it-harmful-for-it-to-remain-in-this-s#164178
+[END R3615]
+
+[R3616 C 2022-10-16 parent=UNSPECIFIED speaker=8]
+BODY:
+[17106] Mint does this by default I believe
+[END R3616]
+
+[R3617 C 2022-10-16 parent=R3616 speaker=1]
+BODY:
+[17107] It's probably Cinnamon that does it. [17108] I may be wrong.
+[END R3617]
+
+[R3618 C 2022-10-16 parent=R3617 speaker=8]
+BODY:
+[17109] I use cinnamon yes
+[END R3618]
+
+=== THREAD t3_1xd7lgt | root=R3327 ===
+
+[R3327 P 2026-10-23 parent=- speaker=1]
+TITLE: [15986] Linux on Laptops: 20 Years Later, Suspend Is Still Broken
+BODY:
+[15987] I’d like to understand what lies at the root of this obsession with Linux.
+    
+      [15988] Search Reddit for “PC won’t wake up from suspend on Linux” and you’ll find hundreds of posts and unanswered questions, with people who may not know much about the subject (and there’s absolutely nothing wrong with that) handing out advice about how switching from one distro to another will supposedly fix the problem.
+    
+      [15989] The reality is that this issue has been around for 20 years, and Linux has been terrible on laptops for just as long.
+    
+      [15990] Now, I understand that for some people this isn’t a dealbreaker, but personally, having to worry every single time about whether my PC will wake up from suspend, and potentially having to perform a hard reset and lose everything I was working on, isn’t exactly appealing.
+    
+      [15991] And yet, even today, I still have to read people claiming that Linux is superior to Windows on desktop PCs.
+    
+      [15992] Come on, guys, let’s be a little more honest. [15993] Linux is a compromise, and often one that comes at the expense of the full potential your hardware could deliver under Windows.
+[END R3327]
+
+[R3328 C 2026-10-23 parent=UNSPECIFIED speaker=2]
+BODY:
+[15994] They like to blame manufacturers for this, but it's along the lines of it being power inneficient too. [15995] -What to expect for 'free'.
+[END R3328]
+
+[R3329 C 2026-10-23 parent=R3328 speaker=1]
+BODY:
+[15996] lol so true
+[END R3329]
+
+[R3330 C 2026-10-23 parent=UNSPECIFIED speaker=3]
+BODY:
+[15997] imo as someone who handles a ton of documents and deadlines everyday, consistent hibernation and sleep functions are like the backbone of my workflow, like it's just so convenient and useful to not have to worry about reopening all the tabs, all the documents, apps when I travel around.
+    
+      [15998] desktop lignux at it yet again, proving that it is a joke of OSes.
+[END R3330]
+
+[R3331 C 2026-10-23 parent=R3330 speaker=1]
+BODY:
+[15999] idem lol i can't use a pc that can't sleep
+[END R3331]
+
+[R3332 C 2026-10-23 parent=UNSPECIFIED speaker=4]
+BODY:
+[16000] Only laptop that behaved decently with linux that I have tried was a Thinkpad. [16001] Still it's linux and trackpad sucks even if it works plus all the rest.
+    
+      [16002] Working suspend is not going to make people switch anyway.
+[END R3332]
+
+[R3333 C 2026-10-23 parent=MISSING:t1_19rj0i8ga4zcz speaker=4]
+BODY:
+[16003] My wife had this.
+[16004] https://preview.redd.it/linux-on-laptops-20-years-later-suspend-is-still-broken-v0-1tk57tczy6xh1.jpeg?width=4032&format=pjpg&auto=webp&s=8e5dcafeccd6f55a3682fb76763156acead14676
+[END R3333]
+
+[R3464 C 2026-10-23 parent=R3333 speaker=5]
+BODY:
+[16530] I had it as well. [16531] These were really good.
+[END R3464]
+
+[R3334 C 2026-10-23 parent=UNSPECIFIED speaker=6]
+BODY:
+[16005] Sloppinux still can't switch between integrated and separate gpu, what are we even talking about?
+[END R3334]
+
+[R3335 C 2026-10-23 parent=UNSPECIFIED speaker=7]
+BODY:
+[16006] Everyone knows loonix loons hate the environment. [16007] That's why you have to disable all power saving states or your machine crashes instantly. [16008] Also Richard Stallman invented ai
+[END R3335]
+
+[R3336 C 2026-10-24 parent=UNSPECIFIED speaker=8]
+BODY:
+[16009] That's what you get for choosing a cheap OS
+[END R3336]
+
+[R3337 C 2026-10-23 parent=MISSING:t1_19rj0kd4kfmyr speaker=1]
+BODY:
+[16010] on linux is 98%, on windows no
+[END R3337]
+
+[R3338 C 2026-10-23 parent=MISSING:t1_19rj35egecidd speaker=2]
+BODY:
+[16011] Issues with Windows or a specific hardware? [16012] It's not flawless on Windows but for most it's at least usable.  [16013] Enabling the borked Linux implementation by default is irresponsible.
+[END R3338]
+
+[R3339 C 2026-10-23 parent=R3338 speaker=9]
+BODY:
+[16014] True. [16015] I've also had some problems with Windows, but overall it has proved to be far more usable than anything Linux has to offer.
+[END R3339]
+
+[R3340 C 2026-10-23 parent=MISSING:t1_19rj35egecidd speaker=3]
+BODY:
+[16016] issues with sleep and hibernation? [16017] or some specific windows specific issue that is unrelated to the topic at all?
+[END R3340]
+
+[R3341 C 2026-10-23 parent=MISSING:t1_19riyl3ahq22t speaker=1]
+BODY:
+[16018] Sorry bro but still can't understand the benefit of using linux on desktop or laptop since everything works not properly good, battery management is worse than windows, and is a fact, gaming? [16019] Worse than windows, seriously, a part,from being communist or against microsft, what's the point?
+[END R3341]
+
+[R3342 C 2026-10-23 parent=R3341 speaker=4]
+BODY:
+[16020] "My bicycle is freedom because it's open source unlike your bicycle". [16021] The "arguments" are purely political and/or ideological.
+    
+      [16022] Many of these people are also big hypocrites because they can talk about all the freedoms and what not but at the same time use all other corporate, closed source tech around their lives, drive closed source cars, buy food in ALDI, etc.,
+[END R3342]
+
+[R3343 C 2026-10-23 parent=MISSING:t1_19rjf75v1u8zp speaker=1]
+BODY:
+[16023] Placebo effect, but 1 thing is real openoffice is a bit more fluid, that's it
+[END R3343]
+
+=== THREAD t3_1fnkhca | root=MISSING ===
+
+[R3619 C 2024-09-23 parent=UNSPECIFIED speaker=1]
+BODY:
+[17110] I will totally try this.  [17111] But can you share the negative of doing this?
+[END R3619]
+
+[R3620 C 2024-09-23 parent=UNSPECIFIED speaker=2]
+BODY:
+[17112] Did you try these : https://www.reddit.com/r/archlinux/s/cgzRJakGu2 ? [17113] I was under the impression that amd_pstate_epp with power save governor was the most efficient governor with the less loss in performance, and you can fine tune it with EPP settings (which should be set by power profile daemon). [17114] Anyway, all machine are different, so if it works for you that's great !
+[17115] https://www.reddit.com/r/archlinux/s/cgzRJakGu2
+[END R3620]
+
+[R3621 C 2024-09-23 parent=UNSPECIFIED speaker=3]
+BODY:
+[17116] Is this a Linux problem?   [17117] Windows is constantly changing the cpu speed and parking processors based on load.  [17118] Doesn't Linux do this by default?
+[END R3621]
+
+[R3622 C 2024-09-24 parent=UNSPECIFIED speaker=4]
+BODY:
+[17119] Do you know a way to improve battery life in standby?
+[END R3622]
+
+[R3623 C 2024-09-23 parent=UNSPECIFIED speaker=5]
+BODY:
+[17120] Haven't tried setting a hard cap on CPU frequency yet. [17121] Perhaps I'll give that a go on my 8845hs. [17122] My experience is that out of the configs without a hard cap, the one that uses the least power is amd_pstate=passive scaling driver combined with conservative scaling governor.
+[END R3623]
+
+[R3624 C 2024-09-23 parent=UNSPECIFIED speaker=6]
+BODY:
+[17123] i was considering doing this but didn’t realize how big the savings were! [17124] so far i’ve dropped from 2.5 watts idle to 2 watts idle and 11.5 watts to 7.5 watts streaming youtube using other tlp settings. [17125] gpu clocks are next on the chopping block if this works out.
+    
+      [17126] update: alas i don’t think i can limit clocks, only play with the scaling.
+[END R3624]
+
+[R3625 C 2024-09-24 parent=UNSPECIFIED speaker=7]
+BODY:
+[17127] Basically underclocking.  [17128] Anyway to drop your voltage?  [17129] With a slower clock, you can drop your required voltage.  [17130] What about slowing down ram frequency?
+[END R3625]
+
+[R3626 C 2024-09-28 parent=UNSPECIFIED speaker=8]
+BODY:
+[17131] All that works good on intel platform, but I recommend you to use ryzenadjWith that software you can limit temperature and power limit, which is more harmonic for Ryzen I think, and as a result the system will slow down a clock speed.
+[17132] https://github.com/FlyGoat/RyzenAdj
+[END R3626]
+
+[R3627 C 2024-09-24 parent=MISSING:t1_lokm6cr speaker=9]
+BODY:
+[17133] My old i3 5th gen had options for conservative and the other ones. [17134] My newer i5 8th gen and i7 11th gen only have powersave and performance (running fedora btw, but even other distros it was still the same). [17135] Any idea why? [17136] Could it be the intel p state driver?
+[END R3627]
+
+[R3628 C 2024-09-24 parent=MISSING:t1_lokm6cr speaker=7]
+BODY:
+[17137] Hurry up and sleep vs slow and steady have been alternating views for awhile.   [17138] One is dominate for a decade and then switches.  [17139] I'd be interested in knowing the silicon level changes that cause one to favored.
+[END R3628]
+
+=== THREAD t3_1shs3d7 | root=R2829 ===
+
+[R2829 P 2026-04-10 parent=- speaker=1]
+TITLE: [13404] help with migration process/flow
+BODY:
+[13405] Hi everyone. [13406] I've been running mint 21.3 for awhile and recently moved to 22.3. [13407] Everything is working well. [13408] However, a friend is getting rid of his older gaming pc for all the newest hardware. [13409] I have an opportunity to get substantially better hardware for free. [13410] Here's where my conundrum lies - how do I move to his desktop with the least amount of interruption.
+    
+      [13411] my pc:
+    
+        
+      
+      [13412] mint 22.3 installed on ssd1
+    
+    
+      
+      [13413] windows 10 installed on ssd2 (used for itunes to get music on/off phone - massgrave updates)
+    
+    
+      
+      [13414] spare hdd for storage
+    
+    
+      
+      [13415] his pc:
+    
+        
+      
+      [13416] windows 10 installed on ssd1
+    
+    
+      
+      [13417] spare hdd for storage
+    
+    
+      
+      [13418] my assumptions:
+    
+        
+      
+      [13419] I probably can't just pull my mint drive and put it in his machine and expect it to boot
+    
+    
+      
+      [13420] I probably can't just pull my windows ssd and put it in his machine and expect it to boot
+    
+    
+      
+      [13421] any drive i remount into his pc (mint or windows) probably needs a fresh install if i want it to work with his hardware
+    
+    
+      
+      [13422] I think what i need to do is buy a new ssd to mount in his pc and do a fresh install of mint, then massgrave his windows install. [13423] then move my storage hdd to his machine. [13424] but then i'm left with my current mint install on a perfectly good ssd and that feels like a waste.
+    
+    
+      
+      [13425] any ideas would be appreciated to make it a relatively painless process
+    
+      [13426] *edit - added some words
+[END R2829]
+
+[R2830 C 2026-04-10 parent=UNSPECIFIED speaker=2]
+BODY:
+[13427] That is a lot of assumptions. [13428] I don't think there really is anything stopping you. [13429] You may have to install some new driver for it to work properly and Windows may be a bit mad in the change of hardware, but will accept it.
+[END R2830]
+
+[R2831 C 2026-04-10 parent=R2830 speaker=1]
+BODY:
+[13430] so you think it's possible that booting from my mint drive in his pc would just sorta see the hardware changes and load what it needs?
+[END R2831]
+
+[R2832 C 2026-04-10 parent=R2831 speaker=2]
+BODY:
+[13431] Yeah. [13432] It got all the basic stuff for every hardware.
+    
+      [13433] You may have to go into the driver innstaller to get WiFi working and to get good performance for certain grafic cards.
+    
+      [13434] Just make sure the bios is set up correctly and I think it shuld get the boot loader and load Linux.
+[END R2832]
+
+[R2923 C 2026-04-10 parent=R2832 speaker=1]
+BODY:
+[13905] huh, that sounds much more promising than i was assuming. [13906] thank you!
+[END R2923]
+
+[R2833 C 2026-04-10 parent=UNSPECIFIED speaker=3]
+BODY:
+[13435] I probably can't just pull my mint drive and put it in his machine and expect it to boot
+    
+    
+      [13436] Yes it probably will, and you lose nothing by trying. [13437] If the firmware doesn't find grub you may need to re-install grub (use boot-repair on your install stick). [13438] Windows no, will complain about licence and probably missing drivers.
+[END R2833]

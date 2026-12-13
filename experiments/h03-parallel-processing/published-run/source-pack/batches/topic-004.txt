@@ -1,0 +1,1486 @@
+
+=== THREAD t3_1yjcc45 | root=R0424 ===
+
+[R0424 P 2026-12-12 parent=- speaker=1]
+TITLE: [2188] Studying to switch to Linux
+BODY:
+[2189] Hi, how’s it going? [2190] I’m doing some research before switching to Linux; it’ll be my first time installing a distro and diving into this world on my own. [2191] I’m currently considering Ubuntu, Mint, and possibly Debian. [2192] I’m somewhat familiar with Ubuntu since it’s used on the computers at my university.
+    
+      [2193] My reasons for switching to Linux: I’m studying data science, and I think Linux will bring me closer to the world of programming (my professors also recommend it, though I’m doing this out of curiosity rather than just because they suggested it). [2194] Also, my laptop is running very slowly.
+    
+      [2195] Things I regularly use: a Wacom tablet, a generic mouse I picked up a while back, and Obsidian. [2196] As for games, I only have Mindustry, but I don’t play much since my laptop can’t really handle it.
+    
+      [2197] Here are my specs:
+    
+      [2198] Processor: Intel(R) Core(TM) i3-1005G1 CPU @ 1.20 GHz (1.19 GHz)
+    
+      [2199] Installed RAM: 8.00 GB (7.75 GB usable)
+    
+      [2200] Graphics card: Intel(R) UHD Graphics (128 MB)
+    
+      [2201] Storage: 195 GB used out of 932 GB
+    
+      [2202] System type: 64-bit operating system, x64-based processor
+    
+      [2203] I know that part of the fun is finding a distro that suits you, and that there’s plenty of information online, but I’d also like to hear some opinions regarding my specific situation. [2204] Looking ahead—and although I am currently studying something related to programming—I honestly don’t know very much yet; however, I’ve developed a strong interest in the subject this year. [2205] I don’t have much knowledge about hardware components, so I would welcome some advice on what I might do down the line regarding my current setup. [2206] Since you likely know much more than I do, I would be grateful for any recommendations you could offer.
+    
+      [2207] Thanks in advance for reading; I look forward to reading your responses.
+[END R0424]
+
+[R0425 C 2026-12-12 parent=UNSPECIFIED speaker=2]
+BODY:
+[2208] I'll share the advice I was given when I wanted to "try Linux" the first time:
+    
+      [2209] "test-drive" some different Distro's and Desktop Environments with a "Live" version before installing to get a better feel for what you actually want.
+    
+        
+      
+      [2210] No risk, no install required.  [2211] Runs off the USB stick.
+    
+    
+      
+      [2212] How to "test-drive"?
+    
+        
+      
+      [2213] Try different distro/DE combos over at DistroSea (web based)
+    
+    
+      
+      [2214] You might want to consider a Ventoy Stick
+    
+    
+      
+      [2215] Ventoy Tutorial on youtube by the ExplainingComputers channel.
+    
+    
+      
+      [2216] a Virtual Machine can also be a good "dip your toe" method.
+    
+    
+      
+      [2217] Where to find Linux  Live-USB images to test drive? [2218] (no install required)
+    
+        
+      
+      [2219] https://linuxmint.com/download.php
+    
+    
+      
+      [2220] https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/?C=S;O=D
+    
+    
+      
+      [2221] There are MANY other options - perhaps some other's will link their suggestions.
+    
+      [2222] Feel free to ask questions after reviewing the links.
+    
+      [2223] Come to the Dark Side, we have cookies!
+[2224] https://wiki.debian.org/DesktopEnvironment
+https://distrosea.com/select/debian/
+https://www.ventoy.net/en/index.html
+https://www.youtube.com/watch?v=-7APoZzNPyU
+https://en.wikipedia.org/wiki/Live_USB
+https://linuxmint.com/download.php
+https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/?C=S;O=D
+[END R0425]
+
+[R0426 C 2026-12-12 parent=UNSPECIFIED speaker=3]
+BODY:
+[2225] "Ubuntu, Mint, and possibly Debian."
+    
+      [2226] Download all their ISO and copy to single Ventoy-formatted USB and run them in trial mode without installing to get familiar with them. [2227] They're all very similar underneath with just variations in DE/GUI. [2228] I do like the icons in Mint. [2229] But they all can be customised with different themes/skinz.
+[END R0426]
+
+[R0427 C 2026-12-12 parent=UNSPECIFIED speaker=4]
+BODY:
+[2230] Most people do not understand what a distro even is and will give you bad advice.  [2231] A distro is not just what comes pre-installed or the themes it comes with; and you can't just visually look at a distro or 'test drive' it for a few days to really understand the distro.
+    
+      [2232] Instead, a distro is mainly about the packaging and maintenance of the software in its main repositories, especially for core OS software rather than apps.
+    
+      [2233] As an example, let's take a look at the 3 'distros' you listed and how they are related to one another.
+    
+      [2234] Debian is an upstream distro that prioritizes stability and open source software.  [2235] This is their philosophy.  [2236] "Stability" doesn't necessarily mean it won't crash...'not crashing' is a goal for every software anyway.  [2237] Instead, "stability" in this context means it won't introduce major breaking changes (like moving from Windows 10 to 11; or macOS Tahoe to Golden Gate; or the latest Android or iOS).
+    
+      [2238] The way Debian does this is every 2 years, they pick a version of major components (like Linux kernel version 7.0); and they keep that version of Debian on this for the next 5 years, while applying security patches and bug fixes to Linux kernel 7.0 (eg. [2239] 7.0.1, 7.0.2, etc).  [2240] Usually, a new Debian is released around August or September of odd-numbered years.
+    
+      [2241] Debian also sticks to FOSS software; so if you want proprietary OS software like codecs or drivers, you need to use community-maintained software repositories.
+    
+      [2242] That's Debian.
+    
+      [2243] Ubuntu LTS is based on Debian.  [2244] It is designed to be a more reliable Debian with a better support structure, reliable enough for corporate environments.  [2245] So for example while Debian tries to release every 2 years, Ubuntu commits that in April of every even-numbered year, there will be a new major version.
+    
+      [2246] Every 2 years, the Ubuntu LTS team takes a copy of an early development version of Debian and freezes it and then begins independently maintaining all of it (applying their own patches) and taking full ownership.  [2247] They also add their own utilities (like a GUI driver installer); and they also maintain proprietary software like codecs and drivers
+    
+      [2248] This can be important if you want to do any data science:  Ubuntu officially maintains nvidia's CUDA and AMD's rocm (/openCL); while Debian does not--Debian falls back to the community to provide these.
+    
+      [2249] Ubuntu also has an additional unique system of 'mini hosted repositories' called "PPA's" that used to be more useful years ago.  [2250] But these aren't as important today in 2026 because we have a lot of other packaging formats that solve this problem better.
+    
+      [2251] Linux Mint is not a full distro, unlike Debian or Ubuntu.  [2252] Instead, it is a small add-on repository on top of Ubuntu LTS, mainly to add a customized theme and an older desktop environment they call 'Cinnamon' (which itself was a spinoff of a now much older version of gnome).  [2253] Mint only maintains around 0.25% of the software it includes; while around 99.75% comes directly from Ubuntu (on Ubuntu servers) and Debian.  [2254] It's also delayed and has not modernized by today's standards.  [2255] See my comment(s) here:  https://www.reddit.com/r/linuxmint/s/kLiTcz3F2B
+    
+      [2256] My recommendation for you would probably be Debian.  [2257] Primarily because you will probably not need CUDA or rocm (and you have an Intel GPU anyway).  [2258] If not, Ubuntu LTS would be fine if you want a more predictable schedule. [2259] (And currently, Ubuntu is more modern than Debian, though this alternates every year).  [2260] I would not recommend Mint at all--see the link for why.
+[2261] https://www.debian.org/doc/manuals/project-history/manifesto.en.html#why-is-debian
+https://www.reddit.com/r/linuxmint/s/kLiTcz3F2B
+[END R0427]
+
+[R0428 C 2026-12-13 parent=R0427 speaker=5]
+BODY:
+[2262] This is the best explanation I’ve seen so far here concerning distros.
+    
+      [2263] To be fair, I think mint does a pretty good job at achieving the goal it sets out to, but it shouldn’t be the default first Linux distro people try to make it sometimes. [2264] Gnome is more stable than Cinnamon, yes, but Cinnamon is still more than stable/secure enough for the average user. [2265] In fact, I’ve spent a decent chunk of time daily driving both Cinnamon and KDE Plasma across a variety of Debian/Ubuntu based distros and found Cinnamon to be the more stable of the two despite KDE being far more widely used, although it had a lot less features/customization. [2266] Mint is great for when you want something that works and is all setup right out of the box in a way that doesn’t require much of any existing Linux knowledge. [2267] Debian requires a decent bit more setup/tweaking depending on your hardware but as you mentioned is more stable/secure.
+    
+      [2268] As with most things regarding Linux, one isn’t necessarily better than the other, although one may be the better option for a larger number of users.
+[END R0428]
+
+[R0429 C 2026-12-13 parent=R0428 speaker=4]
+BODY:
+[2269] I think mint does a pretty good job at achieving the goal it sets out to
+    
+    
+      [2270] I don't.
+    
+      [2271] I think it did briefly, maybe 15 years ago.  [2272] But now, it's 2026 and things have changed quite a bit.
+    
+      [2273] Linux Mint actually began 20 years ago as a guide for how to customize Ubuntu LTS (which itself was designed to be a usable desktop), with a handful of things in mind:  proprietary codecs that people would need to play back videos, drivers so their graphics would work, a desktop layout similar to Windows, and a minty-green theme to make it look visually brilliant.  [2274] These specific things I listed were quite literally Mint's focus areas.  [2275] And so ultimately, these specific things were meant to add up to be a simple transition for Windows users.
+    
+      [2276] So let's look at these specifics:
+    Proprietary codecs
+      20 years ago, these could be a pain to install, so Mint would automatically install these.  [2277] But 10 years ago, Mint stopped automatically installing these:  https://www.reddit.com/r/linux/comments/4ifb86/linux_mint_no_longer_installing_media_codecs_by/
+    
+      [2278] So for the past 10 years, Mint adopted the exact same method as its upstream Ubuntu LTS: offering people an opt-in to install the codecs.  [2279] In fact, Mint doesn't even package or maintain any of these codecs itself:  it just provides a semantic meta package that points to other codec packages in the Ubuntu repositories.
+    
+      [2280] And pretty much every distro out there has a similar, easy 'unofficial' official way / community repository to install these.  [2281] Eg. [2282] Fedora has RPMFusion, Arch has AUR, Debian has non-free, etc.
+    
+      [2283] So codecs are really no longer a differentiator.  [2284] And they're really not even something that Mint provides--it's just from Ubuntu.  [2285] Except since Mint is heavily delayed after Ubuntu LTS, Mint does this worse, with older packages.
+    [2286] Drivers
+      20 years ago, drivers were more of a mess and immature on Linux than they are today.  [2287] For example AMD graphics cards:  back then the open source graphics driver sucked and users had to do complicated things to get the proprietary driver to work; while today, the open source driver is actually the official AMD driver and is automatically included as a part of the Linux kernel.
+    
+      [2288] So back then, Mint tried to make this easy, just like with codecs.
+    
+      [2289] But so did Ubuntu.  [2290] In fact, here it is in Ubuntu 7.04 (from April of 2007).Even scroll down and take a look at the date on this file: https://commons.wikimedia.org/wiki/File:Ubuntu_Feisty_Fawn_Restricted_Drivers.png
+    
+      [2291] ie. [2292] Ubuntu packaged these into .deb, hosted them in their repositories, and even made a gtk-based GUI to make things simple for users.  [2293] Mint acutally just used these Ubuntu GUI's; and even if you look at Mint's drivers & codecs GUIs today, you can trace them back to now-ancient Ubuntu versions that they came from.
+    
+      [2294] For example, here is Ubuntu's drivers manager in version 14.04 (from 12 years ago):
+    
+      [2295] https://i.sstatic.net/CV4K8.png
+    
+      [2296] ...and here is the latest Linux Mint's:
+    
+      [2297] https://www.fosslinux.com/wp-content/uploads/2026/11/linux-mint-driver-manager-nvidia-tesla-t4.png
+    
+      [2298] Note any similarities...?
+    
+      [2299] So as with most things, it turns out that the latest driver dialog in Linux Mint isn't actually from Mint--it's a gtk3 dialog that Ubuntu made over a decade ago, that Mint just themed and has been reusing since.
+    
+      [2300] And so once again:  this hasn't been a differentiator in almost 20 years.  [2301] And not only that, most other distros are similar, with their own repos and methods (just like with codecs).
+    
+      [2302] However, as of Ubuntu 26.04 LTS (starting 8 months ago), Ubuntu now is one of the very few distros that officially packages and maintains advanced proprietary drivers, such as nvidia CUDA:
+    
+      [2303] https://documentation.ubuntu.com/release-notes/26.04/summary-for-lts-users/#nvidia-drivers
+    
+      [2304] and AMD rocm:
+    
+      [2305] https://documentation.ubuntu.com/release-notes/26.04/summary-for-lts-users/#the-amd-rocm-libraries-are-now-available
+    
+      [2306] ...and since Mint is so far behind Ubuntu LTS, as of today, Mint still does not have these drivers.  [2307] And Mint will not maintain these--they'll rely on Ubuntu's repositories; and this is where dependency mismanagement can come into play.
+    
+      [2308] So Mint is objectively worse than Ubuntu and many other distros for certain drivers.
+    [2309] Desktop Layout & visual brilliance
+      I'm going to merge these related topics.  [2310] When Mint first launched in 2006, it was just a theme on top of...KDE, and was based on Kubuntu.  [2311] But it didn't like Ubuntu's brown theme and wanted a "fresher" green theme.  [2312] So it was literally just a green theme on a customized KDE layout designed to feel similar to Windows 7, specifically to make things easier for Windows users.  [2313] (Note:  "Windows user" is not synonymous with "beginner.")
+    
+      [2314] However, lots of things have changed since then.
+    
+      [2315] Long story short: since Ubuntu was officially using gnome and gtk toolkits rather than KDE, Mint switched to gnome and just themed gnome and its layout, since any DE is heavily customizable (including gnome).  [2316] But then gnome did some major changes, so Mint forked the older gnome it was using and created its own shell "Cinnamon," while using gnome's gtk3 toolkit.  [2317] And in the ~15 years since, Mint has been trying to maintain this layout and theme and toolkit, with an ancient and no longer maintained external architecture.  [2318] Like gtk3:  Gnome stopped using this in like 2020; and gtk3 has been stuck on version 3.24 since 2018; and it's full of bugs and limitations.  [2319] Because gtk4 is the current version.
+    
+      [2320] But unlike 20 years ago, today's Windows users aren't Windows 7 users:  they're Windows 10 or Windows 11 users.  [2321] And Windows 10 and 11 have changes to layout and are much more visually impressive (and performant) than Mint.
+    
+      [2322] And Cinnamon today--which is still based on now-buggy gtk3 that doesn't even support gpu acceleration--is objectively 'worse' in both functionality and performance than either gnome or KDE plasma.  [2323] As my link above shows.
+    [2324] So that's why I don't agree.
+      [2325] I don't think that in 2026, Mint does a good job at achieving the goals it set out to achieve.  [2326] A lot of what people think about Mint to this day is just decades-outdated branding that has stuck to Mint through an echo-chamber of noobs and lazy "use Mint for beginners" advice, when it doesn't even still really apply today.
+    
+      [2327] I'd go so far as to say Mint is worse at its goals than even the upstream distro Ubuntu LTS (or Kubuntu LTS).  [2328] Because even if for some reason you wanted to use Cinnamon, Ubuntu Cinnamon--which is the same distro as Ubuntu LTS--is much more mature and recent and reliable than Linux Mint.
+    
+      [2329] Because note that Ubuntu Cinnamon is based on Ubuntu 26.04 LTS with all of those above bells & whistles but without the added complexities and dependencies.  [2330] Meanwhile, the latest Linux Mint is currently (still) based around the now 2.5-year-old Ubuntu 24.04.  [2331] And it's already been like this for 9 months; and when the next Mint comes out, it will have a higher (and riskier) maintenance burden, as I describe in the link in my previous post.
+[2332] https://www.reddit.com/r/linux/comments/4ifb86/linux_mint_no_longer_installing_media_codecs_by/
+https://commons.wikimedia.org/wiki/File:Ubuntu_Feisty_Fawn_Restricted_Drivers.png
+https://i.sstatic.net/CV4K8.png
+https://www.fosslinux.com/wp-content/uploads/2026/11/linux-mint-driver-manager-nvidia-tesla-t4.png
+https://documentation.ubuntu.com/release-notes/26.04/summary-for-lts-users/#nvidia-drivers
+https://documentation.ubuntu.com/release-notes/26.04/summary-for-lts-users/#the-amd-rocm-libraries-are-now-available
+https://ubuntucinnamon.org/
+[END R0429]
+
+[R0594 C 2026-12-13 parent=R0429 speaker=5]
+BODY:
+[2976] >Ubuntu 26.04 LTS (starting 8 months ago), now is one of the very few distros that officially packages and maintains advanced proprietary drivers
+    
+      [2977] I actually was not aware of this, admittedly it’s been a little over a year since I’ve used an up to date version of Ubuntu.
+    
+      [2978] At the end of the day, of course Mint is going to be behind Ubuntu LTS, it’s a community driven distro, it has no where near the development power as a corporate backed titan like Ubuntu and therefore is naturally going to struggle to keep up. [2979] Otherwise I think we can both agree that Cinnamon is dated and is in desperate need of an overhaul in more ways than one.
+    
+      [2980] When I say Mint is successful in its goal, I mean it is successful in being the most user friendly distro. [2981] Using flatpak over snap, prioritizing config via GUI and prompting driver install at startup, etc. [2982] You can hand someone who’s never even heard of Linux a live USB and they’d be able to install it and use it for months without ever touching the terminal.
+    
+      [2983] Yes, Ubuntu LTS is objectively better in every other way. [2984] Yes, anything Mint does different can easily be done in Ubuntu LTS with a bit of configuration. [2985] Anyone who cares about that isn’t using Mint, because that’s not its purpose.
+    
+      [2986] That’s why I have absolutely no reason to ever touch a machine with Mint. [2987] It’s also the same reason why I wouldn’t recommend Mint to a beginner, it’s not a good representation of what Linux actually is/can be and it teaches you nothing about the capability of your own system.
+[END R0594]
+
+[R0430 C 2026-12-12 parent=UNSPECIFIED speaker=6]
+BODY:
+[2333] MX Linux.  [2334] It's user friendly but still leaves the deeper parts of Linux exposed, it's stable - built on Debian, and great for lower resource devices.  [2335] It's tailor made for your circumstances.
+[END R0430]
+
+[R0431 C 2026-12-12 parent=UNSPECIFIED speaker=7]
+BODY:
+[2336] Im fine thank you for asking, just abit sleepy.
+[END R0431]
+
+[R0432 C 2026-12-12 parent=UNSPECIFIED speaker=8]
+BODY:
+[2337] Try the migration page in our wiki! [2338] We also have some migration tips in our sticky.
+    
+      [2339] Try this search for more information on this topic.
+    
+      [2340] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [2341] :)
+    
+      [2342] Comments, questions or suggestions regarding this autoresponse? [2343] Please send them here.
+    
+      [2344] I am a bot, and this action was performed automatically. [2345] Please contact the moderators of this subreddit if you have any questions or concerns.
+[2346] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R0432]
+
+[R0433 C 2026-12-12 parent=UNSPECIFIED speaker=9]
+BODY:
+[2347] Debian. [2348] That system will handle it fine. [2349] I have a MacBook Air with 8 GB running debian with KDE and it cranks along really well. [2350] I would suggest an 8 GB swap file when you set things up; that will make things even smoother.
+    
+      [2351] Somewhere down the road, you can add more RAM and, when prices are better, get a bigger drive or SSD. [2352] Or just save some money and get a better system in the future. [2353] For your current needs, that will get you going just fine.
+[END R0433]
+
+[R0434 C 2026-12-12 parent=UNSPECIFIED speaker=10]
+BODY:
+[2354] Think of it as analogous to the choice of launcher app when installing Android. [2355] The different distros and DE's are just different skins but the OS is what matters. [2356] I'd start with the Ubuntu family and branch out from there.
+[END R0434]
+
+[R0435 C 2026-12-12 parent=UNSPECIFIED speaker=11]
+BODY:
+[2357] I have an old laptop like that, I installed debian 13 KDE, very lightweight ram usage (1,4 or 1,5 gb ram at idle). [2358] Download the live kde iso from debian official website, use balena etcher to burn the iso on a spare usb drive. [2359] Debian supports secure boot, so don't worry about it. [2360] You have intel gpu and cpu, so everything will be installed easily in 15 minutes.
+    
+      [2361] Install gufw for the firewall and timeshift in case you need snapshots of the system. [2362] You can find them in discover app center, right next to the start menu.
+    
+      [2363] After you installed debian with the live installer calamares, you'll have to do some things if you want a gaming machine and universal apps.
+    
+      [2364] If you're fine with just classic deb packages, that's ok, but I'll leave you all the instructions in case you want to play  games and enjoy the stability of debian with modern apps.
+    
+      [2365] For particular modern packages you can install flatpaks with 3 official commands from their website:
+    
+      [2366] sudo apt install flatpak plasma-discover-backend-flatpak
+    
+      [2367] flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+    
+      [2368] sudo reboot
+    
+      [2369] Enable contrib non-free repository for i386 architecture steam and proprietary drivers:
+    
+      [2370] sudo nano /etc/apt/sources.list
+    
+      [2371] Put the words contrib non-free in every debian mirror, like this: main contrib non-free non-free-firmware
+    
+      [2372] use this example: deb http://deb.debian.org/debian trixie main contrib non-free non-free-firmware
+    
+      [2373] Once you changed every mirror with 3 words contrib non-free, save and exit with ctrl O and ctrl X.
+    
+      [2374] sudo apt update
+    
+      [2375] sudo dpkg --add-architecture i386
+    
+      [2376] sudo apt update && sudo apt install steam-installer
+    
+      [2377] Download proton plus and heroic launcher from discover app center, so you'll have proton layers for different types of games (GE, cachyos and dawn winery, very important for f2p titles). [2378] Heroic is very important to install and launch your offline gog games.
+    
+      [2379] Install all the apps that you need for your daily life, like these:
+    
+      [2380] sudo apt install vlc mangohud curl wine wget gedit vim kcalc kdenlive krita gimp inkscape stellarium htop btop fastfetch clamav rkhunter chirp cmus ranger lynx mpv bluedevil audacity clementine celluloid blender simplescreenrecorder
+    
+      [2381] For OBS studio, brave browser, librewolf, download them through flatpak format in Discover app center. [2382] A lot of modern apps need frequent updates so it's better to use flatpaks.
+    
+      [2383] For proprietary drivers it depends from your pc. [2384] Majority of pc use amd intel GPU and CPU, so it's very easy experience out of the box.
+    
+      [2385] For INTEL drivers, they're generally opensource, so you'll find them already installed, for both gpu and cpu.
+    
+      [2386] Have fun with debian and enjoy the rock solid bunker built to fight the digital apocalypse.
+[2387] https://dl.flathub.org/repo/flathub.flatpakrepo
+http://deb.debian.org/debian
+[END R0435]
+
+[R0436 C 2026-12-12 parent=UNSPECIFIED speaker=12]
+BODY:
+[2388] Debian for stability.
+[END R0436]
+
+[R0437 C 2026-12-12 parent=UNSPECIFIED speaker=13]
+BODY:
+[2389] Always start by backing up any files you want to make sure you keep.
+    
+      [2390] If you want to go all in with linux as opposed to Dual boot then I would suggest Mint
+    
+      [2391] Ubuntu isnt bad but Mint is more clean and Cinnamon is easier for people new to linux to navigate.Debian is the grandfather and is absolutely rock solid. [2392] But its not the latest in packages and is more used for stability. [2393] Youll find the mint more well rounded for beginners.
+    
+      [2394] Once you have backup of your files its pretty much just going for it.
+[END R0437]
+
+[R0438 C 2026-12-12 parent=UNSPECIFIED speaker=14]
+BODY:
+[2395] I would start with dual boot tbh, so you can play with it, learn and have a backup OS in case something is not right or doesn't work...
+    
+      [2396] Zorin is a great starting point imo... [2397] Its based on Ubuntu, Its fast, polished and just works!
+    
+      [2398] For later stage i would recommend Fedora! [2399] It's very polished, stable and up-to-date...
+[END R0438]
+
+[R0439 C 2026-12-13 parent=UNSPECIFIED speaker=15]
+BODY:
+[2400] Data Scientist here. 
+    
+      [2401] My advice is to install Ventoy on a usb drive then copy in a whole bunch of Linux iso files onto it. [2402] You can then boot up into each one at a time and explore the desktop. [2403] No installation needed. [2404] What desktop you like is subjective so just play around for 5-15 minutes on each OS and see what you like. 
+    
+      [2405] I recommend trying:
+    
+        
+      
+      [2406] Mint
+    
+    
+      
+      [2407] ZorinOS (try their different themes)
+    
+    
+      
+      [2408] Kubuntu
+    
+    
+      
+      [2409] That will give you a chance to explore the three most popular Linux desktops. 
+    
+      [2410] From there I’ve noticed you’ve only got 8 gb of ram.  [2411] If so, it’s a bit advanced but after you install Linux set up zram. [2412] It’s compressed ram. [2413] It will make your computer run like it’s got 16 GB of ram. [2414] Also when installing Linux I recommend a large swap for you. [2415] Somewhere in the 20-100 GB in size. [2416] This will be in the advanced settings during the install or you can change it in terminal post install. [2417] This is because some data science projects use an absolute metric butt ton of ram, so having that extra from the get go, even if you never use it, can prevent issues down the road. 
+    
+      [2418] Your computer isn’t fast enough for top tier AI to run locally. [2419] If you’re looking to run frontier AI Deepseek’s API is the cheapest in the industry right now. 
+    
+      [2420] And one other thing. [2421] On Linux to install an app default to the software center / App Store. [2422] This is a ton better than googling for an app and downloading an installer from a random website. [2423] This will be your biggest change from Windows to Linux. 
+    
+      [2424] Enjoy!
+[END R0439]
+
+[R0440 C 2026-12-13 parent=UNSPECIFIED speaker=16]
+BODY:
+[2425] Fedora would be the best in my opinion for your use case
+[END R0440]
+
+[R0441 C 2026-12-13 parent=UNSPECIFIED speaker=17]
+BODY:
+[2426] I recommend Mint, you don't have to install it to test drive it, just boot up a live distro from a flash drive, their website has the instructions, fairly easy. [2427] Most distros allow you to try before installing.
+[END R0441]
+
+[R0442 C 2026-12-13 parent=UNSPECIFIED speaker=18]
+BODY:
+[2428] Your productivity is going to plummet like never before.
+[END R0442]
+
+[R0443 C 2026-12-12 parent=UNSPECIFIED speaker=19]
+BODY:
+[2429] Linux mint está bien pero a la primera semana yo recomiendo pasarte a Fedora, mint solo para acostumbrarse, al menos en tu caso
+[END R0443]
+
+=== THREAD t3_1qoibld | root=MISSING ===
+
+[R7983 C 2026-01-27 parent=UNSPECIFIED speaker=1]
+BODY:
+[34316] > Do you just swap around depending on which distro is best and most current?
+    
+      [34317] personally, i checked some distros and settled on the one with big userbase and lot of online info, with reliable team behind it, and not very corporate, and politically neutral
+    
+      [34318] > what's keeping the various distros 'alive'?
+    
+      [34319] i believe donations and demand
+    
+      [34320] > Who is developing distros?
+    
+      [34321] individuals make small distros. [34322] they can suddenly stop developing. [34323] companies make bigger distros (pop_os, mint). [34324] corporations make even more big ones (fedora, ubuntu)
+    
+      [34325] > What about security?
+    
+      [34326] it's believed security is better because linux machines in casual segment is not the main target due to smaller count. [34327] also this is based on the fact the sources is available for review and public discussion, and some core mechanisms for protection (password)
+    
+      [34328] > How do I know they will stay above board and non-predatory?
+    
+      [34329] read some info about who makes the distro, it gets clear if its a one-man fedora fork or some serious project
+[END R7983]
+
+[R7984 C 2026-01-27 parent=UNSPECIFIED speaker=2]
+BODY:
+[34330] Staying within the big distributions is recommended for newcomers and those with help, stability etc in mind. [34331] For example, Ubuntu based systems have a parent company called Canonical - who I believe call the shots - such as which app type to focus on (they push the use of Snaps). [34332] Fedora has Red Hat Enterprise behind them. [34333] Tumbleweed and Leap have OpenSuse.
+    
+      [34334] Other large distribution families such as Linux Mint, Zorin etc base themselves on Ubuntu or Debian (one of the grandfathers of Linux -to use a familial metaphor), or Catchy, Endeavor...base themselves on Arch Linux (another grandfather).
+    
+      [34335] There are also companies that produce Linux hardware, and have since produced their own distros.  [34336] Such as System76 (PopOS and cosmic desktop environment), Tuxedo Computers + Tuxedo OS.
+    
+      [34337] Staying within these dominant and popular distributions means that you have more certainty of bug fixes, security updates and a future proof system. [34338] Many have different release schedules and depending on the distro, many can be updated without fresh installs. [34339] So users can be on Mint for example for a decade without much trouble. [34340] Similar to the way Windows rolls out new versions and can often simply update the old version to the new.
+    
+      [34341] There are rumours that after windows 12, there may be a version of windows, officially built using a Linux base. [34342] This may be the future. [34343] I could see this as a way for Windows to keep it's monopoly. [34344] Users get the efficiency, lighter, faster Linux experience but keep Windows familiarity and integration. [34345] Just a rumor for now though.
+[END R7984]
+
+[R7985 C 2026-01-27 parent=UNSPECIFIED speaker=3]
+BODY:
+[34346] I've been using Linux Mint for about 18 years. [34347] It runs on donations and is stable. [34348] I've never had any malware or virus, even though I don't use an anti-virus (except for checking email attachments from people using Windows, I don't want to pass on a Windows virus to a Windows user).  [34349] Some Linux distributions sell support or charge for deluxe versions of their distribution. [34350] Some distributions are basically hobbyware. [34351] But many distributions are steady and have been there for the long haul. [34352] Debian, Ubuntu, Linux Mint, Arch (and derivatives), SuSE, Fedora, etc, are some examples. [34353] There's no monopoly in Linux, any distribution can be forked, so there's never going to be the same kind of situation you find in Windows 11. [34354] There's too many choices, no one can control the market. [34355] Some people often change distributions, I don't. [34356] I do test some live USB distributions out of curiosity, but I'm sticking with Linux Mint for the long haul.
+[END R7985]
+
+[R7986 C 2026-01-27 parent=UNSPECIFIED speaker=4]
+BODY:
+[34357] You have some corporate Linux distros, like Fedora, Ubuntu, ChromeOS, Android. [34358] You just can consult their EOL per version.
+    
+      [34359] The most old surviving and well maintained of GNU/Linux distos is Slackware. [34360] It is the most stable, and with more years of support for a release. [34361] Really good distribution. [34362] it's not corporate, it is just one guy, a benevolent Slackware's dictator/führer.
+    
+      [34363] What I recommend you, is just to install Mint XFCE, it's really user friendly GNU/Linux distro. [34364] Most of the shit is just working out of the box. [34365] Really, very refined and ready distro. [34366] Activate automatic updated (those aren't like Windows bugdates), and flatpak updates.
+[END R7986]
+
+[R7987 C 2026-01-27 parent=UNSPECIFIED speaker=5]
+BODY:
+[34367] There are people who want to jump around and try every distro and always feel like there's something better.
+    
+      [34368] I need my computer to just work and not get in my way, so my advice is coming from that bias. [34369] However, that IS the advantage of Linux - you can be both types of users and find a home in the ecosystem
+    
+      [34370] To start with, as a beginner, again just my opinion, the only two "distro" trees you should compare is Debian and Arch. [34371] Debian is your Toyota Corolla - it's not flashy (though you can modify anything you want on it), but it'll reliable get you where you want to go without worry. [34372] You'll never put your key in and wonder will it start, is today the day I'll break down on the highway. [34373] You'll pull up to a date and people won't glance at it, but you got there.
+    
+      [34374] Arch on the other hand is like speedrunning Mario Cart. [34375] You're going, that car is super unique and flashy in a way that you enjoy, suddenly there's a banana peel and you're spinning around helplessly while you fly off a cliff. [34376] What happened? [34377] Who knows, just does.
+    
+      [34378] If you always upgrade your hardware to the newest and greatest, or really enjoy tinkering and running bleeding edge software, you'll probably gravitate towards Arch. [34379] The downside is things may break - how often and how bad is a question no one can answer because everyone's machine is different. [34380] It starts with something extremely bare bones, and you put together all the parts you want to run - you have full control. [34381] As for stability - there are some people who have 20+ years of uptime with Arch - they've updated every part of their system but still running off the same installation (despite every part being updated over the years). [34382] So the core is stable, but various parts can break as updates happen almost daily.
+    
+      [34383] If you want something super stable, then you'll want to look at the Debian tree. [34384] They come out with major upgrades every so often which require a little more care to install (ie, good idea to double check your backups, etc...). [34385] They're super stable, but you may have to jump through extra hoops to get a new GPU working that came out in the last 6 months to a year (as drivers are built into the kernel).
+    
+      [34386] Not to make your head spin, but here's a list of all distros, and what is based on which since some go several distros deep:
+    
+      [34387] https://upload.wikimedia.org/wikipedia/commons/1/1b/Linux_Distribution_Timeline.svg
+    
+      [34388] Some companies build and support certain free distros, as a pipeline and testing ground for their paid enterprise software. [34389] Redhat is one, until one day they just decided to not and everyone had to scramble to a different distro. [34390] Ubuntu is a user friendly distros supported by Canonical. [34391] Linux Mint is an open source distro and probably the most popular especially for beginners - they have two distros. [34392] One is based on Ubuntu, and the other is LMDE or Linux Mint Debian Edition. [34393] That one is insurance in case Canonical ever pulls support for Ubuntu and is based primarily on Debian (as opposed to Debian > Ubuntu > Mint).
+    
+      [34394] If you want to just switch, fiddle as needed but otherwise set it and forget it, not worry about a corporate overlord pulling a bait and switch one day, and  has a large open source community devoted to keeping it going, look up Mint and LMDE reviews on Youtube. [34395] If you do a lot of gaming, there are some distros more optimized for that that also have large user bases.  [34396] Overall, since most servers in the world run a form of Debian, it's unlikely to be going anywhere anytime soon. [34397] Unfortunately, nothing is guaranteed in life.
+[34398] https://upload.wikimedia.org/wikipedia/commons/1/1b/Linux_Distribution_Timeline.svg
+[END R7987]
+
+[R7988 C 2026-01-27 parent=UNSPECIFIED speaker=6]
+BODY:
+[34399] I've been using Linux for my primary desktop machine for over 20 years (with around a decade before that of playing around on them).  [34400] And I've learned to value stability over the latest & greatest.  [34401] This goes for other operating systems as well--macOS, Windows, etc.
+    
+      [34402] As such, I personally choose to go with distros that have proven themselves.  [34403] Most distros are derived from others--so I don't want anything too raw; and I don't want anything too niche and derivative.  [34404] I've seen plenty of distros come & go and trend.  [34405] And the earliest distros I used were in the 90's, like slackware and debian.
+    
+      [34406] As a result, I've mainly settled on Ubuntu LTS.  [34407] Plain old Ubuntu LTS.  [34408] It's not as raw as Debian; and it's not as niche and downstream as Mint (for example).  [34409] I do mess around with other distros (for example, I also currently have a Fedora box); but I do not rely on these.  [34410] My Fedora box recently broke Davinci Resolve on an update, for example.
+    
+      [34411] But here is what I like about Ubuntu:  Love it or hate it: it is corporate backed, and lots of businesses pay Canonical for Ubuntu support (and lots of businesses run Ubuntu for servers).  [34412] So it's not going any where, and it gets security updates often and rapidly.  [34413] It is mature.  [34414] It is easy, with lots of common goodies preinstalled or easy to install (eg. [34415] drivers, codecs, etc).  [34416] It offers great longevity and long-term support--up to 10-15 years, with a minimum of 5 years, and optional major upgrades every 2 years.  [34417] And from my own personal experience of using it for around 20 years now, it's proven itself to me.
+    
+      [34418] There are others that also fit the bill; and the community has largely made it so that lots of distros are essentially commoditized with little difference between them.  [34419] For one example, the package managers and repositories used to make a huge difference; but now every distro supports flatpaks to install apps.  [34420] But the underlying base and support can be different.  [34421] And the underlying base is what I really care about as far as support and stability goes.
+    
+      [34422] There is plenty I absolutely hate about Ubuntu too.  [34423] So I customize the various layers on top, like the desktop environment.
+    
+      [34424] BTW, I've also put the least tech-savvy people in my family on Ubuntu, and some have now been using it for around a decade.  [34425] And they have had fewer problems than the Windows users.  [34426] Such that another family member has recently asked me to help them move to Linux due to all of the Windows 11 stuff.  [34427] This could be due to the simplicity of their use cases--mainly basics, documents, browsing, some games, media, etc.  [34428] But I also personally rely on Ubuntu (and macOS) for my actual workstations where I have much more advanced use cases.
+    
+      [34429] And btw, in this time, I've seen plenty of open source software become mainstream and even more popular than commercial alternatives, like Audacity.
+    
+      [34430] You may be interested in my posts here:
+    
+      [34431] https://www.reddit.com/r/linux/comments/1j8j2ud/distros_my_journey_and_advice_for_noobs/
+    
+      [34432] https://www.reddit.com/r/linux4noobs/comments/1qhu8ku/distrospart_ii_linux_overview/
+https://www.reddit.com/r/linux/comments/1j8j2ud/distros_my_journey_and_advice_for_noobs/
+https://www.reddit.com/r/linux4noobs/comments/1qhu8ku/distrospart_ii_linux_overview/
+[END R7988]
+
+[R7989 C 2026-01-27 parent=UNSPECIFIED speaker=7]
+BODY:
+[34433] Many of the most popular and well-known distros are actually largely community-driven. [34434] There isn't even a small company behind them.
+    
+    
+      
+      [34435] Linux is characterized by a lot of distros that come and go, but many distros have been around for at least a decade and often even more.
+    
+    
+      
+      [34436] Linux wasn't set up to prevent people from making money, although perhaps quite a number of people have made sacrifices for it and received little or no payment. [34437] I think that is something we too often forget about the entire collective, evolved project known as Linux.
+    
+    
+      
+      [34438] Some distros have small companies behind them--Zorin and Pop! [34439] comes to mind. [34440] Ubuntu has a a medium-sized company behind it, Canonical, although it is not publicly listed. [34441] Red Hat is really a subsidiary of IBM. [34442] Valve is trying to make a true Linux mainstream consumer desktop and is probably a company worth 15 billion dollars.
+[END R7989]
+
+[R7990 C 2026-01-27 parent=UNSPECIFIED speaker=8]
+BODY:
+[34443] TL;DR There's going to be someone who says I'm all wrong but I'm hopefully at least slightly right.
+    
+      [34444] The Linux kernel itself is developed and maintained by the Linux foundation, where basically every large and small technology company contributes. [34445] You can name a big name and they probably contribute: Microsoft, Google, Amazon, Intel, AMD, ARM, TI, NXP, Huawei, etc.
+    
+      [34446] There are several reasonably large companies whose entire business is developing their operating systems based on Linux and providing stability, security-checked updates, and support for business customers. [34447] Three very stable and large ones in this space are: Canonical, Red Hat, and SUSE, and none of these three are going away any time soon.
+    
+      [34448] Canonical develops probably the most popular and widely used desktop distribution, called Ubuntu, with biennial 'LTS' releases for community and their customers with optional extra pro support for more than 5 years. [34449] The non-LTS, i.e., interim versions of Ubuntu come out every 6 months and have basically done so for the last 20 years. [34450] Given that Ubuntu is based on a community-led distribution of Debian Linux, Canonical engineers are also some of the most consistent contributors to Debian Linux, as the company has an interest in Debian retaining its 'solid and stable' image. [34451] Debian is now 30 years old.
+    
+      [34452] Red Hat is the second largest in this group, and used to supply a similar community version of Red Hat Linux. [34453] However, sometime in the early 2000s, they changed their organisation such that the source of Red Hat Linux is now Fedora, managed as a community distribution with Red Hat its largest sponsor. [34454] Fedora is the 'leading edge' distribution from which Red Hat Enterprise Linux is packaged as a more stable, long-term solution to business, is released every 6 months or so, and many Fedora contributors are Red Hat employees. [34455] The combination of Red Hat Linux and Fedora is also 30 years old. [34456] Cent OS was a community facing derived from the RHE Linux distribution, but I think it no longer really exists; not sure.
+    
+      [34457] The third is SUSE, and similar to Red Hat, used to supply SUSE Linux, which they branched out in the early 2000s into the openSUSE community project. [34458] Similar to RHEL, openSUSE 'Tumbleweed', a rolling release updated approximately once or twice per week, is the community-developed release, with a large number of the community contributors being SUSE employees. [34459] SUSE Linux Enterprise is the stable long-term version for their customers. [34460] However unlike Red Hat, there continues to be the openSUSE community distribution that then derived from SLE, called openSUSE Leap. [34461] The combination (open)SUSE has also existed for more or less 30 years.
+    
+      [34462] Then there are distributions whose community is so large, that they are now well-backed by many corporations who use their distribution.
+    
+      [34463] Debian is the prime example of that (as we saw with Canonical), as a lot of corporate software uses Debian for its consistency and stability. [34464] Debian is not under a corporate entity or supported by a majority patron, but entirely community, even though employees of large corporations are members of this community.
+    
+      [34465] Arch is another example of that, and perhaps the exact opposite in many ways: it is an entirely community maintaned distribution where every user is their own maintainer (you pick what to install) and is the most popular rolling-release, i.e., any package that is updated upstream will probably land on your computer immediately. [34466] There are now corporate distributions like Steam OS that use Arch as a base simply because of these characteristics: you can pick and choose what you want and you get vanilla packages with latest versions.
+    
+      [34467] There are also other larger and smaller corporate and community distributions for a number of purposes that are maintained for a number of reasons. [34468] Examples include Slackware (the oldest existing distribution I think and probably the actual oldest) Mint, Gentoo, Nix, TrueNAS, Void Linux, Zorin, Pop, Tuxedo, etc.
+    
+      [34469] Finally, there is of course, the Android Open Source Project, which is a Linux-based operating system, but not GNU-Linux like most of the others I named :-)
+[END R7990]
+
+[R7991 C 2026-01-27 parent=UNSPECIFIED speaker=9]
+BODY:
+[34470] My career started with DOS, when Windows was at version 1 in the late 1980's.  [34471] I was in IT when Windows for workgroups 3.11 was introduced...then Windows NT, etc... [34472] My career up until 2005 was supporting Microsoft products.  [34473] I was a die-hard MS'er.  [34474] In 2006, I discovered Ubuntu and never went back to Windoze.  [34475] I have used Linux exclusively since 2006 with only the occasional Windows Virtual Machine when I absolutely had to use Windoze for something.  [34476] Linux isn't perfect, but I think it is much better than Windoze.  [34477] Ubuntu is very stable and supports so much hardware out of the box.  [34478] If you are a networking person, or a hacker, Linux is the only OS to run.  [34479] The power of SSH, bash utilities, programs, scripts, etc. [34480] is phenomenal.  [34481] I don't game, and most people these days could get by with a chromebook, but if you are really into computers, Linux is THE OS to use.
+[END R7991]
+
+[R7992 C 2026-01-27 parent=UNSPECIFIED speaker=10]
+BODY:
+[34482] Those questions are hard to answer because you have much much more variation in Linux distroes.
+    
+      [34483] You can take Debian first release was in 1996 so longevity is covered there. [34484] Debian come in 3 versions (if i remember correctly) Stable, Testing, Unstable. [34485] Stable is ultra conservative and propably does not have drivers for the latest hardware, but it is thoroughly tested i.e. [34486] something you would want in a nuclear plant or a space thingy. [34487] Testing is believed to be good and is tested but not fully (something like win XP stable), Unstable is the place where things happen and the new stuff comes in similar to a normal windows where the money people are eager to get the product out.
+    
+      [34488] It common that people distro hop in the beginning, when first you have done your first install you find out that its very easy and that you can do a fresh install in an hour or two, so of cause you want to play around and try the other cars on the market.
+    
+      [34489] Security - Linux is from beginning designed as a multi user system so build in security is better than windows. [34490] Some distros are very secure some a not. [34491] The best guarantee you have that "they will stay above board and non-predatory" is that it is open source. [34492] If they don't someone will notice and someone will get pissed and make a fork, i.e. [34493] copy the distribution and release a new version under a new name and with a new team.
+    
+      [34494] As to who are making it, some distros are backed by one or more big companies others are one man projects. [34495] No Linux is made by one man, Linux is a 1000 smaller projects and part, and a distro is a collection of all these parts.
+    
+      [34496] As Linux gets more popular surely there will be some changes and some will try to profit. [34497] We already see distoes that try to look like windows to be easier for windows refugees, despite this absolutely not being the best Linux has to offer. [34498] The more Linux or Unix like distroes will for sure still be around as long as there are the same number of users as now.
+[END R7992]
+
+[R7993 C 2026-01-27 parent=UNSPECIFIED speaker=11]
+BODY:
+[34499] I see many excellent answers here; I'm glad that the community is helping you resolve your doubts; Linux is a whole world worth exploring.
+    
+      [34500] I've been a user for about three and a half years, more or less. [34501] From the way you express your need for something you can trust, your desire to get away from the predatory tactics and whims we've become accustomed to from large corporations. [34502] There are two operating systems you'll love for their philosophy;
+    
+      [34503] the first is Debian; a 100% community-based operating system, they even have a manifesto that talks about their desires and vision:
+    
+      [34504] The Debian Manifesto
+    
+      [34505] Next on the list is Solus, another entirely community-based system, but with a different focus: serving the home user.
+    
+      [34506] They do not have a manifesto as such, but what they propose on their website is equally great.
+    
+      [34507] Solus Project
+https://www.debian.org/doc/manuals/project-history/manifesto.en.html
+https://getsol.us
+[END R7993]
+
+[R7994 C 2026-01-27 parent=UNSPECIFIED speaker=12]
+BODY:
+[34508] I'm biased, a mint user for over a decade - it just works. [34509] It is on a two year release cycle, where the mint team focus is on stability and reliability, not the 'latest & greatest'. [34510] Want really stable, then debian, but a bit more of a learning curve and less hand holding. [34511] What you don't want at this stage is a rolling release such as arch, more likely to break.
+    
+      [34512] Get yourself a stick and put ventoy on it. [34513] Download a few of the mainstream distros and copy them onto the stick. [34514] Boot each one - does everything work, do you like it? [34515] Pick the one you like. [34516] This is what I did before settling on mint.
+    
+      [34517] Whatever you choose, join their user forum, you will get much better advice than here on reddit and also a learning resource (seeing others problems). [34518] The mint forum is very active and newbie friendly.
+[34519] https://forums.linuxmint.com/viewtopic.php?p=2389786&hilit=ventoy#p2389786
+[END R7994]
+
+=== THREAD t3_1t5k7c8 | root=R8109 ===
+
+[R8109 P 2026-05-06 parent=- speaker=1]
+TITLE: [35027] Stable, with long term support. [35028] Work and gaming.
+BODY:
+[35029] I have no intention of distro hopping. [35030] Once I chose one and installed the software I needed, transferred my data and set things up to fit my use case, I don't really want to pack up and move again for another distro because I find out it cannot run some basic software or it doesn't play well with Steam.
+    
+      [35031] So what is a good and stable distro that will continue to receive support? [35032] I keep seeing mentions of Mint and Zorin for beginners, but it just sounds like people expect them to get introduced to linux and move to a different distro.
+[END R8109]
+
+[R8110 C 2026-05-06 parent=UNSPECIFIED speaker=2]
+BODY:
+[35033] I've been using Linux for two decades.  [35034] I recommend an established, mainstream, fixed release distribution that is well maintained, well documented and well maintained.
+    
+      
+      [35035] So what is a good and stable distro that will continue to receive support? 
+    
+    
+      [35036] I use Debian, Fedora, LMDE (Debian-based) and Ubuntu LTS.  [35037] All fit the bill.  [35038] I can recommend any of them.
+    
+      
+      [35039] I keep seeing mentions of Mint and Zorin for beginners, but it just sounds like people expect them to get introduced to linux and move to a different distro.
+    
+    
+      [35040] That's "the buzz", I guess, but I have used LMDE since 2020 and I know a lot of people who have used Mint for a decade or more.  [35041] Mint is a good place to start in Linux, but a great place to stay if you put a high value on "simple, stable, secure".
+    
+      
+      [35042] I don't really want to pack up and move again for another distro because I find out it cannot run some basic software or it doesn't play well with Steam.
+    
+    
+      [35043] All of the mainstream, established distributions will handle mainstream Linux applications, including Steam.  [35044] But  before getting all wrapped up in selecting a distribution, you might want to do a bit of homework to decide if Linux is a good fit.  [35045] Might be, might not.
+    
+      [35046] You cannot count on any Windows applications running on Linux. [35047] In some cases, the applications you use will have Linux versions or will run acceptably in compatibility layers. [35048] In other cases (Microsoft Office applications, for example), the applications will not run natively on Linux or run (well or at all) using compatibility layers. [35049] If the Windows applications you use will not run or run well using Linux, then you might need to identify and learn alternative Linux applications.
+    
+      [35050] Similarly, gaming has improved on Linux, but not all games run or run well on Linux. [35051] If you use Steam, check the games you play against ProtonDB. [35052] If you use other platforms or methods of playing games, check the appropriate databases for those platforms and methods (Lutris, Heroic and so on). [35053] My experience is that most of the games I like to play work reasonably well on Linux, but others don't work well and several are unplayable for one reason or another. [35054] You will have to check.
+    
+      [35055] You should also check your hardware for compatibility. [35056] Graphics cards, wifi adapters, gaming mice/keyboards and controllers, and other hardware components are sometimes not compatible. [35057] Linux hardware compatibility can be somewhat catch-as-catch can, so plan on checking your hardware for compatibility using a "Live" session of the distribution you choose before you commit.
+    
+      [35058] If I may offer you some advice, don't jump in assuming that everything will work out. [35059] Take your time, check things, and use your head. [35060] In other words, "go little by little by slowly", thinking, researching/testing as needed, and generally moving step-by-step rather than moving precipitously.
+[END R8110]
+
+[R8111 C 2026-05-06 parent=R8110 speaker=1]
+BODY:
+[35061] Thanks, lots of wise advice here. [35062] Yes, I understand I need to temper my expectations. [35063] Not everything will run perfectly and I will have to tinker. [35064] I am planning to get my feet wet by doing a dual boot on my desktop or wipe my old laptop and do a clean install of linux there.
+[END R8111]
+
+[R8112 C 2026-05-06 parent=R8111 speaker=2]
+BODY:
+[35065] I am planning to get my feet wet by doing a dual boot on my desktop or wipe my old laptop and do a clean install of linux there.
+    
+    
+      [35066] Of the two, I'd suggest that you wipe your old laptop.  [35067] Dual boot can get complicated real fast, and by learning Linux on your old laptop you won't be messing up your production environment.
+    
+      [35068] You have the luxury of being able to run Linux on a separate computer while you evaluate and learn, and you might find that doing so is your best bet.
+[END R8112]
+
+[R8113 C 2026-05-06 parent=UNSPECIFIED speaker=3]
+BODY:
+[35069] Honestly, Fedora.
+[END R8113]
+
+[R8114 C 2026-05-06 parent=UNSPECIFIED speaker=4]
+BODY:
+[35070] Use linux mint. [35071] It's boring. [35072] It's not fancy. [35073] It just works.
+[END R8114]
+
+[R8115 C 2026-05-06 parent=R8114 speaker=5]
+BODY:
+[35074] Ditto. [35075] Came over seven years ago figuring I'd get used to things and then move on to another distro. [35076] Haven't been tempted to a single time. [35077] For me, Mint is life-changing good. [35078] It's just consistent and easy. [35079] I wouldn't change for anything at this point.
+[END R8115]
+
+[R8116 C 2026-05-06 parent=UNSPECIFIED speaker=6]
+BODY:
+[35080] Debian. [35081] Long term support, stable, works great with steam.
+[END R8116]
+
+[R8117 C 2026-05-06 parent=UNSPECIFIED speaker=7]
+BODY:
+[35082] Id go with fedora, but Debian works as well.
+[END R8117]
+
+[R8118 C 2026-05-06 parent=UNSPECIFIED speaker=8]
+BODY:
+[35083] Typically I'd say Fedora or Debian are the 2 good options for that.
+[END R8118]
+
+[R8119 C 2026-05-06 parent=UNSPECIFIED speaker=9]
+BODY:
+[35084] Fedora and never distrohop again.
+[END R8119]
+
+[R8120 C 2026-05-06 parent=UNSPECIFIED speaker=10]
+BODY:
+[35085] Lot of options but i’d say debian, fedora or ubuntu.
+[END R8120]
+
+[R8121 C 2026-05-06 parent=UNSPECIFIED speaker=11]
+BODY:
+[35086] Try the distro selection page in our wiki!
+    
+      [35087] Try this search for more information on this topic.
+    
+      [35088] ✻ Smokey says: take regular backups, try stuff in a VM, and understand every command before you press Enter! [35089] :)
+    
+      [35090] Comments, questions or suggestions regarding this autoresponse? [35091] Please send them here.
+    
+      [35092] I am a bot, and this action was performed automatically. [35093] Please contact the moderators of this subreddit if you have any questions or concerns.
+[35094] http://www.reddit.com/r/linux4noobs/wiki/distro_selection
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'distro'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+distro+selection
+/message/compose/?to=/r/linux4noobs
+[END R8121]
+
+[R8122 C 2026-05-06 parent=UNSPECIFIED speaker=12]
+BODY:
+[35095] Debian, it's the most stable.
+[END R8122]
+
+[R8123 C 2026-05-06 parent=UNSPECIFIED speaker=13]
+BODY:
+[35096] Debian if you want a community based distro. [35097] Fedora if you don't mind a corporate created distro. [35098] If your hardware is very new Fedora will be a better bet.
+    
+      [35099] Debian is my choice because I like the philosophy.
+[35100] https://www.debian.org/intro/philosophy
+[END R8123]
+
+[R8124 C 2026-05-06 parent=UNSPECIFIED speaker=14]
+BODY:
+[35101] Im seeing a lot of posts of this nature. [35102] I suggest you take a look at how to partition your drive so you can mount /home on another partition. [35103] This way you can swap distros on your root-partition all day long and you’ll never loose your data
+[END R8124]
+
+[R8125 C 2026-05-06 parent=UNSPECIFIED speaker=15]
+BODY:
+[35104] I'm also on the Fedora bandwagon.
+[END R8125]
+
+[R8126 C 2026-05-06 parent=UNSPECIFIED speaker=16]
+BODY:
+[35105] PikaOS is debian base and for gaming
+[END R8126]
+
+[R8127 C 2026-05-06 parent=UNSPECIFIED speaker=17]
+BODY:
+[35106] Debian, Mint, Zorin. [35107] All fine.
+[END R8127]
+
+[R8128 C 2026-05-06 parent=UNSPECIFIED speaker=18]
+BODY:
+[35108] If you game I'd stay away from Ubuntu based distros. [35109] They can be gamed on but it's a pain. [35110] I'd say fedora or cachy. [35111] Both are great. [35112] Gaming is great out of the box on cachy and on fedora with a few tweaks it can be just as good
+[END R8128]
+
+[R8129 C 2026-05-06 parent=UNSPECIFIED speaker=19]
+BODY:
+[35113] Fedora has the premium feel that you need. [35114] CachyOS is trending at the moment and it is a good distro, very fast, but an update can break everything
+[END R8129]
+
+[R8130 C 2026-05-06 parent=UNSPECIFIED speaker=20]
+BODY:
+[35115] What are your hardware specs?
+[END R8130]
+
+[R8131 C 2026-05-07 parent=UNSPECIFIED speaker=21]
+BODY:
+[35116] Ubuntu LTS. [35117] 26.04 just dropped a week or two ago, some folks are having new launch issues so if you're wary of that 24.04 is fine though. [35118] Fedora 44 is great too, the support lifecycle isn't as long as Ubuntu LTS but it's still very good (and has the advantage of no snaps).
+[END R8131]
+
+[R8132 C 2026-05-07 parent=UNSPECIFIED speaker=22]
+BODY:
+[35119] Linux Mint Debian Edition. [35120] It's like Mint but based on debian rather than Ubuntu. [35121] Ultra stable and easy to install Nvidia drivers on. [35122] And, yes, it games on steam.
+[END R8132]
+
+[R8133 C 2026-05-07 parent=UNSPECIFIED speaker=23]
+BODY:
+[35123] What GPU do you have?
+[END R8133]
+
+[R8134 C 2026-05-07 parent=UNSPECIFIED speaker=24]
+BODY:
+[35124] Mageia
+[END R8134]
+
+=== THREAD t3_1tj55ld | root=R2808 ===
+
+[R2808 P 2026-05-21 parent=- speaker=1]
+TITLE: [13274] Need recomendations for migration
+BODY:
+[13275] I am finishing my first desktop build and want to finally migrate completely to Linux. [13276] I have some experience in Ubuntu because of university, all the pcs there use Ubuntu and I installed it on a VM in Windows (I share a laptop with my family) to see if Linux could work for me. [13277] The good news is it did, but I need some help.
+    
+      [13278] I want to use the pc to play, but casualy, probably not many new releases and definetly not in ultra high configs. [13279] The options Ive thought are:
+    
+      [13280] -Gaming-centered distro
+    
+      [13281] -Dual boot between a "main" distro and another gaming centered distro
+    
+      [13282] -Non gaming centered distro with Proton
+    
+      [13283] -Non gaming centered distro with VM
+    
+      [13284] Still doing research, so if you have any recommendations about some specific distro I will be pleased to read
+[END R2808]
+
+[R2809 C 2026-05-21 parent=UNSPECIFIED speaker=2]
+BODY:
+[13285] If you're not playing new releases and not trying for max settings, you don't need a gaming distro. [13286] The important things are making sure Steam works (so not openSuse Leap, since it disables 32-bit apps for some stupid reason), making sure the repo has whatever other gaming software you might need (the Heroic client if you play GOG, Epic, or Amazon games, for example), and making sure you have reasonably recent Nvidia drivers available if you have an Nvidia card (no longer a problem on most distros, though Fedora makes you get them from another repo so they can stay "pure").
+    
+      [13287] If you want fancy monitor features like HDR you will need the GNOME or KDE Plasma desktop environment, but otherwise, use whatever DE you want.
+[END R2809]
+
+[R2810 C 2026-05-21 parent=R2809 speaker=1]
+BODY:
+[13288] Noted, thank you for the answer
+[END R2810]
+
+[R2811 C 2026-05-21 parent=UNSPECIFIED speaker=3]
+BODY:
+[13289] First: you will be using Proton on any distro, even on a gaming-centred one. [13290] It is simply the best way to run Windows games on Linux. [13291] There's no real practical reason you'd want to dual boot two distros outside of very specific applications.
+    
+      [13292] Second: "gaming" distros usually just have steam and other software you may need (but often don't: I buy most of my PC games on Steam, the ones I don't are DRM free and I just run them with Steam's Proton instead of a different launcher) preinstalled. [13293] Some distros are compiled in a way that is optimized for a desktop rather than a server/widest possible amount of machines and that can make games run a little bit smoother, but these aren't necessarily for gaming either. [13294] I'd recommend trying CachyOS if this is something you want. [13295] It's a rolling release based on Arch, and very reliable (note: if you're concerned about "stability", see this excellent comment by a Fedora maintainer on the topic). [13296] Otherwise just go with Ubuntu if you like it.
+    
+      [13297] Also, an AMD GPU is recommended over an Nvidia one for Linux.
+[13298] https://old.reddit.com/r/linux4noobs/comments/1tbihhe/is_arch_actually_that_fragile/olgwl2d/
+[END R2811]
+
+[R2812 C 2026-05-21 parent=R2811 speaker=1]
+BODY:
+[13299] Thanks! [13300] I'll take CachyOS into account. [13301] Why is it that AMD GPUs are better?
+[END R2812]
+
+[R2813 C 2026-05-21 parent=R2812 speaker=3]
+BODY:
+[13302] It's mainly because they're supported natively by the kernel, while Nvidia requires proprietary drivers to function well and even with those they're known for being a bit buggy at times (though they are getting better over time).
+[END R2813]
+
+[R2814 C 2026-05-21 parent=UNSPECIFIED speaker=4]
+BODY:
+[13303] I would recommend starting with a single distro slanted towards gaming. [13304] If most of your games are on Steam, then it's easy. [13305] Most of them either just work or need a little tweaking.
+    
+      [13306] I had three requirements:
+    
+      [13307] Gaming 3D design (CAD, not modelling) General PC use
+    
+      [13308] I picked PopOS for it's gaming side and for NVidia compatability. [13309] So far it's all I need. [13310] I have set up dual boot for Windows 10, mainly because I'm occasionally checking back to see what features I had, so that I can get the same functionality in Linux. [13311] But I now boot into Linux rather than Windows, and before long it'll be gone.
+[END R2814]
+
+[R2815 C 2026-05-21 parent=R2814 speaker=1]
+BODY:
+[13312] Thank you for the answer! [13313] I don't think I'll use any of the gaming-cenered distros but just because there are other ones that catched my attention, but I'll keep an eye on PopOS
+[END R2815]
+
+[R2816 C 2026-05-21 parent=UNSPECIFIED speaker=5]
+BODY:
+[13314] Well, the distro doesn't really matter when it comes to gaming. [13315] All distros game the same, and Proton works the same. [13316] If you want to dual boot, go ahead. [13317] But I would just use separate user profiles if you want to keep games separate.
+    
+      [13318] I would recommend Fedora KDE Edition because it ships with the KDE Plasma desktop environment which has a lot of features and has a Windows feel, and Fedora is updated quicker then Debian-based distros but not as bleeding edge as Arch.
+    
+      [13319] I am happy to answer any questions about Linux for you!
+[END R2816]
+
+[R2817 C 2026-05-21 parent=R2816 speaker=1]
+BODY:
+[13320] Thanks for the recommentations. [13321] Fedora is one of the distros I've been considering to use
+[END R2817]
+
+[R2818 C 2026-05-21 parent=UNSPECIFIED speaker=6]
+BODY:
+[13322] Try the migration page in our wiki! [13323] We also have some migration tips in our sticky.
+    
+      [13324] Try this search for more information on this topic.
+    
+      [13325] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [13326] :)
+    
+      [13327] Comments, questions or suggestions regarding this autoresponse? [13328] Please send them here.
+    
+      [13329] I am a bot, and this action was performed automatically. [13330] Please contact the moderators of this subreddit if you have any questions or concerns.
+[13331] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R2818]
+
+[R2819 C 2026-05-21 parent=MISSING:t1_on46cdb speaker=1]
+BODY:
+[13332] Yes, I've never tried to set up a dual boot, so I don't think I'll do it now. [13333] As someone pointed out above, Proton will be fine in any distribution and it will be less complicated (or at least I hope so xd)
+[END R2819]
+
+=== THREAD t3_1tlzj0m | root=R2640 ===
+
+[R2640 P 2026-05-24 parent=- speaker=1]
+TITLE: [12609] What's a typical strategy for migrating distros?
+BODY:
+[12610] I've been running Linux Mint on my daily driver laptop for a while, but I'm looking to make a switch. [12611] After I evaluate a few different distros and pick one, what's a good strategy for actually migrating? [12612] I basically want to keep as many config files, ssh keys, and other important bits as a can, but keep cruft to a minimum.
+[END R2640]
+
+[R2641 C 2026-05-24 parent=UNSPECIFIED speaker=2]
+BODY:
+[12613] Try the migration page in our wiki! [12614] We also have some migration tips in our sticky.
+    
+      [12615] Try this search for more information on this topic.
+    
+      [12616] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [12617] :)
+    
+      [12618] Comments, questions or suggestions regarding this autoresponse? [12619] Please send them here.
+    
+      [12620] I am a bot, and this action was performed automatically. [12621] Please contact the moderators of this subreddit if you have any questions or concerns.
+[12622] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R2641]
+
+[R2642 C 2026-05-24 parent=UNSPECIFIED speaker=3]
+BODY:
+[12623] Honestly you can just keep your entire /home. [12624] If you put /home on a separate partition, you won't even need to do a backup/restore dance. [12625] (But still keep backups, just in case you screw up.)
+    
+      [12626] If any given program gets confused due to the config files being from a newer version (due to going from, say, Arch, to say, Debian, where the versions of everything are a little bit older), you can trash just that program's config files. [12627] Or the entirety of .config and .local/share for the nuclear option if like, your whole desktop is confused and you don't know what to reset.
+    
+      [12628] Going forward in versions shouldn't require any config trashing, it'll just work.
+[END R2642]
+
+[R2643 C 2026-05-24 parent=R2642 speaker=4]
+BODY:
+[12629] Putting /home on a separate partition or even better, a second ssd is recommended anyways. [12630] Your /home partition is less utilized than root, which will experience more ware and will fail sooner. [12631] /home is more important than just root so having them on one partition may lead you to loosing /home, or going through hell trying to recover it. [12632] I have two fast NVME ssds one has just linux the other has /home.
+[END R2643]
+
+[R2644 C 2026-05-24 parent=UNSPECIFIED speaker=5]
+BODY:
+[12633] Create a shell script file that backs up the dot-files you want, as well as your personal files.  [12634] (It gets a little complicated if you're using Flatpaks and Snaps as well as native apps, and if you switch between types when changing distros.)  You should be using this to do routine backups anyway.
+    
+      [12635] I don't believe in saving entire /home, or having /home as a separate partition.  [12636] Just backup what is important, and nuke the rest.
+[END R2644]
+
+=== THREAD t3_1uh3ceg | root=R2881 ===
+
+[R2881 P 2026-06-27 parent=- speaker=1]
+TITLE: [13777] Questions about migration
+BODY:
+[13778] Hey everyone, I’ve been considering migrating for a while, and considering everything that’s happened with windows lately, I’ve been given a kick in the pants to migrate (at least partially) to Linux, and I had a few questions.My machine is a dell laptop with:-Intel i7-10750H CPU-NVIDIA GTX 1650Ti-8GB of RAM-2TB and 215GB hard drivesI’ve more or less settled on Ubuntu as it seems to be a very straightforward OS with good support from canonical, and a massive community base for troubleshooting; I plan to use my laptop for just everyday needs, as well as some gaming; is Ubuntu a fair choice for that, or should I look at some other distros?Is there anything I should know about how it will behave on my machine, anything I would need to install or update in order to make everything run properly, or just general advice? [13779] Any is welcomeThank you everyone in advance, looking forward to finally joining the community
+[END R2881]
+
+[R2882 C 2026-06-27 parent=UNSPECIFIED speaker=2]
+BODY:
+[13780] Try the migration page in our wiki! [13781] We also have some migration tips in our sticky.
+    
+      [13782] Try this search for more information on this topic.
+    
+      [13783] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [13784] :)
+    
+      [13785] Comments, questions or suggestions regarding this autoresponse? [13786] Please send them here.
+    
+      [13787] I am a bot, and this action was performed automatically. [13788] Please contact the moderators of this subreddit if you have any questions or concerns.
+[13789] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R2882]
+
+[R2883 C 2026-06-27 parent=UNSPECIFIED speaker=3]
+BODY:
+[13790] For the first part, I'm running Ubuntu on a Dell 5482 2 in 1, it runs great, I've used Ubuntu for over 20 years (since release 4.10), my SSD used to be in a HP 640 g1 for something like 10 years, I popped it in the Dell and it runs great (I'm using the Dell 256GB NVMe as my secondary drive).
+    
+      [13791] As for gaming, I don't really game other than using Xbox cloud or Steam, I've not had any issues with either apart from using an Aopen Corded Xbox controller, if I use that I have to launch Xbox cloud through steam so it interprets the joypad correctly, I could probably spend hours fiddling about but this seemed a simple 2 minute fix, my Microsoft controllers work fine wired or BT so I just launch the browser to play (I have edge installed just to play Xbox games and keep it really simple).
+[END R2883]
+
+[R2884 C 2026-06-27 parent=UNSPECIFIED speaker=4]
+BODY:
+[13792] Gaming is fine, and apps generally run the same across most distros
+[END R2884]
+
+[R2885 C 2026-06-27 parent=UNSPECIFIED speaker=5]
+BODY:
+[13793] I've been working full time in Ubuntu for a few months now with no issue, I also use steam and play most games with no issue... [13794] I'd really recommend Ubuntu until your comfortable with Linux, it's a solid distro. [13795] Know that you can achieve the same results with any distro more or lesswith some tinkering. [13796] I am considering moving to debian gnome because it runs similar to Ubuntu but without the default animations / "flashiness" that Ubuntu default settings has but that's just me.
+[END R2885]
+
+[R2886 C 2026-06-27 parent=UNSPECIFIED speaker=6]
+BODY:
+[13797] My only ongoing issue with Ubuntu is their continuing efforts to convert everything to Snap distribution and periodically have updates replace .deb installed applications with the Snap and lose user settings and customizations in the process.
+    
+      [13798] Example: Firefox. [13799] I had it installed as a .deb package from Ubuntu's repositories through their GUI Software Center. [13800] U saw the updates available notification and selected the update action. [13801] I lost my bookmarks and installed extensions.
+[END R2886]
+
+=== THREAD t3_1btk1u9 | root=R3043 ===
+
+[R3043 P 2024-04-01 parent=- speaker=1]
+TITLE: [14593] Is there a migration tool of sorts?
+BODY:
+[14594] Im considering switching to linnux mint, I mainly game on my pc and do a lot of sim racing. [14595] Im not a fan of Microsoft’s practices regarding telemetry. [14596] I also sail the seven seas. [14597] Im the family tech support, and have a basic knowledge of code. [14598] Id like to not have to loose all my data during the install. [14599] How do I switch without loosing my data? [14600] Also how good is WINE.
+[END R3043]
+
+[R3044 C 2024-04-02 parent=UNSPECIFIED speaker=2]
+BODY:
+[14601] Wine is excellent, better than running apps on actual Windows. [14602] It's also terrible and doesn't work at all. [14603] And everywhere in between. [14604] It all depends on what application you're trying to run with it.
+    
+      [14605] What exactly do you want to migrate? [14606] Linux can read and write to every filesystem Windows can, so you don't need to "migrate" your files. [14607] The OS is completely different under the hood, so there's no way to migrate system settings. [14608] For game saves, just copy them over. [14609] Many browsers, including Firefox and Chrome, can sync settings, themes and extensions to the cloud and that'll work regardless of your OS (unless you have OS-specific extensions).
+[END R3044]
+
+[R3045 C 2024-04-02 parent=R3044 speaker=1]
+BODY:
+[14610] Stuff like games, launchers, browsers pretty much everything. [14611] I just dont want to reinstall multiple terabytes of data
+[END R3045]
+
+[R3046 C 2024-04-02 parent=R3045 speaker=2]
+BODY:
+[14612] Since you said you sail the seven seas, you can just run the executables for your games directly. [14613] Everything else you'll have to install anew.
+[END R3046]
+
+[R3197 C 2024-04-02 parent=R3046 speaker=1]
+BODY:
+[15426] How about stuff like text files, or general use things like, ghub or streamdeck
+[END R3197]
+
+[R3047 C 2024-04-02 parent=R3044 speaker=3]
+BODY:
+[14614] Good answer. [14615] Schrodinger's wine is in a state of superposition until you try it.
+[END R3047]
+
+[R3048 C 2024-04-02 parent=UNSPECIFIED speaker=4]
+BODY:
+[14616] I love Linux. [14617] But if you want to game, stick to Windows.
+[END R3048]
+
+[R3049 C 2024-04-02 parent=R3048 speaker=5]
+BODY:
+[14618] Why though? [14619] My gaming experience on Linux wasn't that painful to begin with. [14620] Most of the things that you can do in windows can be done in Linux just with a little of tinkering or almost no tinkering at all.
+[END R3049]
+
+[R3050 C 2024-04-03 parent=R3049 speaker=4]
+BODY:
+[14621] Don't be a fanboy. [14622] This is false and you know it
+[END R3050]
+
+[R3196 C 2024-04-03 parent=R3050 speaker=5]
+BODY:
+[15423] Nah you're talking bs mate. [15424] Currently gaming on Linux and it's great. [15425] Stop spreading misinformation if u don't know wth you talking abt lol.
+[END R3196]
+
+[R3051 C 2024-04-01 parent=UNSPECIFIED speaker=6]
+BODY:
+[14623] Try the migration page in our wiki! [14624] We also have some migration tips in our sticky.
+    
+      [14625] Try this search for more information on this topic.
+    
+      [14626] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [14627] :)
+    
+      [14628] Comments, questions or suggestions regarding this autoresponse? [14629] Please send them here.
+    
+      [14630] I am a bot, and this action was performed automatically. [14631] Please contact the moderators of this subreddit if you have any questions or concerns.
+[14632] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R3051]
+
+[R3052 C 2024-04-02 parent=UNSPECIFIED speaker=7]
+BODY:
+[14633] like to not have to loose all my data during the install. 
+    
+    
+    
+      [14634] make proper backups.. [14635] and by proper, I mean to a drive you can unplug from the system.
+    
+      [14636] I play a huge # of windows games via wine, proton a x the various wine front ends.
+    
+      [14637] The steam deck runs Linux and has several thousand verified games out for it now.
+[END R3052]
+
+[R3053 C 2024-04-02 parent=UNSPECIFIED speaker=8]
+BODY:
+[14638] Regarding Migration: You can't really do that sadly. [14639] You can copy Personal data onto another drive and copy it back later but since these two systems work so differently there are no methods to actually migrate applications.
+    
+      [14640] Linux installs itself by wiping (parts of) the disk clean and installing it's own partition. [14641] Linux can read NTFS so you could keep parts of your windows partition and copy things over but you shouldnt keep it forever. [14642] Wine hates to run things of NTFS from my experiance.
+    
+      [14643] Transitioning is a big step. [14644] Have you checked if your games run within Wine or Proton? [14645] Support is not guaranteed. [14646] Websites like protondb can tell you how well you can expect a game to perform. [14647] If you own appliances you want to check their Linux Support too. [14648] My Thrustmaster pedals did not work out of the box.
+[END R3053]
+
+[R3054 C 2024-04-02 parent=UNSPECIFIED speaker=9]
+BODY:
+[14649] The data is the easy part. [14650] There are many well documented and correct procedures for backing up and migrating data and have been for many years. [14651] The hard part is the actual software.
+[END R3054]
+
+=== THREAD t3_1pfoy2w | root=MISSING ===
+
+[R2952 C 2025-12-06 parent=UNSPECIFIED speaker=1]
+BODY:
+[14015] https://flathub.org/en/apps/io.mrarm.mcpelauncher
+    
+      [14016] let me play Minecraft bedrock , but Microsoft broke that tool with the last update.
+    
+      [14017] no idea when it will be working again. [14018] I have not looked into it recently.
+[14019] https://flathub.org/en/apps/io.mrarm.mcpelauncher
+[END R2952]
+
+[R2953 C 2025-12-07 parent=UNSPECIFIED speaker=2]
+BODY:
+[14020] I have pretty much the same setup, but 9060XT 16Gb. [14021] There's 1 final option for you to consider - full virtualization. [14022] You will need to switch to iGPU for maximum performance.
+    
+        
+      
+      [14023] install qemu, lib-virt manager, and the dependencies
+    
+    
+      
+      [14024] download the win10/11 iso image
+    
+    
+      
+      [14025] download the virtIO iso image
+    
+    
+      
+      [14026] create a basic vm (selecting the win-version as the cd/rom) with NAT, 16Gb memory, 12 vCPU, and the necessary storage allocation
+    
+    
+      
+      [14027] before booting, open > add hardware > cd/rom > select virtIO iso
+    
+    
+      
+      [14028] you can either share your dev directory, or even better use git to share the files
+    
+    
+      
+      [14029] boot the vm
+    
+    
+      
+      [14030] basic setup (custom install then select the storage drive)
+    
+    
+      
+      [14031] if for some reason the drive doesn't show up in custom install, hit the load drivers, then find the appropriate virtIO folder.
+    
+    
+      
+      [14032] login > device manager> on the warning flags, click update driver then point it to the virtIO drive (usually D:\, confirm with file manager)
+    
+    
+      
+      [14033] allow windows to search the entire D:\ drive for the appropriate drivers, trust me it makes a huge difference in performance.
+    
+    
+      
+      [14034] shutdown vm, remove the win-version cd/rom. [14035] Go watch a video on gpu-passthrough. [14036] It should just be as easy as add hardware > gpu
+    
+    
+      
+      [14037] once everything is configured, have fun!
+[END R2953]
+
+[R2954 C 2025-12-06 parent=UNSPECIFIED speaker=3]
+BODY:
+[14038] Try the migration page in our wiki! [14039] We also have some migration tips in our sticky.
+    
+      [14040] Try this search for more information on this topic.
+    
+      [14041] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [14042] :)
+    
+      [14043] Comments, questions or suggestions regarding this autoresponse? [14044] Please send them here.
+    
+      [14045] I am a bot, and this action was performed automatically. [14046] Please contact the moderators of this subreddit if you have any questions or concerns.
+[14047] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R2954]
+
+[R2955 C 2025-12-07 parent=UNSPECIFIED speaker=4]
+BODY:
+[14048] Use Ventoy to create a bootable flash-drive then download the .iso file for Kubuntu 25.10 and copy it onto flash, boot into bios and disable secure boot, continue into Kubuntu live session to test hardware and if happy do a full install erasing drive.
+    
+      [14049] https://ubuntuhandbook.org/index.php/2024/11/install-minecarft-ubuntu/
+https://ubuntuhandbook.org/index.php/2024/11/install-minecarft-ubuntu/
+[END R2955]
+
+=== THREAD t3_1o3e2gp | root=R2820 ===
+
+[R2820 P 2025-10-10 parent=- speaker=1]
+TITLE: [13334] I am struggling with my migration..
+BODY:
+[13335] So i just started migrating.. [13336] just because I wanted to try how it is. [13337] but.. [13338] this is exhausting. [13339] i got myself cashyos and the beginning installed the apps i wanted with ai and that worked quite well. [13340] but then we get to gaming that was a bit harder but i kinda managed i guess but overwatch still lags rarely but it does.. [13341] But when i got to vr with ALVR... [13342] I am so exhausted with troubleshooting. [13343] And it still barely works.. [13344] and i just dont wanna fix it and just go back to windows... [13345] does it get better? [13346] because i really am tired... [13347] and is there not a more easy way for all this? [13348] or any advice you can give me?
+[END R2820]
+
+[R2821 C 2025-10-10 parent=UNSPECIFIED speaker=2]
+BODY:
+[13349] Honestly? [13350] With AI you take a shortcut that may work, but that you won't learn anything from. [13351] You jumped into the deep end choosing Cachy, to no fault of your own. [13352] They do falsely advertise how easy and stable everything is.
+    
+      [13353] I recommend you dual-boot first. [13354] It means installing two operating systems on the same machine (or even harddrive). [13355] You need to reboot to get into the other, but this way you can gradually get a feeling for Linux, learn about it, and slowly but surely move your work more and more to Linux, until one day you realize you have not booted windows for like a month straight.
+    
+      [13356] If you want to learn linux internals and the command line: https://labex.io/linuxjourney
+    
+      [13357] If you need any more help, be sure to post about it here
+https://labex.io/linuxjourney
+[END R2821]
+
+[R2822 C 2025-10-10 parent=R2821 speaker=1]
+BODY:
+[13358] Yea.. [13359] I guess I don't necessarily want to learn that much but at least the beginning was kinda fun. [13360] So it's cashy? [13361] Okay no problem I can switch. [13362] It was one most used and I thought that might be "best". [13363] And a lot of people talked about it. [13364] But I did have my issue especially with standby sleep mode. [13365] It never turned on again and my keyboard bugged.
+    
+      [13366] I did set up dual boot and still have windows. [13367] I got a new nvme slapped in the Mainboard and but set it up. [13368] It feels nice, but gaming doesn't. [13369] But even with the micro lags It kinda was smoother?
+    
+      [13370] The thing is discord on Windows loads like forever and now it's so snappy. [13371] I like that. [13372] I just want my stuff nothing more my games my handful of programs and browser and something pretty I guess. [13373] But I guess I check out that link. [13374] I will post about any issues. [13375] I really wanna use a different OS and have a difference experience but I don't want to be exhausted by it.
+    
+      [13376] And Pacman is a fun command I love that little animation haha
+    
+      [13377] So gotta look for a different distro!
+[END R2822]
+
+[R2823 C 2025-10-10 parent=R2822 speaker=2]
+BODY:
+[13378] Sorry, I did not want to convince you to switch distros. [13379] I'm just saying its not as beginner friendly as others, but it is a good distro.
+    
+      [13380] Be sure to launch steam in native mode, don't turn on battery saver, have a game overlay with frametimes to figure out if it's gpu or cpu related and use a up-to-date proton version or even protonge
+[END R2823]
+
+[R2879 C 2025-10-10 parent=R2823 speaker=1]
+BODY:
+[13764] I am not particularly attached to cashy it's just a version of Linux. [13765] It seems like Linux is just a lot more. [13766] Steam is in native mode with cashy proton native but it struggles with shaders I think. [13767] Before I switched to chashy proton it preloaded I believe and now it doesn't maybe that's the issue. [13768] I also have the steam shader download, and background downloads turned on.
+    
+      [13769] Maybe my next stop will be bazzite or nobara and ai recommended Pop. [13770] So yea it's not like I don't have options it will just take a while.
+    
+      [13771] It just felt like the best option and rather than struggling with it I should get something I am comfortable with because that's my number one priority.
+[END R2879]
+
+[R2824 C 2025-10-11 parent=UNSPECIFIED speaker=3]
+BODY:
+[13381] gameing on kubuntu LTS has been fairly pain free, even when i had a nvidia GPU.
+    
+      [13382] maybe starting with arch is not the best plan.
+[END R2824]
+
+[R2825 C 2025-10-11 parent=R2824 speaker=1]
+BODY:
+[13383] Thanks for the advice! [13384] I will try nobara for now as another comment suggested. [13385] I do have an Nvidia card so I'll keep it in mind
+[END R2825]
+
+[R2826 C 2025-10-11 parent=R2825 speaker=3]
+BODY:
+[13386] nobra is just fedora kde with a couple things already done for you that you could easily do on your own with a quick search.
+    
+      [13387] then you would be in the much larger pool of fedora users, rather than a smaller pool of nobra users (tho much of the fedora help should still apply)
+    
+      [13388] it's a niche distro
+[END R2826]
+
+[R2880 C 2025-10-11 parent=R2826 speaker=1]
+BODY:
+[13772] Hmmm how easy is it? [13773] I am willing to follow a simple guide. [13774] I really don't want to tinker too much anymore. [13775] There are so many opinions and options it is overwhelming tbh. [13776] But what you said does make sense I'd rather use something more people are using.
+[END R2880]
+
+[R2827 C 2025-10-10 parent=UNSPECIFIED speaker=4]
+BODY:
+[13389] Try the migration page in our wiki! [13390] We also have some migration tips in our sticky.
+    
+      [13391] Try this search for more information on this topic.
+    
+      [13392] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [13393] :)
+    
+      [13394] Comments, questions or suggestions regarding this autoresponse? [13395] Please send them here.
+    
+      [13396] I am a bot, and this action was performed automatically. [13397] Please contact the moderators of this subreddit if you have any questions or concerns.
+[13398] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R2827]
+
+[R2828 C 2025-10-10 parent=MISSING:t1_niuh0u4 speaker=1]
+BODY:
+[13399] You think? [13400] Is it really all set up? [13401] With at least steam? [13402] No lags? [13403] Or at least as little as possible?
+[END R2828]
+
+[R2887 C 2025-10-10 parent=MISSING:t1_niujzyd speaker=1]
+BODY:
+[13802] Cool! [13803] I will look at them! [13804] Thanks!
+[END R2887]
+
+=== THREAD t3_1o52oh1 | root=R2944 ===
+
+[R2944 P 2025-10-12 parent=- speaker=1]
+TITLE: [13965] Jumping on the Linux migration a bit late but any advice?
+BODY:
+[13966] Hello everyone! [13967] So this going to be another old PC user migrating over to Linux cause they read installing that on their computer could curve the “forced big windows 11 update or else you’re not protected from hackers on October 14” event. [13968] Life got busy and just now fully looking into it, you guys have probably been seeing a lot of these posts up in the past few months BUT if I could have a bit of your patience one more, just want to ask which Linux version would be the best for my computer.
+    
+      [13969] Here is the computer I’m working with currently
+    
+      [13970] https://www.bestbuy.com/site/asus-laptop-intel-core-i5-processor-15-6-display-6gb-memory-aluminum-lake-blue-hairline/3411128.p?skuId=3411128
+    
+      [13971] It is at least 10yrs old so I understand there are going to be short comings. [13972] If it comes to the scenario where your recommendation is to just get a new computer that’s okay I wouldn’t be crazy shocked, but if it comes to that what would you recommend I do with my current computer? [13973] Should I permanently keep it in airplane mode, should I uninstall programs I have on it like the adobe cloud and WPS office writer?
+    
+      [13974] Thank you in advance for your advice!
+[END R2944]
+
+[R2945 C 2025-10-12 parent=UNSPECIFIED speaker=2]
+BODY:
+[13975] You don't have to "jump into Linux migration" at this point.  [13976] You can extend the supported life of Windows 10 for another year at no cost or at nominal cost using the ESU (Extended Security Update) program: https://dtptips.com/windows-10-support-extended-until-2026-heres-how-to-claim-it-for-free/.  [13977] Doing so will buy you the breathing room to think, plan, prepare and implement without being pushed by a short deadline.
+    
+      [13978] Linux Mint is commonly recommended for new users for a reason: Mint is well-designed, well-implemented, well-maintained, well-documented, stable and secure, relatively easy to learn and use, and backed by a large community.
+    
+      [13979] I've used Linux (in parallel with Windows on a separate Windows computer) for two decades. [13980] I agree with the recommendation concerning Linux Mint. [13981] Mint is an excellent starting point, and as many of us have discovered over the years, a good distribution for the long haul, too.
+    
+      [13982] But at this point, my advice is to extend Windows 10 EOL for a year and take the time to see if Linux is a good fit rather than jumping in with eyes closed. [13983] You have the time to do it right, and I think you would be well advised to take the time.  [13984] Only fools rush in.
+[13985] https://dtptips.com/windows-10-support-extended-until-2026-heres-how-to-claim-it-for-free/.%C2%A0
+[END R2945]
+
+[R2946 C 2025-10-13 parent=R2945 speaker=3]
+BODY:
+[13986] Top-tier advice, not hellbent on converting people to the Linux religion, but open and user-oriented. [13987] I recently switched to Linux and I strive to be like this, too.
+[END R2946]
+
+[R2947 C 2025-10-12 parent=UNSPECIFIED speaker=4]
+BODY:
+[13988] Try the migration page in our wiki! [13989] We also have some migration tips in our sticky.
+    
+      [13990] Try this search for more information on this topic.
+    
+      [13991] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [13992] :)
+    
+      [13993] Comments, questions or suggestions regarding this autoresponse? [13994] Please send them here.
+    
+      [13995] I am a bot, and this action was performed automatically. [13996] Please contact the moderators of this subreddit if you have any questions or concerns.
+[13997] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R2947]
+
+[R2948 C 2025-10-13 parent=UNSPECIFIED speaker=5]
+BODY:
+[13998] That laptop will run linux with no issues. [13999] Anything short of a brick can run linux.
+[END R2948]
+
+[R2949 C 2025-10-13 parent=UNSPECIFIED speaker=6]
+BODY:
+[14000] MX Linux is tailor made for these types of cases - super lightweight - just go straight into the Beta release with SysVint, that's that 4th link, it's a custom Linux kernel with small performance enhancements which your CPU will gain from.
+    
+      [14001] But yes, you can still extend your Win10 EOL and transition slowly without any rush, or just reinstall Win10 LTSC with support until 2032. [14002] Your laptop will be much more performant with Linux, but your workflow and use will have to change to the new environment.
+[14003] https://mxlinux.org/blog/mx-25-infinity-beta-1-isos-now-available-for-testing-purposes/
+[END R2949]
+
+[R2950 C 2025-10-14 parent=UNSPECIFIED speaker=7]
+BODY:
+[14004] I have one i5 PC about 8 years old running Linux Mint for the last 3 months.  [14005] My older PC will probably be converted in the next month. [14006] I've just been lazy.
+    
+      [14007] I strongly recommend you just buy a new $45 SSD drive, un-plug your windows disk, install the new SSD and do a fresh Mint install. [14008] After you have done your 'moving in', plug your old Windows drive in as a data drive to access your files.
+    
+      [14009] If you ever need to roll back - just plug in your Windows boot drive instead of the Linux drive and reboot.
+    
+      [14010] I took advantage of the change to:
+    
+      [14011] Install Bitwarden as my new password manager.
+    
+      [14012] Install Brave as a more 'secure' browser
+[END R2950]
+
+=== THREAD t3_1cv34rg | root=R6772 ===
+
+[R6772 P 2024-05-18 parent=- speaker=1]
+TITLE: [29659] How to have two way sync with onedrive on linux?
+BODY:
+[29660] Hi, I used to heavily rely on OneDrive when I used windows, and am missing that syncing functionality on linux. [29661] I have tried rclone, but from what I understand, it only mounts remote OneDrive on your file system. [29662] Meaning that opening any file requires downloading it from remote, and saving the file to update the remote doesn't seem to be possible.
+    
+      [29663] Is there a way to imitate the OneDrive functionality on Windows? [29664] Have a OneDrive folder locally, and any changes to it get synced automatically to remote, and any remote changed update my local files.
+[END R6772]
+
+[R6773 C 2024-05-18 parent=UNSPECIFIED speaker=2]
+BODY:
+[29665] https://duckduckgo.com/?q=linux+onedrive+sync ⇢ https://github.com/abraunegg/onedrive
+    
+      [29666] Features
+    
+        
+      
+      [29667] State caching
+    
+    
+      
+      [29668] Real-Time local file monitoring with inotify
+    
+    
+      
+      [29669] Real-Time syncing of remote updates via webhooks
+https://duckduckgo.com/?q=linux+onedrive+sync
+https://github.com/abraunegg/onedrive
+[END R6773]
+
+[R6774 C 2024-05-18 parent=R6773 speaker=1]
+BODY:
+[29670] I tried this many months ago, but it didn't work out for some reason, don't remember what exactly. [29671] That's why I switched to rclone. [29672] Will give it another try though.
+[END R6774]
+
+[R6775 C 2024-05-18 parent=R6774 speaker=3]
+BODY:
+[29673] I would be VERY interested in why it would not work for you.
+    
+      [29674] The usual issue folk run into is installing old versions on Ubuntu platforms then they give up because those Ubuntu versions are broken.
+    
+      [29675] Please reach out on GitHub and ask your question when you run into problems.
+[END R6775]
+
+[R6900 C 2024-05-19 parent=R6775 speaker=1]
+BODY:
+[30274] Thanks, I tried it this morning and got it working very easily!I think the first time I tried, it had something to do with having trouble building it from source. [30275] I was new to arch and not experienced in using AUR, so there were some issues in getting yay to building onedrive. [30276] But now that I know my way around, it was pretty simple.
+    
+      [30277] Thanks for this package though. [30278] I have it setup and its working pretty nicely.
+[END R6900]
+
+[R6901 C 2024-09-05 parent=R6775 speaker=4]
+BODY:
+[30279] Well I came here looking for a solution that did not involve your program. [30280] I use it on two different machines against one onedrive account. [30281] I'm having this problem: If I make changes on one machine then run: onedrive --synchronize --sync-shared-folders --verbose on that machine. [30282] When I get home from the office and run the same command I'm told I have to do --resync. [30283] I have read the documentation and I can't figure out if I'm doing something wrong.
+[END R6901]
+
+[R6776 C 2024-05-19 parent=R6773 speaker=5]
+BODY:
+[29676] I use this to sync with SharePoint. [29677] As I recall, the instructions pointed out that OneDrive can be more cooperative that SharePoint, so I started with manual sync and it has been working great.
+[END R6776]
+
+[R6777 C 2024-05-18 parent=UNSPECIFIED speaker=6]
+BODY:
+[29678] Try the migration page in our wiki! [29679] We also have some migration tips in our sticky.
+    
+      [29680] Try this search for more information on this topic.
+    
+      [29681] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [29682] :)
+    
+      [29683] Comments, questions or suggestions regarding this autoresponse? [29684] Please send them here.
+    
+      [29685] I am a bot, and this action was performed automatically. [29686] Please contact the moderators of this subreddit if you have any questions or concerns.
+[29687] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R6777]
+
+[R6778 C 2024-05-18 parent=UNSPECIFIED speaker=7]
+BODY:
+[29688] I found Onedriver to work best for me when migrating to Linux. [29689] It does 2 way sync. [29690] I don't think it can save the files locally though.
+[END R6778]
+
+[R6779 C 2024-05-18 parent=R6778 speaker=3]
+BODY:
+[29691] 'onedriver' is not a sync application. [29692] It provides a native file system that only provides the OneDrive 'on-demand' functionality and nothing else. [29693] It primarily supports Personal accounts and some Business accounts but does not support SharePoint or any shared folder. [29694] It would be aligned to the capabilities in Gnome 46.
+[END R6779]
+
+=== THREAD t3_17lfpxr | root=R3476 ===
+
+[R3476 P 2023-11-01 parent=- speaker=1]
+TITLE: [16564] Is it Bad if My Laptop Runs Out of Battery While in Suspend?
+BODY:
+[16565] I'm wondering if this is considered a hard shutdown which is discouraged? [16566] I'm on Debian/KDE. [16567] It's not something that happens often, but I worry that it might happen.
+    
+      [16568] Thanks!
+[END R3476]
+
+[R3477 C 2023-11-01 parent=UNSPECIFIED speaker=2]
+BODY:
+[16569] There's a resources page in our wiki you might find useful!
+    
+      [16570] Try this search for more information on this topic.
+    
+      [16571] ✻ Smokey says: take regular backups, try stuff in a VM, and understand every command before you press Enter! [16572] :)
+    
+      [16573] Comments, questions or suggestions regarding this autoresponse? [16574] Please send them here.
+    
+      [16575] I am a bot, and this action was performed automatically. [16576] Please contact the moderators of this subreddit if you have any questions or concerns.
+[16577] http://www.reddit.com/r/linux4noobs/wiki/faq
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'learning%2Fresearch'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+research
+/message/compose/?to=/r/linux4noobs
+[END R3477]
+
+[R3478 C 2023-11-01 parent=UNSPECIFIED speaker=3]
+BODY:
+[16578] yes it counts as a hard shutdown. [16579] on kde you can tell your laptop to hibernate at a certain battery % in "advanced power settings"
+[END R3478]
+
+[R3479 C 2023-11-01 parent=UNSPECIFIED speaker=4]
+BODY:
+[16580] depends on what state of suspend.
+    
+      [16581] if suspended to RAM then you will lose whatever was in memory
+    
+      [16582] if suspended to DISK then it should boot back up right where you left it.
+[END R3479]
+
+[R3480 C 2023-11-02 parent=UNSPECIFIED speaker=5]
+BODY:
+[16583] Complete battery depletion shortens the life of lithium ion batteries. [16584] That is the only issue hardwarewise.
+[END R3480]

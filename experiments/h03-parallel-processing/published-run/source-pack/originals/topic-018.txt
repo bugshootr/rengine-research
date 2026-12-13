@@ -1,0 +1,1536 @@
+
+=== THREAD t3_jyk5c8 | root=R5854 ===
+
+[R5854 P 2020-11-21 parent=- speaker=1]
+TITLE: What is your current music production experience like on Linux?
+BODY:
+This is really more of a rant on my side, but I'd be happy to hear that others are having a better time with this than me.
+    
+      I've been an avid Linux user for close to 20 years at this point, but from time to time I always get that music production itch. But every time I attempt to go down this path, I'm always left debugging/forum reading for hours instead of being able to get down to it.
+    
+      Based on my buy/subscription history to different software/services the last time I went down this road was in 2015 (last active Ardour subscription), and in the time since then a few things have improved (at least while using Fedora as my main distribution).
+    
+        
+      
+      Jack, just seems to work nowadays out of the box. While some DAW's (like Bitwig Studio) seem to start jack on their own (which I don't recall being the case before), I could even (miraculously) get audio output from both jack and PulseAudio at the same time.
+    
+    
+      
+      In my opinion, software like Cadence/Catia provides a better experience for audio routing than QJackCtl (I never quite figured out how to use the qjackctl patchbay). And I'm happy to see that finally Cadence exists as an installable package in the Fedora repositories. No more searching around the internet for the archive, manual unpacking and configuration.
+    
+    
+      
+      Greater variety of DAW's that support Linux. Even if in order to install Bitwig Studio I had to go through hoops to convert the .deb to a .rpm, a simple three step tutorial was all I needed.
+    
+    
+      
+      My experience of the last two days.
+    
+      While I've been happy to get the chance to play around with a few different DAW's, the "commercial" options seem to favour jack (low latency, what have you). My problem is that I have a pair of bluetooth headphones nowadays, and those can only be handled by PulseAudio. After spending a couple of hours trying to figure out if there is a way to to route jack output to PulseAudio (module-jack-source/module-jack-sink), that got me nowhere. Icing on the cake, are the elitist responses for similar user questions boiled down to "don't use Bluetooth headphones as they add extra latency". Thanks for the non answer :)
+    
+      Luckily, Ardour supports PulseAudio nowadays (don't remember if that was always the case, or it was only ALSA/jack before). Unfortunately, as a fan of Renoise sampler/effects editor, I wanted to use the Redux VST with Ardour, however there seems to be an oustanding bug from 2015 where keyboard input is captured by Ardour instead of allowing it to go through the VST.
+    
+      Based on the last few posts I've seen, options might include switching out my window manager, or switching over to Reaper, which had the same issue, but was fixed this summer. I'm now considering doing the later, as it seems to support PulseAudio, but I'm just gonna have to relearn things I've already learned in Ardour before. Probably by that time I'm familiar with the shortcuts/UI I'll be fed up, and put any idea I might have on hold for another 5 years.
+    
+      Let's hope Pipewire is going to really make everything more seamless in the future :)
+[END R5854]
+
+[R5855 C 2020-11-22 parent=UNSPECIFIED speaker=2]
+BODY:
+What kind of music do you make/want to make? As much as you might say "don't use bluetooth" is an "elitist non-answer", it's legit for the better. Believe me, I gave it a shot. The latency you're looking at is not minimal. We're talking latency that could be measured in sixteenth notes in an average tempo. If you're drawing midi, or you're only mixing, you would be fine. If you're playing in guitar or singing, you be fine as long as you don't monitor (but you'll have to latency compensate afterward, because your audio will be like 200ms behind). If you're playing in midi, it's bordering on undoable. You'll hit a note, and feel the space between when you hit it and when you hear somethings. It would take a ton of practice to get that right, and in the end, it's just not worth it.
+    
+      As much as you might hate this answer, do yourself a favor and don't use bluetooth when you produce. It's just not worth it. That said, the guy talking about loopback in pulse is right.
+    
+      Also, I use reaper on a regular basis, and it works like a charm on both windows and linux. I've made most of my music on windows, but I've definitely released a few tracks that were made on entirely linux (which one I use mostly depends on which os I'm using more for normal things).
+    
+      I haven't used ardour for more than like 5min, but it seems a lot worse to me (I don't think it even comes with a proper graphic eq? Like come on! That's a standard thing in modern daws). Bitwig seems solid, but I've never tried it.
+    
+      Anyway, music production on Linux is totally doable, although definitely painful in places (lack of native plugins, occasional stability issues. I made a post here several months ago outlining my experiences). I much prefer jack to asio btw, it's much more flexible. The thing to keep in mind is that some genres are much better suited to the tools Linux offers. If you can give some insight into the type of music you want to make, we can likely help you out a bit more thoroughly.
+[END R5855]
+
+[R5856 C 2020-11-22 parent=R5855 speaker=1]
+BODY:
+I'm mostly into remixing electronic/pop music.
+    
+      I just use Ardour for track arrangement, lightweight slicing, basic filters, eq and such (yes, there is no built-in Equalizer, they all come via plug-ins, but officially it ships with a decent one now).
+    
+      How I used to do things back in 2015, was to run both Ardour and Renoise via jack. Then route Renoise output to a capturing track in Ardour, as the Renoise sampler has everything I need, and more. I'm just not a fan of using their sequencer.
+    
+      In my current setup I'm just running Ardour with Redux (all the Renoise features I want), and earlier today I was able to have it finally work! (using obscure "incantations", enable this view, click this button, focus this window)
+    
+      In terms of latency I have not noticed any yet, but what bothers me, and why I've remarked those responses as elitists are that the question is "how do I make X work", I'd prefer no answer than "you shouldn't do X, do Y instead".
+    
+      Anyway. Thanks for your input!
+https://i.imgur.com/yUVarfy.png
+[END R5856]
+
+[R5857 C 2020-11-22 parent=UNSPECIFIED speaker=3]
+BODY:
+If people are saying switching your DE/WM might fix your issues, you should give it a shot. You can do that in like 5 minutes.
+    
+      What WM are you currently using?
+[END R5857]
+
+[R5858 C 2020-11-22 parent=R5857 speaker=1]
+BODY:
+The suggestion I saw was to switch to Fluxbox. Currently using the XFCE4 wm (whatever that is called).
+    
+      However, since the time when I opened this thread I was able to make the Redux VST work.
+    
+      Finally I've got an environment I can work with now :)
+[END R5858]
+
+[R5859 C 2020-11-22 parent=UNSPECIFIED speaker=4]
+BODY:
+I've been using LMMS for a game soundtrack project. It's fine for that, but I could see it being a frustrating experience to make music at a more professional level. It has gotten much more stable over the years, but the interface is like wearing mittens.
+[END R5859]
+
+[R5860 C 2020-11-22 parent=R5859 speaker=5]
+BODY:
+I've recently started producing music as a hobby of sorts, and I've been using LMMS too. I simply ran into it by googling "music production software linux" or something like that. Could you (or someone else) explain what I'm missing for not using a professional DAW?
+[END R5860]
+
+[R5861 C 2020-11-22 parent=MISSING:t1_gd6a4bj speaker=6]
+BODY:
+I'm not saying this will solve all your problems but well.. I don't fiddle with console commands and I have jack and pulseaudio working at the same time in a stable manner. I have installed Cadence and pulseaudio-jack. Now when I want to do music stuff I just launch Cadence and press start and away I go :)
+[END R5861]
+
+[R5862 C 2020-11-21 parent=UNSPECIFIED speaker=7]
+BODY:
+As you said, bitwig works on linux. What's more, is it works well on linux
+[END R5862]
+
+[R5863 C 2020-11-22 parent=UNSPECIFIED speaker=8]
+BODY:
+I use Ubuntu Studio + Bitwig Studio.
+    
+      The way that different parts are working together is painstakingly obtuse almost to the point of obfuscation. I know that there's ALSA at the bottom, then there's JACK which is using ALSA and then PA which is also a JACK client, but other than that? ¯\(ツ)/¯
+    
+      The Linux audio ecosystem is one with begrudgingly little documentation, I'm afraid.
+    
+      But at least I'm not getting any headaches with realtime / lowlatency stuff not working, having xruns and getting audio in/out of interfaces. I boot into Ubuntu Studio and as strange as it is, it just werks tm
+[END R5863]
+
+[R5864 C 2020-11-22 parent=UNSPECIFIED speaker=9]
+BODY:
+Checkout pipewire, it's pretty new drop in replacement for pulse/jack and works pretty much without any issues for me, pulse audio stuff continue to work as if pulse is installed and even jack apps work as if you have jack (while you only have pipewire with it's pulse/jack shims)
+    
+      It's still early in development but for me and many others is stable for day to day use. And if you have issues with hardware or software they tend to fix any reports pretty quickly
+[END R5864]
+
+[R5865 C 2020-11-22 parent=UNSPECIFIED speaker=10]
+BODY:
+I've used FL Studio for about the past 10 or so years. Switched to Linux a few years ago, ran it in Wine, and it works basically flawlessly. I just use Pulseaudio because it works well enough.
+[END R5865]
+
+[R5866 C 2020-11-21 parent=UNSPECIFIED speaker=11]
+BODY:
+Very much enjoying REAPER on Kubuntu right now. LinVST works very well with my Fabfilter, DMG, PSP, and NI plugins. I was already using REAPER on MacOS prior to switching to Kubuntu so there hasn't been much of a noticable change for me.
+[END R5866]
+
+[R5867 C 2020-11-22 parent=UNSPECIFIED speaker=12]
+BODY:
+I only use Ardour, with the Calf plugin suite, which is the most useful, professional looking, free plugin suite I have ever seen. Their multiband compressor is the shit. But I am very aware that the single reason Ardour does the job, is because I don't need to input MIDI in the DAW. The only time I tried it was a shitshow, trying to understand how jack works or whatnot.
+    
+      So my experience with it is very good because I only record audio from my sound interface and do mixing on Ardour, which is exactly what it is tailored for. The day I'll get a MIDI interface, I think I'll have to resort to using windows if nothing changes. But for my everyday recordings with my band, it's very good. Not as intuitive as Cubase and not as many possibilities as ProTools but I have a degree in music tech and it's plenty enough. Ardour is powerful and I don't doubt that it will eventually get even better, with support from us users.
+[END R5867]
+
+[R5868 C 2020-11-22 parent=UNSPECIFIED speaker=13]
+BODY:
+I think cadence vs qjackctl is a different strokes kinda thing. I prefer qjackctl because it's lighter and I hate dragging around the giant canvas in cadence.
+    
+      My experience setting up a new machine with Pop!_OS last summer was really nice: install the kxstudio repo and all the software I needed was just an apt install away.
+    
+      My main remaining point of friction is that even though i can get pulseaudio and jack talking to each other, pulse likes to eat CPU when jack is running. So I'm also really looking forward to pipewire.
+[END R5868]
+
+[R5869 C 2020-11-22 parent=UNSPECIFIED speaker=14]
+BODY:
+Not mine, but here's an artist I recently discovered: https://sevish.com/2019/how-to-make-microtonal-music-on-linux/
+https://sevish.com/2019/how-to-make-microtonal-music-on-linux/
+[END R5869]
+
+[R5870 C 2020-11-22 parent=UNSPECIFIED speaker=15]
+BODY:
+Can you share the 3 step approach for Bitwig on Fedora?
+    
+      I remember doing it a few versions ago and needed a random Java library and foolishly forgot to note down the steps I took.
+[END R5870]
+
+[R5871 C 2020-11-22 parent=R5870 speaker=1]
+BODY:
+This is the tutorial I've used to convert it to a rpm. Be sure to check the notes, as the patch version will differ and buildroot must be specified in absolute path (noted in the article, but worth reiterating if you're in a hurry and just want to copy paste the steps :)
+https://blog.lambda.cx/posts/bitwig-studio-on-fedora-32/
+[END R5871]
+
+[R5872 C 2020-11-22 parent=UNSPECIFIED speaker=16]
+BODY:
+for any like serious production I want to do I have to painstakingly boot into my windows partition because there's nothing like Reason on linux (Id probably agree that something like Ableton has a Linux equivalent, but I've yet to see a DAW on linux with good built in software synths like Reason)
+    
+      the best part is that Reason is this close to working decently enough on wine, but it doesn't detect a filesystem so I can't actually open or save anything
+[END R5872]
+
+[R5873 C 2020-11-22 parent=UNSPECIFIED speaker=17]
+BODY:
+I tested and liked ardour. does anybody still uses midi today ?
+[END R5873]
+
+[R5874 C 2020-11-22 parent=UNSPECIFIED speaker=18]
+BODY:
+Fuck Trump
+[END R5874]
+
+[R5875 C 2020-11-22 parent=UNSPECIFIED speaker=19]
+BODY:
+For me it's like everything else in Linux.
+    
+      A lot of configuring, installing, broken packages, updating, confusing/outdated UIs, crashing, debugging, etc... Till the point I figure out the perfect setup for my use case. It's (usually) smooth sailing after that.
+    
+      Until I need some more tools or my use case changes 😁 Then we are back to configuration loop...
+    
+      Still, for some reason I enjoy Linux and only switch to Windows for games.
+    
+      --
+    
+      My main issues with music production and Linux have been:
+    
+        
+      
+      Getting the low-latency setup working.
+    
+    
+      
+      MIDI keyboard and it's latency problems.
+    
+    
+      
+      Figuring out JACK, especially to be used together with alsa/pulseaudio.
+    
+    
+      
+      Crashing DAWs and plugins, and broken packages.
+    
+    
+      
+      Lack of some easy-to-use plugins ppl on tutorials use.
+[END R5875]
+
+[R5876 C 2020-11-21 parent=UNSPECIFIED speaker=20]
+BODY:
+I never quite figured out how to use the qjackctl patchbay
+    
+    
+      The patchbay is basically a list of connections that you want qjackctl to automatically make whenever that program appears. To apply it, I believe you need to press the "Save" button to save it. I think you may also need to set the patchbay as "default" in order to have qjackctl automatically activate it. Unfortunately I don't have access to qjackctl at the moment but from what I recall that is basically all that's needed for it.
+    
+      As for using bluetooth headphones with Jack: IME you are correct about it not really being possible (at least, as far as I can tell). However I've been playing around with Pipewire and despite it still not being recommended for general use yet, it's already been really nice to use. It already works nearly perfectly with qjackctl (connections can be made/removed, patchbay works as long as you make connections to the name of the audio device since Pipewire uses its actual name instead of just "system"), however there are still some minor issues. For example the tracker Radium seems to crash because it attempts to read the block size of the jack server, which is either not yet implemented into or maybe simply not applicable to Pipewire. Radium thus gets a response of "0" which is nonsense, resulting in the crash. At least, that's my guess; I haven't actually tested it out in Jack yet to see if it works there.
+    
+      Anyway, Pipewire does seem to connect to my bluetooth headphones and the advertised compatibility with Jack is true. Same with Pulseaudio programs. There are definitely some issues with Pipewire still but so far I've been impressed with how good it already is. Of course, with it being so new it's still not complete and has some rough edges; namely, documentation of course is somewhat lacking, and while it works with i.e. Qjackctl, the Pipewire-native session managers aren't yet fully functional from what I can see.
+    
+      I'm not sure I would recommend Pipewire for general use just yet, especially if you're not in the mood to deal with other bugs/issues, and the configuration you might need to do to get it working as desired with your particular setup. But if my experience so far is any indication, audio on Linux has a bright future ahead.
+[END R5876]
+
+=== THREAD t3_1pat7op | root=R5803 ===
+
+[R5803 P 2025-11-30 parent=- speaker=1]
+TITLE: Linux Audio Frustrations. Would appreciate advice on direction with audio workflows for music production
+BODY:
+I'm coming to this community with a mix of frustration and genuine appreciation. I've been a Linux user for over two decades and have always championed open-source software. However, I'm at a crossroads with audio production and DJing on Linux. I am currently using Fedora and regularly having a whole heap of audio issues.
+    
+      The reality is that audio configuration can be a significant time sink. Instead of creating music, I find myself spending evenings debugging hardware configurations, trying to get midi recognised, wrestling with ALSA, PulseAudio, and PipeWire, and troubleshooting device routing. The technical overhead very often is actively preventing creativity rather than enabling it. Case in point, this evening, where I specifically set aside time to record a mix on Mixxx and Reaper, but instead spent hours on the terminal trying to solve a problem with ALSA.
+    
+      For the first time in a very long time, I'm seriously considering a Windows machine purely to have a more seamless music production experience. This isn't a decision I'm making lightly it goes against everything I've practiced and believed in for years.
+    
+      I'm curious:
+    
+        
+      
+      How are other musicians and DJs managing audio workflows on Linux?
+    
+    
+      
+      What tools, distributions, or approaches have you found that minimize configuration headaches?
+    
+    
+      
+      Has the audio ecosystem improved in recent years, or are these challenges still prevalent?
+    
+    
+      
+      I'm not looking to bash Linux!! I love this ecosystem. I'm looking for constructive insights and potential solutions from people who are passionate about both Linux and music. I deliberately haven't been specific about the technical aspects of the problems I am experiencing, but am rather looking for general advice.
+[END R5803]
+
+[R5804 C 2025-11-30 parent=UNSPECIFIED speaker=2]
+BODY:
+Have you tried another Linux Distro. While Fedora is fine for many things, it is bleeding edge, so many changes get in before they are fully tested.
+    
+      I'm using an Ubuntu LTS version; more significant changes only get to me every two years. There is even a specialized Ubuntu version for audio, 'Ubuntu Studio'.
+    
+      I'm on linux for two decades. While I like some tinkering once in a while, I mostly want to be productive.
+[END R5804]
+
+[R5805 C 2025-11-30 parent=R5804 speaker=1]
+BODY:
+Hmm, yeah this is a really good point. Perhaps I need to go back towards Ubuntu (where I came from).
+    
+      Do you generally find your sound setup easy and stable on Ubuntu? Have you ever used Ubuntu Studio yourself?
+[END R5805]
+
+[R5806 C 2025-11-30 parent=MISSING:t1_nrloi11 speaker=1]
+BODY:
+I have got `pw-jack` installed but I haven't used it to launch Reaper like that, no.
+    
+      I had not heard of using a patchbay app at all, nor Helvum specifcally. I wonder if either of these can solve any of the persistent problems I have been having. I appreciate the suggestions.
+[END R5806]
+
+[R5807 C 2025-12-01 parent=R5806 speaker=3]
+BODY:
+Not only are there patchbay apps like Helvum or Qpwgraph but there are also session management apps like Raysession. This has a graphical patchbay and can store "sessions" you create. So if you want to launch lets say a DAW, a standalone synth and do some specific routing to/from specific devices you can set that all up and save it as a session and then it will launch everything and make all the connections automatically when you load the session. It's a must have IMO.
+    
+      I've been using regular old Ubuntu for years with the liqourix kernel and audio work has been rock solid. If you need help tuning your system check out Millisecond (on Flathub). It will let you know if your system is properly set up for pro audio work.
+[END R5807]
+
+[R5808 C 2025-11-30 parent=UNSPECIFIED speaker=4]
+BODY:
+What distro do you use? Have you considered using a distro that is specifically for Music Production like Ubuntu  Studio or AV Linux?
+[END R5808]
+
+[R5809 C 2025-11-30 parent=R5808 speaker=1]
+BODY:
+I use Fedora on version 42 at the moment.
+    
+      I had briefly thought about a music production specific distro but I wanted to use my adequately powerful main PC as an all in one.
+    
+      Also I wasn't sure how active Ubuntu Studio was in terms of development.
+    
+      Do you use either of these yourself?
+[END R5809]
+
+[R5810 C 2025-11-30 parent=UNSPECIFIED speaker=5]
+BODY:
+I tried Linux audio three times over the last ten years. The first two times, I found it unusable, but I have been using it pretty much all this year, and it has worked great. Using Ubuntu Studio and a class compliant RME interface, I have had no trouble. It just works.
+    
+      That is, it just works with Linux native programs and plugins. Reaper works flawlessly, as do the Linux native plugins I’ve used from u-he, Audio Thing, and others. I tried wine/yabridge to use some of my Windows plugins, and that was a buggy pain in the ass, so I just stick with Linux native stuff.
+[END R5810]
+
+[R5811 C 2025-11-30 parent=R5810 speaker=1]
+BODY:
+Yeah I didn't even mention my attempts to get Windows applications and plugins to work via Wine, Bottles, Yabridge etc etc.....none of it worked. I am mostly happy to stick to Linux native applications though, rather than be forced to use Windows, like Mixxx, Reaper and synths like Vital.
+[END R5811]
+
+[R5812 C 2025-11-30 parent=UNSPECIFIED speaker=6]
+BODY:
+A few years ago having to configure JACK used to be a big issue that broke half the time even when I wanted to do something simple, and I spent more time configuring my setup than playing, like you said. That's why, unfortunately, I second the opinion of using a specialized distro which does only music, at least for now.
+    
+      If you don't mind, what was the ALSA issue you were experiencing, just to get an example?
+    
+      (My current experience for my simple use cases is that nowadays recent versions of Pipewire work out of the box. I plug my MIDI keyboard, open an Ardour project and poof everything is there, I can immediately start playing. It's been stable like this for a year or two now without breaking ever since I switched to Pipewire. It's absolutely fantastic, it used to be so difficult and now I have nothing to do! So the potential for it to work for you is definitely there, if not now maybe in a year or two when things have stabilized enough.)
+[END R5812]
+
+[R5813 C 2025-12-01 parent=R5812 speaker=1]
+BODY:
+To answer your question: I was experiencing a total audio routing failure on my main Fedora system. I use it for music and everything else besides. All audio devices were in a suspended state, preventing sound output across applications. Despite devices being recognised by the system, no audio would play whether from YouTube, system sounds, or test audio files. And infact video files just wouldn't play unless I switched between audio settings in the settings GUI.
+    
+      The issue appeared to involve configuration conflicts between PulseAudio and PipeWire, potentially resulting from system configuration corruption or complex audio routing problems. Systematically debugging the audio subsystem eventually resolved the issue, but the process highlighted the ongoing challenges of audio configuration in Linux. I think I have solved the issues now using an LLM on the command line.
+[END R5813]
+
+[R5814 C 2025-12-01 parent=UNSPECIFIED speaker=7]
+BODY:
+I believe I have a workflow similar to yours.I produce my music and use MIXXX to perform.
+    
+      I've been producing for a few years now, entirely in Ardour, and I think I've grown accustomed to everything it has to offer, as well as its limitations.Currently, I use Debian 13 because it's a distribution that doesn't change configurations during updates and doesn't constantly update a bunch of packages. I set up the audio on Debian once and never touch it again.I feel that Ardour and other audio programs perform better when running on Debian.
+    
+      I don’t install all those plugins available in the repository. I read the manuals for the LSP plugins and use them in all my productions. I’m familiar with how they work and behave, and I’ve created various presets for different types of instruments. Often, I just load the plugin (EQ, compressor, etc.), load my preset, tweak it a bit, and that's it.
+    
+      I can confidently say that from 2015 until now, audio on Linux has improved tremendously. Really a lot. The plugins have evolved in both usability and quality. Ten years ago, we had ugly options that would always crash and close unexpectedly. Today, I work for hours without any issues; sometimes, I go days without encountering a single crash.
+    
+      Regarding recording your set in MIXXX, is it really necessary to record the set in Reaper? I'm asking because MIXXX has a function to record the set in various different formats. If your goal is to edit something, maybe it would be better to record in MIXXX and then import the file into Reaper, is that an option?
+    
+      I have some tutorials on my channel about Linux sound systems an the possible configurations (only alsa; pipewire + jack; jack + pulseaudio; only pipewire, etc) but they are on PT-BR.
+    
+      https://www.youtube.com/@tonilinkxlr
+https://www.youtube.com/@tonilinkxlr
+[END R5814]
+
+[R5815 C 2025-12-01 parent=R5814 speaker=1]
+BODY:
+> Regarding recording your set in MIXXX, is it really necessary to record the set in Reaper?
+    
+      I actually thought this myself, late last night! And the answer for the set I am planning is no as I am just planning on mixing tune from two channels. However, I am planning to integrate live elements such as a drum machine-sampler in the future, so I need a set up that brings the audio from my decks and my drum machine together and that's where my Behringer mixer comes in. I can also apply some FX via the send on the mixer.
+    
+      The mixer has a audio to digital converter which get sent to Reaper via USB and I then record.
+    
+      Perhaps if I had better decks (I only have two channel beginner decks) I could run the audio of the drum machine in to those and record in Mixxx, I am not sure. But right now that's not the case for me and I have the Behringer mixer so that should work.
+    
+      How do you find recording via Mixxx alone? What format does it give you and what's the quality like?
+[END R5815]
+
+[R5816 C 2025-12-01 parent=UNSPECIFIED speaker=8]
+BODY:
+When using Reaper and wanting the lowest latency, use the alsa backend and make sure you have pw-alsa installed. Some distro's don't set the device to 'default' in Reaper, that will solve the exclusive access problem.
+    
+      In general I would avoid reaper (though being a big fan of the DAW), until it has a native Pipewire implementation. I would recommend looking into Bitwig, Waveforms or Zrythm for a 'close to macOS/Windows' seamless experience.
+[END R5816]
+
+[R5817 C 2025-12-01 parent=R5816 speaker=1]
+BODY:
+Thanks so much for the advice. I will look into all of those. I really liked Reaper and seems to do most things I want and while Bitwig Studio is a tad expensive and I am only just starting out and on a tight budget. On the other hand, if it massively solved my audio issues, I'd go for that over the whole 'switch to Windows' route I was considering.
+[END R5817]
+
+[R5818 C 2025-12-01 parent=UNSPECIFIED speaker=9]
+BODY:
+I have moved to Linux Mint from Windows. There are some VSTs that I may miss, but presently I am starting to find my stride and I’ve been documenting my journey on my website (mostly a how-to guide for myself, but others may also find it helpful).
+    
+      https://www.ambientspace.com/technical-notes/bitwig-notes/linux-audio-considerations
+https://www.ambientspace.com/technical-notes/bitwig-notes/linux-audio-considerations
+[END R5818]
+
+[R5819 C 2025-12-01 parent=R5818 speaker=10]
+BODY:
+Very cool. And nice site.
+[END R5819]
+
+[R5820 C 2025-11-30 parent=UNSPECIFIED speaker=11]
+BODY:
+I understand your frustration, and with the risk of adding yet another layer of complication: Have you tried a VM for your needs? If you have a spare gpu and beefy cpu, you could try kvm+gpu passthrough, throw looking glass on the stack and you can work in windows with low latency on one of your desktops in fedora. Does take a chunk of time to configure though.
+[END R5820]
+
+[R5821 C 2025-12-01 parent=R5820 speaker=1]
+BODY:
+A VM did cross my mind but I have had experience of passthroughs in the past and it does sound like it'll be more configuration hell.
+[END R5821]
+
+[R5822 C 2025-11-30 parent=UNSPECIFIED speaker=10]
+BODY:
+Mostly here to 🍿 but very interested in your and others' specific experiences here. I'm coming from the opposite direction: I daily drive Linux Mint but use an air-gapped Windows 7 machine for music production. I'd like to switch to Linux, but don't want to end up in config hell. (With all its shortcomings, my existing setup does just let me turn it on and start getting into the creative flow.)
+    
+      I'm hopeful, as I'd tried switching fully to Linux several times since the 90s, but until 2021 I couldn't stick with it. By 2021 it was ready for prime time, though. Now there are very few, highly specific things I miss from Windows. Never going back.
+    
+      Anyway, I'd like to take the plunge for music produciton but I'm hesitant due to concerns like this. Will be listening here to get a feel for whether it's worth a time investment. (Already noted: go with a music-specific distro--Ubuntu Studio of AVLinux, perhaps?)
+    
+      Will take any guidance or advice. Thanks! And good luck OP, getting past the tinkering stage.
+[END R5822]
+
+[R5823 C 2025-12-01 parent=UNSPECIFIED speaker=12]
+BODY:
+For the most part on Arch personally, audio Just Works™ with pipewire and the drop-in audio server replacements. I'd imagine it's similar on distros that ship pipewire by default like Fedora
+[END R5823]
+
+[R5824 C 2025-12-01 parent=UNSPECIFIED speaker=13]
+BODY:
+I prioritize stability over package freshness by opting for an LTS release.
+    
+    
+      
+      Minimal installation of Kubuntu + Ubuntu Studio Installer, selecting only the bundles I need.
+    
+    
+      
+      I centralize everything in Bitwig Studio, using stock components as much as possible.
+    
+    
+      
+      If I need to add plugins, I only use native Linux plugins.
+    
+    
+      
+      I almost forget that I'm running Linux.
+[END R5824]
+
+[R5825 C 2025-12-01 parent=UNSPECIFIED speaker=14]
+BODY:
+same here (kind of). tried to make it work in Linux for Music production. However, the main culprit here is less the DAWs than the plugins that you are already invested in (Arturia, NI, Scaler, etc... for example)  and that you don't want to throw to the bin.You can have your DAW work in Linux though, IMO, it is more inconsistent than Mac or Windows.one day your machine is working perfectly then the next it's not.
+    
+      I personally gave up, I bought a Mac Min M4 for Music Production and Linux Fedora 43 KDE for the rest.
+    
+      NB: I need to acknowledge that Linux has made tremendous progress in that field (and more).
+[END R5825]
+
+[R5826 C 2025-12-01 parent=UNSPECIFIED speaker=15]
+BODY:
+You can check my post or replying posts here
+[END R5826]
+
+[R5827 C 2025-12-02 parent=UNSPECIFIED speaker=16]
+BODY:
+i ended up just buying a m4 mac mini, it runs ableton and FL and that's all I use it for. I tried my best with bitwig ( I didnt really like it ), running FL under wine etc but had latency issues. also my 1st gen 8 channel focusrite interface doesn't work well with linux, the newer 3rd gen 2 channel one works great though :)
+[END R5827]
+
+=== THREAD t3_11kvo5t | root=R6423 ===
+
+[R6423 P 2023-03-07 parent=- speaker=1]
+TITLE: Pros and Cons and some important factors/considerations when deciding between Linux and Windows for music production?
+BODY:
+A little background: I'm a linux user and have been using Arch Linux as my desktop OS for many years. For general computing and everyday stuff, linux is what I prefer, but it's not something that I am necessarily bound to.
+    
+      Currently I'm actually in the process of building a new desktop computer with the specific purpose of Music Production in mind  so I was wondering if anyone could perhaps shed some light on the subject in regards to Music Production on Linux vs. Music Production on Windows, the pros and cons of each, what I might have to sacrifice if I choose one over the other, etc.
+    
+      I am aware of the lack of DAW selections for Linux and I'm honestly ok with it I think since there are already a decent amount of capable DAWs  varieties available for linux (Reaper, Ardour, Renoise, Bitwig....).
+    
+      For example, I've heard great things about "yabridge". So will I be able to use yabridge to run all the plugins, vst, vsti software perfectly without any issues or a decrease in performance or latency? Or only "some" plugins, vst, vsti will work for it while a plethora of others won't? Because for the type of music I want to make I will be installing a lot of VSTi instruments, like for piano, and a few instruments like cello from orchestral vsti, as well as lots of synths and playing them with a midi controller or my digital piano, etc. Will all these software work on linux through yabridge? Or how about support for hardware devices?
+    
+      In addition, are things like Jack2, pipewire a pro or a con? I've heard mixed sentiments. On one hand, some have said that they are great because they allow you to conveniently connect devices but on the other hand I have also heard that they are not reliable and they crash a lot?!
+    
+      Anyways, as a novice, these are some of the initial questions that came to mind. I'm sure there are plenty of other considerations I need to take into account. If any of you have experience working in both systems and can offer an honest opinion or share your thoughts on the subject or perhaps other key factors that I am not aware of as a beginner, please let me know!
+[END R6423]
+
+[R6424 C 2023-03-07 parent=UNSPECIFIED speaker=2]
+BODY:
+For example, I've heard great things about "yabridge". So will I be able to use yabridge to run all the plugins, vst, vsti software perfectly without any issues or a decrease in performance or latency? Or only "some" plugins, vst, vsti will work for it while a plethora of others won't? Because for the type of music I want to make I will be installing a lot of VSTi instruments, like for piano, and a few instruments like cello from orchestral vsti, as well as lots of synths and playing them with a midi controller or my digital piano, etc. Will all these software work on linux through yabridge?
+    
+    
+      Most plugins work, but there is some that don't. And most of the plugins that don't work are beacause authorization of them fails. So if you get those plugins cracked versions, they will work.
+    
+      
+      Or how about support for hardware devices?
+    
+    
+      If hardware is midi controller, then it most likely will work. But if there is some software for configuring that, most likely it won't work.
+    
+      I would say that if you love Linux and hate Windows, then picking Linux is good idea. If you would not use those words to describe your relations, then Windows might be easier for you.
+    
+      And sure, there is hybrid option (if you have more than one computer): use Linux as you main OS, but have another computer with windows, serving parts you are missing. You can use plugins from another machine with Audiogridder.
+[END R6424]
+
+[R6425 C 2023-03-07 parent=UNSPECIFIED speaker=3]
+BODY:
+So, I would overall list JACK/PipeWire as a pro - not because of connecting devices, but because they allow you to route audio arbitrarily. Like, if you find a standalone app you really like you can route that audio into a DAW (or vice versa). They can be fiddly to set up just right for good latency, but generally once that's done you never need to touch it again. At the moment, I still prefer JACK but that's just me.
+    
+      VST availability is definitely a con, though yabridge does work pretty well in my experience. I don't use any paid plugins that aren't native, so none that I've tried have failed, but some plugins that require phoning home (or, god forbid, a USB dongle) may not work. At this point, 99.9% of what I need is handled by free/FOSS plugins and the built-in tools in Bitwig.
+    
+      One con that hasn't been mentioned here is audio interfaces that require a software component to work properly. If the device is USB Audio class compliant, it will Just Work (tm), but some interfaces with built-in DSP or virtual mixers for many channels that require a companion application to control those features will not. I have heard many Universal Audio devices don't work correctly for example.
+    
+      Google around a bit for whatever interface(s) you're interested in before pulling the trigger.
+[END R6425]
+
+[R6426 C 2023-03-16 parent=MISSING:t1_jcd2k0y speaker=3]
+BODY:
+So, for starters, I'm also just a hobbyist. But for a long time my PC was my ersatz guitar/bass amp because of volume concerns, so realtime performance and latency have been something bordering on an obsession :P
+    
+      Still is, I guess, but now we have some more room between us and the neighbors and my wife no longer works from home so I can let the amps rip again.
+    
+      Anywho.
+    
+      A big part of it is frankly that it's just JACK is what I'm used to. I spent way too many years with it, I guess.  The other is I still get either slightly worse latency or more audio crackling/XRUNS with PipeWire (with and without the JACK compatibility lib, though the latter is better with Bitwig. I suspect their native PipeWire implementation needs some updates). It's not unusable by any stretch, but I can eke a little more performance out of JACK which helps with doing realtime guitar/bass amp stuff.
+    
+      I could probably tune it better, but at this point I already know how to tune JACK and with JACK2+DBUS Pulse works with it without any messing about these days, so that isn't a problem for me.
+[END R6426]
+
+[R6427 C 2023-03-07 parent=UNSPECIFIED speaker=4]
+BODY:
+My background is similar to yours; I’ve been a Linux user for many years at home and at work. I’m strictly an amateur home studio musician/producer.
+    
+      For me this decision came down to Pro Tools vs. one of the Linux DAWs. I took a college course on music production and learned Pro Tools very well. But after experimenting with Ardour and getting quite good results, and knowing I’d be able to apply my Linux skills to any issues that I might encounter, I decided to roll with Linux and Ardour. I’ve been running Ubuntu Studio LTS ever since and so far have not regretted that decision. Strictly a hobbyist, though, so YMMV.
+[END R6427]
+
+[R6428 C 2023-03-07 parent=UNSPECIFIED speaker=5]
+BODY:
+with your experience with Linux/ arch, the only "con" are certain plugins/ virtual instruments which are running in Windows and not via yabridge/ Wine.
+    
+      I took a while for me to setup my system with Reaper on Linux Mint. Then, easy and reliable, no crashes, only with certain plugins and Reaper has a display which plugins behave badly. Better performance then under Windows.
+    
+      Pipewire, Jack gives you more flexibility to setup multiple inputs, mapping to multiple outputs. I dont need. I setup my Midi keyboard and audio ins once and thats it. No need for Jack, Pipewire.
+[END R6428]
+
+[R6429 C 2023-03-07 parent=UNSPECIFIED speaker=6]
+BODY:
+Pipe wire in my experience is good enough for most use cases. One other thing where windows might be needed is dealing with some hardware and firmware upgrades. Dual booting windows can solve this when you need to upgrade firmware or perhaps use windows in kvm with usb pass thru
+[END R6429]
+
+[R6430 C 2023-03-07 parent=UNSPECIFIED speaker=7]
+BODY:
+I love using Reaper on Linux. I do have some paid plugins that won’t work there. I keep an old windows laptop with those plugins installed. Worst case scenario I move my project to the windows machine and add the instrumentation I need then move back to Linux to complete the project. Might be annoying to some people but I don’t mind it myself.
+[END R6430]
+
+[R6431 C 2023-03-07 parent=UNSPECIFIED speaker=8]
+BODY:
+One thing that I found difficult running Ardour on Linux was sharing files with collaborators.
+    
+      Collaborators definitely were not using Linux. They could not get Ardour to run. They could not share files in Ardour format with me. Garage band/Logic Pro files were hard for me to use or I couldn't use them (I can't recall exactly). And sharing WAV or MP3 works but you lose the metadata associated with a DAW.
+    
+      Just something to consider but might be irrelevant to your use case.
+[END R6431]
+
+[R6432 C 2023-03-07 parent=MISSING:t1_jb95yy0 speaker=9]
+BODY:
+Not a lot of this comment makes much sense.Pipewire has been a godsend for a lot of people in this sub, it definitely beats the pulse/alsa/jack juggling we used to have to do.
+    
+      Any applications that use jack are working like a charm for me with pw-jack.
+[END R6432]
+
+[R6433 C 2023-03-07 parent=R6432 speaker=10]
+BODY:
+I now use Pipewire exclusively, but I've never had issues with Pipewire or Jack.
+[END R6433]
+
+[R6434 C 2023-03-07 parent=R6432 speaker=11]
+BODY:
+pw is advertised as "it just works", the gist of it is no configuration is needed.
+    
+      This has not been my experience, I still have issues that I can't solve after fiddling with the settings and asking questions every place I can.
+[END R6434]
+
+[R6498 C 2023-03-07 parent=R6434 speaker=9]
+BODY:
+What can't you get to work?If you're using ubuntu I found that using the pipewire in the ubuntu repos is a bit behind so I use the PPA for a more recent version. `pw-jack` importantly didn't work until I used the PPA.After installing the PPA and pw-jack everything just worked TM.
+    
+      I've been happily using it for recording in reaper along with midi devices, wiring to a secondary output on the fly, wiring in a a browser tab to record. Also working happily with sonobus and OBS to be able to do some quite complicated routing.
+[END R6498]
+
+[R6497 C 2023-03-07 parent=MISSING:t1_jb9qque speaker=9]
+BODY:
+I use it for music production and a lot of the questions I have seen about it are geared towards music production. You obviously haven't spent much time with it because it now contains a jack server that just works even with plugging and unplugging usb devices.
+[END R6497]
+
+=== THREAD t3_q6ir47 | root=R6111 ===
+
+[R6111 P 2021-10-12 parent=- speaker=1]
+TITLE: Is learning music production on Linux worth it?
+BODY:
+I have been using Linux as my primary driver for more than 3 years now somehow finding ways to make stuff work if its not natively available on Linux. For learning music production though, this has been a bit hard. I got FL studio through wine but I am not sure if all the plugins will run through wine. LMMS is pretty good but doesnt have the same level of community enganement and plugins as FL.
+[END R6111]
+
+[R6112 C 2021-10-12 parent=UNSPECIFIED speaker=2]
+BODY:
+Is there nothing native for Linux?
+[END R6112]
+
+[R6113 C 2021-10-12 parent=R6112 speaker=3]
+BODY:
+REAPER has had a Linux version for some time already. As a big fan of REAPER on Windows I can only say I have yet to fully test it on Linux
+[END R6113]
+
+[R6114 C 2021-10-12 parent=R6112 speaker=1]
+BODY:
+LMMS and Audacity i suppose. But like I said the plugin support on FL is phenomenol
+[END R6114]
+
+[R6115 C 2021-10-12 parent=R6112 speaker=4]
+BODY:
+Bitwig, though expensive ($400).
+    
+      (that's actually cheap for professional grade software tho)
+[END R6115]
+
+[R6116 C 2021-10-12 parent=UNSPECIFIED speaker=5]
+BODY:
+This channel has a load on audio on Linux.
+https://share.tube/c/unfa_channel/videos?s=1
+[END R6116]
+
+[R6117 C 2021-10-13 parent=R6116 speaker=6]
+BODY:
+If you have Mastodon or Pleroma you can paste the channel URL in your instances search bar and subscribe using your Mastodon/Pleroma account btw.
+[END R6117]
+
+[R6118 C 2021-10-12 parent=UNSPECIFIED speaker=7]
+BODY:
+I just want to say that the concepts you'll be learning for music production will be the same no matter which DAW you use, or which platform it's on. A beatgrid is a beatgrid, no matter whether you're using it on Linux, MacOS or Windows.
+[END R6118]
+
+[R6119 C 2021-10-12 parent=UNSPECIFIED speaker=8]
+BODY:
+You will never get the same level of community engagement in something not that popular.
+    
+      But
+    
+      What kind of audio production are we talking here? You can record tracks live on lmms or even Audacity no prob
+    
+      If you are talking DAWs both Ardour and Reaper are great , the latter having quite the community
+    
+      Then again you have Bitwig Studio which went pricey but is worth it.
+    
+      If you like is getting a realtime Linux sys running smoothly give it a shot
+    
+      At the end of the day you are going to troubleshoot on any system. Just pick your poison
+    
+      Edit on lmms thx u/reblues
+/user/reblues/
+[END R6119]
+
+[R6120 C 2021-10-12 parent=UNSPECIFIED speaker=9]
+BODY:
+If Linux is valuable enough to you that you want to find workflows that fit into your larger Linux workflow there's a lot of room to do cool shit. If you want to go the commercial DAW route Reaper is extremely powerful for conventional recording and a lot of people have moved to it from protools with good things to say. Bitwig looks like a child of FL, Ableton and trackers but I've never used it. Renoise looks incredible if you want to make tracker style music with modern production values. Tracktion Waveform looks like a really fresh and interesting approach to music production based DAWs. Most of these will offer similar feature sets to the big DAWs for a lot less money. (But I only own Reaper.)
+    
+      For plugins, Windows VST wrappers work better than you might expect for free stuff, but the copy protection on commercial plugins may give you more grief than you want to deal with. There are rad native plugins like Vital that can give more mainstream stuff like Serum a run for it's money, but it's much less established so you may not find the same wealth of tutorials around. I can vouch that Kontakt can work well with wine if that's your jam.
+    
+      Personally I'm getting into using conventional DAW production workflows less and exploring some of the less trodden territory out there. Currently I'm seeing what I can do with an OS9 emulator called SheepShaver and an ancient tracker called PlayerPro as a way of learning how to write tracker music. It's super simple compared to what we're used to these days, but the fundamentally different approach to making music is really fun. Obviously you can't use modern production techniques with software that doesn't support them, but there's still a lot of room to experiment with any software you use.
+    
+      If you want to be able to follow what everyone else is doing 1:1 without headaches Linux is going to be a more challenging option, but there is a lot of powerful software out there if you're willing to find your own way forward.
+http://reaper.fm/
+https://www.bitwig.com/
+https://www.renoise.com/
+https://www.tracktion.com/products/waveform-free
+https://vital.audio/
+[END R6120]
+
+[R6121 C 2021-10-12 parent=UNSPECIFIED speaker=10]
+BODY:
+If you want a job in the industry, absolutely not, it would be a complete waste of your time.
+    
+      As with anything, if you want to make a wage, you need to learn the most popular tools for the job. Learning how to use Digital Performer, Cubase, Pro Tools, et al. would be a far better use of your time.
+    
+      These are very deep pieces of software, taking years to master. While audio production on Linux is improving, until hardware manufacturers embrace it fully, it will always be an outlier.
+    
+      I would also caution you against it if you're looking to set up your own studio. Mainly for the hardware support - but also because you don't want to be tinkering in the middle of a session. I've also found that, even when hardware is supported, the amount of system support required is far beyond either Windows or Mac, and adds to the job.
+    
+      I run four PCs in my house, three of which run Linux. The fourth is running Windows (LTSC version) though (with no internet I hasten to add) as it's a DAW and I need it to function exactly the same way every time it boots - with zero tinkering required and no audio glitches.
+    
+      If you're just creating audio as an artist, or doing audio production as a hobby; go for it - I'm sure you can learn and achieve a lot. If you're planning on making your living as an audio engineer... no... really no...
+[END R6121]
+
+[R6122 C 2021-10-12 parent=UNSPECIFIED speaker=11]
+BODY:
+Yes, but there's some important things to keep in mind.
+    
+      First, the kernel. The default Linux kernel does not have low latency communications as a priority which allows it to be more stable. However, this can cause issues on the system when you're trying to do low-latency tasks such as recording in real time. To overcome this, find a distro that uses a low latency Kernel.
+    
+      Second, the tools. There are some dedicated distros for music/production which have curated tools for your use. Ubuntu Studio is a great place to start. In addition to having a plethora of great tools, it also has a low latency Kernel option, and enhanced audio routing capabilities.
+    
+      Third, one major restriction is that many manufacturers create hardware which can only be accessed through windows drivers and are not compatible with Linux period. This is more of an issue if you are using dedicated hardware for effects and want to control them through software. If your interest is in mic, midi, and software synth, you'll have plenty of options without hitting this obstacle.
+    
+      Finally, for DAWs, I know several people go the wine route, but it does come with limitations especially in the way of trying to make external USBs work well. A decent DAW that's Linux native is Ardour and it's free to Linux users. Give that a shot if you'd like.
+[END R6122]
+
+[R6123 C 2021-10-12 parent=UNSPECIFIED speaker=12]
+BODY:
+https://wiki.archlinux.org/title/Professional_audio#System_configuration
+https://wiki.archlinux.org/title/Professional_audio#System_configuration
+[END R6123]
+
+[R6124 C 2021-10-12 parent=R6123 speaker=13]
+BODY:
+fixed link
+    
+      EDIT: discussion says this page is terrible
+https://wiki.archlinux.org/title/Professional_audio
+[END R6124]
+
+[R6125 C 2021-10-12 parent=UNSPECIFIED speaker=14]
+BODY:
+Linux is a much more DIY approach to music production. DAW support is more limited, but there's a lot of audio processing tools, from qjackctl to livecoding environments. See also: r/linuxaudio
+/r/linuxaudio/
+[END R6125]
+
+[R6126 C 2021-10-12 parent=UNSPECIFIED speaker=15]
+BODY:
+Fedora Jam is also worth exploring.
+[END R6126]
+
+[R6127 C 2021-10-12 parent=UNSPECIFIED speaker=16]
+BODY:
+Making music on linux is awesome and hella fun. There are a lot of free tools and commercial tools nowadays, and I am sure more and more are coming. There are plenty of daws running on linux. I tend to use commercial daws just for compatibility (I use Renoise and Reaper).And there are lot of lovely plugin synth and fx! I make music both on windows and linux, but last month I started a new experimental project using only linux. I also run a newsletter talking about the process of makibg music under linux and what inspires me. You can find everything about this last project here: http://jamesevanwilson.net
+http://jamesevanwilson.net
+[END R6127]
+
+[R6128 C 2021-10-12 parent=UNSPECIFIED speaker=17]
+BODY:
+From someone who has been working with a Homestudio for years and tries to do so on Linux every now and then:
+    
+      If you don't already have a huge setup of Plugins and mostly are looking at recording, it can be a decent experience. Since Reaper is now out for Linux, i'd highly recommend it as a DAW. I'd personally go with Fedora as a base, as it's generally a great Distro, but most importantly, comes with pipewire which is the biggest improvement in Audio Handling on linux in a really long time.
+    
+      If you want to do mainly electronic music or use lots of Plugins i'd say stick with Windows. Yes, all of this CAN be done on Linux but you'll spend more time setting it up and maintaining it than making music. This is mostly an issue of Windows VST Plugins only being available through complicated applications and other means. And the selection of Linux compatible VSTs is rough at best.
+    
+      So yeah, depending on what Music you want to do it's anywhere between just now doable and just not worth the effort. Also, anything realtime Audio in wine is more or less a no-go. Just dual-boot and give Linux audio a bit more time.
+[END R6128]
+
+[R6129 C 2021-10-12 parent=UNSPECIFIED speaker=18]
+BODY:
+No mate, I've tried for a long time and it's painful. Almost no plugins are linux compatible, and if your distro ships with PulseAudio it's a nightmare to configure jack. It kills me but I've had to set a machine with w10 to get my Pro Tools up and running again, and honestly as much as I love Linux and hate windows I have to say it's thousands of times smoother on windows. That's not even a comparison, as far ahead as Linux is in a ton of domains, audio production and post-production is not one.
+[END R6129]
+
+=== THREAD t3_18m3zku | root=R6273 ===
+
+[R6273 P 2023-12-19 parent=- speaker=1]
+TITLE: What Are the Biggest Pain Points when Working On Music Projects with Linux?
+BODY:
+Hey guys, I'm a long time Linux user who's discovered a love for programming audio software. I've got to ask, what are the biggest pain points when working on your music projects with Linux? I'd like to help smooth these out, and quite possibly make Linux the your preferred environment for music.
+    
+      
+    
+      Thanks.
+[END R6273]
+
+[R6274 C 2023-12-19 parent=UNSPECIFIED speaker=2]
+BODY:
+Arturia has great gear that is non compliant with Linux.
+    
+      Maybe even offer a web based option like novation.
+[END R6274]
+
+[R6275 C 2023-12-20 parent=R6274 speaker=1]
+BODY:
+You guys might be in luck. I just bought an Arturia Minilab 3 yesterday and got it working with some software I wrote in a couple hours. I'm considering writing a program that allows you to basically create your own compatibility layer for midi input devices. This'll allow you to load up just about any keyboard with any DAW, and use it plug 'n play so long as the DAW supports my file format. It'll work just like having a professionally made  Windows driver, but on Linux.
+[END R6275]
+
+[R6276 C 2023-12-19 parent=R6274 speaker=3]
+BODY:
+Arturia has great gear that is non compliant with Linux.
+    
+    
+      Exactly what I was going to say !
+[END R6276]
+
+[R6277 C 2023-12-19 parent=UNSPECIFIED speaker=4]
+BODY:
+I've recently switched from Windows to Linux, and these are all the problems I've encountered:
+    
+        
+      
+      The whole ALSA-JACK-Pulse-Pipewire world is a mess. I don't know what to use and when.
+    
+    
+      
+      I'm not sure how to change the sample rate outside of my DAW (Bitwig).
+    
+    
+      
+      I'm uncertain if an application is occupying my sound card.
+    
+    
+      
+      I dislike using the terminal to restart audio services.
+    
+        
+      
+      I need to do this when I exit from some Windows VM with USB pass-through. I have to force reload ALSA and Pipewire. Sometimes it works, sometimes it doesn't.
+    
+    
+      
+    
+      
+      I'd like a graphical GUI to manage my VSTs-CLAP plugins (not the file manager :))
+[END R6277]
+
+[R6278 C 2023-12-20 parent=R6277 speaker=1]
+BODY:
+What kind of GUI would you like to manage your plugins? What would be the feature set? Is there a Windows program that you like that does this?
+[END R6278]
+
+[R6279 C 2023-12-19 parent=R6277 speaker=5]
+BODY:
+I don't know what distro you are currently running, but here's my experience with Ubuntu Studio 23.10:
+    
+      It comes with pipewire pre-installed. It detects automatically my audio hardware, supporting hotplug and adjusting accordingly. There's an app called Patchance, which allows me to rerout my audio connections to suit my needs. There's no need to use the terminal at all to manage the audio services.
+    
+      Since I only recently upgraded, about a week ago, I still have to test a few things, like non-linux plugins and Ardour. But so far, things have been going very smoothly.
+[END R6279]
+
+[R6280 C 2023-12-19 parent=R6279 speaker=6]
+BODY:
+qpwgraph is also great at routing audio, and it will also route video.
+[END R6280]
+
+[R6281 C 2023-12-20 parent=R6277 speaker=7]
+BODY:
+ALSA/Pulse general purpose APIs These are equivalent to your winapi option on windows. Of the two Alsa is the most low level.Jack is your equivelent to Asio, with some additional functionality. This until recently was the way you did ProAudio on Linux.
+    
+      Pipewire is the new kid on the block. My understanding is that it emulates jack functionality for pro audio applications but isn't as stable. It makes handling multiple sound devices a lot easier (say you use usb microphones) a current limitation of Jack.
+    
+      I am still running jack, it works for me and I don't need to use multiple sound devices at the same time. I use the Cadence suite to control jack which in itself takes control of the sound card (in the same way that asio does) pulse is able to communicate with jack which is how I get web browser etc playback on my system.  Cadence and it's related applications let me set sample-rates and route audio between applications.
+[END R6281]
+
+[R6282 C 2023-12-20 parent=R6277 speaker=8]
+BODY:
+The whole ALSA-JACK-Pulse-Pipewire world is a mess.
+    
+    
+      - agreed
+[END R6282]
+
+[R6283 C 2023-12-19 parent=UNSPECIFIED speaker=9]
+BODY:
+One big pain point for me is windows plugins. I wish with every fiber of my being that there were an organization out there doing for plugins what Steam does for games. Instead I have this convoluted setup with my main PC and a Windows PC. I can't think of the name of the program right now but it basically sends the GUI of the plugin to my Linux PC. The audio and MIDI routing is convoluted but it works for now
+[END R6283]
+
+[R6284 C 2023-12-20 parent=R6283 speaker=1]
+BODY:
+I think you might be in luck. I'm working on my own free software plugin format. I know that a few of these exist, but the benefits of using mine is that it'll be libre from top to bottom, and it's actually being developed instead of being yet another stalled project. It's GPL, so plugins which use my toolkit must also be GPL too. It's an open format though, so anyone can write their own toolkit based on the standard to get around that limitation. It's a part of a whole suite of audio stuffs that I'll be developing to make audio less of a pain on the free desktop.
+[END R6284]
+
+[R6285 C 2023-12-20 parent=UNSPECIFIED speaker=10]
+BODY:
+Nothing at all on the actual audio side. I use Reaper (native) with a Scarlett Solo and it's great. Nice low latency when recording guitar (et al.) and no dropouts.
+    
+      It's the plugins that get me. There are a couple of Windows only plugins that I live by, and one of them has the mouse pointer bug with yabridge. I have to fight with it constantly.
+    
+      That said, it's a minor inconvenience.
+[END R6285]
+
+[R6286 C 2023-12-20 parent=R6285 speaker=1]
+BODY:
+Which plugins do you live by? I'm writing a plugin toolkit, so I'd like to make some killer plugins with it.
+[END R6286]
+
+[R6287 C 2023-12-20 parent=UNSPECIFIED speaker=8]
+BODY:
+Not working 'straight from the box', as Windows and Mac OS does.
+    
+      I really don't want to use the command line; I would have thought that Linux was a mature enough OS that I shouldn't need to.
+    
+      Someone has said that Ubuntu Studio 23.10 does work 'straight from the box'.
+[END R6287]
+
+[R6288 C 2023-12-21 parent=R6287 speaker=1]
+BODY:
+I'm sorry someone mislead you, that really sucks. If it helps, I'm trying to make Linux audio as command-line free as possible.
+[END R6288]
+
+[R6289 C 2023-12-19 parent=UNSPECIFIED speaker=11]
+BODY:
+Singers, it's always the singers.
+[END R6289]
+
+[R6290 C 2023-12-20 parent=R6289 speaker=1]
+BODY:
+Singers?
+[END R6290]
+
+[R6291 C 2023-12-19 parent=UNSPECIFIED speaker=12]
+BODY:
+latency is the biggest pain point for me. the best I've ever gotten is with a low latency kernel and straight jack but every fucking distro wants to fight me by putting pipwire in there with no way at all to configure the fucking thing.
+[END R6291]
+
+[R6292 C 2023-12-21 parent=UNSPECIFIED speaker=13]
+BODY:
+I do like working on Linux, and have actually used it in a professional context as an experiment, with good results. But working on a well-tuned, stable Windows box is what clients deserve. Awkward conversations are not what I want to be having because of some wrapped plugin corrupting a session. That’s fine if you’re working on your own stuff…
+    
+      Disclaimer: I work as a mastering engineer, I don’t produce or rely on VSTi’s etc, and can do pretty much all processing in the analogue domain (but prefer to work hybrid, or ITB for more delicate work).  Linux does enable me to do this, but there’s some stuff I just can’t live without, and I sure as hell am not into wrapping Windows VST3/VST plugins. A decent limiter is one thing sorely missing. The only reasonable one is LoudMax, and it’s LADSPA… the x42 one is… well, let’s put it this way… I don’t think it’s going to win any shootouts.
+    
+      It’s just not in the same league as Elephant, Xenon, ProL etc. There’s a fairly good clipper (aside from GClip) I can’t remember the name… but it’s not as effortless sounding as clipping my Prism or Lavry converters, so that’s kind of irrelevant to me.  I like AirWindows plugin clippers, but I still prefer clipping the AD on the way in.  Then there’s noise removal software.. pretty much non existent in a meaningful way.
+    
+      Other pain-points are drivers, of course.  My Prisms work, but I can’t, for example, change from +4->-10 calibration, or engage the overkillers (rare, granted, but still useful on the rare occasion, if it’s actually used properly)
+[END R6292]
+
+[R6293 C 2023-12-22 parent=UNSPECIFIED speaker=14]
+BODY:
+This is such an anti-linux answer to give, but it's the first thing that came to my mind - getting ilok dongle to work inside of wine.  Oooof. I'm gonna  hang my head in shame now.
+    
+      Okay I thought of 2 more: i've never found a traktor equivalent for linux that would be great. and If carla patchbay could do buckets.
+[END R6293]
+
+[R6294 C 2023-12-19 parent=UNSPECIFIED speaker=15]
+BODY:
+Pulseaudio
+    
+      To even have a fleeting chance at music production on linux, you gotta stick with jack
+[END R6294]
+
+[R6295 C 2023-12-20 parent=UNSPECIFIED speaker=16]
+BODY:
+I'm setting up an internet radio stream and my setup uses a headless Ubuntu server as a base, so no GUI.
+    
+      The production end is on Windows as I use Voicemeeter extensively and it's not available for Linux.
+    
+      My greatest problems come from trying to get a consistent Pipewire device, node and port setup so that the server starts up and starts broadcasting in a predictable way.
+    
+      I'm using Liquidsoap for my output control, including an interrupting "live" input allowing me to link directly from my Windows production system to the server and broadcast live. This is the bit that's really flaky.
+    
+      I'd really like to be able to get an audio output from Voicemeeter on Windows, out to an input on the server in a consistent and reliable way, so Liquidsoap can use it without having to attempt Lua scripting for Pipewire.
+    
+      All this has to work from a terminal or console, not a GUI.
+    
+      Oh, yes, and drivers for everything that can make a noise!
+[END R6295]
+
+[R6296 C 2023-12-24 parent=UNSPECIFIED speaker=17]
+BODY:
+If you can bring Presonus Studio One grade DAW software to Linux, bro, this would be remarkable.
+[END R6296]
+
+=== THREAD t3_1m1trd5 | root=R6086 ===
+
+[R6086 P 2025-07-17 parent=- speaker=1]
+TITLE: Music production on Linux
+BODY:
+Using Linux for music production is a good idea?
+[END R6086]
+
+[R6087 C 2025-07-17 parent=UNSPECIFIED speaker=2]
+BODY:
+Honestly, assuming you intend to use the VSTs and sound tools that people use on Windows, it’s anywhere from completely useless to usable but annoying. Like everything on Linux, it’s better than it used to be, but not by enough to make it a drop in replacement for a Windows PC. I keep one Windows partition around literally only for this. Reaper runs natively and you can get FL to run pretty well but the plugin infrastructure is super difficult to maintain
+[END R6087]
+
+[R6088 C 2025-07-17 parent=R6087 speaker=1]
+BODY:
+Yeah, thats why i switched back to windows for not being able to use VST and Ableton on Linux beside installing it with Wine idk
+[END R6088]
+
+[R6089 C 2025-07-17 parent=R6088 speaker=3]
+BODY:
+Yeah when it comes to making the switch you ideally want to look at it from a completely fresh slate. Like you have never used any other software before. Once you do that you realise the alternative options for video and sound editing are actually decent because you don't have the bias of what you are used to.
+[END R6089]
+
+[R6090 C 2025-07-17 parent=R6087 speaker=4]
+BODY:
+It's been like, a decade and a half (maybe longer) since I tried FL Studio. Is LMMS still comparable provided you can supply your own soundfonts? (For instance, here, in case anyone wants some free Soundfonts.)
+https://www.deviantart.com/the-filmmusic-group/journal/Free-HQ-Orchestra-Soundfonts-224143947
+[END R6090]
+
+[R6091 C 2025-07-17 parent=R6090 speaker=5]
+BODY:
+LMMS is NOT comparable to FLStuduo but it is comparable to Fruity Loops. the distinction is not minor. Fruity Loops could not record audio, many vsts did not work on Fruity Loops.  
+    
+      Today FL Studio is comparable to any other DAW but Fruity Loops was steps below the DAWs of its day like Cubase, Pro Tools, Cakewalk, Reason, etc.
+[END R6091]
+
+[R6092 C 2025-07-17 parent=R6087 speaker=6]
+BODY:
+VSTs run on wine. Just saying.
+[END R6092]
+
+[R6093 C 2025-07-17 parent=R6092 speaker=7]
+BODY:
+Some of them do, some of them don't, some of them partially and absolutely none of them have any vendor support on Linux.
+[END R6093]
+
+[R6094 C 2025-07-17 parent=R6092 speaker=2]
+BODY:
+Yes, but with very inconsistent results to my experience. I couldn't even get some of my favorite VSTs to display their GUI at all, like Ignite Emissary, which was a dealbreaker.
+[END R6094]
+
+[R6095 C 2025-07-17 parent=UNSPECIFIED speaker=5]
+BODY:
+if you are tied into windows then of course it's not only possible but cheaper.
+    
+      Don't be dazzled by bullsh*t. All daws have tools that are more than capable of achieving anything you desire. you just have to understand the tools.
+    
+      I remember a decade ago a windows fanboy tried to claim linux couldn't produce "pro audio". As if Linux couldn't produce audio better than what Motown or the Beatles had in 60s or what  Moroder had in 70s.
+    
+      Any DAw today is more capable than analog studio gear pre 2010!
+[END R6095]
+
+[R6096 C 2025-07-17 parent=UNSPECIFIED speaker=8]
+BODY:
+Pretty unusable, to be honest. I am professional music composer/producer and this is 100% the reason I have to dual boot. Pro audio software doesn't work well on Linux, and the drivers and control applications for external sound cards etc don't work at all, in my experience. This is a hurdle I've been trying to jump over for ~20 years and still end up having to boot Windows for work.
+[END R6096]
+
+[R6097 C 2025-07-18 parent=UNSPECIFIED speaker=9]
+BODY:
+I rarely say this, but Linux (any distro) will not run the high end professional tools without major wine/proton tweaks. I'd recommend a MacBook Pro or Apple workstation to run serious music production software.
+[END R6097]
+
+[R6098 C 2025-07-17 parent=UNSPECIFIED speaker=10]
+BODY:
+Depends on your actual usage, I work as an audio engineer and my favorite daw is reaper, all I need it to do is multi-track recording with occasional midi programming and controller use. I set up JACK or lately I’ve been trying pipewire/JACK. Been working great for me for the last couple years. Before that things were a bit rough but I think I’ve both learned and things have improved in that time.
+[END R6098]
+
+[R6099 C 2025-07-17 parent=UNSPECIFIED speaker=11]
+BODY:
+I been maintaining a page that links free software audio programs including music production programs. https://github.com/freepats/documentation/wiki/Free-software-programs
+https://github.com/freepats/documentation/wiki/Free-software-programs
+[END R6099]
+
+[R6100 C 2025-07-17 parent=R6099 speaker=12]
+BODY:
+thanks. Now its just to get a new synth...
+[END R6100]
+
+[R6101 C 2025-07-18 parent=UNSPECIFIED speaker=13]
+BODY:
+Big fan of linux, you can do anything on it, but not audio production. No logic pro, cubase or ableton with licensed vst’s and low latency.
+[END R6101]
+
+[R6102 C 2025-07-17 parent=UNSPECIFIED speaker=14]
+BODY:
+Good idea? I think no.
+    
+      But I do anyway.
+[END R6102]
+
+[R6103 C 2025-07-17 parent=UNSPECIFIED speaker=15]
+BODY:
+I think You might like r/linuxaudio
+/r/linuxaudio/
+[END R6103]
+
+[R6104 C 2025-07-17 parent=UNSPECIFIED speaker=16]
+BODY:
+VST but through yabridge, Reaper but through Wine (or mess with ffmpeg and vlc for video scoring), bitwig but with broken Jack timecode transport. FL through VST or wine until gray hair goes. Ardour but not for free and prettymuch oldschool. Everything is "pretty much working on linux".
+[END R6104]
+
+[R6105 C 2025-07-17 parent=UNSPECIFIED speaker=17]
+BODY:
+You are probably better using a hackintosh if your computer is compatible. Audio support is the main limitation with Linux...
+[END R6105]
+
+[R6106 C 2025-07-17 parent=UNSPECIFIED speaker=18]
+BODY:
+I plan to try it someday in the future. Reaper works on Linux and it's pretty decent. Not sure about all the other tools
+[END R6106]
+
+[R6107 C 2025-07-17 parent=UNSPECIFIED speaker=19]
+BODY:
+could try this;
+    
+      https://ubuntustudio.org/
+https://ubuntustudio.org/
+[END R6107]
+
+[R6108 C 2025-07-17 parent=UNSPECIFIED speaker=20]
+BODY:
+Wes has a guide. Use it.
+https://www.youtube.com/watch?v=idcGxMFwvv8
+[END R6108]
+
+[R6109 C 2025-07-17 parent=UNSPECIFIED speaker=21]
+BODY:
+I have a license for Bitwig Studio. It is good.
+[END R6109]
+
+[R6110 C 2025-07-17 parent=UNSPECIFIED speaker=22]
+BODY:
+You could use Spundtrap in browser
+[END R6110]
+
+=== THREAD t3_huuxvq | root=R6130 ===
+
+[R6130 P 2020-07-20 parent=- speaker=1]
+TITLE: Are there are any professional audio recording studios or artists that use Linux?
+BODY:
+As the title says, who is using Linux as a professional audio engineer, producer, or artist? I am a former Mac user myself, and I am seeing people from time to time who have become disillusioned with what Apple has been doing for the past few years. However, I'm not sure if Linux really has a place for these people to land if they are serious about what they do.
+    
+      Fedora Design Suite and Ubuntu Studio are definitely encouraging to see, but what is their real-world usage like? Are we getting better with professional audio in Linux, or have things been stagnant for years?
+[END R6130]
+
+[R6131 C 2020-07-20 parent=UNSPECIFIED speaker=2]
+BODY:
+There's bitwig which is considered to be professional grade it's not opensource or free software but it does offer an alternative to ableton live.
+    
+      DaVinci Resolve is a professional video solution again this is proprietary software which has been used by hollywood studios for video editing.
+    
+      The biggest problem is people don't like re-learning so while linux may be a good alternative for some others won't make the move.
+    
+      Two friends of mine who were windows power users are now using linux and enjoying it.
+    
+      I've been telling them to try it for over 15 years now.
+[END R6131]
+
+[R6132 C 2020-07-20 parent=R6131 speaker=1]
+BODY:
+Seems like Reaper is more commonly used than Bitwig in terms of professional work?
+[END R6132]
+
+[R6133 C 2020-07-21 parent=R6132 speaker=2]
+BODY:
+I think a lot comes down to the price tag $60 vs $300, might be worth checking out the linuxmusicans forums.
+[END R6133]
+
+[R6134 C 2020-07-21 parent=UNSPECIFIED speaker=3]
+BODY:
+You most certainly can.  In my consulting work, the one issue that did crop up often was sharing files with others.  The solution to that varied on whom they needed to collab with, and generally can be summed up as a "mutual format".
+    
+      Video and 3d modeling is given alot of commercial support due to Hollywood.   Audio on the other hand is a bit more effort, but very doable and depending on vst plugins and such, can be quite pleasant of a transition.
+[END R6134]
+
+[R6135 C 2020-07-21 parent=R6134 speaker=1]
+BODY:
+You do consulting work for studios?
+[END R6135]
+
+[R6136 C 2020-07-21 parent=R6135 speaker=3]
+BODY:
+It was friends of friends.  Pro audio isn't my forte, but made them happy.
+    
+      Usually is basic small business server stuff, on linux.  I got a client redone for half their previous cost with zero licensing.  They were happy one pro audio guy that way.  The other referral was a small studio that was getting melted on Apple and licensing costs.  I let them play with a demo workstation, and after a bunch of back and forth, they retooled a new workflow.
+[END R6136]
+
+[R6137 C 2020-07-21 parent=UNSPECIFIED speaker=4]
+BODY:
+Check out Unfa on YouTube. His channel is focused on open source music production. Unfortunately most of the industry standard stuff is all proprietary and designed to work with windows and Mac. There's an indie band I read an interview with that produced an album with all open source software.
+[END R6137]
+
+[R6138 C 2020-07-21 parent=UNSPECIFIED speaker=5]
+BODY:
+There's always a lot of ignorance on this topic. I see this every time this question is posted.
+    
+      The truth is, Linux is not a good music/audio production workstation. This has nothing to do with the actual operating system, and everything to do with lack of software/tools.
+    
+      Are there DAWs on Linux? Yes. Can you do some stuff in these DAWs? Absolutely. But the key word there is "some". The audio and music production industry is built around modular software and hardware. On Linux, only a tiny fraction of it is available.
+    
+      People who are not in this world don't understand that the industry is based around a large ecosystem of tools, plug-ins, and so on. One of the must-use ecosystems is Native Instruments, but they aren't the only one. And the issue is that none of these vendors support Linux.
+    
+      For an audio professional to switch to Linux is like asking a boxer to fight with one hand tied behind their back. I mean, sure, you can try... But why the fuck would you want to do that? If audio or music production is your JOB, why the fuck would you want to destroy your livelihood like this?
+    
+      Truth is, you are never going to find insightful comments about this topic on this type of forum, because why would audio/music professionals even be here? So for that reason you get comments from people promoting software like Audacity, or Bitwig, or Reaper. And those are all great programs. But what the fuck good are they if you lose access to entire ecosystems of supporting products? What's your plan -- browsing through 15-year-old freeware SoundFont archives!?
+    
+      Some people like to tinker. They get a 30-year-old synthesizer and use it to record music for the challenge of it. That's totally legitimate. This is what audio production in Linux is like. So I guess if that's what you want to do, go for it. But you can do all those same things on other platforms without locking yourself out like this. So why would you limit yourself?
+[END R6138]
+
+[R6139 C 2020-07-21 parent=R6138 speaker=6]
+BODY:
+Sounds about right. One thing I noticed is wine seems to be pretty good on at least some of these tools. I was amazed at how FL studio seems to run flawlessly in wine and has better hidpi support running in wine than LMMS has native.
+    
+      So I think the real answer is there is a bunch you can do on linux but its less than you can do on windows and mac with no benefits so no professional is going to pick it but that shouldn't discourage individuals from trying.
+[END R6139]
+
+[R6140 C 2022-11-10 parent=R6138 speaker=7]
+BODY:
+Right, real pros never browse Reddit.
+[END R6140]
+
+[R6141 C 2020-07-21 parent=UNSPECIFIED speaker=8]
+BODY:
+r/linuxaudio
+/r/linuxaudio/
+[END R6141]
+
+[R6142 C 2020-07-21 parent=UNSPECIFIED speaker=9]
+BODY:
+I'm a happy Bitwig studio user and use all U-He synths and effects as well.
+[END R6142]
+
+[R6143 C 2020-07-21 parent=R6142 speaker=10]
+BODY:
+Bitwig doesn’t get any of the credit it deserves. The only reason I kept a PC for the past however many years was to run Ableton.
+[END R6143]
+
+[R6144 C 2020-07-21 parent=R6143 speaker=9]
+BODY:
+Bitwig is imo the best DAW right now for electronic music, and the grid makes it a powerful sound design tool as well.
+[END R6144]
+
+[R6145 C 2020-07-20 parent=UNSPECIFIED speaker=11]
+BODY:
+Not really a professional, but I've been using openshot and audacity for my video and audio editing needs the last couple of years, and they run just fine on my Linux laptop.
+[END R6145]
+
+[R6146 C 2020-07-24 parent=UNSPECIFIED speaker=12]
+BODY:
+I worked at a radio station that used debian stable running Ardour for editing and legitimately used rhythmbox for running the music and managing the various playlists.The boss was pretty excited when he found out I also used Linux when I cracked open a terminal to use ffmpeg to rip the audio out of a video file like it was just a natural thing to do.Too bad the radio station went under. I'd probably still be working there.
+[END R6146]
+
+[R6147 C 2020-07-21 parent=MISSING:t1_fypgzlg speaker=13]
+BODY:
+Noah also does audio production on some local radio station, if I am not mistaken. Anyway, most Linux podcasters will have tons of advice - Chris Fisher from Linux Action Show (now renamed into something else).
+    
+        
+      
+      AskNoah
+    
+    
+      
+      LINUX Unplugged
+https://www.altispeed.com/asknoah/
+https://linuxunplugged.com/
+[END R6147]
+
+[R6148 C 2020-07-21 parent=R6147 speaker=14]
+BODY:
+Audio engineer for Jupiter Broadcasting (Linux Unplugged, Self-Hosted, Linux Headlines, Jupiter Extras). 100% of my workflow is done in Linux, but I do lean on several applications and plugins that are run through WINE.
+[END R6148]
+
+[R6149 C 2020-07-21 parent=UNSPECIFIED speaker=15]
+BODY:
+Velvet acid christ uses renoise which is a daw that runs the same on win/mac/nix. Im sure VAC uses linux.
+[END R6149]
+
+[R6150 C 2020-07-22 parent=UNSPECIFIED speaker=16]
+BODY:
+I'd say there are two main challenges:
+    
+        
+      
+      Getting everything set up can be quite the hassle with JACK, wine,...
+    
+    
+      
+      Finding plugins. The big commercial ones often don't support Linux and not all of them work well in Wine. The free ones are not always high quality, or simply no longer maintained. There are some very good Linux plugins like Tonelib, Dragonfly Reverb, Helm, ZynFusion,... but the choice is very limited.
+    
+    
+      
+      Hardware support is actually okay; the only device I came across which I could not get to work at all was the Akai EIE Pro (missing drivers), and the Yamaha MG166CX worked partially (we could record through it, but didn't figure out how to send audio back). Most MIDI devices seem to work absolutely fine, as do the Scarlett Focusrite audio interfaces.
+    
+      Linux Audio is definitely a good option for hobbyists, amateurs, bedroom producers and local bands, but I don't think I'd recommend it for professiona or full-time audio engineers.
+[END R6150]
+
+[R6151 C 2020-07-23 parent=UNSPECIFIED speaker=17]
+BODY:
+Anyone wanting to actually get something done would not use Linux for Audio Engineering. Linux is horrible when it comes to Audio it's an undeniable fact. Even the standard user experience is still a mess.
+[END R6151]
+
+[R6152 C 2020-07-22 parent=UNSPECIFIED speaker=18]
+BODY:
+I’m a hobbyist composer.
+    
+      I love Linux, but this is why I absolutely would not switch to Linux full time. I’ve spent a few thousand on software over the years, and even if some work through wine - why would I choose to go from core audio to the mess of architecture that is Jack/alsa/pa?
+    
+      I also want to pay these developers / audio engineers / performers who make some incredible sample libraries, for the labor - and I don’t think their work should be open source.
+[END R6152]
+
+[R6153 C 2020-07-21 parent=UNSPECIFIED speaker=10]
+BODY:
+Bitwig is amazing for best production and Reaper is great for band/radio work.
+[END R6153]
+
+=== THREAD t3_1xntbj8 | root=R5994 ===
+
+[R5994 P 2026-11-04 parent=- speaker=1]
+TITLE: Music production on Linux?
+BODY:
+I really want to switch to linux but music production and photo editing has held me back from it. I dont mind using gimp but i like affinity a lot and for music production I want to stick to Ableton but its not natively available on linux plus vst support is kinda ass what i heard. Does anyone know if there are projects that are working on this atm?
+[END R5994]
+
+[R5995 C 2026-11-04 parent=UNSPECIFIED speaker=2]
+BODY:
+VST support is indeed Ass. I think Serum has a Linux version at least now which does sort of cover you on the synth end of things (it can do 99% of anything you would ever want), but it is undeniable that VSTs and plugins are a major issue in terms of compatibility. It's not really an answer, but looking at the trajectory I do honestly think we're going to see more Linux support for all kinds of stuff as the years go by, but if my job involved using Melodyne, there is no way I would switch to Linux at this point. However, I'm just a normal hobbyist musician/producer who uses a lot of hardware and is fed-up with Apple. I'm happy abandoning some plugins and am planning a switch to Bitwig this year. It's mostly dependent on how stringent your requirements are.
+    
+      You should put in a support ticket to Ableton asking them about a Linux version for the cause though. I don't want to leave Ableton (probably my favorite piece of software ever) but I'm not buying another Mac. I'd love to not have to make the choice between them.
+[END R5995]
+
+[R5996 C 2026-11-18 parent=R5995 speaker=1]
+BODY:
+Honestly im not super dependent on Ableton since im also a hobby producer but I just love how intuitive the interface feels for me. Bitwig seems like a great option!
+[END R5996]
+
+[R5997 C 2026-11-04 parent=UNSPECIFIED speaker=3]
+BODY:
+Check out Ubuntu Studio. The photo and audio suites are really nice. Ardour is a wonderful open source DAW but very little compares to Ableton. Bitwig is native Linux though and Reaper if you like that. I have grown to love Ardour though.
+    
+      I didn't even use the full Ubuntu Studio distro, I use used the installer to select the packages I wanted and installed right into my Mint XFCE.
+[END R5997]
+
+[R5998 C 2026-11-04 parent=UNSPECIFIED speaker=4]
+BODY:
+Get Bitwig and never look back, its an amazing piece of software
+[END R5998]
+
+[R5999 C 2026-11-04 parent=UNSPECIFIED speaker=5]
+BODY:
+Funny enough someone actually uncovered a Ableton Live build for Linux iirc... good luck with it though. Also Affinity has confirmed they're working on a Linux version.
+    
+      Bitwig and Reaper work for music, but I don't have $60-100 to spend so I use Ardour for what I need and it works well enough.
+[END R5999]
+
+[R6000 C 2026-11-04 parent=UNSPECIFIED speaker=6]
+BODY:
+Sidenote Music: Aurora DSP made a small mastering/mix suite for linux- runs smoothly now, just tested.It's something in direction of izotope's Ozone Suite- a combo of common EQ, Filters, Compression Sets in a multiband way and easy to use. This was definitely a gap, since only few made izotope working on linux, this is now covered. Together with Tone3000/NAM Models, I think at least the guitar crowd has now no excuse to not be creative on linux.https://www.reddit.com/r/linuxaudio/comments/1xkxocz/comment/19s4p95mmnbc1/?context=1&screen_view_count=2
+https://www.reddit.com/r/linuxaudio/comments/1xkxocz/comment/19s4p95mmnbc1/?context=1&screen_view_count=2
+[END R6000]
+
+[R6001 C 2026-11-04 parent=UNSPECIFIED speaker=7]
+BODY:
+Reaper is incredible.
+[END R6001]
+
+[R6002 C 2026-11-04 parent=R6001 speaker=8]
+BODY:
+Absolutely. I moved to Linux recently and was able to basically completely mirror my Windows Reaper VSTs using yabridge and yabridge-bottles, too. Working great.
+[END R6002]
+
+[R6003 C 2026-11-04 parent=R6002 speaker=7]
+BODY:
+What distro are you on? After being a chronic distro hopper for years, I finally landed on CachyOS and am super happy with it.
+    
+      The control and ability to customize is so nice. I have news headlines, my Home Assistant sensor readings, system specs, and a super nice weather window all on my homescreen.  At risk of sounding pretty corny, I feel like it drives curiosity.
+[END R6003]
+
+[R6004 C 2026-11-04 parent=UNSPECIFIED speaker=9]
+BODY:
+Bitwig is great, and more and more plugin editors are starting to support linux (not that there's so much need for 3rd part plugins with Bitwig given the built-in devices quality).
+[END R6004]
+
+[R6005 C 2026-11-04 parent=UNSPECIFIED speaker=10]
+BODY:
+You can try my project, I managed to get Linux native Live from Push 3 working. Check first if you have a supported CPU (AVX-512 instructions). https://github.com/velkajelka/ableton-linux
+    
+      You can also try the other project, they are trying to make Live fully compatible with Wine. https://github.com/shibco/ableton-linux
+https://github.com/velkajelka/ableton-linux
+https://github.com/shibco/ableton-linux
+[END R6005]
+
+[R6006 C 2026-11-06 parent=R6005 speaker=6]
+BODY:
+Have you installed it successfully?  It sounds like the projected opened its CPU requirements..I am an Bitwig user, but if ableton would work on linux..would be a major argument for anyone willing to migrate like OP, this would be exciting. And then as all software going via WINE, there's some performance loss to expect, I wonder how much it will be here.
+[END R6006]
+
+[R6007 C 2026-11-06 parent=R6006 speaker=10]
+BODY:
+The native Linux one I'm working on currently has limitations on which CPUs it can be installed. I have one on my laptop, and I could successfully run it on there. Although I'm currently working on a version that could run anywhere, and it seems promising so far... Stay tuned.
+[END R6007]
+
+[R6008 C 2026-11-05 parent=UNSPECIFIED speaker=11]
+BODY:
+Having used Ableton for years (almost a decade), I found the switch to Bitwig really easy. It a lot of the same workflow with clips but even better. I actually prefer it now. I don't think I can ever go back to Ableton. The modulation on Bitwig is awesome.
+    
+      I don't need too many third-party plugins. I personally try to limit using plugins unless I can't find anything else. Bitwig has most things I need. However, you're right to say Linux doesn't have as many plugins as Mac or windows because Linux audio is still in its infancy but there are more than people think and it's quickly gaining ground with more and more companies coming around.
+[END R6008]
+
+[R6009 C 2026-11-04 parent=UNSPECIFIED speaker=12]
+BODY:
+Reaper, and Bitwig studio are a few good DAW's on Linux both are a little different on what they do .Linux Photo editing has GIMP but the new efforts by Artcraft with PhotoCraft have been very interesting and so far I like it. Check out the ArtCraft suite for Linux. They have a DAW called SoundCraft. It is all in alpha but beta testing is a real possibility by the end of November. As a WIndows to Mac to Linux user I have been really impressed with the efforts of the ArtCraft team. Once you go Linux you will never want to go back
+[END R6009]
+
+[R6010 C 2026-11-17 parent=UNSPECIFIED speaker=13]
+BODY:
+Ardour Did it for me on steamos (Linux based) and works with vst - If the 10 hour demo is a hold back. With assistance of an AI coder It build the app from GitHub. Due to the small resolution screen i decided to experiment with something vibe coded that fitted my workflow.  https://github.com/Zerolitter/Decksynth - It's not what you are looking for but its on Linux
+https://community.ardour.org/download
+https://github.com/Zerolitter/Decksynth
+[END R6010]
+
+[R6011 C 2026-11-04 parent=UNSPECIFIED speaker=14]
+BODY:
+Take a look at the 'clones' from Artcraft. In my opinion, the situation with audio software is better than with photo editing tools, though I still haven't managed to achieve a satisfactory sound setup on Linux, so I’ve kind of given up on that.
+    
+      Personally, I don’t believe there are any good equivalents to the Adobe suite. And if audio production is also on your list, you’ll ultimately save more time by sticking with Windows or macOS.
+[END R6011]
+
+[R6012 C 2026-11-09 parent=UNSPECIFIED speaker=15]
+BODY:
+You might find this helpful and other resources that can help.  When it comes to audio production  I'm using Linux Mint 22.3 with Ardour, Harrison Mixbus, Reaper and LMMS. I dabble in video editing and currently trying out Kdenlive and Flowblade. Besides GIMP, I know there is Darktable and a couple other programs which I think could be helpful. https://youtu.be/Eeh_mOS3-cU?is=PtFB0FTzvcwaZ-nN
+https://youtu.be/Eeh_mOS3-cU?is=PtFB0FTzvcwaZ-nN
+[END R6012]
+
+[R6013 C 2026-11-04 parent=UNSPECIFIED speaker=16]
+BODY:
+Joining the "Bitwig or Reaper" chorus, but I've heard various success stories about getting Ableton working on there.
+    
+      You might also consider Renoise, which is a modern tracker with various DAW features (e.g. VST, MIDI). Worth a look if you're not familiar but a different paradigm to normal DAWs.
+[END R6013]
+
+[R6014 C 2026-11-05 parent=UNSPECIFIED speaker=17]
+BODY:
+Harrison Mixbus is definitely worth a look! It’s a proprietary console emulation that runs on top of Ardour. I really like it.
+    
+      Also Ableton is actually supported natively by Linux believe it or not, there was a thread here about it recently. Couple of hoops to jump through but not difficult
+[END R6014]
+
+[R6015 C 2026-11-10 parent=UNSPECIFIED speaker=18]
+BODY:
+I run Reaper, lsp plugins and Ugritone drum samples. All native linux. Works perfect.
+    
+      Tried using yabridge and vst's for a while before i found Ugritone, but that shit sucked. Every recording session became a troubleshooting session. Try to find linux native options.
+[END R6015]
+
+[R6016 C 2026-11-04 parent=UNSPECIFIED speaker=19]
+BODY:
+If you're into Ableton Live and are using it's features they way they're supposed to be used, then stick with it. Nothing is going to replace session view and the way patterns and scenes are used there, it simply is Live's unique feature. It you're not working too much with these and are comfortable juast recording and arranging MIDI and audio parts, there might be a lot of alternatives. Finding the right ones for you and adopting them to your work flow and vice versa is something nobody else can do for you.
+[END R6016]
+
+[R6017 C 2026-11-04 parent=UNSPECIFIED speaker=20]
+BODY:
+There's also serval DaWs in both repos and flat packs.
+    
+      And along with what's mentioned already there's Waveform as well. Good way to get a few VSTs or other plugins of you don't want to spend a bunch but don't mind participating in a paid eco system
+[END R6017]
+
+[R6018 C 2026-11-08 parent=UNSPECIFIED speaker=21]
+BODY:
+Linux has many excellent options for free and open-source audio applications and plugins, but proprietary software and plugin formats are not well supported
+[END R6018]
+
+[R6019 C 2026-11-04 parent=UNSPECIFIED speaker=6]
+BODY:
+checkout https://www.reddit.com/r/linuxaudio/comments/1ximpyq/ableton_live_can_run_on_linux_natively/ I am using Bitwig, can't say how good this is.
+https://www.reddit.com/r/linuxaudio/comments/1ximpyq/ableton_live_can_run_on_linux_natively/
+[END R6019]
+
+=== THREAD t3_1xntbrl | root=R6039 ===
+
+[R6039 P 2026-11-04 parent=- speaker=1]
+TITLE: Music production on Linux?
+EXTERNAL: https://www.reddit.com/r/linuxquestions/comments/1xntbj8/music_production_on_linux/
+BODY:
+I really want to switch to linux but music production and photo editing has held me back from it. I dont mind using gimp but i like affinity a lot and for music production I want to stick to Ableton but its not natively available on linux plus vst support is kinda ass what i heard. Does anyone know if there are projects that are working on this atm?
+[END R6039]
+
+[R6040 C 2026-11-04 parent=UNSPECIFIED speaker=2]
+BODY:
+Bitwig is great, at least try the demo for sure
+[END R6040]
+
+[R6041 C 2026-11-04 parent=UNSPECIFIED speaker=3]
+BODY:
+Hi ! I'm doing music production on linux. You could run ableton trought wine and I've seen someone work this out using a ableton versionthat came from the push  3 (which runs on linux) but I don't  recommend that. Run a DAW which is natively available on linux like bitwig reaper or the other open source DAWs.I'm using bitwig and it works great ! The user experience is quite similar to ableton with a few differencies. For the VST support you have lots of ressources now on linux. There are way more natively avaible plugins than before you'll always find what your plugin or a alternative. If you really want to stick using windows plugins you could use wine + yabridge, I could make it work with NI plugins and I've someone making work wave central to.What plugins do you use ?I recommend you to try bitwig on windows and if you like it you can switch to linux.
+[END R6041]
+
+[R6042 C 2026-11-04 parent=R6041 speaker=4]
+BODY:
+Hey! I have actually been working for a few months on a piece of software meant to shave off basically all of the friction of this process of moving from Windows to Linux for audio software. It is a fully custom audio bridge built on a combination of Rust and C++ that is meant to add more sophisticated audio handling, plugin stability, and functionality than yabridge. Beyond simply adding more to the audio side, the real value add is the UI manager system I have built around this bridge to make installing, monitoring, troubleshooting and reporting bugs or compatibility issues less involved than installing and running PC Games on Linux using Steam. I'm hoping to start beta testing the plugin tier of the software, with a DAW layer coming soon. My compatibility list as "verified" is pretty low right now, mainly because I've been breaking my ass to make the manager and the system rock solid for users. Because of the way that the actual bridge is built, I've been usually getting compatibility for plugins that don't have it in under a day, if not under four hours.
+    
+      I've kind of been lurking around here, as I built this audio bridge mainly for myself and have realized that with an extra push, this thing could be worth a one time low price to others (to be decided, but I want it to be so low as to be worth never having to think about this all again). WOuld you be open to just DMing a little bit, or maybe even possibly beta testing the thing? I'm planning on making a post in the subreddiut at large soon, but wanted to reach out to a few users first, so as to possibly avoid the classic Reddit pains.
+[END R6042]
+
+[R6043 C 2026-11-04 parent=UNSPECIFIED speaker=5]
+BODY:
+Bitwig is good! Though your mileage may vary regarding getting it to work.
+    
+      And there's a few solid lineups of linux-native plugins, too. And, very likely, you'll be able to use yabridge to make the Windows ones you can't live without work!
+[END R6043]
+
+[R6044 C 2026-11-04 parent=UNSPECIFIED speaker=6]
+BODY:
+I just downloaded Nova. Looks good and it's open source and free. There's also Bitwig. I have it but barely use it.
+[END R6044]
+
+[R6045 C 2026-11-04 parent=UNSPECIFIED speaker=7]
+BODY:
+I love using bitwig.
+[END R6045]
+
+[R6046 C 2026-11-04 parent=UNSPECIFIED speaker=8]
+BODY:
+Yes.
+[END R6046]
+
+[R6047 C 2026-11-04 parent=UNSPECIFIED speaker=9]
+BODY:
+Renoise is available on Linux and is good fun. The only thing you can't do with the free version is render directly to wav. Windows VST support just now in general is a bit iffy with yabridge/wine compatibilities, but some people seem to get it working!
+[END R6047]
+
+[R6048 C 2026-11-04 parent=UNSPECIFIED speaker=10]
+BODY:
+Audio
+    
+      Reaper essentially the most feature packed but not the simplest.
+    
+      BitWig Linux native, decent features as far as stuff like launcher (Abelton) style view, good samplers and stuff like that.
+    
+      Waveform decent features as well but some of the better stuff can be had behind a graciously curved paywall. Originally when I got an account I took the ten dollar promo got a bunch of stuff for that ten dollars. They are decent about giving you store credit currently have about 30 dollars just collecting dust on my account.
+    
+      Out of all of them I've tried waveform was the easiest for me and they also have a launcher view and my AKai APC controller works nearly perfectly with it ...... The lights don't light up via what the tracks are. But other than that Volume faders clip launching, panning, all of that works with minimal set up.
+[END R6048]
+
+[R6049 C 2026-11-05 parent=UNSPECIFIED speaker=11]
+BODY:
+Bitwig is a first class experience. The only drawback is it's only packaged for deb and flatpak. But it's perfectly happy with distrobox, and flatpak is great if you don't need yabridge (flatpak sandboxing makes it a PITA).
+[END R6049]
+
+[R6050 C 2026-11-06 parent=UNSPECIFIED speaker=12]
+BODY:
+I switched from fl studio to ardour and never looked back lol
+[END R6050]
+
+[R6051 C 2026-11-09 parent=R6050 speaker=13]
+BODY:
+Thats a very very long jump, congrats
+[END R6051]
+
+[R6052 C 2026-11-09 parent=UNSPECIFIED speaker=14]
+BODY:
+Been running fl on wine for a while now, works great but it slows to 30 fps if you play the song
+[END R6052]
+
+=== THREAD t3_1xnm26h | root=R7286 ===
+
+[R7286 P 2026-11-04 parent=- speaker=1]
+TITLE: Which dock station to use Linux on Desktop mode
+BODY:
+For work it would be useful for me to use the Linux terminal on the fly, the fastest way is to use Desktop mode on Pixel 10.
+    
+      Anyone who has/had similar needs can recommend a docking station that just works with any hdmi monitor?
+[END R7286]
+
+[R7287 C 2026-11-04 parent=UNSPECIFIED speaker=2]
+BODY:
+Ugreen revodok (available on Amazon) has worked well for me.
+[END R7287]
+
+[R7288 C 2026-11-04 parent=R7287 speaker=1]
+BODY:
+Ty I'll check it
+[END R7288]
+
+[R7289 C 2026-11-05 parent=UNSPECIFIED speaker=3]
+BODY:
+Any Anker hub with a hdmi output will work on any monitor
+[END R7289]

@@ -1,0 +1,1595 @@
+
+=== THREAD t3_1mttipu | root=R7961 ===
+
+[R7961 P 2025-08-18 parent=- speaker=1]
+TITLE: Has anyone here tried using Deepin as their primary distro long term? What was your experience like?
+EXTERNAL: https://youtu.be/bbHdEHWGmUs
+BODY:
+I’ve been testing Deepin 25 lately, and honestly, it’s one of the most visually stunning Linux distros out there. The design is polished, animations are smooth, and it really gives you that "premium OS" feel.
+    
+      But when it comes to using it as a daily driver (main OS), some issues still hold it back:
+    
+        
+      
+      Stability: Occasional crashes and freezes, especially after updates.
+    
+    
+      
+      Software availability: The app store looks good, but it lags behind compared to other distros. Many apps need flatpaks/snaps or manual installs.
+    
+    
+      
+      Updates & reliability: Deepin updates sometimes break things, which isn’t great if you need a rock-solid system for work.
+    
+    
+      
+      Privacy concerns (still in people’s minds): Even though Deepin has improved, many users are still skeptical due to its past.
+    
+    
+      
+      Hardware compatibility: Some drivers don’t work as smoothly compared to Ubuntu, Fedora, or Mint.
+    
+    
+      
+      So while Deepin wins the beauty contest, it struggles when it comes to being a dependable main OS for productivity or professional use.
+[END R7961]
+
+[R7962 C 2025-08-18 parent=UNSPECIFIED speaker=2]
+BODY:
+It is not something I would ever use or recommend, and not really because it is from China. We know bad shit can come from anywhere. But we test many things in our labs and this is just not a good distro.
+    
+      It is the very definition of the term "beauty is only skin deep."
+    
+      The desktop is very nice on the surface, but once you start to get into it, you realize the UI is broken in many places and consistency is just not something that exists. The lack of standard use of language files and proper translation would drive me nuts.
+    
+      Pretty much everything everyone else has already mentioned in this thread. It is just broken, not dependable, not privacy-friendly, and lacks too many things. I would guess it works better on the computers within China that it ships on, and that is their likely focus for hardware.
+[END R7962]
+
+[R7963 C 2025-08-18 parent=R7962 speaker=1]
+BODY:
+I think they are overdoing the things,instead of focusing on rocksolidness and simplicity like mint they are trying to reinvent each and every wheel (here software or app)
+[END R7963]
+
+[R7964 C 2025-12-22 parent=R7962 speaker=3]
+BODY:
+From my experience all linux distros have problem with UI consistency - where Desktop look nice but once 3rd app installed it still looks like dated crapy linux xd
+[END R7964]
+
+[R7965 C 2026-03-22 parent=R7962 speaker=4]
+BODY:
+do your brain wash by your country, everything mentioned China makes you bad thing. I think it is not bad China, It's your brain.
+[END R7965]
+
+[R7966 C 2025-08-19 parent=MISSING:t1_n9epiw5 speaker=2]
+BODY:
+Most have excellent multilingual support through proper language files, especially the bigger distros. This was not an attack on it being based on a particular language, just the poor translation/multilingual support. It does have its strengths; as mentioned, it just has too many things that are not ready. It was designed towards being sold and used on computers sold in China, so they focused on that first, which is totally fine. Unfortunately, it just doesn't have quite the level of support beyond that, largely because it's outdated.
+[END R7966]
+
+[R7967 C 2025-08-18 parent=UNSPECIFIED speaker=5]
+BODY:
+Whats the AI voice used in the video?
+[END R7967]
+
+[R7968 C 2025-08-18 parent=R7967 speaker=1]
+BODY:
+It's an open source project under testing, I recorded and increased the pitch by -1.
+[END R7968]
+
+[R7969 C 2025-08-18 parent=UNSPECIFIED speaker=6]
+BODY:
+"Chinese-based Linux"  no thank you.
+[END R7969]
+
+[R7970 C 2025-08-18 parent=R7969 speaker=1]
+BODY:
+True, though there are many distros from Germany but they don't use German in basic titles,Like opensuse but this Chinese distro is real Chinese item full of Chinese names ,which can't even be read.
+[END R7970]
+
+[R7971 C 2025-08-18 parent=UNSPECIFIED speaker=7]
+BODY:
+I did, it's dogshit. I liked when the settings bar was a side bar, but they removed that feature long long ago (which was the only actual good feature they had). Unstable, half the software isn't installable, the other half is outdated. The UI breaks and the blur disappears randomly. Also AI and Chinese spyware. Big no no
+[END R7971]
+
+[R7972 C 2025-09-07 parent=R7971 speaker=8]
+BODY:
+you think it has chinese spyware
+      
+    , its open source
+      
+     and no one ever found it.... come up with some evidence rather then china bashing proof?
+/search/?q=Deepin+chinese+spyware&cId=11852d9a-707a-4e16-9e8c-1588e3652019&iId=76e06c25-aa2f-45e1-819f-783e58f27a00
+/search/?q=Deepin+open+source+security&cId=01a0db13-c771-4dd4-ac51-65129d9b680a&iId=539379c6-215e-463d-8af6-c9178565164c
+[END R7972]
+
+[R7973 C 2025-12-22 parent=R7972 speaker=3]
+BODY:
+thats usually a brain wash by the west xD I mean Im not defending CN or US or whomever, but lets be honest - Everyone is spying regardless of where you choose your setup. Apple, google, MS etc they do the same shit xd
+[END R7973]
+
+[R7974 C 2026-05-08 parent=UNSPECIFIED speaker=9]
+BODY:
+I installed in on my gf's parents PC that was dated.  It a pain to upgrade the kernel and OS everytime.  They have this nuke the old install and start from scratch method, Which is a Pain.
+    
+      The pros are good though, Easy UI similiar to MAC/Ipad  and it protected her from a scam call pretending to be her ISP.  The shady tools they had her downloaded didnt work on linux.
+[END R7974]
+
+[R7975 C 2025-08-18 parent=UNSPECIFIED speaker=10]
+BODY:
+The icons and style can be reproduced with other desktop environments, it s not that special. I can get that look with KDE very easily but it s too much like the OS es I try to leave behind. 
+    
+      It is a matter of preferance but I like KDE more and if you want different there is hyprland. Copying the Apple or Windows style to that level without any special flavor or spin is so deepin.
+[END R7975]
+
+[R7976 C 2025-08-18 parent=UNSPECIFIED speaker=11]
+BODY:
+I used it for a few months.  I thought it was absolutely gorgeous.  When I first started using Linux, I had wanted to use Deepin because of an article I had read which compared 3 distros (Ubuntu, Mint and Deepin), but my system would not have been able to run it.
+    
+      Because I couldn't get a particular program to work on it, I had to (sadly) move on.
+    
+      I did have some initial issues with the app store, and for some programs I had to go the their individual websites.
+    
+      Loved the de though.
+[END R7976]
+
+[R7977 C 2025-09-04 parent=UNSPECIFIED speaker=12]
+BODY:
+Been using it for 10 days ..it's really an appealing proposition for someone who has used Linux Mint for several years.. unlike other distros, it's very polished and feels like "home" the first time you boot post-setup, with simple features like voice to text on all apps, quick local 1.5b LLM helping you correct text, summarize, translate stuff everywhere across all programs. it's so simple, all the AI models are local, so safe. also, I have been monitoring the network via Wireshark, nothing suspicious so far. I might extend my days with this one on my distro hopping journey.
+    
+      This has been my experience so far, the other comment about broken English at few places is real, but it's not a problem.
+[END R7977]
+
+[R7978 C 2026-05-06 parent=UNSPECIFIED speaker=13]
+BODY:
+I am a Telegram Admin at Deepins Community and i use Deepin every once in a while.
+    
+      From my experience, things go A-OK. It's not something i call #1 distro in the whole world, but it is a distro that works for my needs.
+    
+      Is it from China? Yeah, but even IF you're switching your trust from Microslop or Apple to Deepin, you're going from closed to open source eitherway.
+    
+      In the end, its your choice. You could also resort to installing the Deepin DE on your current distro, although those desktop enviroments are slightly unmaintained.
+[END R7978]
+
+[R7979 C 2026-08-30 parent=UNSPECIFIED speaker=14]
+BODY:
+I have run on version 25.2.1 for over a week now And I haven't had any major problems. Only problem now is that my keyboard that is in an European language     and the @ sign don't work but the other language specific letters is working. This is the best Linux I have ever tested and I have tested many during the last 10+ year's.     Off course my first testing has only been for thing's like Mail, network share's and app installs.
+[END R7979]
+
+[R7980 C 2025-08-18 parent=UNSPECIFIED speaker=15]
+BODY:
+…visually stunning…
+    
+    
+    
+      Im still waiting to be visually stunned 🤷‍♀️.  I shouldn’t have clicked that video 🤦‍♀️
+[END R7980]
+
+[R7981 C 2025-08-18 parent=R7980 speaker=16]
+BODY:
+Well, looks are obviously subjective.
+    
+      For me, Deepin looks more modern than KDE and GNOME.
+    
+      Still not a compelling reason to begin using it (in my opinion), but they definitely deserve credit for their work on the UI.
+[END R7981]
+
+=== THREAD t3_1r0xxye | root=R1611 ===
+
+[R1611 P 2026-02-10 parent=- speaker=1]
+TITLE: Anyone using Nyarch Linux as a daily driver OS?
+BODY:
+I’ve been looking for a good Linux distro that I can actually use as a daily driver. I’m really into unique or lesser known distros, especially ones that still have active development and decent stability. Nyarch Linux caught my attention, because of its design and Arch base, but I don’t see many people talking about using it long Term. So I’m curious if anyone here is daily driving it and what your experience has been like :D
+[END R1611]
+
+[R1612 C 2026-02-10 parent=UNSPECIFIED speaker=2]
+BODY:
+If you like lesser known distributions let me recommend Lilidog, Waydog and TileOS.  They are debian-based so that might be a deal breaker for you, but I have been using Lilidog since it was on Debian 12.  It is updated to 13 now.  Extremely stable, a ton of quality of life scripts and well thought out installers baked in.  I cannot recommend it enough.  D77void is another fun one, but I'm not really into the void-verse.
+[END R1612]
+
+[R1613 C 2026-02-10 parent=R1612 speaker=1]
+BODY:
+Thanks for the suggestion :D
+[END R1613]
+
+[R1614 C 2026-02-10 parent=R1613 speaker=2]
+BODY:
+NP whatsoever!  I love unknown distros!  Archman is pretty vanilla, but solid AF too.  Archbang, now known as Swaybang or something like that is another one
+    
+      Edit:  I'll keep thinking because there are so many that I can't recall at the moment.  Just got done a 12-hour shift so my brain is not at it's best right now. I have found quite a few obscure distros by just browsing sourceforge.  Are you specifically going for Arch based?  Are init systems, Wayland vs x11 top concerns?  I have so much respect for developers
+[END R1614]
+
+[R1703 C 2026-02-10 parent=R1614 speaker=1]
+BODY:
+Well not specifically, well I guess we both love unknown distros then ;D
+[END R1703]
+
+[R1615 C 2026-02-10 parent=UNSPECIFIED speaker=3]
+BODY:
+It's a joke distro bro. It's not meant to be used long term.
+[END R1615]
+
+[R1616 C 2026-02-10 parent=R1615 speaker=1]
+BODY:
+Ohh alright thanks for telling me :D
+[END R1616]
+
+[R1617 C 2026-05-12 parent=UNSPECIFIED speaker=4]
+BODY:
+I know this is a bit old, but I have been daily driving it for a while now. There were a couple bugs, but they published an update recently, enabling KDE Plasma support and fixing a lot of stuff. Its such an aesthetically pleasing distro man, you should really try it.
+[END R1617]
+
+[R1618 C 2026-05-12 parent=R1617 speaker=1]
+BODY:
+Thanks for sharing your experience :D I'll definitely try it!
+[END R1618]
+
+[R1619 C 2026-02-10 parent=UNSPECIFIED speaker=5]
+BODY:
+From their own site - "It is generally not suggested to use it as a daily drive"
+[END R1619]
+
+[R1620 C 2026-12-01 parent=UNSPECIFIED speaker=6]
+BODY:
+HI there, I use Nyarch for atleast 2 years now. used for daily. based on my experience, there are bugs that is very specific like audio problems and many more. I know this is arch underneat so I have huge learning curve but my love to anime surpassess the hatred of learning so now if something broke, I can only fix it. applied LUKS encryption, autosort for files that I download, create scripts for my headphone so that I don't have to open alsamixer everytime I plug it. that's all
+[END R1620]
+
+[R1621 C 2026-05-03 parent=UNSPECIFIED speaker=7]
+BODY:
+Nyarch dev here! We say on our website it's not recommended.
+    
+      Though our community daily drives it with no problem, and so do I!
+    
+      Since the first time we put out Nyarch, we have worked on the nyarch apps and nyarch stuff way more, and enough to make it stable.
+[END R1621]
+
+[R1622 C 2026-06-14 parent=R1621 speaker=8]
+BODY:
+"Don't use our system!", when I read that on the website I had to laugh, along with the phrase "recommended energy" in the minimum requirements.
+[END R1622]
+
+[R1623 C 2026-06-14 parent=R1622 speaker=7]
+BODY:
+Unironically a sh*t ton of people installed it
+[END R1623]
+
+[R1702 C 2026-06-14 parent=R1623 speaker=8]
+BODY:
+And I'll be next! (I'll install it later)
+    
+      "Installation If you have already installed a Linux Distribution, the installation procedure for Nyarch Linux is the same.
+    
+      If you have not already installed a Linux Distribution, please consider installing another distribution. If you still want to go on, then you can decide to install Nyarch"
+    
+      One question: why do you make so many jokes about "don't install this system!"?
+[END R1702]
+
+[R1624 C 2026-12-01 parent=R1621 speaker=6]
+BODY:
+So are you the one replying on the features that I reported? I use Nyarch BTW for 2 years now.
+[END R1624]
+
+[R1625 C 2026-12-01 parent=R1624 speaker=7]
+BODY:
+I moderate the features a lot yep, if you see Adam on discord that's me!
+[END R1625]
+
+[R1626 C 2026-06-04 parent=R1621 speaker=9]
+BODY:
+Absolute legend
+[END R1626]
+
+[R1627 C 2026-03-20 parent=UNSPECIFIED speaker=10]
+BODY:
+використовую, і спокійно. В мене крашилась що CachyOs, що nobara, що ubuntu, чомусь не хотіли просто працювати. Cachy жила дві хвилини і зависала намертво що б я не робив, що на wayland що на x11, нобара просто не встановлювалась як і убунта і давали помилки на встановленні. А нярч працює як годинник.
+[END R1627]
+
+[R1628 C 2026-02-12 parent=UNSPECIFIED speaker=11]
+BODY:
+Nyarch basicly vanila arch with nyarch bloatware.
+[END R1628]
+
+[R1629 C 2026-02-10 parent=UNSPECIFIED speaker=12]
+BODY:
+Linux distros have a critical mass problem where the smaller the user base and number of developers the more likely it is to be unstable, unless it's literally just a reskinned version of a more popular distro.
+[END R1629]
+
+[R1630 C 2026-02-27 parent=UNSPECIFIED speaker=13]
+BODY:
+I installed Nyarch yesterday, and I'm willing to use it as my main OS. Of course it's dual-booted. If you configure it correctly, it's pretty usable as a daily drive OS.
+[END R1630]
+
+=== THREAD t3_12ux7s1 | root=R8226 ===
+
+[R8226 P 2023-04-22 parent=- speaker=1]
+TITLE: Linux distro long term stability as an operating systems
+BODY:
+Hey guys I’m a Linux user on and off, and every time I install Linux, some time along the way of using it the thought strikes me, how stable is Linux distro in sense that it’s not about to be abandoned by devs and just die, like what happen to solus for example. Right now I’m on arch and fine with it, I get that it’s pretty reliable in this terms but still feeling that windows just can’t die in one day and I will be at least a process and arch can, makes me bother to use it as a main operating system. What do you think about it? Wanna get some opinions on the topic
+[END R8226]
+
+[R8227 C 2023-04-22 parent=UNSPECIFIED speaker=2]
+BODY:
+The big distros like arch, debian, fedora etc are pretty much immortal rn. Some of them like debian and fedora because they get a ton of support from companies, arch because it has a huge and active community. And even if one dies, you can just switch to another.
+[END R8227]
+
+[R8228 C 2023-04-22 parent=UNSPECIFIED speaker=3]
+BODY:
+Debian is the poster child of the long-term stable distro of the Linux world.
+    
+      Debian out of the box can be a little tricky to live with because of its FOSS only approach. With a little work you can get everything working the way you want.
+    
+      It's a combination of these two factors that explains why Debian is often used as a base for other distros.
+    
+      Ubuntu and all its offspring with its massive user base, Mint, Pop, plus all the Ubuntu flavors.
+    
+      My personal favorite Debian based distro is MX Linux, as we all know what's right for one isn't always going to be right for everyone. However, Debian isn't going anywhere, and the MX team would appear to be well grounded bunch.
+    
+      Just try to avoid one-man distros, I too have been let down by overly ambitious one man distros. Great until the inevitable burnout. Crunch, SolydXK to name just two, I think there have been more, not again for me. Big name, or at least a team of devs working on a project.
+[END R8228]
+
+[R8229 C 2023-04-22 parent=UNSPECIFIED speaker=4]
+BODY:
+A common rule of thumb: The time you expect something to survive is proportional to the amount of time it has already survived.
+    
+      Pick a distro that has already been around for a while and be happy. It will almost certainly outlive the computer you install it on.
+[END R8229]
+
+[R8230 C 2023-04-22 parent=UNSPECIFIED speaker=5]
+BODY:
+I've been using Linux for close to two decades, and I've seen many distros come and go in that time. Although any distro could, potentially, crash and burn, large, well-supported, financially stable distros are a much less risk than small distros.
+    
+      For the course of two decades, I've used Ubuntu (or Ubuntu official flavors) specifically because Ubuntu is developed and maintained by professionals, has strong financial backing, has a good reputation for stability, has good hardware support across the board, is meticulous about security updates, and has the best support resources (tutorials, wikis, documentation, community support forums) in the business.
+    
+      Ubuntu is somewhat unique in that it is supported and maintained by Canonical (unlike openSUSE and Fedora, which were spun off by SUSE and RedHat), but I think that any of the major distros -- Arch, openSUSE, Fedora, Debian --are likely to be stable for the long run and unlikely to drop and die.
+    
+      The key is, as u/suprjami pointed out, is to "use big popular distros" if you are concerned about stability.
+/user/suprjami/
+[END R8230]
+
+[R8231 C 2023-04-22 parent=UNSPECIFIED speaker=6]
+BODY:
+tl;dr - relax, use big popular distros
+    
+      Solus was a small project. The head developer had all the control, and there were no safeguards against that person disappearing, such as giving infrastructure and release access to the rest of the team. That one person had an unfortunate turn of personal events and couldn't maintain the project. Even with things that bad, Solus has recovered from this.
+    
+      Other Linux distributions are larger and better organised, either by formalised teams of volunteers or by employees at a company. That situation is far less likely or has been intentionally made impossible so their distro cannot suffer an outage like Solus did.
+    
+      Maybe some distros make this organisation structure and disaster preparedness public, so you can see those plans and trust them, maybe they don't.
+    
+      Sticking to long-lived distros will likely help you avoid this problem. If they've been going for 10+ years they're unlikely to disappear tomorrow. Debian has been going for almost 30 years (August 1993).
+    
+      Linux is also like a hydra, cut one head off and two more appear. Even if every Linux distribution disappeared tomorrow, a whole bunch would spring up and continue on for years and years.
+    
+      In the event your favourite distro disappeared, changing distro isn't a gigantic impossible task. Some people even do this intentionally as a hobby, like at r/DistroHopping
+/r/DistroHopping/
+[END R8231]
+
+[R8232 C 2023-04-22 parent=UNSPECIFIED speaker=7]
+BODY:
+Aren't the most prominent distros more reliable than windows in this regard? I've been using Mint since I moved off Vista so 12+ years and in that time like 5 windows versions have been EOLd and receive no support. Beyond that even if Mint does get embroiled in some big controversy and dissolves it'll be trivial for me to hop over to Manjaro, POP! or Ubuntu with my /home directory in-tact.
+[END R8232]
+
+[R8233 C 2023-04-22 parent=UNSPECIFIED speaker=8]
+BODY:
+Distro being unsupported doesn't mean that your computer stops opening the next day. Just copy your files or configs and install something else
+[END R8233]
+
+[R8234 C 2023-04-22 parent=UNSPECIFIED speaker=9]
+BODY:
+Easy enough to move to another distro if your current one goes downhill.
+[END R8234]
+
+[R8235 C 2023-04-22 parent=UNSPECIFIED speaker=10]
+BODY:
+Use Linux Mint. Very stable with nice updates.
+[END R8235]
+
+[R8236 C 2023-04-22 parent=R8235 speaker=11]
+BODY:
+I second this
+[END R8236]
+
+[R8237 C 2023-04-22 parent=UNSPECIFIED speaker=12]
+BODY:
+Manjaro
+[END R8237]
+
+[R8238 C 2023-04-23 parent=UNSPECIFIED speaker=13]
+BODY:
+I have doubts that GNU/Linux will survive the eventual retirement/deaths of Stallman, Torvalds, and to a lesser extent Poettering. While peolple can continue to maintain the code base, without heavy handed draconian leadership FOSS projects often splinter, flounder, and eventually die out.
+[END R8238]
+
+=== THREAD t3_1s698qm | root=R7824 ===
+
+[R7824 P 2026-03-28 parent=- speaker=1]
+TITLE: I need a stable but upto date experience
+BODY:
+suggest a linux distribution for me.
+    
+      I am a software developer (student currently) so I value relatively newer tools especially neovim version 0.11 (minimum). I also value stability (fedora 43 has an issue where it becomes unbearably laggy after waking up from suspend). I don't like these kinds of issues. Things don't crash in windows like they do in linux. I don't want crashes. I want a stable and relatively up to date experience. Oh and I also want the gnome desktop (without bugs and issues).
+    
+      I know these conditions sound unreasonable but I really want to work in linux but I'm sooo tired of random bugs ruining my experience.
+[END R7824]
+
+[R7825 C 2026-03-28 parent=UNSPECIFIED speaker=2]
+BODY:
+(fedora 43 has an issue where it becomes unbearably laggy after waking up from suspend)
+    
+    
+      You need to figure out what's causing that. If you switch distros every time you run into an issue like this, you'll just keep running into issues, possibly the same ones.
+[END R7825]
+
+[R7826 C 2026-03-28 parent=R7825 speaker=1]
+BODY:
+I have tried figuring it out but I can't seem to be able to do so.
+[END R7826]
+
+[R7827 C 2026-03-28 parent=UNSPECIFIED speaker=3]
+BODY:
+Mint, opensuse, debian, Ubuntu. Fedora would be in there but you mentioned you don't like it.
+[END R7827]
+
+[R7828 C 2026-03-28 parent=R7827 speaker=1]
+BODY:
+it's not that I don't like fedora, I just can't fix that lag after suspend issue and I have spent a lot of hours researching and trying solutions. It doesn't work. I still am a relatively new linux user (it has only been 1 year and a half) but yeah, I have other stuff to do as well. OpenSUSE and ubuntu are the ones I'm interested in currently.
+[END R7828]
+
+[R7829 C 2026-03-28 parent=R7828 speaker=3]
+BODY:
+Suspend has always been problematic on Linux. Servers do not suspend, so it's not really a priority.
+[END R7829]
+
+[R7830 C 2026-03-28 parent=R7828 speaker=4]
+BODY:
+I forgot to mention I’m a KDE user. So your suspend problems was more likely a gnome gdm issue.
+[END R7830]
+
+[R7831 C 2026-03-28 parent=UNSPECIFIED speaker=5]
+BODY:
+Ubuntu + flatpak
+[END R7831]
+
+[R7832 C 2026-03-28 parent=R7831 speaker=4]
+BODY:
+Underrated. But the real sleeper is Ubuntu-server with snapd completely removed and blocked.
+[END R7832]
+
+[R7833 C 2026-03-28 parent=R7831 speaker=1]
+BODY:
+I might go with ubuntu
+[END R7833]
+
+[R7834 C 2026-03-28 parent=R7833 speaker=5]
+BODY:
+Na verdade, no dia 23 ou 26 de abril, a versão 26.04 LTS será lançada com o kernel 7 e o GNOME 50. But the beta version is already available.
+[END R7834]
+
+[R7835 C 2026-03-28 parent=UNSPECIFIED speaker=6]
+BODY:
+NixOS. bulletproof, never had a problem with suspend on my desktop or laptop.
+[END R7835]
+
+[R7836 C 2026-03-28 parent=R7835 speaker=1]
+BODY:
+I'm leaning towards nixOS as well. How has your experience been so far, especially in installing and using jetbrains IDEs if you have? also in general, battery life, desktop environment, developer tools?
+[END R7836]
+
+[R7837 C 2026-03-28 parent=R7836 speaker=6]
+BODY:
+Never used Jetbrains never read it's not compatible with nixos, battery life is fantastic although I use mangowc for window management and helix for personal nw.js projects and text/config files. My laptop is a Lenovo w530 , used for 15ish years but still capable though it's not known for stellar battery runtime.
+    
+      *KDE on arch for 20 years before switching.
+[END R7837]
+
+[R7838 C 2026-03-28 parent=UNSPECIFIED speaker=4]
+BODY:
+Not arch. Use Fedora.
+[END R7838]
+
+[R7839 C 2026-03-28 parent=UNSPECIFIED speaker=7]
+BODY:
+arch but lts kernel, thats it. beafore smb down wote me here me out, arch itself is a good distribution new softwere so bugs don't stay for long, efficient, fast, and minimal, it should be easy to install for for example through archinstall, on another hand arch being roling release shouldn't be stable but lts kernel making pckages arrive later week two which tested make it as stable as any distro, but newer packages. gnome 50 is/will (its in beta rn) unfortunately lack x11 rn but shouldn't have any major issues. i use it on my second laptop t450s and rn after 6 months no issues.
+[END R7839]
+
+[R7840 C 2026-03-28 parent=UNSPECIFIED speaker=7]
+BODY:
+bugs and issues are on gnome dev site not fedora arch or any distro.
+[END R7840]
+
+[R7841 C 2026-03-28 parent=MISSING:t1_od09yis speaker=7]
+BODY:
+it depends how you use your system that's it
+[END R7841]
+
+[R7842 C 2026-03-28 parent=MISSING:t1_od09yis speaker=4]
+BODY:
+I had constant pain with arch between 2020 and 2023 and swore off it. So many issues with that god awful package manager doing so much automatic configuration and breaking randomly. My god, I have less stress upgrading and compiling packages on gentoo. Not even joking.
+[END R7842]
+
+[R7843 C 2026-03-28 parent=R7842 speaker=7]
+BODY:
+not to defend arch, it depends how you use your os thats it, most fo issues you may get are from that what you have done, gentoo is very stable distro but you can brake it as easy as any other. if you fk up flags or recompilng kernel.
+[END R7843]
+
+[R7844 C 2026-03-29 parent=UNSPECIFIED speaker=8]
+BODY:
+I like Gnome and I like up to date. That is why I have been using Arch for 8 years on my daily drivers.
+    
+      My other systems use Debian with Gnome. Not as up to date, but fewer updates.
+[END R7844]
+
+[R7845 C 2026-03-28 parent=UNSPECIFIED speaker=9]
+BODY:
+I run Oracle Linux everywhere. When I need newer software, I package it myself. That's usually stuff that is not part of the distro. I prefer older stable stuff anyways.
+[END R7845]
+
+[R7846 C 2026-03-28 parent=UNSPECIFIED speaker=10]
+BODY:
+Debian if lag of couple of months is acceptable
+[END R7846]
+
+=== THREAD t3_1s626be | root=R0638 ===
+
+[R0638 P 2026-03-28 parent=- speaker=1]
+TITLE: 3 months into using Linux, switching distros for the first time
+EXTERNAL: https://i.redd.it/npqgbxs8ssrg1.jpeg
+BODY:
+I started using Linux about 3 months ago in January. I was comfortable with my first distro, it was stable and all, not really much driver problems, it was straightforward. But now I've decided to try out other distros! This is my second distro ever.
+    
+      Also for context my first distro was Arch Linux
+[END R0638]
+
+[R0639 C 2026-03-28 parent=UNSPECIFIED speaker=2]
+BODY:
+"Arch was stable"
+[END R0639]
+
+[R0640 C 2026-03-28 parent=R0639 speaker=1]
+BODY:
+yea? What about it
+[END R0640]
+
+[R0641 C 2026-03-30 parent=R0639 speaker=3]
+BODY:
+Actually Arch is stable for me as well. Everything I  need works, except KDEConnect, but that was a Hyprland issue, now with Mango it somehow works:)
+    
+      Arch itself is quite stable, once it is set up, which, granted, can be a bit of a pain sometimes😀
+[END R0641]
+
+[R0642 C 2026-05-21 parent=R0639 speaker=4]
+BODY:
+it can be on some systems and for some people. i've got no clue what it depends on, but for me nothing ever worked on ubuntu/debian/fedora and things would just randomly break with no success in fixing them. on arch everything i install works fine and only breaks if i break it.
+    
+      it might be a matter of approach, as everyone i know who i taught linux has had the same experience. it's weird
+[END R0642]
+
+[R0643 C 2026-03-28 parent=UNSPECIFIED speaker=5]
+BODY:
+How's your Gentoo experience? Also r/FoundTheLuckyCuber999
+/r/FoundTheLuckyCuber999/
+[END R0643]
+
+[R0644 C 2026-03-29 parent=R0643 speaker=1]
+BODY:
+good
+[END R0644]
+
+[R0645 C 2026-03-28 parent=UNSPECIFIED speaker=6]
+BODY:
+Okay you have to be trolling
+[END R0645]
+
+[R0646 C 2026-03-29 parent=R0645 speaker=1]
+BODY:
+no?
+[END R0646]
+
+[R0647 C 2026-03-29 parent=UNSPECIFIED speaker=7]
+BODY:
+wow.(is this fluff?)
+[END R0647]
+
+[R0648 C 2026-03-31 parent=R0647 speaker=1]
+BODY:
+no
+[END R0648]
+
+[R0649 C 2026-03-29 parent=UNSPECIFIED speaker=8]
+BODY:
+HOW IN GODS FUCKING NAME DID YOU INSTALL GENTOO???????
+[END R0649]
+
+[R0650 C 2026-03-31 parent=R0649 speaker=1]
+BODY:
+the wiki
+[END R0650]
+
+[R0651 C 2026-03-30 parent=R0649 speaker=9]
+BODY:
+the handbook is a fantastic resource
+[END R0651]
+
+[R0652 C 2026-03-30 parent=UNSPECIFIED speaker=10]
+BODY:
+What are you changing to now? Mint, Fedora, Debian etc
+[END R0652]
+
+[R0653 C 2026-03-31 parent=R0652 speaker=1]
+BODY:
+wdym, im switching from arch to gentoo
+[END R0653]
+
+[R0654 C 2026-03-28 parent=UNSPECIFIED speaker=11]
+BODY:
+Gentoo refused to compile GCC for me, so I use NixOS.
+[END R0654]
+
+[R0655 C 2026-03-30 parent=UNSPECIFIED speaker=12]
+BODY:
+I am not a teen, but suddenly saw this in my feed and cmon, who changes from arch? Everything else will feel like a downgrade (somewhat). I went from Ubuntu to Debian to Kali to Arch. Never looked back even though my touch sensor and bluetooth were fucked.
+[END R0655]
+
+[R0656 C 2026-03-30 parent=UNSPECIFIED speaker=13]
+BODY:
+I started using Linux about 3 years ago in 2023. I am comfortable with my first distro, it is stable and all, not really much driver problems, it is straightforward. But now I'm still on it! This is still my first distro ever.
+    
+      Also for context my first is Fedora Linux.
+[END R0656]
+
+[R0657 C 2026-03-31 parent=UNSPECIFIED speaker=14]
+BODY:
+How is gentoo ive never looked into it idk if i know enough about linux to use it (i use arch btw)
+[END R0657]
+
+[R0658 C 2026-04-27 parent=UNSPECIFIED speaker=15]
+BODY:
+Linux is more confusing than windows.
+    
+      At least its not macos. heathens
+[END R0658]
+
+[R0659 C 2026-08-11 parent=UNSPECIFIED speaker=16]
+BODY:
+Wow I had linux at 6 but I still haven't got gentoo!
+[END R0659]
+
+[R0660 C 2026-03-29 parent=MISSING:t1_oczlii7 speaker=1]
+BODY:
+exactly
+[END R0660]
+
+[R0661 C 2026-03-31 parent=MISSING:t1_oczlii7 speaker=7]
+BODY:
+💀
+[END R0661]
+
+=== THREAD t3_1s5r7te | root=R7798 ===
+
+[R7798 P 2026-03-28 parent=- speaker=1]
+TITLE: Tried to map Linux distros by user experience vs update speed (based on real usage, not theory)
+EXTERNAL: https://i.redd.it/yznfx79xvprg1.png
+BODY:
+Based on real usage and expected user experience (not theoretical flexibility)
+[END R7798]
+
+[R7799 C 2026-03-28 parent=UNSPECIFIED speaker=2]
+BODY:
+This matrix should be flipped: easy on top and difficult at the bottom. Other than that, this is interesting, thanks for the share!
+[END R7799]
+
+[R7800 C 2026-03-28 parent=R7799 speaker=1]
+BODY:
+yeah fairI used “higher = harder” intentionally, but I get why the usual convention is the opposite
+[END R7800]
+
+[R7801 C 2026-03-28 parent=UNSPECIFIED speaker=3]
+BODY:
+Void in the same difficulty tier as gentoo/slackware & not with arch/alpine?
+[END R7801]
+
+[R7802 C 2026-03-28 parent=R7801 speaker=1]
+BODY:
+YeahVoid felt harder to me because it gives less guidance and expects more manual setup.Alpine at least has setup scripts, while Void is more “you wire it yourself”.Still easier than Gentoo once you get used to it though.
+[END R7802]
+
+[R7803 C 2026-03-28 parent=R7802 speaker=4]
+BODY:
+Void literally comes with an installer and the guide tells you how to do everything
+[END R7803]
+
+[R7804 C 2026-03-28 parent=UNSPECIFIED speaker=5]
+BODY:
+Not sure where you get the idea Alpine is on the "slow update" side. Edge repo may not be as bleeding edge as something like Arch, but Alpine packages are generally very up-to-date (probably at least on par with Void or NixOS).
+[END R7804]
+
+[R7805 C 2026-03-28 parent=R7804 speaker=1]
+BODY:
+I see
+    
+      I mapped NixOS unstable, not stable. Your point about Alpine is fair though, I might have placed it a bit conservatively.
+[END R7805]
+
+[R7806 C 2026-03-28 parent=UNSPECIFIED speaker=6]
+BODY:
+KDE Linux is in an interesting spot, Plasma is bleeding edge but base is Ubuntu LTS.
+[END R7806]
+
+[R7807 C 2026-03-28 parent=R7806 speaker=1]
+BODY:
+KDE Linux is actually based on Arch Linux. See here for more detail: https://kde.org/linux/
+    
+      You might be thinking of KDE Neon which is based on Ubuntu LTS
+https://kde.org/linux/
+[END R7807]
+
+[R7808 C 2026-03-28 parent=R7807 speaker=6]
+BODY:
+Yep you’re right.
+[END R7808]
+
+[R7809 C 2026-03-28 parent=UNSPECIFIED speaker=1]
+BODY:
+https://www.reddit.com/r/linuxmemes/comments/1s60kmh/revised_linux_distros_map_by_user_experience_vs/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+    
+      Revised version is here
+https://www.reddit.com/r/linuxmemes/comments/1s60kmh/revised_linux_distros_map_by_user_experience_vs/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+[END R7809]
+
+[R7810 C 2026-03-28 parent=UNSPECIFIED speaker=7]
+BODY:
+fucking love endeavour
+[END R7810]
+
+[R7811 C 2026-03-28 parent=UNSPECIFIED speaker=8]
+BODY:
+garuda my beloved
+[END R7811]
+
+[R7812 C 2026-03-28 parent=UNSPECIFIED speaker=9]
+BODY:
+I’m really hyped up about KDE Linux. Even after using NixOS / manual Arch, I want to have a system that just works and isn’t prone to breaking
+[END R7812]
+
+[R7813 C 2026-03-28 parent=R7812 speaker=10]
+BODY:
+Is the new KDE Linux good ? I was very curious about it tbh
+[END R7813]
+
+[R7814 C 2026-03-28 parent=R7813 speaker=9]
+BODY:
+It is just the best implementation of KDE and the best immutable distro imho
+[END R7814]
+
+[R7815 C 2026-03-29 parent=R7812 speaker=11]
+BODY:
+Is it just a standardized Linux distro for KDE Plasma testing/dev work? Just like Gnome Linux.
+[END R7815]
+
+[R7816 C 2026-03-29 parent=R7815 speaker=9]
+BODY:
+Not quite, no. It is different a little than Gnome Linux.
+    
+      When Gnome Linux is just the default implementation of gnome, so it will be easier standardize the work on it, but it’s not actually intended as a daily driver. No one will probably ever actually use Gnome Linux. While on the other hand, KDE Linux tries to become the implementation of KDE and actually usable. They create a bunch of different tools to help you actually maintain your KDE Linux, I’ve heard they’re creating some new and better alternative to Distrobox (a thing you need to install packages without breaking your system on immutable distros). And then they want to actually install KDE Linux on real hardware that they’ll sell, so KDE can be more massive distributed.
+[END R7816]
+
+[R7817 C 2026-03-28 parent=UNSPECIFIED speaker=12]
+BODY:
+In my experience gentoo has faster updates than arch linux.
+[END R7817]
+
+[R7818 C 2026-03-28 parent=UNSPECIFIED speaker=13]
+BODY:
+레드스타OS?
+[END R7818]
+
+[R7819 C 2026-03-28 parent=UNSPECIFIED speaker=14]
+BODY:
+Where would Yocto linux go here? I think somewhere around slackware
+[END R7819]
+
+[R7820 C 2026-03-28 parent=UNSPECIFIED speaker=9]
+BODY:
+I don’t really get it. Why’s Gentoo and NixOS Unstable are at the same updates frequency as Fedora and OpenSUSE? It is simply not true, and imho Gentoo supposed to be even Faster Updates than Arch, because you can build just the experimental and git versions.
+[END R7820]
+
+[R7821 C 2026-03-29 parent=UNSPECIFIED speaker=15]
+BODY:
+I have been using endeavourOS for years now, and it is literally just pre-configured arch with a GUI installer  it bricks like arch bricks (never bricked mine to a level beyond easily repairable with chroot) and uses dracut instead on mkinticpio.
+[END R7821]
+
+[R7822 C 2026-03-30 parent=UNSPECIFIED speaker=16]
+BODY:
+Void is easier than arch and gentoo, tho?
+[END R7822]
+
+[R7823 C 2026-03-30 parent=UNSPECIFIED speaker=17]
+BODY:
+Slackware ist am schlechtesten in allem
+[END R7823]
+
+=== THREAD t3_1jv0z0f | root=MISSING ===
+
+[R1162 C 2025-04-09 parent=UNSPECIFIED speaker=1]
+BODY:
+For Arch installation, you don't even need any tutorials to be honest. Arch Wiki has a really informative installation guide already and by following it, I had my Arch Linux installation up and running in like 30-40 minutes. Obviously, not all needed packages were installed, but as the time went on and I used my system, it was no issue to install them when needed.
+    
+      I think Arch is actually quite easy IF you take the time to read the Wiki.
+[END R1162]
+
+[R1163 C 2025-04-09 parent=R1162 speaker=2]
+BODY:
+I mostly agree, but I think that arch wiki installation article is a bit confusing when it comes to bootloader.
+    
+      I'm not sure if that's still true, because nowadays I don't need it anymore and even if I did, I reinstalled Arch long time ago, but it was always confusing for me for some reasons.
+[END R1163]
+
+[R1164 C 2025-04-09 parent=R1163 speaker=1]
+BODY:
+I don't remember now how it was, but I do have a dual boot system (two seperate SSDs). I use systemd-bootloader and I think I just had to add Linux boot entries and that was it, Windows was detected automatically.
+[END R1164]
+
+[R1165 C 2025-04-09 parent=MISSING:t1_mm6jstb speaker=1]
+BODY:
+There's always archinstall script or you can use EndeavourOS, CachyOS and you will get the same Arch experience, but with much easier installation process.
+[END R1165]
+
+[R1166 C 2025-04-09 parent=UNSPECIFIED speaker=3]
+BODY:
+Yo good post! I’d love for you to make another post where you go into details more. I’m into computers and programming, but I’m fairly new to linux, currently running mint on a vm. Arch interests me as well, so planning to try out endeavourOS. So, get a bit technical and provide some points why it’s a developer’s paradise on ur next post. Thanks
+[END R1166]
+
+[R1168 C 2025-04-09 parent=R1166 speaker=4]
+BODY:
+I responded my main reason in another thread, but it seems appropriate here too so I'll copy/paste:
+    
+      My main reasons for using Arch are:
+    
+        
+      
+      Pretty much all the software is up to date. Most other distros have outdated packages.
+    
+    
+      
+      Pretty much everything you need is going to be in the regular repo or aur. With other distros you have to jump through hoops to install software that's not in the official repos. You end up with either a jumbled mess of third party repos, compiling stuff from source, or using other tools/package managers to install and update those applications.
+    
+    
+      
+      Rolling releases means I don't have to wait for everything to start supporting that new release. Like in Fedora, upgrading meant I had to wait for third party repos to support the new version.
+    
+    
+      
+      Packages are closer to upstream than most distros, which means I mostly don't have to hunt for distro-specific ways of doing things when troubleshooting. Arch doesn't make dumb decisions or assumptions I don't agree with.
+    
+    
+      
+      Everything just *works*. Arch has been by far the easiest distro to maintain out of any distro I've ever used, because of the above points.
+    
+    
+      
+      I'm the type of person that actually uses and wants the bleeding edge of all the software I use, so when I switched to Arch, I was expecting to have to tinker and was totally fine with that. But in reality, I've had to spend way less time messing with things compared to anything else I've used, whether Linux servers, desktops, or Windows.
+[END R1168]
+
+[R1169 C 2025-04-09 parent=R1168 speaker=3]
+BODY:
+I have heard rolling release distros tends to break after updates, while i understand this is mostly upto users but if i get a buggy update  of a software i feel like theres nothing to do. How do u tackle that
+[END R1169]
+
+[R1258 C 2025-04-09 parent=R1169 speaker=4]
+BODY:
+I haven't really found that to be a problem for me, and I tend to have everything updated to the latest version on any OS I use anyway. Mostly the only thing I have to worry about these days seem to be Nvidia drivers, but that seems to be the same on both Linux and Windows. The last time I booted into Windows in forever, I did all the updates, which took like an hour (I had forgotten how long Windows updates take), and the new Nvidia driver was completely unusable in Windows. My screen was flickering black off and on every couple of seconds, and I couldn't do anything. I've yet to encounter anything like that on Linux.
+    
+      Do you have some specific instances of a software update breaking something and having to roll back? I know it's a commonly repeated concern, but in practice I haven't really found it to be a huge issue. Compared to something like pnpm update where every minor javascript library update breaks the entire application regularly, Arch has been very robust and stable for me.
+[END R1258]
+
+[R1167 C 2025-04-09 parent=MISSING:t1_mma8ol9 speaker=3]
+BODY:
+Did you just edit/delete your previous comment from 8 hours ago? I already read everything where u said u made specific post on your main and j copy pasted the whole thing here as comment….
+[END R1167]
+
+[R1170 C 2025-04-09 parent=UNSPECIFIED speaker=5]
+BODY:
+Ganome bad
+[END R1170]
+
+[R1171 C 2025-04-09 parent=MISSING:t1_mm8bnat speaker=6]
+BODY:
+There are just so many gamers trying Linux for the first time, at least I'm guessing that's why these types of posts have become so common. Earlier it was technical users (programmers, sysadmins, etc.) trying Linux, so they approached Linux as a different operating system (understanding potential hardware incompatibilities, proprietary software issues, etc.).
+[END R1171]
+
+[R1259 C 2025-04-10 parent=MISSING:t1_mma6znp speaker=6]
+BODY:
+I was talking about the increase in these types of posts, and what might be driving that increase. Gaming may not have been the driver for you, but it seems to have been for many. I'm not attacking or critiquing your post content.
+[END R1259]
+
+=== THREAD t3_1q3aof7 | root=R2721 ===
+
+[R2721 P 2026-01-04 parent=- speaker=1]
+TITLE: Problems while migrating from Arch
+BODY:
+Hi! I'm an Linux User that got bored of the constant debug/fixing that Arch requires (I've been using it by 2 years or so) and want something more stable. I'm trying to migrate to openSUSE Leap and it's been more difficult than I thought due to an error with Medicat (Ventoy) + the ISOs.
+    dracut-initqueue[956]: Warning: dracut-initqueue: starting timeout scripts
+
+dracut-initqueue[956]: Warning: dracut-initqueue: timeout, still waiting for following initqueue hooks:
+
+dracut-initqueue[956]: Warning: /lib/dracut/hooks/initqueue/finished/devexists-\x2fdev\x2fdisk\x2by-label\x2fInstall-leap-16.0-x86_64.sh: "[ -e "/dev/disk/by-label/Install-Leap-16.0-x86_64" ]"
+      It seems like the installer file cant be found, so the ISO cant boot right. I've tried booting it from grub2 and memdisk, but nothing changed. I've also tried using both online and offline ISO and got the same result.
+    
+      If anyone got to get past this issue, I'd be glad for receiving some advices. I've lost my other pendrive and don't want to install medicat again if its possible.
+    
+      EDIT: I did check the checksum, and it works fine on QEMU, but I want it to run on baremetal.
+    
+      EDIT 2: I tried to burn it on a pendrive with Rufus and got the same error. It's late so if someone has a tip, I'll read it tomorrow
+    
+      Solved?: I gave up with the ventoy issue, the openSUSE installations need to be done with a dd image that can't be done (at least not easily) with Ventoy, so... It doesn't fullfill my requirements but it is what it is.
+[END R2721]
+
+[R2722 C 2026-01-04 parent=UNSPECIFIED speaker=2]
+BODY:
+openSUSE images do not support Ventoy, end of story.
+    
+      You need to image it using dd/ddrescue or similar tool that writes the image to the stick.
+[END R2722]
+
+[R2723 C 2026-01-04 parent=R2722 speaker=3]
+BODY:
+openSUSE images do not support Ventoy, end of story.
+    
+    
+      A few months ago, I installed OpenSUSE Tumbleweed (openSUSE-Tumbleweed-DVD-x86_64-Snapshot20250916-Media.iso) on a computer using a USB stick prepared with Ventoy.
+    
+      Edit: OpenSUSE is also listed as supported at https://www.ventoy.net/en/isolist.html.
+https://www.ventoy.net/en/isolist.html
+[END R2723]
+
+[R2724 C 2026-01-04 parent=R2723 speaker=2]
+BODY:
+> Edit: OpenSUSE is also listed as supported 
+    
+      Ventoy can say whatever they like but they constantly cause issues and the openSUSE devs themselves have said that Ventoy is not a supported method.
+    
+      You can even find one of the devs here on Reddit stating the same.
+    
+      Edit:On top of that you're installing it using a bunch of obscure binary blobs. That's like downloading Windows from a pirated site and then wondering why your system is rooted.
+[END R2724]
+
+[R2725 C 2026-01-04 parent=UNSPECIFIED speaker=4]
+BODY:
+First, did you validated the ISO you used? Little chance that issue with the download is the problem, but worth checking before you sink ours into troubleshooting...
+[END R2725]
+
+[R2726 C 2026-01-04 parent=R2725 speaker=1]
+BODY:
+Yes I did, comparing the sha256sum output with the SHA-256 Hash on the mirrorlist
+[END R2726]
+
+[R2727 C 2026-01-04 parent=UNSPECIFIED speaker=5]
+BODY:
+I don't like using ventoy to install openSUSE. I've had issues twice, so I usenthe traditional approach with a specific USB media with only the ISO.
+[END R2727]
+
+[R2728 C 2026-01-04 parent=R2727 speaker=1]
+BODY:
+Yes, ventoy doesnt exactly follow the method that dracut wants so its hard, but I want to have multiple ISOs. And now I tried to install it on baremetal from a pendrive but it throw the same error saying that dracut is unable to find the Install-Leap-16.0-x86_64 (not exists, specifically). The same error that had with Ventoy.
+[END R2728]
+
+[R2729 C 2026-01-04 parent=R2728 speaker=5]
+BODY:
+Very weird, indeed.
+[END R2729]
+
+[R2730 C 2026-01-04 parent=UNSPECIFIED speaker=6]
+BODY:
+Leap is going to be discontinued. For better future support, select Tumbleweed and configure network device in installation so that updated packages get installed.
+[END R2730]
+
+[R2731 C 2026-01-04 parent=R2730 speaker=1]
+BODY:
+I was looking for that, but I couldn't found something that says so. It mentions ALP but its a base, not a distro that comes to replace Leap or something, can you get me a link where they say so?
+    
+      I'm trying to migrate just to dont use a rolling distro, I want to use something transparent, reliable and that doesn't need lots of backports to keep the tooling updated. So if it's really going to be discontinued, then I'll stick to Arch, but if it isn't, Leap seems like the right option.
+[END R2731]
+
+[R2732 C 2026-01-04 parent=R2731 speaker=6]
+BODY:
+Now I'm confused. It appears that OpenSuse has changed its strategy and Leap is probably going to get a longer support after all. Maybe they got lots of feedback from desktop users.
+    
+      I switched from Leap to Tumbleweed because I'd be getting new updates without the need to install yet another Leap version every other year. I'm not going to bother with updates if Tumbleweed just works without them. And apparently it does.
+[END R2732]
+
+[R2733 C 2026-01-07 parent=R2731 speaker=7]
+BODY:
+Don't worry, Leap isn't going anywhere. ALP is just a new platform that Leap 16 is based on. ALP will not replace Leap.
+[END R2733]
+
+[R2734 C 2026-01-07 parent=R2731 speaker=7]
+BODY:
+https://www.gnuhealth.org/ghcon/2024/presentations/GHCon2024-Doug-Demaio-Moving-forward-with-leap-16.pdf
+https://www.gnuhealth.org/ghcon/2024/presentations/GHCon2024-Doug-Demaio-Moving-forward-with-leap-16.pdf
+[END R2734]
+
+[R2735 C 2026-01-04 parent=UNSPECIFIED speaker=8]
+BODY:
+Recently, someone wrote that they used a different USB port and it worked. But I had the same problem several times, and only after downloading another (patched) ISO version did the installation go through without any problems.
+    
+      
+      There's actually one problem that might put newbies off. Installation. I once had a problem with .iso file. I tried a lot of fiddling, but it didn't work. I downloaded the image a while later, and it worked immediately. I often see people writing about installation problems, sometimes something is broken in .iso files and a new user can't handle it. This can actually turn people off, because if a new user has major problems during installation, they think they won't be able to handle it, especially once the system is launched.
+[END R2735]
+
+[R2736 C 2026-01-04 parent=MISSING:t1_nxk3tek speaker=1]
+BODY:
+I use this pendrive when I want to install other OS on my pc or some friend ask me to install linux, so I have bazzite, arch, debian, fedora and endeavour. All of those works fine, but this one dont. And now I've burned via rufus the ISO to see what happens and it didnt work out. But in QEMU worked fine
+[END R2736]
+
+[R2866 C 2026-01-04 parent=MISSING:t1_nxkcngc speaker=1]
+BODY:
+Ty for the advise, I'll check it tomorrow
+[END R2866]
+
+=== THREAD t3_f415p8 | root=R8281 ===
+
+[R8281 P 2020-02-14 parent=- speaker=1]
+TITLE: What distro has the best chance to survive long time without maintance and with auto updates?
+BODY:
+I know all systems break if not maintained but some are clearly better than other.
+    
+      I wonder what distro would survive the longest with just automatic updates let say every month if available and if PC is on (this could be manually setup with cron or something)
+    
+      I'm asking as recently my wife's MacBook needed reinstall because became slow. It survived 7,5 years, without errors or a single problem. Just got slow.
+    
+      I reinstalled with an almost 8y old mac os and updated to current version without bigger issues. Rather impressive and makes me want to test FreeBSD that mac has roots from.
+    
+      I tried system updates with ubuntu and whole release updates  were always giving me some errors to fix.
+    
+      Red Hat maybe? I'm curious of it. Same as commercial SuSE. I personally use Gentoo and I love it but even devs don't recommend auto updates.
+[END R8281]
+
+[R8282 C 2020-02-15 parent=UNSPECIFIED speaker=2]
+BODY:
+If you want stability, go with Debian, Red Hat/Centos or Slackware.
+[END R8282]
+
+[R8283 C 2020-02-15 parent=R8282 speaker=1]
+BODY:
+I agree with Debian, Red Hat but how come Slackware? Can it autoupdate for few years without problems? I'm not sure how it is now but in the past lots of things had to be done manually.
+[END R8283]
+
+[R8284 C 2020-02-15 parent=UNSPECIFIED speaker=3]
+BODY:
+Something like CloudReady or a chromiumos build.
+[END R8284]
+
+[R8285 C 2020-02-15 parent=R8284 speaker=1]
+BODY:
+Sounds like a great advice. I need to test them out. Thank you.
+[END R8285]
+
+[R8286 C 2020-02-15 parent=UNSPECIFIED speaker=4]
+BODY:
+But it sounds like you are looking for the LTS releases of Ubuntu  or similar. you do not have to upgrade to the newer LTS releases if an older lts release is still supported.
+[END R8286]
+
+[R8287 C 2020-02-15 parent=R8286 speaker=1]
+BODY:
+Maybe LTS would work but I'm not sure.
+    
+      I tried no update approach in the past but when I needed some new software it completely broke dependencies and I couldn't install anything any more.
+[END R8287]
+
+[R8288 C 2020-02-15 parent=R8287 speaker=4]
+BODY:
+needed some new software it completely broke dependencies
+    
+    
+      I think this is one of the reasons for the creation of  Snap, and  flatpak.
+[END R8288]
+
+[R8289 C 2020-02-14 parent=UNSPECIFIED speaker=5]
+BODY:
+I use ubuntu and mint for my daily drivers esp on laptops.
+[END R8289]
+
+[R8290 C 2020-02-14 parent=R8289 speaker=1]
+BODY:
+Do you keep updating to newer versions or do fresh install?
+    
+      Few years ago I had to do fresh install to avoid errors.
+[END R8290]
+
+[R8291 C 2020-02-15 parent=R8290 speaker=5]
+BODY:
+I tend to do fresh installs only regardless but we save all files on a local nas so its painless. But we dont do anything fancy either just documents and email.
+[END R8291]
+
+[R8367 C 2020-02-15 parent=R8291 speaker=1]
+BODY:
+That's the thing. I'm looking for a distro that can keep auto updating for few years on a wife's laptop without errors. I don't thing Ubuntu can do that.
+[END R8367]
+
+[R8292 C 2020-02-15 parent=UNSPECIFIED speaker=6]
+BODY:
+Debian
+[END R8292]
+
+[R8293 C 2020-02-15 parent=UNSPECIFIED speaker=7]
+BODY:
+Debian for sure
+[END R8293]
+
+[R8294 C 2020-02-15 parent=UNSPECIFIED speaker=8]
+BODY:
+Debian Stable.
+[END R8294]
+
+=== THREAD t3_1sstayi | root=R8022 ===
+
+[R8022 P 2026-04-22 parent=- speaker=1]
+TITLE: Linux 7.0 Kernel stability experiences?
+BODY:
+With the 7.0 kernel now released I've been thinking about updating my system. Before that I want to ask you fine folks about your experiences with the 7.0 kernel (and adopting newly released kernels in general) for gaming use stability and performance wise.
+    
+      Any and all responses are appreciated❤️
+[END R8022]
+
+[R8023 C 2026-04-27 parent=UNSPECIFIED speaker=2]
+BODY:
+i hear there is some regressions with ntsync. probably just a good idea to stick to 6.19  if you are playing games
+[END R8023]
+
+[R8024 C 2026-04-27 parent=R8023 speaker=1]
+BODY:
+Funny thing, the main Arch repo still runs 6.19.xx kernel, so I'll stick with what the main package is for the time being.
+[END R8024]
+
+[R8025 C 2026-04-22 parent=UNSPECIFIED speaker=3]
+BODY:
+It’s just a regular kernel update. Linus doesn’t like to use a ton of point updates so this is no more of a dramatic update than 6.18 -> 6.19 was. This could have easily just been called 6.20 but it’s arbitrarily named 7.0 which makes it seem like a big change
+[END R8025]
+
+[R8026 C 2026-04-24 parent=R8025 speaker=4]
+BODY:
+each kernel has point releases though. If it's an important system perhaps wait for the .3 release.
+[END R8026]
+
+[R8027 C 2026-04-22 parent=UNSPECIFIED speaker=5]
+BODY:
+The number is just a number. It could be 6.20 or 6b.1.
+    
+      It's just a higher number.
+    
+      In this particular case there are some big updates with the version but it's just coincidental.
+    
+      It shouldn't be particularly more or less stable than any other update.
+[END R8027]
+
+[R8028 C 2026-04-23 parent=UNSPECIFIED speaker=6]
+BODY:
+As long as it contains (or reverts) the patch discussed here:
+    
+      https://old.reddit.com/r/linux_gaming/comments/1ss54b8/stuttering_with_kernel_700/
+https://old.reddit.com/r/linux_gaming/comments/1ss54b8/stuttering_with_kernel_700/
+[END R8028]
+
+[R8029 C 2026-04-22 parent=UNSPECIFIED speaker=7]
+BODY:
+I moved all my personal machines to 7.0 a week or so ago and haven't had any issues. I may be seeing a slight reduction in max frame times in some games but mostly it's more of the same.
+[END R8029]
+
+[R8030 C 2026-04-22 parent=UNSPECIFIED speaker=8]
+BODY:
+Usually if there are any kernel breaking releases, I generally see it being due to a poor compile/package than it being an issue with Linux kernel itself. It's rare but have had it happen once or twice because a distro screwed up and then revert back to previous kernel in the 2 decades of using Linux.
+    
+      Generally updating kernel versions is often a boring event.
+[END R8030]
+
+[R8031 C 2026-04-22 parent=UNSPECIFIED speaker=9]
+BODY:
+updated to 7.0-cachyos on my nixos system and i havent encountered any issue
+[END R8031]
+
+[R8032 C 2026-04-22 parent=R8031 speaker=10]
+BODY:
+How did you get Cachy kernel for NixOS?
+    
+      UPD: nvm, I found https://github.com/xddxdd/nix-cachyos-kernel
+https://github.com/xddxdd/nix-cachyos-kernel
+[END R8032]
+
+[R8033 C 2026-04-22 parent=UNSPECIFIED speaker=11]
+BODY:
+It works, no crashes for me. I play Helldivers 2, Guild Wars 2, and Pragmata. I think it also fixed the amdgpu issue where you leave the computer running, it locks it self, screen goes to sleep, and when you come back an hour later, the screen doesn't come back on. (kde plasma, plasma login manager) The only grime i have with it is that many of the commit messages were promising around vrr for amd gpus with pcon (dp to hdmi adapter), but it only had minor improvements, and no real fix for flickering. :( Minor improvement as less flickering with stable fps, or when the fps is over the screen's refresh rate.
+    
+      Just for your reference: amd 7900xtx gpu, sony a95l tv which has the flickering issue with vrr, and I'm on cachyos kde flavour.
+[END R8033]
+
+[R8034 C 2026-04-23 parent=UNSPECIFIED speaker=12]
+BODY:
+I’m on NixOS and the 7.0 has some regressions. It’s causing pretty noticeable and frequent lag spikes in all games I play. I’m not sure why or what’s causing it as I haven’t investigated it much, but it’s causing problems nonetheless. So I switched back to 6.18 LTS and everything is fine.
+[END R8034]
+
+[R8035 C 2026-04-22 parent=UNSPECIFIED speaker=13]
+BODY:
+Its working for me Intel Arc Gpu Xe driver
+[END R8035]
+
+[R8036 C 2026-04-22 parent=UNSPECIFIED speaker=14]
+BODY:
+Had zero issues in Ubuntu 26.04 with an AMD GPU for a month already.
+[END R8036]
+
+[R8037 C 2026-04-22 parent=UNSPECIFIED speaker=15]
+BODY:
+On the cachyOS kernel for me it just caused Minecraft using a custom ingame resolution to render the entire screen black when using x11 session and leaving me to shutdown the system. I haven't yet had the time to bisect what caused this or if it's also reproducible on a non cachyos patched kernel.
+[END R8037]
+
+[R8038 C 2026-04-22 parent=UNSPECIFIED speaker=16]
+BODY:
+I'm running it in Debian testing / KDE Plasma with AMD GPU. It's stable.
+[END R8038]
+
+[R8039 C 2026-04-22 parent=UNSPECIFIED speaker=17]
+BODY:
+Works pretty good for me. No issues when I game or anything.
+[END R8039]
+
+[R8040 C 2026-04-22 parent=UNSPECIFIED speaker=18]
+BODY:
+Tried 7.0 on Ubuntu from kernel ppa, Huge stutters in Stalker 2. Returned to 6.19
+[END R8040]
+
+[R8041 C 2026-04-22 parent=UNSPECIFIED speaker=19]
+BODY:
+Kernel 7.0.0 running fine for me for almost a week now.7.0 -> 7.1 will be a fair bit bigger of a change than 6.19 -> 7.0 was.
+[END R8041]
+
+[R8042 C 2026-04-22 parent=UNSPECIFIED speaker=20]
+BODY:
+It's been fine for me gaming on AMD CPU and Nvidia GPU.
+[END R8042]
+
+[R8043 C 2026-04-22 parent=UNSPECIFIED speaker=21]
+BODY:
+Compiled 7.0 for Artix with OpenRC root BTRFS and EXT4 gamedrive AMD TR 7970X & Radeon Pro W7900 based workstation nothing to report. I've seen people complain about micro-stuttering but personally Forza Motorsport that I've played the last 2 days after upgrading has been working fine and no issues with work stuff either.
+[END R8043]
+
+[R8044 C 2026-04-22 parent=UNSPECIFIED speaker=22]
+BODY:
+Saw they introduced a regression for NTSync after the last RC. It can hurt performance in sync heavy games.
+    
+      There is a patch in Cachy and it was submitted to the kernel. Really just waiting for the patch to upgrade.
+[END R8044]
+
+[R8045 C 2026-04-23 parent=UNSPECIFIED speaker=23]
+BODY:
+Nobara updated to 7 this last weekend. I've had no issues at all so far.
+[END R8045]
+
+[R8046 C 2026-04-23 parent=UNSPECIFIED speaker=24]
+BODY:
+I've been running it for a week and bit on a Gentoo Linux system with no issues. I only really play BG3 so I don't really have much experience with any other games.
+[END R8046]
+
+[R8047 C 2026-04-23 parent=UNSPECIFIED speaker=25]
+BODY:
+Zero changes for me, running Cachy, 9800x3d, rtx 4070, nothing it is the ordinary happened since release. No improvements either, at least not visible. You don't risk much, but you won't gain much anyway.
+[END R8047]
+
+=== THREAD t3_1tmf3pc | root=R1406 ===
+
+[R1406 P 2026-05-24 parent=- speaker=1]
+TITLE: The Average "Linux Journey" is Short Lived
+BODY:
+For most people, the “Linux journey” lasts 3–18 months before burnout hits and they drift back to Windows or macOS. The median is closer to 6 months. -The pattern is very consistent.
+    
+      It happens in 4 phases:
+    
+      The Honeymoon (0-3 months): The dopamine phase when burnout risk is essentially 0%.
+    
+      The Reality Check (3-6 months): When reality starts creeping in "I'm maintaining more than using." -People start dual booting or return to dual booting in this phase.
+    
+      The Plateau or the Spiral (6–12 months): The ones plateauing will often stick with Linux long term, while the spiralers keep trying to make it work with distro hopping, tweaking, and chasing the perfect setup. Burnout risk is 70-80% at this point.
+    
+      4. The Exit (12–18 months): Where triggers make things happen: work requirements, games that don't work, laptop issues like battery, breaking updates, a desire for something to 'just work', or fatigue from constant tinkering.  Burnout risk is now 90% for casual users and 20% for technical users who enjoy the tinkering.
+    
+      If you're thinking what I'm thinking: YES! -Most evangelists are noobs! The loudest ones are beginners just regurgitating the same crap that swallowed them in! -The very ones in the honeymoon phase still riding the dopamine hit and making more victims before they realize or question their own victimhood.
+    
+      They mistake learning the basics for becoming experts. -The Dunning-Kruger curve.
+[END R1406]
+
+[R1407 C 2026-05-24 parent=UNSPECIFIED speaker=2]
+BODY:
+It's worth pointing out that the Steam Deck, ChromeOS, and Android phones are exceptions -- but that's because they are entirely walled gardens where things just work if you aren't trying to do something outlandish.
+    
+      And that makes your point for you -- your average user is not interested in tinkering with their operating system or their desktop environment or what have you.  Your average user wants to be able to download apps from a trusted source, and have those apps just work.
+    
+      Linus Torvalds himself has spoken of the failures of desktop Linux at length -- no commonality in package management, no easily redistributable binaries that will always just work, et cetera.  The Linux kernel itself is just as fine as any other OS kernel, but there is no way that Linux as a desktop will be acceptable for general purpose use unless massive standardization on a specific and long-term stable userland experience occurs (which will never happen).
+[END R1407]
+
+[R1408 C 2026-05-24 parent=R1407 speaker=1]
+BODY:
+The kernel sucks too, and we've covered the whys in this sub.
+[END R1408]
+
+[R1409 C 2026-05-24 parent=R1408 speaker=3]
+BODY:
+every kernel has its problems, the problem is just linux users talks like kernel of linux is gift from god and how flawless is it.
+[END R1409]
+
+[R1410 C 2026-05-24 parent=UNSPECIFIED speaker=4]
+BODY:
+Very aptly put with the Dunning-Kruger!
+[END R1410]
+
+[R1411 C 2026-05-24 parent=UNSPECIFIED speaker=5]
+BODY:
+I tried Linux and I went from 1 to 4 in a day, not worth it
+[END R1411]
+
+[R1412 C 2026-05-24 parent=R1411 speaker=6]
+BODY:
+30 minutes for me bye.
+[END R1412]
+
+[R1413 C 2026-05-24 parent=R1412 speaker=5]
+BODY:
+Yeah I decided I don’t want to be a loonixtard
+[END R1413]
+
+[R1414 C 2026-05-25 parent=UNSPECIFIED speaker=7]
+BODY:
+Couldn't last a week with it.
+[END R1414]
+
+[R1415 C 2026-05-25 parent=UNSPECIFIED speaker=8]
+BODY:
+Absolutely, I was doing the same. I used to hate Microsoft Windows, but ignoring the company that embraces Linux, I also bullied on the internet those who are still using Windows, asking how to manage this ransomware virus etc, I just said install Linux then. What you say is true, after 4 to 5 years of using Linux, I was tired of hopping distros, even the BSD variant too, in the year of 6 I believe I just switched to Windows 10 then bought a new gaming laptop after a month it was released/leaked Windows 11 then I rarely like to get back Linux anymore, once I install Linux only last 2 days then back to Windows.
+    
+      I also encountered so many problems related with optimus laptop that has dual graphics used to drive multiple monitors. The setup was painful; I just wanted to get something that just works for me.Until someone told me to buy AMD instead, and yeah I bought a Desktop PC with AMD on it but still I just can't stay on Linux longer when it was younger age, I am getting older so I want to get really fast to manage, tired of tinkering.
+[END R1415]
+
+[R1416 C 2026-05-25 parent=UNSPECIFIED speaker=9]
+BODY:
+3 months? That would be impressive. I lasted 7 days. The drivers problems and hardware compatibility in Linux is a mess
+[END R1416]
+
+[R1417 C 2026-05-24 parent=UNSPECIFIED speaker=10]
+BODY:
+I wish it weren't short lived and they just stay with Linux forever.
+    
+      If you don't like "bloat" aka pre-installed apps, Copilot, "forced online account" and other stuff, just move to Linux and shut up; you're no longer using Windows. Most people don't care and are already okay with having to sign in to use our phones that have a bunch of "bloatware" and with Gemini beamed into things we use.
+[END R1417]
+
+[R1418 C 2026-05-25 parent=UNSPECIFIED speaker=11]
+BODY:
+A day has always been my limit
+[END R1418]
+
+[R1419 C 2026-05-25 parent=MISSING:t1_onsi7gt speaker=1]
+BODY:
+Statistics claimed were AI derived (something humans couldn't manage so well by following thousands of user accounts and transitions).
+[END R1419]
+
+[R1420 C 2026-05-24 parent=MISSING:t1_onoitmu speaker=12]
+BODY:
+that's a very long honey moon ye got there
+[END R1420]
+
+[R1518 C 2026-05-25 parent=MISSING:t1_onsj4ee speaker=1]
+BODY:
+Debunk it.
+[END R1518]
+
+=== THREAD t3_1ygpe8p | root=R7705 ===
+
+[R7705 P 2026-12-09 parent=- speaker=1]
+TITLE: I use linux mint 22.3,will i have the option to update to linux mint 27 when it comes out without losing my data
+BODY:
+So rn i use linux mint 22.3 and i was wondering,will linux mint update to linux mint 27,will it be like in the update manager?
+[END R7705]
+
+[R7706 C 2026-12-09 parent=UNSPECIFIED speaker=2]
+BODY:
+That’s what it says on the Linux Mint blog. It’s always worth a look.
+[END R7706]
+
+[R7707 C 2026-12-09 parent=R7706 speaker=1]
+BODY:
+Oh,thanks,
+[END R7707]
+
+[R7708 C 2026-12-09 parent=R7707 speaker=3]
+BODY:
+Timeshift snapshot before you start, just in case. Saved me a few headaches.
+[END R7708]
+
+[R7886 C 2026-12-09 parent=R7708 speaker=4]
+BODY:
+And backup.
+[END R7886]
+
+[R7709 C 2026-12-09 parent=UNSPECIFIED speaker=5]
+BODY:
+Should not but you should always backup your data anyhow ,I use a separate partition for important data
+[END R7709]
+
+[R7710 C 2026-12-09 parent=R7709 speaker=6]
+BODY:
+I would suggest a separate hard drive.   You can write a script to do automated backups to a dedicated second drive.
+[END R7710]
+
+[R7711 C 2026-12-09 parent=R7710 speaker=5]
+BODY:
+True , I got a dropbox also
+[END R7711]
+
+[R7712 C 2026-12-09 parent=UNSPECIFIED speaker=7]
+BODY:
+It is usually  a bit after the stable ISO release, Mint will release an upgrade tool, you install that tool, It will look at your system and usually it will ask you to uninstall external programs and then perform the upgrade. 
+    
+      https://itsfoss.com/upgrade-linux-mint-version/
+    
+      Your data should never be at risk because it should be backed up.
+    
+      2 is one, one is none, 3 is better. 
+    
+      https://www.veeam.com/blog/321-backup-rule.html
+https://itsfoss.com/upgrade-linux-mint-version/
+https://www.veeam.com/blog/321-backup-rule.html
+[END R7712]
+
+[R7713 C 2026-12-09 parent=UNSPECIFIED speaker=8]
+BODY:
+Yes.
+[END R7713]
+
+[R7714 C 2026-12-09 parent=UNSPECIFIED speaker=9]
+BODY:
+Thats been the way it worked for almost a decade now.
+[END R7714]
+
+[R7715 C 2026-12-09 parent=UNSPECIFIED speaker=10]
+BODY:
+Ofc
+[END R7715]
+
+[R7716 C 2026-12-12 parent=UNSPECIFIED speaker=11]
+BODY:
+Generally, yes. Timeshift eases your mind further. Safest way would be to have / (root) and ) /home ( your stuff) on different partitions. That way, you can change your system without touching your stuff at all.
+[END R7716]
+
+[R7717 C 2026-12-09 parent=UNSPECIFIED speaker=12]
+BODY:
+Yes
+    
+      It will just appear as an upgrade in software manager
+[END R7717]
+
+[R7718 C 2026-12-09 parent=UNSPECIFIED speaker=13]
+BODY:
+As far as I've always understood it, updating to new Linux OS versions doesn't format your drive.  Not sure about Mint specifically, I'm more familiar with Ubuntu.
+[END R7718]
+
+[R7719 C 2026-12-09 parent=R7718 speaker=14]
+BODY:
+ubuntu's release upgrade process is one of the things ubuntu does better than almost any  other distro. (better than any I know, actually).
+    
+      Mint is similar and okay, though.
+[END R7719]
+
+[R7720 C 2026-12-09 parent=R7719 speaker=13]
+BODY:
+I tried a few different distros many years ago, and Ubuntu was the one I decided to stay with.  I always have Ubuntu and Windows ready to boot from a flash drive.  Been trying to read up on putting Ubuntu on my phone to replace Android, but my phone is too critical for me so I need it to be for sure that it'll work.
+[END R7720]
+
+[R7721 C 2026-12-09 parent=R7718 speaker=15]
+BODY:
+Mint is built off Ubuntu, so it should work pretty much the same "under the hood".
+[END R7721]
+
+[R7722 C 2026-12-09 parent=UNSPECIFIED speaker=16]
+BODY:
+Yes, but you should absolutely back everything up before just to be safe because shit happens.
+    
+      It's also worth noting that Mint is not an atomic distro, so if it fails, it could actually break stuff.
+    
+      Plus, it's just a great idea to regularly back up your data regardless.
+https://monospacementor.com/wiki/atomic-linux-distribution/
+[END R7722]
+
+[R7723 C 2026-12-10 parent=UNSPECIFIED speaker=17]
+BODY:
+I've performed plenty of in-place updates of Mint in the past. If you want to upgrade then it isn't always available on Day 1 so you might need to wait until January for the upgrade option if you don't want to wipe your system, but expect it to be an option soon
+[END R7723]
+
+[R7724 C 2026-12-09 parent=UNSPECIFIED speaker=18]
+BODY:
+Yo creo que, deberías hacer un respaldo de tus archivos importantes y luego actualiza, por si ocurre algo inesperado
+[END R7724]
+
+[R7725 C 2026-12-09 parent=UNSPECIFIED speaker=19]
+BODY:
+I do a timeshift, but I also boot up foxclone and grab a whole drive image. I've only needed it once but once was enough. It was my fault, but the peace of mind was priceless.
+[END R7725]
+
+[R7726 C 2026-12-09 parent=UNSPECIFIED speaker=20]
+BODY:
+Will the upgrade program be released at the same time as mint 27 release date? Thanks
+[END R7726]
+
+[R7727 C 2026-12-12 parent=R7726 speaker=11]
+BODY:
+A little later usually
+[END R7727]
+
+[R7728 C 2026-12-09 parent=UNSPECIFIED speaker=21]
+BODY:
+Si se puede, aunque en lo personal prefiero una instalación en limpio.
+[END R7728]
+
+=== THREAD t3_kg0a3v | root=R6799 ===
+
+[R6799 P 2020-12-19 parent=- speaker=1]
+TITLE: Work has me installing VPN on personal computer. Would creating separate partition isolate/reduce privacy and security issues?
+BODY:
+My work made some changes to their digital infrastructure, and now has asked us to install a VPN on our home computers in order to access our work. (We work from home.) This raises some concerns regarding privacy/security. I'm trying to figure out how I can mitigate these issues.
+    
+      One idea I had is to create a new partition that I'll only use for work purposes. I'll put my VPN on there. The other partition would be for personal use. Would setting up separate partitions prevent any negative effects related to this VPN from affecting the portion of my computer that I use for personal reasons? Or are there other things I should do here?
+    
+      I'm fairly new to Linux, but am picking up a lot of useful info here. Much appreciated.
+[END R6799]
+
+[R6800 C 2020-12-19 parent=UNSPECIFIED speaker=2]
+BODY:
+Depending on what you need to do on your computer for work... if it isn't too resource/graphic intensive, you could consider a VM solution.
+[END R6800]
+
+[R6801 C 2020-12-19 parent=UNSPECIFIED speaker=3]
+BODY:
+Connecting your personal device to a corp VPN potentially increases the risk of your device getting hit by malware attacking the corp network, especially as other people will also be VPN'd in from their personal devices and likely won't be keeping up with updates/safe working. This is exactly the reason why most work devices are locked down, to minimise this chance and protect the business.
+    
+      Yes, you can attempt to mitigate this with a good firewall but I would never take that chance. If you have the specs for it, spin up a VM on your machine and use that for work. The only exception would be if this machine was used solely for work in which case I would just segregate it from the rest of your devices on your home network.
+    
+      I'm suggesting the above as I'm not sure how separate partitions would be accessible from each other, especially under a ransomware attack. Always better to be safe than sorry in my opinion.
+[END R6801]
+
+[R6802 C 2020-12-19 parent=UNSPECIFIED speaker=4]
+BODY:
+To bad your office doesn't buy you a dedicated computer for work only.  Sad that your forced to used your personal computer.
+[END R6802]
+
+[R6803 C 2020-12-19 parent=R6802 speaker=5]
+BODY:
+It's also really bad practice from a security POV to allow unmanaged personal devices into their corporate network in this way.
+[END R6803]
+
+[R6804 C 2020-12-19 parent=UNSPECIFIED speaker=6]
+BODY:
+Installing VPN software on personal computers is pretty standard practice for accessing remote work related stuff or they just provide a work pc loaded with what you need to connect already.
+    
+      Unless they have you installing logging software or anything that doesn't pertain to the actual work, I wouldn't worry about it.
+    
+      They can't see anything unless you have public services on your pc that may listen on the vpn virtual nic when it's connected. You can use a firewall to prevent those services from being visible to them of you'd like or configure those services to only listen on specific networks.
+[END R6804]
+
+[R6805 C 2020-12-19 parent=UNSPECIFIED speaker=7]
+BODY:
+Separate partitions will do nothing. A VPN (provided the software is not compromised) is entirely a network issue. It simply reroutes all your traffic through the corporate network. It is also neither a security nor a privacy issue, provided you have no exposed services and disconnect the vpn before doing private stuff.
+[END R6805]
+
+[R6806 C 2020-12-19 parent=UNSPECIFIED speaker=8]
+BODY:
+I would purchase a separate PC assuming the job is worth it. I would never let my work install or ask to install anything on my personal devices. The only person you can trust is you.
+[END R6806]
+
+[R6807 C 2020-12-20 parent=UNSPECIFIED speaker=9]
+BODY:
+Hold on there partner. Did you say put your VPN for work on the same disk as your personal stuff. I personally think thats a mistake even if it is multi-partitioned.   First off you should be using a quality virus scanner and malware-rootkit eliminator. If you dont have this perhaps your work can provide it for you. If you need a recommendation see this topic 5-best antivirus apps for linux.
+    
+      I personally use clamAV on my home machine. Work provides the corp-version for use and it's interwoven into our VPN. As about that multi-boot seniero. It doesn't work for uEFI which most companys perfer to use with their VPN because your partition will be locked with an encripted password. You can go into the system bias and unlock it and use the laptop in unprotected mode. You just won't be able to use the corp-VPN at all.
+    
+      To use multi-boot linux or any flavor theire of like bart, yumi, or grub2. These also require that you boot with protect-mode turned off, and if it's a 32-bit machine you have to use legacy-mode. Keeping that in mind. I have used my 64-bit machine for personal use and disabled all these protections. Just keep in view it's like having safe-sex if you don't wear condoms then don't play around. I have encounted some pretty nasty driveby virus/adware that will lock into your usb-drives geometry and diddle with the bios settings so your antivirus won't know that your usb has been hit. You can go to this website to find special usb-tools to clean up any pen-drives or USB-drives that you might have infected. USB tools for linux.
+    
+      So now that you just want to use the PC to surf the web and look for some cool stuff to help you multiboot. Be advised that stuff has adware and Trojans, and I'm not talking about the kind of Trojan you wear. I was just testing ou the new release of Ventoy ver 1.0.30 because I found it useful for loading go-live ISOs on to a USB. I give it a thumbs up for portability, but a thumbs down for security. It has a really nasty virus attached that could just wipe out your work partition since it uses a script to install with, and yes you guessed it requires protect-mode to be disabled(off). I wouldn't recommend it for work but it's a nice toy for the wife or someone whom just wants to flash boot into windows and surf. You can pick that up at ventoy-1.0.22 clean copy
+    
+      As for the virtual machine. I'd highly recommen using a container for your explots, and following a few rules. 1. Never surf as admin, and 2. Use a good adblocker extension like Badger. If you have already used your PC to surf then not to worry just install Clam ver.1.0.3 and under settings enable PUA. ClamAV is in the linuxmint manefest so you wont have to go to a 3rd party to get it.  The PUA feature is not enabled by default. Good luck and happy hunting.
+https://www.safetydetectives.com/blog/best-really-free-antivirus-for-linux/
+https://www.pendrivelinux.com/category/tools/
+https://www.pendrivelinux.com/ventoy-bootable-usb-tool/
+[END R6807]

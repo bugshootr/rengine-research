@@ -1,0 +1,1885 @@
+
+=== THREAD t3_1vvl5lt | root=R0742 ===
+
+[R0742 P 2026-08-22 parent=- speaker=1]
+TITLE: [3643] My first month of Linux - I could get used to this!
+BODY:
+[3644] TL:DR I used Linux for a month and have enjoyed it, recommend anyone on the fence just plunge in and see how they find it!
+    
+      [3645] A month ago I began with CachyOS as my first distro coming from Windows 11 (and every Windows version prior). [3646] I started with KDE Plasma and that has a very nice familiar feel, but I hopped through the different DEs to see which one I felt suited me best.
+    
+      [3647] At this point I wasn't very sure about how things got configured or where they went etc, so when I say I tried other DEs, I mean I formatted each time to pick a new one. [3648] A bit overkill sure, but at least I got familiar with the install process!
+    
+      [3649] Gnome wasn't for me. [3650] Cinnamon seemed a bit meh. [3651] Cosmic was pretty interesting though felt half done. [3652] I mosied through a couple more until I hit Hyprland. [3653] Oh boy. [3654] I had never used a tiling manager before so this was novel and I was into it immediately. [3655] Though as I set about tinkering I started to notice how much CachyOS was actually doing for me (which is why it is great) and wanted to understand more about what is going on with this Linux business. [3656] What is a display manager? [3657] how are there so many terminals and why is Alacritty the one being served up to me? [3658] Dolphin, Nemo, Yazi... [3659] my head is spinning.
+    
+      [3660] I had spent the first week here, just gaining general familiarity with how the files are structured, using package managers to install my bits and bobs. [3661] Though I mainly spend this time trying out different boot loaders. [3662] GRUB felt a bit archaic and clunky. [3663] rEFInd was certainly slick looking, but also had that old BIOS feel to its navigation. [3664] Limine, now I found the one, customizable enough with a background image and text colours and feels snappy to use.
+    
+      [3665] But still, I felt like CachyOS had served me well as a solid intro but I wanted to strip things back and figure out all the components for myself. [3666] I had learned via osmosis that CachyOS was an Arch based distro and that Arch was a bit tough to setup due to it being bare bones. [3667] Figured if there was anywhere for me to feel like I was going to get to grips with all this that would be a good place, so off I went for yet another format. [3668] This time with the intention of an Arch+Hyprland setup.
+    
+      [3669] Now I know people praise the Arch wiki a lot and yes, it's well deserved. [3670] I started at 1.1 and worked my way through the steps, clicking any relevant sub articles to tailor to my particular setup and a couple of hours later I was at the end of the install process. [3671] There were times were it felt like it was never going to end and I would be in a TTY forever, but before I knew it I was logging in with SDDM into a fresh Hyprland desktop.
+    
+      [3672] My first port of call was getting Hyprland setup with keybinds to open a set of apps that at this point I did not have. [3673] I also setup some of the window rules, so my gaps disappear when there is only one window and that Discord automatically opens on workspace-5. [3674] I can't get over how much I've been missing out by not using tiling managers before and I fear I may not be able to go back!
+    
+      [3675] I had used Fish+Alacritty in CachyOS but this time I opted for Zsh+Ghostty, this was primarily picked because I saw a screenshot of someone using PowerLevel10k and I thought it looked fly as hell and I wanted it. [3676] Ghostty was that I read through a thread and some people were heaping praise on it so figured why not.
+    
+      [3677] The next stop was Waybar. [3678] Which was good fun to setup and at this point it felt like I had really put together something functional to use as an OS even if it was still in a very raw state. [3679] I saw plenty of peoples setups that feature just about every piece of info under the sun plastered across it, but I kind of prefer it minimal. [3680] At this point I started theming things using Gruvbox Material.
+    
+      [3681] This has essentially been my method of learning Linux in Arch. [3682] Find out I'm missing some package that handles logging in or logging out or launching apps, then tinker about in their configs to see what they have on offer and if they don't have a Gruvbox Material theme, then style them accordingly.
+    
+      [3683] Things got a bit hairy at this point as watching a big string of TTY logging during a boot didn't look right so here is where I find Plymouth! [3684] a little app that lets you have a splash screen for booting. [3685] Now making mistakes in your config with things that inject themselves into the boot process is bad news bears it turns out. [3686] Twice during setting this up I had to boot from my CachyOS USB to mount my Arch install and fix the config. [3687] Whoops!
+    
+      [3688] But now I had a slick little Arch logo with swirly infinity sign loader booting up. [3689] But I also heard tell from people in threads of not using a display manager, but using TTY to autologin. [3690] Two weeks prior I didn't know what a display manager was, to being excited to use one and get it looking all nice with some nice theming, to then turning my back on it altogether. [3691] Guess I'm a touch fickle.
+    
+      [3692] Then back on the desktop I had started out with Hyprpaper for my wallpaper needs, but when previously checking out SDDM themes I had come across qylock. [3693] Wow. [3694] So I briefly took a detour into the land of animated desktops trying out Mpvpaper and AWWW. [3695] But having crap moving about behind a transparent terminal I ultimately found a bit too distracting so returned to Hyprpaper tail between legs.
+    
+      [3696] But it was at this point I started checking out 'ricing' which is apparently what I myself had been doing to this point. [3697] Only compared to what I saw over on r/unixporn I think what I'm doing needs some lesser term, because holy moly. [3698] Here is where I get introduced to Quickshell, because just about any time I see something that looks amazing Quickshell is involved. [3699] So along with things like bash, that is firmly on my to-do list in terms of learning.
+    
+      [3700] I also at this time get rofi! [3701] pretty charming little app launcher and though I only delved into the styling of it I did notice it features an entire scripted avenue that I haven't gone down but is another for the list. [3702] Though I get it going, even replace wlogout with a cheeky rofi power menu.
+    
+      [3703] Now during all this configuring  I was using Neovim for the first time and learning it's enigmatic ways. [3704] It was bit of a hurdle but by about the second week I was pretty comfortable getting about a file. [3705] And at this point I realise I have the bug. [3706] Between zipping between workspaces and opening browsers/terminals on Hyprland and then zipping up and down files to edit them I'm starting to notice that it is Windows that feels a bit slow and plodding when I return to it. [3707] Sure I could get tiling managers and use vim binds there, but there was never any real impetus for me to do it there and honestly I think that had long been to my detriment.
+    
+      [3708] Then we get to this past week. [3709] Which began with me having a bit of a falling out with Zsh/PowerLevel10k. [3710] It had been happening the all along, that when I fullscreened or shifted about a terminal window, the prompt would be duplicated. [3711] Easily fixed with a ctrl+L but still it was an annoyance that got to me.
+    
+      [3712] I went looking up shells/terminals on offer. [3713] Looked up how they perform etc. [3714] And Fish/Foot kept coming up as being ultra low startup time, very little input latency etc. [3715] So I swapped! [3716] and yeah they're definitely snappy so I'm happy with the change so far. [3717] Though initially as a replacement for PowerLevel10k I used Tide as it looked pretty similar. [3718] Though wouldn't you know, the same duplication of the prompt was occurring.
+    
+      [3719] I had seen people mentioning Starship over and over, though demoralized that my switch to escape that issue was for nought, I figured I'd give it a punt. [3720] Sure enough it just worked! [3721] nice! [3722] So I spent a day in its config file making it look as close to PowerLevel10k as I could manage and I am digging it!
+    
+      [3723] Then the last couple of days, as I had amassed a cadre of config files at this point I figured it was time to setup a dotfiles github to back up my first proper foray into Linux!
+    
+      [3724] This was the next part that made me feel like Windows had made me a bit too comfortable all these years. [3725] Because to get this working nice I made a couple of scripts. [3726] One an autoreload that executes the appropriate command for whichever app when I save its config file to refresh it whilst it is still live. [3727] Then an install script that symlinks out all my config files to their corresponding places.
+    
+      [3728] Now I can't say I've done a particularly good job of either. [3729] But it works. [3730] And remembering back to a few weeks ago when I was staring blankly at /etc/ /usr/ folders and wondering what I had gotten myself into, I am now feeling like I know enough to be dangerous.
+    
+      [3731] And that has been my first month in Linux. [3732] I have some screenshots of where I'm at so far. [3733] My plans for this week:- Learn more vim binds- Config neovim- I keep hearing people talk about Tmux, so I'll have to jump head first into that
+    
+      [3734] For the more distant future? [3735] well another distro I keep seeing mentioned and I watched a couple  of videos about is NixOS. [3736] That looks very cool. [3737] So I don't want to immediately ditch Arch after having spent the best part of a month setting it up, but Nix is definitely on my radar.
+    
+      [3738] And that is it. [3739] Linux is a blast. [3740] I've had a lot of fun figuring things out and reading through countless threads about one thing or another and yes I may have rambled a lot here, but if you're thinking of using Linux and you like tinkering with things and making them just so, then this is well worth getting in to, if nothing other than to just learn a few new things!
+[END R0742]
+
+[R0743 C 2026-08-22 parent=UNSPECIFIED speaker=2]
+BODY:
+[3741] You speed ran straight to a Hyprland Arch setup, you have opinions on shells and like vi, and you're looking at Nix?!DaddyChill.mpeg
+[END R0743]
+
+[R0744 C 2026-08-22 parent=R0743 speaker=1]
+BODY:
+[3742] In for a penny!
+[END R0744]
+
+[R0745 C 2026-08-22 parent=R0744 speaker=3]
+BODY:
+[3743] It’s close to how I got started back in the day as well. [3744] Though hyprland didn’t exist yet, I jumped into arch with i3 from having been a windows user my entire life. [3745] I will keep advocating trial by fire as a learning method to any- and everyone who will listen to me.
+[END R0745]
+
+[R0746 C 2026-08-23 parent=UNSPECIFIED speaker=4]
+BODY:
+[3746] i just use default settings on CachyOS KDE :D
+[END R0746]
+
+[R0747 C 2026-08-23 parent=R0746 speaker=1]
+BODY:
+[3747] I had a great, all be it short, experience with that setup. [3748] I'm just a curious little bear is all.
+[END R0747]
+
+[R0748 C 2026-08-23 parent=R0747 speaker=4]
+BODY:
+[3749] some people like to experiment more my brother also ended up on Arch+Hyprland
+[END R0748]
+
+[R0749 C 2026-08-24 parent=UNSPECIFIED speaker=5]
+BODY:
+[3750] OK, finally managed to read this essay. [3751] Nix will definitely be fun for you, but if you want to dig even deeper, look into GNU Guix. [3752] Yes, the free software restrictions from repos will be annoying, but they can absolutely be circumvented by just compiling from source, Flatpak, adding more repos, Distrobox and so much more. [3753] This way, you will basically have Emacs being your system rather than a layer.
+    
+      [3754] Is it overkill for ricing needs? [3755] Absolutely, but excess is what you're here for :D
+[END R0749]
+
+=== THREAD t3_1kknm8a | root=R1813 ===
+
+[R1813 P 2025-05-12 parent=- speaker=1]
+TITLE: [8860] Using linux for 60 days now n loving it, but can the experience be more good?
+BODY:
+[8861] I switched from Windows to mint almost 60 days now. [8862] So, far I am loving it. [8863] However, it seems that windows was very pleasant and relaxing to the eyes. [8864] I have used xsct, xgamma, redshift and every other thing which people suggested me still something seems off. [8865] Now I know linux and win are not the same so I don't expect them to be the exact. [8866] But what I want is that objects and fonts to clearer so that I can enjoy ljnux even more..
+    
+      [8867] Now some people suggested me that since I am using Cinnamon it could be the case. [8868] So, I am asking which Desktop variant should I choose? [8869] KDE seems nice. [8870] Since, mint doesn't support it directly so I have to switch to fedora. [8871] What do you guys think? [8872] Any kind of suggestion is welcome.
+[END R1813]
+
+[R1814 C 2025-05-12 parent=UNSPECIFIED speaker=2]
+BODY:
+[8873] If it looks blurry, make sure you're not using the fractional scaling feature. [8874] Set it to 100%, or 200%, and leave it there
+[END R1814]
+
+[R1815 C 2025-05-12 parent=R1814 speaker=1]
+BODY:
+[8875] How to do it?
+[END R1815]
+
+[R1816 C 2025-05-12 parent=R1815 speaker=2]
+BODY:
+[8876] In your display settings.
+[END R1816]
+
+[R1817 C 2025-05-12 parent=UNSPECIFIED speaker=3]
+BODY:
+[8877] Cinnamon has its built-in night light feature, you can check that out
+[END R1817]
+
+[R1818 C 2025-05-12 parent=R1817 speaker=1]
+BODY:
+[8878] I have tried it.. [8879] Not much luck.
+[END R1818]
+
+[R1819 C 2025-05-12 parent=R1818 speaker=3]
+BODY:
+[8880] Like, are the colours not changing? [8881] Then it's a problem with the color profiles
+[END R1819]
+
+[R1889 C 2025-05-13 parent=R1819 speaker=1]
+BODY:
+[9277] It changes alright. [9278] But it doesn't gives pleasure to my eyes.
+[END R1889]
+
+[R1820 C 2025-05-12 parent=UNSPECIFIED speaker=4]
+BODY:
+[8882] Well, KDE would be great! [8883] In fact you can get a complete theme with calm colors which look soothing with your flow.
+    
+      [8884] And you're right, I did a complete switch to Arch few days ago and I can vouch that there is just a little UI feeling with windows that seems soothing compared to arch (hyprland or other DESs).
+    
+      [8885] As of now I try to keep my entire desktop in a dark shade of green or blue.
+    
+      [8886] You can try catppuccin themes. [8887] They are also pleasing.
+[END R1820]
+
+[R1821 C 2025-05-12 parent=R1820 speaker=1]
+BODY:
+[8888] What desktop environment are you using?
+[END R1821]
+
+[R1822 C 2025-05-12 parent=R1821 speaker=4]
+BODY:
+[8889] Hyprland. [8890] It's not a DE, it's basically a wayland compositor (or simply a window manager). [8891] all it does is handle how apps are displayed on your screen. [8892] However you can convert it into a full blown DE by using other software a traditional DE would have.
+    
+      [8893] However if you're a complete beginner go with q DE since it got "training wheels". [8894] Once you're comfortable with Linux completely you can go into WMs.
+    
+      [8895] KDE is great as it kind of matches windows vibe UI wise and is extremely customizable.
+[END R1822]
+
+[R1823 C 2025-05-12 parent=UNSPECIFIED speaker=5]
+BODY:
+[8896] It would be helpful to send screenshots of what you’re seeing so that people can make specific recommendations
+[END R1823]
+
+[R1824 C 2025-05-12 parent=UNSPECIFIED speaker=6]
+BODY:
+[8897] For me, a big deal was installing windows fonts onto Linux.  [8898] So much of my work revolves around documents created in office or other Microsoft tools that render badly in Linux because of not having the right fonts until I installed them.
+[END R1824]
+
+[R1825 C 2025-05-12 parent=UNSPECIFIED speaker=7]
+BODY:
+[8899] There's a resources page in our wiki you might find useful!
+    
+      [8900] Try this search for more information on this topic.
+    
+      [8901] ✻ Smokey says: take regular backups, try stuff in a VM, and understand every command before you press Enter! [8902] :)
+    
+      [8903] Comments, questions or suggestions regarding this autoresponse? [8904] Please send them here.
+    
+      [8905] I am a bot, and this action was performed automatically. [8906] Please contact the moderators of this subreddit if you have any questions or concerns.
+[8907] http://www.reddit.com/r/linux4noobs/wiki/faq
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'learning%2Fresearch'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+research
+/message/compose/?to=/r/linux4noobs
+[END R1825]
+
+[R1826 C 2025-05-12 parent=UNSPECIFIED speaker=8]
+BODY:
+[8908] If you want to stick with cinnamon I'm sure you can make it more to your liking.
+    
+      [8909] You can go to r/unixporn and search for "[cinnamon]", I looked for a bit and some people managed to create really nice looking setups with cinnamon If something catches your eye in terms of fonts and overall clarity of the UI you can look for the dotfiles in the comments and try to reproduce what you like about it
+/r/unixporn/
+[END R1826]
+
+[R1827 C 2025-05-13 parent=UNSPECIFIED speaker=9]
+BODY:
+[8910] Hey, congrats on 60 days with Linux—that’s awesome! [8911] It’s great to hear you’re enjoying the experience so far.
+    
+      [8912] You're definitely not alone in noticing that things like font rendering and UI smoothness can feel a bit different from Windows. [8913] Windows does a lot of behind-the-scenes tuning for things like subpixel anti-aliasing and gamma calibration, which can make fonts and visuals feel "softer" or more polished out of the box.
+    
+      [8914] Since you're using Cinnamon, it's possible that some of what you're noticing comes down to how it handles font rendering, scaling, and compositing. [8915] If that visual polish is important to you, then yes, KDE Plasma is definitely worth a look—it has fantastic support for high-DPI screens, font hinting, fractional scaling, and overall just a very slick, modern look that can rival (or beat) Windows in many ways.
+    
+      [8916] If you're thinking about switching, Fedora KDE Spin, Kubuntu, or KDE neon are all solid options that support Plasma well and are easy to get going with.
+    
+      [8917] That said, before switching distros, you might try tweaking these on Cinnamon first:
+    
+      [8918] Go to Fonts settings and try enabling full hinting and changing subpixel rendering to RGB.
+    
+      [8919] Try different themes and icon sets—sometimes visual clarity improves with certain combinations.
+    
+      [8920] If you're on an NVIDIA GPU, make sure you're using the proprietary driver for better output.
+    
+      [8921] If you're using X11, you might try switching to Wayland (available in KDE and GNOME) for better rendering and scaling.
+    
+      [8922] Whatever path you take, keep exploring! [8923] The Linux desktop can absolutely look and feel great—it just sometimes takes a little tuning to get there.
+[END R1827]
+
+[R1828 C 2025-05-12 parent=UNSPECIFIED speaker=10]
+BODY:
+[8924] Linux is Linux, don’t be afraid to try couple distros and de‘s. [8925] Definitely try gnome and kde. [8926] You can use virtual machine or liveusb.
+[END R1828]
+
+[R1829 C 2025-05-12 parent=UNSPECIFIED speaker=11]
+BODY:
+[8927] Ubuntu Budgie is my favorite and has a lot of screen customization options
+[END R1829]
+
+[R1830 C 2025-05-12 parent=UNSPECIFIED speaker=12]
+BODY:
+[8928] I would recommend that now you have taken the dive into Linux, you flash some usbs with different live boot distros and go through and see which is more you.
+    
+      [8929] KDE has always been my favourite desktop environment, especially with the KDE app for mobile phones and being able to execute scripts from my phone without the need for a phone terminal and ssh.
+    
+      [8930] As for appearance, it’s hard to say one particular thing which would improve this for you. [8931] Are you talking about fonts on the terminal or in general? [8932] I had some issues with terminal fonts until I played around with settings. [8933] Small changes in transparency, font size, colour etc can make a big difference.
+[END R1830]
+
+[R1831 C 2025-05-13 parent=UNSPECIFIED speaker=13]
+BODY:
+[8934] Kubuntu with the KDE desktop.  [8935] Fonts and icons are easily changed in System Settings. [8936] A variety of color schemes are available or you can easily make your own, Earth tones are calming to me and easy on my eyes. [8937] On laptops that I set up women seem to appreciate a pastel color theme and kids go for bright colors.
+[END R1831]
+
+[R1832 C 2025-05-12 parent=UNSPECIFIED speaker=14]
+BODY:
+[8938] My favorite is Hyprland, but it's not a full desktop environment, it's a window manager, which I personally prefer. [8939] In simple terms, you use it to build your own desktop from the ground up, so it’s highly customizable if you’re into that kind of thing.
+    
+      [8940] As for full desktop environments, I love KDE. [8941] I actually use a lot of KDE apps on Hyprland. [8942] So even if you don't end up using KDE as your main DE, I highly recommend trying out their apps. [8943] Their file manager, Dolphin, is incredibly good. [8944] Their version of WinRAR called "Ark" is also really good. [8945] And they even have a free alternative to Adobe Premier called "Kdenlive". [8946] And lots of other stuff.
+[END R1832]
+
+=== THREAD t3_1p2s8i9 | root=R2292 ===
+
+[R2292 P 2025-11-21 parent=- speaker=1]
+TITLE: [11187] Switched to Linux Mint yesterday from Windows never looking back
+EXTERNAL: https://www.reddit.com/gallery/1p2s8i9
+BODY:
+[11188] Started to customize my Linux desktop after switching. [11189] It's so smooth and after multiple times struggling with Linux. [11190] I've finally pulled the plug. [11191] What do you think so far?
+[END R2292]
+
+[R2293 C 2025-11-21 parent=UNSPECIFIED speaker=2]
+BODY:
+[11192] let us know if you are missing something from windows times that you cannot find.
+    
+      [11193] My first tips for you are:
+    
+        
+      
+      [11194] Check 'corners' which is nice for quik overviews of windows, virtual desktops etc.
+    
+    
+      
+      [11195] Create some usefull key shortcuts e.g. [11196] Screenshot frame, screenshot entire window, screenshot entire desktop. [11197] E.g., Alt+Print, Win+Print, and Ctrl+Print I use ...to clipboard directly, and prin key without additional key for the clipboard manager.
+    
+    
+      
+      [11198] install xkill and maybe add t to your right mouse click context menu or maybe to one of the corner shortcuts.
+    
+    
+      
+      [11199] use firefox web apps to create fast access with an small window frame for your streaming providers.
+[END R2293]
+
+[R2294 C 2025-11-21 parent=R2293 speaker=1]
+BODY:
+[11200] Wish I had this when I first started using Linux. [11201] I didn't know what I was doing but one thing I'm learning is the commands. [11202] Thanks, this will help.
+[END R2294]
+
+[R2295 C 2025-11-21 parent=UNSPECIFIED speaker=3]
+BODY:
+[11203] Welcome to The Linux Mint Family~ Amazing Wallpaper~ can you share it please? [11204] And also,  great job on the customization :D 2B kicks ass~
+[END R2295]
+
+[R2296 C 2025-11-21 parent=R2295 speaker=1]
+BODY:
+[11205] https://motionbgs.com/nier-automata-of-the-moonlit-blossoms
+    
+      [11206] Here's the wallpaper. [11207] Thanks, I agree 2B is the best.
+[11208] https://motionbgs.com/nier-automata-of-the-moonlit-blossoms
+[END R2296]
+
+[R2297 C 2025-11-21 parent=R2296 speaker=4]
+BODY:
+[11209] Found a program called Hidamari that let's you play Live Wallpapers on Linux.
+    
+      [11210] Every day my daily driven Linux Mint Cinnamon Edition i7 ThinkPad E560 laptop gets sexier and sexier.
+    
+      [11211] I found A2 to be the best.
+[END R2297]
+
+[R2298 C 2025-11-21 parent=UNSPECIFIED speaker=5]
+BODY:
+[11212] I see you installed the mandatory anime wallpaper.
+[END R2298]
+
+[R2299 C 2025-11-21 parent=R2298 speaker=1]
+BODY:
+[11213] You're not a linux user without it.
+[END R2299]
+
+[R2300 C 2025-11-21 parent=UNSPECIFIED speaker=6]
+BODY:
+[11214] Welcome, but the "I switched yesterday, never coming back"-phrase is literally a meme by now. [11215] Enjoy the OS, give it some time to settle in, and refrain from grandstanding.
+[END R2300]
+
+[R2301 C 2025-11-21 parent=R2300 speaker=1]
+BODY:
+[11216] Yeah, I get what you're saying. [11217] Not my intention to grandstand but I can see how that could be. [11218] I enjoy the OS and it will take time especially learning the commands. [11219] I've always went back to Windows but I'm trying to work with linux this time.
+[END R2301]
+
+[R2302 C 2025-11-21 parent=UNSPECIFIED speaker=7]
+BODY:
+[11220] The learning curve varies pretty wildly at times, so try to remember to be patient. [11221] There are TONS of tools for just about everything you could ever need or want to do, so don't be afraid to ask questions.
+    
+      [11222] Also remember these tenets:
+    
+      [11223] - 1: Read The Friendly Manual - learn how to search/navigate and use the manuals and documentation. [11224] Arch Wiki is a great resource for examples beyond man pages
+    
+      [11225] - 2: The command-line is your friend - This is the main reason I still use linux after 30+ years
+    
+      [11226] - 3: Everything is a file - No obscure System Register etc, it's literally all files, even devices are treated as such
+    
+      [11227] - 4: Have fun!
+    
+      [11228] Welcome!
+    
+      [11229] - Your friendly linux nerd compadre
+[END R2302]
+
+[R2303 C 2025-11-21 parent=UNSPECIFIED speaker=8]
+BODY:
+[11230] Welcome home
+[END R2303]
+
+[R2304 C 2025-11-21 parent=UNSPECIFIED speaker=9]
+BODY:
+[11231] welcome!!!!!
+[END R2304]
+
+[R2305 C 2025-11-21 parent=UNSPECIFIED speaker=10]
+BODY:
+[11232] Very nice distro and very nice desktop. [11233] Enjoy!
+[END R2305]
+
+[R2306 C 2025-11-21 parent=UNSPECIFIED speaker=11]
+BODY:
+[11234] Nice desktop.
+    
+      [11235] Which apps are you running?
+[END R2306]
+
+[R2307 C 2025-11-21 parent=R2306 speaker=1]
+BODY:
+[11236] I'm running htop and configured it using shift+c, unimatrix, tty clock, cavasik from github, hidamari for the live wallpaper, and using cinnamenu.
+[END R2307]
+
+[R2308 C 2025-11-21 parent=UNSPECIFIED speaker=12]
+BODY:
+[11237] well I hope you can stay on Linux... [11238] but welcome
+[END R2308]
+
+[R2309 C 2025-11-21 parent=UNSPECIFIED speaker=13]
+BODY:
+[11239] Welcome, you will not regret it, my advice is to cacharrie as we say here in Colombia and learn a lot Linux is phenomenal
+[END R2309]
+
+[R2310 C 2025-11-21 parent=UNSPECIFIED speaker=14]
+BODY:
+[11240] Welcome home
+[END R2310]
+
+[R2311 C 2025-11-21 parent=UNSPECIFIED speaker=4]
+BODY:
+[11241] Welcome home!
+    
+      [11242] Also,  where'd you get your wallpaper? [11243] Looks like 2B
+[END R2311]
+
+[R2312 C 2025-11-21 parent=UNSPECIFIED speaker=15]
+BODY:
+[11244] Bro how did you do that? [11245] It's looking soo awesome man great work
+[END R2312]
+
+[R2313 C 2025-11-21 parent=UNSPECIFIED speaker=16]
+BODY:
+[11246] I tried switching like last week, unfortunately gaming was not a good experience... [11247] My machine isn't too powerful so I kinda rely on frame gen and seems like it's not very optimized for mint unfortunately
+[END R2313]
+
+[R2314 C 2025-11-21 parent=UNSPECIFIED speaker=17]
+BODY:
+[11248] Another one
+[END R2314]
+
+[R2315 C 2025-11-26 parent=UNSPECIFIED speaker=18]
+BODY:
+[11249] why does everyone has such a nice rice in LM, mines looks so damn plain 🥲
+[END R2315]
+
+[R2316 C 2025-11-21 parent=UNSPECIFIED speaker=19]
+BODY:
+[11250] What the f is this combobombo of persona 3 ui and 2B 💀
+[END R2316]
+
+=== THREAD t3_1mi1145 | root=R0935 ===
+
+[R0935 P 2025-08-05 parent=- speaker=1]
+TITLE: [4627] Switched from Windows to Linux for the first time after 5 years
+EXTERNAL: https://i.redd.it/gup4cl5t25hf1.jpeg
+BODY:
+[4628] wait i forgot to run neofetch in time-
+[END R0935]
+
+[R0936 C 2025-08-05 parent=UNSPECIFIED speaker=2]
+BODY:
+[4629] Five years of Windows didn't teach you how to take screenshot?
+[END R0936]
+
+[R0937 C 2025-08-05 parent=R0936 speaker=1]
+BODY:
+[4630] yes
+[END R0937]
+
+[R0938 C 2025-08-05 parent=R0936 speaker=3]
+BODY:
+[4631] Take it easy. [4632] He'll learn.
+[END R0938]
+
+[R0939 C 2025-08-05 parent=UNSPECIFIED speaker=4]
+BODY:
+[4633] stock linux mint
+    
+    
+      
+      [4634] shitty quality camera with gallons of vaseline smeared on it
+    
+    
+      
+      [4635] neofetch in terminal but not even run
+    
+    
+      [4636] it's peak
+[END R0939]
+
+[R0940 C 2025-08-06 parent=R0939 speaker=5]
+BODY:
+[4637] Absolut cinema
+[END R0940]
+
+[R0941 C 2025-08-05 parent=UNSPECIFIED speaker=6]
+BODY:
+[4638] ahhhhhh my eyes
+[END R0941]
+
+[R0942 C 2025-10-09 parent=R0941 speaker=7]
+BODY:
+[4639] 😂
+[END R0942]
+
+[R0943 C 2025-08-05 parent=UNSPECIFIED speaker=8]
+BODY:
+[4640] Well done, we need as many people as possible, now convert at least ten of your friends to Linux Mint and install it without consent on any PC you come across🤣
+[END R0943]
+
+[R0944 C 2025-08-05 parent=UNSPECIFIED speaker=9]
+BODY:
+[4641] You have used a computer for 5 or more years but still don't know that you can take a screenshot.
+[END R0944]
+
+[R0945 C 2025-08-05 parent=R0944 speaker=1]
+BODY:
+[4642] yes idk how to screenshot on linux
+[END R0945]
+
+[R0946 C 2025-08-05 parent=R0945 speaker=9]
+BODY:
+[4643] The print screen key!!! [4644] Press the print screen key for the screenshot utility!
+[END R0946]
+
+[R0947 C 2025-08-05 parent=R0945 speaker=10]
+BODY:
+[4645] I like using flameshot. [4646] I have a keybind for it
+[END R0947]
+
+[R0948 C 2025-08-05 parent=R0945 speaker=11]
+BODY:
+[4647] The PrtScn key is kinda made for this.
+[END R0948]
+
+[R0949 C 2025-08-05 parent=UNSPECIFIED speaker=12]
+BODY:
+[4648] And you forgot how to take a screenshot, PrtScn takes a screenshot of the desktop, Alt + PrtScn the active window.
+[END R0949]
+
+[R0950 C 2025-08-05 parent=R0949 speaker=13]
+BODY:
+[4649] And control + shift + printScreen allows to select screenshot area
+[END R0950]
+
+[R0951 C 2025-08-05 parent=R0950 speaker=14]
+BODY:
+[4650] Actually, shift + print screen is enough, no need for control 🤓
+[END R0951]
+
+[R0952 C 2025-08-05 parent=UNSPECIFIED speaker=15]
+BODY:
+[4651] No anime. [4652] So theres that.
+[END R0952]
+
+[R0953 C 2025-08-06 parent=MISSING:t1_n714x5r speaker=16]
+BODY:
+[4653] Why not? [4654] Neofetch still works
+[END R0953]
+
+[R0954 C 2025-08-06 parent=MISSING:t1_n714x5r speaker=17]
+BODY:
+[4655] Perhaps he already did clean his lens. [4656] With a Salami slice😂
+[END R0954]
+
+[R0955 C 2025-08-05 parent=UNSPECIFIED speaker=18]
+BODY:
+[4657] You do know Mint also has a screenshot function, right?
+[END R0955]
+
+[R0956 C 2025-08-05 parent=UNSPECIFIED speaker=19]
+BODY:
+[4658] Press the super key (mostly the windows key) type screenshot and take a screenshot
+[END R0956]
+
+[R0957 C 2025-08-05 parent=UNSPECIFIED speaker=20]
+BODY:
+[4659] r/screenshotsarehard
+/r/screenshotsarehard/
+[END R0957]
+
+=== THREAD t3_1fp938c | root=R1362 ===
+
+[R1362 P 2024-09-25 parent=- speaker=1]
+TITLE: [6577] My linux experience after 1 year.
+BODY:
+[6578] First of all thanks to Linux and it's crazy community I was able to survive on my previous potato laptop. [6579] Literally amd a6 4gb ram and no SSD. [6580] I lost all hopes as it took 2 minutes to boot, 1 minute to be responsive, another 1 minute to launch brave and actually do some work. [6581] I was a hopeless windows user, then finally I thought of switching or atleast trying Linux, I had heard about Linux and it's penguin logo and thought this might be some limited os for narrow usecase and not for a normal user but then I researched and got to know about the reality. [6582] Now I made up my mind to switch to Linux but which distro? [6583] Arch seemed out of question as it wasn't recommended for beginners, I was thinking inbetween ubuntu and mint and a friend of mine recommended ubuntu as per his experience so I started duel booting, 1st attempt: complete failure, ubuntu's update (or something like that) stuck on installation, tried few more times and still it was stuck, then tried skipping the update, ubuntu was installed but somehow BIOS didn't capture it in boot menu, reinstalled it and finally it was there, fast forward got into ubuntu, customised it and it was one of finest desktop experience, I used ubuntu and forgot that I had windows in my duel boot too, the only time I switched to windows back was when I had to use autocad for my college work (yes, I tried librecad, opencad but I could not just make the model, I wanted to and due to time constraints I found switching for autocad worth it), after that it's been almost a year of smooth Linux experience, yes I had issues with right click and some stuff like that but again, those were easy to fix, I also learnt the terminal and it is the most powerful tool I would say. [6584] My favourite part was how it just enhanced speakers insanely good, I mean I never thought that my laptop speaker could sound this loud.
+    
+      [6585] Now I've recently bought a pretty good gaming-ish laptop with 12th gen i5, 16gb ram and rtx3050 (4gb), yes I duel booted this machine too but this time with ARCH- xfce, absolutely hated it as I was used to gnome, switched to GNOME, literally many features were missing compared to my ubuntu gnome. [6586] Touchpad gestures, keyboard shortcuts (with super key) and my fkin speakers were also not working (all of these were working fine out of the box in my ubuntu GNOME). [6587] Then finally I'm on Garuda-gnome, speakers do work but all of these gestures and shortcuts still don't work (I'm still trying to fix them). [6588] And that clock time change is fkn annoying as I keep switching between windows and gardua.
+    
+      [6589] Overall yes, if I have a powerful machine like this one, it is really a headache to switch to Linux because everything just works + all games works too, yes proton and wine are great but we all know the limitations.
+    
+      [6590] Will I switch to Linux again as my primary OS again? [6591] Sadly no such plans currently, I really want to switch to Linux, I just loved everything about it in my old laptop but either it is arch or intel-nvidia or both that has ruined my experience, I will definitely try either fixing the Garuda or lastly switching to my old friend ubuntu (I know ubuntu is "windows of Linux" for many of you but I had my best Linux experience with that so can't help with it). [6592] Before someone starts "you're using it wrong" argument, I just wanna say, maybe I'm learning it,rather than using it wrong.
+    
+      [6593] TL;DR - I used ubuntu liked it, now new pc, windows fine, arch & Garuda bad, will consider other distro but not now.
+[END R1362]
+
+[R1363 C 2024-09-25 parent=UNSPECIFIED speaker=2]
+BODY:
+[6594] Sounds like you’re not the Arch type. [6595] Give Linux Mint Cinnamon, Pop_OS! [6596] And Fedora 40 Workstation a try next time.
+[END R1363]
+
+[R1364 C 2024-09-25 parent=R1363 speaker=1]
+BODY:
+[6597] I'm Considering pop and mint this time.
+[END R1364]
+
+[R1365 C 2024-09-25 parent=UNSPECIFIED speaker=3]
+BODY:
+[6598] I love when people say "duel boot". [6599] I imagine Windows and Linux fighting in the boot sector to see which one is going to boot, and the other one goes "ooooffff, you win"
+[END R1365]
+
+[R1366 C 2024-09-25 parent=R1365 speaker=1]
+BODY:
+[6600] Yes, exactly that.
+[END R1366]
+
+[R1367 C 2024-09-25 parent=UNSPECIFIED speaker=4]
+BODY:
+[6601] Arch is literally the distro for someone that want everything molded from scratch and a willing to build it up to have this customized exp. [6602] (Geento is Arch for people with too much time).
+    
+      [6603] Why din't you go for something like CachyOS, EndeavourOS os even Manjaro if you wanted something ready like ubunto?
+[END R1367]
+
+[R1368 C 2024-09-25 parent=R1367 speaker=1]
+BODY:
+[6604] I accept my fault.
+[END R1368]
+
+[R1369 C 2024-09-25 parent=UNSPECIFIED speaker=5]
+BODY:
+[6605] You can edit the windows registry to use UTC instead of local time in UEFI and that should fix your clock issue while dual booting: https://fishilico.github.io/generic-config/windows/utc-clock.html
+https://fishilico.github.io/generic-config/windows/utc-clock.html
+[END R1369]
+
+[R1370 C 2024-09-25 parent=R1369 speaker=6]
+BODY:
+[6606] Not only that, but I don't understand how people can be flummoxed by this, even without changing that. [6607] Boot into Windows. [6608] Have it sync manually at the start of your session. [6609] It's like three clicks, or at least it used to be. [6610] Have ntp set up in Linux, and it'll sync itself back automatically within seconds of rebooting. [6611] No solution is perfect (except wiping Windows), but this isn't hard.
+[END R1370]
+
+[R1371 C 2024-09-25 parent=MISSING:t1_low2504 speaker=1]
+BODY:
+[6612] Crazy in the sense both positive and negative, yes I'm considering mint over ubuntu a lot, will give it a try on this Friday.
+[END R1371]
+
+[R1372 C 2024-09-26 parent=UNSPECIFIED speaker=7]
+BODY:
+[6613] Regarding the gestures, check if you're running a Wayland or X11 session:
+    
+      [6614] echo $XDG_SESSION_TYPE
+    
+      [6615] If you're on an X session, 3+ finger gestures in GNOME won't work - they're only supported on Wayland. [6616] There is (or was - I don't personally have an Intel + Nvidia switchable graphics laptop) something in the Nvidia driver config to disable Wayland under switchable graphics, iirc; you may be running into this.
+[END R1372]
+
+[R1373 C 2024-09-26 parent=UNSPECIFIED speaker=8]
+BODY:
+[6617] For gestures not working on gnome, it’s likely because you are using Xorg instead of Wayland, some distros default to Xorg when you have nvidia, including Ubuntu.
+    
+      [6618] The fix is simple enough however, either switch to wayland during logging(nvidia doesn’t like that too much, but it seems it has been getting better) or install touchegg and the X11 gesture extension. [6619] With this extension, I cannot tell the difference between Xorg and Wayland from gestures alone.
+[END R1373]
+
+[R1374 C 2024-09-26 parent=UNSPECIFIED speaker=9]
+BODY:
+[6620] Zorin Pro 17 made my Intel Arc A310 work out of the box, I doubt it will have any trouble with your laptop. [6621] I have a copy if you want it as they are charging $49 for it, pm me if you do.
+[END R1374]
+
+[R1375 C 2024-09-26 parent=UNSPECIFIED speaker=10]
+BODY:
+[6622] Your problem is probably that you are using a desktop environment that does not suit you at all. [6623] Try KDE6.
+    
+      [6624] GNOME is a gnawed more demanding bone.
+    
+      [6625] In KDE, everything is very fast.
+    
+      [6626] Kubuntu 24.10, Fedora 40(41 incoming) KDE spin, OpenSuse Tumbleweed and many others.
+    
+      [6627] Join to the QT world!
+[END R1375]
+
+[R1376 C 2024-10-02 parent=UNSPECIFIED speaker=11]
+BODY:
+[6628] Use Ventoy to test live distros (you might need to disable secure boot first), and/or test Linux distros in VMs from Windows.
+    
+    
+      
+      [6629] Search how to enable UTC in Windows through regedit to solve the clock changes(its very easy). [6630] Also if you want to access the Windows files from Linux you need to disable hibernation in Windows(also very easy).
+    
+    
+      
+      [6631] The internet consists mostly of "crazy", polarized, delusional people and I don't think the Linux community is unusual in this regard. [6632] If you can brush them off and keep at it you'll eventually find what works for you. [6633] Personally, I only use Linux for "desktop use" and dual boot for my gaming PC. [6634] Some people try Linux and ditch it all together, others go all-in and stay there, ...what matters most is that you can accomplish the work you need to do (like the CAD example you provided). [6635] Everything else is a matter of personal preference.
+[END R1376]
+
+[R1377 C 2024-09-26 parent=UNSPECIFIED speaker=12]
+BODY:
+[6636] Linux is a huge mess. [6637] When any system (like sound) is almost getting good (after 10 years of development) they replace with a new beta system with fewer features.
+[END R1377]
+
+[R1378 C 2024-09-26 parent=R1377 speaker=13]
+BODY:
+[6638] If only everyone was blessed with such insight
+[END R1378]
+
+=== THREAD t3_1kt5pyd | root=MISSING ===
+
+[R0770 C 2025-05-23 parent=UNSPECIFIED speaker=1]
+BODY:
+[3823] A thought: It might not be the best time to migrate from one operating system to another right in the middle of your graduation project.  [3824] Have you considered running Mint in a VM until you have enough experience with Mint to be more comfortable with the decision, or perhaps dual booting for a while?
+[END R0770]
+
+[R0771 C 2025-05-23 parent=R0770 speaker=2]
+BODY:
+[3825] I agree with the graduation project point.
+[END R0771]
+
+[R0772 C 2025-05-23 parent=R0770 speaker=3]
+BODY:
+[3826] I agree 110%;l the expression "throwing in a monkey-wrench" came to my mind...
+[END R0772]
+
+[R0773 C 2025-05-23 parent=UNSPECIFIED speaker=4]
+BODY:
+[3827] Graduation project fear: Right now I’m working on my university graduation project,
+    
+    
+      [3828] Your graduation project is too important to your future for you to be considering Linux right now.
+    
+      [3829] One of my more painful computing experiences was when I decided to apply an OS/2 2.1 fix pack at the same time I was working on a major work project. [3830] I lost power midway through the second floppy disk, and the system was hosed.
+    
+      [3831] It took me damnear three hours to reinstall OS/2 (you youngsters do not know the joy of shuffling/feeding a dozen or so floppy disks) and return to a usable system. [3832] Fortunately, all of my data was intact (and I also had backups).
+    [3833] Very Important: Don't learn the importance of backups the hard way.
+      [3834] Back up your data, personal files, and your graduation projects on a regular schedule. [3835] Especially your graduation projects! [3836] I highly recommend you maintain two remote sets of backups for your graduation projects - one to removable media, the other to a cloud service.
+[END R0773]
+
+[R0774 C 2025-05-23 parent=UNSPECIFIED speaker=5]
+BODY:
+[3837] Ditto, get older computer, they are cheap. [3838] Install Mint, have a ball with no risk. [3839] Salvation Army is so cheap. [3840] I prefer old tower s.
+[END R0774]
+
+[R0775 C 2025-05-23 parent=UNSPECIFIED speaker=3]
+BODY:
+[3841] I work with a local college Linux workgroup and have interacted with many in your situation: my recommendation is to get a external USB 3.x SSD, like this one, and install a stand alone (NOT "dual-boot") Mint system on same--use your computer's BIOS "boot device" selector to Doh! [3842] "select a boot device".
+    
+      [3843] That leaves your Windows system untouched and intact in case you decide Linux is not for you. [3844] If ("when")  that happens the external SSD can be "wiped" and used for general storage.
+[3845] https://www.walmart.com/ip/onn-500GB-Ultra-Fast-External-Portable-Solid-State-Drive/1267632139
+[END R0775]
+
+[R0776 C 2025-05-23 parent=UNSPECIFIED speaker=6]
+BODY:
+[3846] I've been at it since 2002. [3847] The first install a lot times goes sideways if you tinker with it a lot. [3848] Back up your files.
+    
+      [3849] After that, you'll eventually get sick of just fiddling with how it looks and actually use it. [3850] That's when you can start forgetting about operating systems and just get things done and keep upgrades up to date. [3851] It's pretty rad.
+[END R0776]
+
+[R0777 C 2025-05-23 parent=UNSPECIFIED speaker=7]
+BODY:
+[3852] 'Timeshift' is your friend.
+[END R0777]
+
+[R0778 C 2025-05-23 parent=UNSPECIFIED speaker=8]
+BODY:
+[3853] It probably is best to wait until after your graduation project, but I have never been "left stranded" with Linux.  [3854] I've been using Linux for about five years and only had very minor issues twice, both times the solution was quickly and easily found online or shortly after posting it on a thread like this.
+[END R0778]
+
+[R0779 C 2025-05-23 parent=UNSPECIFIED speaker=9]
+BODY:
+[3855] I used to have regrets about leaving Windows as well. [3856] But it became a chore to upkeep because it kept breaking my Unity project. [3857] Eventually I had enough and I ripped off the bandaid by fully switching my drives from NTFS to EXT4. [3858] I had a few regrets afterwards but after some time with Mint, it’s so much better. [3859] Yes Nvidia is a pain with Unity a bit but I do have plans to get a Radeon card sometime next year. [3860] I thought the small annoyance with Nvidia on Linux is a small price to compare rather than babysitting Windows on a daily basis. [3861] I do keep a spare SSD with Windows installed for my sims but so far I haven’t even touched the drive. [3862] I’ve noticed that my gaming experience has greatly improved as well compared to Windows. [3863] I’m finally enjoying my computer again.
+[END R0779]
+
+[R0780 C 2025-05-23 parent=UNSPECIFIED speaker=10]
+BODY:
+[3864] Forget Linux right now, unless it's on a second system. [3865] Your graduation project should be your first priority.
+    
+      [3866] Also, make sure your project is backed up properly, in several separate ways and places!
+    
+      [3867] A senior at my daughter's college had his laptop stolen, with all his senior engineering project files. [3868] No backups. [3869] No recovery. [3870] I don't know how he is going forward.
+[END R0780]
+
+[R0781 C 2025-05-23 parent=UNSPECIFIED speaker=11]
+BODY:
+[3871] Dude, worst that can happen is it doesn't work out for you and you just switch back to Windows. [3872] It's no biggie, believe regret for the bigger things in life.
+[END R0781]
+
+[R0782 C 2025-05-23 parent=UNSPECIFIED speaker=12]
+BODY:
+[3873] Worst case you can go back to Windows if you find it doesn't work. [3874] If you already tried the live environment and it worked, it will more than likely work once installed. [3875] You're making way too much of this. [3876] Try it, but go into it knowing you're going to have to find different ways to accomplish some things.
+[END R0782]
+
+[R0783 C 2025-05-23 parent=UNSPECIFIED speaker=13]
+BODY:
+[3877] I run Mint Xfce on a fifteen year old laptop. [3878] It lives right next to my 3 year old Windows 11 machine with three monitors, which I use for work.
+    
+      [3879] On the weekends, when I am geeking out on my own stuff, I sometimes don't even turn on the Window machine.
+    
+      [3880] I get the best of both worlds. [3881] 5-10 year old laptops are a pretty easy find on FB marketplace or eBay....
+[END R0783]
+
+[R0784 C 2025-05-23 parent=UNSPECIFIED speaker=14]
+BODY:
+[3882] Went in blind, zero issues. [3883] I’ve tweaked, customized, and changed just about everything.
+    
+      [3884] The only regret we have is not switching sooner.
+    
+      [3885] Only when you take the leap, do you understand the leap was not a leap at all, but a straight up upgrade you’ll be kicking yourself for not doing sooner
+[END R0784]
+
+[R0785 C 2025-05-23 parent=UNSPECIFIED speaker=15]
+BODY:
+[3886] Get an old cheap laptop to try mint and see what limitations you encounter. [3887] That's what I'm doing right now.
+[END R0785]
+
+[R0786 C 2025-05-23 parent=UNSPECIFIED speaker=16]
+BODY:
+[3888] People need to start realizing doal boot is an option.
+[END R0786]
+
+[R0787 C 2025-05-23 parent=UNSPECIFIED speaker=17]
+BODY:
+[3889] My migration took years (back in 2005 to 2009 or so) but this is what I did:
+    
+        
+      
+      [3890] dual boot for a while so I can learn
+    
+    
+      
+      [3891] Try a Linux only install on a spare pc if possible (today that could be a raspberry pi)
+    
+    
+      
+      [3892] Try out every use case you're afraid of
+    
+    
+      
+      [3893] intentionally do something to break your OS, and attempt to recover it: setting up the AMD rocm drivers were a good test case for me
+    
+    
+      
+      [3894] You'll eventually reach a point of being comfortable with Linux, you'll recognise it by wanting to use Linux tools and methods first (back then I was switching from IIS to Apache Web server)
+[END R0787]
+
+[R0788 C 2025-05-23 parent=UNSPECIFIED speaker=18]
+BODY:
+[3895] Hello and welcome! [3896] Glad to hear your interest in the Linux world!
+    
+      [3897] Little about my experience. [3898] I was a windows fan boy… literally anything I used in day to day was Microsoft. [3899] Then problems started with windows 8. [3900] I pushed on and defended. [3901] Then windows 10. [3902] Wasn’t horrible as 8 but definately not what I wanted. [3903] I began playing with Linux vmm. [3904] Then came windows 11. [3905] I was where you are, terrified to switch in case something went wrong. [3906] And lastly we get to copilot and recall and I was done.
+    
+      [3907] I downloaded a windows 11 usb just in case and booted my fresh copy of Linux mint. [3908] Everything worked or had a dedicated foss alternative. [3909] I started with mint and went to Ubuntu, then Debian then open suse then arch and finally landed on manjaro. [3910] (Manjaro gets hate we get it old news) my point is I was able to do everything and even more in Linux all with the safety blanket of having a windows usb at the ready.
+    
+      [3911] I did have issues here and there but the beauty of Linux is in the forms or Reddit. [3912] The people who use Linux on a daily (for the most part) (avoid arch) forms are more then willing to jump in and help with literally any problem you encounter to get your system up and running like it never happened.
+    
+      [3913] I wish you the best of luck and hope you enjoy your experience!
+[END R0788]
+
+[R0789 C 2025-05-23 parent=UNSPECIFIED speaker=19]
+BODY:
+[3914] what i would suggest is get a new ssd and swap out your drives. [3915] then install linux into that new ssd and try it. [3916] that way, you will not lose anything. [3917] if you don't feel it, you can just swap out the drives and go back to windows.
+    
+      [3918] or, as somebody already suggested here, get an old computer (desktop or laptop) and use that to learn mint. [3919] it has been said time and time again, linux mint works perfectly fine with older machines.
+[END R0789]
+
+[R0790 C 2025-05-23 parent=UNSPECIFIED speaker=20]
+BODY:
+[3920] Wait until you finish school
+[END R0790]
+
+[R0791 C 2025-05-23 parent=UNSPECIFIED speaker=21]
+BODY:
+[3921] I use fedora and update daily and have never had a problem. [3922] And i code in php, sql, python, and rust all the time.
+[END R0791]
+
+=== THREAD t3_1x9u8if | root=R1914 ===
+
+[R1914 P 2026-10-19 parent=- speaker=1]
+TITLE: [9370] Switched from Windows to Linux twice in one year. [9371] Back on debloated Windows 11 and I'm done.
+BODY:
+[9372] I gave Linux two serious attempts this year. [9373] After returning to Windows the first time, I decided to give CachyOS another shot, hoping to make KDE Plasma on Wayland my permanent daily driver.
+    
+      [9374] My system is a Ryzen 9800X3D, RTX 5080 and a 5120×2160 OLED monitor. [9375] I spent months using Linux, not just a weekend distro-hopping.
+    
+      [9376] I spent countless hours troubleshooting Proton, compiling custom KWin forks, experimenting with VKD3D-Proton and DXVK-NVAPI builds, hunting down obscure environment variables, fixing controller haptics, investigating frametime spikes and trying to get HDR direct scanout working consistently.
+    
+      [9377] Every new AAA game felt like another troubleshooting project. [9378] Even after getting things working, I'd often end up with worse performance or missing features compared to Windows.
+    
+      [9379] After the second attempt, I reinstalled Windows 11.
+    
+      [9380] I debloated it, removed Microsoft's unwanted crap and customized it with Windhawk. [9381] Vibecoded a C++ mod that recreates a Plasma inspired three island taskbar, along with vibecoded custom utilities for my peripherals.
+    
+      [9382] I'm still tinkering with my operating system, except now I'm doing it because I want to, not because I have to just to play a fucking game.
+    
+      [9383] On Linux, every new game meant researching Proton versions, workarounds and compatibility issues. [9384] On Windows, I configure the OS once, occasionally revisit it after a major update, and just play. [9385] DLSS, Ray Reconstruction, RTX Mega Geometry, FG/MFG, HDR, VRR, it all works without jumping through hoops.
+    
+      [9386] The irony is that I've customized closed source Windows surprisingly close to how I liked KDE Plasma.
+    
+      [9387] Windows 11 still has plenty of terrible design decisions. [9388] But underneath Microsoft's bullshit is an incredibly capable, versatile OS with a hardware and software ecosystem Linux simply cannot match for my use case.
+    
+      [9389] Linux is a fascinating technical playground. [9390] I genuinely enjoyed learning how everything worked.
+    
+      [9391] But at some point, I realized I was spending more time fixing the gaming experience than actually enjoying it.
+    
+      [9392] Two serious attempts in one year, two returns to Windows. [9393] I'm done switching back and forth.
+[END R1914]
+
+[R1915 C 2026-10-19 parent=UNSPECIFIED speaker=2]
+BODY:
+[9394] debloated winblows is still best suited, its still less than ideal that we need to debloat the junk from it but it beats whatever the hell linux experience is.
+[END R1915]
+
+[R1916 C 2026-10-19 parent=R1915 speaker=1]
+BODY:
+[9395] "Games just work on Linux now" is the biggest lie loonix redditors have made up.
+    
+      [9396] Yeah if you are playing a 10 year old DX 11 game with no new features.
+[END R1916]
+
+[R1917 C 2026-10-19 parent=R1916 speaker=3]
+BODY:
+[9397] "Games just work on linux"
+    
+      [9398] Maybe if they mean exactly steamOS and because the insane troubleshooting work is being outsourced to valve
+[END R1917]
+
+[R1918 C 2026-10-19 parent=R1916 speaker=4]
+BODY:
+[9399] play any modern day new AAA game in loonix, have fun trying to get 100% compatibility, something WILL be broken. [9400] "it just works guys!" every lame YouTuber ever without any real consideration
+[END R1918]
+
+[R1919 C 2026-10-19 parent=UNSPECIFIED speaker=5]
+BODY:
+[9401] Why would you bother attempting an OS that doesn’t work for 99% of society not once, but twice?
+    
+      [9402] Perhaps less internet would do wonders for you.
+[END R1919]
+
+[R1920 C 2026-10-19 parent=R1919 speaker=1]
+BODY:
+[9403] Because Valve and Proton promises.
+[END R1920]
+
+[R1921 C 2026-10-19 parent=UNSPECIFIED speaker=6]
+BODY:
+[9404] or just use LTSC so there is nothing to debloat ever.
+[END R1921]
+
+[R1922 C 2026-10-19 parent=R1921 speaker=4]
+BODY:
+[9405] This is also a good suggestion if you don't want a changing base. [9406] Stick to regular releases if you want the newest features, e.g what gets released and tested in insiders.
+    
+      [9407] Ironically, even using Windows Insiders, something considered beta/experimental software, runs with less problems than Linux.
+[END R1922]
+
+[R1923 C 2026-10-20 parent=R1921 speaker=7]
+BODY:
+[9408] Personally I don't think LTSC is worth the hassle. [9409] Sure it has less bloat but it also leaves out stuff like Winget and the Microsoft Store so you end up having to jump through hoops to get them back. [9410] I'd rather just debloat a regular Windows 11 install that seems a lot easier.
+[END R1923]
+
+[R1924 C 2026-10-19 parent=UNSPECIFIED speaker=8]
+BODY:
+[9411] In my opinion and how much i researched, linux wasn't ment to be used as desktop operating system for normal people, it's that linux "can" work as a desktop os but not intended , on the other hand windows is ment to be a desktop operating system for us consumer/for normal people who does have a job and their time is worth, i have also tried using linux multiple times and all I can say is that , it's not good at all , i understand microsoft gives ads and tracks, but those can be turned off / removed, and it's very very easier than having to make my trackpad working smoothly in linux which in the end i found i cannot lol because there drivers work differently than of windows 😂
+[END R1924]
+
+[R1925 C 2026-10-19 parent=R1924 speaker=9]
+BODY:
+[9412] Various Linux distributions are meant to be used as desktop OS for normal people. [9413] Unfortunately, they all lack something. [9414] If you really want, some of them will work just fine, depending on what you need. [9415] But there's always that feeling that perhaps they should work a bit on user experience a bit more. [9416] Fstabing because you moved from Windows and you've got a drive with NTFS partition? [9417] Aaaaw well, you either need to try 10 different GUI tools because none is included, or do it the old fashioned way. [9418] Connecting and disconnecting displays on the fly? [9419] Naw, sorry. [9420] And many other examples. [9421] You feel that it can be solved with some effort, but the effort is not being done. [9422] I'm not saying that it's easy. [9423] I'm just saying that it feels like the real world ordinary user is not taken into account that much. [9424] Maybe it would require a concentrated effort of many people? [9425] How can you do that with hundreds of distributions? [9426] It can't. [9427] There's never a team big and concentrated enough to do the stuff that would really help with issues of the common human. [9428] So it never gets anywhere. [9429] Sadly, but it is what it is.
+[END R1925]
+
+[R1926 C 2026-10-19 parent=UNSPECIFIED speaker=10]
+BODY:
+[9430] Loonixtards wonder why people would rather tweak Windows than to switch to Linux….
+[END R1926]
+
+[R1927 C 2026-10-19 parent=UNSPECIFIED speaker=7]
+BODY:
+[9431] Welcome back brother. [9432] Good to hear you grown out of your Linux phase.
+[END R1927]
+
+[R1928 C 2026-10-19 parent=UNSPECIFIED speaker=11]
+BODY:
+[9433] Something basic like installation for an app, asks me for pw, 20 seconds later, hey put in the password again to continue this install, 30 seconds later hey put the password in again to finish up. [9434] Windows is just a simple UAC prompt and haven't had a virus since the XP days.
+    
+      [9435] Or using the UI. [9436] Went to some settings page to tweak some setting, they replaced the min, max, close button at the top right of the window and put the apply button there, when it's normally placed in other settings page. [9437] Who the hell knows what's going through the minds of people designing this stuff.
+    
+      [9438] And trying to troubleshoot some random stuttering you're having in a game? [9439] Have fun loading up protondb and trying the 80 different launch arguments or switching to the 10 different proton versions that forces shader compilations all over again that take 30mins+ for some games. [9440] Windows shader compilation takes 5mins at most.
+    
+      [9441] Want to tweak some NVIDIA settings in the NVCP? [9442] Too bad, here's like 5 options you can change, the rest you're out of luck.
+    
+      [9443] Want to install some system monitoring tools to monitor temps, voltages, fan speeds, etc? [9444] Here's lm-sensors, best we can do is 4 temp sensors that aren't labeled properly, so you can guess which is which.
+    
+      [9445] Want to tweak the taskbar? [9446] Have fun using the convoluted and unintuitive interface. [9447] Oh you dragged a container  a little too far, so we re-arranged the entire interface and moved a few icons 20px to the left, added random invisible spacers and made some of the elements non-draggable now. [9448] Don't worry, you'll get it eventually.
+    
+      [9449] Want to pin something to the taskbar while it's open using the icon that's already open in your taskbar? [9450] Too bad, you can't. [9451] Go to the start menu, search for it, and pin the result.
+[END R1928]
+
+[R1929 C 2026-10-19 parent=UNSPECIFIED speaker=12]
+BODY:
+[9452] Microsoft has made modest improvements to Windows 11 performance over the past year. [9453] Updating to 26H2 was fast. [9454] Slightly less idle RAM for people who care about such things. [9455] It's at least trending in a positive direction. [9456] Reality is often different than the bullshit on social media🤷
+[END R1929]
+
+[R1930 C 2026-10-22 parent=UNSPECIFIED speaker=13]
+BODY:
+[9457] >git clone dxvk and vkd3d and install>check protondb occasionally for brand new games>everything just werkzMaybe CachyOS is the meme and/or KDE.
+[END R1930]
+
+[R1931 C 2026-10-25 parent=UNSPECIFIED speaker=14]
+BODY:
+[9458] RTX 5080 and R7-9800X3DBrother, linux is useless in your setup.
+[END R1931]
+
+[R1932 C 2026-10-19 parent=UNSPECIFIED speaker=15]
+BODY:
+[9459] Meanwhile, I set up my Windows Devices the “OEM way” I use Audit mode, I update Windows, I grab the newest drivers available, I use WinGet to grab My apps that I use, and that’s it
+[END R1932]
+
+[R1933 C 2026-10-20 parent=UNSPECIFIED speaker=16]
+BODY:
+[9460] Use the right tool for the right job. [9461] For gaming that’s x86-64 and Windows 11. [9462] I’m sorry you had to fsck around that mess :///
+[END R1933]
+
+[R1934 C 2026-10-19 parent=UNSPECIFIED speaker=17]
+BODY:
+[9463] Tbh, Proton wasn't ever really meant to replace native support, but it's the closest we'll get to a stable Linux API.
+[END R1934]
+
+[R1935 C 2026-10-19 parent=MISSING:t1_phoui8t speaker=17]
+BODY:
+[9464] Yeah, if you don't like messy technical setup, just switch to a different messy technical setup, that will most likely also need constant fixing and reconfiguring.
+[END R1935]
+
+[R1936 C 2026-10-19 parent=R1935 speaker=18]
+BODY:
+[9465] Apologies I didn’t read the name of the subreddit before posting. [9466] I assumed it was a normal windows or Linux one. 
+    
+      [9467] The most difficult thing is making the iso, once you have lxd and lxc installed you set up vm’s in the browser.
+[END R1936]
+
+=== THREAD t3_1pqhdsg | root=R5345 ===
+
+[R5345 P 2025-12-19 parent=- speaker=1]
+TITLE: [23317] Want to switch to Linux completely but cant due to adobe apps and clip studio
+BODY:
+[23318] i have been thinking on switching to Linux for a while now. [23319] i did install mint on an old think-pad a while ago and i did not have any problems except my art programs not being natively supported. [23320] i know that virtual machines and other solutions exist but since i use these programs quite often due to schoolwork i need some reassurance that they are going to work reliably. [23321] The games i play are usually single player stuff so im not really concerned on the gaming side of things. [23322] Currently ive been thinking about dualbooting since i finally set up my nas and can open up space on my laptop but ideally id like to have fast access to my art software :)
+[END R5345]
+
+[R5346 C 2025-12-19 parent=UNSPECIFIED speaker=2]
+BODY:
+[23323] Use the right tool for the right job. [23324] If you can't budge and use an alternative, keep using Windows. [23325] Adobe Products simply do not work on Linux for the time being.
+    
+      [23326] Clip Studio I heard can be made to work? [23327] It's a hint finicky. [23328] I myself use Krita these days, but I can fully relate to how painful switching to a different art program is, especially if you have set up your own keybinds, presets, layouts and brushes.
+[END R5346]
+
+[R5347 C 2025-12-19 parent=R5346 speaker=1]
+BODY:
+[23329] I also did hear about some people running clip studio but as you said its not polished enough yet. [23330] im open to learning new programs but adobe being the "industry standard" sure doesn't help. [23331] if it wasn't these two i would've switched ages ago :(
+[END R5347]
+
+[R5348 C 2025-12-19 parent=R5347 speaker=2]
+BODY:
+[23332] I'd stick to Windows for your School and Professional work. [23333] If you want to use Linux, use it for everything else.
+[END R5348]
+
+[R5349 C 2026-04-09 parent=UNSPECIFIED speaker=3]
+BODY:
+[23334] We're in the exact same boat... [23335] everything else i want to do works fine on Linux, Clipstudio is the one thing making it so I can't fully switch. [23336] I tried using the methods online, but never got it working properly... [23337] tried Krita but it's not my thing. [23338] It's so frustrating. [23339] I want out of windows... [23340] I dual boot with bazzite currently, but because of how often I draw i still end up using windows more than linux...
+[END R5349]
+
+[R5350 C 2026-04-09 parent=R5349 speaker=1]
+BODY:
+[23341] Same here… I installed Ubuntu on a separate ssd to dual boot but I end up spending more time on windows like you do. [23342] Some people recommended win boat here but it does not support gpu pass through yet so 3d assets will work poorly, but it’s still worth looking into!!!
+[END R5350]
+
+[R5351 C 2026-04-09 parent=R5350 speaker=3]
+BODY:
+[23343] I managed to get it working, but my pen (Huion Kamvas 16 Pro) just would not cooperate. [23344] It would half work, which is the worst part. [23345] lol So close yet so far!
+[END R5351]
+
+[R5352 C 2025-12-19 parent=UNSPECIFIED speaker=4]
+BODY:
+[23346] I’ve started experimenting with Winboat: https://www.winboat.app/
+    
+      [23347] From what I’ve understood, it (downloads and installs for you then) runs a Windows virtual machine, on which you can install whatever software, and then offers you to run this software as if it was a local app (= hiding the virtual Windows desktop).
+    
+      [23348] It reminds me of Citrix XenApp/XenDesktop, except that your Xen server is actually located on your own computer.
+    
+      [23349] Setup is a bit more complicated than just installing a .deb/.rpm/.aur package or running an AppImage (all those choices are offered), but may be worth a try. [23350] I will continue experimenting with it anyway.
+    
+      [23351] It is said to work well with Adobe and Microsoft software.
+[23352] https://www.winboat.app/
+[END R5352]
+
+[R5353 C 2025-12-19 parent=R5352 speaker=1]
+BODY:
+[23353] ooh that's interesting, ill give it a look. [23354] thank you :)
+[END R5353]
+
+[R5354 C 2025-12-19 parent=UNSPECIFIED speaker=5]
+BODY:
+[23355] Daily "Linux is not a drop-in replacement for Windows. [23356] If you need video editing software, we have it. [23357] If you need art tools, we have it. [23358] if you need photo editing tools, we have them. [23359] If you aren't willing to learn some of those options, and are stuck with specific software, then linux is not for you." 
+    
+      [23360] Sure you can try dual booting, VMs and all the other things, but honestly sounds way more of a hassle than just learning a different software.
+[END R5354]
+
+[R5355 C 2025-12-19 parent=R5354 speaker=1]
+BODY:
+[23361] yeah i get that, i am open to learning new software but sadly im confined to the chains of "the industry standard".
+[END R5355]
+
+[R5356 C 2025-12-19 parent=UNSPECIFIED speaker=6]
+BODY:
+[23362] If you can't get rid of them, then don't go to Linux.
+[END R5356]
+
+[R5357 C 2025-12-19 parent=UNSPECIFIED speaker=7]
+BODY:
+[23363] Finish school. [23364] 2. [23365] Switch to Linux.
+[END R5357]
+
+[R5358 C 2025-12-19 parent=UNSPECIFIED speaker=8]
+BODY:
+[23366] Linux and VM Windows. [23367] Its what I do for stuff I absolutely can't do on Linux coz work
+[END R5358]
+
+[R5359 C 2025-12-19 parent=UNSPECIFIED speaker=9]
+BODY:
+[23368] I agree with everyone else here, if it's a program that you are required to use, then stick with Windows.  [23369] Otherwise, switch to Linux and use Linux-based programs to do the same thing.
+[END R5359]
+
+[R5360 C 2025-12-19 parent=UNSPECIFIED speaker=10]
+BODY:
+[23370] I want to letchu know there is a way to get Clip Studio running on linux sort of! [23371] :0 You can use the main art program but things like the entry hub might be a bit scuffed, I was going to share a Videoguide I found but it was taken down sadly All I remember is that you need to install specific MS packages through winetricks and that should make CSP run.
+    
+      [23372] Maybe there r other guides on YT but ya :,)
+[END R5360]
+
+[R5361 C 2025-12-19 parent=R5360 speaker=1]
+BODY:
+[23373] oooohh okay!! [23374] ill look into it thanks :)
+[END R5361]
+
+[R5362 C 2025-12-19 parent=R5361 speaker=10]
+BODY:
+[23375] Wish u good luck! [23376] Also I reread the post and I think dual booting if possible is also a great idea, also to help generally get a feel of the New OS and how everything works
+    
+      [23377] I hope all works out for ya
+[END R5362]
+
+[R5363 C 2025-12-19 parent=UNSPECIFIED speaker=11]
+BODY:
+[23378] i would look at what sort of export utilities exist in adobe for the .prproj files and elements like brushes and materials.
+    
+      [23379] if there are ways to export them to open source formats then you can rebuild your adobe projects in one of the linux alternatives, like gimp or krita.
+[END R5363]
+
+[R5364 C 2025-12-19 parent=UNSPECIFIED speaker=12]
+BODY:
+[23380] Don’t switch. [23381] It won’t work out. [23382] At most, dual-boot and see how much time you can spend without Windows.
+    
+      [23383] I would love for the switch to work for everyone, but the reality is that some tools that some people need just don’t work, and the replacements aren’t always the best fit.
+[END R5364]
+
+[R5365 C 2025-12-20 parent=UNSPECIFIED speaker=13]
+BODY:
+[23384] I will tell you what I tell everyone else, that a computer and its software are just tools to accomplish the tasks at hand, and don’t determine who you are as a person. [23385] Your job is to use the right tool for the task. [23386] You wouldn’t want to use a screwdriver to hammer in a nail - it may be possible, but it wouldn’t be a very good experience.
+    
+      [23387] So if the alternative productivity apps don’t cut it for you and you need Adobe products, use an OS that supports those (Mac or Windows). [23388] If you want a fully supported gaming experience, use Windows as it is still king. [23389] Later, if your requirements change and Linux makes sense for you, then switch.
+[END R5365]
+
+[R5366 C 2025-12-20 parent=UNSPECIFIED speaker=14]
+BODY:
+[23390] I use a pirates version of Clip Studio EX. [23391] It is running from Bottles, but it probably works if installed via Proton or Lutris.
+    
+      [23392] I will edit this comment later to showcase the steps needed to make it work.
+    
+      [23393] HOWEVER, graphics tablet input DOESN'T WORK. [23394] I tried fixing it but the cursor lags and disappears. [23395] You can still open, edit and export CLIP files though
+[END R5366]
+
+[R5367 C 2026-01-29 parent=UNSPECIFIED speaker=15]
+BODY:
+[23396] For a replacement for Photoshop, Illustrator, and InDesign, you can switch to Affinity. [23397] I did, and I don't regret it.
+    
+      [23398] I managed to run the program on Mint thanks to a YouTube tutorial I found. [23399] I don't know how reliable it is because it uses a script created by the same person who made the tutorial, but at least it works really well for me.
+    
+      [23400] Now, regarding After Effects/Premiere, I can't tell you how good it is, but if it helps, Blender can run natively on Linux and it's free.
+    
+      [23401] For video editing, there are several open-source options, but I personally don't like them. [23402] However, Blender also has video editing capabilities, and there are many tutorials since it's a free tool.
+    
+      [23403] I have no idea about Clip Studio since I haven't tried it yet, but I hope that, from one designer to another, these alternatives might work for you.
+    
+      [23404] You could also use Inkscape and PhotoGIMP, but I personally don't. [23405] I liked them, but I never really got used to them.
+[END R5367]
+
+[R5368 C 2026-03-23 parent=UNSPECIFIED speaker=16]
+BODY:
+[23406] One thing not mentioned about Adobe - Adobe Substance Subscription is available on Linux through Steam (it's weird that Adobe doesn't have it through their own site but that is how they do it). [23407] This isn't Creative Suite (so no Photoshop or AfterEffects), it's just Substance Designer, Substance Painter, and Substance Modeler. [23408] And I think Modeler is busted on Linux, but you don't need that when you have Blender.
+[END R5368]
+
+=== THREAD t3_1t6gnj5 | root=R0546 ===
+
+[R0546 P 2026-05-07 parent=- speaker=1]
+TITLE: [2767] Switching back to Linux after a decade or so
+EXTERNAL: https://i.redd.it/aold96ioyqzg1.png
+BODY:
+[2768] Hi yall! [2769] I used linux for more than a decade back in the day after I bricked my family Windows ME (lol) computer and my dad switched us to Fedora, and from that point on I at least had a dual boot situation going on until around 2015 but since then I've only been using Windows (or macOS for work, I'm a software engineer) and I have 3 requirements:
+    
+        
+      
+      [2770] Gaming would be nice, emulators mostly. [2771] I know this has improved vastly since the days of Wine but I dunno where it's at
+    
+    
+      
+      [2772] I can maintain my plex server I'm sure this one is easy, but most importantly:
+    
+    
+      
+      [2773] I want to be able to use a simple remote desktop macOS/iPadOS app (like the Windows App) on my local network so I can do simple tasks/browsing (ie browsing for torrents and some simple turn based games)
+    
+    
+      
+      [2774] I've very briefly looked into Cosmic, Pop! [2775] OS, LMDE, Ubuntu and Arch but I'm split. [2776] I don't mind getting into the weeds in the terminal, but also I've gotten lazier
+[END R0546]
+
+[R0547 C 2026-05-07 parent=UNSPECIFIED speaker=2]
+BODY:
+[2777] Arch/Cachyos my 2 cents
+[END R0547]
+
+[R0548 C 2026-05-07 parent=R0547 speaker=1]
+BODY:
+[2778] Thanks! [2779] I'll give that a try first
+[END R0548]
+
+[R0549 C 2026-05-07 parent=UNSPECIFIED speaker=1]
+BODY:
+[2780] Looks like I can use the Windows App to remote desktop into Ubuntu and maybe also Arch distros? [2781] What a world!
+[END R0549]
+
+[R0550 C 2026-05-07 parent=UNSPECIFIED speaker=3]
+BODY:
+[2782] If you're lazy pick a distro without the need for a lot of terminal use. [2783] So probably mint or (k)Ubuntu depending if you want to use cinnamon, kde or gnome
+[END R0550]
+
+[R0551 C 2026-05-07 parent=UNSPECIFIED speaker=4]
+BODY:
+[2784] Honestly... [2785] Nobara would be a good one. [2786] Fedora Gnome or KDE would be good. [2787] CachyOS would also be worth a go.
+    
+      [2788] Nobara has a Nvidia ISO so it makes it easier. [2789] I am actually pretty happy with it... [2790] but everyone's needs and experiences are different. [2791] (I know a shocking thing to say)
+    
+      [2792] Fedora has become kinda a standard go to these days.
+    
+      [2793] CachyOS wasn't my favourite but many really like it.
+    
+      [2794] I don't love Cosmic, and I find System76's staff belittling users that experience issues calling it bashing if they are frustrated... [2795] is really off putting. [2796] Again though everyone's needs are different.
+    
+      [2797] I use Nobara on my desktop, and Fedora budgie on my ancient laptop. [2798] I used PopOS 22.04 for almost 18 months before that. [2799] I came from a Ubuntu background from 2007 - 2012 when I moved back to Windows for Adobe and some gaming. [2800] I don't have a Windows partition at all on my desktop and I keep a windows 10 disk on my old laptop that stays offline for sentimental reasons that I rarely boot into.
+    
+      [2801] Nobara was far and away the easiest set up for me of any OS ever... [2802] I installed it and basically everything just worked. [2803] It was super weird.
+[END R0551]
+
+[R0552 C 2026-05-07 parent=UNSPECIFIED speaker=5]
+BODY:
+[2804] First time linux user here, I installed cachyos around a week ago, works like a charm, literally 0 driver issues, I will never go back to windows
+[END R0552]
+
+[R0553 C 2026-05-08 parent=R0552 speaker=6]
+BODY:
+[2805] do you play games on it too?
+[END R0553]
+
+[R0554 C 2026-05-08 parent=R0553 speaker=5]
+BODY:
+[2806] Yeah, everything works out of the box, except games with anti-cheat
+[END R0554]
+
+[R0555 C 2026-05-07 parent=UNSPECIFIED speaker=7]
+BODY:
+[2807] What about Linux MX, Pika OS?
+[END R0555]
+
+[R0556 C 2026-05-07 parent=UNSPECIFIED speaker=8]
+BODY:
+[2808] Better could be switch videocard to Radeon too. [2809] RTX 2060 sooner or later will lose driver support under Linux and you will be forced to use Nouveau.
+[END R0556]
+
+[R0557 C 2026-05-07 parent=UNSPECIFIED speaker=9]
+BODY:
+[2810] Pop os is heavy for the system from my testing on their live iso
+    
+      [2811] Ubuntu is in a very bad spot Atm ... [2812] They have some ddos and security issues ( just regarding functionality for now)
+    
+      [2813] LMDE is very nice but careful as you can bork the cinnamon, use it like a glass jar, it might break if you thow it too hard( with customizing)
+    
+      [2814] Fedora is something I'd not recommend unless you are ready to reinstall each 3-5 months because it's pushing huge updates really fast.
+    
+      [2815] Endeavor os is very nice for older hardware like yours but also very raw as you gotta use terminal for everything really ( like sudo pacman -Syu ... [2816] Etc), as from my memory you could have problems if you used Diskover for updating and installing like you'd do on fedora
+    
+      [2817] Anyway, depending on what you use a pc for I'd recommend Endeavor/ LMDE.
+    
+      [2818] Pure debian could be nice but I'm not experienced with it... [2819] Since I used LMDE always:
+    
+      [2820] https://www.debian.org/CD/live/
+    
+      [2821] I heard just good stuff about em recently
+https://www.debian.org/CD/live/
+[END R0557]
+
+[R0558 C 2026-05-08 parent=UNSPECIFIED speaker=10]
+BODY:
+[2822] anythings fine except pop os
+[END R0558]
+
+[R0559 C 2026-05-08 parent=UNSPECIFIED speaker=11]
+BODY:
+[2823] Dude, you will think everything is a joke now. [2824] I've been here since 2012 and its so hard to believe how everything works now.
+    
+      [2825] I still remember how sad, frustrating and ugly was to play games using PlayOnLinux - Wine only...When the most amazing thing you could do with customization, was to transform your desktop in a cube.... [2826] ahhh bro, you will have fun now.
+    
+      [2827] I would recommend you to use fedora just so you can compare it exactly with your previous experience
+[END R0559]
+
+[R0560 C 2026-05-08 parent=UNSPECIFIED speaker=12]
+BODY:
+[2828] I wouldn't go with Pop!_OS, it uses the cosmic DE which, while cool, is quite young and more likely than not, buggy. [2829] Mint would be okay, although it's not as up to date as.. [2830] basically anything else really. [2831] So if you want something SUPER reliable, go with mint. [2832] Ubuntu... [2833] no. [2834] Just no.  [2835] And arch? [2836] Since you haven't used linux in a while, i'd go recommend you go with an arch derivative like CachyOS. [2837] My personal recommendation would be Kubuntu or fedora, i've had issues with CachyOS and mint in the past, so they are good, they aren't a top recommendation for me.
+[END R0560]
+
+[R0561 C 2026-05-08 parent=UNSPECIFIED speaker=13]
+BODY:
+[2838] I just installed Mint few days ago. [2839] For a guy with zero experience with Linux, it has been a good experience.
+[END R0561]
+
+[R0562 C 2026-05-08 parent=UNSPECIFIED speaker=14]
+BODY:
+[2840] If you're open to other options, I recommend Fedora, or if you want a gaming optimized out of the box option, Bazzite, which is based on Fedora.
+[END R0562]
+
+[R0563 C 2026-05-09 parent=UNSPECIFIED speaker=15]
+BODY:
+[2841] https://distrochooser.de/ Is good for narrowing down your options
+https://distrochooser.de/
+[END R0563]
+
+[R0564 C 2026-05-09 parent=UNSPECIFIED speaker=16]
+BODY:
+[2842] Mageia
+[END R0564]
+
+[R0565 C 2026-05-10 parent=UNSPECIFIED speaker=17]
+BODY:
+[2843] Vanilla Arch is the way to go.
+[END R0565]
+
+[R0566 C 2026-05-12 parent=UNSPECIFIED speaker=18]
+BODY:
+[2844] Path of least resistance: Ubuntu, or Linux Mint (Ubuntu base). [2845] The most mainstream distros, GUI options for pretty much everything, there's loads of help available on Google if something breaks or you need a certain package. [2846] Fedora falls into this category too although iirc it needs some love during the setup. [2847] I'd avoid anything Arch (based) or anything esoteric.
+    
+      [2848] For gaming, Proton is the way to go. [2849] It's built into Steam and you can also use Lutris for non-steam games. [2850] RDP I assume there's a handful of clients out there.
+[END R0566]
+
+=== THREAD t3_1lba1kw | root=R5501 ===
+
+[R5501 P 2025-06-14 parent=- speaker=1]
+TITLE: [23915] Looking for a Linux distro for cracked Adobe/Office, gaming, and media creation (no dual-boot)
+BODY:
+[23916] I’m planning to fully switch from Windows to Linux and I’d really appreciate distro recommendations based on my specific setup and needs. [23917] I’ve been reading and watching a lot, and I want to make sure I’m going in the right direction before I commit.
+    
+      [23918] Here’s a breakdown of my profile:
+    🧑‍💻 Background:
+        
+      
+      [23919] I’ve never used Linux before — 10+ years Windows experience.
+    
+    
+      
+      [23920] No programming or CLI background.
+    
+    
+      
+      [23921] I do enjoy fully customizing my desktop. [23922] I use Zen as my browser and love how customizable and community-based it is.
+    
+    
+      
+      [23923] I'm open to learning, but I want to avoid excessive terminal use unless necessary.
+    
+    
+      [23924] 💻 My System:
+        
+      
+      [23925] Desktop PC
+    
+    
+      
+      [23926] Intel Core i5-10600K
+    
+    
+      
+      [23927] 16GB ram
+    
+    
+      
+      [23928] NVIDIA GeForce GTX 1650
+    
+    
+      
+      [23929] 1.36TB storage
+    
+    
+      [23930] 🧩 How I Use My Computer:
+        
+      
+      [23931] Daily Use: Browsing, gaming, and media production
+    
+    
+      
+      [23932] Essentials:
+    
+        
+      
+      [23933] Adobe Photoshop (cracked)
+    
+    
+      
+      [23934] DaVinci Resolve (cracked)
+    
+    
+      
+      [23935] MS Office (cracked)
+    
+    
+      
+      [23936] Steam (also cracked games)
+    
+    
+      
+    
+      
+      [23937] I can’t afford paid software — I rely heavily on pirated/cracked versions of everything
+    
+    
+      
+      [23938] I don’t use any cloud features (especially not Adobe's)
+    
+    
+      [23939] 🎯 What I’m Looking For:
+        
+      
+      [23940] Beginner-friendly, but not bloated with pre-configured theming
+    
+    
+      
+      [23941] Rolling release
+    
+    
+      
+      [23942] Fully-customizable desktop environment — ideally KDE Plasma
+    
+    
+      
+      [23943] Something that feels like Windows, but with more creative and visual control
+    
+    
+      
+      [23944] Good community support
+    
+    
+      
+      [23945] Ability to block programs from accessing the internet, like I do using Windows Firewall (important for cracks)
+    
+    
+      [23946] 📵 Other Notes:
+        
+      
+      [23947] I use an iPhone. [23948] On Windows, I use USB tethering via iTunes when my internet is down. [23949] Would love to know if this is doable on Linux.
+    
+    
+      
+      [23950] I don’t want to dual-boot. [23951] I want a one-OS setup.
+    
+    
+      
+      [23952] I’m okay with using Wine, Bottles, etc.
+    
+    
+      [23953] Right now, I’m leaning toward EndeavourOS. [23954] It seems close to vanilla Arch but more accessible. [23955] Lets me build my system my way without unnecessary layers.
+      [23956] TL;DR:New to Linux, leaving Windows. [23957] I rely on cracked Adobe, Office, and games. [23958] Want a clean, customizable, rolling-release distro that’s beginner-friendly but not bloated or overly themed like Garuda. [23959] No dual-booting. [23960] Thinking about EndeavourOS — is it the right fit, or should I consider something else?
+[END R5501]
+
+[R5502 C 2025-06-14 parent=UNSPECIFIED speaker=2]
+BODY:
+[23961] So you're using a ton of pirated software on Windows and you want to switch to Linux and continue using the pirated software, most of which won't even run on Linux. [23962] And you're cool, so you want to use arch. [23963] Kid... [23964] really?
+[END R5502]
+
+[R5503 C 2025-06-14 parent=R5502 speaker=1]
+BODY:
+[23965] I know I'm coping a lot. [23966] I've been obsessing over Linux through these past few weeks and I just want it to work for me. [23967] Arch IS cool but why the fuck would I use Arch to please other people?
+[END R5503]
+
+[R5504 C 2025-06-14 parent=R5503 speaker=2]
+BODY:
+[23968] So you can say you use Arch BTW.
+[END R5504]
+
+[R5505 C 2025-06-14 parent=R5502 speaker=3]
+BODY:
+[23969] And the whole thing was written by AI
+[END R5505]
+
+[R5506 C 2025-06-14 parent=R5502 speaker=4]
+BODY:
+[23970] my thoughts also, he is not aware of the possibilities and the available software in most Linux distros. [23971] There are so many alternatives for most of the software he mentioned...
+    
+      [23972] And for the games... [23973] I was a long time without funds for games (and still have to save up for a game I want), but I chose to play free available games and save up for a game, buy and then play it with all the possibilities at hand and, important no worries... [23974] Is also look to sites with giveaways and pretty good discounts which make it easier to own some games.
+[END R5506]
+
+[R5507 C 2025-06-14 parent=UNSPECIFIED speaker=5]
+BODY:
+[23975] Stick with Windows, Linux is not for you.
+[END R5507]
+
+[R5508 C 2025-06-14 parent=R5507 speaker=1]
+BODY:
+[23976] Hopefully not YET. [23977] I'll def be waiting for fuckass Adobe support on Linux (cope).
+[END R5508]
+
+[R5509 C 2025-06-14 parent=UNSPECIFIED speaker=6]
+BODY:
+[23978] forget about photoshop and ms office, its sketchy enough to find davinci cracked for windows already, and as long as ur not getting ur games from sketchy sources u should be able to find linux builds easily, and proton sometimes (probably a plurality of times) works as well (do use lutris)
+    
+      [23979] opensuse, cachy, endeavor, arch itself, ig
+    
+      [23980] or just stick to windows, life is not easy for a pirate on linux
+[END R5509]
+
+[R5510 C 2025-06-14 parent=UNSPECIFIED speaker=7]
+BODY:
+[23981] Photoshop - gimp Steam - steam Davinci - DaVinci Office - only office (Russian made) or libre Office (more standard FOSS)
+[END R5510]
+
+[R5511 C 2025-06-14 parent=UNSPECIFIED speaker=8]
+BODY:
+[23982] There is no Adobe or MS Office on Linux.
+[END R5511]
+
+[R5512 C 2025-06-14 parent=UNSPECIFIED speaker=9]
+BODY:
+[23983] I will echo an earlier sentiment, stick with windows.
+[END R5512]
+
+[R5513 C 2025-06-14 parent=UNSPECIFIED speaker=1]
+BODY:
+[23984] A lot of people are shitting on me for using cracked programs. [23985] These huge ass companies won't suck yalls dicks. [23986] Maybe blame them and not the people who are doing EVERYTHING to get their hard-earned-money's worth.
+    
+      [23987] And yes this post is AI-written. [23988] I've been using chatgpt to assist me with my migration and told it to summarize what I've told it into a reddit post.
+    
+      [23989] Anyways, thank you all for your insights! [23990] Maybe now's not the time for me to switch to Linux (I blame Adobe). [23991] I'm still VERY MUCH looking forward to switching to Linux as soon as I'm able to.
+[END R5513]
+
+[R5514 C 2025-06-14 parent=R5513 speaker=6]
+BODY:
+[23992] theyre not shitting on u for pirating, theyre shitting on u for expecting windows software will just straight up work on linux
+[END R5514]
+
+[R5515 C 2025-06-14 parent=R5514 speaker=1]
+BODY:
+[23993] Oh ok lol makes sense
+[END R5515]
+
+[R5516 C 2025-06-14 parent=MISSING:t1_mxqyh3k speaker=1]
+BODY:
+[23994] It is AI written lol. [23995] I've been asking chatgpt for assistance with my migration and i told it to summarize everything ive said for a reddit post
+[END R5516]
+
+=== THREAD t3_1lxorsf | root=MISSING ===
+
+[R3129 C 2025-07-12 parent=UNSPECIFIED speaker=1]
+BODY:
+[15143] Upgraded my PC in February.  [15144] I decided to dual boot Win11 and Fedora, but really try to daily drive Linux.
+    
+      [15145] Still haven't booted into Windows since the original install/setup and I don't miss it one bit.
+[END R3129]
+
+[R3130 C 2025-07-12 parent=R3129 speaker=2]
+BODY:
+[15146] I booted into Windows after ~3 months of only using Linux and the sheer amount of bloatware updaters that jumped at me corroborated my decision to switch.
+[END R3130]
+
+[R3131 C 2025-07-12 parent=UNSPECIFIED speaker=3]
+BODY:
+[15147] As more users move to Linux I'd wish the best for software and gaming support improvement as time passes. [15148] In fact, all of my laptops are on Linux now because of Windows 10 ending support and because Windows is a huge performance bottleneck especially with older hardware.
+[END R3131]
+
+[R3132 C 2025-07-12 parent=R3131 speaker=4]
+BODY:
+[15149] Same, any older hardware I don’t use for gaming or specific software I need, I keep Linux on. [15150] Unfortunately the main rig has to stay windows for all my stuff.
+[END R3132]
+
+[R3133 C 2025-07-12 parent=UNSPECIFIED speaker=5]
+BODY:
+[15151] Using Nobara and I haven’t looked back. [15152] Best way to get into is do a 30 day Linux challenge. [15153] See if you could go without windows for a month. [15154] If not, it’s not time.
+[END R3133]
+
+[R3134 C 2025-07-12 parent=MISSING:t1_n2nudh0 speaker=6]
+BODY:
+[15155] on the other end Microsoft will probably try to strong hand their way into continuing their monopoly
+    
+    
+      [15156] How would they do this other than just buying studios under the Xbox brand (which is also struggling)? [15157] Valve is the by far dominant player in the industry and have a vested interest in pushing Linux adoption.
+[END R3134]
+
+[R3135 C 2025-07-12 parent=UNSPECIFIED speaker=7]
+BODY:
+[15158] This was claimed at the EoL of win7, the EoL of win8, and whenever windows puts in some anti-consumer feature.
+    
+      [15159] It has never caused a mass migration. [15160] This sub is a bit of an echo chamber and does not represent the majority of current windows users.
+[END R3135]
+
+[R3136 C 2025-07-12 parent=UNSPECIFIED speaker=8]
+BODY:
+[15161] Microsoft now offers support until 2026 for free (your soul) so might we have to wait another year. [15162] And some people are probably gonna remain on Windows 10 just like some people still use Windows 7 and 8
+[END R3136]
+
+[R3137 C 2025-07-12 parent=UNSPECIFIED speaker=9]
+BODY:
+[15163] Arch! [15164] I haven't looked back since moving from Windows 7.
+[END R3137]
+
+[R3138 C 2025-07-12 parent=R3137 speaker=10]
+BODY:
+[15165] (btw)
+[END R3138]
+
+[R3139 C 2025-07-12 parent=UNSPECIFIED speaker=11]
+BODY:
+[15166] Let's be honest, nobody's gonna migrate. [15167] People will just stay on Win10 without security updates or just force install W11.
+[END R3139]
+
+[R3140 C 2025-07-12 parent=R3139 speaker=12]
+BODY:
+[15168] I've played around with various distros before on laptops from Mint to Ubuntu to Archcraft. [15169] But with the discontinued support for Win10, it's high time I switch over on my desktop as well.
+[END R3140]
+
+[R3141 C 2025-07-12 parent=R3139 speaker=13]
+BODY:
+[15170] This isn’t a popular opinion on this sub for obvious reasons, but it is the correct one. [15171] The end of support for Windows 10 is not going to usher in a “migration” of gamers to Linux, especially as Windows 11 finally surpassed 10 in usage share. [15172] It’s okay to be honest about that.
+    
+      [15173] I love my Steam Deck, and Windows to me is only a compatibility layer for the occasional app in VMs. [15174] I’m otherwise all in, but I made that decision years ago and was already migrated to Windows 11 by then.
+    
+      [15175] Most people will just buy new laptops that will come with 11.
+[END R3141]
+
+[R3142 C 2025-07-12 parent=UNSPECIFIED speaker=14]
+BODY:
+[15176] Linux won't suddenly become the OS of gaming, the majority of people are already annoyed by updates, they won't care about switching os if isn't a two click thing.
+    
+      [15177] The majority of people with old OSs are the ones that use their pc only for bills and maybe emails they mostly use smartphones or smart tvs or consoles, they have no reasons to switch.
+    
+      [15178] Gamers might switch to Linux, or they stay on win 10 given steam support won't run out immediately, and the older the pc is they will upgrade with it and then likely just pick windows 11 as os, given the lack of support for popular games.
+    
+      [15179] Unless Valve makes it mandatory for games to run on linux to be sold on steam, the big linux revolution, sadly, isn't going to happen
+[END R3142]
+
+[R3143 C 2025-07-12 parent=UNSPECIFIED speaker=15]
+BODY:
+[15180] Windows 7 > Ubuntu > Endeavour > Arch
+    
+      [15181] Was my evolution
+[END R3143]
+
+[R3144 C 2025-07-12 parent=UNSPECIFIED speaker=16]
+BODY:
+[15182] ill probably put my windows 10 machine on Mint tbh. [15183] compatibility has gone up alot in the last 10 years lol.
+[END R3144]
+
+[R3145 C 2025-07-12 parent=UNSPECIFIED speaker=17]
+BODY:
+[15184] mandatory "I use Arch, btw"
+    
+      [15185] Now that's out of the way, I'm actually kinda surprised certain distros cough coughUbuntucough cough aren't getting adopted more, and I'm very happy about that
+[END R3145]
+
+[R3146 C 2025-07-12 parent=UNSPECIFIED speaker=18]
+BODY:
+[15186] Nobara is the best for being preloaded with what you need for gaming. [15187] I Tried bazzite but it didn't preload everything i wanted. [15188] And you want to use KDE not Gnome because Gnome has issues with VRR and keeping the mouse in your game if you have multiple monitors. [15189] (I do not want to have to rely on gamescope just for the force keep cursor). [15190] KDE also has the ability to set HDR max nits now to prevent it from being too bright for the monitor.
+[END R3146]
+
+[R3147 C 2025-07-12 parent=UNSPECIFIED speaker=19]
+BODY:
+[15191] As statistics suggests, the distros of choice seems to be Linux Mint (went from 4% to 8% on Steam in the last few months) and Bazzite (went from not even appearing on Steam survey to about 2.3%), and there is also CachyOS (same as Bazzite but this one is sitting at 3.1% atm)
+    
+      [15192] Though I'm not a fan of Cachy since it is still Arch, and beginners are bound to break it, there is no changing this, it's the nature of the distro of not being for beginners
+[END R3147]
+
+[R3148 C 2025-07-12 parent=UNSPECIFIED speaker=20]
+BODY:
+[15193] arch
+[END R3148]
+
+[R3149 C 2025-07-12 parent=UNSPECIFIED speaker=21]
+BODY:
+[15194] Never heard of any of those other than Mint
+[END R3149]
+
+[R3150 C 2025-07-12 parent=UNSPECIFIED speaker=22]
+BODY:
+[15195] Can't even install W11 on my 2014 Lenovo Laptop, so I put Linux Mint on it. [15196] 2 months later, it's fine. [15197] Has some quirks but I'm impressed.
+    
+      [15198] On my gaming rig I just switched to 11 and holy that was helluva ride! [15199] I've experienced the 32bit XP -> 64 bit Vista switch, Windows 7,8, 10....but this damn near broke me. [15200] I'm planning to try Cachy as a dualboot soon and check what the performance loss is. [15201] But I'll have to keep around Windows at least for VR.
+[END R3150]
+
+[R3151 C 2025-07-12 parent=UNSPECIFIED speaker=23]
+BODY:
+[15202] My migration from a year ago: Windows 10 > Windows 11 > Pop_OS > OpenSuse Tumbleweed
+[END R3151]
+
+[R3152 C 2025-07-12 parent=UNSPECIFIED speaker=24]
+BODY:
+[15203] As someone with a 2017 gaming laptop with windows 10, but who doesn't use it for gaming because I have steam deck and switch 2, would it be worth it to change to Linux?
+    
+      [15204] I was using it for work, but I got another one I could use for that. [15205] I mostly use it nowadays for browsing, YouTube, writing and some occasional image editing with GIMP and drawing with Clip Studio.
+[END R3152]
+
+=== THREAD t3_1o71tp1 | root=R1800 ===
+
+[R1800 P 2025-10-15 parent=- speaker=1]
+TITLE: [8827] Its been 3 years since the Linux Daily Driver Challenge
+BODY:
+[8828] Given the change in landscape, userbase and overall community help thats available (not to mention advancements in proton) I would love to see this happen again.
+    
+      [8829] I think they would be suprised in the difference the last 3 years has made.
+[END R1800]
+
+[R1801 C 2025-10-15 parent=MISSING:t1_njkqpsq speaker=2]
+BODY:
+[8830] The Holy Grail.
+    
+      [8831] Though Linux in general has improved so much that I even put them on my Grandfather's old laptop after windows almost nuked it... [8832] Now He is using Linux... [8833] Thank you Microsoft
+[END R1801]
+
+[R1802 C 2025-10-15 parent=MISSING:t1_njkqpsq speaker=3]
+BODY:
+[8834] Probably on the same day as HL3
+[END R1802]
+
+[R1803 C 2025-10-15 parent=MISSING:t1_njkqpsq speaker=4]
+BODY:
+[8835] Steam OS seems like it wouldnt be the best option for a general purpose OS. [8836] It uses an immutable file system which is great for consoles and appliance type devices, but has some downsides such as limiting ways you can obtain software and might  actually create some problems when trying to use it for a general purpose device.
+[END R1803]
+
+[R1804 C 2025-10-15 parent=R1803 speaker=5]
+BODY:
+[8837] I mean, Linus completely wiped his desktop environment that one time, it's probably for the best that he use something immutable. [8838] It's the same reason I do.
+[END R1804]
+
+[R1805 C 2025-10-15 parent=MISSING:t1_njkqpsq speaker=6]
+BODY:
+[8839] Did Valve ever actually claim to be working on this? [8840] It seems rather unlikely Valve is going to come out with a full blown windows competitor as opposed to just something you can install onto your living room computer that essentially runs steam in big picture mode that just so happens to be able to switch to desktop mode.
+    
+      [8841] I find it hard to understand why people think they're just going to come out with a drop in replacement for windows that will let them do everything they can on windows without needing to understand how linux works or functions.
+[END R1805]
+
+[R1806 C 2025-10-15 parent=R1805 speaker=7]
+BODY:
+[8842] I am not sure this counts as a windows replacement, more a windows gaming replacement
+[END R1806]
+
+[R1891 C 2025-10-15 parent=R1806 speaker=6]
+BODY:
+[9280] That's fair but if that's all people wanted, distributions like bazzite already exist and can do everything steamos does on the deck and a lot more with support for a wider array of hardware.
+[END R1891]
+
+[R1807 C 2025-10-17 parent=R1805 speaker=8]
+BODY:
+[8843] Because for most people, everything they do on their computer outside of gaming is in a browser.
+[END R1807]
+
+[R1808 C 2025-10-15 parent=UNSPECIFIED speaker=9]
+BODY:
+[8844] I don't think enough has changed. [8845] Gaming on linux has been "good enough" for a while now, and the one big roadblock, kernel level anti cheat, hasn't been fixed yet.
+    
+      [8846] I'd love to see a new linux challenge but I think this is why we won't be seeing one for a while. [8847] At least Luke has talked a lot about his experience switching to mint on the wan show.
+    
+      [8848] At least it seems like we're getting a video on the original steam machine + another one where they turn it into a modern steamOS device for linus's living room, according to last wan-show.
+[END R1808]
+
+[R1809 C 2025-10-15 parent=MISSING:t1_njlinxc speaker=9]
+BODY:
+[8849] I disagree completely, even if linux was 100% more polished than windowsImho gnome already offers a more polished experience than windows, no one is going to use it if they can't play the latest online game with their friends or run whatever program is necessary for their work.
+    
+      [8850] Like installing software has been easier on linux for decades yet no one cares if the software you use doesn't support linux. [8851] I remember being super impressed when I first used apt coming from windows when every single program has their own updater and installer.
+    
+      [8852] Windows is a pain in the ass in many ways, just look how popular it is to hate on windows in any tech subreddit, yet 99% of the people complaining stick on windows because of the application support.
+[END R1809]
+
+[R1810 C 2025-10-15 parent=UNSPECIFIED speaker=10]
+BODY:
+[8853] I’ve been wanting this too and a Mac one since Linus is liking Mac. [8854] Kinda like the old iSwitched to Mac vids he did 10 years ago. [8855] I actually rewatched those yesterday.
+[END R1810]
+
+[R1811 C 2025-10-15 parent=UNSPECIFIED speaker=11]
+BODY:
+[8856] Luke have said on Wan show that a new Linux challenge would not have enough content to show since the OS has improved a lot recently.
+    
+      [8857] Steam OS would be the best option for a video.
+[END R1811]
+
+[R1812 C 2025-10-15 parent=UNSPECIFIED speaker=12]
+BODY:
+[8858] I think they would be suprised in the difference the last 3 years has made.
+    
+    
+      [8859] In many ways, I feel like they and we would all be surprised in the ways things haven't gotten better.
+[END R1812]
+
+[R1886 C 2025-10-15 parent=MISSING:t1_njlp2bh speaker=4]
+BODY:
+[9255] I'm not sure why anybody would expect them to change this.  [9256] At the end of the day, SteamOS is meant as a console/appliance targeted OS. [9257] If you want something different there's plenty of other Linux distros to choose from.
+    
+      [9258] I'm not sure why Linus expects SteamOS to be some kind of game changer in terms of ease of use.  [9259] Unless he just wants the next Linux Challenge to just be installing it on his living room PC and test it out there, but not trying to switch to Linux for everything.
+[END R1886]
+
+[R1887 C 2025-10-15 parent=MISSING:t1_njmpkhu speaker=13]
+BODY:
+[9260] I don’t know, as someone who is rather average at tech, or just above average, it’s a combination of both things that are keeping me away.
+    
+      [9261] I don’t play all of the newest games, and often don’t get new things until they’re months old. [9262] But not being able to play something new with friends makes me really hesitate, along with my software engineer friend on Linux having way more issues in the same games we’re playing together.
+    
+      [9263] There’s also other software I use that I’d need to run some sort of windows VM to use anyways.
+    
+      [9264] Plus the fact that I know how to use windows, and from the outside, Linux is just more fiddly than I want to think about dealing with. [9265] I’ve got other fiddly hobbies to spend my tinkering time with.
+    
+      [9266] I don’t like windows/microsoft much, but they make the product that works best for my use case.
+[END R1887]
+
+[R1888 C 2025-10-15 parent=MISSING:t1_njmpkhu speaker=9]
+BODY:
+[9267] I can install spotify by opening gnome software, searching spotify and pressing "install". [9268] Or if that's too hard, since I'm using gnome I can just type "spotify" in gnome search and it opens gnome software on spotify's page.
+    
+      [9269] It literally can't be simpler than that. [9270] It's easier than on windows, what if a tech illiterate person googles "spotify" and clicks on a fake site and gets malware?
+    
+      [9271] I am aware there is a bunch of different ways to install software on linux, but the job of your distro is to have sane defaults so the user doesn't have to know about that. [9272] The user doesn't know or care if the package is using flatpak, apt or appimage as long as it works.
+    
+      [9273] I'm not against the idea of a more sandboxed foolproof linux distro for tech illiterate users, but I really don't think that has anything to do with the lack of people switching to linux.
+    
+      [9274] People who are as tech-illiterate as your example always finds a way to fuck up because they have no idea what they are doing. [9275] And like your example, they'll fuck up in windows as well, yet they still use windows because that's the default and that's where all their applications are.
+    
+      [9276] Linux absolutely have things to improve, like exposing more setting into proper user friendly GUI's, or making gnome software faster and actually showing progress so you don't think it has crashed when it's updating, but by far the biggest issue is lack of third party software support.
+[END R1888]
+
+=== THREAD t3_1qmm208 | root=R4963 ===
+
+[R4963 P 2026-01-25 parent=- speaker=1]
+TITLE: [21706] I want to switch to Linux but can't due to the nature of my work using adobe software.
+BODY:
+[21707] My work as a video editor/motion graphics requires me to use adobe's premiere pro and after effects often daily. [21708] That's even besides the fact that I have a 5060ti 16gb which is awful for Linux distros from what I've heard but I am so sick of microslop forcing "innovative ai features" down our throat and I really have been wanting to switch over to Linux for a hot minute. [21709] Is there anyone who works mainly with adobe software here who has had any luck switching over to Linux?
+[END R4963]
+
+[R4964 C 2026-01-25 parent=UNSPECIFIED speaker=2]
+BODY:
+[21710] the best option for you is to dual-boot between workOS and personalOS
+    
+      [21711] edit: "5060ti 16gb which is awful for Linux" its fine just with perf regression, and gonna get better soon.
+[END R4964]
+
+[R4965 C 2026-01-25 parent=R4964 speaker=1]
+BODY:
+[21712] I mean sure but what's the point if I'll just spend the majority of my time on windows anyways. [21713] I just want a smooth Linux experience without having to make a compromise overall
+[END R4965]
+
+[R4966 C 2026-01-25 parent=R4965 speaker=2]
+BODY:
+[21714] well. [21715] then just wait for linux to improve, its happening fast
+[END R4966]
+
+[R4967 C 2026-01-27 parent=UNSPECIFIED speaker=3]
+BODY:
+[21716] Does your employer not provide you with a work computer?  [21717] You shouldn't have to use your personal computer for that.
+    
+      [21718] If you're freelance, I know that having to learn new tools and build a new workflow is daunting, but there are alternatives.  [21719] Take a look at DaVinci Resolve, Blender, or Natron, for a few examples.
+[END R4967]
+
+[R4968 C 2026-01-28 parent=R4967 speaker=1]
+BODY:
+[21720] I am a freelance video editor yes. [21721] Thank you for your advice
+[END R4968]
+
+[R4969 C 2026-01-25 parent=UNSPECIFIED speaker=4]
+BODY:
+[21722] I remember seeing a video from ztt like a few days ago (video might've been older can't remember) about someone successfully getting Adobe software on Linux. [21723] Was a bit of an effort to do it but still was proof of it being functional
+[END R4969]
+
+[R4970 C 2026-01-26 parent=UNSPECIFIED speaker=5]
+BODY:
+[21724] Recent News: https://www.phoronix.com/news/Wine-Staging-11.1
+    
+      [21725] I'm not sure if they managed to get Adobe After Effects working though.
+    
+      [21726] NVIDIA is fine.  [21727] I've been using a 4090 with Fedora KDE for over 2 years.
+    
+      [21728] You just need to know how to set it up properly.
+    
+      [21729] Khronos Group also just merged some changes into the Vulkan spec which was followed by a NVIDIA beta driver release that will support the new Vulkan descriptor extension.
+    
+      [21730] It should address the DX12 performance gap once the other pieces to fall into place.
+    
+      [21731] VKD3D + Wine + Proton updates, etc
+https://www.phoronix.com/news/Wine-Staging-11.1
+[END R4970]
+
+[R4971 C 2026-01-27 parent=MISSING:t1_o1x4fov speaker=1]
+BODY:
+[21732] After effects and premiere pro
+[END R4971]

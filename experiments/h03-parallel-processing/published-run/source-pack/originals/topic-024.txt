@@ -1,0 +1,1686 @@
+
+=== THREAD t3_1qlq3cb | root=R8182 ===
+
+[R8182 P 2026-01-24 parent=- speaker=1]
+TITLE: PayloadCMS in production: Real-world experiences with maintenance and long-term stability?
+BODY:
+Hey everyone,
+    
+      I’m currently evaluating PayloadCMS for a larger project and love the code-first approach. However, before committing, I’d like to hear from those of you who have it running in production for 1+ years.
+    
+      Specifically:
+    
+        
+      
+      Maintenance & Updates: Payload seems to move fast. How painful are updates really? Is it a "bump the version and forget" situation, or are you constantly fixing breaking changes in your config?
+    
+    
+      
+      Daily Ops: How is the performance and stability under load? Does the admin UI hold up when the database gets larger (e.g., 20k+ records)?
+    
+    
+      
+      The "Anti-Case": When should I NOT use Payload? Where did it fail for you or where was the overhead just too much compared to Strapi, Sanity, or even a simple custom backend?
+    
+    
+      
+      I'm looking for the "ugly truth" behind the marketing – is it actually the WordPress-killer for devs, or just a very shiny new toy that’s hard to maintain?
+    
+      Thanks!
+[END R8182]
+
+[R8183 C 2026-01-24 parent=UNSPECIFIED speaker=2]
+BODY:
+i have been running it in prod since last 4 months for a high traffic site:- updates, i don't think there are many regular breaking changes, there was one though, but it was easily fixable- performance and stability is pretty good but during the initial migration of our website from wp to payload, we had some people add content in our payload collection via blocks (we've blocks system) and they did mention once or twice that it was a bit slow and haven't received anything any complaints lately, (our blog posts can get VERY long as well so maybe it was that because of too much lexical content)- i think its very bad with form management, and our site has many forms and it sucks but we have to deal with it for the time being unless a better solution is there, i haven't tried strapi but i have tried sanity for a small project once, i don't think there's much difference in using, and there's also lack of plugins and you have to do SEO yourself as well, migrations are a bit of pain as well but its mainly drizzle so you need to get used to its quirks and learn (using postgres)
+    
+      altho i think its a very promising project, it did help me in many places
+    
+      the blocks feature is a life saver, mkt requested a complete redesign for blog pages and because we had blocks, i was able to change the entire look without much hassle, it would have taken WEEKS if not MONTHS in our old wp website but this happened in like 2-3 days (with the help of AI)
+[END R8183]
+
+[R8184 C 2026-01-24 parent=R8183 speaker=1]
+BODY:
+Thank you for the detailed feedback. It all sounds very promising. We're looking for a CMS for small projects and need a solution where the ongoing costs remain manageable.
+[END R8184]
+
+[R8185 C 2026-01-24 parent=R8183 speaker=3]
+BODY:
+I have been live with it since October, and I was working on it for a few months before that. Even with AI, there was a bit of a learning curve for me, and the migration was a big task.
+    
+      The thing I agree with is the form builder. I haven’t tackled it yet, but I was trying to think of ways to make it better. I definitely need to make a better export capability. I have been able to add some cool input types, like an image select option.
+    
+      I was wondering what your thoughts are?
+[END R8185]
+
+[R8186 C 2026-01-24 parent=UNSPECIFIED speaker=4]
+BODY:
+I’m using it in production for a month for photos heavy car listing website, hosting it at vercel.
+    
+      No major issues so far. Just image uploads to blob and format support needed some custom code.
+    
+      What I really like about payload is everything is heavily code based and customizable. Worst case I can build custom admin pages and use optimized sql queries if standard ones ever become a performance bottleneck. Also, it was acquired by Figma recently which gives a hope it is future safe.
+[END R8186]
+
+[R8187 C 2026-01-24 parent=UNSPECIFIED speaker=5]
+BODY:
+Been using it in a project for a year now. Cant say how it behaves under load but its quite nice. Updates are easy to do. Just dont like the local api, it sucks to work with the depth param and typing then always says null | string | Type - you have to assert values. I‘d prefer to have a graphql local api to use fragments in the components also to not overfetch.. but yeah - no solution is perfect :)
+[END R8187]
+
+[R8188 C 2026-01-27 parent=UNSPECIFIED speaker=6]
+BODY:
+Payload is great. We’ve battle-tested it in production a few times now at our agency and we’re delighted. E-commerce or multilingual B2B website, it’s highly flexible and customizable at the CMS level. A dream for delivery.
+    
+      Earlier, in many headless projects, we used to end up fixing or merging data sources in the frontend code because the CMS was too rigid to handle external integrations. It made us do tricks to not make the frontend messy. Obviously this affected performance and time-to-market.
+    
+      Here you're hitting the database directly and not through an external API layer. Removing that middleman makes a noticeable difference in response times. We haven’t seen the Admin UI blocked with 20k+ records, but your database indexing strategy matters more here than the CMS itself. Payload just lets you do it easier.
+    
+      There’s no such thing like constantly hitting paywalls because of Enterprise features just to get basic conditional fields. Conditional fields in components and custom plugins are free and open. If the feature doesn't exist, we just write a plugin quickly. We even could make use of Payload’s MCP server to bridge some AI gaps. That's a nightmare on closed-source platforms.
+    
+      When not to use it? You can over-engineer yourself into a corner if you’re not disciplined. While the customization is infinite, that flexibility is a double-headed. We had no big problems with maintenance so far but you need to know you update two projects - the frontend and the CMS.
+    
+      Also, while it overally makes deployment a breeze since everything is in most cases one Next.js app, it’s a bit of a trade-off for the content editors. It's no longer a pure Client-side SPA, and the admin transitions can feel a bit less snappy because of the server-side routing there.
+    
+      It’s not a Wordpress killer because Wordpress has its own market as well. But Payload surely is for people who are tired of the hacks required to make platforms like Wordpress do what they actually want.
+[END R8188]
+
+[R8189 C 2026-02-19 parent=UNSPECIFIED speaker=7]
+BODY:
+I don't know why everyone is so positive about payload cms. but for me it really sucks.
+    
+      i add it to an existing project for blogs. from that point am struggling with several issues like:showing  pulling schema from database message infinite,cannot generate type or import maps,cannot connect to Postgres,performance issues and so on.
+    
+      I thought the problem was with my implementation but i saw the similar problems in  github issues
+    
+      can someone explain why everyone love this even when the dx is so terrible?
+[END R8189]
+
+[R8190 C 2026-01-25 parent=UNSPECIFIED speaker=8]
+BODY:
+Added Payload to an existing Next.js site a few months ago. We already have existing tables and site structure. I was impressed with how we were able to mix it into our existing code. We have now enabled our layout, nav, "static pages", routes, redirects, SEO and a bunch of other stuff to be easily updated through Payload without a code deploy.
+[END R8190]
+
+[R8191 C 2026-01-29 parent=UNSPECIFIED speaker=9]
+BODY:
+I’ve built a custom BI platform with it, dealing with tables that have hundreds of thousands of records each.
+    
+      The application involves:
+    
+        
+      
+      a full sync management (21+ api endpoints for complete data extraction, normalization, and validation from a massive fundraising CRM.)
+    
+    
+      
+      plays nice with others (epic collection management allowing seamless wiring up to cube.dev for bi / semantic layer)
+    
+    
+      
+      unlimited custom tools built directly in. I mean, these are entire apps themselves all running in the same app, all thanks to payload as the backbone: custom giving platform (api based giving forms, gift management, and batch processing); full record sync management solution for Mailchimp; data audit tools; call-center like functionality for tracking constituent interactions, etc.
+    
+    
+      
+      The whole thing is built on payload. And that’s just one app. I’ve used it for another app - a completely custom video streaming LMS.
+    
+      If you can dream it, payload can swing it.
+    
+      To make life easier on myself, I’ve developed a few plugins for keeping things easier to maintain across the applications. For example, Better Auth - I had individual implementations that I had to maintain. By refactoring it as a payload plugin instead of standalone implementations, maintenance is consolidated. And so for your question about maintainability? I’ve found that keeping up with payload isn’t a problem- it’s keeping up with how much crazy cool stuff you can do with it that can start to creep :)
+    
+      If you want a taste, you can create an account on my demo site and jump right into a live / managed payload instance with my three plugins running (better auth, puck visual page builder, and my own page-tree monstrosity)  — https://demo.delmaredigital.com/
+    
+      .. and yes, you can use a throw away email to register. I turned off email verification and all that, it’s just required to scope the backend to individual sessions.
+https://demo.delmaredigital.com/
+[END R8191]
+
+[R8192 C 2026-05-15 parent=UNSPECIFIED speaker=10]
+BODY:
+Hey there
+    
+      Swiss agency, on Payload since v3. We started with a handful of projects and ended up specializing entirely on Payload as our core stack. Direct answers to your three questions, with the ugly bits included:
+    
+        
+      
+      Maintenance & Updates
+    
+    
+      
+      Payload moves "fast". That's a feature and a bug. The team ships a lot, and occasionally something we relied on changes or briefly breaks, but they're also one of the most responsive teams we have worked with. Same-day or same-week fixes are the norm, not the exception.
+    
+      In practice: it's not "bump and forget," but it's also nowhere near WordPress plugin hell. We pin versions per project, batch upgrades, and read the changelog. Across multiple production apps the actual time we spend on Payload upgrades is small.
+    
+      2. Daily Ops & Performance
+    
+      No issues at the scale we run (largest collection ~80k records, mixed read/write). Admin UI stays responsive if you index properly and don't shove everything into defaultColumns. The Local API is fast because you're hitting the DB directly, no API layer middleman.
+    
+      Where it gets slower: very wide documents with lots of nested blocks and Lexical content. The editor and live preview can feel sluggish there. Solvable with blocksAsJSON and being thoughtful about field structure.
+    
+      3. The Anti-Case (the actually useful part)
+    
+      Things that aren't great out of the box and where we ended up building our own layer:
+    
+      - Auth: native auth is very basic. Anything beyond email/password (social, magic links, multi-tenant, MFA, passkeys) gets painful fast. We use Better Auth on top, wrapped as our own plugin.- Form Builder Plugin: underpowered for real-world form needs. We mostly build forms outside it.- Lexical: powerful but configuring custom features is more work than it should be.- Job Queue: fine for simple background jobs, not enough for complex orchestration.- i18n: was rough in early v3, mature now but nested-block edge cases still bite if you're not careful.- Enterprise: a lot of "production-grade" features (SSO, AI search, advanced auth) sit behind Enterprise. For solo devs and small projects you'll build these yourself or use community plugins (and those are not as well maintained as for other CMS-Systems).
+    
+      We have developed an internal template that addresses these issues, ensuring that every new project begins with the same robust foundation. This is possible because we have specialised fully in Payload and have the time to invest in it. If you do not, you have to build around it.
+    
+      So in the end: I would pick it again every time for our use cases (web apps, internal tools, React Native backends, content sites, we even manage our entire agency data in it, like a small ERP-System). Best DX of any CMS-as-framework we've used, fewest silos, fastest delivery. Just don't go in expecting everything polished out of the box, budget for a few "we'll build this better ourselves" pieces, and you'll be fine.
+[END R8192]
+
+[R8193 C 2026-01-24 parent=MISSING:t1_o1gw3a9 speaker=1]
+BODY:
+Thanks a lot for the detailed insight! It’s honestly impressive to hear that the team is so responsive to bug reports and feedback-that definitely takes away a lot of the 'maintenance anxiety' I had.
+    
+      Regarding the demo: Thanks for the offer, but I don't need one at the moment. My main goal was to understand where the system hits its limits, as most reviews online are overwhelmingly positive (which is a good sign, of course!).
+    
+      The point about the naming conventions and the Tailwind restriction in the admin UI is exactly the kind of 'real-world' detail I was looking for. It sounds like Payload is incredibly solid if those are the biggest gripes.
+    
+      I’ll keep your offer in mind regarding the architectural patterns once I dive deeper into our complex logic. Thanks again for your time and I hope you get that sticker for your laptop soon! 😂
+[END R8193]
+
+[R8194 C 2026-01-26 parent=MISSING:t1_o1gw3a9 speaker=11]
+BODY:
+Thank you for this detailed feedback!! Before I clicked into this topic my mind raced to "ok who can I ask to go chime in here and say nice things about their production Payload projects"
+    
+      Thanks for using Payload!!
+[END R8194]
+
+[R8360 C 2026-01-24 parent=MISSING:t1_o1h4vh6 speaker=12]
+BODY:
+You just made my day with this post. I gave up in October.
+[END R8360]
+
+=== THREAD t3_1ygwhs1 | root=R5655 ===
+
+[R5655 P 2026-12-09 parent=- speaker=1]
+TITLE: Our OSS DAW is pretty stable now (Synkopa)
+EXTERNAL: https://v.redd.it/5h7n8d9xok6i1
+BODY:
+A month ago, I presented my DAW project here. I got a lot of feedback, and now (1,000 commits later) we have a nice community of people actually using it (including on Linux), so I thought you might want to give it a shot. It is not an FL Studio clone. We do things differently whenever it feels more intuitive. We have a bunch of features like vocal comping, auto master, or free plugin marketplace  (shown on video)- that fl studio just does not have.
+    
+      https://github.com/miskibin/synkopa
+[END R5655]
+
+[R5656 C 2026-12-09 parent=UNSPECIFIED speaker=2]
+BODY:
+"Our" as in "mine and Claude''s"? Come on man. If you truly care about OSS music technology, stop wasting other people's time with vibe-coded garbage.
+    
+      Let me guess.. when v1.0 is released (possibly in a day or two from now at this pace, right?), it will be instant abandonware. Right?
+[END R5656]
+
+[R5657 C 2026-12-09 parent=R5656 speaker=1]
+BODY:
+Maybe try it out before hating; you didn't even check the contributors. Yes, we use AI to help write code. No, we don't use it to generate ideas. Every button has a specific place and function designed by us, usually discussed in our Discord. I also hand-picked the samples, presets, and sounds. To me, "vibe coding" means blindly asking AI to do stuff and accepting it without properly testing it. That's a completely different thing from what we're doing here. As long as it works well and the interface seems thought through, I think it will benefit community
+[END R5657]
+
+[R5658 C 2026-12-10 parent=R5657 speaker=2]
+BODY:
+Maybe try it out before hating
+    
+    
+      You see, even in the pre-LLM era i wouldn't blindly trust a FOSS project just because it's FOSS. The decision to run such a piece of software would be informed by analyzing the maintainers profile as well as the contributors (if any), community reviews, repo maintenance status, repo age, and in some cases (depending on my time and energy) some parts of the code itself. Sadly, this process no longer fits the post-LLM FOSS landscape. How are we supposed to decide if we should trust a project such as yours? More specifically, a supposedly full-featured and "pretty stable" DAW that didn't exist 3 months ago? Which leads us to:
+    
+      
+      you didn't even check the contributors
+    
+    
+      I did. It's mostly you, Claude and some other dude. There's also some insignificant number of early contributos made by nearly all the coding assistants on the planet, which leads me to conclude that you were still trying things out (and please excuse me: not the right things to "try" at such a stage of development).
+    
+      We can also see that Claude mysteriously lost interest in your project at some point in the last 2 weeks of November, which coincided with a spike in contribution activity from you. Maybe this is when you learned how to use Claude Code without the Github Connector?
+    
+      So:A: You're actually developing it yourself (maybe with limited help from AI when it makes sense. because it really does help ! ). This is obviously not the case given the number of daily commits and their respective amount of code changes and edited files. It is humanly impossible to do that amount of work in such a short period of time.
+    
+      B: You are using Claude to generate code but you never allow it to commit in an unattended fashion. Meaning you always review Claude's output before comitting, whic is a very problematic scenario for at least 2 reasons:
+    
+        
+      
+      Just like scenario A, it would be humanly impossible to do this amount of work in such a short period of time. As a matter of fact, reviewing code can take more time than actually writing it.
+    
+    
+      
+      If we assume that such a thing could indeed be accomplished by a single human, then, judging by the visible display of pretty bad coding practices, things would point straight at you as a developer.
+    
+    
+      
+      My conclusion is that yes, this 100% follows the definition of "vibe-coding": So why would i be interested in trying? Why should i take it seriously if the core maintainer does not?
+    
+      And finally:
+    
+      
+      I think it will benefit community
+    
+    
+      No dude. It will not. It will just add to the smog that is now engulfing the FOSS landscape while making serious devs increasingly invisible, which will eventually result in more and more of them losing interest in their projects until all there is is fucking smog.
+[END R5658]
+
+[R5786 C 2026-12-10 parent=R5658 speaker=1]
+BODY:
+I was too quick to say “try it before hating.” Your point about trust is fair, and honestly, I miss the pre-LLM days too.
+    
+      Before LLMs, I built Sejm Stats, an open-source site for exploring Polish parliamentary data. People found it useful and donated enough that I could make a living doing work I loved. Back then, someone could look through my GitHub and get a decent sense of what I’d built and what I knew how to do. Then sites like mine started popping up with made-up data, and from what I saw, people stopped trusting mine too. It sucks that the work I put into it didn’t change, but how people saw it did.
+    
+      I liked writing software more back then. What makes me sad now is that it feels like if you don’t use LLMs, you fall behind, even if you’d rather build things the old way. And yes, I use them a lot for Synkopa. I tried building a DAW before LLMs and spent a week on an EQ. I had more fun coding it that way, but working in my spare time, I don’t think I’d have gotten to a DAW I could actually make music with.
+    
+      Now I make beats in Synkopa every day and enjoy it more than I did in FL Studio. A few people on my Discord use it to make music too. That’s why I think it’s worth building. It’s still a young project, and it’s fair if you’d rather see how it holds up before trying it.
+[END R5786]
+
+[R5787 C 2026-12-10 parent=R5658 speaker=3]
+BODY:
+Thank you for this detailed analysis. OP thought they could hide their vibe coding and got caught, plain and simepl.
+    
+      I really can't wait for all of these vibe coded projects to fade into the background.
+[END R5787]
+
+[R5659 C 2026-12-09 parent=R5657 speaker=4]
+BODY:
+Hi, how are you? I just downloaded it and I love it. I’d humbly like to ask if you could add highlighted notes to the piano roll? I’m using an M-Audio Axiom 61 MIDI keyboard, which isn’t even recognized in other DAWs but works in Synkopa. Thank you so much for your work.
+[END R5659]
+
+[R5660 C 2026-12-11 parent=R5657 speaker=5]
+BODY:
+I need help. I already installed it twice but it does not launch. I click on the exe it loads for a moment then nothing. I am on Windows 10.
+[END R5660]
+
+[R5661 C 2026-12-09 parent=R5656 speaker=6]
+BODY:
+Y tú qué ganas? Déjalo crear y contribuir. Hace 8 meses no había software libre tan centrado en User X como ahora.
+[END R5661]
+
+[R5662 C 2026-12-09 parent=UNSPECIFIED speaker=7]
+BODY:
+tbh I got no idea how to react on projects like that anymore. It's a bit sad to see them getting bashed and rejected, cause I still want to believe that stuff like that is done out of love for the music and the tech, but that's all the positive I have, the benefit of the doubt. The truth is that I trust pre LLM FOSS much much more than anything post LLM era. Imo FOSS flowers when people start to focus on certain projects, that's when great ideas are getting born. That focus is today as scattered as never before and that is absolutely meaningless, because no one trusts all those low effort attempts. The repo is a month old and the DAW is pretty stable now doesn't sound that stable to be trusted, hope you have fun with it though.
+[END R5662]
+
+[R5663 C 2026-12-09 parent=R5662 speaker=3]
+BODY:
+Exactly! If it's still "stable" in two years then maybe I'll give it a go.
+    
+      As a compariosn, Zrhythm started in 2020/2019 and still isn't stable. It's developer has started to use some AI now but I still trust it more than every other new AI DAW because at least it's had that time to mature, be thoroughly tested by humans and have a community form around it.
+[END R5663]
+
+[R5664 C 2026-12-09 parent=UNSPECIFIED speaker=8]
+BODY:
+Unfortunately, with today's choices, "pretty stable" is simply not enough anymore.
+[END R5664]
+
+[R5665 C 2026-12-09 parent=UNSPECIFIED speaker=9]
+BODY:
+Boy… The software landscape sure has become incredibly confusing lately, huh. Look, I’m all for a FL Studio for Linux, but how are there now two? And why are they so much alike? And there’s people fighting about which dupe is the best? This is all so confusing.
+[END R5665]
+
+[R5666 C 2026-12-09 parent=R5665 speaker=3]
+BODY:
+but how are there now two?
+    
+    
+      The barrier to building stuff is now so low that all you need is some AI credits
+    
+      
+      And why are they so much alike? And there’s people fighting about which dupe is the best?
+    
+    
+      None of these people are actual developers. They just want a free version of something which took 20 years to create. They trust what their llm tells them instead of learning what actual software development means.
+[END R5666]
+
+[R5667 C 2026-12-10 parent=UNSPECIFIED speaker=10]
+BODY:
+Ignore the haters. Thanks for making Synkopa, and thanks for making Linux a first-class citizen, not an afterthought. I'm thrilled to have more OSS tools in the toolkit to consider when making music on Linux, and I don't care who, or what, built them.
+[END R5667]
+
+[R5668 C 2026-12-09 parent=UNSPECIFIED speaker=11]
+BODY:
+maybe just contribute to lynx share for once
+[END R5668]
+
+[R5669 C 2026-12-09 parent=R5668 speaker=1]
+BODY:
+For my personal liking  they are trying to copy FL Studio too much.
+[END R5669]
+
+[R5670 C 2026-12-09 parent=R5669 speaker=11]
+BODY:
+you're saying that with a fucking fl studio lookalike?
+[END R5670]
+
+=== THREAD t3_1yh1gyc | root=R6053 ===
+
+[R6053 P 2026-12-09 parent=- speaker=1]
+TITLE: The Music Player Paradox – Towards an Age of Disposable Software
+BODY:
+The GNOME environment is by no means shy of applications to play audio on the desktop. On the contrary, music players keep popping up like mushrooms in the fall. And yet I have never found an application that fits my needs, although they are very basic:
+    
+        
+      
+      GTK4 beauty
+    
+    
+      
+      A left pane with a folder tree view (giving me the option to set default root folders).
+    
+    
+      
+      A middle pane with a playlist showing title, artist, etc. in columns.
+    
+    
+      
+      Fading in and out on pause and stop.
+    
+    
+      
+      An optional right pane showing cover art and artist information from Wikipedia, if available.
+    
+    
+      
+      Although there are other nice-to-have features, this is basically what I have always wanted. Back in my Windows years, Winamp and later foobar2000 gave me exactly this. On Linux, I used DeaDBeeF, but it really looks like something from the 2000s, has no GTK4 interface at all and isn't available as a Flatpak.
+    
+      When I switched from Debian to Fedora a year ago, I realized there wasn't an RPM package of DeaDBeeF. I never really felt like installing it manually and setting up a desktop file, so I just kept trying out every new GTK4 music app that popped up. But strangely, I never got lucky.
+    
+      Fine, apparently I am the only user who thinks he needs such an application.
+    
+      Today, then, I had some Claude Code tokens about to expire, so I thought to myself: let Claude find the right player for you.
+    
+      
+      There isn't really a shortage of GTK4 media players, but there is none that fulfills my needs: a simple two- or three-column player with a folder pane on the left, where you can browse preset folders as a tree and add their content to a middle pane, which holds a playlist with a column view showing the selected titles, playing them in their order and giving you the option to reorder them; optionally, a right pane showing artist info, maybe from Wikipedia if available, and also the album cover if available. It should fade in and out on pause and stop, have native PipeWire integration, and play all important audio formats. A little bit like DeaDBeeF, but GTK4-ish. And maybe with some beautiful effects concerning the window decoration while playing.
+    
+     
+      
+      
+    
+      
+    
+      I wanted Claude to start searching through the never-ending catalogues of GTK4 music players. But Claude took this as a request to develop one instead and got to work without asking for clarification. While I was occupied with some real work, I was interrupted by my machine playing seemingly random snippets of music from my MP3 library. Unfortunately, Claude seems to like the fucking Eagles!
+    
+      And all of a sudden, this window opened:
+     
+      
+      
+    
+      The music player I always wanted but never got!
+    
+      This is exactly the music player I have always wanted but never got, implemented in GTK4 and Python. It took Claude 12 minutes to build and cost me about 80k tokens.
+    
+      Is this good software? I don't know because I didn't bother to browse the code, and I don't give a damn whether it is good software in the conventional sense. It is good software because it does exactly what I want it to do. It plays my digital music collection gaplessly, it starts up in a heartbeat, and it looks modern yet classic.
+    
+      On the other hand, it is just a piece of scrap. I will not publish its repository or try to onboard anybody else. Why would I? I did not put much effort into it, and anybody with a coding agent at their disposal could build their own music app in a heartbeat.
+    »Shut the f** up Donny!«
+      But why the heck am I telling you all this? This is nothing to be proud of. Ain't I, by making a big deal out of this, behaving like a child who is proud of the castle he built in his little sandbox?
+    
+      Yes! Exactly! But that is my whole point! Building software for your everyday tasks is now even less difficult than creating a decent spreadsheet was three years ago.
+    
+      And this means nothing less than that end user software! People will eventually just tell an agent what they need, and the agent will come up with some code to give the user exactly what they asked for as a disposable peace of software. As a matter of facts the meaning of user interfaces in a classical sense is about to change in a more  radically way than the replacement of a console as default user interface by a graphical UI changed the way users interacted with machines.
+    Conclusion
+      We as free software activists need to get ahead of this development. We need to think of a way how to invest the incredible amount of talent and experience of all developers which helped to make Gnome to the worlds best Desktop against the odds by competing with the most powerfull software companies.
+    
+      So lets stop fighting disposable software and agent coding. Lets try to find ways to use it as means for our goals!
+    
+      And this means nothing less than a fundamental change in the nature of end-user software, yes, I would even ague that in its classical sense it's coming to it's end. We are accustomed to thinking of applications as more or less sophisticated products: pieces of software developed in advance for an anticipated group of users. But what happens when developing an application for one particular user becomes cheaper than finding, learning and adapting an existing one?
+    
+      The introduction of the graphical user interface changed the way we interacted with software. Agentic software development might bring about an even more radical change: it allows us to question whether the software we interact with needs to have been designed in advance at all.
+    
+      But there is a very important point here. The disposable music player would not have been possible without decades of decidedly non-disposable work. Linux, GTK, PipeWire, Python and countless libraries are the result of an enormous collective intellectual effort. Claude did not replace that effort. It made it accessible in an entirely new way.
+    
+      And this is where I think we, as free software activists, need to get ahead of the development. Perhaps an increasing part of our work should consist not in building applications for users, but in building the technological infrastructure that allows users to create their own applications.
+    
+      The question is not whether disposable software is good or bad. The question is whether the means of producing it will be free, and whether users will remain in control of the software they create.
+    
+      So let's stop fighting the idea of disposable software and agentic coding. Let's find ways to make them serve the very goals the free software movement has pursued all along!
+    
+      Now vote me down!
+[END R6053]
+
+[R6054 C 2026-12-09 parent=UNSPECIFIED speaker=2]
+BODY:
+Thank you for your submission.
+    
+      You too can support GNOME! Become a Friend of GNOME and contribute to keeping our project going!
+    
+      I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.
+https://donate.gnome.org
+/message/compose/?to=/r/gnome
+[END R6054]
+
+[R6055 C 2026-12-09 parent=UNSPECIFIED speaker=3]
+BODY:
+I'm not going to say you're the only user who thinks they needs such an application‚ but I'm confident thn amount of users who need it is low
+[END R6055]
+
+[R6056 C 2026-12-09 parent=R6055 speaker=1]
+BODY:
+Absolutely! This my whole point! This is a peace of software highly personalized to my needs. It's not of common interest. But the way it was accidentally created tells something about the future.
+[END R6056]
+
+[R6057 C 2026-12-09 parent=UNSPECIFIED speaker=4]
+BODY:
+i honestly don't think you're a real person.
+[END R6057]
+
+[R6058 C 2026-12-09 parent=R6057 speaker=1]
+BODY:
+Why do you think that?
+[END R6058]
+
+[R6059 C 2026-12-10 parent=R6058 speaker=4]
+BODY:
+private account, llm writing style, defending a product of billion dollar corpos despite being a "peasant". no actual person does that. train your llm to act more human.
+[END R6059]
+
+[R6272 C 2026-12-10 parent=R6059 speaker=1]
+BODY:
+Train you brain to detect real LLM. The text was written without LLM. An I am not defending a million dollar product. Open models will be soon also be capable to code as good as commercial models do today. The costs of infrastructure needed to host them and the resources the models will need to operate will drastically fall.
+[END R6272]
+
+[R6060 C 2026-12-10 parent=R6057 speaker=5]
+BODY:
+Still better than being an Eagles fan tbh.
+[END R6060]
+
+[R6061 C 2026-12-09 parent=R6057 speaker=6]
+BODY:
+lmao
+[END R6061]
+
+[R6062 C 2026-12-09 parent=UNSPECIFIED speaker=7]
+BODY:
+This is part of why I vibecoded my own music player. I couldn't find a GNOME music player that looked and felt the way I wanted, so I made a mock up first, and then let the agent code it. So far in my development, I've made 33 versions and counting, bug fixing, optimisation and all. FWIW I actually DO care whether what I've made is good or bad, has bugs, is designed well, should run faster etc but thats because I'm a perfectionist, have studied several languages at university and have several decades of a career in technology. Vibecoded software is fine, as long as its maintained, and the person creating it genuinely puts effort into making it a good tool instead of messy slop. Yes I've shared my repository, but I don't care whether other people like it. Ultimately it gives me what I want in a music player whilst integrating into the GNOME experience seamlessly. Having said all this, I love what AI is doing for FOSS, and I feel its a very positive and powerful effect.
+[END R6062]
+
+[R6063 C 2026-12-10 parent=UNSPECIFIED speaker=8]
+BODY:
+"Tenemos que pensar cómo aprovechar la increíble cantidad de talento y experiencia de todos los desarrolladores que ayudaron a hacer de GNOME el mejor escritorio del mundo contra todo pronóstico, compitiendo con las empresas de software más poderosas"...  En serio te crees eso? 😂
+[END R6063]
+
+=== THREAD t3_1xd1ftj | root=R5568 ===
+
+[R5568 P 2026-10-23 parent=- speaker=1]
+TITLE: You’re not watching Adobe die. You’re watching your own salary die, and you’re clapping
+BODY:
+TL;DR: Decades of FOSS conditioning taught devs to cheer for everything aimed against their own paycheck. First it was giving away their code for free, now it’s celebrating AI clones of Photoshop. The sinking ship isn’t Adobe: it’s the economic value of programming labor, and the penguin crowd is cheering from the same deck.
+     
+      
+      
+    
+      The water doesn’t care which cabin you’re in.
+    
+      Technological progress may be inevitable, and there may be excellent reasons to welcome many of its benefits. But programmers should at least recognize what they’re applauding. Celebrating cheaper software is one thing. Celebrating the growing replaceability of the people who build it is quite another.
+    
+      The internet is celebrating. AI-assisted developers are recreating Photoshop, Illustrator, Microsoft Office and other massive applications. Classic games are being decompiled and ported to new platforms at unprecedented speed. Reddit and Hacker News are overflowing with excitement, and some are already proclaiming the beginning of the end for companies like Adobe. But there’s something deeply ironic about this celebration: many of the people clapping are programmers themselves. And a suspicious number of them are the same crowd that spent decades evangelizing free software, that is, giving away the product of their own trade and calling it a virtue.
+    
+      What exactly are they celebrating? That software which used to require years of development and entire engineering teams can now be reproduced with a fraction of the human effort? Because that’s not just a threat to Adobe or Microsoft. It’s a threat to the economic value of software development itself. Every advance that makes programming dramatically cheaper also erodes the scarcity of the skills programmers charge for. And nobody gets paid well for something that stopped being scarce.
+    
+      Think about who actually loses here. Microsoft and Adobe are enormous corporations with established brands, distribution channels, enterprise contracts, intellectual property and billions in resources. They can adopt the exact same AI technologies, reorganize their businesses, cut engineering costs and remain enormously profitable. Their shareholders and executives have options. Their programmers, whose only economic asset is their ability to build software, do not. Capital adapts; a trade doesn’t.
+    
+      It wouldn’t be the first time. When phototypesetting and then computers reached the newspapers, linotype operators, a skilled, well-paid trade with decades of training and professional pride, disappeared within a single generation. The newspapers didn’t disappear with them: they kept the brand, the readers, the distribution and the ad money, and went on to their most profitable decades ever while the composing rooms emptied out. Same thing with telephone operators when switchboards were automated: the phone companies came out bigger than ever; the job simply ceased to exist. The pattern always repeats: when a technology makes a job cheaper, accumulated capital absorbs the blow and retools. The worker, whose only capital was the trade itself, has nothing to retool with at the same speed.
+    
+      Now imagine a company that used to need two hundred developers to build and maintain a complex application, and thanks to AI achieves comparable results with twenty. The company can become MORE profitable than before while employing a fraction of the people. Then imagine that same transformation repeated across thousands of companies at once.
+    
+      Until recently there was a standard consolation for that scenario: the Jevons paradox. “We’ve seen this before”, the argument went. Compilers, high-level languages, frameworks: every time programming got cheaper, demand for software grew and there were more programmers, not fewer.
+    
+      Funny thing is, almost nobody recites that consolation with conviction anymore, because the daily data contradicts it to its face. Companies stopped hiring at the base. Stanford’s “Canaries in the Coal Mine” study found that employment for software developers aged 22 to 25 fell nearly 20% from its late-2022 peak. And according to SignalFire’s talent report, new-grad hiring at the fifteen biggest tech firms dropped 25% in a single year. The first victims were the juniors. An industry that stops hiring juniors is a profession that decided to have no successors: the extinction isn’t announced, it’s deferred.
+    
+      But maybe the most telling data point isn’t a number. It’s the mood. Every previous wave of cheapening was greeted by programmers with plain enthusiasm. This one produces something stranger: the same programmer celebrates the Photoshop clone in one tab and scrolls through hiring-freeze threads with a knot in his stomach in the other. Joy about one thing, fear about the other, without noticing they are the same thing. And the fear of the people on the inside IS market information: when not even the theoretical beneficiaries of the paradox believe in it anymore, it’s because they’ve already seen the hiring spreadsheet. Besides, AI doesn’t even need to replace every programmer to sink everyone’s salary: wages are set at the margin, and a surplus fraction is enough.
+    
+      So here’s the thought experiment. Every programmer celebrating the Photoshop clone should be asked: would you cheer the same way if tomorrow someone cloned, with AI and in a few weeks, the system your company pays you to build? The ERP, the financial platform, the internal software that justifies your paycheck? Doubtful. And yet it’s exactly the same phenomenon, just a few places further back in line. The wave isn’t going to stop at Photoshop, Word or retro games: sooner or later it will reach the software that today’s enthusiastic spectators are paid to build.
+    
+      Yes, there’s the argument that cheaper software benefits consumers and weakens monopolies. Perfectly reasonable. But what benefits software consumers does not necessarily benefit the people who produce software. Those are two different economic interests. Breaking Adobe’s grip may be good for users; making human programming labor less necessary is not automatically good for people who make a living programming.
+    
+      So why can’t so many programmers see something this obvious? Partly because of a disconnect cultivated for decades: the disconnect between the elementary fact that something has to be profitable for someone to get paid for it, and a culture that taught them that software “wants to be free”, that giving away your own work is a virtue, and that charging for code is almost in bad taste. (And spare me the “free as in freedom, not free as in beer” catechism: when the license guarantees the very first customer the right to redistribute unlimited copies, the market price converges to zero all by itself. The freedom is precisely what makes it gratis.)
+    
+      And this isn’t even the first time that culture has destroyed programmers’ own profitability. Every time a given-away alternative appeared in a market segment, charging for software in that segment became very difficult or nearly impossible: it happened with servers, with databases, with browsers, with entire categories that used to sustain companies, products and salaries. And every time, programmers cheered. They cheer, with remarkable consistency, for everything aimed against their own interests.
+    
+      They normalized something unthinkable in any other profession: thousands of professionals giving away the product of their work, maintaining it for free in their spare time, and celebrating every tool that makes it more dispensable. No lawyer publishes his briefs for anyone to reuse for free. No architect gives away her blueprints and applauds the program that designs buildings on its own. Seen this way, the celebration of the Photoshop clone isn’t an anomaly: it’s the latest chapter in a decades-long tradition of applauding your own devaluation. AI didn’t start the pattern; it’s just carrying it to its logical conclusion. And that blindness, learned and celebrated, is now costing a fortune: there are people out there applauding their own replacement, convinced it’s a moral victory.
+    
+      It’s like watching a ship sink. You notice water flooding the cabins on the other side and, instead of realizing you’re on the same ship, you start cheering. You don’t like the people over there, so their misfortune feels like your victory. But the water doesn’t care which cabin you’re in. The sinking ship isn’t Adobe or Microsoft. It’s the economic value of human programming labor. And being on the other side of the ship doesn’t make you any safer.
+    
+      So I’ll ask again, this time for real: if tomorrow someone AI-cloned the internal system YOUR company pays you to build, would you still cheer? Because that’s the only difference between you and Adobe: your place in line.
+[END R5568]
+
+[R5569 C 2026-10-23 parent=UNSPECIFIED speaker=2]
+BODY:
+funny lol
+https://preview.redd.it/youre-not-watching-adobe-die-youre-watching-your-own-salary-v0-t8ni9bgev4xh1.png?width=478&format=png&auto=webp&s=6974822df03fb5782ffd5d428da4f3c92fd36596
+[END R5569]
+
+[R5570 C 2026-10-23 parent=R5569 speaker=3]
+BODY:
+Searching for free and open sores.
+[END R5570]
+
+[R5571 C 2026-10-23 parent=UNSPECIFIED speaker=4]
+BODY:
+This post is a truism, the reason Claude code and gen ai is taking sw dev jobs is because everyone gave their code away for free 
+    
+      The Linux community is one mass experiment of collective delusion, instead of coming together and building a commercially viable desktop alternative, they built fragments of fragments of many more fragments of software
+[END R5571]
+
+[R5572 C 2026-10-23 parent=UNSPECIFIED speaker=5]
+BODY:
+You know what? Today's tech community reminds me of rowdy boys: they find happiness in wrecking things and pushing down others.
+    
+      Funnily enough, we aren't in dire need for alternatives to things like Adobe or Office; plenty good ones existed before people started vibecoding one. Affinity, Photopea, Cavalry, Davinci, WPS, OnlyOffice, Google Docs, Canva, just to name a few, and I do use many of them.
+    
+      The same Microsloppers & Clippy sheeps who bash Copilot at every turn and have been parroting the "eww Windows 11 is vibecoded" misinformation are now celebrating literal 100% AI-written software that fits the textbook definition of Vibecoded.
+    
+      But I guess people of today are easily manipulated. As long as it gives them the opportunity to tore others down and make a mess, they'll be happy. Just slap "we're burning the big bad guys with this one!" and they'll blindly cheer.
+https://i.redd.it/pmlgainyp4xh1.gif
+[END R5572]
+
+[R5573 C 2026-10-23 parent=R5572 speaker=6]
+BODY:
+“ewwwww AI slop evil”
+    
+      Reddit:
+https://external-preview.redd.it/UoqgWPSdbe6dbiX3ZE6q1uLipR2VWl6oKMpm4cCbj4o.gif?auto=webp&s=611718057d912d0b4a3abeb80e28651fae220625
+[END R5573]
+
+[R5574 C 2026-10-25 parent=R5573 speaker=7]
+BODY:
+Martin Luther King quote about judging fits tech.
+[END R5574]
+
+[R5575 C 2026-10-23 parent=UNSPECIFIED speaker=3]
+BODY:
+I think  part of this is really awesome like games running on other platforms.
+[END R5575]
+
+[R5576 C 2026-10-23 parent=UNSPECIFIED speaker=8]
+BODY:
+Adobe is nowhere close to dying lmao
+[END R5576]
+
+[R5577 C 2026-10-24 parent=R5576 speaker=9]
+BODY:
+and ArtCraft slop is nowhere close to remotely working XD
+[END R5577]
+
+[R5578 C 2026-10-23 parent=UNSPECIFIED speaker=10]
+BODY:
+Most Linux users are socialists, just saying
+[END R5578]
+
+[R5579 C 2026-10-24 parent=R5578 speaker=7]
+BODY:
+The US has this facade of right vs left knowing people stick with the propdanda of their choice while a genocidal religion butt rapes us all and keeps the sides balanced for max distration from them.
+[END R5579]
+
+[R5580 C 2026-10-23 parent=UNSPECIFIED speaker=11]
+BODY:
+The irony of people who bemoaned these companies replacing things with ai just to celebrate when it happens in their “favor” is quite palpable. You captured that pretty well here
+[END R5580]
+
+[R5581 C 2026-10-23 parent=UNSPECIFIED speaker=12]
+BODY:
+You raise a good point and it's worrisome. Thanks for adding to my worries.
+[END R5581]
+
+[R5582 C 2026-10-23 parent=UNSPECIFIED speaker=13]
+BODY:
+AI clone of Photoshop is not that good. And I’m not even a hardcore user. There is a reason why Photoshop is the industry standard.
+[END R5582]
+
+[R5583 C 2026-10-23 parent=UNSPECIFIED speaker=7]
+BODY:
+Being in tech has always meant 'adapting and evolving'. Adobe still has more experience and won't disappear overnight but they do need to project the future and adapt. Not just anyone is going to be capable of vibe coding anything competent for a while.
+[END R5583]
+
+[R5584 C 2026-10-23 parent=UNSPECIFIED speaker=14]
+BODY:
+As a programmer: yes, our understanding of markets is quite limited. That was a good explanation.
+    
+      As someone who doesn't work at adobe, I don't actually care for their programmers potentially facing risks. Likewise, i wouldn't know how to do pixel by pixel image manipulation. I do other stuff.
+    
+      Finally, the open source slop stuff still has to be maintained. AI tokens still have to be spent.
+[END R5584]
+
+[R5585 C 2026-10-23 parent=UNSPECIFIED speaker=15]
+BODY:
+I guess this is agi singularity that scientist was about
+[END R5585]
+
+=== THREAD t3_1yj5muj | root=R5416 ===
+
+[R5416 P 2026-12-12 parent=- speaker=1]
+TITLE: The future of CAD drafters & planners
+BODY:
+Recently, I tried out some AI CAD tools and honestly, I was blown away.
+    
+      From a single PDF, it generated a fairly complex part in SolidWorks and built it cleanly. Every feature was properly named and organized into folders. It wasn't a messy mesh or garbage geometry . It actually made sense.
+    
+      Right now, I’m basically training it on my job: how to read prints, our shop’s machine capabilities, how to make drawings, generate DXFs, create 2D layouts, and even put together specs.
+    
+      We are really here boys. Things are moving fast, and I’m starting to wonder if I should go back to a hands-on mechanic job.
+    
+      I’m not saying the role disappears overnight. But work that used to take a team of 5 people might only take 1 person..
+[END R5416]
+
+[R5417 C 2026-12-12 parent=UNSPECIFIED speaker=2]
+BODY:
+What AI cad tools did you use?
+[END R5417]
+
+[R5418 C 2026-12-12 parent=R5417 speaker=1]
+BODY:
+Adam new
+[END R5418]
+
+[R5419 C 2026-12-12 parent=UNSPECIFIED speaker=3]
+BODY:
+Weekly reminder that converting 2D drawings to 3D CAD is not engineering.
+[END R5419]
+
+[R5420 C 2026-12-12 parent=R5419 speaker=4]
+BODY:
+how's it not?
+[END R5420]
+
+[R5421 C 2026-12-12 parent=R5420 speaker=5]
+BODY:
+Because you're drawing, not designing. You're not running calcs or GD&T, you're taking someone else's design and making easier for people to see.
+[END R5421]
+
+[R5586 C 2026-12-12 parent=R5421 speaker=6]
+BODY:
+And coding is not whole information technology, but 70% of people were doing that.
+[END R5586]
+
+[R5587 C 2026-12-12 parent=R5421 speaker=4]
+BODY:
+ok i guess. disagree but yall seem passionate about this being true
+[END R5587]
+
+[R5422 C 2026-12-12 parent=R5420 speaker=7]
+BODY:
+Because you need no actual insight into the how or why or what of the part to convert 2D to 3D. CAD is a sometimes useful skill but in many places isn't even handled by engineers. It is handed off to lower paid non-degreed designers.
+[END R5422]
+
+[R5567 C 2026-12-12 parent=R5422 speaker=4]
+BODY:
+you can apply that logic to so many engineering tasks and say they aren't engineering. engineering is made up of a lot. everything isn't always a fresh & original idea. sometimes it's just being able to implement existing ideas accurately and quickly
+[END R5567]
+
+[R5423 C 2026-12-12 parent=R5420 speaker=8]
+BODY:
+Because there's no engineering required, like typing up someone elses handwritten manuscript does not make you an author.
+    
+      In any case it's becoming an obsolete skill because traceparts, 3dfindit, McMaster Carr, 3Dcontentcentral, Misumi etc etc have hundreds of millions of models between them.
+    
+      Hell, even my small local pipe fitting supplier provides CAD models of their inventory now.
+    
+      If a drawing exists then the engineering was already done, and if it was made in the past 20 years or so a model probably already exists too, you just need to find it or ask for it.
+    
+      Sure there are still instances where you can't find it and getting AI to make it for you might do it quicker (so you'll have more time to do actual engineering).
+[END R5423]
+
+[R5424 C 2026-12-12 parent=UNSPECIFIED speaker=9]
+BODY:
+Making a CAD model was never the hard part. Making a product that fits together and functions as intended is. Then you have to convey that information to the machine shop and floor in a way that it's interpreted the same way every time.
+    
+      I pray to God it gets good enough to take away drafting. I would have so much time actually fixing problems.
+    
+      EDIT:
+    
+      To add onto this, think how awesome it would be to have the AI maintain all of the standards and bring over old drawings to modern engineering standards.
+    
+      I wouldn't have to deal with old cranky assholes who blame their CAD software instead of realizing they have too much ego to just admit they don't know how to use it. I could just pass their bullshit through the AI and everything would actually have correct properties.
+    
+      PLEASE AI OVERLORDS FREE ME FROM THE BULLSHIT WORK.
+[END R5424]
+
+[R5425 C 2026-12-12 parent=R5424 speaker=3]
+BODY:
+We had our chance for DECADES to completely remove drafting with MBD or whatever acronym is in vogue these days, for some reason people just seemed to like the smell of paper and gd&t vomit.
+[END R5425]
+
+[R5426 C 2026-12-12 parent=R5425 speaker=9]
+BODY:
+I looked into MBD, but that was basically drafting on the 3D model no? You tolerance features, add GD&T, Datums, etc.?
+    
+      EDIT: I guess I could see that fitting into the workflow of the design process a lot better. I often design things with Datums and machine operations in mind. I could literally just call that out as I'm going.
+[END R5426]
+
+[R5427 C 2026-12-12 parent=R5424 speaker=10]
+BODY:
+Making a CAD model was never the hard part.
+    
+      Depends on the model… I’d like to see AI try creating parts off of complex alias surfaces in Creo.
+[END R5427]
+
+[R5428 C 2026-12-12 parent=UNSPECIFIED speaker=11]
+BODY:
+Get back to me when it can create full assemblies for things that don't exist yet.  And have never existed.  With no blueprints to use or even sketches to go by.
+    
+      Converting drawings to a 3D model has never and will never be engineering.
+[END R5428]
+
+[R5429 C 2026-12-12 parent=R5428 speaker=12]
+BODY:
+It also seems that no one has realized that trying to translate or describe complex 3D geometry, interfaces, motion, dfm, and design intent into a written language or series of commands is even more of a monumental task than the computation alone. Mechanical systems are NOT defined by concise written language and logic.
+[END R5429]
+
+[R5430 C 2026-12-12 parent=R5429 speaker=11]
+BODY:
+A picture is a thousand words.
+[END R5430]
+
+[R5431 C 2026-12-12 parent=UNSPECIFIED speaker=13]
+BODY:
+What's the name of this tool? And is there a 3D to 2D counterpart?
+[END R5431]
+
+[R5432 C 2026-12-12 parent=UNSPECIFIED speaker=14]
+BODY:
+It’s worse the other way around.  I was at a demonstration where SW was showing off they chat bot. “Design me a water tower in Iowa, 60’ high, 30k gallons.  It created a model and referenced building codes and creating drawings.  Dangerous.
+[END R5432]
+
+[R5433 C 2026-12-12 parent=UNSPECIFIED speaker=15]
+BODY:
+so are we feeling like pure cad drafting roles are going to disappear? or are cad roles going to be prompting and checking?
+[END R5433]
+
+[R5434 C 2026-12-12 parent=UNSPECIFIED speaker=16]
+BODY:
+I've had colleagues in my career, that were completely happy with bringing some old drawings into 3D CAD or maybe sometimes implement very specific and tiny details in a large design without having to think too hard about the big picture. These are in my opinion the pendants of the code monkeys in the world of software dev. If you never got past this stage as mechanical engineer, I've got bad news for you.
+    
+      What's happening in the software industry right now: Companies stopped hiring entry level programmers because these are the ones AI is already capable of replacing unfortunately. This of course limits the options for these beginners to expand their skillset and work experience which subsequently kills the supply of experienced software engineers in the long run. The same will be true for mechanical engineers in the future.
+    
+      The only chance you got in my opinion, is to bite the bullet and (with the help of AI) increase your knowledge and skills as much as possible and in the same process learn to work with these AI tools as safely and efficiently as possible. Ethical questions put aside for now.
+[END R5434]
+
+[R5435 C 2026-12-12 parent=UNSPECIFIED speaker=1]
+BODY:
+I think people are missing the point. I'm not just talking about the CAD modeling/drawings (which I actually rarely do from scratch anyway), but rather everything that comes after—project analysis and getting things ready for production.
+[END R5435]
+
+[R5436 C 2026-12-12 parent=UNSPECIFIED speaker=17]
+BODY:
+Yup it's coming for ME desk jobs similar to how it came for coding first. Anyone who disagrees is in denial. This is the worst it will ever be.
+[END R5436]
+
+[R5437 C 2026-12-12 parent=UNSPECIFIED speaker=18]
+BODY:
+Keep doing what you're doing and continuously maintain a pulse on the capabilities and advances. Keep applying it to your requirements. You're on the right path for maintaining your career.
+    
+      The other idiots won't have a job in 5 years as they're refusing to adapt. If you can explain it, AI can do it. Intuition isn't some special innate ability gained from some dark magic. It's just information, and AI will execute it more thoroughly as long as it is trained properly. You're the eyes and ears and discovering the problems. Train the tool and move on to discover the next obstacle.
+[END R5437]
+
+[R5438 C 2026-12-12 parent=R5437 speaker=9]
+BODY:
+Only a few people are saying AI is complete trash. Most would love for it to take the worst parts of our job away.
+    
+      The argument the engineers are making is that this replaces drafting, not engineer, and it's not even close to replacing engineering.
+    
+      You have to know how to prompt the AI. You have to know what information to give it, which questions to ask, and what aspects to design around.
+    
+      An engineer will get way more out of an AI model than an a random person off the street. As long as that holds true our jobs are safe imo.
+[END R5438]
+
+=== THREAD t3_1xdc8h6 | root=R4893 ===
+
+[R4893 P 2026-10-23 parent=- speaker=1]
+TITLE: Adobe on Linux update, version 0.3.1 is out
+BODY:
+Hi all, AdobeWine 0.3.1 is out. It's a patched Wine (11.18 plus 90 patches) that runs Adobe's Creative Cloud apps on Linux. You install the apps yourself with Adobe's own Creative Cloud installer and your own subscription; nothing from Adobe is bundled or downloaded by the project.
+    
+      This time there's a video: a short showreel made entirely in the Adobe apps on Linux, from a pen-pressure painting in Photoshop to the cut in Premiere and the export in Media Encoder:
+    
+      https://youtu.be/3Vbzt4cGSQQ
+    
+      (To be upfront: the pen strokes come from a simulated tablet and most steps were scripted. The point is that the apps themselves run, draw and render correctly.)
+    
+      What works right now (tested on an RTX 4070 laptop, with community reports on RTX 4060, RTX 4090 and Intel UHD 620):
+    
+        
+      
+      Creative Cloud desktop: sign in, install/update/open apps, Fonts, Files; its own self-update completes
+    
+    
+      
+      Photoshop: layers, masks, type, filters, Remove Background, Generative Fill, export. All 75 filters and adjustments I tested give the same output as on Windows. Pen pressure works
+    
+    
+      
+      Illustrator: shapes, pen, type, effects, Pathfinder, Image Trace, save/export, Blob Brush with pen pressure. 107 of 139 reference outputs match Windows (the rest not compared yet)
+    
+    
+      
+      Premiere Pro: import, timeline editing, Lumetri, titles, playback, NVENC export, Dynamic Link with After Effects
+    
+    
+      
+      Media Encoder: queue, presets, CUDA renderer, NVENC/NVDEC
+    
+    
+      
+      Audition: recording, multitrack, effects, noise reduction, mixdown
+    
+    
+      
+      After Effects: scripting, keyframes, 3D text with the Cinema 4D renderer, the composition viewer with CUDA; a real 300-layer project renders like on Windows
+    
+    
+      
+      InDesign: styles, tables, placing PSD and AI files, PDF export
+    
+    
+      
+      Pen tablets with pressure under XWayland, no extra software
+    
+    
+      
+      Not there yet: AMD isn't confirmed (a Premiere fix is waiting for someone to test it), AMD and Intel GPUs don't get the CUDA features, After Effects can eat a lot of RAM while previewing heavy 3D comps, and Bridge is barely tested.
+    
+      It's free, open source and non-profit.
+    
+      A word on AI, since it always comes up: AI slop is bad, the same way anything pre-produced and left unfinished looks bad. People who produce slop are, in fact, sloppy: they don't care to finish and finalize their ideas. This project is a construction, ongoing, and it needs the community. Even though it was done almost entirely with AI, it's driven by a human, and it's meant to help other people in their lives.
+    
+      So if you use Adobe and Linux (or would like to), please try it and tell me what breaks, especially on AMD and Intel GPUs, other distros and your real workflows. Issues and PRs are welcome, and so are plain "it worked for me" reports.
+    
+      GitHub: https://github.com/le-birnes/AdobeWine (install guide in docs/INSTALL.md)
+[END R4893]
+
+[R4894 C 2026-10-23 parent=UNSPECIFIED speaker=2]
+BODY:
+Legit a cool project! Wish you all the best. Will definitely check it out and see if it suits my needs.
+[END R4894]
+
+[R4895 C 2026-10-23 parent=R4894 speaker=1]
+BODY:
+Thanks!! Waiting for your contribution :D
+[END R4895]
+
+[R4896 C 2026-10-23 parent=UNSPECIFIED speaker=3]
+BODY:
+Oh my god oh my god ohmygodohmygod it’s happening! The one thing I want is adobe illustrator on my Nobara
+      
+     fueled MacBook Pro. I believe if you stick with it you have something here
+    
+      Edit: I can’t build and I get an error relating to Xlib not being installed. Nobara use Wayland so I installed xwayland and rebooted. I can’t get it to build. On what’s essentially Fedora 44
+/search/?q=Nobara+Linux&cId=55019caf-7914-4d15-a235-fa6602b6a4a8&iId=208ea5c4-c316-40ed-bd7f-0b197b76fd4b
+[END R4896]
+
+[R4897 C 2026-10-25 parent=R4896 speaker=1]
+BODY:
+Hey, version 0.4 is out and with it CCINSTALLER.flatpak: double-click, Install, Open, and it sets up and stops at Adobe's sign-in (tested on Fedora, Ubuntu, Debian, Mint, openSUSE and Arch).
+    
+      Would you mind testing it? :)
+[END R4897]
+
+[R4898 C 2026-10-25 parent=R4897 speaker=3]
+BODY:
+Of course. I just got home sorry I didn’t get a chance to grab and upload the logs today. I will give it a shot and let you know.
+    
+      Edit: this is working so far. It’s running the installer I’m honestly surprised how smoothly this install seems to be going. Will update again when installer finishes installing.
+    
+      Edit2: it crashed while updating creative cloud. I just closed all apps and tried again. I got CC working and am now installing illustrator.
+    
+      Final edit: illustrator is running and performing better than I had anticipated. Thank you so much! Love this I knew it was only a matter of time before we got here
+[END R4898]
+
+[R4899 C 2026-10-24 parent=R4896 speaker=1]
+BODY:
+Would you mind taking this to GitHub and sharing the errors you get? I can tackle it from there
+[END R4899]
+
+[R4900 C 2026-10-24 parent=R4899 speaker=3]
+BODY:
+It was actually different on both systems even tho they’re running the same distro. I will try to remember to get the logs uploaded.
+[END R4900]
+
+[R4901 C 2026-10-23 parent=UNSPECIFIED speaker=4]
+BODY:
+Nice, thanks a lot for your work!
+    
+      I will look into it, I am mostly interested in Adobe Bridge
+      
+     and will test it asap
+/search/?q=Adobe+Bridge+Linux&cId=d27c14dc-094d-47d5-a925-e4ea176a8ee9&iId=087cc284-1145-44d0-baf5-2c84bd106a74
+[END R4901]
+
+[R4902 C 2026-10-23 parent=R4901 speaker=1]
+BODY:
+Nice! Be sure to send your experience to the github page so I can work on any issues you encounter :)
+[END R4902]
+
+[R4903 C 2026-10-23 parent=R4902 speaker=4]
+BODY:
+Of course!
+[END R4903]
+
+[R4904 C 2026-10-23 parent=UNSPECIFIED speaker=5]
+BODY:
+How do you feel about ArtCraft?
+[END R4904]
+
+[R4905 C 2026-10-23 parent=R4904 speaker=1]
+BODY:
+I think its very nice, although it is simply people trying to get the same tools for free. The official suite is 'done', meaning it works for all us audiovisual professionals needs, while ArtCraft offers some of these tools for free - main issue being it lacks the actual functions and integrations used daily by the most heavy users.
+[END R4905]
+
+[R4906 C 2026-10-23 parent=R4904 speaker=6]
+BODY:
+I think you still have to pay adobe to access it. Whereas artcraft is cheaper and probably more buggy than adobe
+[END R4906]
+
+[R4907 C 2026-10-23 parent=R4906 speaker=5]
+BODY:
+Cheaper as in free? Haha
+[END R4907]
+
+[R4908 C 2026-10-23 parent=UNSPECIFIED speaker=7]
+BODY:
+Honestly I think both this and art craft
+      
+     are valuable projects.
+    
+      Some people with simpler use can just use artcraft
+    
+      And those that swear with Adobe products and hate their life can just use the real thing on Linux
+/search/?q=art+craft+linux&cId=fb1d9931-c37f-45d0-b7e4-ded2640a47cc&iId=24b328e4-6a9c-4411-8c2e-2949066784be
+[END R4908]
+
+[R4909 C 2026-10-23 parent=R4908 speaker=8]
+BODY:
+I think the ArtCraft apps, Photon Studio
+      
+    , the CAD clones, MorningDAW, and projects like this, these are all good things.
+    
+      AI-generated media: art, music, videos, video game assets: Garbage that nobody wants. Slop; a literal waste of energy and natural resources.
+    
+      I think nuance is important in this discussion, and I think it's why a lot of us are a little gunshy discussing these apps and their impact on the Linux community, because I think I'm OK with using AI for these. Using it to create software that both acts as a middle finger to Adobe and gives independent artists and small studios access to professional-grade tools, and on Linux.
+    
+      Put simply, there is a gap between using AI to make "art" and using AI to make tools, which humans can then use to make art.
+/search/?q=Photon+Studio+linux&cId=423158ba-a882-48fd-a6a9-09c73d9d2881&iId=1c451076-b6a2-41a7-a10e-2cd4d0cdf769
+[END R4909]
+
+[R4910 C 2026-10-24 parent=R4908 speaker=9]
+BODY:
+I'm really curious how Adobe is going to react to *craft in the long run. Now that Figma and MSOffice has been added to the list of clones, should we expect some kind of litigation inbound? I know *craft are technically rewrites but I don't know all the legal angles.
+[END R4910]
+
+[R4911 C 2026-10-25 parent=R4910 speaker=10]
+BODY:
+Depends on the details on how they were created and if any eula was signed.
+    
+      But ultimately I see the same reaction, and that is kill local software and go fully cloud. It also aligns with AI driving pc prices through the roof, people aren't going to be able to afford owning their own hardware. The pcs of the future are going to be thin/zero clients and we will own nothing.
+[END R4911]
+
+[R4912 C 2026-10-23 parent=UNSPECIFIED speaker=11]
+BODY:
+Any plans for Lightroom?
+[END R4912]
+
+[R4913 C 2026-10-23 parent=UNSPECIFIED speaker=12]
+BODY:
+Always good to have options. Artcraft and this but Artcraft is much easyer install and more naitive. Adobe was never going port it over for linux for decades so it kind of a hedscratcher the hate against it. People are stuck on mac and windows because the software only exist there. You have to be a special kind of person to want to jump through all those hoops we are sometimes doing.
+[END R4913]
+
+[R4914 C 2026-10-23 parent=UNSPECIFIED speaker=13]
+BODY:
+ArtCraft FTW
+[END R4914]
+
+[R4915 C 2026-10-23 parent=UNSPECIFIED speaker=14]
+BODY:
+Might sound facetious but why not contribute to photocraft instead? This will just break with the next Adobe release
+[END R4915]
+
+[R4916 C 2026-10-23 parent=R4915 speaker=1]
+BODY:
+That seems a good way to spend tokens too. Unfortunately the Adobe suite is very well integrated, so some users (like me) need all the bundle to work, not just one or two softwares. Being able to use an AfterEffects comp
+      
+     inside Premiere with a editable PSD all at the same time might not be something doable, nor does then parallel software offer generative tools with free tokens from the Adobe subscription.
+    
+      Don't get me wrong, I'm all for new options, I just think adapting the current working solution is more useful for some users than chasing new software (for the moment).
+/search/?q=AfterEffects+comp+Premiere+integration&cId=adb583de-ca01-4574-9c1c-e4dd4ac2a956&iId=c9609052-f00c-4212-98fc-bdddeae86b84
+[END R4916]
+
+[R4917 C 2026-10-25 parent=UNSPECIFIED speaker=15]
+BODY:
+let me go to a piracy subreddit and figure out how to install a cracked adobe product insteed or use an activator
+[END R4917]
+
+=== THREAD t3_1q1y2lt | root=R2969 ===
+
+[R2969 P 2026-01-02 parent=- speaker=1]
+TITLE: Linux Desktop Adoption Isn’t a Tech Problem — It’s a Migration UX Problem
+BODY:
+Linux Desktop Adoption Problem: We’re Solving the Wrong Thing
+      The biggest blocker for Linux on the desktop is not performance, security, or capability.
+    
+      It’s installation friction and migration pain.
+    
+      Most users don’t want:
+    
+        
+      
+      Distros
+    
+    
+      
+      Terminals
+    
+    
+      
+      Driver hunts
+    
+    
+      
+      Manual app replacement
+    
+    
+      
+      Relearning workflows
+    
+    
+      
+      They want the apps to just work like windows without having to tweak or use command line.basically grandma needs to use the Linux like windows.So when the PC restarts after the install its ready to use, no command line.
+    
+      
+      “Install Linux like an app, reboot, and keep working.”
+    
+    🔧 Proposed Solution: A Windows-Side Linux Installer
+      A Windows .exe installer that migrates users to Linux with near-zero effort, using Ubuntu LTS as a standard base. Fedora for Business and SteamOS for Gamers.
+    - Windows-side Linux Installer
+  - Pre-install Analysis
+    - Hardware detection (CPU, GPU, WiFi, Storage)
+    - Windows version + partition layout
+  - Linux OS Deployment
+    - Download Ubuntu image
+    - Install alongside Windows (dual boot)
+    - Configure bootloader automatically
+  - Settings Migration Layer
+    - Files: Documents, Desktop, Pictures
+    - Identity: wallpaper, theme, fonts
+    - Browser: bookmarks, profiles
+  - Driver Pre-Provisioning
+    - GPU drivers (NVIDIA / AMD / Intel)
+    - WiFi firmware
+    - Audio + peripherals
+  - App Compatibility Layer
+    - Wine + Proton installed by default
+    - Detect installed Windows apps
+    - Auto-generate Linux launchers
+    - Download extra runtimes if needed
+  - First-Boot Finalization
+    - Desktop ready on first login
+    - No setup wizard
+    - No terminal usage
+      Yes it was Assisted with ChatGpt.
+[END R2969]
+
+[R2970 C 2026-01-02 parent=UNSPECIFIED speaker=2]
+BODY:
+Most people would have just as much trouble (or more) installing windows from scratch. What we need is more OEMs shipping Linux machines as an option.
+[END R2970]
+
+[R2971 C 2026-01-02 parent=R2970 speaker=3]
+BODY:
+What we need is more OEMs shipping Linux machines as an option.
+    
+    
+      A quiet note:  We have that already.
+    
+      Dell, HP and Lenovo ship many thousands of "Ubuntu LTS pre-installed" business desktops and laptops to business, government, education and institutional customers under agreements with Canonical.
+    
+      What we need is more OEM's building and shipping more 100% Linux-compatible consumer laptops.
+[END R2971]
+
+[R2972 C 2026-01-02 parent=R2970 speaker=1]
+BODY:
+I agree OEM installs are the best outcome.
+    
+      The installer idea is more about covering the gap until that’s common — especially for people with existing hardware who want out of Windows without replacing a machine.
+    
+      Steam Deck shows how powerful preconfigured Linux can be when friction is removed.
+[END R2972]
+
+[R2973 C 2026-01-02 parent=R2972 speaker=2]
+BODY:
+A lot of the newbie issues I see are related to unsupported (or poorly-supported) hardware. For all its flexibility, there are still wifi cards, RAID configurations, dedicated graphics, and other components that do not play well with linux. Having people DIY linux without knowing its limitations is a major problem.
+    
+      Instead of a windows-side installer, I’d suggest a utility that does a hardware audit and notifies the user of any components that do not have full linux support.
+[END R2973]
+
+[R3109 C 2026-01-02 parent=R2973 speaker=1]
+BODY:
+I agree, hardware incompatibility is one of the biggest hidden failure points.
+    
+      A pre-install hardware audit is exactly the kind of thing I’d expect a Windows-side installer to do *before* touching the disk: flag unsupported WiFi, GPUs, RAID configs, firmware issues, etc., and stop the install if needed.
+    
+      Right now that knowledge is fragmented across wikis and forum posts, which works for experienced users but not for people switching from Windows without context.
+[END R3109]
+
+[R2974 C 2026-01-02 parent=R2972 speaker=4]
+BODY:
+Jesus, even your comments are from chat gpt
+[END R2974]
+
+[R3128 C 2026-01-02 parent=R2974 speaker=1]
+BODY:
+some are, i do add my own. trying to condense everything to the simplest.At least i do admit what/when using AI. saved my butt a few times doing coding
+[END R3128]
+
+[R2975 C 2026-01-02 parent=UNSPECIFIED speaker=3]
+BODY:
+The idea is interesting, but does not get to, and will not solve, the core issues.
+    
+      Torvalds was asked in 2014 why the Linux desktop languished while Linux had become the dominant operating system in almost all other market segments -- cloud/server, IoT, mobile and infrastructure.
+    
+      His response was interesting.  Torvalds said that Linux would not gain market share in the desktop market unless and until the Linux desktop community focused on a much smaller number of distributions and applications, on quality rather than quantity.
+    
+      The desktop market is a consumer market, and Linux is not a consumer product in the sense that Android, iOS/iPadOS/macOS and Windows are consumer "plug and play and stay that way" products that consumers expect as the norm.
+    
+      The universal installer that you propose will make Linux desktop installation easier, but will leave almost all of the underlying issues untouched.
+    
+      Examples:
+    
+      (1) Hardware
+    
+      Building "pre-install analysis" into the system will identify hardware incompatibilities but will not resolve the incompatibilities.
+    
+      NVIDIA's Linux support for its products will continue to be abysmal, and MediaTEK will continue to develop adapters that do not work with the kernel. OEM's will continue to configure consumer-level computers that use incompatible components.
+    
+      When the installer uncovers a hardware incompatibility, what will the installer do?
+    
+      Will the installer stop the installation at that point, identify the incompatibility, or does the installer continue, installing patches and workarounds later in the installation process to try to "fix" the issue?
+    
+      (2) Applications
+    
+      Along those lines, the installer ("detects installed Windows apps") will identify but not resolve application/workflow incompatibilities.
+    
+      AutoCAD, MS 365, SolidWorks and a relatively large number of other Windows applications don't work well (or at all) on Linux, even using pre-installed compatibility layers.
+    
+      When the installer detects an incompatible application such as SolidWorks, will the installer stop the installation at that point, or will the installer continue, perhaps installing WinBoat or setting up dual boot?
+    
+      (3) Distribution
+    
+      You propose a forking decision path ("Ubuntu LTS as a standard base. Fedora for Business and SteamOS for Gamers") with a tightly limited set of outcomes.
+    
+      My guess is that the community will quickly fork the installer so that the Ubuntu LTS "standard" becomes a Tower of Babylon, taking us right back into the swamp that Torvalds identified as the primary reason why the Linux desktop has languished.
+    
+      A thought:  Consider the two Linux distributions (both non-traditional) that have succeeded in the consumer market segment -- Android and ChromeOS.
+    
+      The two are different in many respects, but share common characteristics:
+    
+        
+      
+      Both were developed around a particular consumer use case.
+    
+    
+      
+      Both are laser-focused on that use case.
+    
+    
+      
+      Both are "plug and play and stay that way" products that require little or no user involvement.
+    
+    
+      
+      Both are designed to be used on specific, 100% compatible hardware.
+    
+    
+      
+      Both are developed/maintained by a corporate top-down development model.
+    
+    
+      
+      Both are the entry point into large, well-developed ecosystems.
+    
+    
+      
+      Both are heavily financed by for-profit-corporations with the expectation of a reasonable ROI.
+    
+    
+      
+      I am not suggesting that either Android or ChromeOS are or should be a model for future development of the Linux desktop, but I think that the two illustrate that Linux can be successful at the consumer level.
+    
+      My thanks for posting.  Your proposal is interesting and food for thought, I suspect, for all of us.
+[END R2975]
+
+[R2976 C 2026-01-02 parent=R2975 speaker=1]
+BODY:
+Agreed, this wouldn’t fix Linuxs deeper issues, just the migration cliff where most users fall off.The goal is to surface hardware/app limits early and honestly, not pretend they don’t exist.
+    
+      To me, SteamOS with Proton is the clearest proof this can work, we just need non-gaming software to get the same level of treatment Proton gave games.
+[END R2976]
+
+[R2977 C 2026-01-02 parent=R2976 speaker=3]
+BODY:
+The goal is to surface hardware/app limits early and honestly, not pretend they don’t exist.
+    
+    
+      I don't have a problem with a Windows application that would identify issues.
+    
+      Identifying issues ("No, you cannot play Valorant ..." and "If you need professional-level CAD Linux is not the right operating system ...") would be extremely helpful.
+    
+      But I would stop at that point.
+    
+      Let me suggest a concrete example to demonstrate why.
+    
+      I use Linux, macOS and Windows in parallel on separate computers to fully satisfy my use case.  I have done so for many years.
+    
+      I am pushing 80 (next September) and have been giving some thought to cutting down to a single computer and a single operating system.
+    
+      I bought the "single computer" (a Dell Precision Mobile Workstation on "clearance" as Dell retires that model) at a serious discount.
+    
+      The computer is well-equipped, cost under $5000 USD, and should last me the rest of my useful life.  The computer is 100% Linux compatible (and can be ordered with Ubuntu 24.04 LTS as a pre-installed option), so hardware incompatibilities are not an issue and I am good to go.
+    
+      However, the installer will discover that:
+    
+        
+      
+      Both MS365 and LibreOffice are installed, along with SolidWorks and Adobe Photoshop.
+    
+    
+      
+      OneDrive is installed for data backup.
+    
+    
+      
+      A number of applications are installed in support of assistive technology, none of which are available for, or run under, Linux.
+    
+    
+      
+      Steam is installed with a few non-demanding games (Banished, Red Alert 2, Crash Drive, Gettysburg, FSX and so on) some of which run using Steam/Proton under Linux and others not.
+    
+    
+      
+      Ubuntu is running in a WSL VM, using WSL to run a few of Linux network design/testing applications and (don't laugh) Aisleriot, Mahjong and SuperTuxKart.
+    
+    
+      
+      What will the installer do with that analysis?
+    
+      To my way of thinking, the installer should stop me dead in my tracks and tell me to use Windows.
+    
+      Is that what will happen?  If not, why?
+[END R2977]
+
+[R3127 C 2026-01-02 parent=R2977 speaker=1]
+BODY:
+Yes, in a case like that, the installer should clearly recommend staying on Windows.
+    
+      The intent wouldn’t be to push Linux at all costs, but to make limitations explicit early. The installer could still offer a “try Linux” install alongside Windows, similar to Ubuntu’s live mode, so users can evaluate it without risk.
+    
+      Optionally, anonymized feedback about blocked app categories (CAD, Adobe, etc.) could help projects like Proton, Canonical, Fedora, and others focus effort where the real adoption blockers are.
+[END R3127]
+
+[R2978 C 2026-01-02 parent=UNSPECIFIED speaker=4]
+BODY:
+Thank you chatgpt, it sucks
+[END R2978]
+
+[R2979 C 2026-01-02 parent=UNSPECIFIED speaker=5]
+BODY:
+If users don't want new workflows, terminals, distros, etc.. then what they want is Windows, not Linux. Linux doesn't need 'fixing' if that means turning it into a free drop-in Windows replacement
+[END R2979]
+
+[R2980 C 2026-01-02 parent=UNSPECIFIED speaker=1]
+BODY:
+Just to clarify: I’m not saying “wubi doesn't exists”.
+    
+      I’m saying there is no supported, modern, end-user migration path for Windows 10/11 that handles drivers, app compatibility, and first-boot readiness in a way non-technical users can rely on.
+    
+      That gap is real, regardless of older or community tools.it needs to be like SteamOS and Proton level of support. either from Steam, Fedora, Ubuntu or Canonical.Eventually windows will force people into using Mac's and Linux
+[END R2980]
+
+[R2981 C 2026-01-02 parent=MISSING:t1_nx8y206 speaker=1]
+BODY:
+i did see wubi. but not for windows 10 or 11. see website: https://help.ubuntu.com/community/WubiInstalling Ubuntu from within Windows
+    
+      The Windows-based Ubuntu Installer (Wubi) allows you to install and uninstall Ubuntu from within Microsoft Windows. It lets a Microsoft Windows user try Ubuntu without risking any data loss due to disk formatting or partitioning.
+    
+      Wubi requires Windows 98, ME, 2000, XP, Vista, Windows 7.
+https://help.ubuntu.com/community/Wubi
+[END R2981]
+
+=== THREAD t3_pny4k7 | root=MISSING ===
+
+[R5485 C 2021-09-14 parent=UNSPECIFIED speaker=1]
+BODY:
+Do you think that Adobe will ever develop apps compatible with Linux?
+    
+    
+      Probably no, because it's not worth it from Adobe's point of view. Too few people use Linux apart from servers. And only a fraction of them really need Adobe software.
+    
+      
+      Is there any reliable way to run Adobe apps on Linux?
+    
+    
+      No. Even if, for example, Photoshop currently works with wine, you cannot be sure that it will continue to work after an update. In my opinion, anyone who needs a certain software for professional purposes should not dare to experiment and should use the operating system for which the software was developed.
+[END R5485]
+
+[R5486 C 2021-09-14 parent=R5485 speaker=2]
+BODY:
+You could still run a  little older version of adobe, & probably not let it update. Because 99.9% times little older version does job just as good as latest and greatest
+[END R5486]
+
+[R5487 C 2021-09-14 parent=R5486 speaker=1]
+BODY:
+However, this is also no guarantee that this version will run without problems in the long term. Privately, I would perhaps dare such experiments. But not if I use software professionally to earn money with it.
+[END R5487]
+
+[R5488 C 2021-09-14 parent=UNSPECIFIED speaker=3]
+BODY:
+Adobe has been investing money in making sure their software doesn't work with Linux. It's personal. Like the Microsoft guy. "Free software is a cancer" type deal. Full on megalomaniac supervillain.
+    
+      The best way to deal with this is to be aware form the get go that they are assholes and not use their products to begin with. If it's too late, what I did: stop using them now, learn again on less evil tools. It's much easier to learn the second time around.
+    
+      Everyday you decide not to do this is another link in the chain that binds you.
+    
+      This reasoning applies to other software, but with nobody as well as Adobe: avoid being dependent on evil entities.
+[END R5488]
+
+[R5489 C 2022-04-29 parent=MISSING:t1_i6ll5vu speaker=3]
+BODY:
+What a comfortable position to be in for Adobe. Sorry to hear that. Good luck.
+[END R5489]
+
+[R5490 C 2021-09-14 parent=UNSPECIFIED speaker=4]
+BODY:
+Not sure about Adobe's current copy protection and if it works with VMs, but you could try to run a Windows in a VM (if required even with PCI- and GPU passthru) and install your Adobe tools there. That way you can use Linux for everything else and still have access to required Adobe software.
+    
+      Even more useful in my opinion is that you could work with snapshots/templates and create one for every client to avoid mixing data.
+    
+      qemu/KVM is a good choice for this imho.
+[END R5490]
+
+[R5491 C 2021-09-14 parent=UNSPECIFIED speaker=5]
+BODY:
+Is there any reliable way to run Adobe apps on Linux?
+    
+    
+      You can run them in a virtual Windows box.  The question why you want to run Linux alongside with them.  If you have a real reason/incentive to do it that way, then your roadmap is:
+    
+        
+      
+      provide enough RAM/SSD space for running two systems at once
+    
+    
+      
+      provide a second GPU for Windows/Adobe, research and chose the GPU model wisely for best compatibilty
+    
+    
+      
+      install KVM/QEMU and a Windows VM in it
+    
+    
+      
+      configure GPU passthrough to get graphics performance and color management
+    
+    
+      
+      either use two monitors, or install the "looking glass" driver to use Windows in a window on your linux desktop.
+    
+    
+      
+      About color management and "looking glass".  I haven't tested this, but it certainly needs to be addressed in a special way.  When you load an ICC profile in Windows, Adobe will adapt to it just fine, but the GPU LUTs are not being used for display.  Instead, the Linux GPU LUTs are.  You need to load an equivalent ICC profile on the linux side to really see correct colors.  I mean "correct" in the sense of a photographer, not just type-set or gaming correct.  If both GPUs are of identical make/model, you can load the same profile on both.  Otherwise you need to create a pair of two matching profiles, which is possible but error-prone.
+    
+      Once everything works, don't touch it :-)
+[END R5491]
+
+[R5492 C 2021-09-14 parent=UNSPECIFIED speaker=6]
+BODY:
+Do you think that Adobe will ever develop apps compatible with Linux?
+    
+    
+      Probably not. Never say never, but Linux would have to visibly gain a lot of marketshare, to the point that existing customers are either requesting it or willing to leave their ecosystem for it. So highly unlikely. Maybe as Davinci Resolve makes inroads, which supports Linux, that community may switch away from Windows/Mac. But for Photoshop and other tools, who knows. And the cross-app integration is killer for production shops, who also have enough budget where the Windows license or "Mac tax" is a trivial part of the budget. My uncle's studio has thousands of dollars into software and DSP plugins that far outstrip the hardware and OS cost.
+    
+      
+      Is there any reliable way to run Adobe apps on Linux?
+    
+    
+      No. Wine is getting better, and it has commercial attention now, but the focus is on game compatibility and not apps so much. A lot of what's happening, like the new syscall capture, could make it easier to get apps to be compatible. But it's not something you'd want to rely on professionally, you run the risk of an app update breaking the Windows compatibility layer and then you're hosed. (Edit: for clarity, the compat layer wouldn't break, but the update could render the app incompatible/non-functional with the compat layer, hence becoming broken.)
+[END R5492]
+
+[R5493 C 2021-09-14 parent=UNSPECIFIED speaker=7]
+BODY:
+Unfortunately no.  Adobe has no real incentive to port its flagship software over to Linux simply because the Linux user base is so small at the moment.  Moreover, the wide range of package formats and distro versions (e.g., static vs. rolling) would be too difficult to support.  Sure, there are Flatpacks, Snaps and AppImages but Adobe would need a larger user base in order to be incentivised to even release its software in those formats.  Sadly, if you need these tools, then Windows or macOS are your only options.
+[END R5493]
+
+[R5494 C 2021-09-14 parent=UNSPECIFIED speaker=8]
+BODY:
+I use a lot of Windows apps on Linux through a virtual machine with VirtualBox, for my daily job. There's a performance penalty, but in return I get 100% compatibility. To my use case it's pretty good.
+    
+      Maybe you could give it a try.
+[END R5494]
+
+[R5495 C 2021-09-14 parent=UNSPECIFIED speaker=9]
+BODY:
+No.
+    
+      Best bet is to treat it as one component of a piece of equipment.
+    
+      You can’t use a PC without some type of monitor.
+    
+      So for your work PC, even if it’s Adobe only, you cant use it without windows or Mac and the real thing.
+    
+      Maybe set one up with an ability to remote into it or use a keyboard / video switch, so you get to it as needed
+[END R5495]
+
+[R5496 C 2021-09-14 parent=UNSPECIFIED speaker=10]
+BODY:
+If you have or can get a Windows Pro license, you can use winapps to run Windows apps (in a VM) alongside your Linux apps on your Linux desktop.
+https://github.com/Fmstrat/winapps
+[END R5496]
+
+[R5497 C 2021-09-14 parent=UNSPECIFIED speaker=11]
+BODY:
+Yeah, they released this cool new software called GIMP that is completely free and open-source and runs natively on Linux machines. Check it out: there are some UI changes but it's just as powerful as photoshop.
+[END R5497]
+
+[R5498 C 2021-09-14 parent=UNSPECIFIED speaker=12]
+BODY:
+Adobe will support Linux when Apple decide to port Final Cut Pro to Linux. I.e. never
+[END R5498]
+
+[R5499 C 2021-09-14 parent=UNSPECIFIED speaker=13]
+BODY:
+Do you think that Adobe will ever develop apps compatible with Linux?
+    
+    
+      Unlikely, but I do not own any crystal balls.
+    
+      
+      Is there any reliable way to run Adobe apps on Linux?
+    
+    
+      Most of the time using complex and sophisticated Windows/Mac vertical software on Linux is more or less impossible. While WINE is an extraordinary feat of reverse engineering, WINE falls woefully short with complex and sophisticated software.
+    
+      An optimal way to use that kind of software is with a virtual machine.
+    
+      If Linux is the primary operating system being used then create a virtual machine and install Windows. The Windows 10 ISO image can be downloaded for free. The Windows 10 license allows using on a single physical or virtual system. If an existing Windows install exists then the license key should be transferable to the virtual machine.
+    
+      If Windows is the primary operating system then do the opposite.
+    
+      Physical systems can be converted to virtual (P2V), thereby moving the license to the virtual machine.
+    
+      Most if not all virtualization software supports various forms of networking to allow the virtual machine to connect to the web. Networking allows sharing files between the virtual machine and host operating system or other systems on a LAN. There also is a feature called "shared folders" that is a pseudo like networking scheme.
+    
+      Using virtual machines helps avoid dual booting, being able to run multiple operating systems concurrently without any reboots.
+    
+      There are several virtualization options. For desktop usage VirtualBox is a palatable choice for many people. VirtualBox is cross platform and runs on Linux and Windows. The base software is GPL and free in cost. The extensions are not free in cost but free to use for personal use only.
+    
+      I hope that helps!
+[END R5499]
+
+[R5500 C 2021-09-14 parent=UNSPECIFIED speaker=14]
+BODY:
+Ask Adobe, not us.
+[END R5500]
+
+=== THREAD t3_1g0knw4 | root=R5245 ===
+
+[R5245 P 2024-10-10 parent=- speaker=1]
+TITLE: Why aren't there official Linux builds of software such as Adobe or Microsoft Office?
+BODY:
+I know it's 100% up to the companies and no one else, however I've always found it funny that Microsoft's made a Mac version Office despite Apple being their only competitor who's never cared to provide any of their software to platforms outside their ecosystem which makes you unable to make anything for Mac without owning a Mac.
+    
+      But this made me wonder, why isn't Linux considered for software if Mac which is also "Unix-like" gets almost everything?  I really doubt that making a Linux build is that hard. It's definitely possible to share the software in a way all distros can run it or package maintainers can put it in their distro's repo.
+    
+      Sorry if this question's got an obvious answer but I couldn't find it.
+[END R5245]
+
+[R5246 C 2024-10-10 parent=UNSPECIFIED speaker=2]
+BODY:
+macs are too expensive to be a viable alternative to windows. Linux is free and can run on potatoes. if a user-friendly distro were usable in your everyday work environment, that would be a real problem for microsoft.
+[END R5246]
+
+[R5247 C 2024-10-10 parent=R5246 speaker=1]
+BODY:
+True. If everything that runs on Windows/Mac ran on Linux there'd be no reason to use Windows or Mac.
+[END R5247]
+
+[R5248 C 2024-10-10 parent=R5246 speaker=3]
+BODY:
+Fun fact: I learned yesterday that Debian 2.2 had the code name Potato.
+https://wiki.debian.org/DebianPotato
+[END R5248]
+
+[R5249 C 2024-10-11 parent=MISSING:t1_lr9eyud speaker=1]
+BODY:
+There are a lot of reasons why Steam is the best and this is one of them.
+[END R5249]
+
+[R5250 C 2024-10-10 parent=UNSPECIFIED speaker=4]
+BODY:
+These companies don't want to support linux because it hurts their profits. Both of them have several anti trust lawsuits against them. Adobe's have been so strict that they've gotten the FBI to camp out at hacking conventions to look for anything that might affect their patents.
+    
+      The short answer is money. The long answer is that these companies hate educated users who realize that better (and free) software exists. Look how long adobe controlled Flash. It was only recently killed within the past 10 years, and was such a huge part of the development of the Web 2.0 standards that emulators exist that make it possible to play and watch old animations and games.
+    
+      FOSS is like kryptonite to huge companies that like to screw over their customers. It provides people choice, allows more informed users, and provides BETTER software that literally EVERYONE can use. No company that only cares about profits wants that.
+[END R5250]
+
+[R5251 C 2024-10-10 parent=R5250 speaker=4]
+BODY:
+Worth noting that you cant even detect a linux drive using a standard windows system. You need to install special software that includes drivers in order to interact with an ext* file system. It isn't the same the other way around. About 10 years ago, it became not even necessary to do any work mounting NTFS drives on a linux machine.
+    
+      The only reason why you cant access a linux file system on a windows machine is because Microsoft does not want you to do so. Their bootloader doesn't even allow to use non MS operating systems.
+[END R5251]
+
+[R5252 C 2024-10-10 parent=R5251 speaker=1]
+BODY:
+Yes, I have noticed that as well. And obviously no issues accessing NTFS through Linux. At least they made WSL which works fairly good I guess?
+[END R5252]
+
+[R5253 C 2024-10-11 parent=UNSPECIFIED speaker=5]
+BODY:
+Global Linux desktop usage is less than 3%
+[END R5253]
+
+[R5254 C 2024-10-11 parent=R5253 speaker=1]
+BODY:
+It's still something and it's only growing.
+[END R5254]
+
+[R5255 C 2024-10-10 parent=UNSPECIFIED speaker=6]
+BODY:
+Short answer: money.
+[END R5255]
+
+[R5256 C 2024-10-10 parent=UNSPECIFIED speaker=7]
+BODY:
+Microsoft agreed to make Office for Mac initially to get the US government off their backs about being a monopoly.
+    
+      Linux desktop market share is very small, and a large percentage of the people who do use it aren't really interested in paying for software.
+[END R5256]
+
+[R5257 C 2024-10-10 parent=R5256 speaker=8]
+BODY:
+and don't like Microsoft a lot lol
+[END R5257]
+
+[R5258 C 2024-10-10 parent=UNSPECIFIED speaker=9]
+BODY:
+it's all about money
+https://youtu.be/YcXMhwF4EtQ?si=KRiJzoZK3cPpGEsZ
+[END R5258]
+
+[R5259 C 2024-10-10 parent=UNSPECIFIED speaker=10]
+BODY:
+There are a few reasons but the biggest are:
+    
+        
+      
+      Not a big enough user base for it to be profitable or worth the effort
+    
+    
+      
+      Different distros are...well sometimes pretty different. It's not as if fairly platform-agnostic linux applications can't be written, but the amount of variation tends to spook the corpos
+    
+    
+      
+      Reason one but harder this time
+    
+    
+      
+      There are a few companies that are reasonably chill and in the case of Spotify for instance they have an official linux app, but that's a developer passion project and as I understand it they do that on their own time just with Spotify agreeing not to get mad
+[END R5259]
+
+[R5260 C 2024-10-10 parent=UNSPECIFIED speaker=11]
+BODY:
+Because there’s enough market share for Macs that it’s worth it for Microsoft. Otherwise they want you to dual boot to have access. Forces you to buy Windows and buy their applications.
+[END R5260]
+
+[R5261 C 2024-10-10 parent=UNSPECIFIED speaker=12]
+BODY:
+Linux Desktop Market Share is actually low, but I believe that with the possibility of (even paid) MS and Adobe products it could be much greater than it is today. Both those companies (especially MS) simply don’t like that.
+[END R5261]
+
+[R5262 C 2024-10-10 parent=UNSPECIFIED speaker=13]
+BODY:
+There aren't unofficial builds either
+[END R5262]
+
+[R5263 C 2024-10-10 parent=UNSPECIFIED speaker=14]
+BODY:
+I'm just gonna leave this here, i imagine this would go for all software:
+    
+      https://www.reddit.com/r/Games/s/RDkBKbxykJ
+https://www.reddit.com/r/Games/s/RDkBKbxykJ
+[END R5263]
+
+[R5264 C 2024-10-11 parent=UNSPECIFIED speaker=15]
+BODY:
+Why don't all cars come with interchangeable parts from different manufacturers? Why can't I use the same engines on Airbus and Boeing jets? How come I have to use a cell phone with a chip for a specific network? Why doesn't my AMD video card run CUDA projects?
+[END R5264]
+
+[R5265 C 2024-10-11 parent=UNSPECIFIED speaker=16]
+BODY:
+Fun fact: Mac's office suite is lacking features comparing to on Windows. M$ is not that stupid.
+[END R5265]
+
+=== THREAD t3_1pc5nwa | root=R0715 ===
+
+[R0715 P 2025-12-02 parent=- speaker=1]
+TITLE: I Tried Switching to Linux for 157 Days
+EXTERNAL: https://www.youtube.com/watch?v=vvBFbgyERaI
+BODY:
+
+[END R0715]
+
+[R0716 C 2025-12-02 parent=UNSPECIFIED speaker=2]
+BODY:
+I tried running Linux on my older iMac.  I had some issues with audio and Bluetooth.  The lack of iPhone support killed Linux for me.  Switched back to a Mac with a new Mac mini.
+[END R0716]
+
+[R0717 C 2025-12-02 parent=R0716 speaker=3]
+BODY:
+That's more on Apple than Linux, they refuse to allow anything of theirs to work properly on anything that ain't under their thumb. Even something like USB-C inclusion takes a whole goddamn law to implement.
+[END R0717]
+
+[R0718 C 2025-12-02 parent=R0716 speaker=4]
+BODY:
+What does iPhone support even mean?
+[END R0718]
+
+[R0719 C 2025-12-02 parent=R0718 speaker=2]
+BODY:
+I couldn’t figure out how to add music to my iPhone music app to listen to music with CarPlay.
+[END R0719]
+
+[R0720 C 2025-12-02 parent=MISSING:t1_nrvcbn9 speaker=5]
+BODY:
+As somebody who has been using all manner of operating systems for four decades and who has an entire datacenter of Linux and BSD machines I manage, Linux as a desktop operating system is a waste of time.
+[END R0720]
+
+[R0898 C 2025-12-02 parent=R0720 speaker=6]
+BODY:
+So is literally any commercial operating system, what's your point?
+[END R0898]

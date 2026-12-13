@@ -1,0 +1,1789 @@
+
+=== THREAD t3_1yi0n2t | root=R2867 ===
+
+[R2867 P 2026-12-11 parent=- speaker=1]
+TITLE: Linux Noob Having Install Issues.
+BODY:
+Straight to the point, I have no idea what the hell I'm doing. Been trying to install Wine and yabridge, but I keep getting errors surrounding 14 something or others that are either broken or being held. Can't update, upgrade, uninstall, or even locate them because they apparently don't exist. I followed numerous types of trouble shooting instructions, and I've been at it for about 2 days. So any help would be very much appreciated. I went ahead and copied everything I've done in the terminal my last go around. Mind you I followed the command instructions from the Wine website itself. The problem is that most of this is chicken scratch to me. So I don't know what's up for real. Hopefully you guys can tell me where my goofy-self has the game f*cked up.
+    ogi_kidd@OgiKidd-Aspire-TC-875:~$ cat /etc/os-release
+NAME="Linux Mint"
+VERSION="22.3 (Zena)"
+ID=linuxmint
+ID_LIKE="ubuntu debian"
+PRETTY_NAME="Linux Mint 22.3"
+VERSION_ID="22.3"
+HOME_URL="https://www.linuxmint.com/"
+SUPPORT_URL="https://forums.linuxmint.com/"
+BUG_REPORT_URL="http://linuxmint-troubleshooting-guide.readthedocs.io/en/latest/"
+PRIVACY_POLICY_URL="https://www.linuxmint.com/"
+VERSION_CODENAME=zena
+UBUNTU_CODENAME=noble
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo mkdir -pm755 /etc/apt/keyrings
+wget -O - https://dl.winehq.org/wine-builds/winehq.key | sudo gpg --dearmor -o /etc/apt/keyrings/winehq-archive.key -
+--2026-12-10 19:49:34--  https://dl.winehq.org/wine-builds/winehq.key
+File '/etc/apt/keyrings/winehq-archive.key' exists. Overwrite? (y/N) Resolving dl.winehq.org (dl.winehq.org)... 2a04:4e42:52::729, 199.232.74.217
+                                                                 Connecting to dl.winehq.org (dl.winehq.org)|2a04:4e42:52::729|:443... connected.
+                                                                 HTTP request sent, awaiting response... 200 OK
+                               Length: 3212 (3.1K) [application/pgp-keys]
+                                                                         Saving to: ‘STDOUT’
+
+-                   100%[===================>]   3.14K  --.-KB/s    in 0s      
+
+                                                                               2026-12-10 19:49:34 (9.22 MB/s) - written to stdout [3212/3212]
+
+                                                              sudo dpkg --add-architecture i386  sudo dpkg --add-architecture i386
+Enter new filename: sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/noble/winehq-noble.sources
+gpg: can't create 'sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/noble/winehq-noble.sources': No such file or directory
+gpg: no valid OpenPGP data found.
+gpg: dearmoring failed: No such file or directory
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/noble/winehq-noble.sources
+--2026-12-10 19:52:59--  https://dl.winehq.org/wine-builds/ubuntu/dists/noble/winehq-noble.sources
+Resolving dl.winehq.org (dl.winehq.org)... 2a04:4e42:52::729, 199.232.74.217
+Connecting to dl.winehq.org (dl.winehq.org)|2a04:4e42:52::729|:443... connected.
+HTTP request sent, awaiting response... 304 Not Modified
+File ‘/etc/apt/sources.list.d/winehq-noble.sources’ not modified on server. Omitting download.
+
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo dpkg --add-architecture i386
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt update
+Ign:1 http://packages.linuxmint.com zena InRelease
+Hit:2 http://packages.linuxmint.com zena Release                               
+Ign:3 https://repo.vivaldi.com/stable/deb stable InRelease                     
+Hit:4 https://dl.winehq.org/wine-builds/debian bookworm InRelease              
+Hit:5 https://dl.winehq.org/wine-builds/debian forky InRelease                 
+Hit:7 https://repo.vivaldi.com/stable/deb stable Release                       
+Hit:8 http://security.ubuntu.com/ubuntu noble-security InRelease               
+Hit:9 https://dl.winehq.org/wine-builds/ubuntu jammy InRelease                 
+Hit:10 http://archive.ubuntu.com/ubuntu noble InRelease             
+Hit:11 https://packages.microsoft.com/repos/code stable InRelease   
+Hit:12 https://dl.winehq.org/wine-builds/ubuntu noble InRelease
+Hit:13 https://dl.winehq.org/wine-builds/ubuntu resolute InRelease
+Hit:15 https://dl.winehq.org/wine-builds/ubuntu stonking InRelease
+Hit:16 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:17 https://dl.winehq.org/wine-builds/debian trixie InRelease
+Hit:18 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+14 packages can be upgraded. Run 'apt list --upgradable' to see them.
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt install --install-recommends winehq-staging
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Some packages could not be installed. This may mean that you have
+requested an impossible situation or if you are using the unstable
+distribution that some required packages have not yet been created
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+
+The following packages have unmet dependencies:
+ winehq-staging : Depends: wine-staging (= 12.0~rc1~trixie-1)
+E: Unable to correct problems, you have held broken packages.
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt remove winehq-devel wine-devel wine-devel-amd64 wine-devel-i386:i386
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Package 'winehq-devel' is not installed, so not removed
+Package 'wine-devel' is not installed, so not removed
+Package 'wine-devel-amd64' is not installed, so not removed
+Package 'wine-devel-i386:i386' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 14 not upgraded.
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt install libpoppler-glib8:{i386,amd64}=22.02.0-2ubuntu0.3
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Package libpoppler-glib8 is a virtual package provided by:
+  libpoppler-glib8t64 24.02.0-1ubuntu9.11 (= 24.02.0-1ubuntu9.11)
+You should explicitly select one to install.
+
+Package libpoppler-glib8:i386 is a virtual package provided by:
+  libpoppler-glib8t64:i386 24.02.0-1ubuntu9.11 (= 24.02.0-1ubuntu9.11)
+You should explicitly select one to install.
+
+E: Version '22.02.0-2ubuntu0.3' for 'libpoppler-glib8:i386' was not found
+E: Version '22.02.0-2ubuntu0.3' for 'libpoppler-glib8' was not found
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt-key del "D43F 6401 4536 9C51 D786 DDEA 76F1 A20F F987 672F"
+Warning: apt-key is deprecated. Manage keyring files in trusted.gpg.d instead (see apt-key(8)).
+OK
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt install --install-recommends wine-staging
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Some packages could not be installed. This may mean that you have
+requested an impossible situation or if you are using the unstable
+distribution that some required packages have not yet been created
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+
+The following packages have unmet dependencies:
+ wine-staging-amd64 : Depends: libavcodec61 (>= 7:7.1.5) but it is not installable
+                      Depends: libavformat61 (>= 7:7.1.5) but it is not installable
+                      Depends: libavutil59 (>= 7:7.1.5) but it is not installable
+                      Depends: libwayland-client0 (>= 1.23.0) but 1.22.0-2.1build1 is to be installed
+ wine-staging-i386:i386 : Depends: libavcodec61:i386 (>= 7:7.1.5) but it is not installable
+                          Depends: libavformat61:i386 (>= 7:7.1.5) but it is not installable
+                          Depends: libavutil59:i386 (>= 7:7.1.5) but it is not installable
+                          Depends: libwayland-client0:i386 (>= 1.23.0) but 1.22.0-2.1build1 is to be installed
+E: Unable to correct problems, you have held broken packages.
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo dpkg --configure -a
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt-get install -f
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+0 upgraded, 0 newly installed, 0 to remove and 14 not upgraded.
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt-get clean && sudo apt-get update
+Ign:1 http://packages.linuxmint.com zena InRelease
+Hit:2 http://packages.linuxmint.com zena Release                               
+Ign:3 https://repo.vivaldi.com/stable/deb stable InRelease                     
+Hit:4 https://dl.winehq.org/wine-builds/debian bookworm InRelease              
+Hit:6 https://packages.microsoft.com/repos/code stable InRelease               
+Hit:7 https://dl.winehq.org/wine-builds/debian forky InRelease                 
+Hit:8 https://dl.winehq.org/wine-builds/ubuntu jammy InRelease                 
+Hit:9 https://repo.vivaldi.com/stable/deb stable Release                       
+Hit:10 https://dl.winehq.org/wine-builds/ubuntu noble InRelease                
+Hit:11 https://dl.winehq.org/wine-builds/ubuntu resolute InRelease  
+Hit:12 http://security.ubuntu.com/ubuntu noble-security InRelease   
+Hit:13 http://archive.ubuntu.com/ubuntu noble InRelease             
+Hit:14 https://dl.winehq.org/wine-builds/ubuntu stonking InRelease
+Hit:16 https://dl.winehq.org/wine-builds/debian trixie InRelease
+Hit:17 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:18 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Reading package lists... Done
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt-get upgrade
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Calculating upgrade... Done
+The following upgrades have been deferred due to phasing:
+  dirmngr gnupg gnupg-utils gpg gpg-agent gpgconf gpgsm gpgv gstreamer1.0-gtk3
+  gstreamer1.0-plugins-good gstreamer1.0-plugins-good:i386 keyboxd
+  libgstreamer-plugins-good1.0-0 libgstreamer-plugins-good1.0-0:i386
+0 upgraded, 0 newly installed, 0 to remove and 14 not upgraded.
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt-get dist-upgrade
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Calculating upgrade... Done
+The following upgrades have been deferred due to phasing:
+  dirmngr gnupg gnupg-utils gpg gpg-agent gpgconf gpgsm gpgv gstreamer1.0-gtk3
+  gstreamer1.0-plugins-good gstreamer1.0-plugins-good:i386 keyboxd
+  libgstreamer-plugins-good1.0-0 libgstreamer-plugins-good1.0-0:i386
+0 upgraded, 0 newly installed, 0 to remove and 14 not upgraded.
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt-get purge zlib1g-dev
+sudo apt-get autoremove
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Package 'zlib1g-dev' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 14 not upgraded.
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+0 upgraded, 0 newly installed, 0 to remove and 14 not upgraded.
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt-get install libssl-dev
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Suggested packages:
+  libssl-doc
+The following NEW packages will be installed:
+  libssl-dev
+0 upgraded, 1 newly installed, 0 to remove and 14 not upgraded.
+Need to get 2,410 kB of archives.
+After this operation, 13.3 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libssl-dev amd64 3.0.13-0ubuntu3.18 [2,410 kB]
+Fetched 2,410 kB in 2s (1,326 kB/s)     
+Selecting previously unselected package libssl-dev:amd64.
+(Reading database… 745846 files and directories currently installed.)
+Preparing to unpack …/libssl-dev_3.0.13-0ubuntu3.18_amd64.deb…
+Unpacking libssl-dev:amd64 (3.0.13-0ubuntu3.18)…
+Setting up libssl-dev:amd64 (3.0.13-0ubuntu3.18)…
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo dpkg --add-architecture i386
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/noble/winehq-noble.sources
+--2026-12-10 20:04:30--  https://dl.winehq.org/wine-builds/ubuntu/dists/noble/winehq-noble.sources
+Resolving dl.winehq.org (dl.winehq.org)... 2a04:4e42:52::729, 199.232.74.217
+Connecting to dl.winehq.org (dl.winehq.org)|2a04:4e42:52::729|:443... connected.
+HTTP request sent, awaiting response... 304 Not Modified
+File ‘/etc/apt/sources.list.d/winehq-noble.sources’ not modified on server. Omitting download.
+
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt update
+Ign:1 http://packages.linuxmint.com zena InRelease
+Hit:2 http://security.ubuntu.com/ubuntu noble-security InRelease               
+Hit:3 http://packages.linuxmint.com zena Release                               
+Ign:4 https://repo.vivaldi.com/stable/deb stable InRelease                     
+Hit:5 https://dl.winehq.org/wine-builds/debian bookworm InRelease              
+Hit:6 https://dl.winehq.org/wine-builds/debian forky InRelease                 
+Hit:7 http://archive.ubuntu.com/ubuntu noble InRelease                         
+Hit:8 https://dl.winehq.org/wine-builds/ubuntu jammy InRelease                 
+Hit:9 https://repo.vivaldi.com/stable/deb stable Release                       
+Hit:10 https://packages.microsoft.com/repos/code stable InRelease   
+Hit:11 https://dl.winehq.org/wine-builds/ubuntu noble InRelease     
+Hit:12 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:13 https://dl.winehq.org/wine-builds/ubuntu resolute InRelease
+Hit:15 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Hit:16 https://dl.winehq.org/wine-builds/ubuntu stonking InRelease
+Hit:17 https://dl.winehq.org/wine-builds/debian trixie InRelease
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+14 packages can be upgraded. Run 'apt list --upgradable' to see them.
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt install --install-recommends winehq-staging
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Some packages could not be installed. This may mean that you have
+requested an impossible situation or if you are using the unstable
+distribution that some required packages have not yet been created
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+
+The following packages have unmet dependencies:
+ winehq-staging : Depends: wine-staging (= 12.0~rc1~trixie-1)
+E: Unable to correct problems, you have held broken packages.
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ apt list --upgradable
+Listing... Done
+dirmngr/noble-updates 2.4.4-2ubuntu17.7 amd64 [upgradable from: 2.4.4-2ubuntu17.6]
+gnupg-utils/noble-updates 2.4.4-2ubuntu17.7 amd64 [upgradable from: 2.4.4-2ubuntu17.6]
+gnupg/noble-updates,noble-updates 2.4.4-2ubuntu17.7 all [upgradable from: 2.4.4-2ubuntu17.6]
+gpg-agent/noble-updates 2.4.4-2ubuntu17.7 amd64 [upgradable from: 2.4.4-2ubuntu17.6]
+gpg/noble-updates 2.4.4-2ubuntu17.7 amd64 [upgradable from: 2.4.4-2ubuntu17.6]
+gpgconf/noble-updates 2.4.4-2ubuntu17.7 amd64 [upgradable from: 2.4.4-2ubuntu17.6]
+gpgsm/noble-updates 2.4.4-2ubuntu17.7 amd64 [upgradable from: 2.4.4-2ubuntu17.6]
+gpgv/noble-updates 2.4.4-2ubuntu17.7 amd64 [upgradable from: 2.4.4-2ubuntu17.6]
+gstreamer1.0-gtk3/noble-updates 1.24.2-1ubuntu1.11 amd64 [upgradable from: 1.24.2-1ubuntu1.10]
+gstreamer1.0-plugins-good/noble-updates 1.24.2-1ubuntu1.11 amd64 [upgradable from: 1.24.2-1ubuntu1.10]
+gstreamer1.0-plugins-good/noble-updates 1.24.2-1ubuntu1.11 i386 [upgradable from: 1.24.2-1ubuntu1.10]
+keyboxd/noble-updates 2.4.4-2ubuntu17.7 amd64 [upgradable from: 2.4.4-2ubuntu17.6]
+libgstreamer-plugins-good1.0-0/noble-updates 1.24.2-1ubuntu1.11 amd64 [upgradable from: 1.24.2-1ubuntu1.10]
+libgstreamer-plugins-good1.0-0/noble-updates 1.24.2-1ubuntu1.11 i386 [upgradable from: 1.24.2-1ubuntu1.10]
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt upgrade dirmngr/noble-updates 2.4.4-2ubuntu17.6
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+E: Unable to locate package 2.4.4-2ubuntu17.6
+E: Couldn't find any package by glob '2.4.4-2ubuntu17.6'
+ogi_kidd@OgiKidd-Aspire-TC-875:~$ sudo apt install dirmngr/noble-updates 2.4.4-2ubuntu17.6
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+E: Unable to locate package 2.4.4-2ubuntu17.6
+E: Couldn't find any package by glob '2.4.4-2ubuntu17.6'
+[END R2867]
+
+[R2868 C 2026-12-11 parent=UNSPECIFIED speaker=2]
+BODY:
+You are mixing repositories meant for many different versions of Ubuntu and Debian. You should only have Ubuntu Noble repos.
+    
+      After you remove the incorrect repos, the easier way to use Wine would be to use a GUI manager for it like Bottles.
+[END R2868]
+
+[R2869 C 2026-12-11 parent=R2868 speaker=1]
+BODY:
+I don't know what any of that means. All I know is that I followed what the site told me. I looked for the Debain instructions, clicked the link. Prep went smooth, but then I get confused at Wine HQ because I slapped the command in there, hit enter, and then it just.... Stopped like it was expecting something from me. Read the instructions 100 time. Shit's chicken scratch to me. So I just proceed with the next thing, jump down to the Noble commands. Shove em both in there, no lube. More weirdness, but I trust the process. I jump to the Update and Install Wine sections, and this is where I now officially find that my ass is top side with my face in the pillow. Me questioning what's happening and how I got into this position. I'm getting ran through by 14 strangers telling me that they don't exist as they continue to ram me further. I'm breathing heavy, so is my computer. Like a good Kenny, I go searchin for answers. Each suggestion treating my cheeks like an intense and unwarranted game of patty cake the deeper I go. So now I'm here. If all of that sounds wildly confusing and off putting, congratulations, you now know exactly how I feel. I need it in plain English, my guy.
+[END R2869]
+
+[R2870 C 2026-12-11 parent=R2869 speaker=2]
+BODY:
+Can you share the output of ls /etc/apt/sources.list.d/ from a terminal?
+[END R2870]
+
+[R2871 C 2026-12-11 parent=UNSPECIFIED speaker=3]
+BODY:
+sudo mkdir -p /root/winehq-backup &&
+sudo find /etc/apt/sources.list.d/ -maxdepth 1 -name 'winehq*' -type f -exec mv -t /root/winehq-backup/ {} + &&
+sudo dpkg --add-architecture i386 &&
+sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/noble/winehq-noble.sources &&
+sudo apt update &&
+sudo apt install --install-recommends winehq-staging
+      This will back up your existing wineHQ repositories, add the right noble repository, refresh ATP, and install wine- staging.
+[END R2871]
+
+[R2872 C 2026-12-11 parent=R2871 speaker=1]
+BODY:
+Big bet, I appreciate it, my guy. What about those 14 what's a who's it's that kept coming up? Those gone or is that entirely unrelated?
+[END R2872]
+
+[R2873 C 2026-12-11 parent=R2872 speaker=3]
+BODY:
+No worries, those 14 packages are just updates that havent been rolled out to you yet. Just ignore them they're unrelated to your wine issue.
+[END R2873]
+
+[R2956 C 2026-12-11 parent=R2873 speaker=1]
+BODY:
+Alright, so now what am I doing to get yabridge so I can get these plugins going?
+[END R2956]
+
+=== THREAD t3_1ygzvwl | root=R0409 ===
+
+[R0409 P 2026-12-09 parent=- speaker=1]
+TITLE: Second time getting completely lost in Linux. An experience.
+BODY:
+So. Last year I bought a book. "Raspberry Pi for Radio Amateurs".Came with an USB SDR stick. Was REALLY looking forwards to using it.
+    
+      Most of the commands were out of date. Book is from 2025, I believe.Welll, not the commands itself, ofcourse; but rather the sources, the downloadpages, the "Get" lines.How I needed a bunch of other plugins or what-have-you for things to work.
+    
+      Used Mistral AI to help me without results. I don't know the vocabulary, the commands, ... How linux works, in short. It would be nice if everything you need to get this stuff working was packaged in one place.
+    
+      Today, not on PiOS, but on mt HTPC's Bazzite; I tried to get Need for Speeds 4 Road Challenge working. Turns out Proton can't run it because it's an old 32bit app, you need Wine. I used Lutris to help me along. Looks very handy! Until I noticed that Wine needs to be reconfigured to work with 32 bit apps. Wine was already installed trough Bazaar, at the same time I got Lutris and yet, the file I needed for configuring Wine to use 32 was not present in the Wine directory.I followed several instructions from fora from 2016 to 2023, I asked and presented the error to Mistral Vibe AI again and....nope.In an attempt to go find my own way, I try another installation fine. It works! Nostalgic menu music fills the room, I select a race, press enter and.... black screen.
+    
+      Where do I configure nGlide? Ive seen it being installed, yet I can't find it!It uses Vulcan, but it needs certain extensions... where do I get those?
+    
+      One pitfall after another one. The moment I think I conquered an error, another represents itself.
+    
+      Ofcourse, I have no clue what I'm doing. My background is Windows, from 95 to recent.
+    
+      I'm not giving up! But in the meantime I might spend fortunes hurling keyboards trough computer screens.
+[END R0409]
+
+[R0410 C 2026-12-10 parent=UNSPECIFIED speaker=2]
+BODY:
+Bazzite may be hampering you slightly. It is an immutable OS by design l, which is great for most users since it is much harder to mess up something unintentionally. Unfortunately this also means it lacks some of the flexibility you would normally see in a traditional Linux distro. 
+    
+      The raspberry pi runs a version of Debian by default, and your legacy games may work better under something like CachyOS.
+[END R0410]
+
+[R0411 C 2026-12-11 parent=R0410 speaker=3]
+BODY:
+old forum tutorials assume a standard filesystem, so following them on an immutable setup is a guaranteed headache since half the paths are read-only.
+[END R0411]
+
+[R0412 C 2026-12-10 parent=UNSPECIFIED speaker=4]
+BODY:
+You're trying to do too much too quickly without learning required background. Imaging getting kit of "How to build your own backyard nuclear reactor" without any background in mining, smelting, ore enrichment, or electrical engineering. You'll be just as lost.
+    
+      Need to learn more about general Linux administration before getting into something this complicated and specialised. Any thing with custom hardware is like top 0.1%.
+    
+      Get general Linux books and learn background. Go through all of these books in link below first and make sure you understand concepts at high-level 1st. Then know how to implement things one command at time without having to crack open manual. Stuff like:
+    
+      - create users & groups, different levels of access permissions- configure private and public DNS entries- set up file-sharing folder, such as TV-shows to share with 8 TVs around house- set up public website, share family photos or something- determine hardware drivers needed and installing them
+    
+      https://adminschoice.com/10-must-have-oreilly-books-for-system-administrators/
+https://adminschoice.com/10-must-have-oreilly-books-for-system-administrators/
+[END R0412]
+
+[R0413 C 2026-12-10 parent=R0412 speaker=5]
+BODY:
+True this.
+    
+      SDR is a complex subject to start with. Doing it on Linux is not any more difficult than other platforms, but you have to know and understand the platform first.
+    
+      It's not "gatekeeping" to tell you that having to learn a lot of stuff before you are going to start seeing success.Sorry I don;t have better news.
+[END R0413]
+
+[R0414 C 2026-12-10 parent=R0413 speaker=1]
+BODY:
+I fully accept this :). It was just an excerpt of my current experiences with a new kind of OS  ^^
+[END R0414]
+
+[R0593 C 2026-12-10 parent=R0414 speaker=4]
+BODY:
+yes. Back up and get more wins in a row. Less frustrating and you'll learn more and quicker.
+    
+      Wow, it's been +20yrs since I've played NFS4. Gonna try getting it running on Linux and see what it takes.
+[END R0593]
+
+[R0415 C 2026-12-10 parent=R0412 speaker=6]
+BODY:
+You'll get there, keep going.
+[END R0415]
+
+[R0416 C 2026-12-10 parent=UNSPECIFIED speaker=7]
+BODY:
+so its not true that proton doesn't work with 32 bit program, there some programs that people say only work on wine but 32 bit has nothing to do with it
+    
+      what you need to know is, when you use proton or wine files are stored in a prefix, the prefix is like a windows c drive but its a folder on you computer, if you are installing things via a launcher like steam, heroic, faugus, lutris etc each game gets its own prefix by default, a system install of wine will have its own prefix, but if your using it via a launcher it will have a separate one for each game by default
+    
+      so you need to find the prefix that need for speed is in, you probably didn't install nGlide in the right prefix
+    
+      if you need to run a program in that prefix use protontricks, or your launcher has a option like "run file in prefix" use that
+    
+      (lutis is a one of the more complicated launchers but it has this option)
+[END R0416]
+
+[R0417 C 2026-12-10 parent=UNSPECIFIED speaker=8]
+BODY:
+I'm not familiar with that particular book, but all of the ham tools should be readily available elsewhere. I've used hamlib, flrig, fldigi, wsjtx, js8call, direwolf, xastir... and probably some others that I'm not remembering at the moment. Mostly on Linux Mint (Debian/Ubuntu base), but I have installed some of these on other distros.
+    
+      What exactly are you looking to do?
+    
+      ---
+    
+      Have you tried the stuff listed on the winehq page for NFS4?
+    
+      https://appdb.winehq.org/objectManager.php?sClass=version&iId=4101
+    
+      Expand the Test Results and the HowTo/Notes sections.
+    
+      ---
+    
+      Re: Wine 32bit - I'm not familiar with Bazzite, but I would try installing Wine following the instructions for Fedora.
+    
+      https://gitlab.winehq.org/wine/wine/-/wikis/Fedora
+    
+      Although Bazzite being immutable might stand in the way.
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=4101
+https://gitlab.winehq.org/wine/wine/-/wikis/Fedora
+[END R0417]
+
+[R0418 C 2026-12-10 parent=UNSPECIFIED speaker=9]
+BODY:
+I'd just install Windows XP inside a VM then you can play all your old games. IMO it's better to use things like as close as possible to how they were intended to.
+    
+      Also never follow AI advice if you don't understand it.
+[END R0418]
+
+[R0419 C 2026-12-10 parent=R0418 speaker=10]
+BODY:
+Keep going, you'll get there.
+[END R0419]
+
+[R0420 C 2026-12-10 parent=UNSPECIFIED speaker=11]
+BODY:
+Not Linux per se, but if you want to play with Windows apps on Linux, then you have to have knowledge in both cookie jars and walk along both aisles, so to speak. In this case, the Windows 64-bit system uses WOW64 (Windows 32-bit on Windows 64-bit) as the compatibility subsystem that lets unmodified 32-bit applications run on 64-bit versions of Windows.
+    
+      Itʼs like a rabbit hole that you can keep on finding out more to do and learn.
+[END R0420]
+
+[R0421 C 2026-12-10 parent=UNSPECIFIED speaker=12]
+BODY:
+Keep going, you'll get there.
+[END R0421]
+
+[R0422 C 2026-12-10 parent=UNSPECIFIED speaker=13]
+BODY:
+This isn't a general Linux problem, you simply found yourself in an extreme corner case
+[END R0422]
+
+[R0423 C 2026-12-10 parent=R0422 speaker=1]
+BODY:
+Seems that way, but a lot of comments are correct: I dont know shit. ^^
+[END R0423]
+
+=== THREAD t3_1rxl854 | root=R5033 ===
+
+[R5033 P 2026-03-19 parent=- speaker=1]
+TITLE: Linux os specifically for CAD software and design?
+BODY:
+Any Linux distro made specifically for CAD? A computer with solidworks and only solidworks for instance. I’m just tired of ms bloatware malware spyware at this point. Does anyone have experience with this or have tried to make their own solutions?
+[END R5033]
+
+[R5034 C 2026-03-19 parent=UNSPECIFIED speaker=2]
+BODY:
+There are not 100s of magical distros that are designed specifically for XYZ app. Find a Linux distro that packages your software then pick one you like and most importantly the Desktop Environment you like, such as Gnome, KDE, XFCE, etc since that is what you will be interacting with.
+[END R5034]
+
+[R5035 C 2026-03-19 parent=R5034 speaker=3]
+BODY:
+Every distro in the end does the same.
+    
+      The biggest difference you’ll notice as a user is the package manager and ease of setup.
+    
+      And what flavour of desktop you choose of course.
+[END R5035]
+
+[R5036 C 2026-03-19 parent=UNSPECIFIED speaker=4]
+BODY:
+solidworks
+    
+    
+      https://appdb.winehq.org/objectManager.php?sClass=application&iId=318
+    
+      Windows
+https://appdb.winehq.org/objectManager.php?sClass=application&iId=318
+[END R5036]
+
+[R5037 C 2026-03-19 parent=R5036 speaker=5]
+BODY:
+https://appdb.winehq.org/objectManager.php?sClass=application&iId=318
+    
+    
+      So much seaweed green, I could make a salad
+https://appdb.winehq.org/objectManager.php?sClass=application&iId=318
+[END R5037]
+
+[R5038 C 2026-03-19 parent=UNSPECIFIED speaker=6]
+BODY:
+Solidworks doesn't run natively on Linux 
+    
+      You'd still need a windows compatibility layer for it to run.
+    
+      If you just don't want windows bloat
+    
+      De bloat windows
+    
+      Or run Linux with a VM or wine and run solid works as the only program...
+    
+      Or use any of the Linux cad programs... https://www.reddit.com/r/3Dprinting/comments/18sbj7u/cad_on_linux_what_do_you_guys_use/
+    
+      Freecad, solve space or just run a vm
+https://www.reddit.com/r/3Dprinting/comments/18sbj7u/cad_on_linux_what_do_you_guys_use/
+[END R5038]
+
+[R5039 C 2026-03-19 parent=R5038 speaker=7]
+BODY:
+In all fairness, "debloat / set up your Windows" is the most helpful tip you can give to most of the people who want to change things, don't know what OS is, and recently get lost trying Linux
+    
+      You can also get a lot of hate for saying the truth, though.
+[END R5039]
+
+[R5040 C 2026-06-08 parent=R5039 speaker=8]
+BODY:
+How do you even de bloat windows, half the shit I want to rip out of it like forcibly reinstalls itself
+[END R5040]
+
+[R5041 C 2026-03-19 parent=R5039 speaker=6]
+BODY:
+Hahaha
+    
+      Yup
+[END R5041]
+
+[R5042 C 2026-03-19 parent=MISSING:t1_ob87a6m speaker=6]
+BODY:
+Solidworks runs in VM with no special setup other than sometimes needing to disable opengl and configuration storage.
+    
+      I have a few friends who run it in vms on their macs. And as far as I know they didn't have any issues in getting their copies of solidworks to activate.
+    
+      Although one did have issues when transferring between a VM and had to get tech support.
+    
+      Now, running it in multiple vms, yes you'd probably need a enterprise license. Because each simultaneous instance is its own license or seat. 
+    
+      The solid works network license or floating license that your talking about is more for, if you have multiple VM and want solid works on all of them and are switching between them constantly and they are all trying to activate and deactivate.
+[END R5042]
+
+[R5043 C 2026-03-26 parent=UNSPECIFIED speaker=9]
+BODY:
+NX had linux support up to version 12. Here is a link to old reddit post -> https://www.reddit.com/r/linuxquestions/comments/ukbvk3/siemens_nx_12_on_linux/
+    
+      I haven't experimented with it yet. As i have a need to use multiple different windows tools. My old music gear supports only windows and industry standard engineering software packages are not yet supported on linux and probably won't be in the future.
+    
+      So i built myself a separate pc besides my debian desktop pc, that i installed windows on bare metal and use it over RDE
+https://www.reddit.com/r/linuxquestions/comments/ukbvk3/siemens_nx_12_on_linux/
+[END R5043]
+
+[R5044 C 2026-03-19 parent=UNSPECIFIED speaker=10]
+BODY:
+if you wanted to 'remaster' a linux distro to contain a small set of programs, MXlinux has tools to make that fairly easy.  MXlinux is related to debian.
+    
+      But it seems a bit overkill. :)   But I have seen Distros even more 'single app focused'  such as a 'distraction free' writing setup.
+[END R5044]
+
+[R5045 C 2026-03-19 parent=UNSPECIFIED speaker=11]
+BODY:
+Windows 10/11 ltsc
+    
+      Wither as a vm or dual boot.
+    
+      You can pass through your graphics card pretty well in linux
+    
+      If you want to complicate it you can setup and install windows ltsc with your software, then run it headless to it just launches your cad software (appearing) inside of linux
+[END R5045]
+
+[R5046 C 2026-03-19 parent=UNSPECIFIED speaker=12]
+BODY:
+All distros share more or less the same graphic input/output system. There are some more eager to dump the (older) X11 system in favour of the (newer) Wayland. For CAD you almost certainly want X11.
+[END R5046]
+
+[R5047 C 2026-03-19 parent=UNSPECIFIED speaker=13]
+BODY:
+Do you even know if the software you want to run works on this operating system (not a question).
+[END R5047]
+
+[R5048 C 2026-03-19 parent=UNSPECIFIED speaker=14]
+BODY:
+Is there some version of Windows especially for CAD? Why would the Linux distro matter? It doesn't. Just install your CAD app on whatever distro you prefer.
+[END R5048]
+
+[R5049 C 2026-03-19 parent=UNSPECIFIED speaker=15]
+BODY:
+Solidworks is truly terrible without a GPU. Can’t do that through Wine AFAIK. So that leaves running it in a VM and passing your GPU through.
+[END R5049]
+
+[R5050 C 2026-03-19 parent=UNSPECIFIED speaker=16]
+BODY:
+Caelinux may be of interest but has not been updated recently
+    
+      https://www.caelinux.com/CMS3/
+https://www.caelinux.com/CMS3/
+[END R5050]
+
+[R5051 C 2026-03-19 parent=UNSPECIFIED speaker=17]
+BODY:
+CAD software can either run on Linux, not suck or neither. "Both" isn't an option.
+[END R5051]
+
+[R5052 C 2026-03-19 parent=UNSPECIFIED speaker=18]
+BODY:
+If you move to OnShape like I did, Linux loves you.
+[END R5052]
+
+[R5053 C 2026-03-19 parent=UNSPECIFIED speaker=19]
+BODY:
+use freecad instead of solidworks
+[END R5053]
+
+=== THREAD t3_1qa6tnr | root=R5023 ===
+
+[R5023 P 2026-01-11 parent=- speaker=1]
+TITLE: Does anyone use AutoCAD/CivilCAD on Linux Mint? How's it going?
+BODY:
+Hi everyone,
+    
+      I wanted to tell you a little about my situation and ask for your help.
+    
+      I recently installed Linux Mint 21.3 XFCE on my sister's computer because her Windows license had expired, and I was pleasantly surprised by how well everything worked. I loved the results when I tried it.
+    
+      Now I'm seriously considering starting to use Linux Mint myself, but I have an important question: I'm an engineering student and I use Autodesk programs quite a bit, mainly AutoCAD and CivilCAD.
+    
+      My question is whether anyone has managed to use AutoCAD or CivilCAD on Linux Mint, and how well or poorly these programs work. I know they aren't native to Linux, but are there any practical ways to run them? Is it stable? Is it worth trying?
+    
+      Thanks in advance for any advice or experience you can share.
+    
+      Note: This post was translated with the help of ChatGPT, as English is not my native language.
+[END R5023]
+
+[R5024 C 2026-01-11 parent=MISSING:t1_nz0r1a1 speaker=1]
+BODY:
+I understand, it works with DWG files?
+[END R5024]
+
+[R5025 C 2026-01-11 parent=R5024 speaker=2]
+BODY:
+I use ODA File Converter to convert DWG files between Librecads DFX. Works great.
+[END R5025]
+
+[R5026 C 2026-01-12 parent=MISSING:t1_nz0r1a1 speaker=3]
+BODY:
+Where Librecad is fun to play with, it is by no means AutoCAD. When I moved to Linux I got QCAD. This is based on the same opensource software, but has a bespoke DWG file manager. It works really really really well.
+    
+      I've had no problems with using AutoCAD files and saving them in a format that can be opened in AutoCAD.
+    
+      QCAD is a professional software, but instead of sucking your soul out, it costs about £70
+[END R5026]
+
+[R5027 C 2026-01-11 parent=MISSING:t1_nz0r1a1 speaker=4]
+BODY:
+LibreCAD sucks big unmeasured donkey balls.  Closest thing to AutoCAD's line is QCAD and to get all the good features, you need to get their QCAD Professional commercial license.  By far, QCAD is the best at maintaining DWG, DWF file formats from AutoCAD intact and interchangeable.
+    
+      Otherwise, AutoDESK products do NOT (regardless of whatever random linux geeks say "oh you just run wine/bottles/winapps/vm  bad advice).  These basement dwellers have NEVER used the commercial Window Apps they willy nilly toss around as being easy to emulate on Linux - getting an app to load and actually having a app and it's full feature set available on linux are TWO COMPLETELY DIFFERENT THINGS.
+[END R5027]
+
+[R5028 C 2026-01-11 parent=UNSPECIFIED speaker=5]
+BODY:
+Not any recent version of AutoCAD by the look of it: https://appdb.winehq.org/objectManager.php?sClass=application&iId=86
+https://appdb.winehq.org/objectManager.php?sClass=application&iId=86
+[END R5028]
+
+[R5029 C 2026-01-11 parent=UNSPECIFIED speaker=6]
+BODY:
+I don't have licenses for those pieces of software, as I'm not an industrial 3D designer, and they cost the bank.
+    
+      But sometimes I do wonder if those wouldn't work of you buy CrossOver or run it in a VM with a dedicated GPU?
+    
+      Is it really impossible?
+    
+      I know that some design studios have actually switched to cloud hosted streaming of their CAD (just like you can buy an nvidia now subscription), because then they don't need every employee to have a beefy workstation, nor their own software licenses. they simply buy time in the cloud to get the tools they need, and it's cheaper than buying 50 beefy workstations and a license subscription... I would believe that those providers run their servers on Xen or VMWare ... which are both very thin hypervisors based upon Linux.
+    
+      Unfortunately my own proxmox server doesn't have a separate GPU (it's an old ThinkPad Yoga that MS didn't think could run Win11). But I think it would be an interesting thing to test... I just don't have the hardware.
+https://www.codeweavers.com/crossover
+[END R5029]
+
+[R5030 C 2026-01-12 parent=R5029 speaker=4]
+BODY:
+I love how people think they can migrate a dual monitor high end workstation onto a VM running on a low powered desktop and just by magic, the performance will be the same.  Here's a hint - it's NOT EVEN CLOSE.
+[END R5030]
+
+[R5031 C 2026-01-12 parent=R5030 speaker=6]
+BODY:
+Well, i'm neither a gamer nor a 3D CAD designer, but I did support for CAD people back when their workstations were HP-UX with Nvidia Quadro cards, and I've had an Nvidia shield TV that made remote play possible (not great). It's basically a Jetson dev-board in a nice looking suit.
+    
+      Today I just support business PC's and I know we have a customer that does CAD that way...
+    
+      What surprises me is how loud this incompatibility is in the debate... do people really use these expensive pieces of pro-software for private purposes? I mean, how many people actually need the full Adobe suite for their personal stuff? how about MS Office?
+    
+      Yeah, Libre Office Calc can't handle the same in-cell scripting as Excel... but how can it be that you know how to do that, but 3 lines of bash for the linux terminal scares you?
+[END R5031]
+
+[R5032 C 2026-05-17 parent=UNSPECIFIED speaker=7]
+BODY:
+Hi! if you look for something free: (running with wine) Freedratf, Progecad Smart 2009, Draftsight2019 (native, need a 'tweak' to work actually). Paid: Bricscad, Bricscad Lite, Ares Commander, Gstarcad...just to viewer dwg: Oda File Explorer, Varicad Viewer, CST CAD Navigator.
+[END R5032]
+
+[R5198 C 2026-01-11 parent=MISSING:t1_nz0wq4z speaker=1]
+BODY:
+I understand, thank you for your time 👍
+[END R5198]
+
+=== THREAD t3_1ro0hnn | root=R5696 ===
+
+[R5696 P 2026-03-08 parent=- speaker=1]
+TITLE: Music production on Linux
+BODY:
+I switched over to Linux for quite a while now. I have an older desktop computer where I daily drive OpenSUSE Tumbleweed on and I'm quite happy with it. But I also have a new laptop with Windows 11 still on it. I really want to switch over on that device as well, but the thing holding me back is that I have a lot of music production software and VST's that i bought over the years and I don't know if I can get everything running on Linux. I have Ableton and Bitwig via Splice (which doesn't have Linux support apparently), and a bunch of VST's like Serum 2, some from Izotope and Kiloheartz and stuff like that. Is it doable and worth it to get everything running on Linux? Or is it unstable and really crappy?
+[END R5696]
+
+[R5697 C 2026-03-08 parent=MISSING:t1_o9ahro2 speaker=1]
+BODY:
+And yes, if you get Bitwig via Splice, you can't get the Linux version.
+[END R5697]
+
+[R5698 C 2026-03-08 parent=R5697 speaker=2]
+BODY:
+Splice officially provides support for macOS and Windows versions of Bitwig Studio. For access to Linux versions, please visit Bitwig's website.
+    
+    
+      This is from the splice website. Maybe just get in contact with them for better understanding.
+[END R5698]
+
+[R5699 C 2026-03-08 parent=UNSPECIFIED speaker=3]
+BODY:
+I 've used some specialized linux distributions (DeMuDi and Planet CCRMA) in the past but for music and video I switched to Windows for recording. In 2024 switched that part to a Mac Mini.
+    
+      I think atm UbuntuStudio, AV Linux or the Fedora spin geared towards audio are your best bet if you want to use Linux.
+[END R5699]
+
+[R5700 C 2026-03-08 parent=R5699 speaker=1]
+BODY:
+But is it worth it? The problem is that I have spend lots of money buying all these programs. I am open to alternatives, but it is just a waste to throw that all away. Im talking about +- 2000 bucks worth of software that I collected throughout the years.
+[END R5700]
+
+[R5701 C 2026-03-08 parent=R5700 speaker=3]
+BODY:
+No. Linux has been my main OS since late last century, it's very powerful and flexible but I moved to Mac instead of back to Linux for audio because the plugins I use and bought for the most part were available for Windows and MacOS only.
+    
+      You use the OS that suits your needs, not the other way around?
+[END R5701]
+
+[R5702 C 2026-03-08 parent=R5700 speaker=4]
+BODY:
+I'd try to separate the money spent from the utility derived.
+    
+      If the $2k worth of software does something you can't do with alternatives, or does it in a better way, then use it and don't switch.  But if you can find better alternatives for free, and you like using them more, why does the $2k matter at all?
+    
+      If it were me, I'd dual boot the windows machine and see what it's actually like to replace the current software, then from there decide which is best, and go with that.
+[END R5702]
+
+[R5703 C 2026-03-08 parent=R5700 speaker=5]
+BODY:
+Why don't you dedicate like half an afternoon and try it on the linux system you already have? The mainline kernel has had Realtime audio support for a while, so you don't really need any specific distro. You only need to research how to choose and set up the right audio server for your needs and how to use yabridger and carla for your windows VSTs.
+    
+      The arch wiki basically has a step by step guide that it's a bit outdated
+    
+      for the DAW you're cooked. But Reaper is a real professional standard and has native support.
+    
+      And honestly windows is such dogshit for audio production, you should just buy a mac
+[END R5703]
+
+[R5704 C 2026-03-10 parent=MISSING:t1_o9b8m8t speaker=1]
+BODY:
+I get it, sounds like its more of a pain then actually a viable option at this point. I guess I'll just have to sit this one out and hope for more support in the future.
+[END R5704]
+
+[R5705 C 2026-03-08 parent=UNSPECIFIED speaker=6]
+BODY:
+My main computer is on Linux (Fedora), I tried different distro and tried music production on them. The main blocking point was the VST not running well. At the end I was so pissed with the time that I spend to resolve problems that I have bought a mac for Music Production only.I was mainly using ableton (before I switched to Linux), Bitwig was cool and reaper too to work on Linux. But at then end I'm on a Mac (M1) with Logic and it's running flowlessly.
+[END R5705]
+
+[R5706 C 2026-03-10 parent=R5705 speaker=1]
+BODY:
+Yeah I feel you. I just want to produce some beats, not get into endless frustrations
+[END R5706]
+
+[R5707 C 2026-03-08 parent=UNSPECIFIED speaker=7]
+BODY:
+So I just moved completely to Linux from my Windows machine (but I still have a Backup MacBook tbh). While it was a bit cumbersome to set up I got most of what I need working. I’m running Arch Linux (but any distro should be fine) and use the native Reaper DAW Linux build. I highly recommend checking out Reaper if you haven’t. And for Windows VSTs I use Wine and Yabridge. Basically the VSTs will run in a virtualized Windows environment thanks to Wine and Yabridge makes them accessible on the Linux DAW Host. For audio I use Pipewire (with the “Cable” GUI app) and ProAudio if I remember correctly and that works pretty well. I have latency < 8ms with my Motu UltraLite MK5 audio interface and can without problems run for example Helix Native Amp Sims and play guitar through that with live monitoring.
+[END R5707]
+
+[R5708 C 2026-03-08 parent=R5707 speaker=8]
+BODY:
+That's similar to my setup! With Yabridge you just have to make sure you stay on an older wine version like 9.21 (or something like that), as newer versions apparently still tend to break stuff.
+[END R5708]
+
+[R5709 C 2026-03-08 parent=R5708 speaker=7]
+BODY:
+Yeah, unfortunately you can’t take plugin compatibility as granted with Wine.
+[END R5709]
+
+[R5710 C 2026-03-09 parent=UNSPECIFIED speaker=9]
+BODY:
+You should be able to get Ableton to work at least up to a level. Version 8 appears to fully work.
+    
+      Feel free to check your other software on the same website.
+https://appdb.winehq.org/objectManager.php?sClass=application&iId=2113
+[END R5710]
+
+[R5711 C 2026-03-08 parent=UNSPECIFIED speaker=10]
+BODY:
+I wouldn't recommend it. If you really want to, use Winboat to run those apps. But running Windows software on Linux is still unstable. Either dual boot or use a Windows virtual machine (recommendation here is QEMU).
+[END R5711]
+
+[R5712 C 2026-03-08 parent=R5711 speaker=1]
+BODY:
+Hmmm thats a shame. Looks like I'm stuck with Microslop then....
+[END R5712]
+
+[R5713 C 2026-03-08 parent=R5712 speaker=10]
+BODY:
+More niche software would run even worse on Linux, if they even run at all. Dual boot really is your best bet here. Windows for music, Linux for everything else.
+[END R5713]
+
+[R5714 C 2026-03-08 parent=UNSPECIFIED speaker=11]
+BODY:
+in french we have a great ressource for it : https://linuxmao.org/Accueil
+https://linuxmao.org/Accueil
+[END R5714]
+
+[R5715 C 2026-03-08 parent=UNSPECIFIED speaker=12]
+BODY:
+a bunch of VST's
+    
+    
+      This is where it's going to be the most painful, VSTs are hit or miss and the native solutions don't have robust solutions for handling them. There's virtual racks like Carla designed for it, but it's an extra complicated step with no guarantees of success and possible weird behavior even when things work.
+    
+      I do it because music is a hobby for me and I'm happy to work within the constraints that come with it but I out of everything I think this area is one of the hardest sells for Linux, especially when you could just have an older laptop as a dedicated DAW.
+[END R5715]
+
+[R5716 C 2026-03-08 parent=UNSPECIFIED speaker=13]
+BODY:
+For me it's hit or miss. Running everything is unlikely, but it's neither unstable nor crappy in my experience. Setting up bottles/yabridge or any other yabridge combo is going to be a bit painful, but if you end up with a working setup, well, it basically works.
+[END R5716]
+
+[R5717 C 2026-03-08 parent=UNSPECIFIED speaker=14]
+BODY:
+It’s worth trying to run through bottles. I run a windows only software through bottles and it works perfectly. Took 5 minutes to figure it out and another 5 minutes to install. You ight get lucky and the windows only software just works.
+[END R5717]
+
+[R5718 C 2026-03-09 parent=UNSPECIFIED speaker=15]
+BODY:
+I've done some music production on Linux using lmms, ardour, and pipewire-jack. It worked well enough for my simple drum machine and guitar recording needs, I've heard bitwig is decent but haven't played around with it yet.
+[END R5718]
+
+[R5719 C 2026-03-08 parent=UNSPECIFIED speaker=16]
+BODY:
+I didn’t try it, nor do i know if it can run additional plugin apps along with a DAW, but you can look into WinBoat, and maybe it can be of use for you. It is a recent project that even runs adobe crapware on Linux.
+[END R5719]
+
+=== THREAD t3_1siz9lb | root=R5952 ===
+
+[R5952 P 2026-04-12 parent=- speaker=1]
+TITLE: Advice for switching to Linux as a music producer
+BODY:
+For a while now I’ve wanted to make the jump over to Linux. I’m finally in the process of switching my phone OS over to Graphene but the other giant hurdle I’m running into is getting my Laptop switched. If it weren’t for Software like Cubase where I’ve already spent the money and time into it I would’ve switched years ago.
+    
+      All that to say I guess my main questions are am I stuck on Windows or are there alternatives or work arounds as a producer? How does Linux affect plugins and synths I’ve purchased? If I have to loose Cubase what alternatives are out there and how do they compare? General advice and tips are helpful too! I’m very new to everything when it comes to Linux so all advice is welcome!
+[END R5952]
+
+[R5953 C 2026-04-12 parent=UNSPECIFIED speaker=2]
+BODY:
+Bitwig is by far the best DAW available on linux, really flexible soft synths, really good DSP build-in, non-linear stuff on par with Ableton, modulation arguably better than Ableton, pretty good UI.
+    
+      I assume trackers aren’t of interest to you since you use Steinberg, but if they are Renoise is imo the best.
+    
+      I have tried other DAWs besides the two above (which I still use) and these were my opinions:
+    
+        
+      
+      Mixbus is interesting option if you really like the protools style of UI, has actually really high quality inbuilt DSP.
+    
+    
+      
+      Ardour is by far the best affordable/foss one, the midi can be a bit wonky, but it has decent non-linear stuff (not ableton level, but perfectly serviceable), decent comping tools, the inbuilt DSP kinda sucks (or rather it’s super basic, so you have to rely on plugins for it), has pretty decent macro system using lua.
+    
+    
+      
+      Reaper kinda sucks, the UI is clunky at best (and whoever designed the signal routing dialog window thing deserves jail time), has basically no non-linear tools, not particularly nice feeling comping workflow, also has macro/scripting system (decent one in isolation, but imo not as good as either Ardour or Mixbus).
+    
+    
+      
+      SunVox is really good free tracker and modular synth in a single package.
+    
+    
+      
+      LMMS, Qtractor etc. exist but imo they are more like cool hobby projects than actually well usable DAWs.
+    
+    
+      
+      As far as plugins are concerned it’s bit of a hit or miss… Anything with ilok drm is no-go. Lot of other stuff can be made to work if you have bit of elbow grease, yabridge and carla.
+    
+      When talking native, LV2 (and to some extent CLAP) is kinda the preferred format on linux, but VST and VST3 will work fine in basically all the more mature DAWs. The popular plugins you see people using are things like LSP, x42 and Calf suites, the former two are good but Calf plugins suck dick basically across the board. The proprietary stuff is tougher but some things support it, I think for example CHOWDSP plugins typically do?
+    
+      I use mostly the inbuilt stuff in bitwig plus hard synths, occasionally renoise/redux so I can’t comment much on soft-synths, dexxed was a soft synth I kinda liked.
+    
+      Also any class compliant hardware which is like 90% of it will work without any hassle.
+[END R5953]
+
+[R5954 C 2026-04-14 parent=R5953 speaker=1]
+BODY:
+This is extremely helpful, thank you so much!
+[END R5954]
+
+[R5955 C 2026-04-12 parent=MISSING:t1_ofohz3f speaker=3]
+BODY:
+When I switched to linux (CachyOS) I was using FL Studio. FL itself can load via WINE however there's a HUGE downside to it.... its built in plugins are guaranteed to crash when loading them 70% of the time. 3rd party plugins via yabridge or Carla are case by case, but the ones that do, work great. Due to this I tested a few linux native daws and settled on Bitwig.
+[END R5955]
+
+[R5956 C 2026-04-14 parent=MISSING:t1_ofohz3f speaker=1]
+BODY:
+I’ll look into those. Thank you for the plugin info!
+[END R5956]
+
+[R5957 C 2026-04-12 parent=MISSING:t1_ofnx8fl speaker=1]
+BODY:
+Logic is fantastic don’t get me wrong, but from what I’m aware of they’re moving to a rental model. I’m personally not comfortable giving money and spending a ton of time learning a new software that will never be “mine.”
+[END R5957]
+
+[R5958 C 2026-04-12 parent=R5957 speaker=4]
+BODY:
+I think Linux has Ardour but how you use VSTs with that I dont know all I can tell you is have seen people use VSTs with it normally so those VSTs either had a Linux Version or there is a compatiblity layer that makes it work.
+    
+      Best is to just watch a tutorial and that should clear things up.
+    
+      Here is also a link to their Website so you can see what it supports and what not: https://ardour.org/
+https://ardour.org/
+[END R5958]
+
+[R6155 C 2026-04-12 parent=R5958 speaker=1]
+BODY:
+I will! I’m mostly putting this post out just to hear what other people have to say. Hearing others thoughts and opinions helps.
+[END R6155]
+
+[R5959 C 2026-04-12 parent=R5957 speaker=2]
+BODY:
+I don’t think Logic is the reason why mac is preferable tho? Like even lot of Steinberg stuff can treat the windows support as bit second class… Hell the reason  ASIO is still a thing on windows (and no other platform has anything similar to that mess) is because MS still hasn’t figured a way to properly route audio through the system… and the drivers for audio interfaces are also way bigger mess in windows-land than mac and I would even argue linux…
+[END R5959]
+
+[R5960 C 2026-04-12 parent=MISSING:t1_ofnx8fl speaker=5]
+BODY:
+As a hobby music producer, I've never used a single Apple product in my life and I never will. Haven't missed it so far.
+[END R5960]
+
+[R5961 C 2026-04-12 parent=UNSPECIFIED speaker=6]
+BODY:
+You should (long-term) look into software that natively supports linux, which is usually also available for windows or mac.  So you can try it out now.  Some windows-native software can run on linux (using a compatibility layer called WINE); but often suboptimally especially when it comes to audio.  Like some might work and perform fine; but if you want complete reliability and indefinite future-proofing, it's better long-term to go with native tools.
+    
+      There's a fairly comprehensive article on this topic that you might be interested in here.
+    
+      As far as DAWs go:  Ardour, Reaper, LMMS, Bitwig, etc.  Most DAWs are functionally similar; but navigating the interfaces might take a little bit of time to get used to.  Of these, Ardour and Reaper are probably most similar to Cubase--they can do pretty much everything Cubase can do and are overall similar to Cubase.
+    
+      For plugins, Linux has its own native vst2/vst3 plugins; but Windows vst plugins can often run through another compatibility layer called YaBridge.  There are also additional linux-native plugin formats like .lv2 if you want to look into these.  For example here:  https://lsp-plug.in/?page=home
+    
+      Linux actually works really well for audio production; but this all depends on your specifics.  Because Linux, Windows, and Mac are all different ecosystems, with some overlap.  And it's really about where you specifically fall into in that overlap, and if you can find functional equivalents to do what you want to do.
+    
+      It will be important to step back from "can I use Cubase on Linux?"  And instead think more like "is there a good DAW that does what Cubase does but on Linux?"  Same for plugins.  Etc.
+https://appdb.winehq.org/objectManager.php?sClass=application&iId=1181
+https://arslaan.studio/setting-up-a-linux-media-studio-workstation-audio-video-graphics-davinci-resolve-etc/
+https://github.com/robbert-vdh/yabridge
+https://lsp-plug.in/?page=home
+[END R5961]
+
+[R5962 C 2026-04-12 parent=UNSPECIFIED speaker=7]
+BODY:
+Ardour and Reaper are both good options for a DAW. You can generally run Windows VSTs via WINE with a bridge, or in the case of Reaper you can run the whole Windows version of the DAW in WINE (actually a supported config).
+[END R5962]
+
+[R5963 C 2026-04-12 parent=UNSPECIFIED speaker=8]
+BODY:
+Ubuntu Studio
+    
+      https://help.ubuntu.com/community/UbuntuStudio/AudioHandbook
+https://help.ubuntu.com/community/UbuntuStudio/AudioHandbook
+[END R5963]
+
+[R5964 C 2026-04-12 parent=UNSPECIFIED speaker=9]
+BODY:
+Reaper and many plugins support Linux. Maybe you can start from there?
+[END R5964]
+
+[R5965 C 2026-04-12 parent=UNSPECIFIED speaker=10]
+BODY:
+I've used LMMS with VSTs for years with no problems.
+[END R5965]
+
+[R5966 C 2026-04-12 parent=UNSPECIFIED speaker=11]
+BODY:
+I was a Linux audio developer for 15 years. I switched to Windows.
+    
+      I put years of blood, sweat, and tears into Linux audio, but life under Windows is just better.
+[END R5966]
+
+=== THREAD t3_14huwgd | root=R6183 ===
+
+[R6183 P 2023-06-24 parent=- speaker=1]
+TITLE: Is it possible to create professional music on Linux?
+BODY:
+Hello, I want to switch from Windows 10 to some Linux distribution.I make a living writing music. Can I switch to Linux for music production and some gaming?What's the deal with audio plugins?What can be difficult for a beginner?What do I need to know before switching to Linux?Which OS to choose?What genres can be problematic?
+    
+      I use ReaperProcessor - AMD Ryzen 3 2200G w/ vega 8RAM - 16 GBSound card - behringer.
+[END R6183]
+
+[R6184 C 2023-06-24 parent=UNSPECIFIED speaker=2]
+BODY:
+Reaper is available on Linux. Ardour is also available. Bitwig if that's your thing and you don't mind paying for software.
+    
+      Jack audio is amazingly powerful but takes some learning to know how to use it effectively. But it essentially allows you to route anything to anything. This means that you don't have to do your work in a single program. Many audio programs running simultaneously routed together with Jack can open up some possibilities that would be quite difficult on Windows or Mac, IMO.
+    
+      Then there's a ton of available free software for Linux audio work, like supercollider for audio programming, vcv or cardinal for synthetic building. Etc.
+    
+      Check out this list: https://github.com/nodiscc/awesome-linuxaudio
+https://github.com/nodiscc/awesome-linuxaudio
+[END R6184]
+
+[R6185 C 2023-07-06 parent=R6184 speaker=1]
+BODY:
+Thank you!
+[END R6185]
+
+[R6186 C 2023-06-24 parent=UNSPECIFIED speaker=3]
+BODY:
+Hi,
+    
+      For a introduction and overview,  check out Unfa's videos:
+    
+      "Music production with open-source software and Linux? "  https://www.youtube.com/watch?v=KYeTg4_k1Q0
+    
+      Hope that helps.
+https://www.youtube.com/watch?v=KYeTg4_k1Q0
+[END R6186]
+
+[R6187 C 2023-07-06 parent=R6186 speaker=1]
+BODY:
+Thank you! Yes, i watched Unfa)
+[END R6187]
+
+[R6188 C 2023-06-25 parent=UNSPECIFIED speaker=4]
+BODY:
+Short answer is "yes" the long answer is "obviously yes"
+[END R6188]
+
+[R6189 C 2023-07-06 parent=R6188 speaker=1]
+BODY:
+:)
+[END R6189]
+
+[R6190 C 2023-06-24 parent=UNSPECIFIED speaker=5]
+BODY:
+I make music on a Manjaro system (a distribution built on top of Arch Linux, with a strong community and super-up-to-date packages), using Bitwig, Tidal, SuperCollider, and some Windows software running using Wine (Max/MSP & some VST plugins). Wine is a well-known project that creates a Windows environment of sorts (not a VM) in which Windows programs can usually run trouble-free. It's also what's used for playing games that don't support Linux natively yet, although more and more are nowadays.
+    
+      For plugins I use Yabridge, which is an open-source project that uses Wine to bridge Windows plugins to run on Linux. I only started using it recently and I haven't really tried it with a lot of plugins, but so far it seems to work fine. The steps are:
+    
+        
+      
+      If the plugin needs to be installed using an installer (even on Windows), then you run that installer using Wine and go through the process.
+    
+    
+      
+      You run Yabridge on the resulting .dll file once and then it "registers" that plugin.
+    
+    
+      
+      Your DAW should now be able to detect it, provided it's been given the path where Yabridge stores the plugins.
+    
+    
+      
+      Any time there's some sort of bridging going on (like with Wine and Yabridge), there will be some performance penalty. In this case I think it's relatively small and therefore acceptable, but if you're already struggling with CPU loads in your projects on Windows it may be a problem - may.
+    
+      The only way to tell is to try it out, and considering that everything is free and that it will take no more than an evening (or a weekend's worth of evenings at most), I don't see a reason why you couldn't or shouldn't.
+    
+      Also, use Pipewire for audio (install the pipewire-pulse, pipewire-alsa, and pipewire-jack packages too). It basically unites all other audio backends that existed on Linux before that and allows you to cross-patch audio channels between them - there's something really cool about routing the output of Firefox into your DAW, applying effects to it, mixing it with other audio from other programs, and then taking the master output of your entire computer and putting it through an EQ to fix a resonance in your room's acoustics!
+    
+      There'll be some head scratching for sure if you're a complete beginner with Linux, but fear not - the community is quite helpful and you'll find solutions to all your problems sooner or later.
+    
+      Pro tip: use ChatGPT as much as possible to help you troubleshoot specific problems, or to learn about your system and generally Linux. See my comment here for more info.
+    
+      EDIT: forgot to mention, one of the only areas where I've had issues is with audio interface compatibility. Most popular audio interfaces will work just fine (e.g. from Focusrite, Behringer etc), but for example my MOTU absolutely refuses to play nice - that's not so much an issue with Linux itself as it is with the company behind it, for example the control panel for the interface runs as a web server so it can literally run on any device (including smartphones and tablets) and yet they refuse to let you connect to it from Linux. I recently updated to a newer Linux kernel version and my PreSonus 1824c works great now.
+https://www.reddit.com/r/archlinux/comments/14hk8qx/comment/jpd1wps/?utm_source=share&utm_medium=web2x&context=3
+[END R6190]
+
+[R6191 C 2023-07-06 parent=R6190 speaker=1]
+BODY:
+Got it, thanks for your answer! I'll take a look!)
+[END R6191]
+
+[R6192 C 2023-07-06 parent=R6190 speaker=1]
+BODY:
+Another question, what kernel are you using? Which is the best to use?
+[END R6192]
+
+[R6193 C 2023-06-24 parent=UNSPECIFIED speaker=6]
+BODY:
+Linux is a perfectly functioning Operating System. This means you can do anything on Linux that you can do on any other Operating System, but there are some caveats. The first being, Linux is Not Windows. Since some software and drivers are specifically written for Windows or Mac but not Linux, you might run into an issue or two.
+    
+      With that said, Yes you can produce music professionally on Linux.
+    
+      My preferred Distribution of Linux is Ubuntu Studio OS: http://ubuntustudio.org
+    
+      It is designed from the base OS (Ubuntu) to work for Creative people.
+    
+      If you produce music using a DAW, my preferred is Linux's Ardour: http://ardour.org
+    
+      But there are many DAW's out there that are made for Linux, or that are made for Windows, but also run on Linux using wine: https://www.winehq.org/
+    
+      There are no genre's that I am aware of that are problematic.
+    
+      Some plugins I like are LSP plugins and Calf Plugins. Linux native plugins are lv2 or ladspa and there are plenty out there. You can also run Linux VST plugins, or Windows or Mac VST or AU plugins using Ardours built-in experimental windows plugin feature, Carla, or a plugin interpreter like yabridge.
+    
+      What you need to know about Linux and what can be difficult when switching to it from another OS, is that Linux is Not Windows. You have to learn the Linux way of doing things, just like you learned how to use Windows so long ago.
+    
+      The best thing to do is to just install it on a security and PC, and have at it! Jump in and give it a go, you'll have fun doing it and learn more.
+http://ubuntustudio.org
+http://ardour.org
+https://www.winehq.org/
+[END R6193]
+
+[R6194 C 2023-07-06 parent=R6193 speaker=1]
+BODY:
+Thank you!
+[END R6194]
+
+[R6195 C 2023-06-26 parent=UNSPECIFIED speaker=7]
+BODY:
+Why do you want to switch? Linux will not make everything magically run better. Some people say "linux is better than windows", which is true in some areas, but might not be true for you (though it might be true for you, too).
+    
+      The most important thing to know is that software that was made for windows is not guaranteed to run on linux. There is a software layer (WINE) which allows you to run windows software on linux (and this is pretty cool), but it is not guaranteed to work.
+    
+      If your music production setup relies heavily on windows vst plugins, then you are likely to run into problems. You might get everything to work, but it will require some tinkering.
+    
+      If you work with reaper and the builtin plugins, you will be fine, because reaper runs natively on linux.
+    
+      So it would be nice to know why you want to switch to linux. As you're using Reaper, it's probably not that you want to use open source software exclusively.
+[END R6195]
+
+[R6196 C 2023-07-06 parent=R6195 speaker=1]
+BODY:
+Thank you! I have always wanted to switch to Linux. I like ideology. But I'm not sure that I can fully work on Linux. Now I have a dilemma: switch to Linux / Mac OS or stay on Windows 10. So I decided to ask this question.
+[END R6196]
+
+[R6197 C 2023-07-02 parent=UNSPECIFIED speaker=8]
+BODY:
+You could try (and I'm pretty sûre that you'll like it) QStudio64. It's Linuxmint Vera based and was created by and for musicians. Very easy to use with Mate DE. All needed stuff are included (Ardour, Bitwig...) and you will be given à 8 track licence if you want. https://qstudio64.tumblr.com/
+https://qstudio64.tumblr.com/
+[END R6197]
+
+[R6198 C 2023-07-06 parent=R6197 speaker=1]
+BODY:
+Thank you!
+[END R6198]
+
+[R6199 C 2023-06-24 parent=MISSING:t1_jpd6uyh speaker=5]
+BODY:
+Care to share some of the problems you've run into? Are they related to specific software not working, or system-wide issues in general?
+[END R6199]
+
+[R6200 C 2023-06-24 parent=UNSPECIFIED speaker=9]
+BODY:
+Try Ubuntu Studio first.
+[END R6200]
+
+[R6201 C 2023-06-24 parent=R6200 speaker=10]
+BODY:
+I second your comment.
+    
+      After you have taken a look at Ardour, check out Harrison Mixbus. It's built on top of Ardour and adds some cool features.
+[END R6201]
+
+[R6202 C 2023-06-24 parent=UNSPECIFIED speaker=11]
+BODY:
+Make prof music on Manjaro.
+[END R6202]
+
+[R6203 C 2023-06-25 parent=UNSPECIFIED speaker=12]
+BODY:
+Check out AV Linux, a fork of MX, which comes ready to start making music out of the box. I don't know about gaming, though.
+[END R6203]
+
+[R6204 C 2023-07-06 parent=MISSING:t1_jpgg7j5 speaker=1]
+BODY:
+Thank you!)
+[END R6204]
+
+[R6205 C 2023-07-06 parent=MISSING:t1_jpe3be1 speaker=1]
+BODY:
+Thank you! Yeah, Reaper and VCVRack is great software! I make:  Film Score, VGM (Video Game Music) and everything related to it. Also started beatmaking.Edit: also electro
+[END R6205]
+
+=== THREAD t3_1knsk3k | root=MISSING ===
+
+[R5900 C 2025-05-16 parent=UNSPECIFIED speaker=1]
+BODY:
+Your biggest hurdle is gonna be the software in your workflow.  You can try running Ableton in WINE, but you'd be better off with a native DAW like Bitwig (most ableton-like), Reaper, Waveform, or Ardour (it's FOSS and pretty dang good).
+    
+      For plugins, there's a tool called yabridge that wraps windows plugins with WINE to let them work in native DAWs. I haven't used Kontakt, but in my recent experience other NI plugins work, as does Amplitube 5 from IK and a handful of cheap Cherry Audio plugs. Most windows plugs should work, but that's just what I have currently in use. FWIW you'll want to watch your WINE version - after 9.21 some windowing code changed and borked yabridge's GUI rendering. Fixes be coming, but for the time being holding WINE at 9.21 or older will be necessary. 
+    
+      There are a growing number of Linux native plugins as well. Hit up KVR and take a look. Given you mentioned amp Sims, there's guitarix and the related gxPlugins suite (all FOSS), Tonelib and Audio Assault have native support. And there are tons of free native synthesizer VSTs.
+    
+      On the Focusrite interface side, I'm using a Scarlett 4i4 at the moment. Worked out of the box, and if you want the extra features, there's a Python app available with semi official support (they at least give the guy docs and hardware to test).
+    
+      For distro, I just use Arch but that may be a bit above your pay grade as a newcomer (it truly isn't that hard though, and a manual install is good learning). Ubuntu or Mint or Fedora should be fine. There are distros just for this kind of work (Ubuntu Studio, AV Linux, etc) but you can usually get all the same tools going on anything. I would recommend against a real-time kernel. It does help audio latency, but it also can make regular usage sluggish and laggy. 
+    
+      Edit: corrected synthetic to synthesizer. Damn phones.
+[END R5900]
+
+[R5901 C 2025-05-16 parent=R5900 speaker=2]
+BODY:
+So the graphical issue with wine is still a thing? Actually thought of just today and saw Wine 10.7 was out and figured maybe i should try it and see if it's fixed. But i guess it isn't then?
+[END R5901]
+
+[R5902 C 2025-05-16 parent=R5901 speaker=3]
+BODY:
+It's working with the wine10-embedding branch for me on the plugins I tried, mainly valhalla & kilohearts in bitwig and wine-staging 10.7.
+    
+      compiled: https://github.com/robbert-vdh/yabridge/actions/runs/13607743835
+https://github.com/robbert-vdh/yabridge/tree/refs/heads/new-wine10-embedding
+https://github.com/robbert-vdh/yabridge/actions/runs/13607743835
+[END R5902]
+
+[R5903 C 2025-05-16 parent=R5901 speaker=1]
+BODY:
+What mccord said, with the caveat that some people are still seeing weirdness with the patched yabridge (some plugins don't render right in certain daws, and menus may appear in the wrong place). That's why it's still a separate branch and not mainlined.
+    
+      I only really use system wine for yabridge (everything else is proton or occasionally lutris/heroic), so I just locked the wine package at 9.21 for the time being.
+[END R5903]
+
+[R5904 C 2025-05-16 parent=UNSPECIFIED speaker=4]
+BODY:
+I don't have a lot of time right now, but since I switched to Linux 100% for music production, I wanted to tell you that music production on Linux can be absolutely amazing these days! 🥳
+    
+      Definitely check out Linux DAW for native plugins and Linux Audio Development, an initiative I started with some friends a while ago with interviews and stuff.
+    
+      Also, here is my favorite native Linux software, which I use every day for my music production.
+    
+      As for distributions, I'd say study the distribution's websites and go with something modern that you vibe with. As long as it has PipeWire and does not come with a lot of bloat I'd say you should be fine. I use Arch Linux, and couldn't be happier. 😜
+    
+      As a Live user, you have to try Bitwig Studio on Linux. It is simply mind-blowing. 🤯
+    
+      Ok, have fun! 🥳😎
+https://linuxdaw.org/
+https://linuxaudio.dev/
+https://amadeuspaulussen.com/blog/2022/favorite-music-production-software-on-linux
+[END R5904]
+
+[R5905 C 2025-05-16 parent=R5904 speaker=5]
+BODY:
+This is a great list thank you!
+[END R5905]
+
+[R5906 C 2025-05-17 parent=R5904 speaker=6]
+BODY:
+I agree about Bitwig Studio. Just discovered your links, u/amadeusp81 , those are really interesting thanks !
+/user/amadeusp81/
+[END R5906]
+
+[R5907 C 2025-12-03 parent=R5904 speaker=7]
+BODY:
+This is a great resource list. Thank you so much.
+[END R5907]
+
+[R5908 C 2025-05-16 parent=UNSPECIFIED speaker=8]
+BODY:
+I found Ubuntu or one of its derivatives to be the easiest to get up and running with the least amount of bs. You can install Ubuntu Studio on top of any flavor of ubuntu to get a nice audio environment with minimal fuss. I started my linux journey with Mint but really didnt like the cinnamon interface, so I switched to regular Ubuntu with Gnome and have been very happy with it. There was a learning curve, certainly, but I'm pretty pleased with my system now.
+    
+      I haven't messed with the latest version of Ubuntu (25.04)  yet, but 24.10 has been great. I do recommend 24.10 over the 24.04 LTS version because one of the changes they made to 24.10 made it easier to set up a real time audio environment without needing a full on real time kernel which is nice.
+    
+      If you use Ableton check out Bitwig. Several former Ableton devs are part of their team so I think it would be the easiest one to adapt too.  It runs beautifully on Linux.
+    
+      Not sure about Kontakt, Archetype, or Focusrite.
+    
+      Good luck!
+[END R5908]
+
+[R5909 C 2025-05-16 parent=UNSPECIFIED speaker=9]
+BODY:
+I'm using Ubuntu studio with reaper and a Focusrite, it works, just anything that is VST you still need yabridge which is in a paused state right now, wine (the windows compatibility later) introduced some changes that broke yabridge so you need to keep an old version of wine, they are fixing it but it takes time. I can use amplitube 4, and kontack, I don't know about the other plugins you are talking about, but yabridge has great compatibility, except for iZotope, that does not work.
+[END R5909]
+
+[R5910 C 2025-05-16 parent=R5909 speaker=8]
+BODY:
+just to expand on this, install wine version 9.21 specifically and nothing later.  The yabridge folks are working on it but until then anything later will have problems.
+    
+      Ive got about a 75 percent success rate with running windows plugins in linux.  the more DRM nonsense usually the more problems.  Its steered me towards finding solutions from smaller indie developers which honestly I'm OK with.  I anticipated changes in my workflow when switching, there's almost always an alternative if youre willing to adapt.
+[END R5910]
+
+[R5911 C 2025-05-16 parent=R5910 speaker=9]
+BODY:
+This
+[END R5911]
+
+[R5912 C 2025-05-16 parent=UNSPECIFIED speaker=10]
+BODY:
+Another vote for Ubuntu Studio as your base distribution.  The latest versions use the KDE Plasma desktop by default, which I like because it allows for very detailed customization.  I am using the 24.04 LTS (Long Term Support) version but I think the recommendation to go for the 24.10 version is probably a good one due to the version of the Pipewire audio back-end software.
+    
+      I use Ardour DAW exclusively.  I switched from Pro Tools on Windows 10 without a great deal of difficulty; acknowledging that the use/workflow model was going to be different.  Once I crossed that bridge I've not found anything that I could do in Pro Tools that I couldn't accomplish somehow in Ardour.  What really makes Ardour great from my standpoint is the direct access to support from the developers in the Ardour discourse, which to me is just amazing.
+    
+      For plugins I use the Linux Studio Plugin suite at https://lsp-plug.in/  A very wide selection of plugins, they sound great, and most have some kind of video tutorial.  Ubuntu Studio also comes with a lot of open-source plugins of varying quality and intuitive-ness.  I think one of the biggest shortcomings is a native auto-tuner like Melodyne.
+    
+      Your experience will be colored by how comfortable you are with Linux.  If you just want to make music and not fuss with the techie details of getting everything to work, stick with MacOS or Windows.  Note that Ardour runs under both of these, so wanting to try/use Ardour is not a reason to switch to Linux.
+    
+      Source: Amateur musician/producer; electronics engineer with years and years of Linux experience ... I made the switch from Pro Tools when Avid went to the subscription model.  Then a few years later I got tired of the Windows 10 bloat, constantly degrading performance, and non-support for Windows 11 on my computer and just switched to Linux as my daily driver in addition to it being my audio workstation.
+https://discourse.ardour.org/
+https://lsp-plug.in/
+[END R5912]
+
+[R5913 C 2025-05-16 parent=UNSPECIFIED speaker=11]
+BODY:
+Bitwig is amazing. VSTs might need to be run under Wine
+[END R5913]
+
+[R5914 C 2025-05-16 parent=UNSPECIFIED speaker=12]
+BODY:
+Reaper is linux native. I even setup a Reaper instance on a raspberry pi to run in a small recording booth for noiseless and fanless "PC" to do voice over recordings.
+[END R5914]
+
+[R5915 C 2025-05-17 parent=UNSPECIFIED speaker=13]
+BODY:
+i use ubuntu studio and with my focusrite 2i2. i switched from reaper to ardour and i love it. i was able to find open source replacements for everything i need. for guitar, i use guitarix for neural amp modeler with a stereo impulse loader and for effects i use alot of lsp plugins and calf plugins. theres alot of very capable open source software for just about anything you need you just have to be comfortable with trying new workflows. and if thats not something you're interested in, alot of the software you already use you can run in wine, and plugins you use can run in yabridge, or if you have the resources, you can always use virtual machines.i wish you the best of luck trying what works for you, and don't be afraid to ask for help or advice!!
+[END R5915]
+
+[R5916 C 2025-05-18 parent=UNSPECIFIED speaker=14]
+BODY:
+Ubuntu studio. There's nothing else like it
+[END R5916]
+
+[R5917 C 2025-05-16 parent=UNSPECIFIED speaker=15]
+BODY:
+Bite the bullet and just use an Arch derivative. Many of them install as easily as Ubuntu. The up to date libs and software will save you from a lot of pain later.
+[END R5917]
+
+[R5918 C 2025-05-16 parent=UNSPECIFIED speaker=16]
+BODY:
+Ableton works great with wine + yabridge on Linux mint, Ubuntu too but latest Ubuntu gave a little trouble, nothing complicated though. I've tested abelton, reaper and ardour (my main daw) with 1000s of plugins, including vst for win64, win32, Linux vst, clap (just over 2000 plugins to be precise), 90%of them work out of the box.
+    
+       Keep in mind what other said, latest wine messes with yabridge, ui issues. 
+    
+      Native access legacy works for activating kontakt 7, and anything that shows up in legacy native access works well.  But getting any latest native instrument stuff that's only available in NI 3, like kontakt 8, won't work unless you are okay with potential brain aneurysm.
+    
+      Ozone plugins are confusing, some work but some like imager has major gui issues that is not related to the wine issue mentioned above . 
+    
+      I was at a point buried in free guitar amp sims... Not sure about nerual DSP stuff though.
+    
+      "Focuswrite with Linux" yields very positive results.
+[END R5918]
+
+[R5919 C 2025-05-16 parent=UNSPECIFIED speaker=17]
+BODY:
+I like Mint and Ardour. I found lots of free piano and keys plugins that are surprisingly good
+[END R5919]
+
+[R5920 C 2025-05-16 parent=UNSPECIFIED speaker=18]
+BODY:
+I can confirm Kontakt and like every windows plugin I found working flawlessly with yabridge. The only thing that bugs me is no ARA support with yabridge, for stuff like Melodyne, if you use it. But it's not a dealbreaker for me.
+[END R5920]
+
+[R5921 C 2025-05-16 parent=UNSPECIFIED speaker=19]
+BODY:
+As far as distributions go, any of the usual suspects should be able to serve as a basis. There are of course differences in their life cycles and how “fresh” vs. “stable” their components are, but there are audio production efforts related to many of them. For instance, I use Fedora with the Audinux package repository which works fine for me, but may be to fast-moving for others – a new Fedora version is released two times a year, and one version gets updates until the one after next is released plus one month (so roughly 13 months in total).
+    
+      I have uneasy feelings about running Windows apps or plugins, the experience with them on Linux can – almost by definition – not be better than on Windows: It involves WINE as an additional layer which can have its own problems, and if you have issues the vendors most likely won’t help you. I recommend to at least use software which is supported on Linux to avoid disappointment. Personally, I prefer free/open source to proprietary software – but if you can’t make friends with e.g. Ardour, programs like Reaper or Bitwig are at least supported on Linux.
+    
+      Regarding Focusrite interfaces: Focusrite don’t support their hardware on Linux either, but their USB interfaces like Scarlett, Clarett+ are class-compliant, i.e. don’t need special drivers to input or output sound. The alsa-scarlett-gui program can configure advanced settings like internal routing, the matrix mixer etc.  – see there for which models are supported. I have both ancient (Firewire) Scarlett Pro and Clarett+ USB interfaces and they both work well with Linux.
+https://github.com/geoffreybennett/alsa-scarlett-gui
+[END R5921]
+
+[R5922 C 2025-05-16 parent=UNSPECIFIED speaker=20]
+BODY:
+SInce I use basically only bitwig and air windows plugins... It's v v v noice!
+[END R5922]
+
+[R5923 C 2025-05-16 parent=UNSPECIFIED speaker=21]
+BODY:
+If you've invested in a push for Ableton (1 or 2 or 3) you can still use it on Bitwig thanks to mossgraben.
+[END R5923]
+
+=== THREAD t3_177ml5k | root=R5930 ===
+
+[R5930 P 2023-10-14 parent=- speaker=1]
+TITLE: Is it possible to create professional music on Linux?
+BODY:
+Hello, I want to switch from Windows 10 to some Linux distribution.
+    
+      I make a living writing music. Can I switch to Linux for music production and some gaming?
+    
+      What's the deal with audio plugins?
+    
+      What can be difficult for a beginner?
+    
+      What do I need to know before switching to Linux?
+    
+      Which OS to choose? (I'm thinking of switching to Ubuntu or Pop OS. Or is there a better option?)
+    
+      What genres can be problematic?
+    
+      
+    
+      I use Reaper
+    
+      Processor - AMD Ryzen 3 2200G w/ vega 8
+    
+      RAM - 16 GB
+    
+      Sound card - behringer.
+[END R5930]
+
+[R5931 C 2023-10-14 parent=UNSPECIFIED speaker=2]
+BODY:
+It is possible to do pro music on linux, esp. as you are using reaper, which has a native linux version.
+    
+      There are lots of free audio plugins and a few commercial plugins. Some other commercial plugins run via wine and wineasio (or some other wine audio bridge).
+    
+      Commercial plugins that require a hardware dongle usually don't work.
+    
+      What you need to know:
+    
+      - the linux equivalent of ASIO is Jack. You need to make yourself familiar with that
+    
+      - if you need low latency processing, you might need a low latency kernel
+    
+      - depending on your machine there might be other necessary steps (like setting a performance mode and stuff like that)
+    
+      This is the section "tuning your system for realtime audio", and it's roughly as difficult as on windows. Once you have your system running, it might be a bit more stable than on windows, you might get a bit lower latency (or a bit higher, depending on your system), but it will not make a huge (!) difference.
+    
+      I use native plugins only, but I don't do pro audio, only "semi pro". Making windows plugins run on linux is possible, but requires lots of fiddling and tinkering. That is the difficult part. While it is possible to make many win plugins run (which is cool and great), it is not guaranteed to work.
+    
+      There is an active forum called linuxmusicians , I think you will get better help there than on reddit.
+[END R5931]
+
+[R5932 C 2023-10-14 parent=R5931 speaker=3]
+BODY:
+Additionally, some distros come with these steps already done, Ubuntu studio for example which comes with a low latency kernel and everything working out off the box.
+[END R5932]
+
+[R5933 C 2023-10-14 parent=R5932 speaker=1]
+BODY:
+Thank you! Yes, I heard about Ubuntu Studio))
+[END R5933]
+
+[R5934 C 2023-10-14 parent=R5931 speaker=1]
+BODY:
+Thank you!)
+[END R5934]
+
+[R5935 C 2023-10-14 parent=UNSPECIFIED speaker=4]
+BODY:
+I’ve fiddled with this idea for a bit, and while yes it’s possible, it highly depends on what plugins/vsts you’re using. The question is whether it’s practical to spend a decent chunk of time getting them to work, and that time requirement also depends on your linux knowledge. Reaper worked great on my Arch install and I tried using Carla to get my windows plugins to work. While this was able to run everything, functionality was limited - severely in some cases. I was even dealing with issues with certain native linux plugins (latency and general slowness). Ardour had similar results.
+    
+      In my case, the effort required to get things working at an acceptable level was not worth the time requirement (I’d rather be putting that effort into my music). That being said, I would definitely recommend giving it a try to see what results you get, as your experience could be entirely different.
+[END R5935]
+
+[R5936 C 2023-10-14 parent=R5935 speaker=1]
+BODY:
+Thanks for your reply!)
+[END R5936]
+
+[R5937 C 2023-10-14 parent=UNSPECIFIED speaker=5]
+BODY:
+If you can create professional music on a piece of wood. You can probably also do it on Linux.
+    
+      (Disclaimer: I am a network programmer so my knowledge of ALSA and the rest of the audio stack may be limited ;)
+[END R5937]
+
+[R5938 C 2023-10-14 parent=MISSING:t1_k4uszxx speaker=1]
+BODY:
+Thank you! I'll definitely check it out
+[END R5938]
+
+[R5939 C 2023-10-14 parent=UNSPECIFIED speaker=6]
+BODY:
+Yes.
+    
+        
+      
+      Choose a modern Linux distribution with a recent Pipewire version as the default (it is the best and most recent audio system). I highly recommend Debian 12. Choose to use the Gnome desktop in the installer, it is the default.
+    
+    
+      
+      Install the Linux version of Reaper and choose `Audio system: ALSA`
+    
+    
+      
+      Select 'default' for input and output device. You might need to type it out by hand. This will set the system to use Pipewire. You can read about that here in the Linux Reaper forum: https://forum.cockos.com/showthread.php?t=281588
+    
+    
+      
+      If you want to use PC only VST you need https://github.com/robbert-vdh/yabridge , also `sudo apt install wine`, otherwise use the Linux native version if it is available. For example U-he have Linux versions.
+    
+    
+      
+      Test it all. There are things that can go wrong, but if it all works you are sorted and can go on making music with the best OS, Linux!
+    
+      Also, you need to add your user to the pipewire group to get low latency audio, I forgot how to do it manually, but here is the ansible:
+    - name: Add user to the pipewire group
+become: true
+ansible.builtin.user:
+name: "{{ lookup('env', 'USER') }}"
+groups: pipewire
+append: true
+https://forum.cockos.com/showthread.php?t=281588
+https://github.com/robbert-vdh/yabridge
+[END R5939]
+
+[R5940 C 2023-10-14 parent=R5939 speaker=1]
+BODY:
+Wow! Thank you very much for such a detailed answer!)If I may, I will ask you one more question:What native audio plugins can you recommend?
+    
+      Thanks again!)
+[END R5940]
+
+[R5941 C 2023-10-14 parent=R5940 speaker=6]
+BODY:
+My pleasure :)
+    
+      All the Airwindows ones are available free on Linux, they are a funny mix of amazing and weird. I use ClipOnly2 on the master bus. DecentSampler is available for Linux free, and that is amazing. All the U-he plugins are Linux and seem good, I like Repro.
+    
+      More and more plugins are being made available on Linux, I am not sure what to recommend that I have not used. I do use yabridge and it works perfectly with Valhalla DSP, Voxengo and Tokio Dawn plugins, and that is all I need :) You might need to extract the files from the installers on some of them, it can get a bit fiddly.
+    
+      If you get a new audio interface consider Focusrite as they have Linux drivers in the kernel that enable more than just in and out, you can toggle the switches on the device and re-route audio etc... good place to look for info is: https://linuxmusicians.com/viewforum.php?f=6&sid=8fdc5e50683f4981d0aaa15435ccaa68
+    
+      If you go with Debian 12 and have any questions reply on this thread and eventually I should read it and reply :)
+https://linuxmusicians.com/viewforum.php?f=6&sid=8fdc5e50683f4981d0aaa15435ccaa68
+[END R5941]
+
+[R5942 C 2023-10-14 parent=UNSPECIFIED speaker=7]
+BODY:
+If the softwares you're using on windows are not available in linux then don't switch. You can dual boot, windows for working and linux for personal use
+[END R5942]
+
+[R5943 C 2023-10-14 parent=R5942 speaker=1]
+BODY:
+I'm thinking about this too, thanks!)
+[END R5943]
+
+[R5944 C 2023-10-14 parent=MISSING:t1_k4voath speaker=1]
+BODY:
+Very interesting thoughts. Thank you)
+[END R5944]
+
+[R5945 C 2023-10-15 parent=UNSPECIFIED speaker=8]
+BODY:
+Shameless self-promotion:
+    
+      Vitruvian - Devenir Entirely recorded, mixed and mastered on Linux. We used mint and arch.
+    
+      Reaper + wine and yabridge is the way to go.
+    
+      Use alsa in reaper. Don't bother messing with jack and pipewire when you're just getting started. You can accomplish a lot of cool routings using jack but its harder to understand and get a hold of.
+    
+      Also there are so many great foss guitar effects and vsts, synthesizers and soundfonts.
+    
+      There are also cli synths if you wanna be hacker and play crazy frog in the terminal.
+    
+      If you have more questions, I'll be happy to answer.
+https://open.spotify.com/album/3dtZVRPFmlreB5RYI891Ga?si=CcVzKE9ZRQywTBqLdNz7vA&utm_source=copy-link
+[END R5945]
+
+[R5946 C 2023-10-15 parent=R5945 speaker=1]
+BODY:
+Thank you very much, I will definitely listen to your album!)
+[END R5946]
+
+[R5947 C 2023-10-14 parent=UNSPECIFIED speaker=9]
+BODY:
+100% possible, I've not used a ton of plugins but the ones I have used worked pretty easily.  Reaper has a Linux version, there's also ardour, and if you want an flstudio clone theres lmms.
+    
+      Jack or pipewire will also be something you'll need to run this lets you manage audio inputs and outputs
+[END R5947]
+
+[R5948 C 2023-10-14 parent=R5947 speaker=10]
+BODY:
+All of Reaper's effects are available as standalone plugins that you can use in other DAWs like Bitwig!
+[END R5948]
+
+[R5949 C 2023-10-14 parent=R5947 speaker=1]
+BODY:
+Got you! Thank you!)
+[END R5949]
+
+[R5950 C 2023-10-14 parent=UNSPECIFIED speaker=11]
+BODY:
+Yeah shout out to
+    
+      Hydrogen Audacity Guitarix Qjackctl Helm Qtractor Etc..
+[END R5950]
+
+[R5951 C 2023-10-15 parent=UNSPECIFIED speaker=12]
+BODY:
+Gentoo is likely not a great beginner option but the Gentoo Studio Project might be worth a look for some pointers and software suggestions.
+    
+      https://gentoostudio.org/
+https://gentoostudio.org/
+[END R5951]
+
+=== THREAD t3_sec8ga | root=R6064 ===
+
+[R6064 P 2022-01-27 parent=- speaker=1]
+TITLE: Best way for music production on Linux?
+BODY:
+Hi! I'm a total novice on audio production and want to begin learning. On Windows, I'd download FL Studio or some random tracker and would learn on that until I make something decent while watching some tutorials on my road. Is there a good alternative on Linux that I could use? Notice that I saw some programs online, but I'd rather hear directly from the opinion of someone that has used them already.
+[END R6064]
+
+[R6065 C 2022-01-27 parent=UNSPECIFIED speaker=2]
+BODY:
+If you want a tracker, use Renoise. Works on Windows, Linux, and macOS.
+    
+      Want a linear DAW? Reaper or Ardour. OS agnostic too. There's also HackeyTrackey on Reaper.
+    
+      Want the best of both worlds? Use a linear DAW with Renoise.
+[END R6065]
+
+[R6066 C 2022-01-28 parent=R6065 speaker=1]
+BODY:
+Will definitely check those out, thanks!
+[END R6066]
+
+[R6067 C 2022-01-28 parent=R6066 speaker=3]
+BODY:
+Don't forget about Bitwig, made by former Ableton developers.
+[END R6067]
+
+[R6068 C 2022-01-28 parent=R6065 speaker=4]
+BODY:
+I second Renoise.
+[END R6068]
+
+[R6069 C 2022-01-28 parent=R6065 speaker=5]
+BODY:
+Totally agree on Renoise. Regarding DAWs though, Bitwig is available on Linux and blows everything else out of the water when it comes to music production in my opinion. Ardour is better suited for recording and mastering, not ideal for writing music.
+[END R6069]
+
+[R6070 C 2022-01-28 parent=R6069 speaker=2]
+BODY:
+"It depends."
+    
+      If you do work on motion picture or video games then Bitwig is completely the wrong choice versus Reaper. There's also Playtime on Reaper if people want non-linear Live/Bitwig-like ways of working. Can even add Live-like retroactive recording via an extension.
+    
+      If you can't write music in Reaper or Ardour then the problem isn't the tools.
+[END R6070]
+
+[R6071 C 2022-01-28 parent=UNSPECIFIED speaker=6]
+BODY:
+Bitwig Studio is far and above any other Linux DAW.  Yes I know Reaper is also super capable but it doesn't hold a candle to Bitwig's UX which instantly sparks joy, creativity and music.  One of the best programs I've used for sure, definitely worth the price for me.
+[END R6071]
+
+[R6072 C 2022-01-28 parent=UNSPECIFIED speaker=7]
+BODY:
+Ardour
+[END R6072]
+
+[R6073 C 2022-01-28 parent=UNSPECIFIED speaker=8]
+BODY:
+Reaper and Bitwigstudio. But I do go back to windows for Ableton and other Daws more since the lack of plugins
+[END R6073]
+
+[R6074 C 2022-01-28 parent=R6073 speaker=5]
+BODY:
+Yabridge is always an option. I use NI Komplete, Cableguys Shaperbox and a bunch of other plugins through Yabridge and didn't run into any issues. I know some plugins use DRM solutions that don't work, notably Izotope stuff if I remember correctly, but the things I rely on all work. Your mileage may vary, of course.
+[END R6074]
+
+[R6075 C 2025-02-27 parent=R6074 speaker=9]
+BODY:
+How is performance?
+[END R6075]
+
+[R6076 C 2022-01-28 parent=UNSPECIFIED speaker=10]
+BODY:
+Reaper is the best all around DAW. Decent built in plug-ins too, I know some semi-pro producers who only use the built in stuff. Ardour really isn't all that good, I wouldn't bother, and LMMS/Zrhytm are just... Well, not up to what you'd expect if you're used to FL.
+[END R6076]
+
+[R6077 C 2025-02-27 parent=R6076 speaker=9]
+BODY:
+Semi-pro producers?
+[END R6077]
+
+[R6078 C 2022-01-28 parent=UNSPECIFIED speaker=11]
+BODY:
+You can check r/linuxaudio for more details.
+/r/linuxaudio/
+[END R6078]
+
+[R6079 C 2022-01-28 parent=MISSING:t1_hujznp3 speaker=12]
+BODY:
+This. You're supposed to use Lutris first, since it's almost a fail safe way to run it. But the last time Lutris failed to install it for some reason. So I just installed some wine packages manually to run FL, also I have to run it with "winedbg --command cont FL64.exe" instead of wine itself or it freezes at the startup.
+[END R6079]
+
+[R6080 C 2022-01-28 parent=UNSPECIFIED speaker=13]
+BODY:
+Not a musician here, just openSUSE.
+    
+      There're these geekosdaw guys, maybe it's interesting for you.
+https://geekosdaw.tuxfamily.org/en/
+[END R6080]
+
+[R6081 C 2022-01-28 parent=UNSPECIFIED speaker=14]
+BODY:
+I've been using Ardour and I love it. Reaper is also fantastic, and it's about the cheapest full-featured commercial DAW you'll find.
+    
+      I've heard FL Studio runs just fine through wine. The closest thing you'll get to it natively would probably be LMMS, at least from a UI standpoint. I've heard it's not quite as seamless, though.
+    
+      Depending on what distro you're using, there might be a group package you can install with a bunch of programs and plugins all bundled together. I know there's the pro-audio group on Arch, @audio (I think, dnf grouplist -v would show you) in Fedora, and ubuntu-studio-installer on any flavor of Ubuntu or anything based on Ubuntu. That might be enough to get you started.
+[END R6081]
+
+[R6082 C 2022-02-02 parent=UNSPECIFIED speaker=15]
+BODY:
+LMMS
+[END R6082]
+
+[R6083 C 2022-01-28 parent=MISSING:t1_huj4l9w speaker=16]
+BODY:
+There’s also a bit of controversy over Audacity, might not be a problem for you, but if it is there’s a fork called tenacity
+[END R6083]
+
+[R6084 C 2022-01-28 parent=MISSING:t1_huk7ybl speaker=17]
+BODY:
+i don't think that's the case anymore. i transitioned from using Live to Bitwig back in 2017 and over the last year transitioned from OSX to Linux.
+    
+      i use jack (configure'd audio interface with oodles of ins/outs) + yabridge (all 3rd party plugins i have work).
+    
+      i can't say i've come across any issues.
+[END R6084]
+
+[R6085 C 2023-10-14 parent=R6084 speaker=18]
+BODY:
+Hello! Do you still use Linux for music production?
+    
+      I want to switch from Windows 10 to Ubuntu, but I’m not sure if I’ll be able to professionally produce music on Linux.
+    
+      Can I ask you a few questions?
+[END R6085]
+
+=== THREAD t3_1wa92ut | root=R5016 ===
+
+[R5016 P 2026-09-08 parent=- speaker=1]
+TITLE: Adobe Illustrator Alternative for Linux?
+BODY:
+Hi all, my friend recently switched to linux and is looking for alternatives to some of Adobe's products, we have found photopea works well in place of photoshop and we also found vectorpea but he says is is very primitive and not feature complete when compared to Illustrator. Does anyone have any better options?
+    
+      thanks
+[END R5016]
+
+[R5017 C 2026-09-08 parent=UNSPECIFIED speaker=2]
+BODY:
+Inkscape has been around a very long time and is generally considered the Illustrator replacement.
+    
+      Graphite is a newer option that has a lot of interesting features including a node editor(like in blender if you're familiar with that).
+https://inkscape.org/
+https://graphite.art/
+[END R5017]
+
+[R5018 C 2026-09-08 parent=UNSPECIFIED speaker=3]
+BODY:
+https://inkscape.org/ is pretty great
+https://inkscape.org/
+[END R5018]
+
+[R5019 C 2026-09-08 parent=UNSPECIFIED speaker=4]
+BODY:
+https://www.reddit.com/r/linux/comments/1q4ykij/guide_affinity_v3_on_linux_with_working_curves/
+https://www.reddit.com/r/linux/comments/1q4ykij/guide_affinity_v3_on_linux_with_working_curves/
+[END R5019]
+
+[R5020 C 2026-11-15 parent=UNSPECIFIED speaker=5]
+BODY:
+Graphic designer here. Unfortunately, there's no direct replacement. Im hoping for Affinity suites soon.
+[END R5020]
+
+[R5021 C 2026-09-08 parent=UNSPECIFIED speaker=6]
+BODY:
+I think they got the entire Adobe's ecosystem working on Linux with Wine or smt
+[END R5021]
+
+[R5022 C 2026-09-08 parent=R5021 speaker=7]
+BODY:
+It was in a very experimental state, not quite fully functional
+[END R5022]

@@ -1,0 +1,1398 @@
+
+=== THREAD t3_1kri3rn | root=MISSING ===
+
+[R0721 C 2025-05-21 parent=MISSING:t1_mte78y8 speaker=1]
+BODY:
+[3462] Sad thing is, recall is just a tip of an iceberg. [3463] So much stuff is done behind the scenes without knowledge of the user.
+[END R0721]
+
+[R0722 C 2025-05-21 parent=UNSPECIFIED speaker=2]
+BODY:
+[3464] I bought a "Ubuntu laptop" on ebay thinking Linux was special since a lot of programmers used it, specifically I thought using it would make me into a good programmer. [3465] I slowly made myself use it more and more, leaving Windows 11 and macOS, and found it's a pretty private and good OS. [3466] So now it's my main but I did never become a good programmer..
+[END R0722]
+
+[R0723 C 2025-05-22 parent=MISSING:t1_mteimut speaker=3]
+BODY:
+[3467] Yup, and those same people are plunging head-first into vibe coding now. [3468] We are doomed, aren’t we…
+[END R0723]
+
+[R0724 C 2025-05-21 parent=UNSPECIFIED speaker=4]
+BODY:
+[3469] CoPIlot is pretty fucking awesome.  [3470] It helped me create a full fledged software that I needed to keep track of my stuff and I barely have any experience.  [3471] I'm sure ChatGPT can do the same.
+[END R0724]
+
+[R0907 C 2025-05-21 parent=R0724 speaker=5]
+BODY:
+[4556] there's a copilot app for linux
+[END R0907]
+
+[R0725 C 2025-05-24 parent=UNSPECIFIED speaker=6]
+BODY:
+[3472] it was actually the whole windows 10 forced updates thing that first pushed me to try linux. [3473] nothing quite like being in the middle of a 12-hour reverse engineering session only to have windows decide "hey time to restart for updates!" and kill all my work >~<
+    
+      [3474] started with ubuntu but quickly got frustrated with how locked down everything felt. [3475] ended up on gentoo because i'm apparently a masochist who enjoys spending 6 hours compiling chromium just to have complete control over every compile flag
+    
+      [3476] but i still keep windows around on a dual boot because honestly? [3477] a lot of the good reverse engineering and game hacking tools are still windows-native. [3478] ida pro, cheat engine, some proprietary debuggers... [3479] plus when you're analyzing windows malware you kinda need to run it in its native environment sometimes.
+    
+      [3480] the real breaking point was when microsoft started shoving cortana and later copilot down everyone's throats. [3481] like i'm already paranoid enough about opsec when doing security research - i don't need my os constantly listening and sending data to microsoft servers :P
+    
+      [3482] gentoo gives me that perfect control freak environment where i can optimize everything for my specific hardware and use cases, while windows handles the stuff that just works better there. [3483] best of both worlds even if it means i have to reboot sometimes
+    
+      [3484] plus there's something satisfying about emerge world taking 8 hours while i work on other projects. [3485] very soothing background noise :3
+[END R0725]
+
+[R0911 C 2025-05-25 parent=R0725 speaker=7]
+BODY:
+[4577] I dual boot for cheatengine and that sort of thing as well.
+[END R0911]
+
+[R0726 C 2025-05-21 parent=UNSPECIFIED speaker=8]
+BODY:
+[3486] I was poor in a 3rd world country. [3487] Everybody around me just pirated Windows, because the cheapest version cost about 8 months of Software Engineer salary back then. [3488] When I was 18, I could type a certain Windows 95 key all from memory. [3489] But I did not like to pirate it. [3490] And then in 2006 I heard Ubuntu mails an installation CD (or a DVD) free of charge. [3491] That's how I got the glorious Dapper Drake on my computer. [3492] In dual boot at first, but in a couple of months I stopped dual booting.
+    
+      [3493] Linux just worked. [3494] And for the first time in my life I did not feel like a cheap crook. [3495] The localizations were missing for many of the programs I used. [3496] But there was a way to contribute the strings on Launchpad and I did just that. [3497] And I started to feel a lot better.
+    
+      [3498] This journey was priceless to me.
+[END R0726]
+
+[R0912 C 2025-05-21 parent=R0726 speaker=9]
+BODY:
+[4578] I love this!  [4579] Windows was too rich for my blood, too.  [4580] I was fortunate that I had internet and floppies, though.
+[END R0912]
+
+[R0913 C 2025-05-22 parent=R0726 speaker=10]
+BODY:
+[4581] Awesome.
+[END R0913]
+
+[R0727 C 2025-05-20 parent=UNSPECIFIED speaker=11]
+BODY:
+[3499] When I was 12 I had my first computer of my own, it had a pentium 4 and an 80gb hard drive. [3500] I was so excited to get a 1tb hard drive for my 12th birthday for all my steam games so I hooked the drive up, booted windows, and dragged everything from the root of my C: drive over to my new drive.
+    
+      [3501] As I’m sure you can imagine that scuffed my windows install quite a bit, and I thought I would need to save up for a new windows 7 key to fully reinstall. [3502] After a bit I remembered hearing one of my friends’ parents talking about something called Ubuntu and that sounded like it might be a solution I could try. [3503] Installed Ubuntu, spent years there, moved onto arch, became a Linux diehard, and now it’s gotten me 3 different IT jobs
+[END R0727]
+
+[R0728 C 2025-05-21 parent=R0727 speaker=12]
+BODY:
+[3504] Now that is a hard and expensive lesson. [3505] I remember when you actually had to purchase a new windows key if you did something crazy... [3506] which I only did once, but needing to buy the upgrade is also crazy.
+[END R0728]
+
+[R0914 C 2025-05-21 parent=R0728 speaker=11]
+BODY:
+[4582] Indeed that was a small moment that had a major impact on the course of my life lol, the funniest part is now that I know a lot more about the internals of windows I realize I totally could have just done a full reinstall without issues. [4583] Oh well, guess I discovered a life changing passion, career, and community instead
+[END R0914]
+
+[R0729 C 2025-05-20 parent=UNSPECIFIED speaker=13]
+BODY:
+[3507] In 2010, I made a Frankenstein computer from parts I had laying around the house. [3508] I tried to install Windows and it kept coming up with a memory error. [3509] Just for fun, I tried Linux Mint and it installed perfectly (no memory problems). [3510] I've been with Linux ever since.
+[END R0729]
+
+[R0919 C 2025-05-20 parent=R0729 speaker=14]
+BODY:
+[4590] A truly wholesome story. [4591] I love that.
+[END R0919]
+
+[R0920 C 2025-05-21 parent=R0919 speaker=15]
+BODY:
+[4592] Same story, but much more recently. [4593] It's a ridiculous little luggable box and I love it.
+[END R0920]
+
+[R0730 C 2025-05-21 parent=UNSPECIFIED speaker=16]
+BODY:
+[3511] Cost. [3512] For years, I could only afford frankenputers cobbled together from dumpster dive parts. [3513] Windows drivers were a fucking nightmare. [3514] Linux drivers were also a fucking nightmare but at least you could get them and know that they weren't hacks. [3515] Linux had a process and if it failed, it failed in a structured way that was easier to troubleshoot. [3516] Windows hid too much. [3517] I had tty screens via console only, at the very least.
+    
+      [3518] Linux had troubleshooting tools. [3519] And good ones. [3520] Good logging, too.
+    
+      [3521] The users were also helpful, and yeah, I know the stereotypes, but they supported intelligent questions.
+    
+      [3522] If you said, "Linux teh borken y it suxxxxx??" you get back, "get lost ya hoser." But if you said, "I can't mount this floppy disk: I know it works because I can boot a rescue disk, but if I boot via the hard drive, and do mount /dev/fd0 /mnt/floppy, it doesn't even light the led up, and it times out. [3523] What should I be looking at?" you'd get a shit ton of help.
+    
+      [3524] Plus windows support forums were magnets for scams, downloads, flash pop-ups, and trojans.
+[END R0730]
+
+[R0731 C 2025-05-20 parent=UNSPECIFIED speaker=17]
+BODY:
+[3525] Curiosity.  [3526] Then it was Internet utilities.
+    
+      [3527] I first installed Slackware. [3528] I had to install it from 5.25 inch floppy disks. [3529] Our campus was in the early days of the Internet, and Linus had better network tools than MS-DOS.
+[END R0731]
+
+[R0909 C 2025-05-21 parent=R0731 speaker=9]
+BODY:
+[4571] Mid 90's?  [4572] Probably 95 or 96?  [4573] Damned good times, though.  [4574] I do not miss trying to configure X frame tables by hand
+[END R0909]
+
+[R0910 C 2025-05-21 parent=R0909 speaker=17]
+BODY:
+[4575] I had my hands full just keeping the command line working.  [4576] X seemed too complicated for the supposed benefits.
+[END R0910]
+
+[R0732 C 2025-05-20 parent=UNSPECIFIED speaker=18]
+BODY:
+[3530] I started using Ubuntu in 2005 to help a friend. [3531] We were both newly retired.
+    
+      [3532] My friend's "enthusiast" son set him up with an Ubuntu homebuilt and my friend was hopelessly lost. [3533] I figured that since I know Unix cold, I could learn enough about Ubuntu to help out. [3534] I installed Ubuntu on a spare computer and became my friend's personal help desk.
+    
+      [3535] Over a few months, I came to like Ubuntu.  [3536] I still use Ubuntu on my "workhorse" desktop.  [3537] I use Mint on my laptop because Mint is a remarkably good general-purpose distribution, as close to a "no fuss, no muss, no thrills, no chills" distribution as I've encountered over the years.
+    
+      [3538] I have not "switched" to Windows.  [3539] I continue to use Windows to fully satisfy my use case, and don't see that changing any time soon.
+    
+      [3540] I'm 78 and was trained when mentors pounded "use case determines requirements, requirements determine specifications, specifications determine selection" into our thick skulls.   [3541] I am OS-agnostic and believe "follow your use case, wherever that leads".  [3542] I need both so I use both.
+[END R0732]
+
+[R0908 C 2025-05-22 parent=R0732 speaker=19]
+BODY:
+[4557] I am 60 and also newly retired. [4558] I have spent the last year messing around with air gapped versions of Windows 98, XP, 7, etc. [4559] I also figured out how to set up virtual machines. [4560] ChatGPT has been really useful in figuring out a lot of this.  [4561] It has been one hell of an education!
+    
+      [4562] Several months ago I installed Linux for the first time and was astonished.  [4563] I really regret not trying it sooner, but I sense that there are still components of it that are way beyond my abilities. [4564] It has been really encouraging to see the amazing community that supports the various different Linux distros.
+    
+      [4565] I have also messed around with macOS a little, and I really wanted to get a new Mac mini.  [4566] However, my situation doesn’t really justify making that change.  [4567] Instead, I’m planning on getting a new Windows gaming rig, but I fully intend to keep using my older Linux machines for every day use.  [4568] It is really amazing what happens when you upgrade the ram on an old laptop and put an SSD in there with a fresh Linux installation.  [4569] I feel like I did back in the early 90s and later when the Internet came along.  [4570] Really, really fun!
+[END R0908]
+
+[R0733 C 2025-05-21 parent=UNSPECIFIED speaker=20]
+BODY:
+[3543] Short answer:
+        
+      [3544] Too many viruses, adware, and malware on Windows. [3545] IE was a security nightmare.  [3546] Also the constant blue screen crashes were annoying.
+    
+          [3547] Long answer:
+        
+      [3548] Gather round for Linux storytime...
+    
+      [3549] In the early 90s, our family computer was an old NEC PC-9801 series system with an abysmal 640KiB of RAM.  [3550] It was 32-bit and ran Windows 95 or DOS.  [3551] It did not have speakers aside from the PC speaker on the motherboard, which was only designed to beep.  [3552] My dad got us a few games, of course, all of which were meant to be educational only.  [3553] One was a math game, one was a game that taught about the parts of a computer, and the final one was a Berenstein Bears game that required a 16-bit sound card and speakers to hear what the characters were saying.  [3554] It was a DOS game called "The Berenstain Bears Learn To Count".  [3555] My sister really wanted to play that Berenstein Bears game, but the gameplay kinda required that you could listen to what they were saying, or read the speech bubbles and text, which she was too young to read yet.  [3556] I remember the first time we started that game up, it sounded like a demonically possessed speak and spell.  [3557] This is probably what caused the rift in spacetime between the “BerenSTAIN”-ed fascist Trumpster-fire darkest timeline, and the original “BerenSTEIN” timeline… 😏🤣
+    
+      [3558] Anyway, after a few years, my dad realized that computers were not just a passing fad and that our system was woefully underpowered for doing school work.  [3559] At one point, he decided to buy a Gateway system that ran Windows 98.  [3560] That Pentium II beige box was much faster than the NEC, yet still excruciatingly slow by today's standards.  [3561] After AOL became widely available, we got "56k" dial-up internet, which for us really meant more like ~28kbps due to the ancient and noise-ridden phone lines feeding the house.  [3562] The computer was very quickly riddled with viruses and malware, thanks to the laughable number of security holes in Windows 98.  [3563] Eventually, I got tired of the cat & mouse game trying to keep that machine free of viruses, adware, and malware after multiple cycles of installing various antivirus software (McAfee, Symantec, AVG, Avast, Kaspersky, etc) and dealing with reinstalls of Windows.
+    
+      [3564] My dad eventually brought home another old junker beige box PC clone from work.  [3565] His company was replacing and auctioning off its old hardware.  [3566] It was a Pentium III, with a CD-ROM drive, which was much better than those old floppy disks.  [3567] I had heard of Linux through browsing online about OS alternatives and coming across various available distributions.  [3568] The rumor was that Linux was pretty impervious to viruses, which it still mostly is to this day.  [3569] The space required to download a full Linux OS distro was under a full ISO 9660 CD-ROM, less than 700MiB.  [3570] We didn't have a CD-R drive to burn CDs yet, so I had to use a stack of about ~20 floppy disks to split the Slackware installer onto and install it on the new machine.  [3571] Not to mention that the CD-ROM drive in that machine did not yet have Linux drivers available inside the LiveCD OS; instead, they were only available as a kernel module installed after the fact, or if recompiling the Linux kernel.  [3572] I got by installing from the stack of floppy disks, plugging each one in, copying it over to the hard drive, and re-joining the split .tar.gz.NN files.  [3573] It eventually booted into FVWM95 window manager running on a predecessor to X11/Xorg called XFree86.  [3574] We ultimately got a CD-R drive for the other Gateway PC to burn CDs.  [3575] I also learned how to recompile a Linux kernel and install the proper CD-ROM drivers to bootstrap the machine into a state where I could sneakernet CD-Rs with downloaded package tarballs to the Pentium III machine to install more software.  [3576] So, my sister and I got to enjoy playing a bunch of free open-source games that were available at the time.
+    
+      [3577] Once other distros that handled dependencies automatically, like Ubuntu, became widely available, I switched over to using those for the convenience and time savings.  [3578] At some point during the 2000's another beige box Pentium 4 was acquired by my dad from another company that was liquidating its old machines.  [3579] I was well versed in Linux at that point, enough to try installing Gentoo on it and building everything from scratch with custom compile-time build flags and linker options.  [3580] I eventually used that as my first LAMP stack development test environment.  [3581] It was also able to run X11 and the Counter-Strike 1.6 Linux server daemon, so that was fun for a while.  [3582] Most of the time, it was run as a headless server, as I had to unplug & replug the single monitor we owned if I wanted to use a screen.  [3583] At one point, I got a KVM switch to make it easier to switch the keyboard, mouse, and monitor back and forth between machines.  [3584] Eventually, I noticed some graphical artifacts on the screen when I booted it with a monitor attached. [3585] It turns out the ATI Radeon GPU's fan and heatsink had fallen off and were spinning around, hanging by a thread of the fan wires.  [3586] So it was headless for good at that point, and I eventually retired it.
+    
+      [3587] I've been running various distros as a daily driver desktop OS ever since.  [3588] I even got on a recent kick using a tiling window manager, Sway, running on top of Wayland.  [3589] It works excellently with multiple displays using kanshi.  [3590] Kids these days will never know the pain of contending with buggy GPU drivers, editing an /etc/X11/xorg.conf for the hundredth time, just trying to get dual monitors to work! [3591] 👴✊☁️
+https://i.redd.it/abfsy6eihdbz.jpg
+[END R0733]
+
+[R0734 C 2025-05-20 parent=UNSPECIFIED speaker=21]
+BODY:
+[3592] Well I'm an Oldtimer and switched to Linux because configuring Trumpet Winsock on Windows 3.0 was really painful.
+[END R0734]
+
+[R0735 C 2025-05-21 parent=R0734 speaker=22]
+BODY:
+[3593] Ah yes, back when the internet sounded like robots screaming.
+[END R0735]
+
+[R0915 C 2025-05-21 parent=R0735 speaker=21]
+BODY:
+[4584] Yeah, but it was nothing compared to the screams of your parents every time they got the phone bill.
+[END R0915]
+
+[R0916 C 2025-05-21 parent=R0915 speaker=22]
+BODY:
+[4585] It was easy for me, dad was using it more than me, so my usage didn't show up.
+[END R0916]
+
+[R0917 C 2025-05-21 parent=R0735 speaker=23]
+BODY:
+[4586] You were typically only ever one Hayes modem command from shutting the screaming robots up, or quietening them down. [4587] But no one ever reads the manual...
+[END R0917]
+
+[R0736 C 2025-05-21 parent=UNSPECIFIED speaker=24]
+BODY:
+[3594] Needed a computer. [3595] Couldn’t afford a computer. [3596] Volunteered at a place. [3597] They taught me the very very basics of putting together shitty parts to build a shitty computer. [3598] Stuff like “this hard drive slides into this port then pass it to the next person”. [3599] I did that for a few hours a day for a week instead of sleep. [3600] The company “donated” the computers to schools and probably wrote off a ton for taxes. [3601] I got one for my efforts (the reason I volunteered).
+    
+      [3602] The computer I got was shitty. [3603] Shittier than the ones I built for the company. [3604] It wouldn’t run windows. [3605] Linux it is…
+    
+      [3606] Years later and I’m so glad I was poor.
+[END R0736]
+
+[R0918 C 2025-05-25 parent=R0736 speaker=25]
+BODY:
+[4588] Are you still... [4589] glad?
+[END R0918]
+
+[R0737 C 2025-05-20 parent=UNSPECIFIED speaker=26]
+BODY:
+[3607] Indeed Microsoft pushing Co pilot was a good reason to switch and also because for work we code in Ubuntu inside WSL and I wanted to know what I was doing.
+[END R0737]
+
+[R0738 C 2025-05-21 parent=UNSPECIFIED speaker=27]
+BODY:
+[3608] I've been using unix since before Linux existed.  [3609] First I used DOS at the same time I was introduced to System V release 3 on an AT&T 3b2. [3610] I never tried Windows until I had already used five or six other flavors of unix.
+    
+      [3611] Then worked at a high performance computing facility at FSU where I learned another half dozen versions of unix. [3612] The whole time I was using Mac OS a lot because I was at a publishing company before FSU, then my gf was a graphics artist, then I was writing software for Mac and unix on contract.
+    
+      [3613] I've literally never used Windows for more than a day or two at a time. [3614] I have a Mac for work now, but I write software for Linux. [3615] At least Mac is a POSIX environment. [3616] Windows is made of cancer.
+[END R0738]
+
+[R0739 C 2025-05-20 parent=UNSPECIFIED speaker=28]
+BODY:
+[3617] 1997-1999 or so I found slackware linux on a sgelf at fry's next to it was loki games quake3 arena for linux. [3618] I knew about linux and had tried redhat on an old pc. [3619] I decided to go ahead and try it.
+    
+      [3620] I also got extra class credits in highschool for writing reports about my linux learning. [3621] It was a chsrter highschool so I was able to make up custom classes that my main teacher would grade me on.
+    
+      [3622] Since then I have gone slackware, gentoo, lfs, ubuntu, and finally landed and stayed with arch. [3623] Though I put mint on computers for the wife and kids.
+    
+      [3624] Windows XP is still "that new windows I have not tried that looks like a box of fruit loops"
+[END R0739]
+
+[R0740 C 2025-05-20 parent=UNSPECIFIED speaker=29]
+BODY:
+[3625] For me it was a ok-ish move from AmigaDOS. [3626] DOS and Windows 3.1 weren't interesting at all.
+[END R0740]
+
+[R0741 C 2025-05-21 parent=UNSPECIFIED speaker=30]
+BODY:
+[3627] Lots of good old timer stories on here and I'm certainly after quite a few of you and I'm not going to get into PDP-11/73, PDP-11/94, CP/M, DOS, etc.
+    
+      [3628] I had been running a Windows box and Linux play box and servers for a few years and still needed the Windows for Office and Winamp.
+    
+      [3629] Well, wouldn't you know it, that damn Windows machine really made me mad by having an Office crash take down Windows as well. [3630] I had been saving my final report for a class at University as a new version every hour or so over about two days and it was due in about 12 hours. [3631] Well, that crash killed every damn backup copy of the file because I had not exited Office after saving the file as a new name.
+    
+      [3632] I immediately installed StarOffice on the Linux box and haven't turned back. [3633] Windows is now only for play stuff at home for CAD tools and such and it also used to be for the same purposes at work.
+    
+      [3634] I still have all the data I've generated that I wanted to keep since then nearly 30 years ago. [3635] I could have sworn that I made the switch at Debian 2.0, and I know I bought a copy of Red Hat 5.2 but the release dates vs the date of that class means that it was Debian 1.3 and Red Hat 4.2. [3636] Like any good nerd, I had a pile of operable machines, at one point stacked from floor to ceiling in my room in my apartment. [3637] The servers were in a different room 🤣
+    
+      [3638] Once Debian hit 2.0 all servers migrated from Red Hat to Debian and my pizza box from Solaris to Debian.
+    
+      [3639] The new job uses MacOS, and the user experience is completely infuriating on it. [3640] I had a much larger rant about that here, but I don't want to start a flame war.
+    
+      [3641] To quote Patrick Henry, "Give me Linux or give me death!"
+    
+      [3642] If you made it this far, thanks for reading my rant!
+[END R0741]
+
+[R0899 C 2025-05-21 parent=MISSING:t1_mtguk3v speaker=4]
+BODY:
+[4537] I've been using and still use Linux since 1995.  [4538] It's a great OS but not for desktop - they are really shitty for that - great for servers/appliances for sure.  [4539] I prefer Windows 11 and it works great for what I need it to do.  [4540] I have two Linux boxes (Debian).
+[END R0899]
+
+[R0900 C 2025-05-21 parent=MISSING:t1_mtguk3v speaker=4]
+BODY:
+[4541] And btw you can completely Uninstall CoPilot. [4542] Been using it through Edge browser.
+[END R0900]
+
+[R0901 C 2025-05-21 parent=MISSING:t1_mte0sw3 speaker=31]
+BODY:
+[4543] Yep, that Recall "feature" was the final straw for me.
+[END R0901]
+
+[R0902 C 2025-05-23 parent=MISSING:t1_mte0sw3 speaker=32]
+BODY:
+[4544] I want to note that many of these issues are very fixable without much work, but ofc some are unfixable. [4545] Does the lacking game support or program support in general not bug you? [4546] I could not use linux just because every second program i use is windows exclusive.
+[END R0902]
+
+[R0903 C 2025-05-23 parent=R0902 speaker=33]
+BODY:
+[4547] I don't regularly want "very fixable" shit thrown at me. [4548] I don't want to have any shit thrown at me, at all, ever. [4549] And they even have the gall to take money for that, too.
+[END R0903]
+
+[R0904 C 2025-05-21 parent=MISSING:t1_mtetsi5 speaker=34]
+BODY:
+[4550] so jarvis like copilot could tell tell the user all what they did, btu that's just stupid
+[END R0904]
+
+[R0905 C 2025-05-23 parent=MISSING:t1_mte78y8 speaker=35]
+BODY:
+[4551] Where I live it's a pretty big problem with immigrant daughters "falling off" the balcony if they get a western boyfriend. [4552] It's caused lot of new rules about things like parents not being able to access medical records etc. [4553] So a function to constantly screenshot will get even more teenagers killed
+[END R0905]
+
+[R0906 C 2025-05-25 parent=R0905 speaker=7]
+BODY:
+[4554] That is very -ist and -phobic, try to be more postmodern and focus on the negatives of the West next time. [4555] Thanks.
+[END R0906]
+
+=== THREAD t3_1qro8m5 | root=R2158 ===
+
+[R2158 P 2026-01-31 parent=- speaker=1]
+TITLE: [10635] What was it like to move from Windows to Linux back in the day?
+BODY:
+[10636] I've always used Windows, went XP—7—10, but decided to abandon the ship with my first laptop. [10637] The bare minimum basic experience is... [10638] pretty good actually! [10639] but I've been struggling for the past two weeks with various nitpicks. [10640] The laptop came preinstalled with Ubuntu - I hated the top bar and could not get it removed. [10641] Friend suggested Kubuntu--could not get CS2 to work; moved to Zorin--got completely different sets of annoyances.
+    
+      [10642] But the most pain-inducing part for me so far has been managing my SSD so the data stays intact between reinstalls (as from what I've seen so far every distro annoys you in its own way), and working out how to get games (especially old games) which come with their own proprietary launcher to work.
+    
+      [10643] Windup's too long--my question is: for those of you who experienced Linux 15-20 or more years ago, how does it compare? [10644] With old Linux i have the image of something completely unusable 'out the box'.
+[END R2158]
+
+[R2159 C 2026-01-31 parent=UNSPECIFIED speaker=2]
+BODY:
+[10645] I think the biggest difference was you had to be very careful to buy supported hardware.  [10646] Like you wanted to make sure your ethernet, sound card, modem and printer were all supported.  [10647] You couldn't just make the assumption it'd just work.
+[END R2159]
+
+[R2160 C 2026-02-01 parent=R2159 speaker=1]
+BODY:
+[10648] I made this mistake firsthand--it was an unpleasant surprise to discover I could not use Wi-fi as the chip did not have Linux drivers 😅 thankfully I got to return the laptop
+[END R2160]
+
+[R2161 C 2026-01-31 parent=R2159 speaker=3]
+BODY:
+[10649] That's still a good idea to this day, and not just with nvidia.
+    
+      [10650] Both my desktop and laptop work perfectly fine because I have Linux support as a high priority
+[END R2161]
+
+[R2162 C 2026-01-31 parent=R2159 speaker=4]
+BODY:
+[10651] Okay Mr Moneybags. [10652] The rest of us got the one office computer from a dumpster and dealt with no sound card.
+[END R2162]
+
+[R2163 C 2026-01-31 parent=UNSPECIFIED speaker=5]
+BODY:
+[10653] I’ve got a writeup for you:
+    
+      [10654] https://www.reddit.com/r/linux/comments/1j8j2ud/distros_my_journey_and_advice_for_noobs/
+https://www.reddit.com/r/linux/comments/1j8j2ud/distros_my_journey_and_advice_for_noobs/
+[END R2163]
+
+[R2164 C 2026-01-31 parent=R2163 speaker=1]
+BODY:
+[10655] I will look into it!
+[END R2164]
+
+[R2165 C 2026-02-03 parent=UNSPECIFIED speaker=6]
+BODY:
+[10656] My experience was that no matter how hard I tried, I could never get wireless to work (Broadcom card in my laptop), so I just gave up.
+[END R2165]
+
+[R2166 C 2026-02-03 parent=R2165 speaker=1]
+BODY:
+[10657] i had the EXACT same problem. [10658] The realtek card had no linux drivers, so i had to get a whole another laptop lol
+[END R2166]
+
+[R2167 C 2026-01-31 parent=UNSPECIFIED speaker=7]
+BODY:
+[10659] The lack of drivers, especially of dial up modems was the glaring issue. [10660] Multimedia codecs would often be missing as well. [10661] Gaming support was non-existent. [10662] Mandrake Linux 10 was the first Linux I tried that kinda fixed all these issues for me. [10663] Before that with older mandrake or redhat Linux can never fully become the main OS for me. [10664] Also people will hate it, but Ubuntu made huge strides in making Linux functional for newcomers. [10665] They would even send you a live CD for free, so you can test it out how it works on your system.
+[END R2167]
+
+[R2168 C 2026-01-31 parent=R2167 speaker=8]
+BODY:
+[10666] Win-modems were the worst. [10667] You had to buy a full 56K modem no software emulation. [10668] US Robotics comes to mind.
+[END R2168]
+
+[R2169 C 2026-01-31 parent=R2167 speaker=9]
+BODY:
+[10669] ugh, forgot about win modems lol
+[END R2169]
+
+[R2170 C 2026-01-31 parent=UNSPECIFIED speaker=10]
+BODY:
+[10670] By around 1997 I was able to install Linux and get everything to work without needing to modify the kernel.
+    
+      [10671] Back then I really liked Caldera linux.
+[END R2170]
+
+[R2171 C 2026-01-31 parent=UNSPECIFIED speaker=11]
+BODY:
+[10672] It was definitely more difficult. [10673] I remember fighting with Ubuntu to try to get my mouse to work and seeing kernel panics pretty often. [10674] Fedora on my PS3 worked really well though and was easy to install. [10675] Until Sony took it away.
+[END R2171]
+
+[R2172 C 2026-01-31 parent=R2171 speaker=12]
+BODY:
+[10676] I remember being shocked if Ubuntu found my touchpad and WiFi drivers on its own. [10677] Linux today is child’s play. [10678] Even arch.
+[END R2172]
+
+[R2173 C 2026-01-31 parent=UNSPECIFIED speaker=13]
+BODY:
+[10679] Early linux was awfully complex and required very specific kinds of hardware to avoid compatibility issues . [10680] But was glorious. [10681] Being part of the early adopter people that tested, reported bugs and posted workarounds was one of the most important aspects of my professional development.
+    
+      [10682] I used linux before it were cool.
+[END R2173]
+
+[R2174 C 2026-01-31 parent=UNSPECIFIED speaker=14]
+BODY:
+[10683] Back in the day, I dual-booted to Windows to play most games.  [10684] I never had any crazy issues with it.  [10685] I do recall once maybe 15 years ago having issues with OpenSUSE and getting the audio to work.
+[END R2174]
+
+[R2175 C 2026-01-31 parent=UNSPECIFIED speaker=15]
+BODY:
+[10686] I never moved from one to the other.  [10687] I have always used both.  [10688] They each have their strengths and weaknesses.
+    
+      [10689] But lately it has been much easier.  [10690] With Linux able to run most of the games I run, and with Windows becoming more and more closed and nosy, I have moved 100% to Linux.
+    
+      [10691] I still have my Yddgrasil CDs from the early 90s.  [10692] I have used so many distros since, from Gentoo to Corel to Ubuntu.  [10693] At work we use Red Hat.
+    
+      [10694] Linux now is really really easy.  [10695] Boot from a thumb drive, install it or run it from there.  [10696] Pick your desktop.  [10697] Sure beats compiling your whole system from scratch for 3 hours to realize you missed a build flag.  [10698] :)
+[END R2175]
+
+[R2176 C 2026-01-31 parent=UNSPECIFIED speaker=16]
+BODY:
+[10699] When I started, I had to work on a phone call with a friend to copy down the dial strings for the PPP connection so I could get online to get to more information. [10700] That left me with just virtual terminals, textmode only. [10701] I could run an IRC client, email client and a lynx browser.
+    
+      [10702] To get X working, at the time you had to generate the config file manually section by section and most monitors did not give the specs for the refresh rates. [10703] I had to keep guessing, starting X, if the CRT squealed, kill it fast and try another combo of refresh rates. [10704] Took about a week in total with installing the software and getting X to finally start. [10705] Then I had a checked background and a giant X cursor.  [10706] I had to learn about window managers to get to a desktop that I could use with "windows" (terminals).
+    
+      [10707] Keep in mind any downloading of anything was at 26400 bps.
+    
+      [10708] For information it was IRC, Usenet and basic websites to figure things out.
+    
+      [10709] I just installed this refurb laptop with Kubuntu and it was plug and play. [10710] Amazing how slick it is now.
+[END R2176]
+
+[R2177 C 2026-01-31 parent=UNSPECIFIED speaker=17]
+BODY:
+[10711] I had a laptop with XP back in 2008 that just couldn't cut it anymore for WoW so I bought a desktop to replace it and installed Ubuntu on the laptop. [10712] My only problem with it was PulseAudio, randomly sound wouldn't work until about 2010 but then Unity came around so I switched to Mint but I also used it for the basics so it wasn't a big deal.
+    
+      [10713] A ton of progress has been made since then and from testing different distros most stuff works pretty well in my experience, Linux has a huge learning curve, I learn new stuff all the time but it's 1000 times more satisfying than learning anything on Windows. [10714] No forced Microslop is a huge plus nowadays too.
+[END R2177]
+
+[R2178 C 2026-01-31 parent=UNSPECIFIED speaker=18]
+BODY:
+[10715] I'm from the time you had to manually mount the floppy disk in the terminal. [10716] Yeah, it sucked.
+[END R2178]
+
+[R2179 C 2026-01-31 parent=R2178 speaker=1]
+BODY:
+[10717] 🫠
+[END R2179]
+
+[R2180 C 2026-01-31 parent=UNSPECIFIED speaker=19]
+BODY:
+[10718] I did it in 1995. [10719] Device support was a hassle and  getting x running took me like a year. [10720] I was young and my computing needs were trivial by comparison to today. [10721] It was an amazing adventure. [10722] I pine for those days and the early days of the internet... [10723] good times.
+[END R2180]
+
+[R2181 C 2026-01-31 parent=R2180 speaker=1]
+BODY:
+[10724] 🥲
+[END R2181]
+
+[R2182 C 2026-01-31 parent=UNSPECIFIED speaker=20]
+BODY:
+[10725] Hell if I know.  [10726] I moved from UNIX to Linux.  [10727] That was 1998.
+[END R2182]
+
+=== THREAD t3_ykg10m | root=R1235 ===
+
+[R1235 P 2022-11-02 parent=- speaker=1]
+TITLE: [5794] 1 Year using Linux - My Experience
+BODY:
+[5795] Hello everyone, I am writing this post to tell you about my experience using linux during the last 12 months. [5796] My goal is not to deliver love or hate to the Linux world, but to tell you how my experience has been and what difficulties and/or facilities I have found along the way. [5797] I apologize in advance because English is not my first language.
+    
+      [5798] First, I will tell you something about myself. [5799] I am 26 years old and studied business administration, I currently have a Legion 5 15ACH6H laptop, with a Ryzen 7 5800H and an NVIDIA RTX 3060 (I have had this laptop since July 2021, it is my main device). [5800] I don't have great knowledge about programming and, although I studied Python on my own and have always liked to browse my PC, I am far from knowing in detail how an operating system works, how to configure my desktop, etc. [5801] The main use I give my laptop is to play video games (singleplayer and multiplayer), watch series and movies, study, store documents, manage my business (send emails, online meetings, record various calculations, etc). [5802] With all of the above, I want you to understand that while I know a bit about this topic, I have never ventured into fine-tuning my OS or trying to recreate the beautiful r/unixporn posts. [5803] I consider myself pretty close to what an average user would be.
+    
+      [5804] Very well, clarifying that, I will begin to tell you about my 12-month experience using Linux without having any prior knowledge or having never tried it before.
+    
+      
+    [5805] The turbulent start
+      I've been a Windows user all my life, if memory serves, my first PC had Windows XP. [5806] Over the years I became very interested in the subject of Internet privacy, so eventually I ended up learning that there was something called Linux and that it had quite a few advantages in this area compared to Windows.
+    
+      [5807] I did a lot of research on how it works, how to install it, pros and cons and in around September 2021 I installed it, I decided not to dual boot so I could just jump in with everything, rather than be tempted to go back to the comfort and familiarity of Windows with the first difficult problem. [5808] Surprisingly it wasn't that complicated and following some videos I installed my first linux distribution: Ubuntu 18 or 20 I think (spoiler: I didn't like it).
+    
+      [5809] Once installed I started to “push buttons”. [5810] Since I had stored all my personal information on an external drive and since I already knew how to reinstall Ubuntu, I decided to start testing and see what happened. [5811] Result? [5812] I destroyed like 2 times my installation. [5813] I removed Gnome because I didn't know what it was, I removed Python to see what would happen, etc. [5814] All those actions result in making the operating system unusable for someone of my level. [5815] But I already knew this, it was what I expected and there was no problem (I learned a lot those days).
+    
+      [5816] The negative with Ubuntu started when I wanted to make my official transition and I found a small detail: Snaps. [5817] I know it's a hot topic here and there's a lot of debate, but in my personal experience (and back then), Snaps were just a pain in the ass. [5818] Snap store would never open, software installations would fail, some programs would stop opening/responding, etc (was a nightmare). [5819] I did quite a bit of research on how to fix it, but everything I tried failed.
+    
+      [5820] In the end and after a few days of failed attempts, I decided to abandon Ubuntu and see what else was in the ocean.
+    
+      
+    [5821] Adaptation and new life
+      Thanks to the many videos I found before installing Ubuntu, I knew that there were many distributions and that the best thing I could do was to understand what I wanted, what level of work I was willing to put in and what level of knowledge I had (so I could know what to look for in a distribution).
+    
+      [5822] What do I look for in a distribution?: The most important attribute for me is that it needs to be simple. [5823] I need something that is easy to use, visually appealing to my liking, that allows me to do enough customization to feel like a hacker, but without requiring the work that goes into it (come on, let's face it, the vast majority of us want this), I need that it works well with my nvidia card, that it allows me to play my favorite games and that it is not constantly crashing, that is, that it is stable. [5824] Result?: Pop OS.
+    
+      [5825] I tried Fedora, Manjaro and a couple more, but it was Pop OS that I fell in love with, mainly because it was much easier for me to use a distribution that was already prepared for my video card. [5826] Also, I loved the Pop OS desktop, I felt good when starting up from my laptop and comfortable with the user experience. [5827] Could I have achieved the same or better with another distribution? [5828] Sure, but back then, that was the distro that clicked for me.
+    
+      [5829] Managed to migrate my workflow to Pop OS (developed a great habit of weekly backing up my files to an external hard drive, just in case something went wrong), fell in love with that distro's keyboard shortcuts and Auto-Tiling window manager (remember that all my life I used Windows, I did not know that there was something more than moving your windows with the mouse). [5830] My productivity genuinely soared (I felt comfortable using the laptop and I felt comfortable navigating between documents, so I was working harder and it was getting easier).
+    
+      [5831] However, not everything was easy and pretty. [5832] Pop OS suffered from the same bug that every other distro had given me: I couldn't adjust my brightness (yes, thanks Nvidia). [5833] I imagine that due to how current my laptop was and that it have an nvidia card, the drivers were not sophisticated enough. [5834] I tried everything, videos, guides, settings, reinstall OS, other drivers, etc. [5835] Nothing worked, the good news is that the brightness was by default at the level that I liked, so while it was a problem, it was not a problem that affected me so much. [5836] This wasn't a real solution, but we'll leave it at that.
+    
+      [5837] At this point I tried the real test (a test that linux failed): Video games. [5838] Yes, that's right, we got to this point. [5839] The games I used to play just didn't perform at the level they did on Windows (I'm talking The Elder Scrolls Online, Horizon Zero Dawn, The Witcher 3 (this one worked fine), Monster Hunter World, Sea of ​​Thieves, and a couple more). [5840] All games had a significant drop in fps, and those that maintained the fps level suffered from random fps drops, crashes and/or increased temperatures (approx 5 to 10 degrees Celcius higher than Windows).
+    
+      [5841] Again, I tried everything someone at my level could try: videos, guides, Proton settings, game launch parameters, settings, going through like 10 folders to change a few lines of code, but nothing worked. [5842] After all that frustration I was left with only 2 options: go back to Windows or dual boot. [5843] I chose that last one.
+    
+      [5844] I partitioned my hard drive into 2 and installed Windows 11 on one partition. [5845] In my first partition was my Pop OS installation (it did everything here) and in the other was Windows 11 where I only and exclusively had games installed (no watching videos, banking transactions, etc. [5846] Only video games). [5847] And this combination was the winner for months (practically all of 2022). [5848] With this combination I had no major problems and I was able to play any video game with my friends, have my meetings, increase my productivity, use my printers, etc. [5849] From time to time I would install a video game on Pop OS, only to find that the above problems were still present.
+    
+      [5850] Note 1: One day my wifi stopped working on Pop OS (I usually use ethernet, so it wasn't a big deal at the time, but I was still worried). [5851] I tried everything I could find and nothing worked, the wifi wifi adapter just wouldn't cooperate. [5852] The next day, and by magic, the wifi worked again (it was probably some update). [5853] I don't know why this happened or how it was fixed, it's never happened before and it's never happened again, so we'll leave it there.
+    
+      [5854] Note 2: One day, after a few months, I noticed that I could already set the brightness of my laptop. [5855] It was probably a new driver or update, but the bottom line is that it works and has continued to work flawlessly ever since.
+    
+      [5856] Note 3: It turns out that having to not have your video games on hand makes you much more productive. [5857] I did not expect that.
+    
+      [5858] Everything was working fine, until one day, without warning, the grub that it used to decide which operating system to use, disappeared.
+    
+      
+    [5859] The change and the now
+      I did some research and it turns out that when you dual boot Windows, from time to time grub disappears. [5860] I just nned to use some live distribution and fix it (easy). [5861] But that's when I thought, what if instead of fixing grub, I destroy everything, delete my operating systems, and try a new linux distribution? [5862] let's do it.
+    
+      [5863] I was confident and experienced enough to do the whole process, my files were backed up, I found a week of little work and did it. [5864] I never would have anticipated what happened.
+    
+      [5865] Just for fun I experimented with Fedora, Garuda Linux, Debian (didn't want to use this one, just wanted to see what it was like), among others. [5866] And then I tried this distribution: linux Mint.
+    
+      [5867] Don't ask why, I don't know why, but Linux Mint just clicked for me. [5868] I fall in love again. [5869] I loved the simplicity with which this distro works, I loved the way the settings work, and best of all, it worked. [5870] I couldn't believe it, but it was true: I installed Steam and all the games I wanted to try worked (yes, all of them).
+    
+      [5871] Was The Elder Scroll Online crashing every 5 minutes? [5872] Not anymore.
+    
+      [5873] Does Sea of ​​Thieves have random FPS drops? [5874] Not anymore.
+    
+      [5875] Red Dead Redeptiom 2 failing to exceed 20 stable fps? [5876] Not anymore.
+    
+      [5877] Is the temperature of games in linux higher than in Windows? [5878] Not anymore.
+    
+      [5879] I don't know why it was fixed, I don't know how it was fixed, but they work. [5880] It is possible that it is some update that Pop OS never installed or that I did not activate, but that does not matter now, the important thing is that they work and I am happy (after all that is the important thing, that we are happy with our devices) .
+    
+      [5881] I am happy and proud to finally say that my laptop only uses linux, but not just any distro, it uses Linux Mint and I love that. [5882] Does this mean that this distribution is much better than the rest? [5883] Of course not, I'm just happy with what I have and I'm so glad it allows me to do everything I need to.
+    
+      [5884] So that's it, that's the end of the story. [5885] I am writing this from my laptop running Linux Mint 21. [5886] If I could summarize these last 12 months using linux I would say that it has been one of the best technological changes I have made in my life. [5887] Would I use Windows again? [5888] Hell no, why would I do that?
+    
+      [5889] That was my experience on linux. [5890] I hope this can help other people who are thinking of making this change or have recently made it (or are at least entertained by their personal experiences).
+    
+      [5891] Thank you very much for coming here and I hope you have a good day.
+[END R1235]
+
+[R1236 C 2022-11-02 parent=UNSPECIFIED speaker=2]
+BODY:
+[5892] A good read. [5893] Thanks for taking the time to write it up and share. [5894] It might be better as a blog post on medium or something more permanent rather than a reddit post.
+    
+      [5895] I'm a grey beard BOFH who has been using and working with unix/linux/BSD since dinosaurs roamed the earth and MIPS and SPARC were the hot new CPU.  [5896] It's refreshing to see that people are still finding their way to this side of the great divide and finding room to homestead.
+    
+      [5897] Welcome
+[END R1236]
+
+[R1237 C 2022-11-03 parent=R1236 speaker=1]
+BODY:
+[5898] Thanks! [5899] Good idea, I will post it in Medium too
+[END R1237]
+
+[R1238 C 2022-11-03 parent=R1236 speaker=3]
+BODY:
+[5900] MIPS and SPARC were the hot new CPU
+    
+    
+      [5901] And all but gone in an instant it seems :(.  [5902] At least we still have Unix/Linux/BSD as you might say to "come home to".  [5903] I like to see new people adopt Linux, also, especially when--every once in a while-- one of them will grasp the power that it puts in their hands.
+[END R1238]
+
+[R1239 C 2022-11-04 parent=R1236 speaker=4]
+BODY:
+[5904] Greybeard Proper....excellent.
+    
+      [5905] Honest question....do you miss Sun/Solaris?  [5906] Many of my colleagues who've used those machines spoke very highly of them.  [5907] I just missed that era of IT, unfortunately.
+[END R1239]
+
+[R1240 C 2022-11-05 parent=R1239 speaker=2]
+BODY:
+[5908] Sun was a special company. [5909] They provided good clean innovation and  integration at a price that kept them a few months ahead of the competition. [5910] DEC, HP and Sun were pretty much in a three way race for middle tier computing systems.  [5911] IBM and Adhahl, and maybe Honywell were in the tier above with mainframe technologies used by big business.  [5912] Microsoft and Apple made up the tier below.
+    
+      [5913] As with all technology.  [5914] Things that were revolutionary in 1980 or 1990 are just part of how the world works today.  [5915] We hardly think about TCP/IP or DNS or RAID or NUMA today but back then these were all bleeding edge tech. [5916] The internet we have today is built by layering on to these technologies.
+    
+      [5917] It's kinda too bad that the 8080 did not have an MMU.  [5918] That was probably the biggest technical barrier that had Microsoft steal DR/DOS for the IBM PC rather than adopting BSD.
+[END R1240]
+
+[R1404 C 2022-11-05 parent=R1240 speaker=4]
+BODY:
+[6738] Part of me is disappointed that I missed out on this era of IT.  [6739] I've only had brief experiences with Sun gear (SPARCStation 20, V880) and Solaris.  [6740] My colleagues who've managed Sun gear back in the day have also recalled fond memories and spoke highly of their innovations.
+[END R1404]
+
+[R1241 C 2022-11-03 parent=UNSPECIFIED speaker=5]
+BODY:
+[5919] I like reading stories like this where a person succeeds in transitioning away from Windows and manages to do it despite having no prior experience in Linux.
+    
+      [5920] I have run it off and on since 1999, but never got much useful done with Linux until 2008, got to where I could run it regularly in '09, but because of needing Windows for work, didn't completely switch until '15. [5921] So you got to Linux exclusively in one year when it took me 16.
+    
+      [5922] We both had an "Ubuntu phase," but like you, I was never quite satisfied with it. [5923] I've run Mint as a daily driver before and it's what my wife uses since she switched to Linux in 2018.
+[END R1241]
+
+[R1242 C 2022-11-04 parent=R1241 speaker=1]
+BODY:
+[5924] Yes I think you are right. [5925] The transition from Windows to Linux was by far the most interesting part.
+[END R1242]
+
+[R1243 C 2022-11-03 parent=UNSPECIFIED speaker=6]
+BODY:
+[5926] The issue with your screen brightness and wifi was likely that you hit reboot and not shut down in windows. [5927] If you don't shut down it takes over some of your hardware.
+[END R1243]
+
+[R1244 C 2022-11-03 parent=R1243 speaker=1]
+BODY:
+[5928] Wait what :O
+    
+      [5929] Explain more pls, never hear about that.
+[END R1244]
+
+[R1245 C 2022-11-03 parent=R1244 speaker=7]
+BODY:
+[5930] You need to disable fast startup in windows and always fully shut it down, otherwise it'll block access to those functions.
+[END R1245]
+
+[R1403 C 2022-11-04 parent=R1245 speaker=1]
+BODY:
+[6736] Of all the videos I saw about it, none mentioned this. [6737] These days I was investigating it and you are absolutely right.
+[END R1403]
+
+[R1246 C 2022-11-06 parent=UNSPECIFIED speaker=8]
+BODY:
+[5931] outch your introduction to the linux world was not optimal, ( recent laptop, wifi issue, nvidia, ubuntu, snap, gaming, dual boot)
+    
+      [5932] i am impressed you didn't fly away with this bumpy start.
+    
+      [5933] My first real try to linux was probably around ubuntu 12,
+    
+      [5934] and i think the distro that help me to stick with linux was also mint,
+    
+      [5935] even if i dont use it as a daily basis i have a hight respect for this distibution, the maintainer managed to deliver a polished experience throught the years,
+    
+      [5936] welcome to the family, it was a nice reading.
+[END R1246]
+
+[R1247 C 2022-11-07 parent=R1246 speaker=1]
+BODY:
+[5937] Thank you! [5938] I'm glad you liked my post, and yes, I hadn't thought about it, but it really wasn't optimal how I started. [5939] The good news is that if I manage to continue using linux with all those factors, there is hardly anything that will make me leave. [5940] I'm really happy here.
+[END R1247]
+
+[R1248 C 2022-11-03 parent=UNSPECIFIED speaker=9]
+BODY:
+[5941] Same with me, i started like on October of 2021, went to ubuntu and all worked amazing, i have Ethernet and nothing else, no bluetooth no brightness errors (i have a desktop pc). [5942] I remember i bought a second ssd to try ubuntu and install it there so i wouldn't destroy my windows installation by error (yeah, i literally unplugged my gpu, to get to the nvme to take it out to not delete my windows system with my files). [5943] And one time (after i ditched windows from my pc) i tried kde neon on the other ssd and accidentally installed the grub on the ubuntu ssd and after a reboot i got... [5944] grub rescue. [5945] Didnt know how to fix it (at the time i just had to re install grub) and i needed the pc for work so i reinstalled ubuntu 20.04. [5946] Now i just moved to void after trying a bunch of distros on virtual box. [5947] Found my new home. [5948] So i just have used 2 distros: ubuntu and Void linux xd
+[END R1248]
+
+[R1249 C 2022-11-03 parent=R1248 speaker=1]
+BODY:
+[5949] Love that kind of mistakes hahah. [5950] You click something and destroy everything, but in the process you learn a lot (and if you save you files, then there is no mayor problem). [5951] But yeah, love that feeling of "found my new home".
+[END R1249]
+
+[R1250 C 2022-11-04 parent=MISSING:t1_iv2mgv7 speaker=1]
+BODY:
+[5952] I'm glad you liked reading the post. [5953] I am quite happy and satisfied with Mint as well.
+[END R1250]
+
+[R1251 C 2022-11-02 parent=UNSPECIFIED speaker=10]
+BODY:
+[5954] I'm not sure whether Pop is based on Ubuntu LTS as Mint is, but that could be a difference (going from an Ubuntu 20.04 base to a 22.04 base)?
+    
+      [5955] However, I'd been on Mint from 2012 through 2017, and never really had any issues with gaming generally.
+[END R1251]
+
+[R1252 C 2022-11-02 parent=R1251 speaker=11]
+BODY:
+[5956] Pop is based on 22.04 too, so who knows
+[END R1252]
+
+[R1253 C 2022-11-02 parent=R1252 speaker=10]
+BODY:
+[5957] It wasn't last year.
+    
+      [5958] I forget when OP said they'd switched.
+[END R1253]
+
+[R1405 C 2022-11-02 parent=R1253 speaker=11]
+BODY:
+[6741] Yes, but OP said that he installed a game from time to time on the pop partituon to test, so I assumed that tried gaming on pop 22.04 too I'm a Pop user and I love it, don't have any problems hahaha
+[END R1405]
+
+[R1254 C 2022-11-03 parent=UNSPECIFIED speaker=12]
+BODY:
+[5959] I use/like to say, Windows  are like smoking.
+    
+      [5960] You think you cannot live without  cigarettes, but when you finally quit, you ask yourself "What was I thinking..."
+[END R1254]
+
+=== THREAD t3_1yicy9f | root=R0359 ===
+
+[R0359 P 2026-12-11 parent=- speaker=1]
+TITLE: [1852] Linux doesn't feel special anymore - and that's good
+BODY:
+[1853] Background: I've used Microsoft operating systems since DOS 6. [1854] It ran edutainment software (Oregon Trail anyone?), all the games (Warcraft 2 FTW) and so on.
+    
+      [1855] I've tinkered with Linux off and on since 2001 with the old RedHat 6 distro, and FreeBSD (V4.4!) once on a particularly ancient Pentium. [1856] So I am not new to the POSIX way of doing things.
+    
+      [1857] In the past, nix always felt "special" and dare I say, 1337 h4x0r (yes, I'm that old). [1858] But I always ended back in Winderz eventually because I wanted to play games Dangit!
+    
+      [1859] In our current timeline; thanks to the efforts of so many people, it now just feels like a choice. [1860] I've been daily driving Linux now for 18 months. [1861] No distro hopping, I just picked one and ran with it. [1862] It Just Works, and I don't even think about it anymore.
+    
+      [1863] And that's AMAZING. [1864] Valve/Steam have taken 90% or more of the friction out for gaming. [1865] And other tools like Heroic Launcher and Lutris have made it easy to play some of my old favorites that modern Windows just can't do anymore.
+    
+      [1866] My situation isn't everyone's I know, but even in Windows; I was already using a lot of free and open source apps already (GIMP, ShotCut OpenOffice, Scribus, Inkscape, etc).
+    
+      [1867] This is my shower thought lol.
+    
+      [1868] Edited for mild grammar and a stray "I" because I typed on a tablet/phone lol.
+[END R0359]
+
+[R0360 C 2026-12-11 parent=UNSPECIFIED speaker=2]
+BODY:
+[1869] proton really changed the game for linux gaming
+[END R0360]
+
+[R0361 C 2026-12-11 parent=R0360 speaker=1]
+BODY:
+[1870] This right here. [1871] If I wasn't a gamer, I'd have been dailying Linux since 2001.
+[END R0361]
+
+[R0362 C 2026-12-11 parent=R0360 speaker=3]
+BODY:
+[1872] And all that work trickled down, a lot of windows only apps don't take a lot of effort to get working now in bottles. [1873] I haven't needed to boot into windows nearly at all since switching
+[END R0362]
+
+[R0363 C 2026-12-11 parent=R0360 speaker=4]
+BODY:
+[1874] Yep. [1875] I downloaded a new game yesterday, didn't even consider it might not work, pressed play, and played the game
+[END R0363]
+
+[R0364 C 2026-12-11 parent=UNSPECIFIED speaker=5]
+BODY:
+[1876] And Dos 6 never felt special at first and now it feels downright exotic today!
+[END R0364]
+
+[R0365 C 2026-12-11 parent=R0364 speaker=6]
+BODY:
+[1877] cd / you say?!
+[END R0365]
+
+[R0366 C 2026-12-11 parent=R0365 speaker=1]
+BODY:
+[1878] I swear "Growing up" with DOS made the transition to Linux/terminal easier
+[END R0366]
+
+[R0367 C 2026-12-11 parent=UNSPECIFIED speaker=7]
+BODY:
+[1879] I remember trying to switch over to Ubuntu 16.04 back in the day. [1880] It was great but it wasn't quite there yet for my uses. [1881] WiFi driver issues, lack of niche hobby programs, etc. [1882] Well, MicroSlop pulled the bandage off for me when they ended Win10 support. [1883] Went to Xubuntu, then Zorin, then onto vanilla Debian, which has been my daily driver for a year now. [1884] My PCs just feel like MINE again.
+[END R0367]
+
+[R0368 C 2026-12-11 parent=UNSPECIFIED speaker=8]
+BODY:
+[1885] On one hand, it's great that technology like Proton gives people more options for their operating system. [1886] Some people just use their PC's to play games, and a lot of those people play only single player games. [1887] So this is a valid option for them, which is a really good thing. [1888] On top of that, we're seeing progress with Easy Anti Cheat and others as well for a Linux layer which could bring even more games to the platform, which would be excellent.
+    
+      [1889] But on the other hand, many more people still need to use Windows because they use hardware or software that Linux will simply not be able to support.
+    
+      [1890] Until that time where compatibility layers on different software has 0 friction, then Linux will still be used for more dedicated tasks.
+    
+      [1891] I have a Linux machine running 24/7, controlling my home automation and running all of my docker containers. [1892] It's great, hasn't let me down... [1893] and I would never trust windows to keep that uptime let alone the reliability.
+    
+      [1894] But Linux will never be able to support my music hardware nor software, unless I use AI to vibe code it all myself... [1895] which is a huge friction that I don't want to deal with.
+    
+      [1896] On top of that, Torvalds pro-AI push on Linux, with all the PR's to Linux being AI generated... [1897] I fear the worst for the future of the platform.
+    
+      [1898] Time will tell, but I'm unsure about the future of what Linux will look like.
+[END R0368]
+
+[R0369 C 2026-12-11 parent=R0368 speaker=9]
+BODY:
+[1899] People who use super niche software like that really don't make an impact. [1900] It's a little weird how many of you show up in these threads to write these diatribes. [1901] The real reason Linux doesn't and probably won't catch on is because its not pre-loaded on laptops from walmart/best buy/amazon. [1902] The gaming market is kind of unique though because its full of people comfortable installing an OS, so there's room for growth, but it won't ever go mainstream unless someone made a big push to get it into retail channels.
+[END R0369]
+
+[R0370 C 2026-12-11 parent=R0369 speaker=1]
+BODY:
+[1903] I don't disagree here honestly. [1904] But I'd also argue that outside of a really limited set of users; Linux wasn't really viable.
+    
+      [1905] In the past, people weren't accustomed to an app store, they were used to going to a website and downloading whatever, or buying on disk at a store. [1906] If you weren't Windows or Mac, the software just wasn't there. [1907] Now, more people are used to "app store" like experiences (so, package managers), and so many things now are just 100% in the browser.
+    
+      [1908] I'm looking forward to more and more people getting a taste of it via options like the Steam Deck, and the Steam PC; and hopefully manufacturers start offering more pre-installed options (big dreams I know).
+[END R0370]
+
+[R0371 C 2026-12-11 parent=R0368 speaker=10]
+BODY:
+[1909] I've been thinking about legacy application support for older windows programs on Linux. [1910] I think if proton was expanded to include support for legacy titles (let's call it proton legacy), that would basically eliminate the biggest argument for legacy windows machines (looking at that one xp computer in the broom closet that manages a company's finances).
+    
+      [1911] It would probably take a lot of time and effort, especially since a lot of the frameworks used in modern computers were still in their infancy back then. [1912] But if it was configured correctly? [1913] It would be a game changer.
+[END R0371]
+
+[R0372 C 2026-12-11 parent=R0371 speaker=1]
+BODY:
+[1914] Heck, Proton already works better on legacy games than modern Windows does. [1915] Not perfect though, an old favorite of mine (Total Annihilation) is super picky with what version of Proton. [1916] In the day it depended on DirectDraw 3...yeah
+[END R0372]
+
+[R0373 C 2026-12-11 parent=R0368 speaker=1]
+BODY:
+[1917] Everybody's use case is different for sure.
+    
+      [1918] I can say from personal experience, AI coding tools have gotten TONS better than when they were new. [1919] It's not my favorite thing, but I've seen it produce perfectly acceptable code.
+    
+      [1920] And let's not kid ourselves, M$ is absolutely pushing LLM code in their OS themselves.
+[END R0373]
+
+[R0374 C 2026-12-11 parent=UNSPECIFIED speaker=11]
+BODY:
+[1921] Which distro did you settle on for your daily driver? [1922] Unless I'm dense you never actually said.
+    
+      [1923] I've been using Bazzite for my gaming PC for a few months now and it's been great — I'm not exactly playing bleeding edge games on my Ryzen 5500 and Radeon RX 6650 XT but I'm getting a lot more out of that hardware than I could under Windows 11, as I'm no longer losing VRAM to a Windows desktop environment I can't see, or 4-5gb of RAM to who knows what (after de-bloating), meanwhile I just seem to have much more of my CPU and GPU performance available.
+    
+      [1924] As an example (since it's what I'm playing at the moment) under Windows 11 I had to run Baldur's Gate 3 with FSR 2.2 Performance on mostly Medium settings to get it to hit 60fps on a 4k screen, under Bazzite I'm on FSR 2.2 Quality and Ultra, and still hitting around the same temperatures (I'm not pushing it any harder than before). [1925] And that's running the Windows version under Proton, rather than the Linux native version, as the multiplayer patch (more than 4 player co-op) is against the Windows executables.
+    
+      [1926] I'd like to do a proper comparison against Windows 10 at some point, but I could also just be gaming away happily in Bazzite so…
+[END R0374]
+
+[R0375 C 2026-12-11 parent=R0374 speaker=1]
+BODY:
+[1927] I intentionally didn't mention it. [1928] Because it's broadly not that important. [1929] But I went with Garuda Mokka after a little research. [1930] It's Arch on easy mode imho.
+[END R0375]
+
+[R0376 C 2026-12-12 parent=UNSPECIFIED speaker=12]
+BODY:
+[1931] I recently switched back to CachyOS and it thankfully wasn't too bad. [1932] I built a new system with the launch of the 9800x3D as the successor to my 9700K and that was actually lobotomizing.
+    
+      [1933] Linux isn't very fond of bleeding edge hardware even on distros with it in mind. [1934] Bazzite had a stroke and kernel panicked when I just installed my GPU drivers, my wifi drivers were apparently alien technology with nothing developed for them expect for Windows, Cachy hated my storage and drives. [1935] Even my keyboard hated it because Steelseries is some proprietary junk that can't even be emulated.
+    
+      [1936] Now everything works charmingly and all of the fuckass notifications are gone like OneDrive.
+[1937] https://preview.redd.it/linux-doesnt-feel-special-anymore-and-thats-good-v0-gbdt8vo9617i1.jpeg?width=320&format=pjpg&auto=webp&s=d965a8ab9325a7961104664588d065b9d6f44cf0
+[END R0376]
+
+[R0377 C 2026-12-12 parent=R0376 speaker=1]
+BODY:
+[1938] I built my pc at the end of 2024, but didn't install Garuda until summer/fall 2025. [1939] Between that wait and having a prior generation of AMD GPU (7900xtx) I have had 0 driver issues.
+    
+      [1940] But what you're describing actually makes sense. [1941] I upgraded my son's pc to an RTX 5070  and he wanted to try Linux just to reskin it like windows XP lol. [1942] Garuda with Wayland basically requires a GPU, and the ISO on the website at the time didn't have the right driver.
+    
+      [1943] Instead of suffering through a stupid slow install and update, I ended up making a custom ISO with the newer Nvidia driver packages.
+[END R0377]
+
+[R0378 C 2026-12-12 parent=UNSPECIFIED speaker=13]
+BODY:
+[1944] I swapped to Linux Mint a while ago because my win 11 laptop (pre copilot) was a complete dumpster fire of a machine.
+    
+      [1945] I got a new desktop from my family (against my will technically) but the idea of dealing with more windows 11 ontop of all the AI nonsense enraged me so much that I immediately grabbed the first “beginner friendly” distro I could find & installed it.
+    
+      [1946] It was a reckless & impulsive decision, but man do I not regret it.
+    
+      [1947] Have it on both my desktop & laptop now & I legitimately find it easier to use even accounting for the work arounds I need to do.
+    
+      [1948] Mostly because it actually feels like I’m in control of the damn thing.
+    
+      [1949] It’s not perfect by any means, I had some issues learning the software & getting used to the different ways it does some things.
+    
+      [1950] Plus, alot of fiddling with stuff like heroic
+    
+      [1951] But overall a massive improvement, in my experience atleast
+[END R0378]
+
+[R0379 C 2026-12-11 parent=UNSPECIFIED speaker=14]
+BODY:
+[1952] Time to make your own Kernel. [1953] /s
+[END R0379]
+
+[R0380 C 2026-12-11 parent=UNSPECIFIED speaker=15]
+BODY:
+[1954] The mesa driver people are amazing
+[END R0380]
+
+[R0381 C 2026-12-11 parent=UNSPECIFIED speaker=16]
+BODY:
+[1955] Install Bazzite Desktop and never look back, it's pretty much that simple. [1956] You're gaming right out of the box. [1957] If the immutable aspect of Bazzite is getting you down, take what you've learned and move on to something like Fedora for example.
+    
+      [1958] Linux is actually becoming "boring" and that's how you get new casual users who just want to game.
+[END R0381]
+
+[R0382 C 2026-12-11 parent=UNSPECIFIED speaker=6]
+BODY:
+[1959] Pretty much same here bud. [1960] (also don't forget the AMAZING artcraft apps at this point. [1961] Which is now essential if you own a mac). [1962] But Linux still feels special to me. [1963] Yeah I get better at console every day (I also run my own server and services through it), but it still feels just nice and different. [1964] But solid and stable at the same time.
+    
+      [1965] Even Fortnite is coming to Linux at some point. [1966] And I am just glad there are options! [1967] Real options. [1968] Before this year (moved to Garuda/arch based in February), the only time I ever successfully daily drove a Linux distro as a desktop OS was.... [1969] Believe it or not.. [1970] DesktopBSD.. [1971] I used it for a whole semester while going through java class and java on Linux just kinda worked and I wasn't gaming at the time (mainly cause my PC was old garbage). [1972] But after classes were over.... [1973] I ended up switching back to windows.
+    
+      [1974] Now Linux and Steam + proton, etc are beyond fantastic. [1975] I have actual options for stuff. [1976] I can change what I want how I want. [1977] And none of the old issues inherent in Windows (to be fair 10 and 11 are mostly rock solid except the garbage updates M$ keeps putting out).
+[1978] https://external-preview.redd.it/fN9GAKi4APIzzE7e7lUoYZfn8kn7BkFa6J3pa1Lm17E.gif?auto=webp&s=d845b1ebfe607bb568b9ad0673cce8d5423026b2
+[END R0382]
+
+[R0383 C 2026-12-11 parent=UNSPECIFIED speaker=17]
+BODY:
+[1979] Its gone from Linux feeling like a limited, empty "backrooms" bizarro Windows to Windows feeling like a corporate satire of Linux.
+    
+      [1980] Linux just feels like "normal" now.
+[END R0383]
+
+[R0384 C 2026-12-11 parent=UNSPECIFIED speaker=18]
+BODY:
+[1981] I call them the big 3: win, macOS and Linux.
+    
+      [1982] Many people don’t realize there are hundreds of operating systems. [1983] Trying to get software working on non big 3 is getting harder.
+    
+      [1984] You don’t have to use any of the big 3. [1985] That said, for gaming windows and Linux are the best two options.
+    
+      [1986] I just got Linux emulation working with steam in my os this past week. [1987] It wasn’t easy. [1988] I’m still trying to fix some games.  [1989] Of the four I’ve tested, 2 are playable, 1 runs slow but it’s a framework laptop, and left 4 dead 2 randomly crashes.
+[END R0384]
+
+=== THREAD t3_1yj66rt | root=R2015 ===
+
+[R2015 P 2026-12-12 parent=- speaker=1]
+TITLE: [9835] I keep overthinking switching from Windows to Linux for gaming. [9836] Am I worrying too much about edge cases?
+BODY:
+[9837] I've been seriously considering switching my main gaming PC from Windows to Fedora KDE or CachyOS. [9838] My hardware is an i3-10100F, RX 6600 8GB and 16GB RAM. [9839] i already have a lot of thecnical knowledge about linux used a lot of cachyos on my notebook. [9840] Most of the games I currently play seem to work on Linux. [9841] I mainly play single-player games, older games, and some emulated titles. [9842] I don't really care about having the absolute highest FPS. [9843] I'd be happy with similar gaming performance and a more responsive, customizable desktop experience. [9844] My biggest concern is niche compatibility stuff: randomizers, game mods, mod managers, old PC games and some newer fan-made recompilation projects that don't have Linux support.  [9845] But here's the thing: I don't even know if I'll actually use most of those projects. [9846] They're more like things i might want to use or play someday but its not like i am using it now with windows as my main OS. [9847] I also don't really like dual booting, especially because I only have limited SSD space. [9848] Keeping a Windows installation around just in case feels like wasting storage.
+    
+      [9849] So I'm stuck in this endless loop of researching compatibility for things I might never even play.
+    
+      [9850] For people who made the switch:
+    
+        
+      
+      [9851] Did you find yourself worrying too much about games and software you barely used?
+    
+    
+      
+      [9852] Did you eventually stop caring about the occasional Windows-only game or tool?
+    
+    
+      
+      [9853] Do you regret completely removing Windows, or has Linux become your only desktop OS?
+    
+    
+      
+      [9854] Would you recommend just committing to Linux and dealing with exceptions as they come?
+    
+    
+      
+      [9855] I'm curious about people's actual long-term experiences, especially from people who mainly play single-player games.
+    
+      [9856] Thanks for your time
+[END R2015]
+
+[R2016 C 2026-12-12 parent=UNSPECIFIED speaker=2]
+BODY:
+[9857] I got around a LOT of this anxiety by buying a second SSD and just dual booting. [9858] I figured at the end of the day, if it didn’t work out, all I did was expand my storage capacity while also learning something new. [9859] Felt like a win-win.
+    
+      [9860] So I started off slow. [9861] I installed Zorin and gave it a shot. [9862] Not every day and not for everything, but little by little I got used to booting into Zorin, rather than Windows. [9863] Then I decided I was comfortable enough to try out other distros until I found my home.
+    
+      [9864] That started back in February, and I’ve been primarily using Linux since April/May.
+[END R2016]
+
+[R2017 C 2026-12-12 parent=R2016 speaker=3]
+BODY:
+[9865] I went down the same path, bought a second hard drive and set up dual boot. [9866] That was before steam really cared about Linux support and games either ran on Linux (rocket league, the Witcher 2, counter strike to name a few), or they did not. [9867] I ran Linux as daily driver and booted windows for gaming only. [9868] I technically still have dual boot, but the windows drive is still running win10 and the last time I booted it, win 11 was yet to be released. [9869] I'm running 100% Linux these days. [9870] One small exception is that I own an older laptop that's barely able to run win 11, which I dig out when there is a technical device in my household that needs a firmware update which will only work on a windows machine. [9871] This happens about once per year.
+[END R2017]
+
+[R2018 C 2026-12-12 parent=UNSPECIFIED speaker=4]
+BODY:
+[9872] Youre overthinking things.  [9873] An OS is suppose to make you able to use your machine for whatever reason you want.
+[END R2018]
+
+[R2019 C 2026-12-12 parent=UNSPECIFIED speaker=5]
+BODY:
+[9874] Lookup ProtonDB for your games. [9875] Get a 2nd disk and dualboot, or try with a ventoy usb stick first.
+[END R2019]
+
+[R2020 C 2026-12-12 parent=UNSPECIFIED speaker=6]
+BODY:
+[9876] Overthinking it.
+    
+      [9877] Save backups and just dive in.  [9878] Dual boot for a few months to try it out.  [9879] Maybe the games that don't work aren't worth it anymore?
+    
+      [9880] More work is going into better anti-cheat every day if online play is your deal breaker.
+    
+      [9881] Either way, just start.
+    
+      [9882] I planned to do it for years.  [9883] I set up servers and machines lots of Linux service homelab admin but still windows on the main machine.
+    
+      [9884] Running CachyOS now for 6 months finally, never going back.  [9885] Not an online gamer, but Oxygen Not Included and Dyson Sphere Project played just fine from Steam.  [9886] You may be surprised.  [9887] Don't worry about numbers or benchmarks, just dive in.
+[END R2020]
+
+[R2021 C 2026-12-12 parent=UNSPECIFIED speaker=7]
+BODY:
+[9888] I did worry in the beginning... [9889] I put off the switch for too long, especially considering I knew I could just switch back if it didn't work out. [9890] I can't speak too much for gaming since I don't play anything to big or taxing anymore, but I haven't had an issue. [9891] So the tool I miss being able to use is Rufus which ironically is used to take computers off Windows. [9892] But it's ability to be able to customise Windows 11 builds is uniquely awesome. [9893] Belena etcher and ventoy are okay, don't get me wrong, but not my thing. [9894] Another thing I have noticed that I cannot stand about Linux is the choice in music players. [9895] I have a big collection which I managed with Media Monkey... [9896] I could have sworn the meta data was fixed before backing up my collection, but apparently not. [9897] I am really disheartened when I try to play my music, even after I have sunk many hours in with brainz and beets to get everything organised again.
+    
+      [9898] But I do not for a second regret moving to Linux. [9899] Linux is my OS. [9900] I would recommend it for people who are happy with putting in the time or who value their privacy. [9901] Windows 11 just hasnt been great, riddled with problems which they ignored for too long. [9902] It's over 5 years old now and we still have updates that break it.
+[END R2021]
+
+[R2022 C 2026-12-12 parent=UNSPECIFIED speaker=8]
+BODY:
+[9903] You're overthinking it. [9904] I switched a couple of years ago and so far I haven't had any serious issues. [9905] Like you I play older games, single-player games, etc. [9906] No kernel-level anti-cheat (I refused to play those even on Windows)
+    
+      [9907] It helps to know a bit about Linux if you do run into issues, but honestly it's no different than Windows in how you go about fixing it (googling the problem, reading forum posts, messing about with INI files, etc). [9908] The big thing is learning how WINE/Proton prefixes work.
+    
+      [9909] I've played everything from AAA new titles (Cyberpunk2077, etc) to older stuff (currently re-playing Vampire: the Masquerade Bloodlines using the unofficial patch) and even heavily modded stuff (Skyrim with 100s of mods, or running large mod-lists via Wabbajack files using Jackify on Linux). [9910] Battle.net works fine in Heroic or Lutris, and Steam is solid.
+    
+      [9911] My gaming PC is just for that- gaming. [9912] I don't use it for anything else. [9913] I first dual-booted (seperate SSDs for Windows and Linux, back when a second SSD was cheap). [9914] After maybe 6 months I just wiped the Windows disk to use as extra storage for Skyrim mods and things. [9915] Been Linux-only for 3+ years now.
+    
+      [9916] -I don't worry about Windows games/software. [9917] If I want a game, I grab it from Steam or GOG and play it. [9918] Haven't had to return any for OS reasons yet except for one cheap, really old "hidden object" game that wouldn't launch and I didn't care enough to troubleshoot it.
+    
+      [9919] -No regrets deleting Windows. [9920] If anything, as the years/months have gone by and I've seen how much shittier and unstable Windows has gotten (I'm in IT and dealing with it constantly for work) the opposite is true: my gaming PC is a breath of fresh air and sanity after a day of Microsoft's madness (eg: today, Saturday, I got a work call because MS's M365 has shit itself again and a CEO can no longer login to Word or Excel to do work)
+    
+      [9921] If your PC is just for gaming and mucking about won't impact your job, I recommend going for it. [9922] Take an SSD, wipe it clean, and do a fresh install of the distro of your choice, boot it up, open steam, and have a go. [9923] Only way to learn is to try. [9924] You can clone the existing Windows install to a second external disk, or always reinstall it if you have to. [9925] Backup data, and go to town.
+[9926] http://Battle.net
+[END R2022]
+
+[R2023 C 2026-12-12 parent=UNSPECIFIED speaker=9]
+BODY:
+[9927] I've been on bazzite for a little over a year and I'll never go back to windows.
+[END R2023]
+
+[R2024 C 2026-12-12 parent=UNSPECIFIED speaker=10]
+BODY:
+[9928] Did you find yourself worrying too much about games and software you barely used?
+    
+    
+      [9929] As we're talking about a university workstation in my case, this was the case, yes: The prospect of having to reboot just to do XYZ was a concern of mine for some time. [9930] Turns out, it wasn't warranted.
+    
+      
+      [9931] Did you eventually stop caring about the occasional Windows-only game or tool?
+    
+    
+      [9932] Yes, absolutely.
+    
+      
+      [9933] Do you regret completely removing Windows, or has Linux become your only desktop OS?
+    
+    
+      [9934] Not a second.
+    
+      
+      [9935] Would you recommend just committing to Linux and dealing with exceptions as they come?
+    
+    
+      [9936] As much as it depends on what you want and need to do with the machine, this is the way imo.
+[END R2024]
+
+[R2025 C 2026-12-12 parent=UNSPECIFIED speaker=11]
+BODY:
+[9937] stop overthinking, just jump into it.
+[END R2025]
+
+[R2026 C 2026-12-12 parent=UNSPECIFIED speaker=12]
+BODY:
+[9938] I may not be the best one for advice, because I thoroughly dislike MS / Windows. [9939] I went to Linux full time, way before Proton was a thing. [9940] I was happy to struggle with a poor selection of compatible games which were frequently buggy and poorly maintained, because for me, the Linux experience was that much better than with MS / Windows. [9941] Even before Linux, I defected to OS/2, because I hated MS / Windows that much and OS/2 provided a much better and more stable Windows experience than Windows did! [9942] With advances in WINE / Proton, however, much of the gaming struggle on Linux has been eliminated.
+    
+      [9943] But, with games, as with hardware, you need to do your due diligence first, rather than making impulse purchases. [9944] Also, I don't do MMOs, or competitive on-line games, so that's not something that I ever felt like I missed out on. [9945] Most of my inventory of old Steam Windows games run just fine on Linux, most are more stable and less prone to misbehaving and some even perform better. [9946] Yes, a handful are jankey on Linux, but WINE / Proton improves virtually daily.
+    
+      [9947] I never used mod managers on Windows, nor on Linux, but some do exist. [9948] I got in the habit of installing mods manually and never really found the need for mod managers. [9949] I suppose that if I used dozens of mods per game, things would be different, but I rarely install more than a half dozen mods per game. [9950] The process of manually installing mods on Linux is exactly the same, as with installing them manually on Windows.
+    
+      [9951] I don't generally recommend dual booting for someone new to Linux, because Linux, itself, is enough to try to get your arms around and you will almost certainly need to re-partition your disk, in order to install Linux. [9952] This puts your Windows installation at risk of being hosed, even if you are very careful. [9953] If you aren't sure about going with Linux full time, remove your Windows disk, put it someplace safe and install a new disk for Linux. [9954] That way, you can always go back to Windows and pick up where you left off. [9955] If you do decide to dual boot, I would strongly recommend that you isolate each OS on their own, dedicated disk and then use your UEFI boot menu at boot time.
+    
+      [9956] The big adjustment with Linux is getting out of the habit of needing to purchase bleeding edge hardware as soon as its released and needing to pre-order games, so that you can play them on day one. [9957] The drivers for bleeding edge hardware almost always suck for the first few months and there are bound to be WINE / Proton tweaks that need to be made for satisfactory game play. [9958] These things take time to sort out and get right. [9959] If you can resist these urges, you'll be OK on Linux.
+[END R2026]
+
+[R2027 C 2026-12-12 parent=UNSPECIFIED speaker=13]
+BODY:
+[9960] A few years ago you would have been spot in with your concerns, these days unless you play specific online games that intentionally ban Linux you don't have to worry much. [9961] I don't even check protondb for compatibility anymore, I only go there for fixes if I run into issues. [9962] The default assumption for me is unless I want to play BF6 or league or run adobe software I can do whatever I intend to accomplish on linux
+[END R2027]
+
+[R2028 C 2026-12-12 parent=UNSPECIFIED speaker=14]
+BODY:
+[9963] Did you find yourself worrying too much about games and software you barely used?
+    
+    
+      
+      [9964] No. [9965] There are alternatives on linux to everything I used on windows at the time I switched (years ago). [9966] When I switched I was already accustomed to proton/wine for what didn't run on linux natively (having been playing with linux for a while). [9967] But now even fully modded skyrim runs fine on linux with a single installer (shoutout to jackify). [9968] Steams' compatibility mode smashes windows games without my having to do anything special, that is if the game doesn't run natively anyways. [9969] I don't even think about windows any more except as that distant OS that the truly unfortunate of the world still use, for some reason. [9970] To be fair, I don't play any games that use anti cheat so that helps. [9971] Though if I recall correctly there's work even getting that to run on linux (unsure, don't really follow it because I don't care that much).
+    
+        
+      
+      [9972] Did you eventually stop caring about the occasional Windows-only game or tool?
+    
+    
+      
+      [9973] Yeah I haven't used windows for well over a decade now. [9974] I read about it's latest spyware / bloatware / slopware problems mostly for my personal amusement, but that's about it.
+    
+        
+      
+      [9975] Do you regret completely removing Windows, or has Linux become your only desktop OS?
+    
+    
+      
+      [9976] Never regretted it.
+    
+        
+      
+      [9977] Would you recommend just committing to Linux and dealing with exceptions as they come?
+    
+    
+      
+      [9978] That is entirely up to you. [9979] You need to understand that linux is different in many ways (if not pretty much every way). [9980] Assuming you've used windows for years you're probably used to how it works and have learned a lot about how windows does things, even if you're not really aware of it. [9981] Using linux means learning an entirely new way of doing things and understanding how things work.
+    
+      [9982] I think it is worth it, but ultimately you have to have the time & will to actually learn. [9983] So whether it is worth it for you is something only you can answer.
+    
+      [9984] It does sound like you're overthinking it a bit. [9985] Sometimes the only way to know if something niche is going to work is to just give it a shot. [9986] If you have your windows CD / usb / key or whatever ridiculous system of control they use these days handy, you can always revert back to it.
+[END R2028]
+
+[R2029 C 2026-12-12 parent=UNSPECIFIED speaker=15]
+BODY:
+[9987] I dual booted for a while on my gaming box, was in windows so rarely I just wiped that drive windows was on. [9988] I haven't found a game in MY library that doesn't just work in Linux for me.
+    
+      [9989] My work laptop still dual boots though, I have two pieces of work software I still need windows for ☹️. [9990] But other than those I am in Linux even on that.
+    
+      [9991] I tested a few distros before making a final decision.
+[END R2029]
+
+[R2030 C 2026-12-12 parent=UNSPECIFIED speaker=16]
+BODY:
+[9992] Try the migration page in our wiki! [9993] We also have some migration tips in our sticky.
+    
+      [9994] Try this search for more information on this topic.
+    
+      [9995] ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! [9996] :)
+    
+      [9997] Comments, questions or suggestions regarding this autoresponse? [9998] Please send them here.
+    
+      [9999] I am a bot, and this action was performed automatically. [10000] Please contact the moderators of this subreddit if you have any questions or concerns.
+[10001] http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R2030]
+
+[R2031 C 2026-12-12 parent=UNSPECIFIED speaker=17]
+BODY:
+[10002] > Did you find yourself worrying too much about games and software you barely used?
+    
+      [10003] no, i got my new identity
+    
+      [10004] > Did you eventually stop caring about the occasional Windows-only game or tool?
+    
+      [10005] of course, "i don't need it".
+    
+      [10006] > Do you regret completely removing Windows, or has Linux become your only desktop OS?
+    
+      [10007] no regrets, it makes me special /s
+    
+      [10008] > Would you recommend just committing to Linux and dealing with exceptions as they come?
+    
+      [10009] no, only you should decide if you are fine dealing with new problems
+[END R2031]
+
+[R2032 C 2026-12-12 parent=UNSPECIFIED speaker=18]
+BODY:
+[10010] You're definitely overthinking hypothetical edge cases. [10011] Your AMD RX 6600 works great on Linux and Proton handles most single player games, older ones and mods just fine. [10012] Just commit to CachyOS or Fedora KDE (or double check your preferences) and deal with rare exceptions only if you ever actually play them.
+[10013] http://distrochooser.de
+[END R2032]
+
+[R2033 C 2026-12-12 parent=UNSPECIFIED speaker=19]
+BODY:
+[10014] Unless you are playing some competitive FPS that demands kernel level anti-cheat (and even that is being actively addressed), or have zero drive to understand the basic functions the mod managers are doing in the background and just abstracting with a GUI (usually just copying files into specific folders and maybe adding a line to a config file), you are likely not going to have any issues with games on Linux. [10015] Especially if you go with CachyOS and install the game tweaks (just a button in a GUI pop up on first login) and steam. [10016] You might even see better performance.
+    
+      [10017] My bigger concern as someone who long ago ditched windows for CachyOS, is exam proctor software. [10018] I might have to look into a cheap second hand laptop just for remote proctored exams considering how backwards that kind of software tends to be.
+[END R2033]
+
+[R2034 C 2026-12-12 parent=UNSPECIFIED speaker=20]
+BODY:
+[10019] Some valid concerns, i keep Windows an another drive just in case and here are the situations where i used it since i switched in the beginning of 2025.
+    
+        
+      
+      [10020] The Corsair ICUE software does not have a linux version and i had to use it to pair my wireless headphones to the dongle.
+    
+    
+      
+      [10021] On of my favorite games: They are billions suffers major performance problems in custom maps so i only play that on windows. [10022] (It works good enough on the Campaign and Survival mode)
+    
+    
+      
+      [10023] GTA 5 online does not work on Linux
+    
+    
+      
+      [10024] Battlefield 6 does nor work on Linux.
+    
+    
+      
+      [10025] My Security Camera system does not offer a linux client so i had to use my phone to configure some stuff.
+[END R2034]
+
+[R2035 C 2026-12-12 parent=UNSPECIFIED speaker=21]
+BODY:
+[10026] I started with a small dual boot in fedora.... [10027] Now I have a small windows partition for one or two games that have anti cheat. [10028] Literally everything else is in Fedora, now.
+[END R2035]
+
+[R2036 C 2026-12-12 parent=UNSPECIFIED speaker=22]
+BODY:
+[10029] I honestly decided that if it didn't work on Linux in some way, I didn't need to play it that bad. [10030] Having telemetry 11 wasn't worth playing a handful of games
+[END R2036]
+
+[R2037 C 2026-12-12 parent=UNSPECIFIED speaker=23]
+BODY:
+[10031] Dual boot.  [10032] If you don't like it, it if there's over thing that doesn't work, you still have a copy of Windows to use.
+    
+      [10033] I dual boot, but haven't had a need to go to Windows in months.
+[END R2037]
+
+[R2038 C 2026-12-12 parent=UNSPECIFIED speaker=24]
+BODY:
+[10034] You're not donating a kidney, just try it
+[END R2038]
+
+[R2039 C 2026-12-12 parent=UNSPECIFIED speaker=25]
+BODY:
+[10035] def overthinking, just get a 2nd drive if possible and dual boot, otherwise if you're still on the fence try it on a laptop or second machine you dont care about wiping the data of
+    
+      [10036] when i made the switch the only downside was not being able to play league or fortnite with friends... [10037] but then i just made new friends who dont play those games anyways so its whatever. [10038] everything else i do daily and any hardware i use is perfectly compatible, and all the games i want to play on steam work fine.
+[END R2039]
+
+[R2040 C 2026-12-12 parent=UNSPECIFIED speaker=26]
+BODY:
+[10039] No, everything i use is on linux either natively or via wine/proton or other easy to do workarounds. [10040] What's not on linux has a usually even better alternative on linux.
+    
+    
+      
+      [10041] The only windows-only games I've ever cared about were r6s and Fortnite, I don't regular them but i play with friends. [10042] Fortnite is on linux already and r6s i play on GeForce Now with no problems
+    
+    
+      
+      [10043] Never regretted moving on, and currently i have 0 reason to go back. [10044] In fact it'd be a worse experience I'd say from using school PCs and troubleshooting friends' PCs that all run windows and it had always sucked whenever i had to use it
+    
+    
+      
+      [10045] Yes, you will be surprised to find out it's not as much as u think it is
+    
+    
+      
+      [10046] Edit: btw all ur main concerns can most likely be solved with wine or proton. [10047] Wine can run pretty much any app out there. [10048] Modding apps too which actually most support linux natively (i mod ksp, Minecraft and satisfactory on NixOS and their popular modding apps all have native builds)
+[END R2040]
+
+=== THREAD t3_1o54e9n | root=R1634 ===
+
+[R1634 P 2025-10-12 parent=- speaker=1]
+TITLE: [7805] I tried Linux one more time after having many negative experiences; Now I daily drive it instead of Windows 11
+BODY:
+[7806] Hey there, a couple of weeks ago my OS viewpoint got flipped. [7807] I'd had a few negative experiences with Linux before on other PCs, (gaming performance was shit) and all of them were negative. [7808] I thought that all of the hype around Linux was smoke and mirrors..
+    
+      [7809] Until I tried to install Kubuntu on my laptop. [7810] I thought to myself, "One more try. [7811] If I can't game, I'm done with Linux." And you know what? [7812] I installed steam, installed my favourite low performance game to test (People Playground, because it's fun), and hit play. [7813] I waited for it to start, and it.. [7814] actually performed well! [7815] I tried more games, all of which worked. [7816] I installed more programs, customized the desktop to my liking, learned a little of terminal, and then I thought..
+    
+      [7817] "Why not just get rid of Windows? [7818] I can do everything I'd want on Linux.." And so I did. [7819] And now I'm rid of the bloat and resource-hoggery of Windows. [7820] Please, if you haven't switched to Linux already, just do it. [7821] It'll be the best computer decision you'll ever make. [7822] So that's my story about my switch to Linux.
+    
+      [7823] Also, switching to Linux fixed a issue with my computer, as on Windows the touchpad didn't work, while on Kubuntu it works fine!
+    
+      [7824] TL:DR: Had many negative experiences with Linux, tried it one more time on main laptop, everything works, fixed touchpad, switched to Linux forever.
+[END R1634]
+
+[R1635 C 2025-10-12 parent=UNSPECIFIED speaker=2]
+BODY:
+[7825] Welcome to the club.
+[END R1635]
+
+[R1636 C 2025-10-12 parent=UNSPECIFIED speaker=3]
+BODY:
+[7826] I'm trying Linux because my hate for windows/Microsoft is over 9000.  [7827] Looking at you, Teams.
+[END R1636]
+
+[R1637 C 2025-10-15 parent=R1636 speaker=4]
+BODY:
+[7828] Ive dual booted for years. [7829] Played at trying to game with linux...and failed. [7830] Well, w11 put a fire under my butt. [7831] Im running lmde6 now... [7832] and happily gaming! [7833] Ive even got a few games going w10 refused to run! [7834] Play On Linux is the main factor.
+[END R1637]
+
+[R1638 C 2025-10-15 parent=R1637 speaker=3]
+BODY:
+[7835] Windows 11 is the best ad for Linux that money can buy!
+[END R1638]
+
+[R1639 C 2025-10-13 parent=UNSPECIFIED speaker=5]
+BODY:
+[7836] Linux is great but it’s so easy to get caught up in the good that people don’t talk about the absolute pain in the ass parts of it. [7837] I use Linux for servers primarily but most of that is limited nowadays to Docker deployments, so I’ve been relatively shielded from those issues.
+    
+      [7838] However, over the last 3 months of trying to use Fedora and now CachyOS as a gaming desktop (I too wiped Windows 11) has lead to various issues that I would have failed to address in a timely manner without my Linux background of 20+ years combined with ChatGPT sourcing this subreddit and others containing multiple years of troubleshooting steps. [7839] So I’m not surprised at all you almost gave up; I bet hundreds to thousands of others were in similar positions but gave up without writing a reddit post for help.
+    
+      [7840] Many things are going in the right direction of user friendliness, simplicity, and safety that I can see many more Linux desktops over the next decade, but a lot of that is also contingent on Valve continuing their important work and Microsoft continuing their stupid decisions.
+[END R1639]
+
+[R1640 C 2025-10-13 parent=R1639 speaker=6]
+BODY:
+[7841] Agreed. [7842] I have been linux exclusive since about 2001. [7843] "Windows XP" is still "That new fruitloop windows I never tried". [7844] Been though slackware, gentoo, ubuntu, mint, arch, bazzite, and a few others (settled on arch the last 7 years or so.).
+    
+      [7845] I pretty much live and breathe linux, and am useless on windows or mac. [7846] I love linux. [7847] But I am the first to tell you it has some serious pain points (as does anything on a computer).
+    
+      [7848] Most of the time things "just work", but when they do not it can be a major pain, and if you do no already understand the command line tools, package management, kernel modules, systemd or other init systems, etc then it can be daunting. [7849] Even as a developer who has 20+ years into linux I still hit problems occasionally that are beyond my ability. [7850] But I also had that experience on dos, and windows from 3.11 through 2000 before making my switch, so that is not a linux specific issue.
+[END R1640]
+
+[R1641 C 2025-10-13 parent=R1640 speaker=7]
+BODY:
+[7851] This is my major sticking point. [7852] I decided to install Bazzite on my new system 2 weeks ago - wanting to give it a try and see how gaming works on the OS. [7853] And for the most part, it's been great! [7854] The games I mainly play run pretty well.
+    
+      [7855] But just - sometimes - I run into an issue that I have no idea how to evaluate or fix. [7856] If the game has a sudden stutter - is it the hardware? [7857] Is it the OS not playing nice? [7858] What is the source and how do I go about fixing it?
+    
+      [7859] A lot of the tools available still seem to rely on the terminal window being used - and I'm am a complete and utter Linux noob. [7860] I come from DOS 3.3 days but I find the linux terminal .... [7861] daunting. [7862] Not least because it spits out errors and statuses that I have no idea how to follow up on. [7863] And the many linux distros means that the solution that pops up first isn't always the right one for my particular distro, which adds to the confusion.
+    
+      [7864] So far, it's been a generally positive experience and I'm going to keep running it for a few more weeks before I make a final call - but I'd love to avoid going back to Windows on my main machine if I could.
+[END R1641]
+
+[R1642 C 2025-10-13 parent=R1640 speaker=8]
+BODY:
+[7865] You might be one to ask then. [7866] Terribly sorry to solicit advice but I'm at my wit's end!
+    
+      [7867] I've been trying to get a PowerA USB dongle to interface with my steam deck. [7868] It's the Fusion Pro Controller. [7869] I tried installing savagecore's version of a driver that was made for Xbox controller interfacing. [7870] I got it to work once! [7871] And only once. [7872] After I fired up the steam deck the next day, it didn't work again. [7873] I tried reinstalling the driver but no results. [7874] I dunno but maybe you'd have some advice for a Linux newbie.
+[END R1642]
+
+[R1721 C 2025-10-13 parent=R1642 speaker=6]
+BODY:
+[8273] Sorry, as my ther post in this thread states, not a big gamer. [8274] I hate console controlles, and I have never used a handheld system.
+[END R1721]
+
+[R1643 C 2025-10-13 parent=R1639 speaker=9]
+BODY:
+[7875] Your response resonates with me.
+    
+      [7876] I’ve been using computers since I was 2 years old (Roughly 40 years ago now) and started dipping my toes in Linux as of about 2 years ago. [7877] I just started using it as my daily OS as of about 2 months ago.
+    
+      [7878] I chose Linux Mint because it was easy to understand coming from Windows.
+    
+      [7879] Many things are very straightforward to figure out and I appreciate that Terminal is there as a utility that I use occasionally instead of being required for day to day tasks like with many other Linux distros.
+    
+      [7880] As a graphic designer, it was rough getting used to the very few options available on Linux, but I’m making do with what is available so far.
+    
+      [7881] I tried CachyOS and a few other distros too, but I keep coming back to Linux Mint for various reasons.
+    
+      [7882] I’m hoping that more software devs jump on the Linux bandwagon, but I think that will take mainlining a few distros they can focus on too.
+[END R1643]
+
+[R1644 C 2025-10-13 parent=R1639 speaker=10]
+BODY:
+[7883] I find there's a tendency for people to complain about pain points on Linux while acting as if a lot of those pain points did not also exist on Windows. [7884] The whole reason I personally moved from Windows is because I got genuinely sick and tired of having to reinstall my OS every couple of months because some random thing broke and could not be fixed without going through a whole set of processes. [7885] If a single component on Linux breaks, it's painless to fix. [7886] And from experience, it's very rare for a fix I implement to get fucked by a random update I did not even want to install.
+    
+      [7887] It bothers me because the moment I have a problem I usually solve in a couple of minutes, people around me are bewildered over my choice in OS. [7888] Meanwhile, they will have a game refuse to run and spend several days trying to fix it and act as if it was just part and parcel of using a PC.
+[END R1644]
+
+[R1645 C 2025-10-13 parent=R1639 speaker=11]
+BODY:
+[7889] What kind of issues did you run into that you found the most frustrating? [7890] From what I've seen, it feels like a lot of the headaches could be dealt with of most people just used something like bazzite
+[END R1645]
+
+[R1646 C 2025-10-13 parent=R1645 speaker=5]
+BODY:
+[7891] Hard to remember everything but I can take a look next time I’m at my PC.
+    
+      [7892] I have been creating a “post install” script for any future distro wipes + reinstalls that contains various tweaks I learned about only from trial and error.
+    
+      [7893] Additionally, I have random issues like Chrome incognito Google search from the address bar sending me to a recaptcha every time because my primary monitor is on the right (a Chrome bug related to Wayland allegedly), Flatpak Chrome not setting StartupWMClass in the launcher entry so you have to manually edit it if you don’t want to have two Chrome icons in your taskbar, Chrome Remote Desktop not working at all leading me to use RustDesk instead and it not sizing my desktop properly when remoted into (fix is WIP), Figma via AUR having a weird webGL bug that required turning off a flag in the settings, etc. [7894] Just nonsense things that would deter a normal person when these aren’t problems on better or officially supported mainstream platforms.
+[END R1646]
+
+[R1647 C 2025-10-13 parent=UNSPECIFIED speaker=12]
+BODY:
+[7895] Windows has fallen off so hard in the last 5 years it's crazy. [7896] I've always done dev work on a Mac, and I'd have gamed on it too if that were feasible, but Linux is such a blank slate that doesn't do anything i don't ask it to do. [7897] Love it
+[END R1647]
+
+[R1648 C 2025-10-13 parent=UNSPECIFIED speaker=13]
+BODY:
+[7898] I have a desktop gaming PC that I run Windows on because I want my games to just work and not have to worry about unsupported anti cheats but on my laptop with a GTX 1650 MaxQ (the low power mobile version) I run Bazzite and it's great for casual older games and works well as a daily use machine too.
+    
+      [7899] Libre Office is fine for working on my word files and obviously can use the same Brave Browser/Firefox as you would on Windows just synced through the online accounts. [7900] I get better battery life on Linux too as apps don't randomly activate the Nvidia GPU like on Windows.
+[END R1648]
+
+[R1649 C 2025-10-13 parent=UNSPECIFIED speaker=14]
+BODY:
+[7901] I've been on Fedora for a while now after breaking 3 different Debian based distros and giving up on Debian 12 and this is the golden rule I've discovered:
+    
+      [7902] When stuff works it works better stronger harder faster and more stable than you've ever had before on a computer.... [7903] But when something breaks.....holy fuck it breaks
+[END R1649]
+
+[R1650 C 2025-10-13 parent=UNSPECIFIED speaker=15]
+BODY:
+[7904] One of us, one of us!
+[END R1650]
+
+[R1651 C 2025-10-13 parent=UNSPECIFIED speaker=16]
+BODY:
+[7905] And so began his distro hoping journey
+[END R1651]
+
+[R1652 C 2025-10-13 parent=UNSPECIFIED speaker=17]
+BODY:
+[7906] Welcome to the club. [7907] I joined it two days ago, also with the hopes that gaming wouldn't be a problem.
+    
+      [7908] So far, I'm very happy.
+[END R1652]
+
+[R1653 C 2025-10-13 parent=UNSPECIFIED speaker=18]
+BODY:
+[7909] Welcome to the penguin 🐧 club.
+[END R1653]
+
+[R1654 C 2025-10-13 parent=UNSPECIFIED speaker=19]
+BODY:
+[7910] I just switched to zorin is from W10. [7911] Downloaded helldiver's and took about 30 mins to get it to work. [7912] Performance is on par with my W10 gameplay. [7913] I did however go to boot 2 days after the switch and it would not for the life of me boot. [7914] I ended up having to reinstall Linux. [7915] Thankfully my games are on a separate hardrive so all I had to do was install steam discord and mesa-utils, then mount my drives and back to diving I went. [7916] We will see if it happens again if so I might try a different distro.
+[END R1654]
+
+[R1655 C 2025-10-13 parent=UNSPECIFIED speaker=20]
+BODY:
+[7917] i have been using Linux as a daily OS for 4 years now
+[END R1655]
+
+[R1656 C 2025-10-14 parent=UNSPECIFIED speaker=21]
+BODY:
+[7918] Currently playing Doom on bazzite.
+[END R1656]
+
+[R1722 C 2025-10-13 parent=MISSING:t1_nj78i1h speaker=6]
+BODY:
+[8275] I am not a big gamer. [8276] Ut99, ut2004, single player elder scrolls games, and starfield. [8277] All of which work amazing on linux, and all have fairly quickly from launch. [8278] The ut ones even have native versions.
+    
+      [8279] But for serious gamers I could see it being a problem.
+    
+      [8280] As for mods, I have had no problemming installing mods for all the listed games.
+[END R1722]

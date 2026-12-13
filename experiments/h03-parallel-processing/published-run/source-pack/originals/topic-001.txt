@@ -1,0 +1,1295 @@
+
+=== THREAD t3_1inn7gv | root=R0861 ===
+
+[R0861 P 2025-02-12 parent=- speaker=1]
+TITLE: Switching to Linux as a daily driver - Week 1
+BODY:
+Figured I'd make another one of these type of posts, for anyone on the fence about switching.  I know when I was in that position, I was interested in reading them.  TL;DR - Everything pretty much went great, really enjoying it.
+    
+      Background
+    
+      With the coming EOL of Windows 10 later this year, I decided to build a new PC, and finally swap to Linux.  I had never really been a fan of Windows, but since I do a lot of gaming I felt stuck there.  After getting a Steam Deck a while back, I realized just how mature Proton had gotten and how much compatibility was there.  So I decided to finally get away from Windows once and (hopefully) for all.
+    
+      Build/Distro Choices
+    
+      Since I was intentionally building a PC for Linux, I got an AMD GPU.  I got an AMD CPU as well, but mostly just because they're currently the best option.  I kept a close eye on stock listings for a while and was able to snag myself a 9800X3D, and paired it with a 7900XTX.
+    
+      The choice of distro was harder, since there's so many options.  I heard good things about Pop!_OS, Bazzite, CachyOS, Manjaro, Garuda, and others.  Ultimately though I settled on Arch (btw).  This was partly because I read a rolling release distro would be better for gaming due to having the latest drivers/software/etc, but also because Steam OS was based on Arch, and I knew firsthand that game compatibility was good and easy on Steam OS.
+    
+      I decided against any kind of dual-boot setup, I was going to dive right into the deep end.  I didn't want any easy path to "throw in the towel" if things got hard, I wanted to force myself to have to actually troubleshoot problems I ran into.
+    
+      Week One
+    
+      So I finally got my PC all built and booted into my Arch USB.  The first hurdle I had to deal with was my NIC was not being detected, so I couldn't get an internet connection.  Upon later investigation it turned out that the NIC on my motherboard is too new to have made it into the kernel yet.  Once I installed an AUR package to provide a driver, it connected no problem.  But for the install, I had to just plug in and then configure the WiFi on my motherboard.  If I hadn't had a WiFi-enabled motherboard, this could have been more of a headache.
+    
+      After that, installation was actually pretty simple since I used the archinstall tool.  I had to search what some choices meant on my phone (like deciding which filesystem to use, or figuring out how/if I wanted to configure swap space), but all in all it didn't take long, and I was into KDE and feeling comfortable.
+    
+      The next day or two was spent basically finding/installing software and getting everything configured the way I wanted.  Lots of searches for "arch temp monitor" or "arch kde screenshot tool" or things like that.  In almost all cases I was able to quickly and easily find something that did what I wanted.
+    
+      By the third day, I basically had all the "core" stuff done, and my computer was basically fully set up the way I wanted.  That didn't stop me from spending the rest of the week (and probably into the future as well) finding new little tweaks and apps that I wanted to add to add functionality and stuff (basically ricing but for functionality rather than looks), but pretty much everything worked great, and I hardly ever ran into problems that took me more than 10-20min of searching to find solutions for.
+    
+      Game Performance
+    
+      I wasn't particularly surprised by this because of my experience on the Steam Deck, but basically every game I've tried so far on Steam has been effectively flawless right out of the box, no configuration whatsoever.  Just install, hit launch, and play.  Framerates and graphics have been totally solid, but that's hardly a surprise given my hardware and that I'm playing at 1440p/165hz.  VRR worked out of the box even though I have a multi-monitor-different-refresh-rate setup, though again that didn't surprise me since I read that with AMD GPUs and Wayland that was the case.
+    
+      I haven't tried any fancy stuff like Raytracing or FSR or HDR because I either don't care about it or don't have hardware for it, and I've mostly played non-competitive multiplayer games so I haven't run into any anti-cheat issues.
+    
+      The only game that took some effort to get running was World of Warcraft, which I expected because I had previously installed it on the Steam Deck.  I tried Lutris first, but I couldn't get it to work, and rather than spend a lot of time troubleshooting, I just decided to try installing it using basically the same method I had used for the Steam Deck, and that worked perfectly.  I was able to get it installed, addons installed and updated, etc.
+    
+      I have a few Ubisoft games that I very occasionally play, and I haven't tried to install those yet.  I've read on protondb that they might have some issues, and that'll probably be another chance to get Lutris working, so maybe those will be the first games that actually give me playability issues.
+    
+      Actual Problems
+    
+      I really only ran into three issues that I wasn't fully able to resolve to my satisfaction, and they're all super minor, and somewhat particular to my setup:
+    
+        
+      
+      GPU RGB
+    
+    
+      
+      I can't control the RGB on my graphics card with software such as OpenRGB.  I read into it, and this is because AMD's board partners often use a particular "i2c bus" (I don't know what that is really) as a communication channel to change RGB settings, and the AMD GPU driver in the kernel currently doesn't expose that particular bus, so software like OpenRGB has no way to change the RGB settings.
+    
+      I could solve this by putting the card into a Windows machine and using the manufacturer's Windows-only software, but I don't want to do that.  I found a long-standing issue thread on OpenRGBs github where they investigated this issue, and one of the long-standing maintainers of the AMD GPU kernel driver actually showed up and provided a custom kernel patch that works to fix this issue.  They also submitted said patch to the kernel mailing list to be hopefully incorporated into one of the upcoming kernels.  However, it seems the patch has so far only been reviewed and not signed off or pulled into the current 6.14-rc2 build, so it'll probably have to wait until 6.15 or later.
+    
+      So my only other choice to fix this would be to figure out enough about using git to pull the specific commits from this kernel dev's fork and apply a custom patch to my kernel, but I don't really trust myself to do that.  And the RGB on the GPU doesn't really bother me much at all since it's not in my line of sight when I'm on the computer, so if it has to wait for a few months or a year to get into the kernel, I'm happy to wait.
+    
+        
+      
+      Software Fan Control
+    
+    
+      
+      The fans and the AIO cooler in my system that are plugged into my motherboard aren't detected from within the OS.  I investigated this as well, and it turns out it's because the I/O chip on my motherboard is (like my NIC) very new, and support for it has not made it into the kernel yet.  There's a random person maintaining a small driver package that implements support for a bunch of these newer I/O chips (mostly on Gigabyte boards), but while I can pull that directly from the AUR, unfortunately the sole maintainer hasn't been active lately and the PR to implement support for my particular chip is still waiting to be merged.
+    
+      So again unless I want to learn git in more detail and fork the repo to apply the commits and build the whole thing myself, I'm just stuck waiting.  But I can still set fan curves from the BIOS and my temps are more than fine even under sustained loads, so again I'm fine to wait for now, knowing that there is a solution that will eventually be implemented.
+    
+        
+      
+      Wayland Global Shortcuts
+    
+    
+      
+      I wanted to set up some hotkeys so I could have a single button for each of my most-used programs that would either launch them if they weren't running, or focus them if they were.  This turned out to be quite a rabbit hole, since apparently for a long time Wayland didn't support global shortcuts at all, but now apparently they do (sort of), but a lot of the apps aren't updated to support them?
+    
+      I found a small toolkit called wlrctl that looks like it can do what I want, but unfortunately it's based on wlroots which apparently is incompatible with KWin which is what KDE uses.  I tried to figure out how to get a KWin script to do this, and found some code snippets of other people trying to do the same thing, but in the end I couldn't get it to work.
+    
+      I ended up realizing there was a simpler (albeit slightly clunkier) way to do it, and I just set up global shortcuts within the KDE system settings for each program, and then created KWin Window Rules that included a modifier+shortcut for each program.  So I don't quite have it on one button like I'd like, but I can for example do Alt+F5 to launch Steam, and Shift+F5 to focus the library window.  The only issue is that for whatever reason, Discord refuses to obey KWin Window Rules for the "focus window" shortcut, but overall it's close enough.
+    
+      Conclusion
+    
+      I'm not a professional developer or anything like that, but even amongst PC gamers I think I'm still on the more "techy" end of the spectrum.  So while I fully expected that switching to Linux would involve a good bit of troubleshooting, especially with Arch (btw), I was confident in my ability to find/implement solutions.
+    
+      It turns out it was far easier than my expectations.  The vast majority of stuff just worked, it was just a simple "sudo pacman -S <package name>", and I was done.  Most of my time wasn't spent troubleshooting, it was spent playing around with the incredibly in-depth configuration options to get everything looking/feeling exactly how I wanted.
+    
+      Games have pretty much worked flawlessly.  Even ones I was concerned about due to silver/gold protondb ratings still just worked flawlessly, I even submitted at least one protondb report just to try to "correct the record" a bit.
+    
+      I couldn't be happier to finally be away from Windows, and while I'm sure I'll run into more issues in the future, I'm overall amazed by how much stuff "just works".
+    
+      EDIT: Just an additional mention of a few things that weren't just "as good as Windows", but were better:
+    
+        
+      
+      KDE Connect - Years ago I tried to find something for Windows/Android to sync notifications and let me reply to text messages, but couldn't find a good solution.  This does that, and so much more.  Near-instant clipboard syncing is awesome.
+    
+    
+      
+      Clipboard history tracking and persistence, on Windows it was always just the most recent thing you copied.  With KDE at least (though I assume in general given how vim handles registers) you can see your whole clipboard history in the system tray, which is sweet.
+    
+    
+      
+      I'm sure I'll find more in the future :)
+[END R0861]
+
+[R0862 C 2025-02-12 parent=UNSPECIFIED speaker=2]
+BODY:
+Very nice written experience. The fan control bothered me too, I configured them in BIOS. Beside the GPU. I feel like AMD should make adrenalin for Linux too as other software comes nowhere near close as for the comfort of tweaking the settings.
+    
+      Enjoy your new setup.
+[END R0862]
+
+[R0863 C 2025-02-12 parent=R0862 speaker=1]
+BODY:
+I hadn't really looked into Adrenalin, looks like cool software.
+    
+      Personally though, I don't see it providing anything I can't already get from LACT.  I don't really do any manual overclocking anyways, and it seems like the other cool features like Anti-Lag or Radeon Boost are only supported in a really small number of games.
+    
+      Plus I just don't see the appeal of AMDs version of framegen or DLSS.  I just rely on raw raster performance and 100% "real" frames.
+    
+      I'm sure there are people that would enjoy it though, so hopefully at some point they bring it over to Linux (though I'm not holding my breath haha).
+[END R0863]
+
+[R0864 C 2025-02-12 parent=UNSPECIFIED speaker=3]
+BODY:
+Ultimately though I settled on Arch (btw). This was partly because I read a rolling release distro would be better for gaming due to having the latest drivers/software/etc
+    
+    
+      Good choice. Based on the experience of my circle, Arch and Fedora are the best choices for gaming.
+    
+      
+      also because Steam OS was based on Arch, and I knew firsthand that game compatibility was good and easy on Steam OS
+    
+    
+      SteamOS ships its own kernel and driver versions independently from Arch so a good experience on SteamOS doesn't imply the same on Arch.
+    
+      
+      GPU RGB
+    
+    
+      You summed up the situation pretty well. This is thanks to the ridiculous development cycle of the kernel community. The merge window for the Linux kernel 6.14 was already closed when the patch series for enabling this was written. It will likely get into 6.15.
+    
+      If you really want this feature right now, you either need to build your own kernel or convince your distro maintainers to include the patch series in the distro kernel.
+    
+      
+      Software Fan Control
+    
+    
+      Sadly, support for motherboard sensors and fan control is pretty terrible and it's something that is difficult to find even if you are willing to do your research before you make a purchase; but Gigabyte is actually worse than the rest because they are openly hostile to Linux.
+    
+      You didn't mention your exact system specs but if you got a Gigabyte board, I strongly recommend returning it (if you still can) and replacing it with basically anything else. (Most Asus B650/B660/X670 boards should fine according to Phoronix, but it's hard to find info about anything else.)
+    
+      Otherwise, your best option is to configure your fans in the motherboard BIOS.
+    
+      
+      Wayland Global Shortcuts
+    
+    
+      As you discovered, it's best to set up shortcuts like that in the settings of your desktop environment.
+https://www.phoronix.com/news/Linux-6.3-HWMON
+[END R0864]
+
+[R0865 C 2025-02-12 parent=R0864 speaker=1]
+BODY:
+SteamOS ships its own kernel and driver versions independently from Arch so a good experience on SteamOS doesn't imply the same on Arch.
+    
+    
+      Yeah I read this during my research (and since), but even though it's not the same thing as an Arch-based distro like CachyOS, my gut feeling was that there would be a better chance for compatibility than with some other further-flung distro like something in the Debian family or whatever.
+    
+      Like even just for simple stuff, like Steam OS and Arch both using pacman.  It was only a small part of the decision, ultimately.
+    
+      
+      The merge window for the Linux kernel 6.14 was already closed when the patch series for enabling this was written.
+    
+    
+      This is actually not true, as far as I can tell.  This was the initial submission to the LKML for the patch set, on Jan 6th, and it was "Reviewed" on Jan 10th.  As far as I can tell from some searching, the 6.14 merge window opened on Jan 19th with the release of 6.13, and closed on Feb 2nd.
+    
+      I'm still pretty new to understanding the kernel development process, but I'm pretty sure the patch set could have made it into 6.14 if it had been fully signed-off and ack'd before the 19th, or at least by Feb 2nd, right?
+    
+      My assumption is it just took a back seat to other higher priority updates because at the end of the day, RGB support for specific AIB AMD cards is just not a high priority issue.
+    
+      
+      if you got a Gigabyte board, I strongly recommend returning it (if you still can) and replacing it with basically anything else.
+    
+    
+      Frankly, I'm just not willing to spend another 3+ hours taking my whole PC apart and re-building it with another motherboard, at least until I run into some bigger problem with my current Gigabyte board.
+    
+      
+      Most Asus B650/B660/X670 boards should fine according to Phoronix, but it's hard to find info about anything else.
+    
+    
+      Unfortunately I'm looking for X870, which seems to have similar types of issues across all manufacturers.  It's understandable, it's hard to get companies like ITE or RealTek that make the on-board chips to give random FOSS people the details of their hardware.
+https://lore.kernel.org/all/20250106203310.3349585-1-alexander.deucher@amd.com/
+[END R0865]
+
+[R0866 C 2025-02-12 parent=UNSPECIFIED speaker=4]
+BODY:
+Arch (btw)
+    
+    
+      Daring today, are we.
+    
+      
+      but also because Steam OS was based on Arch, and I knew firsthand that game compatibility was good and easy on Steam OS.
+    
+    
+      SteamOS adds up a bunch of stuff IIRC, so SteamOS is as much Arch as Ubuntu is Debian. Even less, arguably, given their very very slow package update rate and the nature of its immutability.
+    
+      IMO Bazzite is a more SteamOS-like 'distro', but in your case having easy access to a driver via AUR is probably more convenient (though you can always just read the pkgbuild file to get it on other distro).
+    
+      
+      If I hadn't had a WiFi-enabled motherboard, this could have been more of a headache.
+    
+    
+      This is why I don't throw out my free USB WiFi dongle. It's too convenient - I even managed to circumvent my IT admins and grab something I wanted to install by just removing the LAN cable and using the dongle to connect to my phone's hotspot.
+    
+      
+      Lots of searches for "arch temp monitor" or "arch kde screenshot tool" or things like that.
+    
+    
+      I recommend looking at the stuff on Garuda and Bazzite's welcome portal. Almost 90% of what I used is there or I outright discovered there.
+    
+      
+      So my only other choice to fix this would be to figure out enough about using git to pull the specific commits from this kernel dev's fork and apply a custom patch to my kernel, but I don't really trust myself to do that.
+    
+    
+      The alternative to this, especially since you're on Arch, is to grab the patch file and plug into the linux-tkg builder script (or its AUR pkgbuild file).
+    
+      
+      Wayland Global Shortcuts
+    
+    
+      I personally use a mix of input-remapper and KDE shortcuts, yeah.
+    
+      
+      The only issue is that for whatever reason, Discord refuses to obey KWin Window Rules for the "focus window" shortcut, but overall it's close enough.
+    
+    
+      IIRC you want to add a StartWMClass option to Discord and some other electron's .desktop file. Though I might be confusing it with Spotify.
+    
+      
+      I couldn't be happier to finally be away from Windows, and while I'm sure I'll run into more issues in the future, I'm overall amazed by how much stuff "just works".
+https://github.com/Frogging-Family/linux-tkg
+[END R0866]
+
+[R0867 C 2025-02-12 parent=R0866 speaker=1]
+BODY:
+IMO Bazzite is a more SteamOS-like 'distro'
+    
+    
+      Very true, but I wasn't so much looking for a Steam OS-like experience, I just liked the idea that Arch and Steam OS shared the same "bones", like using pacman and stuff like that.
+    
+      
+      The alternative to this, especially since you're on Arch, is to grab the patch file and plug into the linux-tkg builder script (or its AUR pkgbuild file).
+    
+    
+      I hadn't seen linux-tkg before, so thanks for the link.  However on a cursory examination of the readme, this looks like it's only slightly less complex (at least for me) than patching the kernel manually.
+    
+      Despite having multiple backup kernels in case anything goes wrong, I'm just still very hesitant to do anything "custom" to the kernel, especially if it's not a fully pre-packaged thing that someone more experienced than me put together.  And given the extreme non-severity of the issue it would fix, I'm happy to just wait until it eventually lands in the kernel officially in 6.15 or whenever.
+    
+      
+      IIRC you want to add a StartWMClass option to Discord and some other electron's .desktop file. Though I might be confusing it with Spotify.
+    
+    
+      Thanks for the suggestion, I'll have to look into that.  Spotify seems to work fine with my current setup, so hopefully some searching for SmartWMClass, electron, and .desktop files can find a solution for Discord :)
+    
+      It does very likely have something to do with the window class and/or title, since Discord changes it's window title depending on where you are in the app.  If I use this option in KDE to set a shortcut, it will work fine until the window is closed, but then it resets.  So I assume the KWin Window Rules just cant match onto the window class for Discord for some reason.
+https://i.imgur.com/ccnv11e.png
+[END R0867]
+
+[R0868 C 2025-02-12 parent=UNSPECIFIED speaker=5]
+BODY:
+Good write up. You made the right choice tbh. Far too many people choose Mint or Ubuntu to start with and it sours Linux for them. If you want all the apps available for Linux soon after they’re ready, straight from the dev without messing around with repos or constant compiling, Arch is the pretty much the only game in town. EOS is ok and Manjaro is meh, but imo the way you got into it is the best way to start. Maybe not for everyone since you do need to be interested in learning which apps to install and read the wiki for certain things etc but as you experienced, it’s easier than many people think it is. Plus, no distro-hopping needed.
+[END R0868]
+
+[R0869 C 2025-02-12 parent=R0868 speaker=1]
+BODY:
+If you want all the apps available for Linux soon after they’re ready, straight from the dev without messing around with repos or constant compiling, Arch is the pretty much the only game in town.
+    
+    
+      I did consider other Arch-based distros like EndeavourOS, CachyOS, or Garuda, but ultimately I stuck with base Arch because I wanted 100% compatibility with the Arch wiki, and the biggest possible community if I ended up needing help.
+    
+      
+      Maybe not for everyone since you do need to be interested in learning which apps to install and reading the wiki for certain things etc but as you experienced, it’s easier than many people think it is.
+    
+    
+      Yeah this is a big part of what made it so painless.  Because of Arch's reputation I was mentally prepared to do a ton of troubleshooting and problem solving.  I can totally see that if I was a more impatient "typical user" who didn't want to check the Arch wiki or a github repo issue tracker, there are many mistakes I could have made that would have caused many more problems and made the transition much harder.
+[END R0869]
+
+[R0870 C 2025-02-12 parent=R0868 speaker=4]
+BODY:
+I think Mint and Ubuntu are fine for most people. Arch, though, is absolutely a better starting point for people who are either used to reading manual, programming, or modifying Windows on registry/group-policy level. Those, however, aren't most people - not even most people who are interested in Linux.
+    
+      IMO Bluefin/Aurora/Bazzite is a better starting point - it shows a polished desktop, along with welcome portal that gets you started, and it introduces you to Fedora Atomic which makes it easy to switch desktop with rpm-ostree/bootc rebase.
+    
+      Once you find what you like, then you just explore Arch-based, NixOS, or building your own version of Fedora Atomic to get exactly the right thing you want. The important part is exploring the basic way that Linux works and the various Desktop Environment, if you ask me.
+[END R0870]
+
+[R0871 C 2025-02-12 parent=UNSPECIFIED speaker=6]
+BODY:
+If you stream you are gonna love pipewire it kinda works like a audio patchbay
+    
+      You can easily connect any output to almost anything
+    
+      I recommend you Helvum and Easy Effects for audio management and pavucontrol to config audio devices
+[END R0871]
+
+[R0872 C 2025-02-12 parent=UNSPECIFIED speaker=7]
+BODY:
+Great writeup! Here are some things I would recommend for further improvement.
+    
+        
+      
+      Proton Version: One of the things that Garuda gets right is that they go with GloriousEggroll's proton-ge-custom version. I have had zero issues with any cutscenes not playing, or any other issues that Valve's standard Proton has.
+    
+    
+      
+      Kernel: I use linux-zen since I'm on Ryzen (5800X), but I have the Zen-ver3 and LTS kernels installed as backups in case I run into an issue.
+    
+    
+      
+      BTRFS: Having a filesystem that takes backups is a life saver. Occasionally (as in 2-3 times in 18 months) a package or distro upgrade has left my system unbootable - but each time I was able to go in and load the latest snapshot, then make it the main image, and got right back into things with less than 10 minutes' worth of effort.
+    
+    
+      
+      I'm curious to hear what other improvements people make!
+[END R0872]
+
+[R0873 C 2025-02-12 parent=R0872 speaker=1]
+BODY:
+One of the things that Garuda gets right is that they go with GloriousEggroll's proton-ge-custom version. I have had zero issues with any cutscenes not playing, or any other issues that Valve's standard Proton has.
+    
+    
+      Proton-GE has already been on my radar, but thankfully as of yet I haven't even needed to bother installing it, let alone a forked custom version.  Every game I've tried has worked flawlessly out of the box just with standard Proton, I haven't even had to manually force a specific Proton version in the steam options, or add any launch tags.
+    
+      The only exception being World of Warcraft, which did require me to force a specific Proton version, but even that still worked without having to go to Proton-GE.
+    
+      
+      I use linux-zen since I'm on Ryzen (5800X), but I have the Zen-ver3 and LTS kernels installed as backups in case I run into an issue.
+    
+    
+      I installed the LTS kernel as a backup (and it seems that Arch or archinstall also duplicates each kernel as a backup, so I guess I have 4 kernels?), but I can't really tell what real-world benefits the Zen kernel would have over the standard one.  The feature list lists a bunch of stuff that sounds like it's better, but I have no idea what any of it would actually do.  The FAQ is similarly unhelpful in explaining the benefits.  This thread also seems to indicate that there's not really much point in switching these days, but again, I don't really know.
+    
+      
+      Having a filesystem that takes backups is a life saver.
+    
+    
+      Yeah, I do find BTRFS and copy-on-write in general compelling, it's a cool idea.  Maybe at some point I will swap to it, if I end up having to reformat due to corruption one too many times.  But as of now I just decided to stick to ext4 since it's the "de-facto standard" for Linux, and I'm not storing any super important files anyways (at least, that aren't backed up elsewhere).  If my entire drive got corrupted tomorrow and I had to wipe it I would be frustrated, but it would only mean taking a few hours to redownload/reinstall/reconfigure software and games.  Certainly not a catastrophe.
+https://github.com/zen-kernel/zen-kernel/wiki/Detailed-Feature-List
+https://github.com/zen-kernel/zen-kernel/wiki/FAQ
+https://www.reddit.com/r/archlinux/comments/166e96b/is_there_a_reason_to_use_custom_kernels_like/
+[END R0873]
+
+[R0874 C 2025-02-12 parent=UNSPECIFIED speaker=8]
+BODY:
+I switched from windows to popos then to garuda. No regrets. I even have lower operating temps too, which people said would be higher on Linux.
+[END R0874]
+
+[R0875 C 2025-02-12 parent=R0874 speaker=1]
+BODY:
+I'm surprised people said you'd get higher temps on Linux, is that just because they assume you'll need more GPU/CPU load for the same performance?  Cause I can't imagine your OS is going to make your fans spin slower or anything like that, haha.
+    
+      Happy cakeday btw.
+[END R0875]
+
+[R0876 C 2025-02-12 parent=UNSPECIFIED speaker=9]
+BODY:
+Well done and good choice.May you enjoy your games arch user.
+    
+      Arch user btw.
+[END R0876]
+
+[R0877 C 2025-02-12 parent=UNSPECIFIED speaker=10]
+BODY:
+My problems went away just by installing cachy OS. RGB GPU stuff, and aio cooler and case fans. Cachy Kernel have patches for Openrgb, for me, I need from time to time just load i2c modules on Terminal(usually when bigger kernel update rolls), and open rgb detects once again all RGB. Coolecontrol app from cachy OS repo does everything aswell. I played wow via Steam aswell but changed to heroic launcher with UmU launcher(steam runtime) and I use Proton Ge or cachy proton. Also if you have problems or need something custom , you can ask nicely on their discord chat, they can even push fixes in seconds :D they are very active. Cachy is arch aswell, just less hazzle and optimized packages.
+[END R0877]
+
+[R0878 C 2025-02-12 parent=UNSPECIFIED speaker=11]
+BODY:
+This write up give me the feeling that you are a long time and experienced Linux user.
+[END R0878]
+
+[R0879 C 2025-02-12 parent=R0878 speaker=1]
+BODY:
+Haha, thanks.  But definitely not.
+    
+      Before this, my experience with Linux was installing Red Hat and fiddling around with it for a bit on an old PC almost 20 years ago, and installing Mint on an old laptop and doing basically nothing more with it ~5 years ago.
+    
+      I've always been interested in Linux, but before this switch my total experience with it would be measured in hours, not days.
+[END R0879]
+
+[R0880 C 2025-02-12 parent=UNSPECIFIED speaker=12]
+BODY:
+The first hurdle I had to deal with was my NIC was not being detected,
+    
+    
+      This. In addition to living in a world pre-Internet, this is the second reason why I'm paranoid--it's not paranoia if it's true, lol--of downloading (offline) installers, older versions of software, and actual backups of steam games.
+    
+      There was a time where NIC were not standard. You can't just download updates and drivers from the Internet if you don't even have a Network Card. The other double whammy is that USB also isn't standard. So although you could get the driver from another PC connected to the Internet, can it fit on a floppy?
+    
+      I suspect the same situation occurs now where yes you have perma access to the Internet with the ubiquity of smart phones, but how to get it from the phone to your PC without using the Internet it tricky. Yes it would probably be Internet -> phone -> SD card -> PC, but you have the card reader on your PC? Or a USB/SD adapter. @_@
+[END R0880]
+
+[R0881 C 2025-02-12 parent=R0880 speaker=1]
+BODY:
+Yeah, if I hadn't had WiFi on the motherboard it would've been a lot more painful to figure out.
+    
+      Though I'm reasonably confident the solution would've been either getting tethering from my phone over USB working, or downloading the RTL8125 driver onto another USB and loading it from that.
+    
+      Either way I'm sure I could've solved it, it just wouldn't have been as easy/quick as plugging in my WiFi antenna for a bit and doing the initial install over WiFi.
+[END R0881]
+
+[R0882 C 2025-02-12 parent=UNSPECIFIED speaker=13]
+BODY:
+KDE Connect - Years ago I tried to find something for Windows/Android to sync notifications and let me reply to text messages, but couldn't find a good solution. This does that, and so much more. Near-instant clipboard syncing is awesome.
+    
+    
+      You do realize that KDE Connect is cross-platform, available for mac and Windows the Windows desktop client is even in the Microsoft Store.
+    
+      
+      Clipboard history tracking and persistence, on Windows it was always just the most recent thing you copied. With KDE at least (though I assume in general given how vim handles registers) you can see your whole clipboard history in the system tray, which is sweet.
+    
+    
+      Windows has had this feature forever, Clipboard History.
+[END R0882]
+
+[R0883 C 2025-02-12 parent=R0882 speaker=1]
+BODY:
+You do realize that KDE Connect is cross-platform, available for mac and Windows the Windows desktop client is even in the Microsoft Store.
+    
+    
+      Once I realized it existed, yes.  But years ago when I had been trying to get this working on Windows, it either wasn't around, or I wasn't aware of it.
+    
+      
+      Windows has had this feature forever, Clipboard History.
+    
+    
+      Interesting, I didn't know that.  Well, at least Linux enables it by default and/or makes it more visible to a new user, because after using Windows literally since 98, I never ran into that feature.
+[END R0883]
+
+[R0884 C 2025-02-12 parent=UNSPECIFIED speaker=14]
+BODY:
+VRR worked out of the box even though I have a multi-monitor-different-refresh-rate setup
+    
+    
+      If I may ask. Are all your monitors adaptive sync, or do you run fixed refresh rates in the mix?
+[END R0884]
+
+[R0885 C 2025-02-12 parent=R0884 speaker=1]
+BODY:
+I've got 3 monitors, my main/middle one is 1440p/165hz with Gsync/Freesync VRR, the two side monitors are old 1080p/60hz non-VRR.
+    
+      I haven't really looked into a way to confirm for certain that VRR is working normally, but I haven't noticed any hitching/tearing issues even when going down to 70-90FPS on the main monitor, so I assume it's working.  It's certainly enabled in the settings, at least.
+[END R0885]
+
+[R0886 C 2025-02-12 parent=UNSPECIFIED speaker=15]
+BODY:
+Whoa. I'm also a brand new convert and have practically the same build as you. I've had my 9800x3d and the rest of the hardware for about two weeks but I tried (and failed) to get a 5080 before jumping on a 7900xtx as I watched them slowly start disappearing as well.
+    
+      I also chose Arch (btw) due to it being the most likely one to get early support for the new hardware and the AUR having an easy way to install some software for my NAS that they only make available via a .deb file.
+    
+      I have a bit of Linux experience from some selfhosting projects but that has been mostly headless Ubuntu. I also tried Mint, which Cinnamon just wasn't flexible enough for me and Bazzite which was interesting but ultimately I build PCs to last 5 years and the nature of the immutable OS seems problematic for long term use.
+    
+      I had the same problem with OpenRGB complaining about I2C but with my RAM. The Gigabyte x870 mobo doesn't show up at all yet so I can't see most of the temp sensors or control ARGB on it.
+    
+      As for games I've really only jumped into Civ Vii and the benchmark demo for Monster Hunter Wilds. Civ Vii runs great but the Wilds demo was crashing until I switched to the vulkan-radeon (radv) driver from amdvlk. Based on some suggestions I saw on protondb there is a way to have both installed and select the driver based on Environment Variables but I've got to look into it more.
+    
+      gamescope is an amazing piece of software. With it and KDE Window Rules I have figured out how to run games in the middle of my ultrawide monitor at 4k res and still be able to view discord and web browsers on the edges of my monitor. No more fighting games to work on this 7680x2160 monitor I somewhat regretted buying until now.
+    
+      The biggest issue i have atm is with my Work workflow. I'm currently using Remmina (RDO) to remote into my work pc and it has frozen up on me twice today. KRdp just gave me a garbled mess and Remmina seemed to be working out great but now its seems like I'll be searching for alternatives again.
+    
+      Anyway, I enjoyed reading your experience. I would recommend looking into gamemoderun and gamescope if you haven't yet.
+[END R0886]
+
+=== THREAD t3_1q7q1e5 | root=R1055 ===
+
+[R1055 P 2026-01-08 parent=- speaker=1]
+TITLE: Switching to Linux as a daily driver - A Year In
+BODY:
+I made this post nearly a year ago, and I thought an update on how it's going might be worthwhile.  TL;DR - Everything's been great, I don't think about or tinker with my OS much anymore, I just use my computer.
+    
+      Background
+    
+      A year ago, I switched from Windows 10 to Arch Linux because of Windows 10 going EOL and my gaming experiences on SteamOS with the Steam Deck.  I'm running Arch (btw) with KDE Plasma, on a system with an AMD GPU.  I ran into a few problems in my first week, but overall I was very pleased with the experience, and surprised with how easy most things were.
+    
+      After A Year
+    
+      So I'm happy to report that after a year, Linux has done the thing any good OS does, and it has pretty much fully faded into the background of my day-to-day computer usage.  It's no longer a project to work on, it's just my computer.  I still run into issues here and there, but by-and-large everything is working great, and I don't really think much about my OS, I just use my computer to do the stuff I want to do (mostly gaming).  I haven't run into a single thing that's felt insurmountable, or that made me consider returning to Windows.
+    
+      Gaming Experience
+    
+      Overall, gaming continues to be a nearly painless experience, much the same as it was in the first week.  Nearly any game I want to play through Steam just works with no tinkering whatsoever, and thankfully I'm not interested in playing the anti-cheat-blocked games.
+    
+      I did eventually get Lutris working and figured it out for Battle.net and Ubisoft games, though I did have to do some troubleshooting when some game/launcher updates happened and made the launchers start crashing on launch.  I installed Proton-GE and through fiddling around with which version of Proton/Wine Lutris was using as a runner I was able to get them to work, and after some Proton updates I was able to switch back to defaults and they worked again, so I think that's just part of the experience when using non-Steam stuff on Linux.
+    
+      Though I also realized that apparently Lutris isn't being developed anymore, so I'll probably have to find an alternative at some point, though for now Lutris is still working for everything I want it to do, and I'm a very "if it ain't broke, don't fix it" kind of person, so I'll replace Lutris when I need to, not before.
+    
+      Problems
+    
+      I ran into a few problems over the year, some that I was able to solve, others that I just kind of ignored and they went away on their own.
+    
+        
+      
+      Mouse Driver Issues
+    
+    
+      
+      I have a Logitech G502 HERO, and for a while I was having issues where the DPI settings on the mouse would inexplicably revert to a default low value, effectively significantly changing my perceived mouse sensitivity.  I used libratbag to be able to use ratbagctl to modify the mouse's settings.  This mostly worked, and as far as I can tell libratbag itself worked flawlessly, but I had numerous issues where I'd change the active settings profile on the mouse or change the DPI setting of the profile and it would seem to take effect through the terminal, but it didn't actually change the mouse's behavior.
+    
+      I was always able to get it to work after fiddling with different stuff like deleting extraneous profiles, changing the DPI I wanted to the default and changing all others to 0, or things like that, but it always felt like I was fighting against the mouse a little bit.
+    
+      However I think this might have been in some way triggered by the game I was playing at the time, because it was a semi-regular thing while I was playing World of Warcraft, but hasn't re-occurred since I stopped playing.  I never found the root cause, but I was always able to fix it when it happened and it hasn't recurred, so I'm fine with it.
+    
+        
+      
+      GPU Crashes
+    
+    
+      
+      Again while playing World of Warcraft, I had very occasional GPU crashes.  Basically the game would freeze, my screens would go black, and then KDE would re-launch with all my apps closed.  If I re-started the game, I would get very weird graphical issues where the anti-aliasing or something would be totally messed up and the game would look almost cell-shaded, and the UI was seriously glitching out with logos flashing and error messages partially written to the screen and also flashing in-out, it was clearly a mess.  I could load into the game and play, but because of all the graphics issues, my framerate would also be very low and it wouldn't really be playable.  A full system restart would fix it, so that's what I would do whenever I got one of these crashes, which were occurring maybe once every week or two.
+    
+      Thankfully this also hasn't recurred since I stopped playing WoW, so I didn't ever find a full solution.  I do have this screengrab I took of the system journal when one of the crashes happened, when I was attempting to diagnose/fix the issue.
+    
+        
+      
+      KDE Crashes
+    
+    
+      
+      Another problem that popped up for a while was I would occasionally have KDE itself crash, and when I tried to restart plasmashell, it would pretty much immediately crash again.  Initially this would be a rare occurrence and I'd either be able to get it back running again after a few attempts, or a restart would fix it.  Eventually this degraded to the point that I was stuck in a plasmashell crash loop, and restarting didn't fix it.
+    
+      What I discovered was that deleting the KDE config and cache folders would fix the problem, but when I started re-configuring my desktop (replacing the default wallpaper, changing the taskbar to my preferred configuration, etc), the crash loop would start again.
+    
+      This happened months ago and while I was able to eventually get my preferred wallpaper re-set and changed the default KDE system button to the Arch logo, I still have the taskbar in floating mode because I never changed that back and at this point it doesn't really bother me.  But the crashes stopped occurring and it's been months, so I haven't really worried about it.
+    
+        
+      
+      USB Boot Issues
+    
+    
+      
+      This was a problem I wasn't ever able to even fully diagnose.  For a while when the system was booting up, the typical stream of "[OK]" messages would stop and it would hang for quite a while on repeatedly sending an error, "usb 1-9: device descriptor read/64, error -110".  After a couple minutes of sending this error ~5 times and waiting a bit between each time, the system would finish booting and everything would work normally.  So the only real effect of this problem was my boot-up times went from the usual <20s to ~2min.  It wasn't really a big deal, so I mostly just lived with it.  Eventually it stopped, and hasn't recurred for at least a few months now, though there was a period previously where it also stopped for a few weeks before recurring, so it might still return.
+    
+      I did do a little research and it seems that the particular USB device it's referring to is my USB 2.0 hub on the motherboard, which I don't really use or care about since all my USB devices are plugged into 3.0+ ports, so because of that and the fact that it hasn't seemingly effected the system beyond longer-than-usual boot times, I haven't really spent much time troubleshooting.
+    
+        
+      
+      Old Problems From Week 1
+    
+    
+      
+      All the problems I talked about in my initial post from the first week have been resolved.  The GPU RGB driver updates made it into the kernel in either 6.15 or 6.16 (I forget which at this point), and I was finally able to turn off the rainbow RGB in my case.  The I/O chip on my motherboard also got included into the kernel, so I can properly control all my fans through software as well.  I never really bothered fixing the issue I had with Wayland global shortcuts, but I found a solution that works for me, and through looking into something unrelated, I realized how I could solve the problem if I wanted to.
+    
+      Conclusion
+    
+      Overall, I'm very happy with my experience with Linux so far, and I doubt I'll ever go back to Windows, especially as long as Valve keeps pumping money/devtime into Proton, Fex, SteamOS, and other Linux ecosystem gaming projects.
+    
+      I've been curious about trying different distros, DEs, or WMs at points, but while I think they'd be interesting (particularly a tiling WM which I've never tried), I'm quite happy with my current setup of Arch and KDE, so I don't really feel any pressure to change.
+    
+      I still think you need to be at least a little bit tech-y and willing to tinker/troubleshoot if you're going to be comfortable daily driving a Linux machine, but especially after getting over the initial hurdle, it's way more painless than I expected it to be.
+[END R1055]
+
+[R1056 C 2026-01-08 parent=UNSPECIFIED speaker=2]
+BODY:
+That's the thing with the gaming, as long as you don't care to play those big multiplayer titles, you're going to be good.
+[END R1056]
+
+[R1057 C 2026-01-09 parent=UNSPECIFIED speaker=3]
+BODY:
+Ugh I've been searching for a fix for that WoW crash for a while. How did you install battle.net? I am running it directly from umu-launcher right now so I can use a newer version of Mesa than the Faugus launcher has in the Flatpak. I messed a lot with underclock/voltage settings that seemed to keep it a bay for a bit.
+    
+      I'm not really playing right now as the season is in downtime, but it hasn't happened in a while.
+[END R1057]
+
+[R1058 C 2026-01-09 parent=R1057 speaker=1]
+BODY:
+I initially installed it as a non-Steam game through Steam, basically following the same instructions I had found for how to install it on a Steam Deck.  That worked fine, except the in-game shop wouldn't load, so I eventually switched to installing it via Lutris.  I just did the default Lutris install package for Battle.net, and that's how I was playing it until I stopped playing a while back.
+    
+      At one point Battle.net had an update and it stopped launching so I had to change the runner in Lutris to something else, I'm currently running it via the latest GE-Proton.
+    
+      I don't have much advice for the crash unfortunately since I never resolved it, however if you do find a solution I'd definitely be curious.  It was just infrequent enough that I didn't feel enough pressure to really dig into it and find a solution, but only just.
+[END R1058]
+
+[R1059 C 2026-01-09 parent=R1058 speaker=3]
+BODY:
+Oh the in game shop I have a fix for! I think the new one doesn't need it, but you had to mount your Blizzard/ folder as a drive in your prefix. I used W:
+    
+      Hopefully I won't have any issues in Midnight. It is indeed too infrequent for it to be a problem. It would only ever happen in solo area with super high fps or somewhere in the open world. Doesn't happen in raids or m+ somehow.
+[END R1059]
+
+[R1255 C 2026-01-09 parent=R1059 speaker=1]
+BODY:
+Lucky you, the crashes I was having would sometimes occur during raids and M+, which lead to at least a couple times trying to continue to play with all the glitchy graphics and low FPS just so we could finish the key in time, haha.
+[END R1255]
+
+[R1060 C 2026-01-09 parent=UNSPECIFIED speaker=4]
+BODY:
+I’ve had a similar issue with internal usb hub sometimes taking forever to timeout. I usually need to completely unplug the pc for a few mins and let the capacitors drain. Plug back in and good to go. Happens when rebooting frequently.
+[END R1060]
+
+[R1061 C 2026-01-09 parent=R1060 speaker=1]
+BODY:
+Yeah, I read that too in my searching and I think I tried it and it didn't work, but it was months ago so maybe I'm just misremembering or maybe I didn't leave it unplugged long enough or something.  I'll definitely try it again if the problem ever comes back.
+[END R1061]
+
+[R1062 C 2026-01-09 parent=UNSPECIFIED speaker=5]
+BODY:
+For your Logitech G502 HERO consider looking into Solaar. It might be a better device manager for you.
+https://github.com/pwr-Solaar/Solaar
+[END R1062]
+
+[R1063 C 2026-01-09 parent=R1062 speaker=1]
+BODY:
+I'll keep that in mind if the problem ever comes back, but I'm also kind of interested in getting a new mouse so if it does come back, I might just use that as an excuse to finally get a new mouse haha.
+[END R1063]
+
+[R1064 C 2026-01-13 parent=MISSING:t1_nyjqy8l speaker=6]
+BODY:
+The biggest reason why I am not playing them isn't even that they don't work on linux, it's that they don't interest me and the gameplay looks bad...
+    
+      I know they are really popular but i cant wrap my head around why people play those
+[END R1064]
+
+[R1065 C 2026-01-09 parent=UNSPECIFIED speaker=7]
+BODY:
+Arch + KDE Plasma. You've already reached the end game! No need for change. ;)
+[END R1065]
+
+[R1066 C 2026-01-09 parent=UNSPECIFIED speaker=8]
+BODY:
+Yeah there have been issues with plasma over the past few months related to the Qt library. From what I can tell they seem to have sorted most of them out now
+[END R1066]
+
+[R1067 C 2026-01-10 parent=UNSPECIFIED speaker=9]
+BODY:
+I'm getting that USB shit too. It started after I moved my pc further away into my server rack and ran USB extension cables with USB hubs on the ends.
+    
+      Interestingly if I unplug my mic before I boot, no issues. I can plug it back in and use it fine after I'm booted.
+[END R1067]
+
+[R1068 C 2026-01-08 parent=MISSING:t1_nyhnz2i speaker=10]
+BODY:
+Faugus is awesome
+[END R1068]
+
+[R1069 C 2026-01-08 parent=R1068 speaker=11]
+BODY:
+I love Faugus. But I hate the icon so much I will never pin it to my taskbar. Why is it so ugly :(
+[END R1069]
+
+[R1256 C 2026-01-08 parent=R1069 speaker=10]
+BODY:
+🤣🤣
+[END R1256]
+
+[R1257 C 2026-01-13 parent=R1069 speaker=6]
+BODY:
+I changed it to the monochrome one, it's so much better:)
+[END R1257]
+
+=== THREAD t3_1tcbtmz | root=R0689 ===
+
+[R0689 P 2026-05-13 parent=- speaker=1]
+TITLE: What makes you consider, or made you, switch to Linux, and which Distro?
+BODY:
+Hey everyone!
+    
+      I've been using Linux Mint for quite some months by this point, and since I joined, I noticed more and more people have been considering to switch to Linux if not outright doing it. So, here comes the question, why? What has been the reason for you to consider it or do it? And which distros are you seeing or using?
+    
+      Here is my little grain of sand because my journey was... swift, and the reason, shockingly (sarcasm), was Windows 11.
+    
+      My computer is an Asus laptop from 2018. It has an Intel i5-8250U, 8 GB of RAM, an SSD of 500 GB because its HDD died 4 years ago, an Intel UHD Graphics 620 and an NVDIA GeForce 930MX, for those who would like to know.
+    
+      I stuck to Windows 10 until I had no choice but to "upgrade" to Windows 11. The first couple of months weren't that bad. I could work with no issues and sometimes play video games. Since I mostly migrated to my Xbox, I only played a couple of times a month, so, again, no major issues.
+    
+      That was until January of this year, 2026. An update for Windows. Sure, let's install it. Aaaand the laptop stopped turning off and restarting, I'm not joking. Shortly after the update, turning it off or restarting it was a gamble, sometimes it worked, sometimes it didn't, and when it didn't, most programs, even the task manager, wouldn't work properly or just outright wouldn't work at all. Talking with some friends who are infinitely more knowledgeable on computers, because they work with them, I just know some really basic stuff; we started to think the RAM would need to be swapped by a new one, but my uncle, who also works with computers, doubted it because if the RAM was failing, the laptop wouldn't even turn on properly.
+    
+      With all of this, I decided to follow my uncle's advice and format it. HOWEVER! A friend who is a strong promoter of Linux Mint told me, "Why don't you try Linux Mint?". That very same day, I switched to Linux Mint Cinnamon.
+    
+      And I continue there. I can't explain how comfortable it is to use Linux Mint, and I've been more curious to learn more about Linux as a whole. It is comfortable and intuitive for me, most programs and games I used in Windows work in it, and the ones that don't (I'm looking at you, WPS, you loved crashing on me), I found alternatives that work equally as good or do the job. My overall experience has been really enjoyable and, quite frankly, eye-opening. I already needed to try alternatives in the past since I didn't, and still don't, use Microsoft office because I don't want to pay a dime for it. I know it has some free options, but... eeeeeeeh... I didn't like them. So, finding a completely new environment, with so many possibilities, the first two months I was like a child on Christmas, excited as hell.
+    
+      That's my story. To summarize: somehow Windows almost bricked my laptop, a friend recommended me Linux Mint, and so I tried it and stuck with it to this day.
+    
+      I'll stay on Linux onwards? Most likely? There are some small things that may force me to make partitions between Linux and Windows in the future, like certain games (Cries in Battlefield 1), just not right now. But I'm honestly completely fine sticking around and perhaps experimenting a bit later, once I have a new laptop at the end of this year or the beginning of the next one. And yes, I know I should avoid NVIDIA, or at least not consider it a main component with all the shenanigans it could cause. I don't know why mine haven't given me any issue, though, perhaps because it is quite old and not top of the line in any regard. Or perhaps because of the Intel GPU? I don't know.
+    
+      On a side note. Which other distros do you suggest? I'm comfortable with Linux Mint, so I'll probably keep using it, but I would like to explore others later on, as I mentioned before. Nothing too complicated, though, I don't have that much knowledge to move around with commands and stuff.
+[END R0689]
+
+[R0690 C 2026-05-13 parent=UNSPECIFIED speaker=2]
+BODY:
+I, unfortunately, cannot switch fully to linux, there are some stuff I need to use in Windows yet.
+    
+      But my breaking point that made me install it was windows explorer breaking for a whole week. That was the epitome of bad, a new low for MS, a Windows version, on release mind you, so not beta, have one of its core features broken by an update was such a disgrace, it sent me into such a rage, that I decided I had to take action, friend of mine said he was trying to get Bazzite to work on his PC, I thought "why not", grabbed a Mint Cinnamon iso and installed it, now I'm on Cinnamon, been 2 weeks since I've not used Windows.
+    
+      All my games work, the office package I need I got with a mix of Google Docs, LibreOffice and OnlyOffice, I have good media players, most of my things have been transferred already. I'm perfectly content with this, it works as it should.
+    
+      My only complaint so far is that linux is bad at compartmentalizing, installing and update things that are native require you to use dpkg, which is simply a bad program. I understand why, I just don't agree with this philosophy, I believe Windows philosophy of leaving apps to their devices is a much more sound solution to updates, it also allocates resources better, when dpkg is very inefficient and hogs resources it doesn't need.
+[END R0690]
+
+[R0691 C 2026-05-14 parent=R0690 speaker=1]
+BODY:
+I understand the not being able to switch fully to Linux. A friend of mine is in a similar situation, where the programs he need to work are only on Windows, and using something like Wine isn't an alternative for him since he needs the least amount of delay possible.
+    
+      I didn't have such issues, and I switched as soon as I noticed everything I need is available on Linux, which are a couple of games (although modding becomes a pain in the ass in some cases when they have launchers that are designed for Windows, and moving the files or finding the right folder is such a mess; and in other cases I need some commands and extra steps, especially for those which need a community launcher to stay safe, like some old CoDs), WPS (which ended up being useless because it crashes on me, I have the feeling they haven't updated it for a LONG time... because it says WPS 2019. Needless to say, it doesn't affect me that much because I work using the Google ecosystem, and when I need something else, I just go to LibreOffice), and when I need something that doesn't work natively, I just find an alternative, LIke, I was using ClipChamp on Windows, it has a browser version, they fucked up something, and now I'm using OpenShot. But not gonna lie, it is quite the mentality one needs if they want to make the jump, and one needs to be extra careful in case it isn't on Linux.
+[END R0691]
+
+[R0692 C 2026-05-14 parent=UNSPECIFIED speaker=3]
+BODY:
+Tbh I swapped because I hated Microsoft for their practices and wanted to stay far away from their products to make sure I did my part in not feeding into their greed as a consumer. After reading up on what distros is beginner friendly I decided on mint.
+    
+      It’s been about 5 months and I’ve learned how to make VMs for kali, learned terminal commands, hack myself to learn the hacking tools of the trade, and my partner feels more confident browsing the web after showing them the ways tech companies use malpractice to advertise and track us. For years I’ve felt ignorant and scared to dip my toes into learning the tools of the trade ethically.
+    
+      Never been happier, and will stay with the open source community moving forward before looking into any windows product ever again.
+[END R0692]
+
+[R0693 C 2026-05-14 parent=R0692 speaker=1]
+BODY:
+Kinda similar to my case. I'm not exactly the most versed in computers. I know like, some basic stuff, not ultra-basic, but enough to move around here and there... without 100% understanding what the hell I'm doing.
+    
+      Microsoft has been heavily anticonsumer for a while now with their obsession with AI, all the bloatware, their way of handling updates and settings, and I'm sure Windows 11 has some degree of vibecoding because Holy Shit. I'm quite surprised that Xbox is having a small, probably, turn around when they are still under the watching eye of Nadela and Microsoft. But I digress.
+    
+      Switching to Linux was extremely scary at first. Again, not the most knowledgeable in ccomputers, not knowing what to expect, and ended up in a comfortable environment with Linux Mint. And the switch has made me more interested in actually learn more about Linux and computers in general. Perhaps not to the point of making a Lenovo computer booting up with the HP logo (A friend did that to fix something in his girlfriend's laptop), but enough to not be scared of experimenting, and if I fuck something up somehow, just try again, reinstall and such. Pretty much be outside of my comfort zone.
+[END R0693]
+
+[R0694 C 2026-05-13 parent=UNSPECIFIED speaker=4]
+BODY:
+I've used Linux in many flavors over the years exclusively.  I have a hobby of taking old laptops I find at the dump, installing Linux and giving them away to people who can't afford to buy one. Every time I have to deal with Windows (or IOS, for that matter), I am amazed anyone stays with them.
+[END R0694]
+
+[R0695 C 2026-05-13 parent=R0694 speaker=1]
+BODY:
+That's so wholesome! You are kind for giving those laptops to those who can't afford one on their own. Who knows how much those computers have changed their lives, considering the difference between having a PC or not could be day and night in our times.
+[END R0695]
+
+[R0888 C 2026-05-13 parent=R0695 speaker=4]
+BODY:
+Thanks... When I see how much perfectly good stuff is thrown away, it drives me crazy....
+[END R0888]
+
+[R0696 C 2026-05-13 parent=UNSPECIFIED speaker=5]
+BODY:
+Is there a site that tells you what programs will work on what distros? Linux noob here would like to game and use davinci resolve and run some comfyui.
+[END R0696]
+
+[R0697 C 2026-05-13 parent=R0696 speaker=1]
+BODY:
+For gaming? Check protonDB. For other programs? I honestly don't know, I think you just need to check on their website
+[END R0697]
+
+[R0698 C 2026-05-14 parent=UNSPECIFIED speaker=6]
+BODY:
+Windows drove me nuts at Windows 98. I decided not to switch to XP, went elsewhere, and here I am.
+[END R0698]
+
+[R0699 C 2026-05-14 parent=R0698 speaker=1]
+BODY:
+Oh wow, that was a long time ago.
+[END R0699]
+
+[R0897 C 2026-05-14 parent=R0699 speaker=6]
+BODY:
+That's when my skepticism with proprietary software in general took off. I had a problem with all the crippleware that was provided on computers. I couldn't stand MS's own integration of IE. I started to use free software for browsing and email (the Mozilla products of the time, Netscape Navigator and Mail or whatever they were called). I saw the brewing clouds of software subscriptions, and I was like nope, not going to participate in this any longer.
+[END R0897]
+
+[R0700 C 2026-05-14 parent=UNSPECIFIED speaker=7]
+BODY:
+For me, there was a growing push away from Microsoft caused by a ton of little things:
+    
+        
+      
+      telemetry
+    
+    
+      
+      bloatware and other things slowing down my system
+    
+    
+      
+      I never forgot that OneDrive incident where Microsoft decided to move and destroy my personal documents
+    
+    
+      
+      the start menu no longer being functional
+    
+    
+      
+      file search not working - it’s still not - for me the ultimate proof Microsoft just doesn’t care
+    
+    
+      
+      Microsoft insisting on not showing me the filepath to certain folders in file explorer (my documents folder)
+    
+    
+      
+      update rebooting with my consent
+    
+    
+      
+      effort made to change settings being undone by updates
+    
+    
+      
+      I game so I never felt there was a real alternative until steam came with steam os. I figured I’d give it a go.
+    
+      I feel zero desire to go back as everything works for me.
+[END R0700]
+
+[R0701 C 2026-05-14 parent=R0700 speaker=1]
+BODY:
+I'm honestly amazed how much Microsoft can fuck things up, and pretty much every company. Like, some people never had issues until they (Microsoft) somehow broke something and the computer stops rebooting or even booting properly (like my case), what you're saying of how the file browser stops working, deleted files, unaccessible files, fucking up drivers, fucking up programs, and so on. It is surprising a lot of us never faced any kind of big issue until recently, which it's a bigger proof on how they care less and less over time.
+[END R0701]
+
+[R0702 C 2026-05-13 parent=UNSPECIFIED speaker=8]
+BODY:
+Hey
+    
+      I wanted to switch to Linux since a long time (almost 15 years) because I like the philosophy of the open source and having full control of my PC (that's not the case with Windows and Mac). And more recently because Windows 11 is a giant spyware.
+    
+      I was staying on Windows only for gaming. And I still have for some games (dual boot).
+    
+      With the evolution of Linux and proton, I decided to give an other try at Linux and it's my main system for a year.
+    
+      For the distro, I use Cachyos. Because most "gaming distro" use there package, Valve work with Arch to improve the gaming experience (Cachyos is based on Arch) and test an Arch based distro as I was already familiar with Red Hat and Debian.
+[END R0702]
+
+[R0889 C 2026-05-13 parent=R0702 speaker=9]
+BODY:
+Valve works with arch?
+    
+      What?
+[END R0889]
+
+[R0890 C 2026-05-13 parent=R0889 speaker=8]
+BODY:
+Yeah, there is an interview saying that Valve works with Arch for improving the package signature process.
+    
+      And I wouldn't be surprised that is more as SteamOS is now based on Arch
+[END R0890]
+
+[R1009 C 2026-05-13 parent=R0890 speaker=9]
+BODY:
+Sure enough
+    
+      https://bbs.archlinux.org/viewtopic.php?id=299799
+https://bbs.archlinux.org/viewtopic.php?id=299799
+[END R1009]
+
+[R0703 C 2026-05-13 parent=UNSPECIFIED speaker=10]
+BODY:
+Diinki’s video about it convinced me to actually do it but having to troubleshoot Windows for 3 days because FFXIV was crashing on start up really was the last straw in my disdain for Windows. Also, Arch
+[END R0703]
+
+[R0704 C 2026-05-14 parent=R0703 speaker=11]
+BODY:
+Something similar happened to me, where games started crashing to desktop on windows. The problem ended up being that windows auto-updated my GPU driver, despite me having auto-updates disabled. Couldn’t just roll back because windows kept reinstalling the new driver. Had to go into regedit, and realized…
+    
+      If I’m doing this much troubleshooting and tinkering with a bloated piece of AI-infused adware/spyware like windows… then why not move to Linux, which doesn’t have ads/AI/bloat/spyware baked in.
+    
+      Decided to go to Bazzite. Happy to be here.
+[END R0704]
+
+[R0705 C 2026-05-13 parent=UNSPECIFIED speaker=12]
+BODY:
+The terrible shitty state of windows, especially that one time where it auto updated over night without any user input and bricked its own bootloader which it could not automatically repair with the utility and it required me to manually fix it
+[END R0705]
+
+[R0706 C 2026-05-13 parent=UNSPECIFIED speaker=13]
+BODY:
+I decided to switch when I discovered MS reverts settings changed by users, specifically privacy settings.   I was also pretty alarmed about the Recall fiasco.  Even if security experts basically forced MS to not roll it out in the original planned manner, it still demonstrates that MS's mindset is not good.  Maybe even nefarious.  Add incompetence to the mix in that the experts found Recall data stored in plain text.   But anyway, no, I was not going to go check/change those privacy settings every single time there was a MS update or patch.  Forget it.
+    
+      I went to Linux Mint Cinnamon; my day is today.  :)
+[END R0706]
+
+[R0707 C 2026-05-13 parent=UNSPECIFIED speaker=14]
+BODY:
+Well I still use windows as may daily driver (predicated by my job) but I also use Mac and Linux… I use fedora 44 kde plasma… because if it’s good enough for Linus Torvalds; it’s good enough for me!
+[END R0707]
+
+[R0708 C 2026-05-13 parent=UNSPECIFIED speaker=15]
+BODY:
+I got tired to the never ending and revolving and costly upgrade cycle involved in Mac and Windows echo systems.  I also wanted a real operating system underneath.  Back in the 90's neither the Apple nor Windows common operating systems were really full multi-tasking.  I also like the simplicity of Linux in the 1990's.  Linux these days is a lot less simple and I miss those days some now though.
+[END R0708]
+
+[R0709 C 2026-05-13 parent=UNSPECIFIED speaker=16]
+BODY:
+I switched because of windows 11, all the bugs and AI and spyware. I tried mint, had trouble getting like any game I play to run right, switched to nobara but the update utility kept breaking, tried straight fedora for a while, then tried cachyos just for giggles one day and I been on cachy ever since. Cachy is just the perfect is of me and what I use my PC for, which is gaming, some light photo and video editing, and surfing YouTube.
+[END R0709]
+
+[R0710 C 2026-05-13 parent=UNSPECIFIED speaker=17]
+BODY:
+Tdlr;    Zorin is a very professional OS. It doesn't feel like a "toy" to me...
+    
+      I have been computing since Commodore 64 and have experienced Windows' growth since day one. I've always primarily run Windows through the years, but have run different Linux versions on extra PCs, dual boots, and virtual machines. When my computers were no longer deemed good enough for Windows 11, I decided to switch to Linux, rather than buy an expensive, new computer, especially since I'm now retired and don't do a lot of heavy lifting with a computer anymore. I was fully familiar with Debian, Ubuntu, Mint, Fedora, Suse, Manjaro, and MX Linux, as I had been running them in virtual machines and live machines through the years. When I knew I had to make a change for good, I went to Distrowatch and looked at some of the more popular versions. I tried Pop!, Zorin, and Endeavour, the 3 I wasn't familiar with in the top 10. I can't really identify what it was, but Zorin 17.2 fit me. I felt like I had been running it for years, I guess with my familiarity with Deb/Ubuntu distros and it's similarities with Windows 10. For me, it installed the right amount of software (minimal install option), uncluttered management tools, ran the programs I needed, and just felt like home. They piqued my interest with their reference to introducing Zorin Grid, which sounded like a Linux version of Microsoft's SCCM and Novell Zenworks, which I had managed during my working career. I don't know if it will happen, but if they did, it would be real competition to Microsoft.
+[END R0710]
+
+[R0711 C 2026-05-13 parent=UNSPECIFIED speaker=18]
+BODY:
+The never ending drudge of windows updates and new versions of windows which seem aimed solely at forcing you to spend more money on hardware and software licences.
+    
+      And lastly Microsoft saying that they no longer trusted the computer I had been using for years so they were going to abandon my current os and if I wanted to use the new one then I'd need a significant upgrade even though my hardware works just fine.
+    
+      Oh and then they forced a windows update reboot while I was actively using my computer.   On reboot it booted automatically into Linux.  So I said "fair enough" and took it as a sign and blessing from the open source gods (They're the best ones because you can change anything you like about them to suit your needs)
+[END R0711]
+
+[R0712 C 2026-05-13 parent=UNSPECIFIED speaker=19]
+BODY:
+Windows became Spyware so I switched.
+    
+      I went with ubuntu because it's popular and thus has better support
+[END R0712]
+
+[R0713 C 2026-05-13 parent=UNSPECIFIED speaker=20]
+BODY:
+I was always used to bugs in windows. The occasional blue screen, restart, or system freeze. More than once, my graphics driver became so corrupted that I had to reinstall the entire OS (even after a full DDU). But these were rare enough that I tolerated them.
+    
+      But at a certain point, right around when I literally couldn't even open my start menu on a regular basis, I realized it was time to switch. The increasingly privacy invading policies and buggy, unusable AI 'features' were bad enough, but I work in freelance VFX and my livelihood literally depends on the smooth function of my machine.
+    
+      I started with Linux Mint about a year ago, installed onto a second drive to keep separate from my windows drive. I would just dip my toes in every now and then. Slowly getting used to the experience, getting my apps installed and configured (luckily all the programs I used on windows have native linux versions, so there was very little compromise in terms of software selection).
+    
+      Eventually once it was clear I had reached near parity with my windows workflow, I knew I could make the switch permanently. That was about 6 months ago and I've been using Mint very happily ever since.
+    
+      My first distro-hop:
+    
+      Just a few days ago I installed Fedora KDE on another SSD and I've been super impressed. Mint had some problems with my mixed refresh, multi monitor setup, and in general always felt just a bit laggy. I didn't like KDE at first, as I actually preferred the minimalism of Cinnamon, but with some customizing and general acclimation it's growing on me. Super snappy with no lag, and my mixed monitors actually work together now!
+    
+      Mint was a great place to start, but I'm feeling confident that Fedora will become my main system moving forward. The nice thing is that all the experience I gained with Linux on Mint carries over seamlessly to Fedora, so the time to get up and running was a fraction of what it took to switch from windows to Mint.
+[END R0713]
+
+[R0714 C 2026-05-13 parent=UNSPECIFIED speaker=21]
+BODY:
+I am a bit SecondLife addicted. Bought a pre-owned desktop without SSD / OS, installed Ubuntu, as recommended by the Firestorm viewer's devs.
+    
+      Windows sucks somehow. It also costs money, I 'd rather spend on pizza.
+    
+      I had Mint on a Netbook before, because that XP/7 machine couldn't run 10 gracefully.
+    
+      I might update my beater craptop from 10 to Mint, someday.
+    
+      OSs aren't my religion. Penny pinching comes closer to that.
+[END R0714]
+
+[R0891 C 2026-05-13 parent=UNSPECIFIED speaker=22]
+BODY:
+I switched when windows 11 started to became very slow on my laptop. So, I switched to NixOS, which I previously been dual booting. I choose that because I can see what I install on my system and quickly revert back mistakes I made, which is pretty handy when I messed up my fstab and my laptop booted to root.
+[END R0891]
+
+[R0892 C 2026-05-13 parent=UNSPECIFIED speaker=23]
+BODY:
+I had a Windows 11 low spec PC, I had a Xbox Series X. Microsoft raised the cost of Game Pass Ultimate by 75% in my region. My subscription was expiring two months later. After it expired I sold my Xbox and the various parts of my PC, built a new one and installed Bazzite and havn't looked back. Been on Linux for 8 months now. I don't miss anything from Windows, but from the Xbox I miss Quick Resume a lot, and I also miss not having access to many of my play anywhere PC/Xbox titles like Forza Horizon 4.
+[END R0892]
+
+[R0893 C 2026-05-14 parent=UNSPECIFIED speaker=24]
+BODY:
+I got tired of Microslop and my computer is pretty low end so windows 11 didn't work well in the first place, windows 10 went EoL and I was already looking into linux. Four months going and don't plan to look back.
+    
+      I currently use Debian and while Linux can be a pain some times mainly due to my hardware or some confusion with how commands work and getting more complicated stuff working, I do not intend to switch back.
+    
+      I actually switched at a good time since Microslop has broke windows nearly every week since I switched and I do not expect it to get better even with their promises to make it better because its Microslop, all they know how to make now is slop.
+[END R0893]
+
+[R0894 C 2026-05-14 parent=UNSPECIFIED speaker=25]
+BODY:
+I switched to Zorin after Windows 10 reached end-of-life and it’s been smooth and reliable; my other computer runs Linux Mint Cinnamon and also works great—between the two I have everything I need and don’t miss Microsoft at all. ✌🏽
+[END R0894]
+
+[R0895 C 2026-05-14 parent=UNSPECIFIED speaker=26]
+BODY:
+Bought a brand new laptop around 2010 that had Ubuntu preinstalled (like OEM), just because was cheaper than the same laptop with windows.
+    
+      A few youtube videos and I just fell in love with the philosophy behind FOSS... Back then, things were rough, so stuff like "Linux is just as good as window", was a silly lie that we all wanted to believe haha, in fact, market share was around 0.7%... but things started to get better every year and thats it hehe
+[END R0895]
+
+[R0896 C 2026-05-14 parent=UNSPECIFIED speaker=27]
+BODY:
+Nothing like computer problems to get you to switch OSes.  Yeah I followed some NSA document to lock down windows XP.  It locked it down alright it had me change file permissions such that the OS couldn't boot to UI anymore!  That's when I realized I used tools that were all available in Linux.  Switched and recovered my windows files,  Haven't looked back. I was aware of how Fedora was like the sandbox for future Redhat (commercially supported distro), so I went with that.  I will soon do my 27th upgrade, so yeah.. great stuff.
+[END R0896]
+
+[R0998 C 2026-05-14 parent=UNSPECIFIED speaker=28]
+BODY:
+Windows 11 integrates copilot into the shell, and copilot (from my limited experience with it), is a mess. I've been stuck on Win 10 waiting on the ability to upgrade my desktop to something newer. But, learning everything I've learned about the direction Windows is heading, I decided to make the jump to Ubuntu. I downloaded 24.04 (I need stable and proven for work-related reasons) verified that my must-haves will work or had Linux versions or equivalents that could do the job. Installed them on a persistent image and verified that they worked and I made the switch.
+[END R0998]
+
+[R0999 C 2026-05-14 parent=UNSPECIFIED speaker=29]
+BODY:
+For me it was the intrusive Copilot bloatware on Windows that was slowing down my computers, especially at work. The commenters on Reddit planted the idea, and now I’m not only running Linux but also home servers with lots of ideas for what else I could do.
+[END R0999]
+
+[R1000 C 2026-05-14 parent=UNSPECIFIED speaker=30]
+BODY:
+I haven't switched to Linux yet because I still need it for a few upcoming work projects, but after they're done, I'm switching over. Now, I already disliked paying for things like M.O, the constant updates and spyware. But my breaking point happened a few days ago. Everyday, when I'm finished with my laptop, I put it in airplane mode to try to avoid the updates (even though, I've set it for manual updates or moreso asking for permission first) and to continue finishing some work or read some material. After I put in airplane, and went to sleep, the next day, the damn laptop had updated! At first, I thought I had forgot to put in airplane mode, but I saw the icon highlighted when I looked, and the Da Vinci editing project and the one webpage I had opened on Firefox were closed. Yeah, it's time for me to go.
+    
+      Also, I know that technically putting in airplane mode doesn't mean there still isn't connection to the internet, but for the last few months when I kept it in airplane mode overnight and I was forced to scheduled an update, the updates were avoided. I didn't want anymore updates because they would also add apps and other programs I removed, back on the laptop. I just prefer to leave at this point.
+[END R1000]
+
+[R1001 C 2026-05-15 parent=UNSPECIFIED speaker=31]
+BODY:
+I wanted to learn Linux more, so I revived an old laptop and installed Linux Mint on it to learn the ropes. After setting up a homelab of sorts, I enjoyed Linux so much that I moved my main gaming laptop to it, deciding to step up to CachyOS. Overall it's been great, and though I keep windows on a separate drive for dual boot, I haven't had any real reasons to boot into it yet.
+[END R1001]
+
+[R1002 C 2026-05-15 parent=UNSPECIFIED speaker=32]
+BODY:
+- i needed it for school so i dual booted.
+    
+      - run out of space.
+    
+      - windows sucks.
+    
+      - so i got rid of it.
+    
+      - and now i can't go back.
+    
+      - i'm using arch btw
+[END R1002]
+
+[R1003 C 2026-05-13 parent=UNSPECIFIED speaker=33]
+BODY:
+Try the migration page in our wiki! We also have some migration tips in our sticky.
+    
+      Try this search for more information on this topic.
+    
+      ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! :)
+    
+      Comments, questions or suggestions regarding this autoresponse? Please send them here.
+    
+      I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.
+http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R1003]
+
+[R1004 C 2026-05-13 parent=UNSPECIFIED speaker=34]
+BODY:
+My entry point was self-hosting. I wanted a NAS to store my documents and media. Being in control of my own data felt amazing, so when I managed to start up an old 2014 MacBook Air that barely functioned still, I decided to wipe it and try Linux.
+    
+      Started with Pop!_OS, then moved to Kubuntu… I was enjoying myself so much I decided to try it on a new computer. Found a mini-pc on sale at Micro Center and loaded ZorinOS onto it. Fell in love. Slowly stopped using my 2020 M1 MacBook.
+    
+      Now I use Zorin full time and have my M1 on hand for apps that don’t have a Linux iteration and for running a BlueBubbles server. I’ve got Deskflow set up on both so I can seamless move between the two computers. It’s perfect. I don’t plan to move back to Mac but will keep my existing machines until they die.
+[END R1004]
+
+[R1005 C 2026-05-14 parent=UNSPECIFIED speaker=35]
+BODY:
+You see an uptick every time there's a cut off from a long time, beloved windows version (I remember people prefer to buy a machine with windows XP over Vista, which was the newer release- because of how bad it was). On top of that, it's the economy- people are trying to use older devices longer, or are buying refurbished or used.
+    
+      I got into linux around 2014, when my win XP was about to drop support. I got a refurbished cheap laptop (my first laptop ever) and used the PC to make a bootable linux (Ubuntu, and later I changed the distro to MX and Antix as Ubuntu became too heavy for the specs).
+[END R1005]
+
+[R1006 C 2026-05-14 parent=UNSPECIFIED speaker=36]
+BODY:
+The reason? Trump and the path US bigtech is going.
+    
+      Came from Mac. And moved to a Tuxedo laptop (Ubuntu based distro).
+    
+      Love it!
+[END R1006]
+
+[R1007 C 2026-05-14 parent=UNSPECIFIED speaker=37]
+BODY:
+I had kept windows as my daily driver since gaming its something I still enjoy, and there was no immediate need to switch under Windows 7 and 10.
+    
+      I've toyed with various distros for a long time as just a hobby and to learn on old desktops/laptops. Mandrake was my first successful install, I then played around with some early Ubuntu distros, I ran GalliumOS on a Chromebook for a while until that project died.
+    
+      I manage some RHEL webservers at work so the idea of going all in was on my mind, but I had no "killer reason" to go though the process of backing up all my files and switching until Windows 11 hit.
+    
+      The amount of telemetry tracking and forced integration of Teams, OneDrive, and Copilot slop features was just too much. I was already annoyed by the inability to run as a local account during setup, and in that I was forced to create accounts for small children with outlook emails just pissed me off.  Tech giants collecting data on kids usage habits who are under 10 should be illegal, and I hope MS gets slapped down for this at some point.
+    
+      This brings me back to another pet peeve of mine, which is Microsoft basically moving to a subscription model for every product.  Their new dystopian "you'll own nothing and like it" billing model for most of their software products is a nightmare.  Eventually, the monthly fee will make it's way to windows into some point. For now it seems to be "shove clickbait articles" into the "news" area of the system tray, and collect data on our customers via usage habits and files and give them the desktop OS free. Maybe at some point the "premium" version won't include training copilot on your personal data.
+    
+      Like they say... "if it's free, then you're the product." (Unless its FOSS)
+    
+      As far as distros, I considered Fedora, but settled on Mint in the end.  It's been mostly smooth for myself and the rest of the family.  I've even messed around with developing some desklets for Cinnamon.
+[END R1007]
+
+[R1008 C 2026-05-14 parent=UNSPECIFIED speaker=38]
+BODY:
+Im just waiting for my pendrive to arrive to try and switch to linux for a couple reasons:
+    
+        
+      
+      Opposing big corporations stealing my data and bloating device i paid money for
+    
+    
+      
+      I want to get some keyboard shortcuts for changing fonts and opening a couple programs
+    
+    
+      
+      my laptop takes a lot of time to turn on and off, its battery drains fast despite it being almost new
+    
+    
+      
+      I have issues on Windows, my start menu is blank, i fix it and a couple days later same thing happens, bluetooth is hard to connect and microsoft edge keeps reinstalling
+    
+    
+      
+      Also the audacity to show ads on my laptop on an operating system it came with
+[END R1008]
+
+=== THREAD t3_1gzbsdg | root=R3215 ===
+
+[R3215 P 2024-11-25 parent=- speaker=1]
+TITLE: To Windows-to-Linux migrants - What was your breaking point?
+BODY:
+It feels like the biggest spike in the increase of Linux users started since the 2010s, kickstarted by a particular thing - Windows 8. The UI absolutely sucked, which didn't click even with those who could've sold their souls to Microsoft until then. Another thing is that due to the state of Windows, Lord Gaben brought some attention to Linux, which vastly improved gaming. Then came Windows 10, which further introduced more controversial solutions, most notably telemetry and forced updates. Aaaaand then, Windows 11 came, artificially bloated in order to push new hardware even though older stuff would work just fine. And even if not counting the ads, nagware and AI stuff, that UI is just unintuitive and depressing to look at. Those are what I believe are the major milestones when it comes to bringing the attention to Linux to more casual users.
+    
+      When it comes to me, I've been a lifelong Windows user ever since I was a child. Started with Windows 98 and most of my childhood took place in the prime of Windows XP. Back then, I only knew Linux as "that thing that nothing works on". Eventually stuff I used on a daily bases stopped working on my PC, so I changed to Windows 7. I frankly wasn't a fan of some of the changes in the UI, but I could still tolerate it. I'm actually still clinging to it on a dual boot, because in my honest opinion, that is the last Windows I can tolerate. At first, I tried some beginner distros, most notably Ubuntu (along with its flavors) and Mint. Recently, I felt more confident and tried out Debian, which I think might be my daily driver. I love how customizable Linux is, it's what I could describe as a "mix-or-match toy for adults", changing the system exactly to my liking is oddly fun. And because I mostly use free and open-source software nowadays, the only thing I really have to tinker with is gaming-related stuff.
+    
+      And to fellow people who migrated from Windows to Linux, what were your reasons? As far as I know, most had similar reasons to mine.
+[END R3215]
+
+[R3216 C 2024-11-25 parent=UNSPECIFIED speaker=2]
+BODY:
+I got migrated forcibly from windows to linux back in the early 2010s, as funny as that sounds.
+    
+      I was volunteering in the local library IT department in 2010, because I wanted to learn more about computers. One day, I struck up a conversation about OS's with a full time sysadmin there. I was talking out my ass about shit I didn't understand regarding OS's, because my knowledge about computers was basically early youtube content at the time. He asked if I knew what Linux was, and I said no, so he gave me this blank-looking CD he'd burnt in a clear jewel case, and told me to check it out when I got home. It had the words "Ubuntu 8.04" written on it with sharpie.
+    
+      I had no clue what Ubuntu or Linux were at the time, so I just put the CD in the Compaq desktop that had been handed down to me, and ended up accidentally installing it, overwriting my Windows XP install. I was kinda fucked, because I had no clue how to reinstall windows (I didn't even know what a bootable ISO was).
+    
+      The funniest part was that when I went back for my next shift at the library, the sysadmin who gave me the disc had quit his job, so I had no way to ask him how to restore windows lol.
+    
+      Been running a Linux distro on at least one of my machines ever since.
+[END R3216]
+
+[R3217 C 2024-11-25 parent=UNSPECIFIED speaker=3]
+BODY:
+Windows user here since 3.1 I switched to Linux 6 months ago, and the breaking point was Windows not letting me prevent updates.
+    
+      An update was pushed that bricked some of my display settings. Not a big deal--I can roll back to a prior system restore point. Except after I did that and tried to shut down auto-updates, Windows wouldn't let me prevent the update that messed up my settings from being auto-applied in a few days.
+    
+      I don't think I've ever gotten so incensed with PC stuff before.
+    
+      If I break my own system, then sure, it's my fault--I'll take the blame for that. But if Windows is causing the problem, why is MS not letting me prevent the breakage by stopping the update that caused the breakage in the first place?
+    
+      For me, it was the erosion of the idea of PC ownership that was the final straw. Everything from Office subscriptions to start menu ads points to MS changing the underlying philosophy behind PC computing. Instead of a PC being something that you own, it's a service that they provide, all for the sake of monetization.
+    
+      Since it was about time for a new computer build, I started researching Linux distros. Knowing absolutely nothing about Linux, I eventually settled on EndeavourOS, and it's now my daily driver.
+    
+      It wasn't the smoothest transition, and I wouldn't recommend Linux for everyone. But I own my PC now, have full control over it, and I'm not beholden to a company that doesn't have my best interest in mind.
+[END R3217]
+
+[R3218 C 2024-11-25 parent=UNSPECIFIED speaker=4]
+BODY:
+I just discovered that I can't get mad when one looks at a penguin.
+[END R3218]
+
+[R3219 C 2024-11-25 parent=UNSPECIFIED speaker=5]
+BODY:
+With every update Windows is getting less and less convenient to install. Now with all these hardware requirements, i'd need to hack it to install on a slightly older PC? No thanks. Windows Update absolutely blows everytime i try running it, and when it works, i'm locked out of using my PC until it finishes. And they were able to make it suck even more, the RAM usage is insane nowadays. And the copilot spying on you constantly, i can go on and on about these kinds of issues.
+[END R3219]
+
+[R3220 C 2024-11-25 parent=UNSPECIFIED speaker=6]
+BODY:
+I genuinely loved windows 11. It came with improved WSL2 support, making it better (GUI apps) and more accessible. After I realized that I spent more time in WSL2 than Windows, I just nuked Windows and installed Linux.
+[END R3220]
+
+[R3221 C 2024-11-25 parent=UNSPECIFIED speaker=7]
+BODY:
+I started migrating when the rumor of the time was "Windows 12 is coming, and it's going to be a subscription model"...
+    
+      I didn't want to pay a subscription, so that's when I decided it was time to start learning Linux.
+    
+      Problem was, I was on a long term business trip... I wouldn't get to try Linux for 6 more months.
+    
+      When I did finally try Linux (Mint), I bought a new hard drive to put in my desktop, and a cheap refurbished laptop, and installed Linux on both... I sampled distros for a while, before settling on Arch... I spent a good while with a 2 drive dual boot configuration.
+    
+      I cut Windows off when they announced Recall. I did keep 1 final partition with Windows for a few specific games, (I call it my glorified Xbox) but I moved it out of my main PC and into a case of it's own... I don't want Windows to have access to anything that's important... No libraries, no browser data, no other hard drives (even if they use a different file system), no banking or shopping info... Windows gets nothing. The only things I open on my glorified Xbox are steam, discord, games, and the shutdown menu. If I buy a game on Steam, I only do that on Linux.
+    
+      And even though I've gone that far, I still think I might just nuke that partition. At this point, most of my games work quite well on Linux, and I feel like it's about time to part ways with games that decide they don't want to support club penguin. Windows is supremely disrespectful to end users, and any games that want to side with WIndows in that disrespect just don't deserve my business.
+[END R3221]
+
+[R3222 C 2024-11-25 parent=UNSPECIFIED speaker=8]
+BODY:
+My Laptop decided to update at 23:00 with fans on full speed. Made the switch the same night.
+[END R3222]
+
+[R3223 C 2024-11-25 parent=UNSPECIFIED speaker=9]
+BODY:
+There were three things that really started to irk me:
+    
+        
+      
+      Increasing difficulty in installing without a 365 account. They kept changing the work around so it was bloody intentional as all hell.
+    
+    
+      
+      Advertisements on my desktop
+    
+    
+      
+      Continually installing their software after I've explicitly uninstalled it
+    
+    
+      
+      The catalyst was when I realized that despite going from CRT to 2160, I still only fit the same amount of 'stuff' on my screen as I did when I had a CRT.
+    
+      Genuinely think about it on Mac and Windows; you have a 21:9 aspect ratio and you really only have real estate for two, maybe three windows.
+    
+      I run my Linux desktop daily in 4:3 now (pbp on a g9) and I could easily fit four windows on my screen. My work macs in about 32:9 and that's just to fit slack, terminal and chrome.
+    
+      You can't change it so I changed my OS permanently.
+    
+      Ethically it's always been right up my alley. I'll eventually fall back to Graphene on my phone, hope for a good Pixel Tablet to have a Graphene tablet and continue running Nix on all my other devices.
+[END R3223]
+
+[R3224 C 2024-11-25 parent=UNSPECIFIED speaker=10]
+BODY:
+Recall. Built-in spyware is a terrible idea and forced me to switch. Glad I did.
+[END R3224]
+
+[R3225 C 2024-11-25 parent=UNSPECIFIED speaker=11]
+BODY:
+There was never a breaking point for me when I switched. I was in middle school when I saw that my dad had a Redhat 6 disk on his table one day and I asked him what it was. He told me it was like Windows but different and said I could try it out if I was curious.
+    
+      I played around with it for a while, but couldn't get the dialup modem working. I did however have hours and hours of fun playing Xpilot and a few other open source games. Eventually I went back to Windows 2000 until the time Fedora Core 2 came around. The look of Bluecurve was fascinating to me. I never knew a desktop could look so pretty! I installed it on my computer and fell in love with Linux ever since, warts and all.
+    
+      Fast forward to now, all the Windows shenanigans just makes me feel relieved that I am not tied to that ecosystem any more. I still keep a dualboot of Win 11 around for emergencies, but I barely boot into it and every time I do OneDrive keeps begging me to sync my files.
+[END R3225]
+
+[R3226 C 2024-11-25 parent=UNSPECIFIED speaker=12]
+BODY:
+Went from MSDOS/Win3.11, to W95, to W98, to W98SE, to WXP, and my breaking point was discovering that there was an alternative in 2008.
+[END R3226]
+
+[R3227 C 2024-11-25 parent=UNSPECIFIED speaker=13]
+BODY:
+Bluetooth mouse intermittently disconnecting. News, weather and traffic info downloading all the time. One drive being pushed relentlessly. Constantly updating at the worst times. It's just a hot mess.
+[END R3227]
+
+[R3228 C 2024-11-25 parent=UNSPECIFIED speaker=14]
+BODY:
+The fact that you are less and less owner of the operating system on Windows it's major dealbreaker for me. When to update? Who knows. On my work pc (windows) i leave programs, instructions etc open from day to another because i need to continue on that and not only once but more it has rebooted due to forced updates (sccm but still). I feel like on the windows im the product. Also unwanted apps, continuous harrasment of doing some sort of setup microsoft wants me to do, no thanks.
+    
+      But the worst still happens on my work computer: Outlook asked feedback 2-3 times on one day but not only that, when running powershell scripts it ASKED FUCKING FEEDBACK by inserting microsoft link to the output jesus christ what a fuck. Also i don't want to give feedback on azure when im doing something mission critical. LEAVE. ME. ALONE.
+    
+      EDIT: apparently i triggered myself by doing this memoir. GG microsoft GG.
+[END R3228]
+
+[R3229 C 2024-11-25 parent=UNSPECIFIED speaker=15]
+BODY:
+Windows 11 not allowing the task bar to be moved. I've put it at the top since Windows 98. That's where it goes.
+[END R3229]
+
+[R3230 C 2024-11-25 parent=UNSPECIFIED speaker=16]
+BODY:
+I moved after staying on Windows 7 for a long time. I didn't like Windows 10, and they marketed it as being the last version. I felt that Windows was only good after it stopped getting updates, Windows 7 included. I noticed the direction Microsoft was going and looked for a way out. As I look at Windows 11 now. I'm glad that I did.
+[END R3230]
+
+[R3231 C 2024-11-25 parent=UNSPECIFIED speaker=17]
+BODY:
+windows 11 made me switch to fedora (I later switched to arch)
+    
+      the main problem about windows 11 for me is that for some reason, on my specific laptop, it's insanely slow, like my minecraft fps with the same settings was about half of win10
+    
+      and also, I never clicked a button that was like, upgrade to windows 11, once I saw the shut down button say "shut down and update" so I thought it was just a minor update with bugfixes but no, it just straight up installed windows 11 after that it wouldn't let me downgrade
+    
+      the right click menu in win11 is also terrible, how tf am I supposed to know which icon is rename
+[END R3231]
+
+[R3232 C 2024-11-25 parent=UNSPECIFIED speaker=18]
+BODY:
+Microsoft has stopped all sales in my country, and I, as software developer, found a growing demand of Linux compatible corporate software. While technically I can make it, I realize that I lack Linux skills, unless I start using it daily. Thus the decision was made. Installed debian 12 a year ago, so far it works just fine.
+[END R3232]
+
+[R3233 C 2024-11-25 parent=UNSPECIFIED speaker=19]
+BODY:
+Windows update, enough said. Not the mention the constant push to enable telemetry and upgrade to Windows 11 every time I boot my PC.
+[END R3233]
+
+[R3234 C 2024-11-25 parent=UNSPECIFIED speaker=20]
+BODY:
+I was always enthusiastic about Linux, and tried to make the switch every couple of years. After MS announced that my MICROSOFT Surface will be incompatible to Windows 11, I have switched immediately to Endeavour, to not waste more time on this shitty dictatorship OS. Now my PC and Surface are running Fedora and in my company we are in the process of doing that switch too.
+[END R3234]
+
+[R3235 C 2024-11-25 parent=UNSPECIFIED speaker=21]
+BODY:
+Daughter at age 3 dumped a large glass of milk on my Apple laptop. Wife dropped iPhone in the toilet. iMac, the logic board stop working, October 2010, best decision ever to go full Linux, almost 15 years~
+[END R3235]
+
+[R3236 C 2024-11-25 parent=UNSPECIFIED speaker=22]
+BODY:
+I changed because I started to study a course called The Odin Project, and it didn't support Windows up until recently (through WSL) so I was forced to use a VM, but I slowly learned how to install applications that I used on Windows, then games, and now I don't see myself going back, tried a lot of distros such as Fedora, Debian, NixOS and Arch Linux, started with Ubuntu 22.04 LTS, and now I'm back to it haha been dual-booting Ubuntu 24.04 LTS and Mint 22, by far these are the best Linux experiences that I had, as much as I enjoyed my time on other distros they all seem to present some breaking issue after a while, Ubuntu LTS and Mint were the most hassle-free up until now so I'm staying on these two
+[END R3236]
+
+[R3237 C 2024-11-25 parent=UNSPECIFIED speaker=23]
+BODY:
+Windows 95 sucked. So I installed Slackware.
+[END R3237]
+
+=== THREAD t3_135c3mj | root=MISSING ===
+
+[R6794 C 2023-05-02 parent=UNSPECIFIED speaker=1]
+BODY:
+No.
+    
+      They can't see anything except for the name of the pc synced with it.
+[END R6794]

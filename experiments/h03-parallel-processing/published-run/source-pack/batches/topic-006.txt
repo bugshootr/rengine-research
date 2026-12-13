@@ -1,0 +1,1413 @@
+
+=== THREAD t3_1yhopkx | root=R2993 ===
+
+[R2993 P 2026-12-10 parent=- speaker=1]
+TITLE: [14313] I feel stuck.
+BODY:
+[14314] Hi everybody, I've recently started picking up linux since i figured it would've been fun to learn / mess with, i started really breefly with Arch then quickly switched to Debian since i love the idea of a stable OS that i can just use and keep as is. [14315] i've been wanting to change some stuff on the background and on the terminal but i am COMPLETLY stuck. [14316] i really don't know what i should do in general, not just to make my desktop prettier but on how i should learn Debian. [14317] I struggle regularly to find some answers or fixes to things i want to know / change (i tried to use AI once but since I wasn't getting the answers AND the things done i just let it be)... [14318] soo how and WHERE do i learn this stuff?where did you all learn the commands to use the console and in general understood how everything works?
+[END R2993]
+
+[R2994 C 2026-12-10 parent=UNSPECIFIED speaker=2]
+BODY:
+[14319] Debian has a great community to ask questions about Linux and how to use Debian. [14320] The Debian handbook is a good place to start. [14321] YouTube has great information and Linux content creators. [14322] Just practicing with Linux is the best way. [14323] What are you interested in doing?
+[END R2994]
+
+[R2995 C 2026-12-10 parent=R2994 speaker=1]
+BODY:
+[14324] long story short I wanted to partition my ssd into two parts 1 for windows (used for gaming and daily tasks) the other one was Debian, I wanna use it to code, study networking and just as a challenge to learn new things (since most of the servers use a Linux distro). [14325] Right now I wanna make it "pretty" but the end goal is to use it as long as possible for everything that is IT related. [14326] (and that's why I chose Debian)
+[END R2995]
+
+[R2996 C 2026-12-10 parent=R2995 speaker=3]
+BODY:
+[14327] Making it prerty as in customize how the DE looks and works to your liking? [14328] If that's what you want, maybe browsing r/unixporn (SFW despite name) could be an inspiration? [14329] It's what I used when I first installed and wanted some stuff to my taste.
+[14330] /r/unixporn/
+[END R2996]
+
+[R3169 C 2026-12-10 parent=R2996 speaker=1]
+BODY:
+[15347] i actually did :) , but it aint my taste to just grab something somebody did to THEY'RE liking, it's gonna take a long time but i wanna make it from scratch (or at least most of it)
+[END R3169]
+
+[R3170 C 2026-12-11 parent=R2995 speaker=4]
+BODY:
+[15348] You can open an account on LinuxQuestions website and just start a thread like: 'How to dual boot Windows with Debian on ssd?' The website is what I've always used. [15349] Ubuntu forums are also pretty active even if you're using Debian. [15350] The important thing is to be very specific about your particular problem with these websites rather than general questions like 'how do learn all the commands syntax and workings of linux?'
+[END R3170]
+
+[R2997 C 2026-12-10 parent=UNSPECIFIED speaker=5]
+BODY:
+[14331] where did you all learn the commands to use the console and in general understood how everything works?
+    
+    
+      [14332] There's no easy answer. [14333] You just force yourself to use the terminal and whenever you come across something you don't fully understand, you research it until you understand enough about the subject to make it work for yourself.
+    
+      [14334] And as learning goes, repetition is key to learn fast, so start with the above, then rinse and repeat. [14335] Give it a month or so and you'll see that you won't need to look up the basic commands anymore.
+    
+      [14336] Can you give an example of one of those basoc things you're stuck on?
+[END R2997]
+
+[R2998 C 2026-12-10 parent=R2997 speaker=1]
+BODY:
+[14337] really embarrassing, but I cannot change the font of the Konsole...i've tried looking at some reddit posts and got a bit overwhelmed at some of the replies that are under a guy's question... [14338] TwTAnyway, i've tried looking for fonts on the /.local/sahre folder, but nothing, so i created it... [14339] put the file and extracted it and still nothing... [14340] (i downloaded the font from nerd fonts
+    
+      [14341] )
+[END R2998]
+
+[R3168 C 2026-12-10 parent=R2998 speaker=5]
+BODY:
+[15333] Nah, nothing embarrassing about it.
+    
+      [15334] To start, I would recommend the debian wiki as your first stop to learn about how debian works and how to make it work for you.
+    
+      [15335] You can find an extensive article on fonts and how to manage them at https://wiki.debian.org/Fonts. [15336] Did you check if the font you want might be already in debian's repos? [15337] You can check with
+    
+      
+      [15338] apt list fonts-*<partial name of your font>*
+    
+    
+      [15339] where you obviously replace <partial name of your font> with, well, exactly that, part of the name of the font you want. [15340] It's always better to get stuff from the official repos if it exists there.
+    
+      [15341] Fonts you put into the $HOME/.local/share/fonts directory will only be available to the user that's linked to the $HOME dir. [15342] If you want the font to be available to all users, you have to copy the font file to /usr/local/share/fonts. [15343] It's a system directory, so you have to copy (or move) the file using sudo.
+    
+      [15344] At this point, it's worth noting that many fonts are subject to licensing that isn't considered open-source, so to get all the fonts debian offers, you have to enable "non-free" sources for apt, the run "apt update" to be able to list them.
+    
+      [15345] I realise that a lot of what I just said might just as well be chinese to you, so if there's anything you don't understand (after looking at the wiki of course), just ask!
+[15346] https://wiki.debian.org/
+https://wiki.debian.org/Fonts
+[END R3168]
+
+[R2999 C 2026-12-10 parent=UNSPECIFIED speaker=6]
+BODY:
+[14342] As other mentioned, the Debian handbook is great. [14343] This sub is very helpful because we all love Debian. [14344] And there is a Wiki on the Debian site that's a great resource.
+    
+      [14345] You didn't mention which desktop environment you use, which matters for stuff like configs and decorations. [14346] I use KDE, which has a bazillion ways to customize. [14347] Most, if not all of those settings usually start in the Systems Settings tool. [14348] This can look and feel different from one DE to another, which why I asked.
+    
+      [14349] You would also be surprised at what you can tweak by right-clicking around the system, on windows, desktops, toolbars. [14350] Lots of settings tools are tucked away like this.
+    
+      [14351] You might also visit and join Stack Overflow's Debian Project. [14352] You should join that site anyway, as it has tons of information and it'a great place to ask questions.
+[14353] https://stackoverflow.com/questions/tagged/debian
+[END R2999]
+
+[R3000 C 2026-12-10 parent=R2999 speaker=1]
+BODY:
+[14354] i also use KDE Plasma :D , anyway, thank you for everything
+[END R3000]
+
+[R3001 C 2026-12-10 parent=UNSPECIFIED speaker=7]
+BODY:
+[14355] what i should do in general
+    
+    
+      [14356] Debian is a tool that intends to allow you to get on with your life while getting in the way as little as possible. [14357] Go play games or do work like what you originally intended to do.
+    
+      [14358] I have a second answer for this, but be careful about shitting where you eat.
+    
+      
+      [14359] what i should do in general
+    
+      [14360] how i should learn Debian.
+    
+    
+      [14361] Learn by doing. [14362] Explore and break shit.
+    
+      [14363] Compile GCC (compile with march=native and lto) and use that to compile a trimmed-down kernel (compile a kernel with only the features, devices you plan to use).
+    
+      [14364] play with btrfs, zfs, full-disk-encryption, md raid. [14365] If you break your install, figure out how to recover it instead of reinstalling.
+    
+      [14366] If you got multiple computers, do your own firewall, ceph cluster.
+    
+      
+      [14367] and WHERE do i learn
+    
+    
+      [14368] Debian has a reference manual, and a wiki, and a forum
+    
+      [14369] Also don't forget that Debian is linux; commentary for other distros would still be useful. [14370] I personally use archwiki a lot.
+[14371] https://www.debian.org/doc/manuals/debian-reference/index.en.html
+https://wiki.debian.org/
+https://forums.debian.net/
+https://wiki.archlinux.org/
+[END R3001]
+
+[R3002 C 2026-12-10 parent=R3001 speaker=1]
+BODY:
+[14372] goddamn, that seems like a LOT but to be honest i always liked the idea to turn a "mistake" into an opportunity to learn more!, i feel like building my own trimmed kernel seems like an impossible task right now so i'll stick to the simpler stuff right now!
+[END R3002]
+
+[R3003 C 2026-12-10 parent=UNSPECIFIED speaker=8]
+BODY:
+[14373] There's a Debian handbook
+    
+      [14374] https://debian-handbook.info/
+    
+      [14375] The wiki pages are useful too
+    
+      [14376] https://wiki.debian.org/
+https://debian-handbook.info/
+https://wiki.debian.org/
+[END R3003]
+
+[R3004 C 2026-12-10 parent=R3003 speaker=9]
+BODY:
+[14377] Debian is great, but its website and its official documentation are by far the less user friendly I have ever seen.
+[END R3004]
+
+[R3176 C 2026-12-10 parent=R3004 speaker=10]
+BODY:
+[15363] there is r/IRC
+/r/IRC/
+[END R3176]
+
+[R3177 C 2026-12-11 parent=R3176 speaker=9]
+BODY:
+[15364] You're kidding me, right?
+[END R3177]
+
+[R3178 C 2026-12-12 parent=R3004 speaker=11]
+BODY:
+[15365] a lot of that is because a lot of new users don't speak linux.....just like the man pages
+[END R3178]
+
+[R3179 C 2026-12-12 parent=R3178 speaker=9]
+BODY:
+[15366] The documentation is fragmented and often not updated. [15367] The website is simply not well designed and old. [15368] Every time I have to reach to download page with different images is a headache, and once you're there you have to understand in some way which one is the one you need. [15369] It's a pain, and I've downloaded Debian dozens of times.
+[END R3179]
+
+[R3180 C 2026-12-11 parent=R3004 speaker=12]
+BODY:
+[15370] Honestly the instructions are easy enough to follow. [15371] Its just that searching anything via the search bar in the wiki is pretty much impossible, so you gotta go through whatever search engine you use
+[END R3180]
+
+[R3171 C 2026-12-10 parent=R3003 speaker=13]
+BODY:
+[15351] Absolut die richtige Anlaufstelle!
+[END R3171]
+
+[R3172 C 2026-12-10 parent=R3003 speaker=13]
+BODY:
+[15352] Neben den Wiki gibt es auch einen Discord Kanal.
+[END R3172]
+
+[R3173 C 2026-12-13 parent=R3003 speaker=14]
+BODY:
+[15353] Not always directly applicable to Debian, but still valuable resources:
+    
+      [15354] https://wiki.archlinux.org — good place to look first if Debian's wiki doesn't help
+    
+      [15355] https://ubuntu.com/server/docs/ — Ubuntu is based on Debian, so a lot of stuff is directly applicable actually
+    
+      [15356] https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/system_administrators_guide/index — navigate through the Table of Contents (menu button on top/left)
+    
+      [15357] Also, for learning: https://labex.io/linuxjourney
+https://wiki.archlinux.org
+https://ubuntu.com/server/docs/
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/system_administrators_guide/index
+https://labex.io/linuxjourney
+[END R3173]
+
+[R3005 C 2026-12-10 parent=UNSPECIFIED speaker=15]
+BODY:
+[14378] Learn basic commands first like what grep and cat does, and how you can apply that across the ecosystem to make pulling information out of files easier. [14379] You even get zgrep and zcat (to name just two) which are the same but allow you to pull info from .gz compressed files directly!
+    
+      [14380] Teach yourself about the basics of the file system - all those named folders under / like bin, etc, var - certain kind of stuff goes in each one and it starts to make a lot more sense when you learn it. [14381] Logs, for example are generally kept under /var/log.
+    
+      [14382] Try writing yourself some very basic functions or aliases (these will probably go under ~/.bash_aliases) - for example you can do cool things like use a single keyword to call a set of commands that prints multiple outputs to the screen, like a dashboard of system info.
+    
+      [14383] Everyone's learning style is different but I find chatgpt to be far more accurate than Google's AI, which often gives straight up wrong info. [14384] We live in the information age and learning this stuff is much easier than it was not so long ago. [14385] Document what you do (and how you did it) and it will help you develop your skills and reference back to changes you make.
+    
+      [14386] Oh, and familiarise yourself with man pages. [14387] It tells you what an application does and how to use it. [14388] At a terminal: man appname - then q to finish reading.
+[END R3005]
+
+[R3006 C 2026-12-10 parent=UNSPECIFIED speaker=16]
+BODY:
+[14389] Been there. [14390] Its been about a year since I made the switch from Windows. [14391] Started with Ubuntu on VirtualBox cause that's what pretty much every source tells you to start with. [14392] Got nowhere cause it was still too convenient to use windows and everytime I was enthusiastic  enough to play around with Ubuntu I got stuck after running the most basic commands (apt update/upgrade, ls, cd all that) and got easily bored/frustrated when I ran into a problem I didnt know the solution for. [14393] And being a student of Software Engineering I was adamant that I would learn and use the terminal for everything even if I could solve it with a couple mouse clicks.
+    
+      [14394] Finally my PC got so slow I couldnt do any more than basic browsing (it was already about 10yrs old and I had last cleaned it a few months prior). [14395] I didnt have another PC or money for a new one so I wiped windows and installed bare-metal debian cause its a stable distro that would rather let you live in the dark ages than install anything that hadnt passed a 100% of all tests. [14396] I liked that reliability and full control over my system.
+    
+      [14397] Now, a year later, I live in the terminal and cant imagine it any other way. [14398] Everytime I hit a wall, I look up the solution and understand every command, flags and all. [14399] I learnt by doing cause I was forced to. [14400] The price I paid was the slow initial climb while I was understanding the filesystem, what each command does and why it works that way. [14401] I'm still far from being a linux native (like some folks who know their installation inside-out from kernel level) but Im slowly working my way up there cause I genuinely enjoy it. [14402] I like having full control over my system. [14403] I like knowing exactly what each program does and why its there, taking up space and compute. [14404] I like writing my own configs to chain tools together. [14405] I like having a zero-dependency workspace where I dont have to pay a subscription to edit files and another for images. [14406] I like how I can write one script to monitor hardware temperature and kill processes based on a premade priority list to keep the disk safe.
+    
+      [14407] A lot of people will tell you to learn "these 10 commands" or watch "these 3 content-creators". [14408] That may or may not work. [14409] My advice based on personal experience: if you want to truly learn, its a simple choice between watching people do what they spend time learning, or spending that time learning it all yourself. [14410] Just break and fix things-just not important things.
+    
+      [14411] Good luck & Have fun
+[END R3006]
+
+[R3007 C 2026-12-10 parent=R3006 speaker=1]
+BODY:
+[14412] i guess starting from tomorrow i'll just do stuff... [14413] and not in a satirical way, i'll just learn it slowly by using everything just how you (and others) have said! [14414] thank you
+[END R3007]
+
+[R3175 C 2026-12-12 parent=R3006 speaker=11]
+BODY:
+[15359] "Now, a year later, I live in the terminal and cant imagine it any other way. [15360] "
+    
+      [15361] welcome to the machine!
+    
+      [15362] the terminal is the fast lane.................and there ain't no seatbelts
+[END R3175]
+
+[R3008 C 2026-12-10 parent=UNSPECIFIED speaker=13]
+BODY:
+[14415] Wenn du Debian besser verstehen willst, mach nicht zu viel KI! [14416] Gehe ins Forum, zB. [14417] https://debianforum.de, lese Manpages, suche nach guten Blogs die es zu Hauf gibt.
+[14418] https://debianforum.de
+[END R3008]
+
+[R3009 C 2026-12-10 parent=UNSPECIFIED speaker=17]
+BODY:
+[14419] soo how and WHERE do i learn this stuff? [14420] where did you all learn the commands to use the console and in general understood how everything works?
+    
+    
+        
+      
+      [14421] I want to do a thing.
+    
+    
+      
+      [14422] Dry, horrible, boring, uninteresting manuals.
+    
+    
+      
+      [14423] Try shit, not really knowing what I'm doing. [14424] Half following some examples, half sticking shit in there like I half know what I'm doing. [14425] How many half's is that? [14426] Halves? [14427] Oh shit...
+    
+    
+      
+      [14428] Try a few more times. [14429] Keep reading.
+    
+    
+      
+      [14430] ???
+    
+    
+      
+      [14431] Profit!
+    
+    
+      
+      [14432] Maybe ask people on the internet.
+    
+      [14433] That's it man, no secret sauce. [14434] You get into the weeds. [14435] You break shit. [14436] You spend some time not knowing what you're doing until you figure out what you're doing. [14437] A fool who persists in his folly shall become wise.
+    
+      [14438] To change the background, that's already built-in to a DE. [14439] For a WM, it's probably in a config file, and then you signal some sort of restart of the display service. [14440] If you want to do something fancy like span a wide background across multiple screens, there's usually extension apps for that which makes it easy.
+    
+      [14441] To put a background on your virtual terminal, you need a virtual terminal app that supports it. [14442] Kitty is a popular one these days. [14443] A virtual terminal is a simulator. [14444] Terminals used to be a real, physical device. [14445] They were not computers.
+    
+      [14446] The first terminals were electro-mechanical teletype machines borrowed from telegraph. [14447] There are no electronics in these devices - they worked by pulses and some clever gears, pulleys, latches, and electromagnets. [14448] They had an electric motor that was always spinning, and they operated on a 60 Hz clock, because that was line frequency from the power company.
+    
+      [14449] Well, ink and paper was expensive and difficult to work with. [14450] The telegraph equipment printed to a drum of paper. [14451] So video terminals came along which were also purely electrical, but not electronic. [14452] There was no logic, no memory, no compute. [14453] They just replaced the paper with a screen. [14454] If they're not plugged into a computer, they can't do anything. [14455] You don't even see your key presses on the screen, because that came BACK from the computer!
+    
+      [14456] Now days, this equipment is simulated in software - your virtual terminal window. [14457] It has direct kernel and device support, because the whole system is backward compatible with the original telegraph equipment.
+    
+      [14458] So your virtual terminal is the simulator, the shell, like bash, is a program that runs on the computer and is displayed in the virtual hardware.
+[END R3009]
+
+[R3010 C 2026-12-10 parent=UNSPECIFIED speaker=18]
+BODY:
+[14459] don't learn anything just do whatever tasks you need to?
+    
+      [14460] If you want to change how something looks most have settings or preferences to do it, other than that just run updates
+[END R3010]
+
+[R3011 C 2026-12-10 parent=UNSPECIFIED speaker=19]
+BODY:
+[14461] La necesidad es la mejor impulsora. [14462] Hace poco más de un año que migré de Windows 10 a Debian 13 ... [14463] por necesidad porque se vencía el soporte de W10 y había que migrar a W11 pero mi equipo no era compatible. [14464] Y una vez instalado y elegido el escritorio, la necesidad me llevó a buscar alternativas a las aplicaciones que usaba en Windows. [14465] Y cuando ya tenía todo eso, la necesidad me llevó a mejorar el aspecto y la funcionalidad de mi escritorio con algunas extensiones y demás trucos hasta obtener un flujo de trabajo ampliamente superior al que tenía en Windows. [14466] Y cuando algo dejó de funcionar esa misma necesidad me llevó a buscar la solución mediante la consulta en la comunidad o a través de la IA. [14467] Todo en su momento, armándome de paciencia aprendí el uso de la terminal y adquirí tanto conocimiento de mi sistema que ni sabía que ciertas cosas podían hacerse. [14468] IMPORTANTE: la paciencia, aprender la terminología, los nombre de los elementos, conocer tu sistema para que cuando toque consultar lo hagas con propiedad y te puedan entender y desde luego darte una respuesta adecuada.
+[END R3011]
+
+[R3012 C 2026-12-10 parent=UNSPECIFIED speaker=20]
+BODY:
+[14469] Take a look at this video
+    
+      [14470] https://youtu.be/t8ImptcC0zk?si=HE9XGYk3P3GcCcOm
+https://youtu.be/t8ImptcC0zk?si=HE9XGYk3P3GcCcOm
+[END R3012]
+
+[R3013 C 2026-12-10 parent=UNSPECIFIED speaker=21]
+BODY:
+[14471] I started years ago with basic shell commands, sort of like learning DOS back in the day, wasn't for everyone. [14472] Most people just ran the programs. [14473] I find it so complicated now that I have to Google just about everything I want to do, and maybe copy and paste some commands or change settings. [14474] Carefull with any Sudo commands,  like Administrator on Windows, you can ruin or even wipe out your machine.
+[END R3013]
+
+[R3014 C 2026-12-10 parent=UNSPECIFIED speaker=22]
+BODY:
+[14475] try to compile projects from source and install then use... [14476] like sendmail, apache... [14477] break things, research how to fix, then fix and test
+[END R3014]
+
+[R3015 C 2026-12-10 parent=UNSPECIFIED speaker=23]
+BODY:
+[14478] If you want to learn linux commands or how linux work in general go on the website called linux journey.It gonna help you alot trust me. [14479] And if you want to learn how to (rice) linux you can watch this video.
+[14480] https://preview.redd.it/i-feel-stuck-v0-6726p4ez4t6i1.jpeg?width=4080&format=pjpg&auto=webp&s=045dbdb51d22a592be03e90f34547314a3096212
+[END R3015]
+
+[R3174 C 2026-12-10 parent=R3015 speaker=23]
+BODY:
+[15358] 
+https://preview.redd.it/i-feel-stuck-v0-asx13v125t6i1.jpeg?width=4080&format=pjpg&auto=webp&s=248fd9e0788225aa80845380fe6a470f1f81c394
+[END R3174]
+
+[R3016 C 2026-12-10 parent=UNSPECIFIED speaker=24]
+BODY:
+[14481] Nah, you would have learned already, what do you really want to do?
+[END R3016]
+
+[R3017 C 2026-12-11 parent=UNSPECIFIED speaker=25]
+BODY:
+[14482] Use Claude code . [14483] It will explain everything you ask it..
+[END R3017]
+
+[R3018 C 2026-12-11 parent=UNSPECIFIED speaker=26]
+BODY:
+[14484] there's probably some good unix/linux fundamentals courses on youtube.. [14485] basic shell commands and what all of the files and directories do.  [14486] start there.
+    
+      [14487] from there, how to start and stop daemons (services), where configuration files and tools live for networking, installing and removing packages, downloading and compiling a piece of software, things like that.
+    
+      [14488] It's all in the command line but you will definitely want a working web browser
+[END R3018]
+
+[R3182 C 2026-12-11 parent=UNSPECIFIED speaker=27]
+BODY:
+[15373] Debian handbook, or if you want to deep dive fire up a vm or grab another small like sub 128gb ssd do a full gentoo install with no fear of borking your main system.I learned more doing that than reading pages for other distros.
+[END R3182]
+
+[R3183 C 2026-12-11 parent=UNSPECIFIED speaker=28]
+BODY:
+[15374] Find some like stuff to do, homelab, open source software project, build something do something, just use your computer, I would also recommend atuin to anyone who is learning commands, it gives you a searchable history of commands that you have run, its like flashcards. [15375] And you don’t have to know everything all at once to be useful.
+    
+      [15376] Also you can stay on Debian but you don’t need to run gnome. [15377] Sway will be much faster and you can rice the shit out of it and get a nice vibe going.
+[END R3183]
+
+[R3184 C 2026-12-11 parent=UNSPECIFIED speaker=29]
+BODY:
+[15378] where did you all learn the commands to use the console and in general understood how everything works?
+    
+    
+      [15379] https://roadmap.sh/linux
+    
+      [15380] https://labex.io/courses/quick-start-with-linux
+    
+      [15381] https://labex.io/courses/linux-basic-commands-practice-online
+https://roadmap.sh/linux
+https://labex.io/courses/quick-start-with-linux
+https://labex.io/courses/linux-basic-commands-practice-online
+[END R3184]
+
+[R3185 C 2026-12-11 parent=UNSPECIFIED speaker=30]
+BODY:
+[15382] I think knowing how to cd into directories to edit files, you really don't need to change to much when it comes to the system...figure out how you want to use it will you be running containers and will you use a reverse proxy knowing how to edit compose files will be very important to you then and allows you to begin to understand how Docker works.
+[END R3185]
+
+[R3186 C 2026-12-11 parent=UNSPECIFIED speaker=31]
+BODY:
+[15383] I don't think that anyone MUST learn the OS he/she is using. [15384] A computer is supposed to serve his owner. [15385] If you are good with it and with what it allows you to do (say, browsing the Internet, listen to music, reading email, creating documents, etc.) this is a perfectly acceptable use of the PC. [15386] More or less what the 99% of a PC owner does.
+    
+      [15387] If you want to "learn" some aspects, try to focus on the questions that come to your mind: for example, how can I copy/move/rename a file without using the graphical interface? [15388] how to extract audio from a video file? [15389] how to keep the system up to date using only the command line? [15390] etc. [15391] etc.
+    
+      [15392] This is how I have *started* to learn, 20 years ago. [15393] And after 20 years, I still think I don't know much of what I should know...
+[END R3186]
+
+[R3187 C 2026-12-11 parent=UNSPECIFIED speaker=32]
+BODY:
+[15394] Well, in my opinion every linux user (even hobbyists, amateurs) should learn at least some basic shell scripting. [15395] Debian is preferred as a server for its stability and robustness. [15396] Learn the basics: systemd, bus, filesystem, grub loader etc. [15397] Debian, like any other distribution, consists of many individual components. [15398] Divide and conquer!
+[END R3187]
+
+[R3188 C 2026-12-11 parent=UNSPECIFIED speaker=33]
+BODY:
+[15399] Personally I just used my computer a lot and I started learning stuff. [15400] Installing gentoo helps too.
+[END R3188]
+
+[R3189 C 2026-12-12 parent=UNSPECIFIED speaker=34]
+BODY:
+[15401] once i got somewhat experienced with linux i made a headless ubuntu server computer (with a simple NAS with samba) and i started to read some of the samba and gnu bash documentation and eventually moved to proxmox (btw) migrating and creating containers and dockers, it totally depends what you’re trying to archive too
+[END R3189]
+
+[R3190 C 2026-12-12 parent=UNSPECIFIED speaker=11]
+BODY:
+[15402] "soo how and WHERE do i learn this stuff?"
+    
+      [15403] on your feet......learn by doing....and writting things down in a notebook.
+    
+      [15404] and the best resource is the linux documentation project.....and it's on the net and is free to read till your eyeballs fall out of your head.......run a search for it
+[END R3190]
+
+=== THREAD t3_1sx98rd | root=R1734 ===
+
+[R1734 P 2026-04-27 parent=- speaker=1]
+TITLE: [8309] Best way to get into using Linux as a daily driver?  [8310] (From PoV of a semi-power user)
+BODY:
+[8311] EDIT:
+    
+      [8312] So for those who took the time to respond and give input, I thank you.  [8313] Seriously, I appreciate it.  [8314] Yes, my posts are wordy.  [8315] Yes, I've been told I type like an LLM sometime (bleh).  [8316] Yes, when I get fed up enough and end up posting online, I get a bit of an attitude (and damn, y'all delivered with matching it lol).  [8317] Did I like it?  [8318] Nah.  [8319] There was a genuine cry for help in this post, but damn did I deserve it lol.
+    
+      [8320] But to those that did offer insight and help, thank you!
+    
+      [8321] I'll post here since a few people did remark on it: I somehow find myself, even when following instructions to a T, winding up having unusual issues.  [8322] Follow a C++ tutorial from the beginning, setting things up as expected?  [8323] Somehow I miss something that my computer should have had installed.  [8324] Configuration was wrong.  [8325] Something is off.  [8326] I have a technical issue on a laptop I bought?  [8327] I look up online, and somehow my model number is slightly different than the officially documented stuff.  [8328] Install Ubuntu Studio as directed?  [8329] Why would I have a normal install when I can have an uncommon issue plaguing my system 🤣🤣
+    
+      [8330] After some poking around, probably gonna abandon linux as a daily driver.  [8331] It runs great on my steam deck.  [8332] Works a treat for the VPS I have, but for my computer, eh.  [8333] It's tinkering and headaches I don't have patience for anymore.
+    
+      [8334] Again, appreciate everyone's input, and take care!
+    
+      [8335] ----------
+    
+      [8336] Currently, I'm using Ubuntu Studio, and the issue is just... [8337] honestly, it's hard to pinpoint? [8338] It's honestly a bunch of small things that come together to annoy me.  [8339] On their own, they're almost completely trivial, but the blend of them drives me up a wall.
+    
+      [8340] A lack of support for my Creative sound card.  [8341] I've got a Creative ZX card and I can't possibly recall the steps I took to make it work, but I needed to fiddle around with a few console apps to finally make it behave.  [8342] Many times when a major update hits the OS, I have to reconfigure it, leading me to search for the text files with the instructions I wrote down, or google the process all over again.  [8343] This might be more than just finding a "good distro" but still, small things combining into a big problem.
+    
+      [8344] Discover is hot garbage.  [8345] Microsoft store?  [8346] Download an app, it just works, and it updates fine.  [8347] Apple's App Store?  [8348] Download an app, it just works, and updates fine.  [8349] Android app store?  [8350] Same thing.  [8351] iOS App store?  [8352] Lather rinse repeat.  [8353] Discover on Ubuntu Studio?  [8354] Dependency issue, dependency issue, dependency issue.  [8355] I think only a single app ever installed through Discover.  [8356] Use another 'app store'?  [8357] No consistency.  [8358] Apps released on one place are sometimes out of date or not clearly labeled as "no longer supported".  [8359] It always boils down to using apt or some other package manager.  [8360] Are there no GUI based versions that interface with this to make it a little user friendly?
+    
+      [8361] Everything wants me to use command line.  [8362] Okay, I went into Linux understanding I'll probably need to put on my "grown up nerd pants" and deal with learning the console/command line, but I'm sorry, I'm spoiled and having used macOS and Windows, I want GUI.  [8363] I want an interface that gives me power and control over my app.  [8364] And honestly, if the app gives me a GUI with the ability to invoke command line functions from a built-in command line (something like VS Code)?  [8365] Beautiful.
+    
+      [8366] The overall experience is very rough around the edges, and my god, there are "sharp edges" everywhere.  [8367] Like seriously, there's a ton of distros that look really nice, feel really nice on the surface to use, but as soon as I sit down to start using it, even trying to just install apps to do day-to-day non-power-user things, it gets rough real fast.  [8368] Google Chrome doesn't like to update, and keeps prompting me to reinstall it.  [8369] Brave?  [8370] Same thing.  [8371] Haven't switched to firefox yet.  [8372] Other apps I need to reinstall and it often seems
+    
+      [8373] I switched from Windows to Linux because I'm tired of Microsoft's garbage turning Windows from a usable OS that I grew up with into a shell of it's former self.  [8374] (Heh heh, shell.  [8375] Pun not intended, I swear.)  I've got a MacBook Pro, and pretty much anything I use on Linux seems to work there, but I'm not made of money and I'm not interested in taking time to hunt down a cost-effective Mac mini on ebay or amazon (I generally don't buy new apple products).  [8376] That leaves me with a nice desktop and I don't want to use Windows.
+    
+      [8377] I'm not against switching to Arch or an Arch-based distro, or any other distro that can give me a ton of performance (it seems really any distro will do that) while not making me have to go to the "stone ages" (no offense guys) with how I need to use the computer.  [8378] I want to mitigate the need for command line, and ideally, any apps that give me a GUI should actually work instead of tease me, carrot-on-a-stick style (like with the Discovery App).
+    
+      [8379] Ubuntu is nice, but it just doesn't seem to hit the mark.  [8380] What are your suggestions to get as close to a modern "cushy" computing experience as possible without biting the bullet and returning to Windows (or hunting down a mac desktop solution)?
+[END R1734]
+
+[R1735 C 2026-04-27 parent=UNSPECIFIED speaker=2]
+BODY:
+[8381] Stick with it. [8382] Possibly try another distribution, but what you are describing about dependencies and apps not updating does not seem normal.
+    
+      [8383] The whole learning the commandline thing seems blown out of proportion. [8384] Start with simple things, use what helps you.
+    
+      [8385] apt update
+    
+      [8386] apt install <name>
+    
+      [8387] apt upgrade
+    
+      [8388] apt remove <name>
+    
+      [8389] Not all that hard. [8390] Nobody is asking you to become a regex wizard.
+    
+      [8391] If the soundcard you have is a genuine pain, maybe buy something that’s known to work better.
+    
+      [8392] Tackle one thing at a time. [8393] The more you learn about Linux, the better it gets.
+[END R1735]
+
+[R1736 C 2026-04-27 parent=R1735 speaker=1]
+BODY:
+[8394] I swear my experience was as follows:
+    
+        
+      
+      [8395] Installed Ubuntu Studio from official sources.
+    
+    
+      
+      [8396] Got everything finalized
+    
+    
+      
+      [8397] Even before I fixed the sound card issue, I started browsing Discover and trying to download apps.
+    
+    
+      
+      [8398] Error, error, error, again and again.  [8399] Checked online, ran whatever commands that were suggested to update dependencies or whatever, no dice.  [8400] Command line worked every time.
+    
+    
+      
+      [8401] I think it's the whole "being forced to learn something when I'm not mentally ready".  [8402] It's absolutely personal problems, especially after using two other OSes that "just work".  [8403] As I told others, I'll give mint a shot probably, and see if I can't make it work for me.
+[END R1736]
+
+[R1737 C 2026-04-27 parent=UNSPECIFIED speaker=3]
+BODY:
+[8404] The standard answer would be this: Once you get your big boy pants on and learn to use the command line, you will stop whining about how bad the GUI implementations are, because you don't want to use them any more. [8405] There is a learning curve, because quite often, you need to understand how Linux works under the shiny desktop environment, and you can put that off when you keep your hand firmly on the back of your mouse. [8406] If you expect it to behave like Windows, then you will eventually give up and go back.
+[END R1737]
+
+[R1738 C 2026-04-27 parent=R1737 speaker=1]
+BODY:
+[8407] I had a feeling this was going to be the response.  [8408] Bleh.  [8409] I will however 100% disagree that "I won't want to use the GUI anymore".
+    
+      [8410] Unfortunately, that means Linux is not for me, except for a few key projects I might have in the future.  [8411] Appreciate the info!
+[END R1738]
+
+[R1739 C 2026-04-27 parent=R1738 speaker=4]
+BODY:
+[8412] That's fine, we believe in free will. [8413] If bash is worse than PowerShell for you, no worries, enjoy your windows.
+[END R1739]
+
+[R1740 C 2026-04-27 parent=UNSPECIFIED speaker=5]
+BODY:
+[8414] Best way to get into using Linux as a daily driver?
+    
+      [8415] Everybody can give you a different answer. [8416] Here's mine, in different points.
+    
+        
+      
+      [8417] Installing the OS: sure, you gotta choose a Distro. [8418] You want things to go easy, get a beginner friendly distro. [8419] You chose something based on Ubuntu with most of what you needed pre-installed, that was a good call. [8420] But, if you really don't like how it feels, do try several distros. [8421] You can test a bunch of them without installing. 
+    
+    
+      
+      [8422] While learning, keep notes: yes I know, duh, but most people just try to remember stuff or search stuff again. [8423] The thing about the terminal, is that it's ok to just copy-paste what you need. [8424] If you find commands that are useful, note them. [8425] And later, you can copy, and paste. [8426] More simple than just writing stuff by hand, no?
+    
+    
+      
+      [8427] If unfamiliar, keep your old OS accessible: being stuck on Linux when you need something to work NOW sucks. [8428] If you can, go Dual-Booting or Virtual Machines, so that you not only have access to Linux, but also your older OS which you know works perfectly (be it Windows or MacOS). [8429] You could delete that old OS when you actually feel familiar with Linux, no?
+    
+    
+      
+      [8430] If your appstore misbehave on Ubuntu, learning to install things from terminal is useful... [8431] But if you want a gui when installing things, I hear Synaptic might be useful for you.
+    
+    
+      
+      [8432] Breath. [8433] If something takes too much time to fix, don't forget to take a break.
+[END R1740]
+
+[R1741 C 2026-04-27 parent=R1740 speaker=1]
+BODY:
+[8434] Let me ask this: The roadblocks I've been dealing with, from AppImages, to dependency issues in apps like Discover, how common is this?  [8435] I think me doing a relatively strong attempt to jump ship after just a little bit of research is what has me running into problems, and as I've said before, the tiny things adding up into a big frustration is what's having me want to throw my hands up and scream into the abyss of the front page of the internet (and getting responses that match the bit of snark I'm giving out - well deserved, whether I like it or not).
+    
+      [8436] I do have Windows on a partition.  [8437] I am using rEFInd so I don't risk GRUB giving me problems if when Windows updates.
+    
+      [8438] Doing some searching, I've found a few other tools that might also streamline and smooth out the pain points I'm having.  [8439] To be fair, this is usually the way things go.  [8440] I keep figuring things out, get frustrated, get annoyed, calm down and reassess, and make progress.
+    
+      [8441] Unfortunately the "frustration stage" lasted long enough for my dumb butt to get on Reddit and post.  [8442] I appreciate the feedback from those willing to be patient enough to work with me.
+[END R1741]
+
+[R1742 C 2026-04-27 parent=UNSPECIFIED speaker=6]
+BODY:
+[8443] Have you tried linux mint?
+    
+    
+      
+      [8444] I do realize it may sound hard to accept, but terminal is in fact more user-friendly than gui. [8445] Can you consider that your priorities may need a slight reshuffling?
+    
+    
+      
+      [8446] If you really want to use linux as your daily driver, just set off on that journey and keep at it. [8447] Whining does not help, fighting to complete your goals does.
+    
+    
+      
+      [8448] I really do not try to be high handed and want to help you...
+[END R1742]
+
+[R1743 C 2026-04-27 parent=R1742 speaker=1]
+BODY:
+[8449] I'll look into mint.  [8450] Two suggestions here, and quite a few from friends in the past.  [8451] I guess part of the hesitation is not wanting to have to reinstall and do things again and again.  [8452] I'll try to give it a shot.
+    
+      [8453] I don't quite see how terminal would be more user-friendly.  [8454] It might just be that the "normal" way to use linux is just not for me.  [8455] I think I can equate me using the terminal to elderly trying to use a computer in general: they might be able to learn some stuff but it's painfully slow, and most things they need a book (or google) to hold their hand through it.
+    
+      [8456] The whining is a result of several months of using Linux and any little normally-trivial annoyances start to snowball into serious frustrations.
+    
+      [8457] I'll probably give mint a try, and if that doesn't work out, I'll probably just ditch Linux.  [8458] No sense fighting and trying to make it work for me if Windows or Mac do what I need with less headache (nothing against those that are able to wield Linux.  [8459] I still got lots of respect for yall).
+[END R1743]
+
+[R1744 C 2026-04-28 parent=R1743 speaker=6]
+BODY:
+[8460] Oh, well, if you feel deep frustration at points I would be eagerly interested in resolving, perhaps win/mac really is your way to be happy. [8461] No derision here; we are all different. [8462] Good luck to you, whichever way you choose to go.
+[END R1744]
+
+[R1745 C 2026-04-27 parent=UNSPECIFIED speaker=7]
+BODY:
+[8463] Man just use Windows at this point.
+[END R1745]
+
+[R1746 C 2026-04-27 parent=UNSPECIFIED speaker=8]
+BODY:
+[8464] tldr; wordsalad
+    
+      [8465] my tldr; just dive the hell in.
+[END R1746]
+
+[R1747 C 2026-04-28 parent=UNSPECIFIED speaker=9]
+BODY:
+[8466] While Linux is very good at nearly everything, there are areas where specialized hardware or software can be lacking. [8467] I began a quest to eliminate my need for windows in 2001, by only booting windows for tasks that I could not complete in Linux. [8468] I thought I had it made when I could get a gui to burn a CD-R in Linux.
+    
+      [8469] Fast forward and, over the years, I have been fortunate that I can do 99% of the tasks I need to do with Linux.
+    
+      [8470] However, I still rely on two programs that have a feature that only works on windows. [8471] Such is life.
+    
+      [8472] Since you are using Ubuntu Studio, I expect that AV is the main task that is driving your computer use. [8473] Again, a specialized task with special hardware. [8474] The only other avenue that comes to mind is AV Linux. [8475] It may or may not solve your problems. [8476] In the end, you have to use the tool that gets the job done.
+    
+      [8477] https://blog.desdelinux.net/en/AV-Linux-release-25-MX-Moksha-multimedia/
+https://blog.desdelinux.net/en/AV-Linux-release-25-MX-Moksha-multimedia/
+[END R1747]
+
+[R1748 C 2026-04-28 parent=UNSPECIFIED speaker=10]
+BODY:
+[8478] Classic conundrum. [8479] App stores work elsewhere because the garden is walled. [8480] Linux not so. [8481] Fragmentation in package delivery is challenging to users and developers alike. [8482] And not to mention the efforts to alleviate the fragmentation, which have become fragmented as well. [8483] Flatpaks, snaps, appimages. [8484] Freedom is not for everybody, But, I say this without rancor, if you are resistant to the command line, don't waste your time with Linux. [8485] No hard feelings.
+[END R1748]
+
+[R1749 C 2026-04-27 parent=UNSPECIFIED speaker=11]
+BODY:
+[8486] So many words.
+    
+      [8487] Is there a question buried in there of is this just AI junk?
+[END R1749]
+
+[R1750 C 2026-04-27 parent=R1749 speaker=12]
+BODY:
+[8488] this is the other problem...Linux users tend to brush off the new people ...almost like a gatekeeper. [8489] Another thread, someone asked a simple question about touchpads and gestures. [8490] The number of comments telling him to go back to windows, or lol learn to contribute and update the driver.
+    
+      [8491] funny enough - that was the first thing I noticed on my laptop - I can't pinch to zoom on a website. [8492] Something I've been doing since 2008 on my Windows laptop  (with ugh, Vista). [8493] almost 20 yrs later, it doesn't exist on 4 different distros I tried.
+[END R1750]
+
+[R1751 C 2026-04-27 parent=R1750 speaker=11]
+BODY:
+[8494] No no, not brushing off at all. [8495] This is a bad post ANYWHERE. [8496] Zero gatekeeping, people just need to write appropriate posts.
+    
+      [8497] There's been a lot of non question posts recently. [8498] People,.. [8499] bots... [8500] Posting "helpful information" as threads. [8501] Not going to read one to see if it's just another one of them.
+[END R1751]
+
+[R1752 C 2026-04-27 parent=R1749 speaker=1]
+BODY:
+[8502] LOL No, this isn't AI-generated.  [8503] Yeah, I know "yadda yadda sounds like something an LLM would reply with yadda yadda".
+    
+      [8504] No, I'm Autistic, not AI.  [8505] Not sure if I should be offended or flattered you think it's an AI generated post though.
+[END R1752]
+
+[R1753 C 2026-04-27 parent=R1752 speaker=11]
+BODY:
+[8506] I didn't read it. [8507] Far too many words for what's probably a pretty basic question. [8508] As a fellow autistic... [8509] Fewer words is better.
+[END R1753]
+
+[R1754 C 2026-04-27 parent=UNSPECIFIED speaker=13]
+BODY:
+[8510] Basically the same answer that MS and Apple provide: pay someone to do it for you, or at least hold your hand through the process.  [8511] The good news is that they don't own what they provide.
+[END R1754]
+
+[R1755 C 2026-04-27 parent=UNSPECIFIED speaker=14]
+BODY:
+[8512] Give Linux Mint a try.
+[END R1755]
+
+[R1756 C 2026-04-27 parent=UNSPECIFIED speaker=15]
+BODY:
+[8513] For me, I started by moving to FOSS programs on windows: Krita, Blender, LibreOffice, and Firefox. [8514] That way I got to learn the available software rather than relearning both the apps and the OS at the same time.
+    
+      [8515] I didn't quite gel with ubuntu or derivatives like Mint or PopOS. [8516] Bazzite stuck for me in large part because the KDE desktop resembles windows enough to be intuitive, and the Bazaar flatpack hub having a great "app store" experience to find, install and update software. [8517] Having all the gaming elements like gamescope, steam, proton and the like baked in also helped significantly.
+    
+      [8518] I have had to learn the quirks of Atomic Fedora: I have an ubuntu distrobox on here for one app, and as a potential dev environment, but for my laptop, all the drivers were included, and it runs beautifully, so I haven't needed to "layer" packages aside from one KDE theme manager.
+    
+      [8519] In my case, the daily use aspects of Linux far outweighed the rough edges. [8520] No more accidentally hitting the "copilot" button, no accidental launching of Edge, no notifications requesting subscribe to more services from Microsoft and Lenovo.
+[END R1756]
+
+=== THREAD t3_1ebtki7 | root=R1545 ===
+
+[R1545 P 2024-07-25 parent=- speaker=1]
+TITLE: [7230] 45 days using Linux as daily driver - A Recap
+BODY:
+[7231] I dont know if this will be useful for anyone, but i finally made the switch to fully Linux daily driving, no dual booting, and made some big learnings that i'm gonna recap here. [7232] This is a tale of my experience, frustrations and surprises.
+    [7233] Choosing a distro.
+      [7234] This step was one of the hardest, i think, because i had to learn a ton of stuff from scratch. [7235] In order of distrohopping:
+    
+        
+      
+      [7236] Arch:  Started with Arch because i see it being used and recommended everywhere. [7237] Not sure if its due to a very vocal minority or not but i saw my Steam Deck runs Arch, so i thought this was a good entry point. [7238] Went to the Arch wiki, started reading the install process, and midway through the first page i remembered we are in the year of our lord 2024 and going through this process of manually installing everything through a terminal makes 0 sense on a practical way. [7239] 3 console commands later and after reading how to install Nvidia drivers and i was ready to drop it. [7240] BTW, i don't use arch. [7241] (Less than 2 hours)
+    
+    
+      
+      [7242] Ubuntu: Lets go to the most recommended one for newbies. [7243] Great installation process, rubbed me the wrong way one of the steps was " Check out Ubuntu Premium"  whatever it was called but it was an ad for the upper tier product. [7244] I understand Cannonical  needs to do this as they are a company that profits from Ubuntu, specially on the corporate and server stacks, but i don't know, rubbed the wrong way the fact that it was a step in install. [7245] Installing NVIDIA Drivers was easy as hell as there was an app for Third Party Drivers there where it downloaded and installed painlessly. [7246] Configuring it was perfectly fine. [7247] The need to try another one appeared when some apps i wanted/needed aren't in Snap Store, and i added support for Flatpack, and then i got some weirdo crashes updating apps later on. [7248] Up until that point the experience was amazing, recommended for everyone coming from scratch, and for 95% of what i did, didnt require the dreadful terminal. [7249] Overall I'd say i didn't like GNOME too much as there is a lot of stuff that isnt intuitive at all and it seems its made for Keyboard navigation instead of mouse navigation. [7250] Decided to move on because at that point in the process i wasn't willing to start figuring out crashes. [7251] If its not easy to setup and get my shit working, there are other alternatives. [7252] Better to try those, instead of fixing this one. [7253] (1 week)
+    
+    
+      
+      [7254] Mint: Everything good about Ubuntu is good in mint. [7255] By far my favorite install process, painless and quick. [7256] Cinnamon was lovely to use and navigate. [7257] Nvidia drivers installed through an app without problems. [7258] Flatpack had everything i needed and in less than 2 hours i was up and running with my app workflow and gamedev workflows separately. [7259] Steam ran well, but i had some issues with random black screens. [7260] The community didn't seem to agree on being Nvidia fault or Wayland's fault. [7261] Intrusive thoughts got the best of me here and i decided to test the other distros that are associated with big companies as those have "something to lose"  in the case something bad happens. [7262] Mint was great! [7263] But knowing its a fully independent team obviously doesn't inspire the same confidence as saying " This people making money are behind this". [7264] Might go back to Mint if experiences aren't as good. [7265] Also the whole relationship of Debian makes things, Ubuntu adds or remove things to Debian, Mint adds or remove things to Ubuntu is weird as hell. [7266] I know Mint Debian exists, but its not the default, so again, weird. [7267] Its like the Simpsons joke of "Plagio di Plagio". [7268] (1 week)
+    
+    
+      
+      [7269] Fedora: Trying Cinnamon in Mint was the nail in the coffin for GNOME, so on Fedora i downloaded the KDE Spin. [7270] Installation was OK except the partitioning tool is a HOT FUCKING MESS, i swear to god it took me solid 20 minutes to understand the HUD and flow of the tool. [7271] It also made a MESS on my motherboard boot menu, adding like 4 empty entries on the efi table and leaving empty pieces of Ubuntu (Mint?) behind.  [7272] No app for installing Nvidia drivers so i had to do some bullshit with the console to add some repositories and download the thing, unacceptable to be fair, but i soldiered on. [7273] Overall i liked it, KDE is phenomenal but there were a bunch of apps that were a bunch of bloat like games or whatnot. [7274] There is this one called QT6 D-Bus Viewer that i dont know what it does because it crashes as soon as i click it. [7275] Funny as hell. [7276] Either way, managed to get my dev pipeline up and running with everything i need, worked for like 4 days. [7277] Then i saw there was a new Nvidia driver available and again, terminal bullshit was needed so, lets hop. [7278] (1 week)
+    
+    
+      
+      [7279] Debian: Quickly checked how to install nvidia drivers, saw console commands, skipped it. [7280] Look nothing against the console but if Mint and Ubuntu can make a visual app that does it and works flawlessly, there is simply no excuse for the others to not have it. [7281] I read that at least in Debian its about the philosophy of not including closed source and whatnot, but it was honestly a pile of shit because i dont want a distro based on philosophical views, i want something i can daily drive, develop from, play games, etc. [7282] I don't agree with Windows philosophy in about everything they do but still, used it for most of my life because it just works. [7283] Hence, i want my linux distro to just work. [7284] ( 0 hours)
+    
+    
+      
+      [7285] openSUSE: HOME. [7286] This is it. [7287] Good installer, no problems with the efi table like Fedora, in fact it CLEANED the mess Fedora left behind. [7288] The installer tool allowed me to pick Desktop Environment which was mindblowing because here i was thinking you needed a full repackage to change those, nope, SUSE just asks you with a menu. [7289] It even has Cinnamon!!! [7290] Went with KDE, and it allowed me to change which packages of it to install or uninstall... [7291] by far the BEST installer and its not even fucking close. [7292] Overall standard experience with KDE. [7293] Talking about KDE btw, i think its shameless that 2024 neither KDE or GNOME have Fractional Scaling working like, what the actual hell. [7294] Had to use console to enable it as an experimental feature. [7295] For some reason this was enabled on Ubuntu but not in the others. [7296] I was already liking SUSE a lot, and then i discovered YAST. [7297] Ho-ly-fuck. [7298] The Mother of all GUIS. [7299] Wanna install Nvidia drivers? [7300] search Nvidia, click some checkmarks, install, done. [7301] Auto updates later, no problem. [7302] Wanna switch KDE to Cinnamon? [7303] to go Patterns, click on Cinnamon, install, done. [7304] This is basically windows control panel (the old one, the good one) on steroids. [7305] Painless Linux without terminal CAN BE DONE.
+    
+    
+      
+      [7306] So, as you can imagine, ive been on SUSE for the past 3 weeks. [7307] I know there is some rebranding shit going on and if they make a mess, MINT is my backup. [7308] Probably will try the Mint Debian if it comes to that. [7309] But unless the SUSE team absolutely screws this one up, this is it.
+    [7310] Desktop Environments
+      On the note of Desktop Environments, what i learned was basically:
+    
+        
+      
+      [7311] KDE: Windows from Aliexpress. [7312] Same language as windows, navigates great with a mouse. [7313] Familiar. [7314] Lots of apps have weird design languages, probably due to less restrictions on how to do stuff.
+    
+    
+      
+      [7315] GNOME: MacOS from TEMU. [7316] Navigation with keyboard is a priority. [7317] Prettier default apps. [7318] Doesnt allow you to customize certain things based on " Philosophy" . [7319] Sidenote, had a good exchange with someone here when i asked "How do i pin the dock to always be visible", and someone went "WELL AKSHUALLY its not a Dock first of all, its an activity bar, and why should it be always visible!??". [7320] My brother, if it barks, looks like a dog and walks like a dog...
+    
+    
+      
+      [7321] XFCE: tried it briefly with SUSE (thank you Yast). [7322] Windows 98 from Wish. [7323] Familiar but looks uninspired. [7324] Great resource management tho, probably good for poor old laptops.
+    
+    
+      
+      [7325] Cinnamon:  Windows from Ebay. [7326] Much more cohesive visual language than KDE but less customization overall and less default apps. [7327] What can i say, i liked it the most and if KDE ever bores me this is where i would go. [7328] Bothers me that it has a relatively small team behind it so long term support is nebulose but im new at all of this so what do i know.
+    
+    
+      [7329] APPS
+      Lots of discussion about AUR, Flatpack, SUSE Repos and whatnot. [7330] In the end, Flatpack is 100% the best experience for a new person. [7331] Biggest selection of stuff, stuff is usually in the latest version, lots of official releases from the devs, whats not to like. [7332] Honestly it feels that it should be the default for everyone but if i learned something up until this point, is that someone somewhere will dislike like this one pixel of the UI and that will be justification enough to spin their own package distribution method that somehow will be popular enough to appear on reddit threads.
+    [7333] Problems
+      I have a bunch of audio equipment. [7334] DACs, AMPs and whatnot. [7335] SOMEHOW, Linux has TERRIBLE audio control capabilities. [7336] Look for something as simple as " My dac is playing at 48khz, and it supports 192khz. [7337] In windows changing the sampling rate is 4 clicks." requires a mountain of crap like identifying if you have pipewire or pulseaudio and then navigating to weirdo directories to edit config files and whatnot. [7338] 0 visual tools whatsoever. [7339] Had to find like a git Repo and clone that and build it myself because someone made it into an app that works. [7340] Nightmare stuff.
+    
+      [7341] Then is Steam. [7342] Launching games works, the nvidia drivers work, proton works... [7343] except there is this fucking black screen issue that its like, from time to time, black frames will be inserted and the whole screen just flashes black for a microsecond and sometimes its just 1 and done, but sometimes its like a black frame jitter for a few seconds. [7344] Infuriating, 0 solutions that solve it permanently. [7345] Lots of mentions about Wayland and XORG and whatnot, but in the end i shouldnt care about those things, it should just work.
+    
+      [7346] Additionally, some games will just crash if i run them in Borderless Window configuration and i have something like a youtube video playing in the background.
+    
+      [7347] Mouse Feel. [7348] For some reason, no matter what settings combination i use, i cant 100% match the same mouse pointer speed and sensitivity as in windows. [7349] This isnt a big problem, but its annoying when hopping to my work PC, to have a difference that i cant seem to match.
+    
+      [7350] KWin Quick Tile Enhancements mimics what PowerToys FancyZones does in windows, but for some reason, it refuses to stay saved after every shutdown. [7351] Always have to redo the zones configurations and its annoying, specially because of the vertical monitor.
+    [7352] Conclusions
+        
+      
+      [7353] For 90% of the use cases, Linux is more than ready for a daily driver.
+    
+    
+      
+      [7354] There are way too many distros.
+    
+    
+      
+      [7355] If YAST can do it, so should the others with way more supporters and people running them.
+    
+    
+      
+      [7356] Steam and games works extremely well, until it doesnt.
+    
+    
+      
+      [7357] Solving bigger problems was easier than expected, instructions are often straightforward.
+    
+    
+      
+      [7358] Weird that OpenSUSE doesnt get recommended nearly enough as it should. [7359] Mint is correctly recommended. [7360] Fedora is over-recommended and it doesnt make sense if you have Nvidia gpu.
+    
+    
+      
+      [7361] People defending destkop environments are dramatically more rabid and easily will jump into defensive mode. [7362] Much more so than people defending distros. [7363] Weird.
+    
+    
+      
+      [7364] My wife did this experiment with me (she joined the past 2 weeks). [7365] She is a Mac user, and she loves Gnome (The Ubuntu variant). [7366] I was a windows user and i like Cinnamon or KDE. [7367] Makes perfect sense. [7368] We both felt that overall, both Gnome or KDE should put more effort into fixing stuff like Fractional Scaling or the FancyZones equivalent behavior. [7369] Windows 11 even includes it by default now.
+    
+    
+      
+      [7370] System Monitor not including temperature information by default makes me irrationally angry.
+    
+    
+      
+      [7371] Pipewire controls SUCK and i hope i can find a solution longterm because audio is a priority for me.
+    
+    
+      
+      [7372] Overall impressions are great and my system seems to perform much better as evidenced by a much lower power draw on idle and speedier compile times on bigger c++ projects.
+    
+    
+      
+      [7373] Im gonna stick with SUSE for the foreseeable future. [7374] Its kind of impressive how much you DONT really need windows if you are ok adapting this and that software pieces here and there. [7375] I miiiiiight dualboot windows if any gaming related stuff pops up but at least for my software and game dev pipelines, everything just works.
+[END R1545]
+
+[R1546 C 2024-07-26 parent=UNSPECIFIED speaker=2]
+BODY:
+[7376] A good portion of your problems were caused because you aren't willing to work through issues. [7377] You see that a distro requires you to put 3 words in the terminal and you install a different distro. [7378] Something doesn't work the way you want it, and instead of troubleshooting, you jump to another distro. [7379] Sure OpenSUSE works for now, but you'll eventually run into a problem. [7380] If you maintain this approach, you'll eventually run out of good distros and then you'll have much bigger problems than the Nvidia driver requiring 4 words to be entered into a terminal.
+    
+      [7381] You also seem to have brought other mentalities over from Windows:
+    
+        
+      
+      [7382] The terminal is not some archaic hold-over from DOS, it's a powerful tool that's been kept up to date. [7383] It's not only a good way of interacting with your system, but usually a preferred one. [7384] It's faster, more flexible, easy to automate and a hell of a lot easier to assist with remotely. [7385] I'd rather give you a command than write 3 pages on how to navigate the UI.
+    
+    
+      
+      [7386] With Linux you don't have a customer relationship because it's a community. [7387] You got it for free and you do whatever you want with it, but you don't get to make demands. [7388] Debian is developed by and for the Debian community, they're under no ubligation to make nvidia driver installations easier for you. [7389] If you want something to be improved, you can ask nicely, improve it yourself or donate to the developers.
+    
+    
+      
+      [7390] Linux distros are not all made for the lowest common denominator. [7391] Not every distro needs to be friendly towards new users. [7392] Arch is for people who want to build their system from the ground up. [7393] Fedora and Debian are for power users who want a minimal system with less maintenance. [7394] Gentoo is for those who not only want to control what packages they install, but what goes into each package.
+[END R1546]
+
+[R1547 C 2024-07-26 parent=R1546 speaker=1]
+BODY:
+[7395] Agree with most of what you said. [7396] What I said for example about arch, wasn't meant to be negative towards arch, it's just not for me. [7397] You say arch is for people who wants to build their systems from the ground up, and I am the furthest possible from that target. [7398] I want the most ready out the box feature complete system. [7399] Arch wasn't that, so I moved on, quickly. 
+    
+      [7400] As for the not willing to work through the issues, I think a key distinction to make there is which TYPE of issues. 
+    
+      [7401] There are many items that I'm willing to consider issues, or compromises, and will work my way through them, even if terminal is required. [7402] Installing and updating your graphics driver is akin to "the mouse fucking works" to me, its basic, its fundamental that it works. [7403] If a distro doesn't make that a 2 click operation or better yet, Automatic its not my use case, its not for me, so I move on quickly. [7404] The fact that Mint or Ubuntu can do it means there is other likely minded people that think the same way and built tools for exactly same purpose. 
+    
+      [7405] Distro hopping was exactly that, an exercise into finding the distro that has the people that think like I do, like I wanted and not the other way around. 
+    
+      [7406] I'm also not making any demands, but being loud about which my pain points where. [7407] As an operative system positioned in the LARGE minority, I would bet having such feedback is valuable, specially in the intention or sentiment is to capture a wider market. 
+    
+      [7408] Every distro I tried was recommended to me into a separate post where I was very clear about the extent of my knowledge of linux. [7409] If someone recommended debian and that's for power users then fuck them for recommending it.
+    
+      [7410] Also the terminal part, while true, and hey I have to deal with either git command line or perforce command line on a daily basis, I will also 99% of the time prefer a UI tool to do so. [7411] Because it's not only for me, its for the people I'm gonna have to teach or support or help about it. [7412] Younger generations that come with a different view of how interaction with software happen. [7413] Terminal is powerful, but it should be a last resort, not the default.
+[END R1547]
+
+[R1548 C 2024-07-26 parent=UNSPECIFIED speaker=3]
+BODY:
+[7414] Talking about KDE btw, i think its shameless that 2024 neither KDE or GNOME have Fractional Scaling working like, what the actual hell
+    
+    
+      [7415] Which version of Plasma are you using? [7416] It worked out of the box for me on Plasma 6, with Wayland and X11, on different distributions. [7417] My Kubuntu running 5.27 also applied it without issues I think, but on the computer where I use scaling I'm not quite sure if it's using X11 or Wayland.
+[END R1548]
+
+[R1549 C 2024-07-26 parent=R1548 speaker=1]
+BODY:
+[7418] Don't know when I installed them for the first time, whatever they came with out of the box 6 weeks ago. 
+    
+      [7419] Today it works well with Wayland but it has updated several times since and I already had the terminal commands at hand so not sure how it's out of the box today.
+[END R1549]
+
+[R1550 C 2024-07-26 parent=R1549 speaker=3]
+BODY:
+[7420] It was the same when I installed it several weeks ago, I don't think these are recent changes (they worked before installing updates). [7421] I don't think I used any terminal commands (and tbh would have not the faintest clue of how to do that without looking it up)
+[END R1550]
+
+[R1633 C 2024-07-26 parent=R1550 speaker=1]
+BODY:
+[7803] Wait which distro we talking about? [7804] Because it was Debian or Fedora that didnt have that Working, Ubuntu and Mint did as well as SUSE but under KDE not in Gnome
+[END R1633]
+
+=== THREAD t3_1g0pz61 | root=R1313 ===
+
+[R1313 P 2024-10-10 parent=- speaker=1]
+TITLE: [6269] Exactly 1 year ago today. [6270] I started using Linux exclusively. [6271] These are my thoughts. 
+BODY:
+[6272] Exactly 1 year ago, on October 10th 2023, I decided to start using Linux as my daily driver.
+    
+      [6273] Some background about me:
+    
+      [6274] I had made previous attempts for many years but just couldn’t make it stick because I had always dual-booted and ignored the install. [6275] I'm a fairly technical person who wasn't too scared to use a terminal but I was clearly a novice when it came to Linux in general. [6276] This time around I decided to go full boar and really jump in head first. [6277] I pulled my old SSD out and had bought another to exclusively use Linux on. [6278] I decided to go with Pop!_OS since this was fresh off the heels of the LTT Linux Challenge. [6279] I knew I was probably going to distro hop, so I was prepared to do so. [6280] And I did.
+    
+      [6281] First 3 Months (Pop!_OS Arc):
+    
+      [6282] The first 3 months where kind of all over the place. [6283] I was fairly overwhelmed and realized pretty quickly I did not like using the Cosmic Desktop. [6284] I went ahead and installed KDE Plasma since I was coming from windows. [6285] I was still getting comfortable with the terminal, trying to understand when to use the pop shop over installing an app from the internet, etc. [6286] This was when I really started learning all the differences between Desktop environments, Distros, Packages, and just everything. [6287] Pretty quickly everything just felt jank and not optimized. [6288] I was doing something wrong but I wasn't really sure. [6289] I decided to start from scratch and installed Fedora.
+    
+      [6290] 6 Months in (The Fedora Arc):
+    
+      [6291] Fedora seemed like a good fit because I had a fairly newish system at the time and it had consistent updates. [6292] It also had a KDE Plasma install which was what I wanted to continue using. [6293] It was a little tricky at first because of how you needed to install additional packages that aren't included in the base install but I was able to slog through it. [6294] Once everything was installed I felt mostly comfortable using the system on a day-to-day basis. [6295] And this felt so much better. [6296] Everything was responsive, It didn't feel jank, and most importantly it felt stable and sturdy. [6297] This was when I started customizing my DE to make it look and feel just the way I like it. [6298] Holy shit can you go down a rabbit hole customizing, I loved it. [6299] This was also about the time gaming started to feel less like a pain and made more sense how to makes changes to certain games to work properly. [6300] It wasn't perfect but It started to make sense.
+    
+      [6301] 9 Months in (The Bazzite Arc):
+    
+      [6302] At this point I was feeling mostly comfortable in my system and using it. [6303] My DE looked and felt awesome, Discord worked with no issues, my media apps worked with no issues, and games played with mostly no issues. [6304] Except Halo Infinite, my favorite game. [6305] I still don't know why this game gives me so many issues. [6306] After some updates it works with very minor issues. [6307] Other times it refuses to work. [6308] Even after tinkering with Proton and ProtonGE, switching to Wayland, the whole shabang. [6309] Nothing seems to work but other times there is no issues. [6310] That's when I found out about Bazzite which at the time their website proudly showcases Halo Infinite playing with minimal issues. [6311] It checked a lot of boxes for me. [6312] It was a gaming first distro. [6313] It was based on Fedora Silverblue and had a KDE option. [6314] It felt like a no brainer. [6315] But once I had it installed I had so many issues. [6316] No Idea what happened but everything felt jank and studdery. [6317] Some apps would not open, some games that I knew worked before would crash the whole system. [6318] I had nothing but issues. [6319] I was pissed and annoyed. [6320] I had spend a week redownloading it and trying to make it work but I kept having the same issues. [6321] I decided this wasn't going to work and decided to go back to Fedora.
+    
+      [6322] 12 Months in (Today):
+    
+      [6323] Fedora with KDE is where I am now and I love it. [6324] Everything looks and feels awesome. [6325] I have a much better understanding of linux in general. [6326] Halo Infinite is having less issues but still can be a pain in the ass. [6327] I'm happy I switched. [6328] I have no reason to switch to Windows and I plan to stay with Linux. [6329] I wouldn't say its general public ready but damn it's getting close.
+[END R1313]
+
+[R1314 C 2024-10-10 parent=UNSPECIFIED speaker=2]
+BODY:
+[6330] I’m glad you stuck with it, that’s why Linux now has 5 in every 100 installs and increasing. [6331] As for not public ready, I don’t think that’s accurate. [6332] Ive transitioned a fair few businesses to Linux desktops and most stuck with it for all the right reasons. [6333] It will come to more in time.
+[END R1314]
+
+[R1315 C 2024-10-11 parent=R1314 speaker=3]
+BODY:
+[6334] One of the main reasons people (or normies if you will) don't like Linux is because "it's not like Windows." True story.  [6335] They are so used to Windows they cannot or will not give it a go.  [6336] That is despite the fact they will put up with all the confusing and irritating changes from one Windows version to the next.  [6337] This fact has not changed in 20 years and it will not change in the next 20 years either.  [6338] You put a Linux machine in front of the average person and they notice straight away that it's not the same as they are used to, something not quite right, "oh  it's not Windows, I will not use this weird stuff, where did you get it, the bargain basement?"  Immediately perceived as fake knock off gear, fully unaware of what they are looking at.  [6339] Microsoft have done very well to instill their branding into people's minds.  [6340] People who find Linux tend to be people with inquisitive or technical minds, makers, hobbyists, developers and the like.  [6341] It's like one of the World's best kept secrets.
+[END R1315]
+
+[R1316 C 2024-10-11 parent=R1315 speaker=2]
+BODY:
+[6342] And it only takes one open-minded business owner to have one Linux desktop for a month with mint or zorin or even Ubuntu and the performance alone usually wins the race. [6343] Its faster, nicer and very much like windows. [6344] Everything works mostly the same for the average joe. [6345] In most companies these days they want email, a browser and some access to files. [6346] Linux can talk to windows shares, and windows can talk to Linux shares. [6347] OpenOffice, StarOffice, LibraOffice are all good contenders, but actually we're finding most want to stick with O365 or NextCloud. [6348] Linux and Mac play nice, so its even easier to blend Linux into mac houses at a fraction of the cost. [6349] The opportunities are there if solution providers can be bothered (and have the experience).
+    
+      [6350] Having done this for some time, I can tell you that one reason solution providers are thinking twice about this, is that the support is so much less than comparable windows solutions. [6351] Windows is a constant stream of support issues, and companies are charged for that, the ones we put Linux into rarely have support issues and generate far less support revenue.
+    
+      [6352] With windows not supporting older hardware, and windows 12 allegedly being even more restrictive, Linux will have an ever increasing pool of opportunities especially in the small/SME market.
+    
+      [6353] Anyway, that's just my opinion, been doing this for 30 years and promote Linux into any business who will consider it.
+[END R1316]
+
+[R1317 C 2024-10-11 parent=R1314 speaker=4]
+BODY:
+[6354] Eh, I like Linux but it's definitely not something I'd ever recommend to laypeople still outside of vendor-supported hardware like the Steam Deck.
+    
+      [6355] Don't get me wrong, I'd love for it to be more approachable but even major distros frequently require significant terminal and deep system knowledge to fix issues, especially if you want to use Wayland (which is necessary to support modern display features).
+    
+      [6356] And you'll still run into headaches with common software - e.g. [6357] Discord still doesn't stream properly under Wayland, and while you can workaround that with Webcord or browser, these are workarounds at best and limit the stream quality.
+[END R1317]
+
+[R1318 C 2024-10-12 parent=R1314 speaker=5]
+BODY:
+[6358] Ive transitioned a fair few businesses
+    
+    
+      [6359] You can't just say you transitioned businesses and skip explaining how you did it! [6360] Jokes aside I am envious of you, could you share some tips & tricks?
+[END R1318]
+
+[R1319 C 2024-10-12 parent=R1318 speaker=2]
+BODY:
+[6361] Yes of course. [6362] Very often businesses are faced with upgrade time, maybe they are running 7 and need 10 or 10 and need 11, or maybe they have older hardware that coughs at windows 11. [6363] Present the options, pay $$$ for new hardware and new licenses OR try this for a month, free of charge. [6364] Give it a month and answer a few calls about how to this and that, and the game is won. [6365] 🏆 then deploy Linux, migrate stuff over and kiss goodbye to your lucrative Microsoft maintenance. [6366] This can’t work everywhere, you need a business that uses email, and office stuff and browsers. [6367] If they have native stuff that only runs on windows then it’s a hard sell. [6368] Give it a try and you’d be surprised how receptive businesses are, ultimately they don’t have any loyalty, they just need the shit to work, and Linux delivers.
+[END R1319]
+
+[R1320 C 2024-10-10 parent=UNSPECIFIED speaker=6]
+BODY:
+[6369] I have been using Linux for over 15 years now. [6370] The only thing that held me back from not having a windows partition, was gaming. [6371] Valve made this impediment go away and I'm full time Linux now.
+[END R1320]
+
+[R1321 C 2024-10-10 parent=R1320 speaker=7]
+BODY:
+[6372] almost the same. [6373] I used to have dual boot for some games, but over the past 5 years I booted it less and less until now it's in a VM and I don't use it for gaming. [6374] I just boot it when I need to check some C++ code on Visual Studio/Windows.
+[END R1321]
+
+[R1322 C 2024-10-11 parent=R1320 speaker=8]
+BODY:
+[6375] Yeah, there are a few games that don't work on linux whatsoever though. [6376] Destiny 2, for example, goes out of its way to ban Proton use, and some games that have "companion apps"/mods don't play nicely on Linux, tanking the framerate and generally causing system instability.
+    
+      [6377] For example, I used HunterPie with Monster Hunter World to keep track of my ancient tree/hub maintenance stuff, and that works very poorly with Proton.
+    
+      [6378] It definitely isn't a panacea.
+[END R1322]
+
+[R1323 C 2024-10-10 parent=UNSPECIFIED speaker=9]
+BODY:
+[6379] I had made previous attempts for many years but just couldn’t make it stick because I had always dual-booted and ignored the install.
+    
+    
+      [6380] This was me except in a time when disk space was much more limited. [6381] I kept deleting my Linux install until I spend time setting up Gentoo. [6382] At that point sunk cost fallacy led me to deleting windows. [6383] Been on Linux ever since.
+    
+      [6384] Although I couldn't enjoy KDE. [6385] I'm still on GNOME (from GNOME 2).
+[END R1323]
+
+[R1324 C 2024-10-10 parent=UNSPECIFIED speaker=10]
+BODY:
+[6386] do you have an nvidia card? [6387] what do you recommend for gaming out of fedora and pop os on average ?
+[END R1324]
+
+[R1325 C 2024-10-10 parent=UNSPECIFIED speaker=11]
+BODY:
+[6388] I'm kinda glad to hear you went from fedora to bazzite and then back to it. [6389] I was considering fedora but then got convinced to go with bazzite instead and had nothing but issues. [6390] My next step is just plain simple fedora since it seems to tick all boxes for me
+[END R1325]
+
+[R1326 C 2024-10-10 parent=UNSPECIFIED speaker=12]
+BODY:
+[6391] My biggest issue with switching is still software support. [6392] Most of my heavily used apps I can find a substitute for. [6393] However some, like fusion 360 don't have a comparable offering.
+[END R1326]
+
+[R1327 C 2024-10-11 parent=R1326 speaker=13]
+BODY:
+[6394] There is a way to get fusion running on Linux but it is quite tricky and works so-so. [6395] I switched to FreeCAD instead but I wasn't very invested in Fusion so for me it was easy.
+[END R1327]
+
+[R1328 C 2024-10-10 parent=UNSPECIFIED speaker=14]
+BODY:
+[6396] I've used ubuntu for 9ish months now, no ragrets
+[END R1328]
+
+[R1329 C 2024-10-10 parent=UNSPECIFIED speaker=15]
+BODY:
+[6397] It's about the same for me. [6398] Two decades of using Windows and playing with Linux off and on. [6399] I finally fully switched last year. [6400] Generally the user experience isn't much better on Linux; OS choice these days kind of sucks. [6401] Windows has the ecosystem of software but MS/Windows controls you; Linux is the opposite. [6402] Windows and Apple's OSs are more tyrannical and Linux is more anarchic so you have so many more people going so many more directions. [6403] I think the latter benefit of choice and control is worth so much more despite some negatives.
+[END R1329]
+
+[R1330 C 2024-10-10 parent=UNSPECIFIED speaker=16]
+BODY:
+[6404] Soon I'm going to buy a new computer and to replace my old Laptop of 8 years. [6405] I want to make the switch to Linux to not install that garbage of Windows 11 since Windows 10 the support soon ends.
+    
+      [6406] I'm planning to go with Linux Mint and I am not sure if is the right choice to start with.
+    
+      [6407] I'm also a technical person but I barely touched Linux environment in the past, I just installed the OS, software, few commands and that's is.
+[END R1330]
+
+[R1331 C 2024-10-11 parent=R1330 speaker=17]
+BODY:
+[6408] I switched to Linux in the summer last year but before I did, I started doing my own research for the appropriate distro that would fit my needs. [6409] A friend of mine recommended Fedora and so I wanted to make sure that every software I was using was either available or there was an alternative one. [6410] I also joined Fedora's discord server and I was reading articles/watching videos about how to install, things to do after installation and generally observing what issues people had with the distro itself, or when upgraded to a newest version.
+    
+      [6411] That was until I watched a video about openSUSE Tumbleweed while looking for more options and I fell in love with it - it became my daily driver and still is! [6412] I repeated the same process, a research about TW and I was prepared when the new computer arrived. [6413] I installed it and chose KDE as my DE, it only took me a day to get used to it. [6414] I still check often the openSUSE discord server, the reddit and their forum/mailing list and I was searching a lot about any customization or things I wanted to do. [6415] It is a great way to learn new things and get used to them eventually so no worries about that.
+    
+      [6416] Last, keep in mind that a distro might work well for some people but not for some others, hardware or other reasons so start with a distro you like and you proceed accordingly. [6417] Good luck.
+[END R1331]
+
+[R1332 C 2024-10-11 parent=UNSPECIFIED speaker=18]
+BODY:
+[6418] I started with Debian and Ubuntu flavours, then tried Fedora and have never looked back, all my systems Desktop, backups and snapshots, replication, router with iptables are all Fedora based now.
+[END R1332]
+
+[R1333 C 2024-10-11 parent=UNSPECIFIED speaker=3]
+BODY:
+[6419] Once you get over the initial learning curve, you will find it hard to go back to Windows or Mac.  [6420] Everything is so much more streamlined and lightweight in Linux.  [6421] I went for the Xubuntu minimal install and just sudo apt install whenever it comes to the time when I will need it.  [6422] Linux keeps a record of everything you install and when you did it. [6423] You can copy this to a fresh install if you need to, there are ways to do that.  [6424] Just switched to Xubuntu permanently a couple of weeks ago because Windows 11 was making me pull my hair out.  [6425] I already got over the learning curve of Linux 20+ years ago having used Red Hat, Fedora and Ubuntu back then for years, until about 2012 when I switched to Mac.  [6426] I've gone full circle now and decided on Xubuntu 24.04, I like the lightweight Xfce desktop because it's snappy, customisable and simple. [6427] I've used KDE but I think at this moment I just don't need all those options.  [6428] I hate gnome.
+    
+      [6429] One thing I would suggest if you're new to Linux is grab a generic book on Linux command line and run through it.  [6430] I've got one from the local library just to refresh on it and it doesn't take long to skim through, just to remind me of the power it has and all the stuff you can do.  [6431] Subscribe to Linux Format magazine.
+    
+      [6432] Secondly, don't use app stores and things like that.  [6433] I stick to using the apt command for installing everything I need.  [6434] In Fedora it's the yum command.  [6435] You can use "apt search" anything stuff you need, or apt show to tell you info on a package and then install to install it.  [6436] 99% of what I need, I have found using apt, including ham radio stuff which is pretty esoteric but well covered in the Xubuntu repositories.  [6437] I never have to use an app store or download from web sites, it's almost always available in the apt repositories if it is compatible with your distro.   [6438] In the case of Fedora, we are talking about the yum command instead of apt.
+    
+      [6439] Another thing I have done is do a full Xubuntu minimal install on a 512GB Kingston Data Traveller USB drive.  [6440] Yes, this is possible!  [6441] You can use an initial USB stick for the installer to then install on your 512GB USB drive. [6442] Or... [6443] if you know how, you may configure grub to load the installer entirely into RAM and then just use the one USB drive, overwriting the installer on the drive with your full install.  [6444] Numerous YouTube videos on both methods.  [6445] The reason I did this was because the PC does not technically belong to me. [6446] It's a corporate machine on a long term loan, so I really did not want to be erasing the Windows OS.  [6447] I can boot from this USB drive and do everything I want to do in Xubuntu. [6448] Theoretically I should be able to boot this USB drive on any x86 machine and it should still work, but I haven't tried that yet.
+    
+      [6449] Stick with Linux, use the apt or yum installer system.  [6450] Don't use downloads from websites which can be a headache, especially when you are compiling from source, unless you really cannot find it in the repositories, which will be <1% of use cases when you are not a dev.  [6451] You will never need to go back to Windows and you will discover so much freedom in using Linux! [6452] Even NordVPN and Vine VNC server were a doddle to set up.
+    
+      [6453] Windows and Mac are out of my life now.   [6454] I even replaced my Mac Book with a Raspberry Pi because the only things I was using it for (ham radio applications) can be done faster and more reliably with a Raspberry Pi.  [6455] Linux gives you so much freedom and power that is only drip fed to or pay walled from the regular Windows or Mac user.
+    
+      [6456] Linux is one of the World's best kept secrets.
+[END R1333]
+
+[R1334 C 2024-10-10 parent=UNSPECIFIED speaker=19]
+BODY:
+[6457] I would gladly switch to Linux but there is no Siemens Simatic Step 7 and Photoshop/Lightroom :(
+[END R1334]
+
+[R1335 C 2024-10-10 parent=R1334 speaker=20]
+BODY:
+[6458] Not sure what the Siemens software is but Lightroom was the reason I hung on to Windows for so long, and I found a very suitable replacement in Darktable, FWIW
+[END R1335]
+
+[R1336 C 2024-10-10 parent=UNSPECIFIED speaker=21]
+BODY:
+[6459] innate enjoy money wasteful fall unique label march sloppy file
+    
+      [6460] This post was mass deleted and anonymized with Redact
+https://redact.dev/home
+[END R1336]
+
+=== THREAD t3_1ygeiw7 | root=R2459 ===
+
+[R2459 P 2026-12-09 parent=- speaker=1]
+TITLE: [11736] I am overwhelmed with so many options of Linux
+BODY:
+[11737] Update:
+    
+      [11738] -----------------------------------------------------------
+    
+      [11739] Third Edit (the next day),
+    
+      [11740] Thank you all you mf-noobs! [11741] you rock! [11742] mmmm you are Based!
+    
+      [11743] I installed Fedora Plasma. [11744] Installation was not painless, a couple nvidia drivers issues which got resolved real quick compared to 20 years ago!! [11745] the GUI looks very polished. [11746] I have the whole day to install and check stuff, will update this third edit later with the software I install today or over the next few days (if any interest, I am the NEWEST noob here!!).
+    
+      [11747] Linux, ProtonVPN, ProtonMail, Pipeline (youtube)
+    
+      [11748] -----------------------------------------------------------
+    
+      [11749] Second Edit,
+    
+      [11750] I Installed Fedora Plasma, then I updated the system, and add a few apps and restarted, installation was done, restarted and the screen is black. [11751] If I move the mouse top left, then I can see Desktop1 and I have the option to add more desktops, but there is nothing in the desktop, just black. [11752] I can do search, but I do not know how to bring the normal desktop interface....  [11753] I right click the mouse and nothing, only the search function works.
+    
+      [11754] -----------------------------------------------------------
+    
+      [11755] First Edit:
+    
+      [11756] Talking about being overwhelmed, thank you for this community. [11757] I do not know any of you but woah! [11758] help is here!!  [11759] this is amazing, congrats for your community, this is all you you you guys!!   [11760] I am reading all comments and I am looking forward to leaving microsoft for good and staying with linux.  [11761] Thank you!!
+    
+      [11762] -----------------------------------------------------------
+    
+      [11763] Original post:
+    
+      [11764] Hi, I just need a tip or direction. [11765] I just want from Linux:
+    
+        
+      
+      [11766] privacy in general and specifically from Meta, Microsoft and Google.
+    
+    
+      
+      [11767] video editing
+    
+    
+      
+      [11768] steam video games
+    
+    
+      
+      [11769] end of subscriptions if possible (I just quit adobe after 6 years!!)
+    
+    
+      
+      [11770] I also pay BitDefender in Windows and it is $$ to me. [11771] I think Linux is better with this? [11772] Do we pay for security in Linux?
+    
+    
+      
+      [11773] I am not a developer so I do not need the latest  thing but rather stable and user firendly.
+    
+      [11774] I do get along installing new sw, i dont need help with that, just a quick tip for my basic points. [11775] ]
+    
+      [11776] thanks!!
+[END R2459]
+
+[R2460 C 2026-12-09 parent=UNSPECIFIED speaker=2]
+BODY:
+[11777] Reply to second edit: Unfortunately, there are a number of different things that could be wrong with your install, so I can't tell you exactly what to do. [11778] You will be able to find more help with an exact description of your hardware (graphics card and monitor are the most important parts in this case), specific descriptions of what you installed and how, and any error messages you might see on startup.
+[END R2460]
+
+[R2461 C 2026-12-10 parent=R2460 speaker=1]
+BODY:
+[11779] i used deepseek, the issues I got are known regarding nvidia drivers. [11780] It was basically me doing 3 steps one after the other instead of doing step 1, restarting, then steps 2 and 3...
+    
+      [11781] of course, the issue was ME, but it got resolved overnight.
+[END R2461]
+
+[R2462 C 2026-12-09 parent=UNSPECIFIED speaker=3]
+BODY:
+[11782] Fedora is a great option for you. [11783] You will find it modern, robust, capable of handling all of that.
+    
+      [11784] No you don’t pay for security on Linux.
+[END R2462]
+
+[R2463 C 2026-12-09 parent=UNSPECIFIED speaker=4]
+BODY:
+[11785] Whenever people are overwhelmed with choosing their first Linux distro, I always recommend going with Linux Mint simply because anything that I've thrown at it, it's been able to do. [11786] And believe be when I say my interests are all over the place. [11787] You can always change to a different Linux distro at any time later on whenever you feel that you've chosen one.
+[END R2463]
+
+[R2464 C 2026-12-09 parent=UNSPECIFIED speaker=5]
+BODY:
+[11788] Using linux doesn't make you any more private. [11789] All your accounts and information still exists, only your OS tracks you less.
+    
+    
+      
+      [11790] N/A
+    
+    
+      
+      [11791] Steam works fine, some games block proton though.
+    
+    
+      
+      [11792] Has nothing to do with Linux, it's up to you to decide what you use.
+    
+    
+      
+      [11793] You never had to pay for security. [11794] Paid options for antiviruses don't really exist on linux. [11795] You have to be careful about your own security. [11796] Linux has less malware but that doesn't mean it doesn't exist.
+[END R2464]
+
+[R2465 C 2026-12-09 parent=UNSPECIFIED speaker=6]
+BODY:
+[11797] Fedora KDE.
+    
+      [11798] games great, Davinci resolve works great, etc. [11799] etc. [11800] perfect distro.
+[END R2465]
+
+[R2466 C 2026-12-09 parent=R2465 speaker=7]
+BODY:
+[11801] Fedora KDE has become my default for "I just want something that gets out of my way and works"
+[END R2466]
+
+[R2467 C 2026-12-09 parent=UNSPECIFIED speaker=8]
+BODY:
+[11802] Firefox, duckduckgo. [11803] There's other specifications that can be made, but switching to Linux will remove a lot of window spying and burden
+    
+    
+      
+      [11804] kdenlive. [11805] I use it a lot, it's great
+    
+    
+      
+      [11806] steam works amazingly. [11807] Gaming has come a long way, especially because of steam and their work in proton (it's software that makes most windows games work on Linux.). [11808] Worth a Google, great stuff
+    
+    
+      
+      [11809] no subscriptions usually, unless you want a specific service that offers it. [11810] But Linux has many alternative programs to most paid for ones
+    
+    
+      
+      [11811] no. [11812] FOSS all day long
+    
+    
+      
+      [11813] I use Debian, with a basic gnome install, and I feel like I got everything I need. [11814] And if not, I just find and install it. [11815] Been happy with it for about over 5 years now
+[END R2467]
+
+[R2468 C 2026-12-09 parent=UNSPECIFIED speaker=9]
+BODY:
+[11816] I was overwhelmed too. [11817] Someone recommended I start by trying out Linux Mint. [11818] Five years later, I'm still running it and now uave it on all my computers and laptops. [11819] Fedora is good too! [11820] Everyone has a suggestion or opinion but ultimately it's what you're happy with. [11821] I just wanted to mention Linux Mint because I absolutely love it.
+[END R2468]
+
+[R2469 C 2026-12-09 parent=UNSPECIFIED speaker=10]
+BODY:
+[11822] What video editor do you use?
+[END R2469]
+
+[R2470 C 2026-12-09 parent=R2469 speaker=1]
+BODY:
+[11823] I just quit Adobe Premier. [11824] Will learn a new one.
+[END R2470]
+
+[R2471 C 2026-12-10 parent=UNSPECIFIED speaker=11]
+BODY:
+[11825] What kind of GPU do you have?
+[END R2471]
+
+[R2472 C 2026-12-10 parent=R2471 speaker=1]
+BODY:
+[11826] GeForce RT 4080 super
+[END R2472]
+
+[R2473 C 2026-12-09 parent=UNSPECIFIED speaker=12]
+BODY:
+[11827] I would say fedora for Desktop enviroment KDE or Gnome u can install both at the same time and try them out.
+    
+      [11828] For video editing davinci tho it can be a pain on run on linux as far i know but there are YT vidoes explain it. [11829] So might take u some time to get it running.
+    
+      [11830] U don't need a anti virus on linux distros don't come with one u could install clamAV with clamUI so u have a interface.
+    
+      [11831] ProtonVPN is great if u whant VPN tho.
+[END R2473]
+
+[R2474 C 2026-12-09 parent=UNSPECIFIED speaker=13]
+BODY:
+[11832] I had the same problem as you with Fedora KDE; I was really looking forward to using it, but I ended up feeling frustrated. [11833] My journey went like this: I started with Ubuntu and liked it, then moved on to Linux Mint and loved it. [11834] After that, I tried openSUSE, then went back to Linux Mint, then tried Kubuntu, returned to Linux Mint again, tried Zorin OS, went back to Linux Mint once more, and finally tried Fedora KDE—where I ran into that issue—so I returned to Linux Mint. [11835] I’m not sure what it is, but nothing ever goes wrong in Mint. [11836] My recommendation: give it a try.
+[END R2474]
+
+[R2475 C 2026-12-09 parent=UNSPECIFIED speaker=14]
+BODY:
+[11837] At the end of the day pretty much every major modern desktop distro can fairly easily do all of these things, all you'll get here is people recommending their personal favourites. [11838] They're all valid answers.
+    
+      [11839] Linux Mint is my recommendation, it's designed to be easy and out of the box and is very popular so plenty of guides and tutorials are online.
+    
+      [11840] For your points 4 and 5:
+    
+      [11841] Subscriptions aren't really that affected by Linux. [11842] There is some overlap between the Linux community and open-source/freeware communities, but there are free alternatives to most things on every OS. [11843] There are also premium services on Linux. [11844] That's more down to the software developers themselves.
+    
+      [11845] Number 5 yes, Linux is significantly more secure and you're unlikely to need a dedicated premium antivirus with normal use.
+    
+      [11846] To be honest, premium antiviruses are a bit of a scam for everyone. [11847] Even Windows Defender is acceptable to protect most people (from viruses, not privacy concerns).
+[END R2475]
+
+[R2476 C 2026-12-09 parent=UNSPECIFIED speaker=15]
+BODY:
+[11848] The answer is usually Fedora's KDE flavor. [11849] It's the best balance between getting you timely updates and stability. [11850] It handles Steam very well, you've got access to most video editing tools, your engagement with Facebook/Microsoft/Google/Apple is as limited as you want it, and it has built-in encryption by default.
+    
+      [11851] You do not need an antivirus on Linux. [11852] This is mostly because the exploits of interest are less about tricking a human operator into interacting with a hostile package and more about hijacking your software with bad inputs. [11853] A lot of them do not work well on desktop installations.
+    
+      [11854] Once you're in, DO NOT DOWNLOAD SOFTWARE FROM WEBSITES. [11855] Use the Software Center. [11856] This is the preferred distribution mechanism for basically everything.
+[END R2476]
+
+[R2477 C 2026-12-09 parent=UNSPECIFIED speaker=16]
+BODY:
+[11857] 3. [11858] Do you mean stream linux games to the internet or stream video games from a Windows PC to your Linux PC?
+    
+      [11859] 5. [11860] Linux is not as permissive as Windows by default so there is not as much risk. [11861] Microsoft Defender does exist for Linux endpoints too (wow, it's even in the AUR). [11862] Clam AV for virus scanning. [11863] They are both free.
+[END R2477]
+
+[R2478 C 2026-12-09 parent=R2477 speaker=1]
+BODY:
+[11864] i have no interest in streaming, i just play.
+[END R2478]
+
+[R2479 C 2026-12-09 parent=R2477 speaker=17]
+BODY:
+[11865] It's “Steam”, a platform for video games, not “stream”.
+[END R2479]
+
+[R2480 C 2026-12-09 parent=UNSPECIFIED speaker=18]
+BODY:
+[11866] My personal recommendation is Nobara KDE or Bazzite KDE.
+    
+      [11867] I've tried a LOT of different distros and flavors over the years and these two are the ones I have had the best time with, from a support standpoint and ease of use standpoint. [11868] They both satisfy your 1-4 points. [11869] Your #5 I will leave to someone more knowledgeable than me.
+    
+      [11870] These both are "gaming distros" so they have all the niche gaming stuff that does help from time to time. [11871] I personally decided that the convenience of having that done by someone smarter than me is better than a base distro and then doing it all myself.
+    
+      [11872] Obviously it's always subjective but after hopping around for years, trying anything from Ubuntu Cinnamon to EndeavourOS, those two are the best I've used for daily use.
+[END R2480]
+
+[R2481 C 2026-12-09 parent=UNSPECIFIED speaker=19]
+BODY:
+[11873] Distros are 99% the same, Just start with a common one like Ubuntu or Mint and you are good.
+[END R2481]
+
+[R2482 C 2026-12-09 parent=UNSPECIFIED speaker=20]
+BODY:
+[11874] Windows is fine with the included FREE Defender. [11875] Don't pay for s$$ty 3rd party tools.
+    
+      [11876] Bazzite offers the same, but with more focus on gaming (optional handheld gaming mode, gaming-optimized kernel, and added tools and drivers specific to gaming)
+    
+      [11877] Including:
+    
+        
+      
+      [11878] modern packages and Kernel (based on Fedora)
+    
+    
+      
+      [11879] All drivers, codecs etc. [11880] is already included (unlike Fedora or Fedora Kionite/Silverblue)
+    
+    
+      
+      [11881] KDE Plasma DE (Desktop Environment) is similar to W11. [11882] KDE also supports fractional scaling, mixed refresh rate monitors and VRR.
+    
+    
+      
+      [11883] Atomic updates and flatpaks are extremely stable. [11884] Snapshots are set up – no tinkering required
+    
+    
+      
+      [11885] Containers are set up for the odd non-Flatpak app
+    
+    
+      
+      [11886] Developer tools included (VS Code, Docker and Virtual Machine Manager etc.)
+    
+    
+      
+      [11887] These image-based (aka immutable) OS are extremely reliable and robust. [11888] For 95% of users they are the best option. [11889] If you are in need to tinker and DIY, use a traditional mutable distro.
+[11890] https://bazzite.gg/
+[END R2482]
+
+[R2483 C 2026-12-09 parent=UNSPECIFIED speaker=21]
+BODY:
+[11891] Ask yourself if you’re willing to switch your brain to a learning / search engining mode.  [11892] If “yes”, then I say it might be worth giving Linux a shot.  [11893] If you aren’t, then stick with Windows and that’s totally fine just don’t use Meta and Google products.  [11894] As for Microsoft, well theres that other OS that’s a fruit.
+[END R2483]
+
+[R2484 C 2026-12-09 parent=UNSPECIFIED speaker=22]
+BODY:
+[11895] In reality any distribution works, as they do not differ on what they do. [11896] Simply install the programs you want for it, and you are done. [11897] The difference between distros is more about what comes preinstalled vs. [11898] what you need to install yourself, how long you need to wait to get an update with the latest software, and other nuances.
+    
+      [11899] While at it, let me tackle your points.
+    [11900] 1
+      Linux-based OSes are developed on the open and by non-profit organizations, so they don't have anything to gain by selling your data, and backdoors cannot be put in place as all the blueprints are open. [11901] While projects sometimes get funds from big tech companies, they do not have any interference, and everything done with their support gets checked.
+    
+      [11902] This is software by the people for the people, not software as a product to be sold to the masses.
+    
+      [11903] Some hackers tried to do that couple years ago, but non only they needed to pull a very complicated and long operation, they got caught even when they sneaked the backdoor very well. [11904] (look up the XZ incident if you want details).
+    
+      [11905] That being said, as soon as you login with your facebook, gmail and outlook accounts, you are a bit screwed, as the login uses cookies that can also be used to track you. [11906] One thing you can make to mitigate that is to use Firefox, put it's privacy filters to the top, and use the Multi-Account Containers extension, which enables you to put tabs and websites in separate profiles. [11907] That way websites only see what other stuff you open on the same profile. [11908] https://addons.mozilla.org/es-MX/firefox/addon/multi-account-containers/
+    2
+      As I said, there is no such thing as a distro specifically for video editing, nor a distro that cannot do it. [11909] Simply install a video editor and you are good to go.
+    
+      [11910] Our champ over here is KDEnlive, but there is also OpenShot and ShotCut. [11911] While not open source, DaVinci Resolve has a Linux version.
+    [11912] 3
+      Simply install the Steam client and hit the green play button. [11913] Steam comes with Proton, which enables you to play the vast majority of Windows-only games on Linux. [11914] Keep in mind that there are some games that may require some fiddling or don't run at all no matter what you do. [11915] https://www.protondb.com/ is a site where you can check all of that.
+    [11916] 4
+      Here in the Linux world it is extremely rare to see subscription services. [11917] The few that you can see are for enterprise users so you can have a 24/7 priority support service. [11918] Also open source programs are 99.999% of times free.
+    
+      [11919] But if you pay for some streaming service, that is another thing, and using Linux has nothing to do on it.
+    [11920] 5
+      Just by using Linux you are covered for a great part. [11921] To begin with, Linux does not run Windows programs, which also includes most of the malware out there. [11922] An analogy is becoming inmune to lung diseases because now you have gills.
+    
+      [11923] Second, we don't get programs by downloading an installer from a website. [11924] Instead we use package managers, which automatically download and install programs from the same repository servers that the distro developers use to host OS components, aswell as curated repository servers where anyone can check what is uploaded, like FlatHub. [11925] This means you can't fall in the trap of clicking the wrong download button on a sketchy website.
+    
+      [11926] That being said, be careful of sites that asks you to paste some random command to do something or tell you to directly download their software. [11927] Basically, use common sense and don't let your guard 100% down.
+[11928] https://addons.mozilla.org/es-MX/firefox/addon/multi-account-containers/
+https://www.protondb.com/
+[END R2484]
+
+=== THREAD t3_1lxtu2l | root=R1510 ===
+
+[R1510 P 2025-07-12 parent=- speaker=1]
+TITLE: [7179] The Linux Experience - 1 Year Later
+EXTERNAL: https://youtu.be/X5H9GTUsdu8
+BODY:
+
+[END R1510]
+
+[R1511 C 2025-07-12 parent=UNSPECIFIED speaker=2]
+BODY:
+[7180] haha then he rebooted
+[END R1511]
+
+[R1512 C 2025-07-12 parent=UNSPECIFIED speaker=3]
+BODY:
+[7181] I kinda admire his talent for finding the most complex and challenging way to do things
+[END R1512]
+
+[R1513 C 2025-07-12 parent=UNSPECIFIED speaker=4]
+BODY:
+[7182] That was painful and hilarious to watch him install KDE on Cinnamon XD
+[END R1513]
+
+[R1514 C 2025-07-13 parent=R1513 speaker=5]
+BODY:
+[7183] What you mean 'install a desktop enviroment on a desktop enviroment'
+[END R1514]
+
+[R1515 C 2025-07-13 parent=R1514 speaker=4]
+BODY:
+[7184] He installed Linux Mint (a Linux distro) with the default desktop environment cinnamon. [7185] You have the option of adding more desktop environments to switch between but you shouldn't do that.
+    
+      [7186] Most of the time it just becomes a bit laggier than the DE the distro comes with so you should pick a Linux distro with the default desktop environment you want like what he did later in his video by choosing Fedora KDE.
+[END R1515]
+
+[R1516 C 2025-07-12 parent=UNSPECIFIED speaker=6]
+BODY:
+[7187] Loonix users coping all Over the comments 😂
+[END R1516]
+
+[R1517 C 2025-07-15 parent=UNSPECIFIED speaker=7]
+BODY:
+[7188] That video was a great example of why chatgpt is not a good search engine
+[END R1517]

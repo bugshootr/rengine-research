@@ -1,0 +1,1607 @@
+
+=== THREAD t3_1xjfraa | root=R4448 ===
+
+[R4448 P 2026-10-30 parent=- speaker=1]
+TITLE: Sick of Windows bloat. Wanting to switch to Linux daily driver on 7800X3D + RTX 4080 Super — how's high-end NVIDIA gaming & tech parity nowadays?
+BODY:
+Hey everyone!
+    
+      I’m finally at my tipping point with Windows. Between the inconsistent UI, random hiccups, forced ads, bloatware, and Windows hogging nearly 18 GB of RAM out of my 64 GB just to run 5 Firefox tabs and Spotify, it’s getting bothersome to use daily.
+    
+      I recently tested Linux (Fedora with KDE) on an older laptop and was blown away. It was smooth, highly customizable, responsive, and just felt infinitely better to interact with than Windows. Now, I’m seriously looking into migrating my main gaming and productivity rig over to Linux.
+    
+      All of my core productivity and job applications are natively supported or run fine under Linux, so my remaining questions are focused around high-end NVIDIA gaming and daily-driving driver integration.
+    My Rig Specs:
+        
+      
+      CPU: AMD Ryzen 7 7800X3D
+    
+    
+      
+      GPU: NVIDIA GeForce RTX 4080 Super
+    
+    
+      
+      RAM: 64 GB DDR5
+    
+    
+      Questions for High-End NVIDIA Linux Gamers:
+        
+      
+      DLSS Upscaling & Frame Generation & Ray Reconstruction:
+    
+        
+      
+      What is the current state of NVIDIA feature parity through Proton/VKD3D? Does DLSS Upscaling, Frame Generation, and Ray Reconstruction work reliably, or does it require manual launcher tweaks/env variables?
+    
+    
+      
+    
+      
+      Raw Performance vs. Windows:
+    
+        
+      
+      For those running 4080 Super / 4090 class hardware, are you seeing roughly 1:1 performance in modern AAA games (DirectX 12 / Vulkan), or is there still a noticeable Proton overhead/DX12 translation penalty?
+    
+    
+      
+    
+      
+      Distro Recommendations:
+    
+        
+      
+      I loved Fedora KDE on my laptop, but for a high-end gaming desktop, what distro/flavor do you recommend? Should I stick with Fedora KDE, or look into tailored options like Nobara, Bazzite, CachyOS (Arch-based), or Pop!_OS?
+    
+    
+      
+    
+      
+      Essential NVIDIA Tweaks & Settings:
+    
+        
+      
+      Are there specific environment variables, kernel flags, or proprietary driver configurations required out of the box for maximum performance and a smooth desktop experience?
+    
+    
+      
+    
+      
+      Hardware Control & Monitoring:
+    
+        
+      
+      What software are you using to handle custom fan curves, GPU power limits, or monitoring overlays
+    
+    
+      
+    
+      
+      Any Unobvious Dealbreakers?
+    
+        
+      
+      Outside of kernel anti-cheat games (which I know don't run), are there any unexpected daily annoyances with high-end NVIDIA hardware that you wish you knew before switching?
+    
+    
+      
+    
+      
+      I'd love to hear from anyone running a similar AMD + NVIDIA setup! Thanks in advance for taking the time to share your experiences and insights.
+[END R4448]
+
+[R4449 C 2026-10-30 parent=UNSPECIFIED speaker=2]
+BODY:
+I would give cachyOS
+      
+     a go. I have a high spec machine and really love it, but I’m not as deep in the weeds as you seem to be.
+    
+      Even if games don’t always look/run better, I value an OS that doesn’t: MSRP at $150, have ads, beg me to subscribe to programs I don’t want, tell me what I kind/can’t do on the internet, delete files it deems “unsafe”, changes my privacy settings without my permission on update, stress me out and steal my data and sell it to the highest bidder, etc. etc., etc….
+/search/?q=cachyOS+Linux+gaming&cId=f413a8ad-cb9b-4599-be48-bc5c4c22227b&iId=463723df-93a7-45cc-a900-bfec45b4a627
+[END R4449]
+
+[R4450 C 2026-10-30 parent=R4449 speaker=3]
+BODY:
+I think you forgot "shove AI down your throat while taxing performance at another 30%"
+[END R4450]
+
+[R4451 C 2026-10-30 parent=R4449 speaker=4]
+BODY:
+I have the exact same specced machine as OP, this is the way. Cachyos is great.
+[END R4451]
+
+[R4452 C 2026-10-30 parent=UNSPECIFIED speaker=5]
+BODY:
+Nvidia runs great now, flawless experience for me. Even if the latest dx12 games have a very slight performance decrease for now I don’t care, I’ll take that over windows.
+    
+      And it’s only getting better especially with the latest proton versions.
+    
+      Like, one small example of windows irritating me again: I wanted to download something that is 500gb during the night. Even with all auto update off windows decided to reboot by itself and today I wake up to having to download the remaining 300gb… Tired of MS bullshit.
+[END R4452]
+
+[R4453 C 2026-10-30 parent=UNSPECIFIED speaker=6]
+BODY:
+Nvidia loses a bit of performance but come on you're on a 4080 you already have enough performance already where a 10% loss won't matter
+[END R4453]
+
+[R4454 C 2026-10-30 parent=UNSPECIFIED speaker=7]
+BODY:
+You're looking at about a 5–20% performance loss in DX12 games on NVIDIA cards, with more powerful cards seeing the biggest gap. The gap is closing rapidly, though, and things are getting really interesting in the Linux space now that AI is in the mix, speeding up development, improvements and compatibility.
+[END R4454]
+
+[R4455 C 2026-11-01 parent=R4454 speaker=8]
+BODY:
+Just to put it into perspective Ive found that lowering DLAA to DLSS Quality basically covers this 20%. Thats about the level of compromise you'll need if you want framerate parity.
+[END R4455]
+
+[R4456 C 2026-10-30 parent=UNSPECIFIED speaker=9]
+BODY:
+Christ these comments are horrible lol.
+    
+      You should try out Linux imo. To just run down your list;
+    
+        
+      
+      DLSS
+      
+     works great, frame gen
+      
+     works quite well to my knowledge (might need some troubleshooting in niche situations). Ray tracing
+      
+     is a mixed bag. You will lose performance here compared to Windows, unfortunately. It's getting better though. These usually don't require manual setup though, and tend to just work out of the box.
+    
+    
+      
+      There's not necessarily a Proton or D3DVK/DXVK overhead penalty here, at least that's not the issue to focus on. Proton is at near parity in many cases. The issue to focus on in your case is the fact that Nvidia drivers on Linux are flawed fundamentally in the way we can make them. Nvidia doesn't give us open code like AMD does, and so we have to rely on their proprietary driver blobs.
+    
+    
+      
+      Basically, that means that you lose like ~10-20% gaming performance on Nvidia compared to windows. Sometimes less than that, though. Depends on the game. 3. I would try either CachyOS or Bazzite
+      
+    . CachyOS if you want the absolute most performance as possible, are okay with hands on OS maintenance, and want complete control over your OS. Bazzite if you want things to just work, and are okay with it being a little bit heavier. The benefits are that Bazzite is very hard to break, and it's packaged with many of the apps you'll probably want. 4. Nope, not really. Stuff just tends to work. Out of the box here. Some specific apps may require an env variable but usually they don't anymore. 5. Fan curves depends on your motherboard probably. I never mess with that but there's good software out there. As for your GPU tweaks, use LACT. Overlays? Btop+. 6. Not that I can think of. I run a 3080 daily on CachyOS and I don't ever really encounter any nvidia specific issues.
+/search/?q=DLSS+Linux+gaming+NVIDIA&cId=00fbc981-b2f1-4c30-87d8-3af1349dadcb&iId=afcf25f9-a35f-48c6-836a-c773ff0e3966
+/search/?q=NVIDIA+Frame+Generation+Linux&cId=a893aab8-a325-4e25-819f-b9568c752176&iId=dd306093-9d16-4225-8fd5-4d18eb5193eb
+/search/?q=Ray+tracing+Linux+gaming+NVIDIA&cId=98b95392-7edf-4062-a8e8-76b0a9925a65&iId=2b46f89b-5fb0-4800-860d-a20e2f27fa6d
+/search/?q=Bazzite+Linux+gaming&cId=4836bb91-79f1-4edb-a082-851d82036f46&iId=e16704b0-9e20-442b-8e32-316e157127ea
+[END R4456]
+
+[R4457 C 2026-10-30 parent=UNSPECIFIED speaker=10]
+BODY:
+I game on NixOS, with a 4070 super with a 14 gen i7 and gaming is freaking awesome. I regularly max out my screen refresh rate of 144Hz with DLSS and raytracing set to maximum on titles like Cyberpunk 2077, Hogwarts Legacy and The Witcher 3 Remaster.
+[END R4457]
+
+[R4458 C 2026-10-30 parent=UNSPECIFIED speaker=11]
+BODY:
+You’ve got fairly beefy specs so most games that run at all on Linux should run fine. You may notice some dips in performance on some games, but you also might see some increases due to less bloat. Really just depends what game. Protondb is a fairly reliable indicated of if/what tweaks you’ll need to do for the games you want to play.
+    
+      For gaming I’d personally recommend Bazzite or CachyOS as that’s what I’ve used and can vouch for, Cachy is what I run on my daily driver. They make the gaming specific tweaks easy enough you don’t have to think about it. CachyOS’s gaming packages have most of the monitoring/performance tweaks you could think of out of the box.
+    
+      Biggest annoyance I’ve found that might happen with you since I also have an AMD CPU with an iGPU and an NVIDIA dGPU, it’s technically a dual GPU setup and causes problems with games selecting the wrong GPU to run on, particularly DX12 games (I don’t care how much the game promises it’s seeing/using your 4080, if you’re not getting performance you’d expect out of a 4080 it’s probably not selecting it correctly). I usually have to do some launch option tweaking to make this work. CachyOS’s wiki is pretty good, read through the gaming page before you dive too deep and you should generally be good.
+[END R4458]
+
+[R4459 C 2026-10-30 parent=UNSPECIFIED speaker=12]
+BODY:
+I'm not sure why so many people are posting misleading information.
+    
+      You'll mostly be fine but Nvidia still loses 25% performance in DX titles.
+    
+      An update was pushed and with new features turned on SOME games saw that decrease go from 25% to 23~20%. That's not a universal trend and the true fix has yet to be released and it's 8 years and counting.
+    
+      While this likely impacts you less Nvidia doesn't properly support VRAM overflow which Nvidia uses 100% of the time on windows even if not running out of VRAM. This means higher VRAM usage while gaming generally or crashing if you'd normally be close to maxing VRAM
+    
+      People keep blaming proton but this isn't a trend noticed with any other brand.
+    
+      The open driver project is less open than AMD or Intel and is 4 years and 2 GPU generations old and likely will be likely be another year before it's ready for prime time but I said that 4 years ago so who knows.
+    
+      Its useable, you might even have no issues impacting your experience in any noticable way but I feel honest information is better than the glazing people seem to be doing.
+[END R4459]
+
+[R4460 C 2026-11-03 parent=UNSPECIFIED speaker=13]
+BODY:
+i have ur exact specs +/- .... i invite u to a screen share on discord if u like and ill play whatever game u choose from my 300+ on my steam account and 100+ on epic add me with same user name on discord ... i bet u anything you switch the same day to linux !
+[END R4460]
+
+[R4461 C 2026-11-03 parent=R4460 speaker=13]
+BODY:
+p.s. ill even help you tweak it to get the most out of ur box in terms of performance
+[END R4461]
+
+[R4462 C 2026-11-03 parent=R4461 speaker=1]
+BODY:
+Thank you so much man! Ill make sure to give you a call whenever I can these days, I have a really tight schedule this week so I don't know when I will be able to reach out but ill try to make some time for it. Thanks again for the amazing kindness!
+[END R4462]
+
+[R4463 C 2026-10-30 parent=UNSPECIFIED speaker=14]
+BODY:
+You have similar specs to mine so probably similar experience. To get an idea of what it will be like, check your favorite games on https://www.protondb.com/
+    
+      For myself I am using an Arch based distro with a KDE shell/ecosystem because I believe it is superior to Gnome. They're similar to the difference between Microsoft Window's interface vs Apple OSX, except KDE is like a car vs Gnome being a Play Mobile car.  :)  To be far, KDE Plasma (latest and greatest) has almost fuck all for documentation and all of its features come at the price of being complicated.   The other day I accidentally discovered Meta+T opens a window tiling system so you can do stuff like have one app take up a third of the screen, another with the rest, and then have a third dedicated floating tile (for like Youtube or streaming music).  To actually use it, you hold shift and drag a window to which tile you want it in.  I had no idea, there wasn't a brochure or something/anything that let me know that existed.
+    
+      One thing to know about Arch is that it is basically updating every other week with new features and bug fixes.  Unfortunately that comes with complexity as new stuff has a habit of breaking.  Keep in mind, I like to tinker and modify my system and have killed it at least three times just this month, so conflicts are annoying and not show stoppers.
+    
+      While its not my cup of tea, https://bazzite.gg/# is a better choice for getting used to Linux gaming.  Also keep in mind that unless you use secure boot (if you don't know what this is, hopefully that is probably a good sign) and you can run Windows alongside whatever distro.
+    
+      For later, these will be useful
+    
+      https://protontweaks.com/
+    
+      https://davidotek.github.io/protonup-qt/
+    
+      Also if you want to play your games on Epic, GOG, or Amazon - https://heroicgameslauncher.com/
+https://www.protondb.com/
+https://bazzite.gg/#
+https://protontweaks.com/
+https://davidotek.github.io/protonup-qt/
+https://heroicgameslauncher.com/
+[END R4463]
+
+[R4464 C 2026-10-30 parent=UNSPECIFIED speaker=15]
+BODY:
+DLSS Upscaling & Frame Generation & Ray Reconstruction:
+    
+    
+      im using a 4070s on cachyos, im able to use dlss + framegen, RR, RT and even PT (cyberpunk and later games) just fine
+    
+      The only extra variables i have is proton_dlss_upgrade=1, and two variables to override DLSS preset
+    
+      
+      Raw Performance vs. Windows:
+    
+    
+      You lose some performance in dx12 games, but vary from game to game, somes you lose nothing, other 5%, some games perform better, tbh im able to even run cyberpunk with pt at the same fps as my windows config so im happy, latest dx12 releases run fine to me too (even shitty ue5 games)
+    
+      
+      Hardware Control & Monitoring:
+    
+    
+      LACT for undervolt, fan curves etc and mangohud to monitor in game temps
+[END R4464]
+
+[R4465 C 2026-10-30 parent=UNSPECIFIED speaker=16]
+BODY:
+Ive been on CachyOS for a little over a year now with an i7-12700kf and an RTX 4080 on a 4k monitor. I mainly use steam for games, but I also use faugus launcher to play non-steam games and launch battle.net.
+    
+      Ive never (knocking on wood) experienced an issue with using Nvidia on linux. People will say its slower or handicapped but I just havent noticed at all.
+[END R4465]
+
+[R4466 C 2026-10-30 parent=UNSPECIFIED speaker=17]
+BODY:
+I used Linux mint.  I managed to buy a 5090 back when the prices were just insane and not hysterical like it is now.  Games are smooth like butter on glass.  Very rarely I need to try different proton versions to get a game to work, but that’s very rare now.
+[END R4466]
+
+[R4467 C 2026-10-30 parent=UNSPECIFIED speaker=18]
+BODY:
+I’ve got a 7800X3D and 4070ti super so somewhat similar build running Cachy. I’ve had no major problems in the last couple of years and very minimal tinkering to get some weird things like my audio interface working.
+    
+      It’s smooth sailing as long as you know what you’re getting yourself into regarding software compatibility.
+[END R4467]
+
+[R4468 C 2026-10-30 parent=UNSPECIFIED speaker=19]
+BODY:
+Basically, when a new game launches, you might have to wait a week or two for it to work fully. I tried Control Resonant on Fedora on launch day. It didn't work with ray tracing, but without RT it ran fine. It took 2-3 weeks before it ran with most of the ray tracing settings on. Performance is not that bad compared to Windows. There is a hit, but not a big one. I'm dual booting, and I tested Cyberpunk at max settings on both OSes: Fedora was 20 fps lower than Windows (at 1440p).
+    
+       I saw a comment saying you will struggle with installing NVIDIA drivers. That's a bit exaggerated. There are a couple of steps to set up on Fedora, and after that the drivers update automatically with system updates. But honestly, I recommend going with Bazzite instead of Fedora or other distros. You get the NVIDIA drivers built into the image.
+    
+       Also, you can use Claude, if you have a subscription, to help you with the setup and everything.
+    
+       Oh, and you can run most games through Steam. Once a game is installed, go to its Properties → Compatibility and select a Proton version to run it with. GE-Proton (via ProtonUp-Qt) often helps with newer games.
+    
+       Conclusion: - It's possible, but expect issues with day-one launches. - Games with kernel-level anti-cheat (Valorant, LoL, CoD, Fortnite) won't work. Check protondb.com first. - Bazzite comes with NVIDIA drivers preinstalled.
+http://protondb.com
+[END R4468]
+
+[R4469 C 2026-10-30 parent=UNSPECIFIED speaker=20]
+BODY:
+There’s no VSR or DLDSR at all, nor homogenized control panel settings on Wayland specifically. All three of those deficits are kind of crap for me, but I still wouldn’t switch back to windows over it.
+[END R4469]
+
+[R4470 C 2026-10-30 parent=UNSPECIFIED speaker=21]
+BODY:
+I got pretty much that same setup only difference I'm on 32GB ram. I have been daily driving driving CashyOS for a little over a month. I had some issues setting some things up like rgb and my corsair commander core. All of the issues i have been using AI to solve. Gaming in 4k i haven't found any noticeable issues with Cyberpunk, Hogwards Legacy and few more "demanding" games. Even got a few older games working that doesn't work on Win11 like cossacks 3.
+[END R4470]
+
+[R4471 C 2026-10-30 parent=UNSPECIFIED speaker=22]
+BODY:
+1 they all work fine or better, hard to say about manual tweaks since i'm too deep and i don't remember life without tweaks and mods2 realistically there is a gap, bigger question is are you gonna notice in most stuff. also, not being annoyed by windows has a cost, and for people who dive into it, it's a worthwhile tradeoff. to be fair, ur about 5 years late to be very miserable as things are being tested out, i moved in 2020 and it's become so much smoother since.3 Nobara is a very solid bet if you enjoyed the Linux life with Fedora, otherwise i would usually suggest something stupidly boring to run like Linux Mint. That said, i wouldn't expect your first choice to stick or be long term viable. Separate shoutout to Garuda Mokka if you decide Arch is worth the pain.4 just pick a distro that handles that out the box, honestly. you will learn all the needed variables via protondb, and it's really not that sweaty unless you get quite unlucky with your favourite game picks.5 i would table that for a while, see if you can do fan curve in bios and just live on stock while settling in. if you built the pc adequately, it should be mostly breezy in there anyways. subjectively, i'd prefer people dug into that after gaining advanced user feel for the OS6 you might nuke your data or break something so bad it fries or hate it. mostly it's an experience, and hardly a terrible one at this point, even if you ultimately decide against it, Linux ecosystem is way more adequate daily desktop driver than Windows has any hopes of being. For the very best experience, i would keep the current os installed, disable the drive in bios, and install a separate ssd to try the new life out. of you love it, you format the old drive later. if you hate it, you switch the disabled drives in bios and go back. good luck!
+[END R4471]
+
+[R4472 C 2026-10-30 parent=UNSPECIFIED speaker=23]
+BODY:
+Nvidia is not as good as AMD, but definitely useable, even for I end gaming. I have a 3090 myself and had very minor issues. Never used it on Windows so can't really compare, but still playing most of my games at 4K 120fps. DLSS works OOTB nowadays, not sure about FrameGen (wouldn't want to use it anyways)
+[END R4472]
+
+[R4473 C 2026-10-30 parent=UNSPECIFIED speaker=24]
+BODY:
+Raytracing has the highest penalty. 20% performance penalty isn't unusual. Unfortunately NVIDIA doesn't really care about its Linux gaming drivers (but their CUDA drivers are on par).
+[END R4473]
+
+=== THREAD t3_1r1gny2 | root=R2784 ===
+
+[R2784 P 2026-02-10 parent=- speaker=1]
+TITLE: Been thinking about migrating… looking for suggestions
+BODY:
+UPDATE: I’ve gone with Bazzite!
+    
+      Since Microsoft has been shoving AI slop, telemetry, and increasing numbers of bugs down my throat, I’ve been debating recently on switching from Windows 11 to Linux.
+    
+      I ran Ubuntu back in the day (from 2005-2009) until I got a MacBook and was a Mac user from OS X Snow Leopard until macOS Mojave (2009-2018).
+    
+      I also have a lot of experience building Windows PCs for gaming, from XP up until 11 (2001-today).
+    
+      But I’m scared!
+    
+      In an ideal world, I would LOVE to go back to being a Mac user, since I’m an iPhone/iPad user, and would love to just have seamless integration between my desktop and mobile OS usage.
+    
+      HOWEVER, gaming on macOS is just not viable, even with the power of the highest end Apple Silicon.
+    
+      Also, Apple hardware is expensive as hell.
+    
+      I could also switch to Mac in the future, and keep my custom PC for gaming, but also, between my partner and I, we have a PS5, two OG Switches, and a Switch 2.
+    
+      Another thing that is keeping me from switching immediately to Linux is Nvidia graphics driver support on Linux seems to be lackluster.
+    
+      I recently tried out Pop!\_OS 20.04, but had issues running games at my monitors native resolution (4K) even with lower graphical settings at lower refresh rates.
+    
+      My primary usage of my PC is gaming (all through Steam), web browsing (Firefox), and music (Apple Music for streaming, MusicBee for local files, and MusicBrainz Picard for local music library file management).
+    
+      Current core specs are as follows:
+    
+      CPU: AMD Ryzen 5 9600X
+    
+      MOBO: ASUS ROG Strix B850-I
+    
+      RAM: 32GB (2x16GB) TEAMFORCE Vulcan DDR5 6000MHz CL38
+    
+      GPU: Nvidia RTX 3060 12GB
+    
+      Looking for suggestions/insight from anyone out here in the aether! I’m familiar with the general app installation processes, and I’m open to any distribution and any desktop environment.
+[END R2784]
+
+[R2785 C 2026-02-10 parent=UNSPECIFIED speaker=2]
+BODY:
+Graphics card is supported. Make sure you have the Nvidia driver's installed. This isn't 2009 anymore, the drivers function just fine for the well supported cards (aka. Not new and not old). Gnome with dock extensions feels just like Mac. YMMV depending on what games you play.
+[END R2785]
+
+[R2786 C 2026-02-10 parent=R2785 speaker=1]
+BODY:
+You’re right about it not being 2009 anymore. I just remember having so many issues back in the day getting my Nvidia cards working properly in Ubuntu that I was scared lol.
+[END R2786]
+
+[R2787 C 2026-02-10 parent=R2786 speaker=2]
+BODY:
+I had the same issues between 2005-2009. But these days it just rolls easy and no issues, at least for me. Your games may or may not work. I only play some old ass games that work fine through steam with whatever the most recent GE-proton is.
+[END R2787]
+
+[R2788 C 2026-02-11 parent=UNSPECIFIED speaker=3]
+BODY:
+i suggest you stop thinking about it and actually do it.
+    
+      kubuntu LTS if you need a tip.
+[END R2788]
+
+[R2789 C 2026-02-11 parent=R2788 speaker=1]
+BODY:
+"i suggest you stop thinking about it and actually do it" is honestly the type of energy that I needed!
+[END R2789]
+
+[R2790 C 2026-02-11 parent=UNSPECIFIED speaker=4]
+BODY:
+Be sure to check your wifi chip (if you're not using ethernet) has a supported driver.
+[END R2790]
+
+[R2791 C 2026-02-11 parent=R2790 speaker=1]
+BODY:
+My WiFi card is supported, but luckily I’m able to be hardwired to my network
+[END R2791]
+
+[R2792 C 2026-02-11 parent=R2791 speaker=4]
+BODY:
+Should be fine then.
+[END R2792]
+
+[R2793 C 2026-02-10 parent=UNSPECIFIED speaker=5]
+BODY:
+gaming on Linux, and using Nvidia cards can work fine.
+    
+      there are always a chance of issues of course.
+    
+      the Nvidia company is known for killing off their older Linux drivers often prematurely.
+    
+      if gaming is a primary focus, check out Bazzite.
+[END R2793]
+
+[R2794 C 2026-02-10 parent=R2793 speaker=1]
+BODY:
+Bazzite has been on my radar for a while, as has CachyOS.
+    
+      Do you have a recommendation for KDE versus Gnome?
+[END R2794]
+
+[R2795 C 2026-02-10 parent=R2794 speaker=6]
+BODY:
+If you like Mac OS, why not use Gnome?
+    
+      I believe Pop OS is based on Ubuntu LTS? Might want to try a more modern base? Ubuntu 25.10 or Kubuntu 25.10 (KDE) if you want to stay with a Debian base. 25.10 will install Nvidia drivers as part of setup.
+[END R2795]
+
+[R3207 C 2026-02-10 parent=R2795 speaker=1]
+BODY:
+Thanks you friend! Really appreciate the advice!
+[END R3207]
+
+[R2796 C 2026-02-10 parent=R2794 speaker=5]
+BODY:
+I use the 'steam deck' version of Bazzite so it comes with KDE, and has the 'GameMode' option on my desktop systems.
+    
+      I use bazzite on an AMD  system and an older Nvidia  Gaming Desktop,  There was a few little issues with GameMode on the Nvidia system, but I have not noticed that issue lately. That gaming Desktop is some 4 years old now I think.  I forget what Nvidia Card it has. Totally not a super-recent high end card.
+[END R2796]
+
+[R2797 C 2026-02-11 parent=UNSPECIFIED speaker=7]
+BODY:
+you are too late and linux are way too complicated for people like you anyways
+[END R2797]
+
+[R2798 C 2026-02-11 parent=R2797 speaker=8]
+BODY:
+don't be an asshole
+[END R2798]
+
+[R2799 C 2026-02-11 parent=R2797 speaker=1]
+BODY:
+What a rude thing to say to someone who has a history using Linux and other open source software, and is earnestly asking for advice on the best way to re-enter the open source software space
+[END R2799]
+
+[R2800 C 2026-02-11 parent=R2799 speaker=7]
+BODY:
+nah, i saw ‘switch 2’, i know exactly what junk this guy’s color is, lmao, say no more
+[END R2800]
+
+[R3205 C 2026-02-11 parent=R2800 speaker=1]
+BODY:
+Imagine being such a big loser that you’re still on the internet in 2026 making assumptions about a complete and total stranger.
+    
+      Go touch grass.
+[END R3205]
+
+[R2801 C 2026-02-11 parent=UNSPECIFIED speaker=9]
+BODY:
+Remember that Linux is always just Linux. There are three major distribution branches. Debian, Fedora, and Arch. My advice, worth exactly what you paid for it? Avoid Arch. It's awesome and I used it for several years. But it's a fiddly hobbyist's distro.
+    
+      That leaves you Debian (Pop, Ubuntu, etc.) and Fedora. It doesn't really matter which. The window manager (like Gnome) might be the more important question.
+    
+      I use Debian because it's bare-bones and closest to the original. I use apt packages whenever possible, everything else is a Flatpak.
+    
+      My son is on Pop_OS!. Any of them will work. It's just the learning curve that will be a little uncomfortable. Pop_OS! and Fedora reduce that friction a little.
+    
+      Good luck!
+[END R2801]
+
+[R2802 C 2026-02-11 parent=UNSPECIFIED speaker=10]
+BODY:
+I switched to fedora about a year ago. The Nvidia drivers were a bit of a hassle to install, but after that I had no problems so far
+[END R2802]
+
+[R2803 C 2026-02-10 parent=UNSPECIFIED speaker=11]
+BODY:
+Eh, default response... Everything popular and normal will be fine.
+[END R2803]
+
+[R2804 C 2026-02-10 parent=UNSPECIFIED speaker=12]
+BODY:
+Don't do it.
+[END R2804]
+
+[R3203 C 2026-02-10 parent=R2804 speaker=1]
+BODY:
+And the reason?
+[END R3203]
+
+[R3204 C 2026-02-10 parent=R3203 speaker=12]
+BODY:
+Because a real nerd would build a boot USB drive to test drivers before doing an install and document all the issues before committing to the change . Now you can try any flavor of Linux you like till you find one you like.
+[END R3204]
+
+[R2805 C 2026-02-10 parent=UNSPECIFIED speaker=13]
+BODY:
+https://www.reddit.com/r/linuxquestions/wiki/faq/
+https://www.reddit.com/r/linuxquestions/wiki/faq/
+[END R2805]
+
+[R2806 C 2026-02-10 parent=UNSPECIFIED speaker=14]
+BODY:
+use ubuntu.
+[END R2806]
+
+[R2807 C 2026-02-10 parent=MISSING:t1_o4ph5kp speaker=14]
+BODY:
+yeah! whatever has ubuntu in the distro name
+[END R2807]
+
+=== THREAD t3_1sqmyhk | root=R1937 ===
+
+[R1937 P 2026-04-20 parent=- speaker=1]
+TITLE: I'm switching back to Windows and Linux is not worth the trouble. My experience.
+BODY:
+I want to start off by saying I don't like Windows 11 to me it is a step down from Windows 10 and while I think it's cool Microsoft is trying to update the GUI to be more modern and get rid of the legacy stuff you just end up using the legacy menus anyway, now just requires even more clicks. Still remember Windows 7 only taking 1 or 2 clicks btw.
+    
+      I also do not spend all my time on Windows anymore and do all my daily tasks on Mac and use my PC for gaming exclusively.
+    
+      But anyway, I decided to try Linux and try I certainly did. I fully formatted my storage and used the ext4 format that's recommended for Linux. My data was backed up to an external SSD.
+    
+      I tried all the main distros you get recommended:
+    
+      Fedora KDE
+    
+      Ubuntu
+    
+      Linux Mint
+    
+      Bazzite
+    
+      CachyOS
+    
+      The most easy to use distro for me was Bazzite for sure. Mainly because Steam was pre-installed and many other useful gaming applications like Mangohud for performance monitoring and locking FPS in every game. Now onto my pro's and con's.
+    
+      Pro's:
+    
+        
+      
+      Not forced OS updates.
+    
+    
+      
+      Less pop-up notifcations.
+    
+    
+      
+      Lower resource usage at idle. No need for antivirus.
+    
+    
+      
+      Asking for a password each time to make changes or install new apps.
+    
+    
+      
+      System did feel snappier when it wanted to, but some apps had strange bugs.
+    
+    
+      
+      Built in encryption for external drives. You can encrypt and put a password on your USB's for free. Only Windows Pro offers this with Bitlocker. VeraCrypt is not as easy to use even tho it's free and could be used on Windows.
+    
+    
+      
+      All the apps on the software store are free, though lack in quality compared to paid alternatives on Mac or Windows.
+    
+    
+      
+      Con's:
+    
+        
+      
+      Horrible text. Idk what it is I tried the different font settings like full hint etc, but the fonts are so skinny and very pixelated / hard to read compared to Windows or Mac.
+    
+    
+      
+      Lack of app support. You will have to give up most of your favourite paid apps. GIMP is the worst photo editor I've ever used and has nothing on Pixelmator Pro on Mac. Yes I don't use Adobe since it's overpriced and subscription fee's. But Mac still offers plenty good one off payment alternatives.
+    
+    
+      
+      Not all games work. It's close, but still there will be games that don't work because of anti cheat.
+    
+    
+      
+      Too many different ways to install the same app and not enough documentation on which one actually works. Another issue with Linux is you've got flatpak, deb, appimg, snap, and so on. Some formats will work well others won't due to not being maintained I guess? Mac or Windows it's download exe run, Download Dmg, drag and drop, done. Worst offender by far, I downloaded Steam deb on Ubuntu and menus were not responding to right clicks. The app was completely broken.
+    
+    
+      
+      Performance hit on Nvidia. Though, it's being worked on. It's still there and you will see negative performance hit on new DX12 titles 20 - 30% fps drop best case. More than that in worst case.
+    
+    
+      
+      No nvidia control panel. One of my biggest annoyances actually. On windows I always set a global FPS lock and background fps lock. No such thing available on Linux the closest thing you can find is install Mangohud then in the games launch options paste a fps lock command. Way too involved and convoluted compared to Windows.
+    
+    
+      
+      Lack of RGB control. Only good option except it isn't is OpenRGB. The problem with that is it can literally brick your RGB RAM and this is well documented issue to be aware of because it has to reverse engineer.
+    
+    
+      
+      This has been my experience with Linux and I honestly just can't recommend it in 2026, or I don't think ever. Windows will always be a better OS for me and still is the king for gaming.
+    
+      The only true contender to Windows is MacOS and there are many things Mac does better as to why it became my daily driver, but even then it can't replace gaming Windows is still required for that.
+[END R1937]
+
+[R1938 C 2026-04-20 parent=UNSPECIFIED speaker=2]
+BODY:
+MacBook?
+[END R1938]
+
+[R1939 C 2026-04-20 parent=R1938 speaker=1]
+BODY:
+MacBook Air M5 15 inch. You can see it on my profile. I think I've seen you on the Mac subreddit?
+[END R1939]
+
+[R1940 C 2026-04-20 parent=UNSPECIFIED speaker=3]
+BODY:
+Coming from someone who daily drives Linux for the last few years now, all your points are valid, it's not for everyone right now. It's slowly getting there but still
+[END R1940]
+
+[R1941 C 2026-04-20 parent=R1940 speaker=4]
+BODY:
+Linux has been "slowly getting there" for over 30 years.
+[END R1941]
+
+[R1942 C 2026-04-20 parent=UNSPECIFIED speaker=5]
+BODY:
+I usually use all 3 options at once, but that’s probably not viable for the average person.
+    
+      For the average consumer, every OS sucks.
+[END R1942]
+
+[R1943 C 2026-04-20 parent=UNSPECIFIED speaker=6]
+BODY:
+Valid points, most of them.
+    
+      It is way better than it was in the past. But Linux still feels like Android OS to me in the following sense:
+    
+      Pro: you can tinker with almost everything Con: you have to tinker with almost everything
+[END R1943]
+
+[R1944 C 2026-04-20 parent=R1943 speaker=7]
+BODY:
+I agree that is true with Linux, but I'm not sure I agree with Android. Especially if you're on a major manufacturer device (i.e. Google, Samsung, OnePlus, etc)
+[END R1944]
+
+[R1945 C 2026-04-20 parent=UNSPECIFIED speaker=8]
+BODY:
+I get it.
+    
+      I cut my teeth in the "tech professional" world exclusively with Windows... My first job was installing Windows 95B off several dozen floppy disks, then on to Active Directory
+      
+     and whatnot.
+    
+      I never touched Linux.
+    
+      Then the cloud computing revolution happened, I had to upskill pretty damn quick... Most (though not all) servers and services these days are running some version of Linux.
+    
+      I've been using it for 15+ years now... But even then there's some stuff that's just enough of a pain in the arse to get running that I have an old laptop running Windows 10 under my desk. (I'm a musician and some of my VST plugins
+      
+     really don't play nice in any Linux env I've set up so far, even with some fairly knowledgeable tweaking).
+    
+      All I would say is, as the internet becomes more and more closely monitored and controlled (see the age verification for OS stuff being proposed) - it'd be worth anyone's time making sure they know the basics of setting up and managing a system that sits outside of that level of control by corporate overlords beholden to government whims.
+/search/?q=Active+Directory+Windows+administration&cId=a5a0f88e-c609-4282-89da-6aebb260d359&iId=49edf6f8-9558-4dc3-8fa5-c0e3b78d2ccb
+/search/?q=VST+plugins+Linux+compatibility&cId=15c46ef2-de6a-43f3-bd55-6060353bbde5&iId=40615d45-c472-4af6-8f4e-cc9b5b0a635a
+[END R1945]
+
+[R1946 C 2026-04-20 parent=UNSPECIFIED speaker=9]
+BODY:
+There's a reason I tell people that if they have an Nvidia graphics card
+      
+    , they should probably stick to Windows.  Their Linux support is not what it used to be.
+    
+      There's a reason that devices like the Steam Deck
+      
+     & Machine both have AMD graphics.  The experience with AMD graphics cards is just better now in Linux.
+/search/?q=Nvidia+graphics+card+Linux+support&cId=5a520ae2-8996-4e6a-9501-a54f2b93824c&iId=4fb4f663-d776-4109-95c3-d5a637b03c62
+/search/?q=Steam+Deck+Linux+gaming&cId=3bb842e5-a167-4f1d-a7c0-b477ad43b700&iId=60ef3fcb-8f41-4df1-b9b9-370ef44da92b
+[END R1946]
+
+[R1947 C 2026-04-20 parent=UNSPECIFIED speaker=10]
+BODY:
+Some people swear by Linux, while others prefer Windows, its really horses for courses depending on your use case. I have used both, for business and home use over decades, and there are pros and cons. We are not big  gamers, if Linux OS doesn't fit your use case then use an alternative.  We currently have a mix of hardware running Ubuntu, Mint and Win11 - the former has been rock solid as a PVR/File server for years, while Mint running Libre office is (currently..) likely to become our OS of choice when the next WIN11 MS subscriptions become due.
+[END R1947]
+
+[R1948 C 2026-04-20 parent=UNSPECIFIED speaker=11]
+BODY:
+Not an unpopular opinion. I’m not shitying on any of the popular OS’ - there is a reason for their existence and they all have their use. I game on Windows, run server on Linux Mint, but my work laptop runs MacOS.
+    
+      I see no need to pick one over the other: use whatever fits your need.
+[END R1948]
+
+[R1949 C 2026-04-21 parent=UNSPECIFIED speaker=12]
+BODY:
+OP blames the OS instead of 3rd party companies for the lack of support (except the font rendering and maybe installing software->skill issue). Im not saying the cons are invalid, but...
+[END R1949]
+
+[R1950 C 2026-04-20 parent=UNSPECIFIED speaker=13]
+BODY:
+I tried once to switch to Linux as a daily driver but it was impossible. At work almost everything is tied to Windows, so to try and run some obscure software with Wine was too much the hassle.
+    
+      In the end, I approached Linux from the utility POV, and so almost everybody uses Windows as main, and Linux (Ubuntu in this case) is used as a server to host web apps and containers for work user, working behind the scene.
+    
+      Even though Linux has evolved to be a solid desktop option, it is still no so much popular to warrant that commercial software devs develop and maintain good software that runs on it, focusing on Windows, Mac or even mobile OS compatibility.
+[END R1950]
+
+[R1951 C 2026-04-20 parent=UNSPECIFIED speaker=14]
+BODY:
+Even RGB software on windows is horrible
+[END R1951]
+
+[R1952 C 2026-04-21 parent=UNSPECIFIED speaker=15]
+BODY:
+"You will have to give up most of your favourite paid apps. GIMP is the worst photo editor I've ever used and has nothing on Pixelmator Pro on Mac. Yes I don't use Adobe since it's overpriced and subscription fee's. But Mac still offers plenty good one off payment alternatives."
+    
+      Gimp sucks, this software will never be an serious alternative to PS. Even Photopea (online) is better.
+    
+      You should try the affinity suite which is free now. Affinity photo is not bad at all
+[END R1952]
+
+[R1953 C 2026-04-22 parent=UNSPECIFIED speaker=16]
+BODY:
+So you...
+    
+        
+      
+      Picked an immutable distro made for steam deck alternatives
+    
+    
+      
+      Expected Windows mimickry instead of adapting yourself to using a different environment
+    
+    
+      
+      Did less than 5 minutes of basic googling to understand how to install programs on the immutable distro you picked for some reason
+    
+    
+      
+      Skill issue. If you try again I'd suggest spending a single bathroom break to pick a regular distro and learn it's package managers most basic commands.
+    
+      Immutable Linux gets used by beginners only wanting to game. It's oddly the most confusing and (IMO) totally pointless way to use the OS.
+[END R1953]
+
+[R1954 C 2026-04-22 parent=UNSPECIFIED speaker=17]
+BODY:
+GIMP is the worst photo editor I've ever used…
+    
+    
+      Haha, thank you, that is so true and sad but in this example alone you can see what difference it makes when several hundreds or thousands of highly skilled people work on a project under pressure. They would deny it but engineers do need managers, like badly.
+[END R1954]
+
+[R1955 C 2026-04-23 parent=UNSPECIFIED speaker=18]
+BODY:
+Come on! Even my not so technical wife can change the default fonts if she prefer something else than the default, independent of operative systems. She can even manage to change the wallpaper. And 99.9% of desktop users don’t know what Fortnite or the few other kernel mode e-sport games is. When it comes to options for installation of software, an App Store like KDE’s Discover never tell the end user if it’s a flatpak, snap or whatever. And for you Linux users telling that Linux is not for everyone, you say it to impress others that you are technically genius 😟
+[END R1955]
+
+[R1956 C 2026-04-23 parent=R1955 speaker=1]
+BODY:
+It doesn't matter what font you select. The font rendering on Linux is trash.
+[END R1956]
+
+[R1957 C 2026-04-24 parent=UNSPECIFIED speaker=19]
+BODY:
+People have been pushing Linux as an alternative for at least a decade now.  It isn’t there yet.  Fact is it might not ever get there. I use Linux for work.  Windows is easier and works with just about everything.
+[END R1957]
+
+[R1958 C 2026-04-24 parent=R1957 speaker=1]
+BODY:
+Same experience for me on Mac except game support of course.
+[END R1958]
+
+[R1959 C 2026-04-20 parent=UNSPECIFIED speaker=20]
+BODY:
+Yep, it's still way too early to recommend Linux to the average user. I've been hearing "go to Linux" for a decade now and I just roll my eyes, can't tell you how many people I've seen make the switch and switch back.
+[END R1959]
+
+[R1960 C 2026-04-20 parent=UNSPECIFIED speaker=21]
+BODY:
+The only reason I still use windows is for league of legends and Capture One. All other pc oriented for work are on linux
+[END R1960]
+
+[R1961 C 2026-04-20 parent=UNSPECIFIED speaker=22]
+BODY:
+I was a linux admin for several years but I am also a gamer. At the end of the day I think linux is best suited for doing server things and let windows do the desktop thing. If I wasn't a gamer I would probably be more inclined to use linux as my daily driver.
+[END R1961]
+
+[R1962 C 2026-04-20 parent=UNSPECIFIED speaker=23]
+BODY:
+I use all of them for what they're good at:
+    
+        
+      
+      MacBook daily driver, you can use Terminal as much or as little as you want. MacOS is a very nice blend of clean, modern, functional GUI with a Unix undercarriage
+    
+    
+      
+      Windows for gaming, Windows 11 is just fine, and actually finally offers a lot of features (like multiple desktops in the GUI and SSH in terminal) that I swore I'd never leave Mac for
+    
+    
+      
+      All my servers run on headless Ubuntu, which is stable and simple and great for servers with long uptime but yeah the GUI still sucks
+[END R1962]
+
+=== THREAD t3_rku4x6 | root=R3085 ===
+
+[R3085 P 2021-12-20 parent=- speaker=1]
+TITLE: Unpleasant experience after migrating to linux
+BODY:
+Few years back I worked on ubuntu for a year but I had to return to Windows mainly because of adobe programs I needed for my work. Now I don't need anything special that doesn't exist on linux so I decided to try migrating to linux again.
+    
+      After some reading and a lot of youtube videos I decided to choose kubuntu. Mainly because it should work out of the box and there are a lot of tutorial for this distro. I choosed kde enviroment for no special reason (I just liked it).
+    
+      I spent some time to prepare my workspace and figure how to organize everything for my web development work. I successfully installed every program I needed, setup my ssh connections to servers, created some bash scripts for site synchronisations. ect...
+    
+      I also decided to try some games I occasionally play and with steam proton works pretty well. I had some problems and is not smooth like on windows but more than enough for my needs.
+    
+      All seems fine, but ... after a month or two of everyday usage I noticed a lot of annoying problems like:
+    
+      - I work on double monitor setup and if leave my pc unattended monitors are turned off and when I try to resume my work all windows I had open are not where I left them but are all over. For example, I have firefox on left side of main monitor, sublime text on right side .. after I resume work positions are switched !! ?? .. some windows are on different monitor and some are half on one monitor and half on other !!??
+    
+      - Few times when OS went to standby I wasn't able to resume my work because I couldn't login. Login window was missing and all seems like it frooze. On windows alt+ctrl+del maybe would fix the problem but in my case I had to hit reset.
+    
+      -Sometimes login in on one monitor, sometimes on other sometimes on both
+    
+      -I had three browser window opened with yutube on each on them. After I returned to my PC I unlock it and my switch to desktop widget on bottom bar was flickering, some icons and few other elements too. I had to close all browsers with youtube running, lock computer and login again to make it stop.
+    
+      - Sometimes some programs won't start and I don't see any reason why not. Usually I just need to wait few minutes and problem is fixed.
+    
+      - And some other minor annoyances...
+    
+      This problems won't prevent me to stay on linux but I hope I will be able to make it work soon. The problem is that I don't know how linux work and I don't have a clue what may cause it. I have ryzen 5600x cpu with AMD gpu RX480 / 32gb of ram. ... I'm thinking to try maybe another DE or maybe switch distro and check if works better there. Ubuntu seems like a solid choice but maybe my hardware is newer than used drivers ? ... I'm thinking to try maybe pop os or manjaro ?
+    
+      Any advice?
+[END R3085]
+
+[R3086 C 2021-12-21 parent=UNSPECIFIED speaker=2]
+BODY:
+If you want more polish, try Fedora.  I was an Ubuntu guy, too, but I like Gnome and I wanted more Gnomey than Ubuntu's version of Gnome, so some people joked that I should try Fedora, and being the stubborn sort of git that I am, I did.  And I love it!  It's really very polished, seems to be quite a bit more up to date than Ubuntu, and RPM isn't that big of a deal at all, it's just like apt except you type dnf instead of apt.  I don't know why it has the reputation it does, it's entirely undeserved and I'd recommend it fully for newish users.
+[END R3086]
+
+[R3087 C 2021-12-21 parent=R3086 speaker=1]
+BODY:
+For now I don't want to switch t another distro and there are a lot of suggestions what to use instead of ubuntu :) Hard to judge if I not try it first. Primarly I'd like to try Manjaro or Pop Os
+[END R3087]
+
+[R3088 C 2021-12-20 parent=UNSPECIFIED speaker=3]
+BODY:
+My first advice to you is upgrade your kernel... Kubuntu (assuming you used LTS) is on an older 5.4 kernel, and with a 5600x you should be using at least a 5.10 kernel... If you are on a 21.04/21.10 version, they are short term releases, kind of "testing" versions for the next LTS release (not technically correct, but close). Kubuntu has had some issues lately with many of the things you noted... Honestly you might want to try another distro. If you like KDE you can try Manjaro or Fedora KDE (personally my favorite KDE distro), if you are open to other DE's than KDE maybe Cinnamon would better like Linux Mint Cinnamon Edge edition (the Edge edition includes a newer HardWare Enablement kernel otherwise is identical to the normal release).
+[END R3088]
+
+[R3089 C 2021-12-20 parent=R3088 speaker=1]
+BODY:
+I have Kubuntu 20.04.3 LTS / I didn't thought about updating kernel (I need to google it how to do that). uname -r gives me "5.11.0-43-generic". I choosed Ubuntu mainly for good documentation online but I don't mind to try sometihng else. I installed linux mint with xcfe on my old notebook and seems to be a nice distro. I didn't tested it properly because that laptop is very old and works slow. However, thanx for all advices, probably I will try some more up to date distro.
+[END R3089]
+
+[R3090 C 2021-12-20 parent=UNSPECIFIED speaker=4]
+BODY:
+What exactly is the distro & version are you on? What video card? Are the proprietary drivers installed?
+    
+      Hibernate has never worked for me, btw.
+[END R3090]
+
+[R3091 C 2021-12-20 parent=R3090 speaker=1]
+BODY:
+I installed only OS with all upgrades. I didn't installed any specific drivers for my ATI radeon RX480 (4gb). I use kde version which is installed on latest kubuntu.
+[END R3091]
+
+[R3092 C 2021-12-20 parent=R3090 speaker=5]
+BODY:
+To be fair, it never worked well enough on Windows for me. 80-90% of the time is 10-20% failure rate
+[END R3092]
+
+[R3093 C 2021-12-21 parent=UNSPECIFIED speaker=6]
+BODY:
+A wise person once told me. Just cause everyone uses it. Doesn't mean you should too.
+    
+      I'm a developer, no matter how much I try and know Linux is better. It just. Didn't work out for me.
+    
+      So I just stick with windows. I'm very minimal on my apps, so I don't really go indeep into windows. I use Kaspersky free AV, cause my work has me download weird and random files due to clients. And I just don't trust em.
+    
+      I've tried linux so many times. I do like customised gnome (LinuxScoop builds on YT) I've dual booted. But in the end. Windows 11 is just easier to use.
+    
+      Linux is great, it's just that I feel there's alot of tiny (fixable) issues. That I don't feel like spending time googling how to fix.
+[END R3093]
+
+[R3094 C 2021-12-21 parent=R3093 speaker=1]
+BODY:
+I choosed ubuntu mainly because when you search some help for linux ubuntu is always on top search results. I don't know what kind of developer are you but in my case linux is great. I'm a web developer and working with linux is just easier + all web servers I deal with are running linux. I don't have problems with windows but I wanted to try something different nad for my case linux is great.
+[END R3094]
+
+[R3095 C 2021-12-20 parent=UNSPECIFIED speaker=7]
+BODY:
+Use Linux Mint Cinnamon Edition, it's a very "noob-friendly" distro. As someone who doesn't know a lot about Linux, Mint has been an absolute breeze, only needing a tutorial here and there to do things like bash scripting (for fun) or installing software with APT. Installing things is usually very easy, just get it using the Software Manager (it's like the App Store on Mac OS) or by downloading and opening a DEB package, then clicking Install. Mint is based on Ubuntu as well, so they should be compatible with eachother. It also comes with LibreOffice, a text editor with syntax highlighting (appears in the document after saving it with a script extension, like SH), and heaps of other useful things. Here's Mint's website, you can download it here.
+https://www.linuxmint.com/
+[END R3095]
+
+[R3096 C 2021-12-20 parent=R3095 speaker=8]
+BODY:
+Sometimes login in on one monitor, sometimes on other sometimes on both.
+    
+    
+      The monitor rotation issue is also an issue in Mint.
+    
+      For OP u/theuros it is annoying and I am not using a graphics card so I feel it is unrelated to the drivers for that.  Now that I know that someone else has this issue I will look into it.
+    
+      Regarding standby- this I find is always tricky. OpenSuse and other RPM based distros seem to manage better than Debian but that is hardly helpful.
+    
+      OP if you use from the terminal sudo pm-suspend to make the computer sleep do you still have the log-in issue?
+    
+      Also windows moving while you turn the monitors off is likely related to the login window moving bug which makes me think there must be some kind of bug in Wayland that causes this reg. monitor recognition.
+/user/theuros/
+[END R3096]
+
+[R3097 C 2021-12-21 parent=R3096 speaker=1]
+BODY:
+I didn't tried to suspend it via terminal. I'll try it when I'm back home later.
+[END R3097]
+
+[R3098 C 2021-12-20 parent=UNSPECIFIED speaker=9]
+BODY:
+are the monitors connected with displayport cables?
+    
+      also what DE is it?
+[END R3098]
+
+[R3099 C 2021-12-20 parent=R3098 speaker=1]
+BODY:
+I have the latest version of kubuntu. Main display is 3440x1440 (144hz) connected with display port, second monitor is 1920x1200 (60hz) I use the latest version of kubuntu.
+[END R3099]
+
+[R3100 C 2021-12-20 parent=R3098 speaker=10]
+BODY:
+They said Kubuntu so KDE Plasma.
+[END R3100]
+
+[R3101 C 2021-12-21 parent=MISSING:t1_hpdeeiv speaker=1]
+BODY:
+I don't like the new gnome. I liked gnome 2 in the past but this new version is not up to my taste. I prefer kde style better.
+[END R3101]
+
+[R3102 C 2021-12-21 parent=MISSING:t1_hpdeeiv speaker=11]
+BODY:
+Is your processor Ryzen by chance?
+[END R3102]
+
+[R3103 C 2021-12-21 parent=R3102 speaker=1]
+BODY:
+Ryzen 5600x
+[END R3103]
+
+[R3104 C 2021-12-21 parent=UNSPECIFIED speaker=12]
+BODY:
+if you prefer change your distro i prefer u use manjaro, arch based with friendly setup. and choose kde for beginner friendy. and of course a lot of documentation if you stuck with your problem. ask in forum for fast reply too.
+[END R3104]
+
+[R3105 C 2021-12-21 parent=R3104 speaker=1]
+BODY:
+Everyone has a different suggestion :) Manjaro is on my short list.
+[END R3105]
+
+[R3106 C 2021-12-20 parent=UNSPECIFIED speaker=13]
+BODY:
+Sometimes you have to hop around a bit to find a Linux distro that works well with your hardware. I had Manjaro on my laptop for a long time but while in vacation discovered that it didn't like the video pass-through from the nvidia card to my hdmi port.  Took a couple minutes to swap it to popos and it worked wonderfully.
+[END R3106]
+
+[R3107 C 2021-12-20 parent=UNSPECIFIED speaker=14]
+BODY:
+Monitor problems haunt me on Linux. It's by far the most annoying. Monitors switching resolutions, scale factors changing, layout switching positions. And most recently, different monitor resolutions changes the way some of my GTK applications draw stuff at work (thankfully, migrating to GTK3 helps a lot). Ugh.
+    
+      Aside from that, I have varying success between different platforms. Ubuntu was awful. Switched to PopOS, and it was okay but same problems started popping up (Ubuntu based, go figure).
+    
+      It has improved since I started using Linux 4 years ago, but not perfect.
+[END R3107]
+
+[R3108 C 2021-12-20 parent=UNSPECIFIED speaker=15]
+BODY:
+I''m just curious: would running Linux as a VM (VirtualBox guest) have worked (better) 4u?
+[END R3108]
+
+=== THREAD t3_1oss1ny | root=R2041 ===
+
+[R2041 P 2025-11-09 parent=- speaker=1]
+TITLE: I was really hoping to use linux, but switched back to Windows.
+BODY:
+Just sharing my newbie experience with Linux, specifically with the distrobution Mint, cinnamon. Despite everyone saying that mint is a beginner distro, and that their 81-year-old grandma can use it, it failed on me. Can't install drivers, firefox' working really slow. Popping noises that kept playing in my wired earphone that was making me crazy.
+    
+      And I kept searching through forums, joined multiple servers to see what's gone wrong, only to find out it was a hardware issue. Linux can't operate on older NVIDIA drivers. I'm only a student with a PC bought by my father, and only wanted things to run fast for schoolwork and gaming.
+    
+      I was fully convinced downloading Linux was this magic genie my life needed and make my life significantly better, but after multiple headaches I ended up downloading Win11 on my USB with Ventoy.
+[END R2041]
+
+[R2042 C 2025-11-09 parent=UNSPECIFIED speaker=2]
+BODY:
+Sorry to hear that... NVIDIA is really not doing a favour with their closed drivers. Might wanna share your hardware? Just curious which gpu is now considered "old"
+[END R2042]
+
+[R2043 C 2025-11-09 parent=R2042 speaker=1]
+BODY:
+Copy and pasted this on the linux mint discord server after doing inxi -Gx on the terminal
+    
+      Graphics: Device-1: NVIDIA GK208B [GeForce GT 710] driver: nouveau v: kernel arch: Fermi 2 bus-ID: 01:00.0 temp: 53.0 C Display: x11 server: X.Org v: 21.1.11 with: Xwayland v: 23.2.6 driver: X: loaded: modesetting unloaded: fbdev,vesa dri: nouveau gpu: nouveau resolution: 1680x1050~60Hz API: EGL v: 1.5 drivers: nouveau,swrast platforms: active: gbm,x11,surfaceless,device inactive: wayland API: OpenGL v: 4.5 compat-v: 4.3 vendor: mesa v: 25.0.7-0ubuntu0.24.04.2 glx-v: 1.4 direct-render: yes renderer: NV106
+[END R2043]
+
+[R2044 C 2025-11-10 parent=UNSPECIFIED speaker=3]
+BODY:
+What PC did you father give you?  It may have been too old for modern games.
+    
+      As you found out, Nvidia is great on Windows and struggles on most Linux distro OS.  The only exception is PopOS.  AMD CPU & GPUs work the best across all Linux distros.  Intel CPUs work well with Mint, Ubuntu, and PopOS.
+[END R2044]
+
+[R2045 C 2025-11-10 parent=R2044 speaker=1]
+BODY:
+People say that it'll suck running windows 11 on this kind of PC, but somehow it ran better (compared to Mint, I guess.) I'll probably try researching GPUs since my pc had a GT 710 nvidia graphics card, which is decades old.
+    
+      It's really fun. I get to discover different solutions and talk with other people about Linux. For now, I'll just stick to Windows before I switch GPUs
+[END R2045]
+
+[R2046 C 2025-11-10 parent=UNSPECIFIED speaker=4]
+BODY:
+Sorry about your experience. Especially wasted time as a student, which could be really frustrating.
+    
+      Edit: Have you tried to auto install nvidia drivers?
+    
+sudo ubuntu-drivers autoinstall
+
+      I did a quick search and it seems like what you need is the legacy nvidia-driver-470 which can be installed by runnig the above command. When you run inxi -Gx again, then you should see driver: nvidia listed instead of nouveau.
+    
+      Edit2: What version of mint had you installed?
+    
+      On a second thought, newer distro won't work well with decade-old GPU. I think ubuntu 22.04 or mint 21.3 would be better for your use case. Also, xfce will be better than cinnamon, as it is more resource-efficient. Other distros such as MX linux 23 (xfce) would be a good one to consider as well.
+    
+      For fractional scaling, neither cinnamon nor xfce are good. In that case, kubuntu 22.04 with KDE would be a better choice, which supports nvidia-driver-470. But KDE tend to be more demanding in terms of graphics, although it is more resource-efficient than gnome (ubuntu) nowadays.
+[END R2046]
+
+[R2047 C 2025-11-10 parent=R2046 speaker=1]
+BODY:
+Somehow it was fun. I learned how to debloat windows and further optimize windows and use whatever resources I got. I don't plan on entirely leaving Linux as it is still very interesting for me, and I had fun talking to other people about my problem.
+[END R2047]
+
+[R2048 C 2025-11-09 parent=UNSPECIFIED speaker=5]
+BODY:
+it was a hardware issue.
+    
+    
+      
+      Linux can't operate on older nvidia
+    
+    
+      so it's not a hardware issue?
+[END R2048]
+
+[R2049 C 2025-11-09 parent=R2048 speaker=1]
+BODY:
+I don't really know and sorry for my ignorance. Some guy told me that my current drivers cannot support or work on the current linux kernel and suggested to downgrade my kernel.
+[END R2049]
+
+[R2050 C 2025-11-10 parent=UNSPECIFIED speaker=6]
+BODY:
+Hi, I just spent a frustrating week trying to get used to Linux, it really isn't as easy as people say (used computers since DOS). I bricked the os multiple times doing things like updating the Nvidia drivers or getting HDR working. I'm now at a good spot where I have everything working that I use from local "AI" models to almost my entire game collection. I then made a clone image to restore from next time I brick it. 
+    
+      I can give you a list of handy things to get you up and running within about 2 hours and good tips I found if you want.
+[END R2050]
+
+[R2051 C 2025-11-10 parent=R2050 speaker=1]
+BODY:
+Yeah, it's crazy. I really didn't know how to fix the issues so I just went through and kept installing the OS over and over again. If you have some advice or tips (hardware to use/upgrade to, different distros, things to do after installing linux, etc.) that would be appreciated.
+[END R2051]
+
+[R2052 C 2025-11-09 parent=UNSPECIFIED speaker=7]
+BODY:
+There is nothing wrong with back to Windows, you are just another victim from Linux cult and their lies.
+[END R2052]
+
+[R2053 C 2025-11-10 parent=UNSPECIFIED speaker=8]
+BODY:
+let's say fuck nvidia together
+[END R2053]
+
+[R2054 C 2025-11-10 parent=R2053 speaker=1]
+BODY:
+Fuck NVIDIA
+[END R2054]
+
+[R2055 C 2025-11-09 parent=UNSPECIFIED speaker=9]
+BODY:
+Just debloat windows and you'll be fine.
+[END R2055]
+
+[R2056 C 2025-11-09 parent=R2055 speaker=1]
+BODY:
+Doing great after just learning the basics and how to optimize it, I'm not really into coding very much and just wanted to experiment with different operating systems.
+[END R2056]
+
+[R2057 C 2025-11-10 parent=UNSPECIFIED speaker=10]
+BODY:
+At least you tried it. Linux still isn't for everyone those are the facts. At the end of the day, use what works for you and be happy with it.
+[END R2057]
+
+[R2058 C 2025-11-09 parent=UNSPECIFIED speaker=11]
+BODY:
+What Nvidia card do you have?
+[END R2058]
+
+[R2059 C 2025-11-09 parent=R2058 speaker=1]
+BODY:
+NVIDIA GeForce GT 710, GK208B
+[END R2059]
+
+[R2060 C 2025-11-09 parent=UNSPECIFIED speaker=12]
+BODY:
+How can you really be sure if you're not distro-hopping every week?
+[END R2060]
+
+[R2061 C 2025-11-09 parent=R2060 speaker=1]
+BODY:
+I'll test some distros that people have been recommending like Ubuntu or CatchyOS, probably on a separate device like a laptop. Just thought that I could just switch to linux easily but needed more things to learn.
+[END R2061]
+
+[R2062 C 2025-11-10 parent=UNSPECIFIED speaker=13]
+BODY:
+Personally, I also tried Mint Cinnamon and had some kind of audio snapping/popping/static kind of issue with my headphones (Sony WH-1000XM4).  I switched to Ubuntu linux and the problem went away.  iirc this was maybe like 2-4 years ago.  I just play games on my PC on Steam and it works great with my NVIDIA RTX 3070.
+    
+      Ubuntu gives you the option to install the NVIDIA drivers for you iirc.  Either when initially installing the OS, or when you download it, there is an option you select to install NVIDIA drivers.  Then when you're in the desktop GUI you just select the driver you want to use from some application iirc.
+    
+      Works great for me just for gaming on Steam
+    
+      But yeah I should also add there seems to be a consensus view that AMD GPUs are a better choice for linux gaming because their drivers being open source make things better and easier.
+[END R2062]
+
+[R2063 C 2025-11-10 parent=UNSPECIFIED speaker=14]
+BODY:
+I would have liked to have known your specs. I have had issues with old hardware, for example systems from the 2010-2013 era.
+[END R2063]
+
+[R2064 C 2025-11-10 parent=UNSPECIFIED speaker=15]
+BODY:
+Try using cachyos. I installed it on my old laptop with gtx 1050 with hyperland. It works fine for me. Other distros were getting stuck in the boot loop. I was even able to configure it so that it uses the SSD as the boot and root drive and the HDD as the main home folder.
+[END R2064]
+
+[R2065 C 2025-11-10 parent=UNSPECIFIED speaker=16]
+BODY:
+I was just searching around and I'm amazed Linux Mint doesn't bother to give good system requirements.
+    
+      All they say in their FAQ is how much RAM, disk space, and a minimum resolution you need. Then I found a link pointing to a giant github thread containing reviews of hardware, which is borderline useless. They could do so much better warning about hardware compatibility under the kernel they provide, or give warnings about other common items that can cause problems like bluetooth adapters, USB wifi adapters, fingerprint readers, and old NVIDIA graphics cards that don't work on the official drivers.
+[END R2065]
+
+[R2066 C 2025-11-10 parent=UNSPECIFIED speaker=17]
+BODY:
+linux is kind of an hit or miss with drivers, if you still want to have something like a linux experience i suggest you to try WSL. it's like a VM with linux for windows, but it only has terminal. i use it everyday and i like it.
+[END R2066]
+
+=== THREAD t3_vjvkab | root=R3110 ===
+
+[R3110 P 2022-06-24 parent=- speaker=1]
+TITLE: My Failed Decade-Long Quest to Move to Linux
+BODY:
+TLDR; I am using Purism's Librem Mini PC, on which I've tried nearly a dozen distros. I've run into system corruption bugs or system instability on Redhat/SUSE-based distros. I have suffered from very unstable Wifi connections on Debian-based distros, not to mention other issues. I can't seem to get a stable system and a stable Wifi connection in the same distro. I have no idea what to do next.
+    
+      I'm FOSS nerd and I really hate Windows' privacy intrusions. I've been trying for long time to move to Linux but I've always failed. I am posting this hoping that someone can help me understand why.
+    
+      I flirted with Linux for awhile, but in the early 2010s, I made a few serious attempts to switch to Linux. I wasn't impressed by Ubuntu, and tried openSUSE and Linux Mint, but I didn't get far.
+    
+      Later in the decade, I tried Ubuntu and its flavours again. I spend months trying to get Ubuntu 16.04 working, but failed.
+    
+      I had been using store bought desktops and laptops so I thought that the lack of driver support in the kernel was the problem.
+    
+      Last year, I bought a Purism Librem Mini PC and set out to get it to work. Success was guaranteed right?
+    
+      NOPE!
+    
+      This time I took notes, and I'll give you the short version below:
+    
+      Note: I did sudo update & upgrade the OS whenever possible. I tried to troubleshoot the problems I ran into, but to keep things short, I've omitted the details.
+    
+      KDE NEON (based on Ubuntu 20.04) (4 months)
+    
+      It was alright for a few months until an update broke the updating system. I didn't note down the internet speeds, but I do remember having Wifi issues. I couldn't fix it and so I couldn't update the system. All sorts of smaller problems began creeping in. I eventually tried to re-install it again, but the computer was left frozen at boot time. KDE Neon had somehow soft-bricked it.
+    
+      Because I figured I had the hardware situation figured out, the problem must be the distro.
+    
+      So I started looking for another distro.
+    
+      FEDORA 35 & 36 KDE (2 months)
+    
+      After a month or so, both versions broke somehow. Fedora 35 started to have weird desktop bugs, but I had Timeshift installed! I rolled back but when I booted up and got to the login page, I couldn't enter my password. That's it. I couldn't type anything no matter what I tried. I couldn't get it in.
+    
+      So I wiped and installed Fedora 36. This time I was careful not to do any updates. But I needed VirtualBox and apparently there's a system corruption bug in a recent version. I think it did something to my system, because the wifi and audio systems just stopped working (their icons were crossed out on my taskbar). I didn't have Timeshift installed and wouldn't bother with it again given my previous experience.
+    
+      So I started looking for another distro.
+    
+      ZORIN OS 16.1 (Based on Ubuntu 20.04) (~1 week)
+    
+      Zorin OS was impressive in that they made me like GNOME 3, which I hate. I really like the ability to choose taskbar layouts. But Zorin OS gave me problems. My Pixel phone could get 65 Mbps, but Zorin couldn't get 5 Mbps. Most of the time, it was lower than that. It couldn't connect to the 5 Ghz line, and 2.4 Ghz line was way too slow. As you'll see, most Debian-based distros have this problem with my Wifi card.
+    
+      So I started looking for another distro.
+    
+      LINUX MINT 20.3 Cinnamon (Based on Ubuntu 20.04) (~10 minutes)
+    
+      After the last three failures I started going through distros more quickly, trying to find dealbreakers.
+    
+      Linux Mint 20.3 was a deal breaker and I found it very quickly. During installation, the installer couldn't find or connect to my Wifi. That was a bad sign, but I installed and persisted anyway. The OS couldn't find my wifi either. It couldn't establish enough of a connection and so I couldn't even update & upgrade my system.
+    
+      This was a shame because I really liked Mint's post-installation setup tool. With a button press, I could setup desktop colours, desktop theme colours (Night or Light), panel layout (Windows XP or Windows 7 - 10), system snapshots, adding multimedia codecs, update manager and more. Other distros take note: this is the way you should do it.
+    
+      But my internet still wasn't working. I think this is because Mint was using an ancient kernel (version 5.4 from 2019).
+    
+      So I started looking for another distro.
+    
+      KUBUNTU 20.04 LTS (Based on Ubuntu 20.04) (1 hour)
+    
+      I had Wifi and internet problems again. It was better than Mint, in that I established a connection, but it was similar to Zorin OS in very slow transfer speeds. I think I once again saw less than 5 Mbps.
+    
+      So I started looking for another distro.
+    
+      OPENSUSE LEAP 15.4 KDE Spin (~10 minutes)
+    
+      I had tried Tumbleweed a few months ago and got it installed, but the minute I tried to install something via terminal, the package manager started telling me it couldn't find dependent packages. What the hell is the point of a package manager that can't handle packages? I gave up on Tumbleweed.
+    
+      I was hoping for better with Leap, but it was the worst distro experience I had. I never even got to the installation phase. The installer didn't even offer me a screen where I could choose disk and partition layouts. It just fast forwarded to the summary page. The boot drive and installation drive were pre-selected for me. The problem is I had a data drive in there that I couldn't afford to overwrite. I could choose between drives sda, sdb, and sdc, but I was not given any information about the drives (drive manufacturer, name, size).
+    
+      That's all I was given: A choice between sda, sdb, sdc.
+    
+      Not dumb enough to risk overwriting my data drive, I ended my foray into Opensuse there.
+    
+      So I started looking for another distro.
+    
+      LINUX MINT DEBIAN EDITION 5 Cinnamon (Based on Debian 11) (~1-2 hours)
+    
+      Unlike Linux Mint, the LMDE 5 installer was not user friendly. LMDE 5 insisted upon there being no capital letters or spaces in the username, device name or password fields. Not a good start.
+    
+      I got good download speeds with LMDE 5 (up to 27 Mbps) when downloading an ISO, but later the Wifi connection became flaky. It kept connecting and disconnecting. Or despite showing a connection, the line would be dead.
+    
+      Also, unlike Linux Mint 20.3, I couldn't get my bluetooth headset to work. In Mint, it took 20 seconds, but in LMDE 5, I just couldn't get the device to pair. I would press connect and wait but nothing would happen. My headset is very new, but it doesn't explain why Mint 20.3 with its 2019 kernel (5.4) was able to connect to my headset, but LMDE with kernel version 5.10 couldn't.
+    
+      So I started looking for another distro.
+    
+      KUBUNTU 22.04 (Based on Ubuntu 22.04) (~6 hours)
+    
+      I was hesitant to try this release because it was based on Ubuntu 22.04, which was not well received.
+    
+      The wifi and internet connection seemed to have the same problem as Linux Mint: The internet worked for a while, and then the next day, the Wifi connection started cutting off and on, over and over. While it was working, I averaged only about 4.4 Mbps. When the connection went flaky, download speeds fell to 10-50 KB/s!
+    
+      So I started looking for another distro... but I thought this is crazy, maybe I should talk to someone about this. Besides, I'm running out of distros!
+    
+      CONCLUSIONS
+    
+      I don't know what the fuck is going on. I have been trying for over a decade to migrate to Linux without success. I've tried desktops, laptops and even bought a device from a Linux manufacturer with mostly FOSS drivers, but nothing seems to work for more than a couple months. The only common thing here is me, but I'm not going around deleting system files or clicking on ads on sketchy websites. I run my browsers with adblockers and noscript and every bit of protection I can think of.
+    
+      I can't figure out what is causing all these distros to fail. The only thing I can think of is that I like to use Bleachbit to clean my system daily, but I try to leave system files alone. Maybe I'm deleting system files somehow? Or has Linux just not gotten as far as I wished it had?
+    
+      Debian-based systems really don't like my Wifi card. I don't know why. I have the Qualcomm QCNFA222, which is a Wifi 4 (n) + Bluetooth 4.0 card. Its well-supported in Linux land, because its the one of the most powerful Wifi adapters with FOSS drivers. Unlike Wifi 5 and above, where most cards have binary blobs, my card has fully FOSS drivers. ThinkPenguin, Purism and other Linux hardware retailers still ship it for that reason. And because it's an old card, its drivers should be in the kernel. So why the hell can't most Debian-based distros even maintain a reliable connection to it, much less a fast one? I've tried suggestions like disabling hardware crypto in Debian-based distros and also physically removing and re-installing it to no avail. Besides, it works very smoothly on Fedora, and I can get more than 30 Mbps there. So what gives?
+    
+      NEXT STEPS
+    
+      I just want a stable distro with desktop environment I can stand (please not GNOME 3). I just want my bluetooth headphones to work. I want a fast and stable internet connection (My internet can do 70-100 Mbps, but I'll settle for 25-30 Mbps). I don't want my system break every few weeks or months.
+    
+      I've spent most of a year trying to get my computer working with Linux. I've persisted this far because I don't like an OS that spies on you and because I want to like Linux. I knew that switching to Linux would come with issues, but I never imagined that I couldn't even get a stable desktop running for a few months.
+    
+      I'm sitting here feeling defeated. Thinking about going back to Windows. Is my experience unusual? What am I doing wrong? What should I do next?
+[END R3110]
+
+[R3111 C 2022-06-24 parent=UNSPECIFIED speaker=2]
+BODY:
+I think the issue is that you're installing so much crap on your system to make it "secure" that its breaking the functionality of it. Some VPN services are known to make Wi Fi nonfunctional in Linux. Also, you don't need programs to clean your filesystem. Linux is not Windows, and doesn't suffer the level of fragmentation Windows does. The program may be unintentionally deleting config files and other data vital to the OS. You don't need it. If every computer amongst every desktop/laptop you have tested keeps breaking after a few months, the problem isn't Linux, it's you. The kernel is stable. The only explanation is that you're making it unstable.
+[END R3111]
+
+[R3112 C 2022-06-24 parent=R3111 speaker=1]
+BODY:
+None of the Debian systems except KDE Neon had a VPN installed. Nor did I even install Bleachbit since Zorin OS. At least 5 Debian-based distros had serious problems before I did more than update and upgrade.
+[END R3112]
+
+[R3113 C 2022-06-24 parent=UNSPECIFIED speaker=3]
+BODY:
+It sounds really frustrating.
+    
+      I do not have any specific idea what gremlin is crossing the wires in your machines.
+    
+      Did you try any of the purism support avenues? https://puri.sm/contact/ I have no idea how good they are but since you bought something that is advertised as linux friendly it would not be unreasonable.
+    
+      I find it weird that as I understand it you are always having the same issue on multiple machines which is slow internet. Is it possible there is some other factor like the router?
+    
+      I think that distro hopping is not the answer here. Maybe try leaving bleachbit alone for a while; you probably have the space to let things pile up. I mostly stopped using it and I find it includes a lot of dumb stuff by default like bash history. For one thing there are other shells than bash, and for another history is really helpful and takes virtually zero space. Just empty your trash or whatever by hand rather than relying on an automated tool if you suspect it is causing you grief.
+    
+      Maybe there is a way to find out what it is that works as intended in certain distros (e.g. wifi on Fedora) and bring it to distros that otherwise please you.
+https://puri.sm/contact/
+[END R3113]
+
+[R3114 C 2022-06-24 parent=R3113 speaker=1]
+BODY:
+No, I tested the other computers in the house. My phone and other PC is getting 60+ Mbps. Only my PC is having these problems. I even download a distro iso on my phone because my PC is having so much trouble, which it did quickly.
+    
+      As I said before, since Zorin OS, I haven't installed any programs; just sudo apt update && sudo apt upgrade. Most of the distros I tried since Zorin were Debian-based, and they all had wifi/internet problems from the get go.
+    
+      I take it my problems are unusual?
+[END R3114]
+
+[R3115 C 2022-06-25 parent=R3114 speaker=4]
+BODY:
+Just because the router works with other devices does not mean that it works with your Qualcomm nic. Your other PC and phone could likely be using other protocols. Try a different router and or wireless card. If the issue is resolved the problem was one of those. I generally recommend Intel nics because I have yet to have an issue with one. (Not killer by Intel)
+    
+      To me it sounds like distro hopping isn't going to help. Resolve your wifi issue before doing or installing anything else on the system short of any diagnostic utilities.
+[END R3115]
+
+[R3116 C 2022-06-24 parent=UNSPECIFIED speaker=5]
+BODY:
+The only common thing here is me,
+    
+    
+      Agreed - you even tried different computers....
+    
+      You sound like someone a bit OCD  (bleachbit??? - FFS), with great ideas, but a complete lack of patience and confidence in yourself when it comes to troubleshooting....   And so you try another distro - although "try" is a strong term - I've had longer shits than the amount of time you put into at least one effort.
+    
+      ... and maybe a bit of not bothering to read stuff to begin with...
+    
+      
+      insisted upon there being no capital letters or spaces in the username
+    
+    
+      Err, you CANNOT HAVE SPACES IN A USERNAME  - so the installer did right.... Quit moaning about it.
+    
+      Also, while Linux is case sensitive, many things are not, although a certain case is often expected - and things can go tits-up if the sometimes not-brutally enforced guidelines are not followed.
+    
+      Usernames, hostnames and domain names are amongst these items - keep them all lower case to avoid trouble - yes, M$ have domains and workgroup names in ALL upper case - but behind the scenes they are lower.
+    
+      Insist on mixing case in them and you will be once again posting some LiNuX HaTeS Me, oH I'm sO mIsErAbLe before long....
+    
+      Pick a distro and stick with it - your hardware suggests that PureOS would be a good bet....
+[END R3116]
+
+[R3117 C 2022-06-24 parent=R3116 speaker=1]
+BODY:
+Yes, the username I'm used to, but the rest of it, I wasn't.
+[END R3117]
+
+[R3118 C 2022-06-24 parent=R3117 speaker=5]
+BODY:
+So why whine about something you are
+    
+      
+      used to
+    
+    
+      and so, should expect not to work or be accepted??....
+[END R3118]
+
+[R3119 C 2022-06-24 parent=MISSING:t1_idlvy9l speaker=1]
+BODY:
+Yeah, but that's a whole level of work, with no guarantees I'd get it right. Get some minor detail about one part wrong and I'd be in a mess. That's why I looked for a turnkey solution from a Linux manufacturer.
+[END R3119]
+
+[R3120 C 2022-06-24 parent=UNSPECIFIED speaker=6]
+BODY:
+I'd start with downloading e.g. Memtest86 and giving your RAM and CPU a super-thorough check.
+[END R3120]
+
+[R3121 C 2022-06-24 parent=R3120 speaker=1]
+BODY:
+I spent more than an hour running Memtest86 yesterday. I didn't do all the tests, but nothing came back negative. Maybe I'll run the full suite tonight.
+[END R3121]
+
+[R3122 C 2022-06-24 parent=MISSING:t1_idlisor speaker=1]
+BODY:
+I played around with it, but if you want to try again:
+    
+      Network controller: Qualcomm Atheros AR9462 Wireless Network Adapter (rev 01) Subsystem: Lite-On Communications Inc AR9462 Wireless Network Adapter Kernel driver in use: ath9k Kernel modules: ath9k
+    
+      Ethernet controller: Realtek Semiconductor Co., Ltd. RTL8111/8168/8411 PCI Express Gigabit Ethernet Controller (rev 07) DeviceName: Ethernet controller Subsystem: Realtek Semiconductor Co., Ltd. RTL8111/8168/8411 PCI Express Gigabit Ethernet Controller Kernel driver in use: r8169 Kernel modules: r8169
+[END R3122]
+
+[R3123 C 2022-06-24 parent=R3122 speaker=2]
+BODY:
+Try creating /etc/modprobe.d/ath9k.conf with the following contents:
+    options ath9k nohwcrypt=1
+      Save and reboot.
+    
+      As per the Arch Wiki, "As of Linux 3.15.1, some users have been experiencing a decrease in bandwidth. In some cases this can fixed by setting the nohwcrypt=1 option for the ath9k module."
+    
+      https://wiki.archlinux.org/title/Network_configuration/Wireless#ath9k
+https://wiki.archlinux.org/title/Network_configuration/Wireless#ath9k
+[END R3123]
+
+[R3201 C 2022-06-24 parent=R3123 speaker=1]
+BODY:
+Yeah, if you check my post, I've already tried disabling Hardware encryption, and a dozen other things.
+[END R3201]
+
+[R3124 C 2022-06-25 parent=UNSPECIFIED speaker=4]
+BODY:
+My dude you seem to be struggling more than me with my horribly supported touchbar Mac book pro.
+    
+      I just bought a new computer and everything works camera, fingerprint sensor, speakers, touch pad gestures, I have wifi disabled but the Bluetooth works wonderfully with new Bluetooth headphones.
+    
+      Edit if you want new Bluetooth headphones to work well you need a new Bluetooth card. I have Linux mint installed on a laptop from 2015. The performance with the built in Bluetooth was meh it worked but if moved more than a foot from it had connectivity issues. I went and bough a Linux compatible bt v5.x USB dongle and it worked like 100x better. My new laptop works like 1000x better.
+    
+      I'm running a precision 5760.
+[END R3124]
+
+[R3125 C 2022-06-25 parent=MISSING:t1_idnfsxz speaker=4]
+BODY:
+Does mint have as many kernels in the repos as Manjaro?
+[END R3125]
+
+[R3126 C 2022-07-21 parent=UNSPECIFIED speaker=7]
+BODY:
+I'm on the same boat.
+    
+      Have tried multiple distros over the years but they are all a pain to set up for casual media use. Let's not talk about productivity. Getting something basic such as a Bluetooth headset/headphone to work out of the box is a PITA. Won't even get into outlook, softphone clients or the large number of enterprise tools that just work on windows or even macos but are severely handicapped or very cumbersome to configure/operate on Linux.
+    
+      Tried Mint 20.3 a few days ago after three or four years away, out of the box, with a fresh install, the OS will only detect my Sony Wh-1000xm3 as as headset. Can't even listen to music via Bluetooth. Same crap as 10 years ago, that's just pathetic.
+    
+      I do have an Ubuntu server on my pi4, handling pi-hole, docker and samba shares and it's great for that. However, for every day/productivity use, I have to go back to windows.
+[END R3126]
+
+[R3199 C 2022-06-24 parent=MISSING:t1_idlx27m speaker=1]
+BODY:
+Yeah, I opened it up yesterday, pulled it out of its socket and put it back in and a hail mary thing. Nothing really changed.
+    
+      Maybe I should do what you said and swap out my wifi card.
+[END R3199]
+
+[R3200 C 2022-06-25 parent=MISSING:t1_idlx27m speaker=8]
+BODY:
+This is a good idea. The two things that stand out here are that the wifi card needs to be replaced. The other is forget the bleachbit and stick with a distro until you learn it and learn to troubleshoot it.
+    
+      We all know that wifi on Linux can be frustrating and the Atheros chips used to be an easy way of getting wifi up and running. Now it is just better to find a reliable Intel adapter that has firmware in the kernel. Any pc is more usable with a reliable network connection.
+[END R3200]
+
+=== THREAD t3_1uiay52 | root=R1757 ===
+
+[R1757 P 2026-06-28 parent=- speaker=1]
+TITLE: My experience with GNU/Linux.
+BODY:
+I'm gonna be honest, GNU/Linux may never be a good choice for desktop usage for the general consumer. I've used GNU/Linux for 6 years in some way or another and I've come to this conclusion. I'm not an expert nor I will pretend to be one. I'm just gonna spill my experience:
+    
+      For many problems, the GNU/Linux ecosystem "offers" many "solutions". The solutions themselves are often clustered with problems of their own and may need each other to work at all. For example there's X11 and Wayland. They have many problems and Wayland needs XWayland to make legacy Xware work. Or another example, the way this system handles audio. There's alsa, then pulseaudio and then pipewire. Its complicated but it looks like GNU/Linux systems are ductaped and WD40'd.
+    
+      A year ago when I tried using Linux Mint Audio straight up broke for me in a few weeks into Linux Mint, alongside bluetooth and wifi. It was SO BAD I was about to break down and I switched back to Windows 11. Let's just not forget Mint is meant to be a reliable easy to use system. And once again let's just not forget the cult of Linux users. I thought Linux was OK for desktop usage but wow I've realized many STRUCTURAL problems of GNU/Linux.And people say GNU/Linux is getting widespread among certain groups but I'd like to underline the fact that they are niche groups.. I'm talking about general consumer, who wants their computer, Microsoft Office and other proprietary software to work. Which happens to be me.
+    
+      I'd like to say that while I have some problems with Windows 11 I think its a good os and never failed on me once. (Problems being high ram consumption, slightly laggy start menu, inconsistent UI and awkward backwards compatibility) I am someone who likes researching and using different operating systems as a hobby and I really love the concept of Nix' declarative and one config rules em all nature. When I buy a newer and bigger nvme ssd I'll clone the Windows 11 install with something like macrium, expand the partition and also install Nix OS for learning and experimenting. Still, Windows 11 will stay as my daily driver. I just hope Nix documentation becomes easy to understand.
+    
+      With that said I'm also interested in M chip Macbooks. The UNIX system that is polished appeals to me and since both the hardware and software are developed by the same company I expect great experience. Not just that, the passive cooling is very appealing to me, I like systems that passively manage heat. Fans are loud on my gaming laptop lol.
+    
+      And as I said before, I'm not gonna pretend to be an expert. I'm just interested in computers and I'm talking in MY experience. Your experience might be good, Idk. (which is unlikely as your average GNU/Linux users have 0 maturity to the point that they take any criticism to their system personally so they are unlikely to be in this subreddit anyway LOL)I'm not a native English speaker and I'm writing this late at night so I'm sorry for potentially badly written text and I hope I could get the point across.
+[END R1757]
+
+[R1758 C 2026-06-28 parent=UNSPECIFIED speaker=2]
+BODY:
+You're right, it's not for general consumers. It's for engineers. Let's keep it that way.
+[END R1758]
+
+[R1759 C 2026-06-29 parent=R1758 speaker=1]
+BODY:
+Sure...
+[END R1759]
+
+[R1760 C 2026-06-29 parent=R1758 speaker=3]
+BODY:
+It's an odd paradox. Windows is easy for generous users but a PIA for developers. Linux is a PIA for general users but it's so much easier to grab stuff and get stuff done.
+[END R1760]
+
+[R1761 C 2026-06-28 parent=UNSPECIFIED speaker=4]
+BODY:
+The problem with Linux is that it's very system dependant. Windows just works with anything because manufacturers test with it. 
+    
+      Linux is very hit or miss with hardware support. On my PC, for example, I was able to permanently move from Win 11 to Mint with no major issues, only some minor ones that took a day to fix.
+    
+      If Linux had more desktop market share, manufacturers would be forced to test products with it and develop dedicated drivers. Unfortunately today it's up to the open source devs to fix and make everything work. Not only that, for niche hardware there's often no error reports, so they don't even know there's a problem.
+[END R1761]
+
+[R1762 C 2026-06-28 parent=UNSPECIFIED speaker=5]
+BODY:
+I think one of desktop Linux’s pitfalls is that the assumption is that the user will know how to fix their system and the user would just look up how to fix it. This is one of the biggest reasons I’ve seen people hesitate to switch over, this and software/hardware compatibility.
+    
+      A lot of what most people do on their PCs can be done in a browser and they work fine most of the time on Linux. I’ve had friends that don’t know much about computers at all want to try Linux and they’ve been mostly fine. It’s not as hard as most people make it out to be.
+    
+      However, when stuff doesn’t work as expected it can be a nightmare for them and myself too.
+[END R1762]
+
+[R1763 C 2026-06-29 parent=R1762 speaker=6]
+BODY:
+I think one of desktop Linux’s pitfalls is that the assumption is that the user will know how to fix their system and the user would just look up how to fix it.
+    
+    
+      Can you elaborate a bit on your thinking on this? Like a couple days ago my w11 install updated and the task bar is gone. How is that fixing itself if not by me looking up if others have had the same issue bc I have no damn idea. How is this any different in linux?
+[END R1763]
+
+[R1764 C 2026-06-28 parent=UNSPECIFIED speaker=7]
+BODY:
+Linux as a workstation is basically on "beta", freedesktop.org is slowly standardizing things, like Pipewire for audio and media, Wayland for display, SystemD for plumbing, upcoming flatpak v2 for app distribution, etc...
+http://freedesktop.org
+[END R1764]
+
+[R1765 C 2026-06-29 parent=R1764 speaker=8]
+BODY:
+i hate systemd
+[END R1765]
+
+[R1766 C 2026-06-28 parent=UNSPECIFIED speaker=9]
+BODY:
+"With that said I'm also interested in M chip Macbooks. The UNIX system that is polished appeals to me and since both the hardware and software are developed by the same company I expect great experience. Not just that, the passive cooling is very appealing to me, I like systems that passively manage heat. Fans are loud on my gaming laptop lol."
+    
+      Switch to mac you will have less issues because the os is optimised for the hardware. you will have less problems to find help because users has the same hardware. You say you have a laptop for gaming, unfortunately you wont have lots of games running on MAC.
+[END R1766]
+
+[R1767 C 2026-06-29 parent=R1766 speaker=1]
+BODY:
+Im a casual, i only need terraria and minecraft lol
+[END R1767]
+
+[R1768 C 2026-06-29 parent=UNSPECIFIED speaker=10]
+BODY:
+Who gives a shit
+[END R1768]
+
+[R1769 C 2026-06-29 parent=R1768 speaker=1]
+BODY:
+There are a lot of GNU/Linux users who tell its ready for desktop usage and I fell for it. There might be regular people other than me who could fell into this trap so I decided to share my experiences and thoughts. How rude!
+[END R1769]
+
+[R1770 C 2026-07-05 parent=UNSPECIFIED speaker=11]
+BODY:
+Linux is entirely ready for desktop use if you actually take the time to learn your system and how it works. Most people are fucking stupid and couldn’t change an audio device in windows much less actually use their system properly
+[END R1770]
+
+[R1771 C 2026-07-06 parent=R1770 speaker=1]
+BODY:
+Im talking about general consumer here and most people don't want to deal with mkinitcpio that broke on one day preventing GNU/Linux to boot. (Not saying it breaks constantly but it happens) They just want to play games or write some articles, in other words, get their job done. They don't (want to) care about the OS. It can be ready for niche users but not for the general population.
+[END R1771]
+
+[R1772 C 2026-06-28 parent=UNSPECIFIED speaker=12]
+BODY:
+I guess that decentralized open-source model hit natural limits. There are different people working independently on different things and no Board or whatever coordinates them, but these components are supposed to work together somehow 🤷‍♂️
+[END R1772]
+
+[R1773 C 2026-06-28 parent=UNSPECIFIED speaker=13]
+BODY:
+Ur the realest one
+[END R1773]
+
+[R1774 C 2026-06-28 parent=UNSPECIFIED speaker=14]
+BODY:
+I mean yeah a lot of hardware does work with Linux nowadays 9 times our of 19 when installing Linux ok a device and using it personally haven't had issues but it's definitely better than before and Linux as a whole is in a transition phase to Wayland so there's bound to be some issues because of it  but I wouldn't say Linux isn't fit for regular consumers but I wouldn't put it on the level of Windows from experience a lot of hardware works on Linux and there's some really good alternatives for programs that aren't usable on Linux so yeah it can be a mess on non supported devices mostly ARM devices but some X86 as well
+[END R1774]
+
+[R1775 C 2026-06-29 parent=UNSPECIFIED speaker=15]
+BODY:
+The ones having the most problems with Linux are the ones that are used to being able to manage their own computer with Windows, because they have used Windows for years and years, but are not computer professionals.All the hours spent tinkering with Windows over the years does not translate well to Linux.This is why I have friends who have tried Linux with much the same result as you describe, but my elderly parents and uncle is happily running Linux and praising how stable it is, how it "just works".If you're going to run Linux on a system you have to check the hardware compatibility, all HW manufacturers have Windows drivers, not all bother with Linux.Same with software, if you need a program that isn't supported on Linux you are out of luck.
+    
+      I do not recommend Linux for everyone, but if the use case support it I prefer Linux on computers I manage (both at work and for relatives) because it's less work for me :)The community is a big part of this problem by repeating the bullshit mantra of Linux being the best OS for every use case.Like gaming.Has it become easier on Linux than it used to be?Yes, by leaps and bounds!Has it become good enough that I ditched my last remaining Windows install and are now running Linux on my gaming rig, too?Sure has.Is it AS EASY to get to work for people used to Windows with no prior Linux experience?No, not by a long shot.Does it support every popular game out there?Again, no, not by a long shot.As for other software, it's not "just" running a VM or Bottles or Winboat to get a Windows-only program to run if you're not a sysadm or a computer nerd (I'm both, don't shoot), most people just want to download a program, install it and run it.
+    
+      So yeah, Linux really isn't for everyone and we need to stop pretending it is.It's been my preferred OS since Debian Potato (August 2000) and it's running on everything I own (and on the company laptop), but that does not mean it's the right choice for everyone else.
+[END R1775]
+
+[R1776 C 2026-06-29 parent=UNSPECIFIED speaker=16]
+BODY:
+"Its complicated but it looks like GNU/Linux systems are ductaped and WD40'd."
+    
+    
+      They are. I mean, it's probably a bit disingenuous to chalk it up to that ALONE. But like... In general, yes.
+    
+      All of your other points are valid.
+    
+      Why did you want to use Linux if Windows is working for you anyways? If you simply wanted to tinker, which Linux IS excellent for... I wouldn't "tinker" on your main rig you use for other tasks.
+    
+      The people you're describing sometimes DO succeed in switching to Linux with simple tasks, LibreOffice might be better to some, as it still supports Docx files and requires no subscription. Others find LibreOffice fucking ugly, and either prefer other options (such as OpenOffice) or prefer Windows or Mac simply for real Microsoft Office support. Sometimes there's also pure parity, like Google Chrome as your browser? Mac, Linux and Windows have it.
+    
+      Linux, like other systems, do tend to be fairly stable if you don't do much with them. But doing "much" with them is a gauge you ultimately decide.
+    
+      For example, I use Linux as my main operating system on my gaming rig! But... I also expect issues. I have BTRFS back-ups for when I inevitably screw something up, hardware back-ups, and I switched to Linux from Windows because I was A) tired of my system constantly needing to be reminded I hate ads, and B) I choose Arch specifically because it ALLOWS me to break my system.
+    
+      B probably comes as a surprise, but I'm a nerd. My PC best not tell me no. Arch will warn you when you're about to do something stupid... But if you say "Go!" It goes.
+    
+      This is usually BAAAAAAD. Most users wouldn't want this I'd assume... But I expect my system to break, I have back-ups and don't store anything to sensitive in there anyways.
+    
+      Point of all this rambling is... I chose Linux BECAUSE of inherent issues with Windows that I had. If you don't share those same concerns, Windows will usually win. It has the most users, most hardware AND software support, and an actual company with actual revenue backing it up.
+[END R1776]
+
+[R1777 C 2026-06-28 parent=UNSPECIFIED speaker=17]
+BODY:
+I can't speak to why you had/have issues with Mint. About 9months ago, I built a machine with a 12th gen Intel, DDR5 and NVIDIA GPU. The mobo has onboard wifi and Bluetooth. Everything works beautifully. And I do mean everything. I've so far found suitable software for all my basic needs, inc. Steam and a few game emulators. Tho I am running VirtualBox with Win10 for just 1 Linux incompatible software I cannot do without, and that works flawlessly too. Everything I plug in USB connects and works perfectly. It's literally a dream machine. But then, I haven't tried anything too fancy to force anything either.
+[END R1777]
+
+[R1778 C 2026-06-29 parent=R1777 speaker=1]
+BODY:
+Bro I didn't try anything fancy either 😭😭😭😭
+[END R1778]
+
+[R1779 C 2026-06-29 parent=R1777 speaker=18]
+BODY:
+"I've never had an issue. So when multiple other people express their struggles with hardware, I feel entitled to invalidate their struggles"
+    
+      Every single time. Linux works until it doesn't, and you'll have 1001 fanboys distracting,  denying or deflecting. Why couldn't be a bit more synpathetic? Maybe actually read what OP wrote? They're on a gaming laptop, which are much more hit-and-miss than carefully selected components assembled onto a tower PC.
+[END R1779]
+
+[R1780 C 2026-06-29 parent=UNSPECIFIED speaker=19]
+BODY:
+Exactly what I’ve been saying since I used it four years ago.
+[END R1780]

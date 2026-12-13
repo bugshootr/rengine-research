@@ -1,0 +1,1749 @@
+
+=== THREAD t3_1ygz10e | root=R6435 ===
+
+[R6435 P 2026-12-09 parent=- speaker=1]
+TITLE: [28332] Пишу терминальный музыкальный плеер под Linux - MPRIS, mpv, YouTube Music и SoundCloud. [28333] Нужна критика от линуксоидов
+EXTERNAL: https://www.reddit.com/gallery/1ygz10e
+BODY:
+[28334] Привет! [28335] Я делаю BlankCloud - музыкальный плеер для терминала, и сам сижу на Linux, так что под него он сделан в первую очередь. [28336] Хочу услышать мнение людей, которые живут в терминале.
+    
+      [28337] GitHub: https://github.com/MrSnowman169/BlankCloud
+    
+      [28338] Что есть именно для Linux
+    
+        
+      
+      [28339] MPRIS по D-Bus: медиаклавиши, кнопки на наушниках и виджет плеера в панели DE / бара работают
+    
+    
+      
+      [28340] один бинарник на Go, звук через mpv (общение по JSON IPC), стримы через yt-dlp
+    
+    
+      
+      [28341] свои файлы: bcd track.flac или bcd ~/Music, можно сделать плеером по умолчанию для аудио
+    
+    
+      
+      [28342] настройки в ~/.config/blankcloud/config.json, их можно править руками, есть BLANKCLOUD_HOME
+    
+    
+      
+      [28343] лишние опции для mpv через BLANKCLOUD_MPV_ARGS, например --audio-device=...
+    
+    
+      
+      [28344] все клавиши переназначаются, и они работают в русской раскладке
+    
+    
+      
+      [28345] никаких фоновых сервисов: закрыл - ничего не висит
+    
+    
+      
+      [28346] Что умеет вообще
+    
+      [28347] Поиск по YouTube Music / YouTube / SoundCloud и своей библиотеке, страницы артистов и альбомы, "Волна" с похожей музыкой, караоке с синхронным текстом, импорт плейлистов по ссылке (Spotify, YouTube, SoundCloud), эквалайзер, 7 тем и 5 стилей интерфейса. [28348] Есть приложение для Android - пульт и экран с текстом песни по домашнему Wi-Fi.
+    
+      [28349] Установка
+    
+      [28350] curl -fsSL https://raw.githubusercontent.com/MrSnowman169/BlankCloud/main/install.sh | sh
+    
+      [28351] Скрипт ставит mpv и yt-dlp. [28352] Если не любишь curl | sh (понимаю), можно скачать бинарник из Releases или собрать: go build -trimpath -ldflags "-s -w" -o blankcloud .
+    
+      [28353] О чём хочу спросить
+    
+        
+      
+      [28354] Как ставится на ваших дистрибутивах? [28355] Я проверял на Arch-based, на остальных не уверен.
+    
+    
+      
+      [28356] Нормально ли работает MPRIS в вашем окружении (GNOME, KDE, Hyprland, что угодно)?
+    
+    
+      
+      [28357] Пакет для AUR - нужен? [28358] Пока его нет.
+    
+    
+      
+      [28359] Честно: проект молодой, а значительную часть кода я писал вместе с Claude Code. [28360] Решения и тесты на мне. [28361] Лицензия MIT.
+[END R6435]
+
+[R6436 C 2026-12-09 parent=UNSPECIFIED speaker=2]
+BODY:
+[28362] Присоединяйтесь к нашим социальным сетям:
+    
+        
+      
+      [28363] Игровой сабреддит — r/ru_linuxgaming
+    
+    
+      
+      [28364] Telegram — новости из мира Linux и open source (https://t.me/linuxteam_ru)
+    
+    
+      
+      [28365] Discord — живое общение и помощь с Linux (https://discord.com/invite/byES86unPH)
+    
+    
+      
+      [28366] Если у вас есть вопросы или предложения — пишите в комментариях.
+    
+      [28367] I am a bot, and this action was performed automatically. [28368] Please contact the moderators of this subreddit if you have any questions or concerns.
+[28369] /r/ru_linuxgaming/
+https://t.me/linuxteam_ru
+https://discord.com/invite/byES86unPH
+/message/compose/?to=/r/ru_linux
+[END R6436]
+
+[R6437 C 2026-12-09 parent=UNSPECIFIED speaker=3]
+BODY:
+[28370] Не будет поддержки cue, tta, flac, wav, и прочих старых форматов и специфичных, то твой плеер юзлесс копирка прочих, уже есть куча красивых плееров, которые не умеют в специфику cue+tta, cue+wav/flac и прочее. [28371] Которые не умеют в плейлисты .m3u и прочее.
+[END R6437]
+
+[R6438 C 2026-12-09 parent=R6437 speaker=1]
+BODY:
+[28372] Локальные файлы плеер уже играет - FLAC, WAV, TTA, APE, WavPack, DSF, ALAC, Musepack и прочие, без пережатия. [28373] Можно открыть файл или целую папку: bcd ~/Music.Проект на стадии развития только вот как раз в следующем обновлении добавлю cue, .m3u.И по поводу копирок, я не видел вообще консольных плееров с хотя бы приблизительно похожим функционалом и интеграцией с телефоном, идея появилась когда нашел свой старый ноут который включается минут 5, так что если я что-то и скопировал то неосознанно, если скажешь название подобных проектов буду рад!
+[END R6438]
+
+[R6439 C 2026-12-09 parent=UNSPECIFIED speaker=4]
+BODY:
+[28374] очень интересно как же происходит взаимодействие со своей медиатекой
+[END R6439]
+
+[R6440 C 2026-12-09 parent=R6439 speaker=1]
+BODY:
+[28375] Сейчас так: открываешь файл или папку - bcd ~/Music/Альбом или просто путь в строке поиска. [28376] Папка читается вместе с подпапками и становится списком, теги и обложки берутся из файлов, ее можно сохранить как плейлист. [28377] Ещё можно включить открытие двойным кликом из файлового менеджера.
+    
+      [28378] Полноценной медиатеки со сканированием и разбивкой по исполнителям и альбомам пока нет, честно. [28379] Это следующий большой шаг
+[END R6440]
+
+[R6441 C 2026-12-09 parent=UNSPECIFIED speaker=5]
+BODY:
+[28380] Какой API для вывода звука?
+[END R6441]
+
+[R6442 C 2026-12-10 parent=R6441 speaker=1]
+BODY:
+[28381] YTm, куки sound cloud session_id
+[END R6442]
+
+[R6443 C 2026-12-10 parent=UNSPECIFIED speaker=6]
+BODY:
+[28382] Зачем? [28383] Уже есть куча этих ваших плееров для терминала. [28384] Зачем ещё один?
+[END R6443]
+
+[R6444 C 2026-12-12 parent=R6443 speaker=1]
+BODY:
+[28385] Во первых для меня это интересный проект, а во вторых хороших альтернатив под свой ноут я не нашел, мне просто нравится делать такое
+[END R6444]
+
+[R6445 C 2026-12-10 parent=UNSPECIFIED speaker=7]
+BODY:
+[28386] Клёвый плеер, мне нравится. [28387] Сделай чтоб нижняя менюшка могла быть сверху, ну например с флагом каким-то если открыть и побольше тёмных тем. [28388] Чтоб можно было сделать управление vim-подобным, тоже можно через флаг, а там кому надо в ~/.bashrc пропишут. [28389] Также можно эквалайзер сделать снизу, а анимации вообще чтоб убиралась, если кому не нужна, как мне. [28390] Ну типа плеер открыл с флагом и без анимации, эквалайзер снизу, меню сверху.
+[END R6445]
+
+[R6446 C 2026-12-12 parent=R6445 speaker=1]
+BODY:
+[28391] Спасибо, за идеи! [28392] С редита ты больше всех предложил новых штук. [28393] Если я все правильно понял то реализовал все как ты и предложил
+[END R6446]
+
+[R6447 C 2026-12-10 parent=UNSPECIFIED speaker=8]
+BODY:
+[28394] чот не понял, он с мпд работать будет?
+[END R6447]
+
+[R6448 C 2026-12-12 parent=R6447 speaker=1]
+BODY:
+[28395] Пока нет: BlankCloud сам запускает mpv и управляет им. [28396] Идею с mpd записал себе. [28397] Зато на Linux есть MPRIS, так что playerctl, медиа-клавиши и виджеты в панели его видят.
+[END R6448]
+
+[R6449 C 2026-12-10 parent=UNSPECIFIED speaker=9]
+BODY:
+[28398] Извини не могу кретиковать.
+[END R6449]
+
+[R6450 C 2026-12-10 parent=UNSPECIFIED speaker=10]
+BODY:
+[28399] Так есть же cmus с возможностью подключения плагинов
+[END R6450]
+
+[R6451 C 2026-12-12 parent=UNSPECIFIED speaker=11]
+BODY:
+[28400] Сделай возможность подключить Яндекс Музыку
+[END R6451]
+
+[R6452 C 2026-12-12 parent=R6451 speaker=1]
+BODY:
+[28401] Не выйдет, я не из РФ у меня не заходит на Яндекс музыку
+[END R6452]
+
+[R6453 C 2026-12-10 parent=UNSPECIFIED speaker=12]
+BODY:
+[28402] Ну как будто вот эта крутящаяся обложка прикольно да крутится все дела но я тоже уже привык к нижнему футеру плееру поэтому как знаешь
+[END R6453]
+
+[R6454 C 2026-12-10 parent=UNSPECIFIED speaker=13]
+BODY:
+[28403] Идея норм, только вот мы не любим переходить на другие программы, особенно если они новые
+[END R6454]
+
+[R6455 C 2026-12-10 parent=UNSPECIFIED speaker=14]
+BODY:
+[28404] Ага. [28405] Сам пишет. [28406] Клоун сам ничего не может.
+[28407] https://preview.redd.it/%D0%BF%D0%B8%D1%88%D1%83-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BF%D0%BB%D0%B5%D0%B5%D1%80-%D0%BF%D0%BE%D0%B4-linux-mpris-mpv-v0-pov9jqnnso6i1.png?width=233&format=png&auto=webp&s=b626ad336368b8de696e9fdbf350315edc12b13c
+[END R6455]
+
+[R6456 C 2026-12-12 parent=R6455 speaker=1]
+BODY:
+[28408] Claude- инструмент, та и я не говорил что полностью написан вручную, сейчас руками долго и не продуктивно писать, и с чего ты взял что я сам ничего не могу написать?
+[END R6456]
+
+[R6457 C 2026-12-10 parent=R6455 speaker=15]
+BODY:
+[28409] Сейчас клоун тот кто пишет сам
+[END R6457]
+
+[R6458 C 2026-12-09 parent=UNSPECIFIED speaker=16]
+BODY:
+[28410] Он на Rust?
+[END R6458]
+
+[R6459 C 2026-12-09 parent=R6458 speaker=1]
+BODY:
+[28411] на scratch
+[END R6459]
+
+[R6460 C 2026-12-09 parent=UNSPECIFIED speaker=17]
+BODY:
+[28412] Сохранил, завтра попробую
+[END R6460]
+
+=== THREAD t3_1yibxu4 | root=R0663 ===
+
+[R0663 P 2026-12-11 parent=- speaker=1]
+TITLE: [3167] Switch to Linux
+EXTERNAL: https://i.redd.it/mok7bq8lqx6i1.jpeg
+BODY:
+[3168] Free Palestine
+    
+      [3169] Well, don't stop at boycotting Xbox, its consoles, and Game Pass. [3170] If you're really committed, go the extra mile: stop harassing Xbox fans who have absolutely nothing to do with any of this, and switch your operating system to Linux. [3171] Because let's be honest, you're almost certainly using Windows.
+    
+      [3172] Sure, that might make most of your PC game library unplayable, but hey...
+    
+      [3173] ANYTHING FOR PALESTINE, RIGHT?
+    
+      [3174] Stay strong, warriors. [3175] 🫡
+[END R0663]
+
+[R0664 C 2026-12-11 parent=UNSPECIFIED speaker=2]
+BODY:
+[3176] REMINDER: CENSOR ALL SUBREDDIT NAMES AND REDDIT USERNAMES IN REDDIT SCREENSHOTS OR YOU WILL BE BANNED!!
+    
+      [3177] Reddit screenshots only, we don't care about Twitter, YouTube or anything else.
+    
+      [3178] Please report any posts not following this rule!!
+    
+      [3179] Looking for serious or sincere discussion? [3180] Check out our new subreddit r/Gamingunjerk
+    
+      [3181] I am a bot, and this action was performed automatically. [3182] Please contact the moderators of this subreddit if you have any questions or concerns.
+[3183] /r/Gamingunjerk/
+/message/compose/?to=/r/Gamingcirclejerk
+[END R0664]
+
+[R0665 C 2026-12-11 parent=UNSPECIFIED speaker=3]
+BODY:
+[3184] “Oh, you’ll boycott Game Pass but still use Windows?” Duh, because a boycott is about getting people to actually participate. [3185] It is not some personal purity challenge where you have to remove every trace of Microsoft from your life before canceling one subscription is allowed to matter.
+    
+      [3186] Canceling Game Pass takes a few minutes. [3187] Replacing Windows can mean losing software and changing basically your entire computer setup. [3188] These are obviously not remotely equal asks. [3189] If your standard is that people have to do the second before the first counts, then all you’ve accomplished is making sure almost nobody joins the boycott. [3190] This is not even some weird excuse people invented for this specific situation. [3191] Boycott scholar Monroe Friedman describes boycotts in terms of avoiding "selected purchases." Zoe Chance, who studies consumer behavior, points to "switching costs and friction," as major factors in whether people participate.
+    
+      [3192] That is the LITERALLY the entire reason boycotts target specific products or services. [3193] You pick something enough people can realistically stop buying at the same time. [3194] You do not make complete separation from a massive company the minimum entry requirement and then act surprised when nobody participates, so this supposed contradiction just does not exist. [3195] You are confusing “not doing literally everything” with “doing nothing.” Those are obviously not the same thing.
+[END R0665]
+
+[R0666 C 2026-12-11 parent=R0665 speaker=4]
+BODY:
+[3196] Also, BDS bluntly acknowledges that Microsoft as a whole can't be avoided, that's why they're a pressure target and not a boycott target, Xbox is a boycott target because unlike Windows, it's not a necessity and you can play games in every other platform
+[END R0666]
+
+[R0667 C 2026-12-11 parent=R0666 speaker=5]
+BODY:
+[3197] Microsoft as a whole can't be avoided
+    
+    
+      [3198] I get that as a mass action that might be true, but like I don't think I've used a Microsoft product in years, Steam/Proton littlerally handles any game i've wanted to play.
+[END R0667]
+
+[R0668 C 2026-12-11 parent=UNSPECIFIED speaker=4]
+BODY:
+[3199] The fact this post was made with 100% unfettered anger amuses me so much
+[END R0668]
+
+[R0669 C 2026-12-11 parent=R0668 speaker=6]
+BODY:
+[3200] The all in or all out mindset is key to take down what resistance there already is, by making people think they're useless or shallow for what they're already doing they might as well give up to save face.
+[END R0669]
+
+[R0670 C 2026-12-11 parent=UNSPECIFIED speaker=6]
+BODY:
+[3201] I use Linux because I'm to poor to afford 32GB of RAM just for games to run decently on Windows
+[END R0670]
+
+[R0671 C 2026-12-11 parent=UNSPECIFIED speaker=2]
+BODY:
+[3202] Due to increased spam, your post has been removed because your account has low community karma. [3203] If you feel this is an error, please DO NOT message the moderators. [3204] We will manually review your post and approve the post if it fits the rules of this subreddit. [3205] (Ignore message below saying you should contact the moderators, that's an automatic Reddit site-wide thing.)
+    
+      [3206] I am a bot, and this action was performed automatically. [3207] Please contact the moderators of this subreddit if you have any questions or concerns.
+[3208] /message/compose/?to=/r/Gamingcirclejerk
+[END R0671]
+
+[R0672 C 2026-12-11 parent=R0671 speaker=3]
+BODY:
+[3209] based automod stopping bad faith chuds
+[END R0672]
+
+[R0673 C 2026-12-11 parent=UNSPECIFIED speaker=2]
+BODY:
+[3210] This post may contain triggering content for some users, therefore a spoiler has been automatically applied. [3211] Please remember to spoiler any offensive content.
+    
+      [3212] I am a bot, and this action was performed automatically. [3213] Please contact the moderators of this subreddit if you have any questions or concerns.
+[3214] /message/compose/?to=/r/Gamingcirclejerk
+[END R0673]
+
+[R0674 C 2026-12-11 parent=UNSPECIFIED speaker=7]
+BODY:
+[3215] Joke on you, I already did buddy
+[END R0674]
+
+[R0675 C 2026-12-11 parent=UNSPECIFIED speaker=8]
+BODY:
+[3216] How sad does your life have to be that someone makes a comment about a multibillion-dollar international corporation supporting a Holocaust and you turn it into petty console war bullshit? [3217] Grow a fucking spine you pathetic loser.
+[END R0675]
+
+=== THREAD t3_1ljblal | root=R6225 ===
+
+[R6225 P 2025-06-24 parent=- speaker=1]
+TITLE: [27250] Anyone switch to Linux for audio production?
+BODY:
+[27251] In 2024 at the start of the year, since my old desktop wouldn't support 11 (and on my laptop I was underwhelmed by performance), I switched to Linux (usually Pop OS or an Ubuntu derivative). [27252] This change was for gaming.
+    
+      [27253] Has anyone been able to replace Windows with Linux lately?
+    
+      [27254] I know that the DAW I actually use (FL) supports it, but where I was mostly into just sequencing, I want to do recording.
+    
+      [27255] I have an FocusRite 18i8 and an M-Audio FastTrack. [27256] I guess I'm just apprehensive about making the jump because getting technical was part of the reason I left music for a while.
+[END R6225]
+
+[R6226 C 2025-06-27 parent=UNSPECIFIED speaker=2]
+BODY:
+[27257] as a basic linux distribution user (i use windows, but i sometimes installed various linux distributions for fun), i tried couple of times, but it's too hard, most of my plugins don't have linux versions, and my audio interface works there halfassed
+[END R6226]
+
+[R6227 C 2025-06-27 parent=R6226 speaker=1]
+BODY:
+[27258] Are they proprietary plugins?
+[END R6227]
+
+[R6228 C 2025-06-26 parent=MISSING:t1_mzqadhr speaker=1]
+BODY:
+[27259] Is it free? [27260] I honestly know next to nothing about Bitwig. [27261] I know that to get where I want I might need to use multiple programs. [27262] Lmms is cool, but I could never make it my primary DAW.
+[END R6228]
+
+[R6229 C 2025-06-25 parent=UNSPECIFIED speaker=3]
+BODY:
+[27263] The Linux people are basically a cult at this point.
+[END R6229]
+
+[R6230 C 2025-06-25 parent=R6229 speaker=1]
+BODY:
+[27264] Not the first time I've heard this joke.
+    
+      [27265] Maybe if Microsoft didn't make a POS OS, people wouldn't use different software.
+[END R6230]
+
+[R6231 C 2025-06-26 parent=R6230 speaker=4]
+BODY:
+[27266] I wish fl studio was native linux compatible, instead i have to switch to shitdows 11 anytime i want to make music 😭
+    
+      [27267] (I use arch btw)
+[END R6231]
+
+[R6232 C 2025-06-25 parent=R6230 speaker=3]
+BODY:
+[27268] I don't even notice that I'm using windows. [27269] I never think about it. [27270] It literally just does what I want, whenever I want it to. [27271] And I do a shit ton on it. [27272] Multimedia production, network audio, LLM, Docker apps, it just gors on and on of things that I an others do on it without ever even thinking about what OS we're using.
+    
+      [27273] But there are idiosyncracies in all systems, operating or otherwise. [27274] And then you have the ultimate variable - end user.
+    
+      [27275] Linux is a set it and forget it OS for pinpoint usage. [27276] Not really a user-experience Beacon of awesomeness.
+    
+      [27277] Which brings me to my final point. [27278] If you think windows is a POS OS I have really, terribly bad news for you in regards to Linux.
+[END R6232]
+
+[R6233 C 2025-06-24 parent=UNSPECIFIED speaker=5]
+BODY:
+[27279] Music production on Linux is a Linux hobby, not a music hobby. [27280] What little software you do get running will barely get used between the weird time-consuming problems you will constantly encounter.
+    
+      [27281] You could be running Windows on a refrigerator and you’d still get more done than trying to make music on Linux.
+[END R6233]
+
+[R6234 C 2025-06-25 parent=R6233 speaker=6]
+BODY:
+[27282] Nah. [27283] Not anymore. [27284] Only issue is not having native plugins from big names, wine helps but some plugins refuse to work but there are always easily working alternatives. [27285] I've never had to tinker around once with some audio setup issue or midi setup, got 1000+ plugins working seamless. [27286] Reaper and ardour works great. [27287] Ableton works great with wine with zero tinkering.
+[END R6234]
+
+[R6235 C 2025-07-22 parent=R6234 speaker=1]
+BODY:
+[27288] So what's your setup? [27289] Just curious.
+    
+      [27290] This past weekend I tried Ubuntu Studio. [27291] The best result I had was it ran a game (and FL, passably). [27292] The worst was multiple crashes so heavy a "modern" (relatively, 2020 era hardware) laptop came to a complete freeze.
+    
+      [27293] I have yet to try FL on a regular distro (like Pop) but it's sounding a little more involved/ complicated than before.
+[END R6235]
+
+[R6236 C 2025-06-26 parent=R6233 speaker=7]
+BODY:
+[27294] BitWig works just fine. [27295] Run some TDR vst's with ya-bridge. [27296] Record eurorack stuff + use outboard gear.  [27297] Been great for 3+ years now.
+[END R6236]
+
+[R6237 C 2025-06-28 parent=UNSPECIFIED speaker=8]
+BODY:
+[27298] It's completely usable, but you're missing out on 95% of your favourite VSTs not working... [27299] unless you want to run them through Carla/WINE, which isn't as convenient and comes with extra CPU usage.
+    
+      [27300] Andddd that's why I also keep a Windows 10 partition around, just for audio stuff.
+[END R6237]
+
+[R6238 C 2025-06-28 parent=R6237 speaker=1]
+BODY:
+[27301] I mostly use freeware but OK.
+[END R6238]
+
+[R6239 C 2025-06-24 parent=UNSPECIFIED speaker=9]
+BODY:
+[27302] i use audacity on linux to record stems but switch to a cheap ipad for mixing.
+[END R6239]
+
+[R6240 C 2025-06-24 parent=R6239 speaker=1]
+BODY:
+[27303] You could do this in Ardour too though, couldn't you? [27304] Just curious.
+[END R6240]
+
+[R6241 C 2025-06-24 parent=R6240 speaker=9]
+BODY:
+[27305] i could do anything i need in Ardour but i don't. [27306] Apple audio units are superior to VSTs in every way. [27307] The only reason i record on linux is because my linux PC is right next to my mixer.
+[END R6241]
+
+[R6242 C 2025-06-27 parent=UNSPECIFIED speaker=10]
+BODY:
+[27308] I would rather take a loan with 50% interest to buy a new pc instead even thinking about installing linux
+[END R6242]
+
+[R6243 C 2025-06-28 parent=R6242 speaker=1]
+BODY:
+[27309] Have fun with that.
+[END R6243]
+
+[R6244 C 2025-06-25 parent=UNSPECIFIED speaker=11]
+BODY:
+[27310] Does Reaper work ok on linux?
+[END R6244]
+
+[R6245 C 2026-03-15 parent=UNSPECIFIED speaker=12]
+BODY:
+[27311] fl doesnt even work that good on wine. [27312] it is slow and when tweaking knobs in fl the mouse gets messed up too. [27313] a lot of bugs. [27314] linux is not suitable right now.
+[END R6245]
+
+[R6246 C 2026-02-05 parent=MISSING:t1_o3ox5bu speaker=13]
+BODY:
+[27315] Sorry, your submission has been automatically removed. [27316] Your account is too young and such is removed for manual review.
+    
+      [27317] I am a bot, and this action was performed automatically. [27318] Please contact the moderators of this subreddit if you have any questions or concerns.
+[27319] /message/compose/?to=/r/musicproduction
+[END R6246]
+
+[R6247 C 2026-02-06 parent=MISSING:t1_o3tzwtn speaker=13]
+BODY:
+[27320] Sorry, your submission has been automatically removed. [27321] Your account is too young and such is removed for manual review.
+    
+      [27322] I am a bot, and this action was performed automatically. [27323] Please contact the moderators of this subreddit if you have any questions or concerns.
+[27324] /message/compose/?to=/r/musicproduction
+[END R6247]
+
+=== THREAD t3_1yhapn7 | root=R5720 ===
+
+[R5720 P 2026-12-10 parent=- speaker=1]
+TITLE: [24811] audio interface recommendations for PC
+BODY:
+[24812] I'm on Windows 11 with an r5 5600 and curious to know what audio interface do you use and recommend for this specific OS. [24813] I don't want to deal with driver issues. [24814] How has your experience been with the audio interface you have?
+[END R5720]
+
+[R5721 C 2026-12-10 parent=UNSPECIFIED speaker=2]
+BODY:
+[24815] If you can afford it, RME 100% of the time.Buy once cry once, they are renowned for the most stable drivers in the business (and they still support decades old products).
+[END R5721]
+
+[R5722 C 2026-12-10 parent=UNSPECIFIED speaker=3]
+BODY:
+[24816] on windows with an audient evo 8 here, zero driver drama. [24817] just use asio and keep the buffer around 128 while mixing, higher when recording. [24818] ive heard focusrite and motu are solid too. [24819] how many mics u gonna plug in at once?
+[END R5722]
+
+[R5723 C 2026-12-10 parent=R5722 speaker=1]
+BODY:
+[24820] just one dynamic mic and an m30x headphone
+[END R5723]
+
+[R5724 C 2026-12-10 parent=UNSPECIFIED speaker=4]
+BODY:
+[24821] 2i2 on a budget, rme or motu if you have money to spend. [24822] make sure to use asio
+[END R5724]
+
+[R5725 C 2026-12-10 parent=UNSPECIFIED speaker=5]
+BODY:
+[24823] Too little information to provide any useful advice.
+[END R5725]
+
+[R5726 C 2026-12-10 parent=UNSPECIFIED speaker=6]
+BODY:
+[24824] What is your budget as a number?
+    
+      [24825] How many instruments do you need to connect to it?
+    
+      [24826] Do you need a 5-pin MIDI connector?
+[END R5726]
+
+[R5727 C 2026-12-10 parent=UNSPECIFIED speaker=7]
+BODY:
+[24827] Never had problems with Audient or Motu.
+[END R5727]
+
+[R5728 C 2026-12-10 parent=R5727 speaker=8]
+BODY:
+[24828] I wish I'd tried MOTU sooner. [24829] I had no end of problems with multiple Focusrite products across multiple computers. [24830] I got my first MOTU and haven't had a single issue since.
+[END R5728]
+
+[R5729 C 2026-12-10 parent=R5728 speaker=7]
+BODY:
+[24831] I'm a happy Motu-user as well. [24832] The Ultralite Mk5 I have had for a couple of years is one of the best pieces of music gear I've bought.
+[END R5729]
+
+[R5730 C 2026-12-10 parent=UNSPECIFIED speaker=9]
+BODY:
+[24833] Most interface issues are caused by host machines, and almost every interface uses a modified/ branded version of the same driver from the same company.  [24834] Anything from a reputable brand will be fine.
+[END R5730]
+
+[R5731 C 2026-12-10 parent=UNSPECIFIED speaker=10]
+BODY:
+[24835] Motu M2 or RME Babyface Pro FS. [24836] Why? [24837] Because stellar hardware aside, they also do their own drivers which knocks the competition out of the water, especially when it comes to ITB production.
+    
+      [24838] Since the RME costs x5 times more, buy the Motu M2 and when time comes to upgrade, get an Audient Nero and use the two together. [24839] It's still cheaper than buying a standalone RME Babyface Pro FS and will give you multi-speaker switching, sub routing, multiple headphone outs, and tactile monitor controls, which is the next natural upgrade step for a modern ITB producer.
+    
+      [24840] You're welcome.
+[END R5731]
+
+[R5732 C 2026-12-10 parent=UNSPECIFIED speaker=11]
+BODY:
+[24841] I had 2 audient broke down on me. [24842] I would recommend 2i2 4th gen or rme which i am using now. [24843] But 2i2 is actually enough
+[END R5732]
+
+[R5733 C 2026-12-10 parent=UNSPECIFIED speaker=12]
+BODY:
+[24844] I used NI komplete and toy quality cheap one. [24845] I saw zero difference. [24846] Cheap one had more stuff in it. [24847] Like a Bluetooth/SD card player. [24848] Never had an issue with drivers.
+[END R5733]
+
+[R5734 C 2026-12-10 parent=UNSPECIFIED speaker=13]
+BODY:
+[24849] Just get a focus scarlettete you can get one for $99
+[END R5734]
+
+[R5735 C 2026-12-10 parent=MISSING:t1_19txirmx4g1no speaker=14]
+BODY:
+[24850] Sorry, your submission has been automatically removed. [24851] Your account is too young and such is removed for manual review.
+    
+      [24852] I am a bot, and this action was performed automatically. [24853] Please contact the moderators of this subreddit if you have any questions or concerns.
+[24854] /message/compose/?to=/r/musicproduction
+[END R5735]
+
+=== THREAD t3_12ubhto | root=MISSING ===
+
+[R6842 C 2023-04-21 parent=UNSPECIFIED speaker=1]
+BODY:
+[30057] I would not suggest doing that. [30058] In addition to privacy concerns there are legal things to be aware of. [30059] If you're in the US it would probably be even worse than what we outlined at that link, because work information on your laptop would probably be subject to FOIA, as a public school employee.
+[30060] https://discuss.privacyguides.net/t/which-is-better-a-microsoft-managed-work-profile-or-microsoft-apps-directly-in-my-owner-profile/11674/9?u=jonah
+https://discuss.privacyguides.net/t/what-kind-of-access-to-work-data-could-get-your-personal-device-legally-confiscated-in-the-event-of-a-lawsuit-against-your-employer/11853?u=jonah
+[END R6842]
+
+[R6843 C 2023-04-21 parent=UNSPECIFIED speaker=2]
+BODY:
+[30061] Thanks for posting your question to r/PrivacyGuides! [30062] Just so you know, we've opened a new forum outside of Reddit to ask questions and get advice from our community; as well as to share privacy news and articles, cool software, and suggestions for our website.
+    
+      [30063] Our forum has a very active and knowledgable community who will likely be able to provide you with more detailed and higher quality answers than on any other platform. [30064] Consider posting your question there to make sure you find the answers you're looking for! [30065] You can also check if your question has already been answered on our website.
+    
+      [30066] I am a bot, and this action was performed automatically. [30067] Please contact the moderators of this subreddit if you have any questions or concerns.
+[30068] /r/PrivacyGuides/
+https://discuss.privacyguides.org/
+https://discuss.privacyguides.org/c/questions/8/l/latest
+https://www.privacyguides.org/tools/
+/message/compose/?to=/r/PrivacyGuides
+[END R6843]
+
+=== THREAD t3_1t4tjdj | root=R6669 ===
+
+[R6669 P 2026-05-05 parent=- speaker=1]
+TITLE: [29226] Onedrive like file syncing solution? [29227] (on demand syncing?)
+BODY:
+[29228] I'd like to set up some sort of "on demand" file transfer, so that I can transfer roms to my steamdeck from my nas as I try to play them and have them autodelete after a set period of time of not being played, has anyone done anything similar? [29229] any recommendations on a setup?
+    
+      [29230] mainly sick of having to manually manage the larger disc based roms depending on my mood, and this would free up space on my SD card for other things.
+[END R6669]
+
+[R6670 C 2026-05-05 parent=UNSPECIFIED speaker=2]
+BODY:
+[29231] Hi! [29232] Most of the times resetting the configuration for your emulator on Manage Emulators fixes the most common issues. [29233] You can also take a look at our Wiki before posting, you might find your issue already documented there https://manual.emudeck.com
+    
+      [29234] I am a bot, and this action was performed automatically. [29235] Please contact the moderators of this subreddit if you have any questions or concerns.
+[29236] https://manual.emudeck.com
+/message/compose/?to=/r/EmuDeck
+[END R6670]
+
+[R6671 C 2026-05-06 parent=UNSPECIFIED speaker=3]
+BODY:
+[29237] Syncthing with syncthing decky plugin
+[END R6671]
+
+[R6672 C 2026-05-07 parent=R6671 speaker=1]
+BODY:
+[29238] hows this work, all my googling on syncthing said it was an all or nothing solution?
+[END R6672]
+
+[R6673 C 2026-05-06 parent=UNSPECIFIED speaker=4]
+BODY:
+[29239] I'd like to set up some sort of "on demand" file transfer, so that I can transfer roms to my steamdeck from my nas as I try to play them and have them autodelete after a set period of time of not being played, has anyone done anything similar? [29240] any recommendations on a setup?
+    
+    
+      [29241] You can set up your own OneDrive on your NAS using OwnCloud or Seafile but if you prefer something more "gaming",you can install RomM or Retrom...for the auto-delete part,you'll probably have to tinker a bit and write some scripts
+https://owncloud.com/
+https://www.seafile.com/
+https://romm.app/
+https://github.com/JMBeresford/retrom
+[END R6673]
+
+=== THREAD t3_1x6n6o8 | root=R3968 ===
+
+[R3968 P 2026-10-15 parent=- speaker=1]
+TITLE: [18328] Anybody also facing Anti cheat driver issue after update the game. [18329] (On Linux)
+EXTERNAL: https://i.redd.it/wuydnc9w5nvh1.jpeg
+BODY:
+[18330] After updating,now I'm unable to play the game due to this driver issue of ACE, any way to fix this?.
+    
+      [18331] Do I need to wait new version of DW-Proton or something?
+    
+      [18332] Other info:
+    
+      [18333] OS:Linux Bazzite Kde (Latest)
+    
+      [18334] Software used to play Windows software:Lutris
+    
+      [18335] Proton used:DW-Proton latest (Tried Ge-Proton & Old Dw-Proton,none work except newest,be able to start the launcher)
+[END R3968]
+
+[R3969 C 2026-10-15 parent=UNSPECIFIED speaker=2]
+BODY:
+[18336] use dwproton 11.0-14
+[END R3969]
+
+[R3970 C 2026-10-15 parent=R3969 speaker=1]
+BODY:
+[18337] Ok,What I tried "Old version" is the 11.0-13
+[END R3970]
+
+[R3971 C 2026-10-15 parent=R3969 speaker=1]
+BODY:
+[18338] It finally can enter,but I hope no bans or something. [18339] And thanks
+[END R3971]
+
+[R3972 C 2026-10-15 parent=UNSPECIFIED speaker=3]
+BODY:
+[18340] Works on proton experimental for me
+[END R3972]
+
+[R3973 C 2026-10-15 parent=R3972 speaker=1]
+BODY:
+[18341] Have you tried DW-Proton?,if is that Proton issue, I will try later.
+[END R3973]
+
+[R3974 C 2026-10-15 parent=R3973 speaker=3]
+BODY:
+[18342] Not really. [18343] I'm also running the steam version on the deck. [18344] I didn't try dw as proton experimental worked
+[END R3974]
+
+[R3975 C 2026-10-15 parent=UNSPECIFIED speaker=4]
+BODY:
+[18345] Did you delete the wine prefix between testing different versions of Proton?
+[END R3975]
+
+[R3976 C 2026-10-15 parent=R3975 speaker=1]
+BODY:
+[18346] Nope,didn't know that that is necessary
+[END R3976]
+
+[R3977 C 2026-10-15 parent=R3976 speaker=4]
+BODY:
+[18347] Yeah, it kinda is. [18348] It should be more prominent displayed, but on the other hand, most games you loose saves and what not
+    
+      [18349] Remember to save your pictures folder. [18350] The one for pictures taken in game
+[END R3977]
+
+[R3978 C 2026-10-15 parent=UNSPECIFIED speaker=5]
+BODY:
+[18351] Works fine for me on DW-Proton latest using the new steam release. [18352] I haven't used Lutris in years tbf.
+[END R3978]
+
+[R3979 C 2026-10-15 parent=UNSPECIFIED speaker=6]
+BODY:
+[18353] This post has been automatically spoiler tagged in order to prevent accidental spoilers during this story update. [18354] Please remove the spoiler tag yourself if this post does not require it.
+    
+      [18355] Content that should be spoiler tagged includes: lore reveals, boss fights, and cutscenes.
+    
+      [18356] I am a bot, and this action was performed automatically. [18357] Please contact the moderators of this subreddit if you have any questions or concerns.
+[18358] https://www.reddit.com/message/compose/?to=/r/Endfield&message=Regarding%20%2Fr%2FEndfield%2Fcomments%2F1x6n6o8%2Fanybody_also_facing_anti_cheat_driver_issue_after%2F
+[END R3979]
+
+[R3980 C 2026-10-15 parent=UNSPECIFIED speaker=7]
+BODY:
+[18359] I uninstalled ACE and then it seemed to run fine after that I think it just auto reinstalled when i launched the game up again.
+[END R3980]
+
+[R3981 C 2026-10-15 parent=UNSPECIFIED speaker=8]
+BODY:
+[18360] ACE (Anti-Cheat Expert) is notoriously known for privacy concerns, it is also developed by Tencent, based from China as a conglomerate, although it is also a technology company, and owns shares of most games.
+    
+      [18361] I had several crashes with ACE, I never had it until trying Wuwa, I Uninstalled wuwa later on, but ACE still remained. [18362] Had to reinstall the whole windows OS and system because Ace always comes back even if it seems as if was "uninstalled" by control panel.
+    
+      [18363] Not using ACE anymore.
+[END R3981]
+
+=== THREAD t3_1syex6f | root=R5987 ===
+
+[R5987 P 2026-04-28 parent=- speaker=1]
+TITLE: [26089] Linux Music Production
+BODY:
+[26090] Hi everyone!
+    
+      [26091] I'm really enjoying my time on linux for working (as a web dev) and also for gaming, but still I rely on a windows 11 dual boot to do music production. [26092] Needless to say it's a pain I'd like to live without, but I'd need some advice.
+    
+      [26093] I mostly work inside Reaper, with a lot of free VST plugins both for mixing and programming MIDI instruments. [26094] I guess these are the easiest to setup on a linux machine, but what about the payed ones? [26095] I use neural dsp software for guitars and bass, getgood drums and various acustica audio VSTs for mixing and mastering.
+    
+      [26096] Does anyone have experience with this software? [26097] I thought of using Wine or something of that kind, but I think it would take me a lot of time to figure out how to manage the whole licenses management.
+    
+      [26098] Any good advice is welcome, also if there's already some good resources on the internet that I can reference that would be really nice.
+[END R5987]
+
+[R5988 C 2026-04-28 parent=UNSPECIFIED speaker=2]
+BODY:
+[26099] r/linuxaudio is a great place for your specific questions. [26100] I also recommend linuxmusicians.com forums, they got some helpful company. [26101] Can't say I'm a producer myself but I've got an Arturia MIDI keyboard which came with Ableton included, then I upgraded to Suite and it's been fine with just Wine. [26102] For the MIDI Control Center, SysEx just works. [26103] Even reverse engineered version of Microfreak worked for me. [26104] I also got some UVI and Spitfire plugins, my experience has been good so far.
+    
+      [26105] I use Linux Mint XFCE as my daily driver but there are some multimedia distros created with musicians and audio enthusiasts in mind, like Ubuntu Studio and Fedora Jam but they didn't feel like "really tailored" to me. [26106] Just my opinion though. [26107] I think, AV Linux looks more promising in that manner. [26108] Low latency kernels, ticker optimizations, preconfigured sound servers and sink patches... [26109] Actually, there are dozens of niche features are provided for Linux but didn't give 'em a shot myself. [26110] I'm a hobbyist and bare-minimum just worked fine for me. [26111] Hope this helps.
+[26112] /r/linuxaudio/
+[END R5988]
+
+[R5989 C 2026-04-29 parent=R5988 speaker=1]
+BODY:
+[26113] Thanks! [26114] I'll giove a look at the sub and the forum. [26115] Should've posted that my Daily driver is Pop_os, given It's an Ubuntu based distro I hope to find suitable solutions.
+[END R5989]
+
+[R5990 C 2026-04-29 parent=R5989 speaker=2]
+BODY:
+[26116] You're welcome. [26117] You can also refer to WineHQ Application Database for your compatibility concerns. [26118] They provide overall compatibility ratings for specific apps. [26119] Dependencies and workarounds are listed as well. [26120] I also recommend checking out https://www.youtube.com/@unfa00, he is a music producer who uses only open source software and uploads tutorials.
+[26121] https://www.youtube.com/@unfa00
+[END R5990]
+
+[R6156 C 2026-04-29 parent=R5990 speaker=1]
+BODY:
+[26772] Thank you a lot!
+[END R6156]
+
+[R5991 C 2026-04-28 parent=UNSPECIFIED speaker=3]
+BODY:
+[26122] https://ubuntustudio.org/
+https://ubuntustudio.org/
+[END R5991]
+
+[R5992 C 2026-04-29 parent=R5991 speaker=1]
+BODY:
+[26123] Thanks! [26124] I'm currently on pop_os, a part from preinstalled software does Ubuntustudio have some "extras"? [26125] I fave a quick look ti the website, but I feel likes I'm missing something
+[END R5992]
+
+[R5993 C 2026-04-28 parent=R5991 speaker=4]
+BODY:
+[26126] ubuntu studio is perfect for him
+[END R5993]
+
+=== THREAD t3_1iknlnz | root=R6385 ===
+
+[R6385 P 2025-02-08 parent=- speaker=1]
+TITLE: [28047] My (successful) experience with low latency audio in Linux
+BODY:
+[28048] I want to share my experience because I don't believe I could have achieved this without access to a bunch of small but recent posts/information on this topic. [28049] Linux audio has changed a lot over the years and lots of information is outdated or unrelated to my requirements. [28050] So hopefully this post helps people in similar shoes for a bit.
+    [28051] Status-quo
+      When switching to Linux for music making my biggest concern was stability for low latency audio. [28052] By that I mean playing virtual midi instruments and amp model sims with a small buffer size (e.g. [28053] 32-128) without audio artifacts. [28054] I can make due with the available software for Linux audio, so my goal was not to make Windows/MacOS software run. [28055] Here's the hardware: Mini PC w/ AMD Zen 4 processor and RME Babyface audio interface. [28056] And software: Bitwig and Neural Amp Modeler (NAM).
+    [28057] The "safest" choice: Ubuntu
+      I've had some positive experience with Ubuntu (outside of audio) and reading about the latency improvements in newer kernels made me try Ubuntu 24.10. [28058] Also, Bitwig is officially distributed as .deb! [28059] After some hiccups (e.g. [28060] enabling 32 bit apt repositories for Bitwig installation and setting the power mode to "performance") I got sound without crackling with a buffer size of 128. [28061] I got good results with ALSA directly, so I didn't invest time into JACK/Pipewire. [28062] Unfortunately, NAM is not distributed for Linux in any of the plugin formats that Bitwig supports, so I went for Guitarix VST w/ NAM.
+    
+      [28063] This setup worked for a day or two, but eventually very odd sounding screeching appeared. [28064] Unfortunately, I don't know how to debug audio on Linux aside from finding stories of people with similar issues and then pasting commands with a very superficial understanding of what they do. [28065] Things I tried: Giving higher priority to audio processes, removing other USB devices or disabling network services and low latency kernels. [28066] Nothing resolved this issue. [28067] And quite frankly, I this lack of reliability and no real insight into why things are unstable made me question the idea of doing music on Linux altogether. [28068] But maybe Ubuntu Studio or something like CachyOS which are more targeted towards low latency audio applications could help.
+    [28069] The "optimized" choice: CachyOS
+      I went with CachyOS over Ubuntu Studio, since my hardware is fairly new and derivatives of Ubuntu tend to have outdated packages. [28070] The promise of CachyOS is reducing low latency in the OS (not just audio). [28071] They provide optimized packages for my Zen 4 processor by default and the latest Linux kernel (6.13). [28072] I selected a low latency kernel process scheduler (bpfland w/ low latency flags) in their GUI that starts up by default. [28073] Their documentation was extensive and up-to-date. [28074] They also recommended to install realtime-privileges.
+    
+      [28075] Finally, I installed Bitwig and Guitarix from the AUR (community curated package repository). [28076] Interestingly, Guitarix w/ NAM needs ~3x less resources on CachyOS compared to Ubuntu. [28077] My guess is the optimized system packages or that Guitarix compiled from scratch when installing from the AUR.
+    
+      [28078] Anyway, now I can play at 64 buffer size and with ~20 tracks of virtual instruments. [28079] All that without audio artifacts!
+    [28080] Conclusion
+      Ubuntu worked mostly fine using a buffer size of 512 and up. [28081] If that would have been an option for me, I would have probably continued with it. [28082] As for CachyOS. [28083] I don't like how new it is, which makes me question the longevity of this project. [28084] But I'm hopeful that many of the things they do differently will land in other distributions, allowing me to switch later in case the project dies. [28085] Lastly, I was surprised how CachyOS was much less effort to set up than Ubuntu. [28086] My audio software was installable with a single command. [28087] The other settings were also all accessible via their GUI.
+    
+      [28088] All in all, I found official documentation and good defaults to be crucial to make Linux audio approachable. [28089] I wish companies like Bitwig (i.e. [28090] who sell audio products) would write and maintain documentation on how to create a setup that works so people can replicate it. [28091] But for now, I guess these first-hand accounts are what we have to get by with :)
+[END R6385]
+
+[R6386 C 2025-02-08 parent=UNSPECIFIED speaker=2]
+BODY:
+[28092] I wrote this document about installing Ubuntu Studio and optimizing it for low latency some weeks ago:
+    
+      [28093] https://0x0.st/8Pt6.pdf
+https://0x0.st/8Pt6.pdf
+[END R6386]
+
+[R6387 C 2025-02-08 parent=R6386 speaker=1]
+BODY:
+[28094] Looks very comprehensive! [28095] I thought that some of the settings you do in your document Ubuntu Studio would have out of the box. [28096] For example giving pipewire enough priority.
+[END R6387]
+
+[R6388 C 2025-02-08 parent=R6387 speaker=3]
+BODY:
+[28097] I would love to be able to recommend Ubuntu Studio, but it has many issues where cachyos and endeavouros just work.
+[END R6388]
+
+[R6389 C 2026-05-15 parent=R6386 speaker=4]
+BODY:
+[28098] Commenting to come back to :)
+[END R6389]
+
+[R6390 C 2025-02-08 parent=UNSPECIFIED speaker=5]
+BODY:
+[28099] Since Pipewire came out, I've been doing things with low latency audio on archlinux.
+[END R6390]
+
+[R6391 C 2025-02-09 parent=R6390 speaker=1]
+BODY:
+[28100] That sounds reassuring. [28101] Can you explain a bit further what you mean "things"?
+[END R6391]
+
+[R6392 C 2025-02-09 parent=R6390 speaker=6]
+BODY:
+[28102] I've been having an excellent experience with pipewire on arch so far!
+[END R6392]
+
+[R6393 C 2025-02-09 parent=UNSPECIFIED speaker=7]
+BODY:
+[28103] PipeWire is the way to go.
+[END R6393]
+
+[R6394 C 2025-02-09 parent=MISSING:t1_mbv291p speaker=1]
+BODY:
+[28104] I don't think so. [28105] My impression is that Windows suffers from the same problems that come with unique hardware/software combinations, albeit less so, because the user base is larger and (hardware) products more often provide Windows support/testing. [28106] I think Apple users have it best here. [28107] The chance that your exact setup was tested already is much higher.
+[END R6394]
+
+[R6395 C 2025-02-09 parent=MISSING:t1_mbv291p speaker=8]
+BODY:
+[28108] I hope someday these companies invest in a standard Linux app that debugs audio dropouts. [28109] Something like the realtime config scan script, but backed by serious companies, and possibly even ways to trace the cause of an individual dropout when the app is running.
+[END R6395]
+
+=== THREAD t3_1t55m9p | root=R5828 ===
+
+[R5828 P 2026-05-06 parent=- speaker=1]
+TITLE: [25379] Music production on linux
+BODY:
+[25380] I have been using linux for about 4 months now. [25381] I have tried a lot of different music production software on linux but none seem to scratch the itch.
+    
+      [25382] For context I’m a music production student, I work as a radio host but music is the career I identify myself with. [25383] Even though since I started using linux i have done more linux than music and that says a lot.
+    
+      [25384] The list of the programs I’ve tried include:
+    
+      [25385] Fl studio through wine (it was my main daw on windows);Bitwig;Ardour;some Chinese AI daw;LMMS;Reaper;Bespoke synth.
+    
+      [25386] Right now i can say that bespoke synth was really fun, i think i would love something of the sorts with more features. [25387] Fl studio through wine was a disaster, not even worth talking about, bitwig seemed to work fine and i found it professional, for me it seemed similar to ableton, but i don’t want to learn to use it, i just don’t see it being worth the time. [25388] Ardour worked fine for me, I say this because I found a lot of post online talking about how terrible the experience was, i am currently working on a film soundtrack with ardour, so it’s fine. [25389] LMMS is like not even remotely close to a usable daw for me, its super primitive. [25390] Reaper - it’s okay but i just don’t like it, I find it to have bugs and random issues, i don’t want to solve them because as a daw it’s so detached from the type of music world that I’m used to that i don’t even see it as worth it. [25391] Right now all I can say is that if i don’t find something interesting I will probably end up using bespoke synth as a music creation tool coupled with some other recording software to make my music and then just transfer what i need to fl studio on my windows partition to continue my work.
+[END R5828]
+
+[R5829 C 2026-05-06 parent=UNSPECIFIED speaker=2]
+BODY:
+[25392] maybe try reaper with an fl theme if the looks put you off.
+    
+      [25393] 3 more daws available on linux: Harrison Mixbus, Tracktion Waveform, Fender Studio pro. [25394] if i remember correctly Waveform comes with a bunch of instruments and stuff so it's really fully useable out of the box. [25395] Harrison mixbus is more focused on mixing and mastering, not creation. [25396] Fender studio pro is really similar to Cubase or Reaper, it has a nice workflow, packed with instruments, and everything you need to start make music.
+    
+      [25397] I prefer Reaper functions, but it's true that it baerly comes with anything, is more like a build up a daw according to your own needs. [25398] Ardour is really similar, but it has a different workflow.
+    
+      [25399] I really recommend Tracktion Waveform. [25400] it's linux native, and a really profession fully functional, packed daw.
+    
+      [25401] Fender Studio Pro is very similar to waveform, you can start creating music as soon as you installed it.
+    
+      [25402] If you want to do professional level work and stay on linux your choices are: Bitwig, Tracktion waveform, Fender studio pro, reaper, ardour, harrison mixbus.
+[END R5829]
+
+[R5830 C 2026-05-06 parent=R5829 speaker=1]
+BODY:
+[25403] i don’t know about the reaper fl studio customisations, i tried them but it’s quite janky, also i don’t necessarily see myself clinging to Fl studio. [25404] Open daw looked like an interesting project but it sort of hit me as the “too good to be true” kind, or at least the project is too great to make it a reality.
+[END R5830]
+
+[R5831 C 2026-05-06 parent=UNSPECIFIED speaker=3]
+BODY:
+[25405] Bitwig is essentially Ableton on steroid and if that doesn’t scratch the itch I’m not sure you’ll really find what you need. [25406] What’s wrong with it? [25407] Fully native, CLAP compatible…etc
+[END R5831]
+
+[R5832 C 2026-05-06 parent=R5831 speaker=1]
+BODY:
+[25408] Bitwig is okay, I don’t like the workflow in ableton so automatically that applies to bitwig too. [25409] It feels clunky for the way that I work. [25410] In my opinion ableton and or bitwig in this case is really good for specific types of music that i don’t make.
+    
+      [25411] If it has no new interesting functions that would attract me to it as a software,it’s automatically not worth it for me because i can meet all of my requirements with different daw’s without feeling handicapped.
+    
+      [25412] I would only really transfer to bitwig if dual booting to windows and using Fl studio somehow wasn’t an option anymore and I absolutely had to start working professionally on music production with linux, but i just don’t see that being the case.
+    
+      [25413] Right now in linux I’m looking for a program that makes it worthwhile and interesting to work on music here.
+    
+      [25414] it’s already less worth my time to work on music with linux due to the lack of drivers for studio equipment i have available.
+[END R5832]
+
+[R5833 C 2026-05-06 parent=UNSPECIFIED speaker=4]
+BODY:
+[25415] If you add Tracktion Waveform to your list, you'll have all the major DAWs. [25416] There's also a public beta of Fender Studio Pro (formerly PreSonus Studio One), but I don't know when or if the final version will be released.
+[END R5833]
+
+[R5834 C 2026-05-06 parent=R5833 speaker=1]
+BODY:
+[25417] yeah tracktion would be the last one for me to try, it’s been on my list but i don’t have my hopes up. [25418] going dawless is the the way at this point
+[END R5834]
+
+[R5835 C 2026-05-06 parent=UNSPECIFIED speaker=5]
+BODY:
+[25419] have you ever checked out Harrison Mixbus?
+[END R5835]
+
+[R5836 C 2026-05-06 parent=R5835 speaker=1]
+BODY:
+[25420] oh god no, idk if it’s for me but maybe Its not as bad as it looks 😅
+[END R5836]
+
+[R5837 C 2026-05-07 parent=R5836 speaker=5]
+BODY:
+[25421] i use it with great success. [25422] its a fork of Ardour and works awesomely. [25423] but it is a full blown DAW. [25424] what  looks bad about it?
+[END R5837]
+
+[R5967 C 2026-05-08 parent=R5837 speaker=1]
+BODY:
+[26029] not bad but rather complicated, i’m not the brightest smart fellow so may be hard for my caveman brain
+[END R5967]
+
+[R5838 C 2026-05-06 parent=MISSING:t1_ok7izbx speaker=1]
+BODY:
+[25425] Yeah no I’m not saying it isn’t, I don’t think it fits my case though, I really like it for mixing and mastering, I have yet to see a daw that is as well adepted for that
+[END R5838]
+
+=== THREAD t3_1yh435z | root=R5760 ===
+
+[R5760 P 2026-12-09 parent=- speaker=1]
+TITLE: [25071] Whats a really, easy to under stand DAW on windows?
+BODY:
+[25072] Im coming from macbook where i had logic pro x. [25073] Best DAW ive used ever. [25074] Sadly my macbook died on me and i have a PC im using. [25075] I see ALOT of mixed reviews on every DAW windows has to offer, but coming from logic pro, which would be the closest, and possibly easiest to understand and use?
+    
+      [25076] I like pre installed amps and effects too btw
+[END R5760]
+
+[R5761 C 2026-12-09 parent=UNSPECIFIED speaker=2]
+BODY:
+[25077] Studio one/fender studio is the closest
+    
+      [25078] But Ableton Live is one of the most easy to use if you are more about doing it all yourself and not recording.
+[END R5761]
+
+[R5762 C 2026-12-10 parent=R5761 speaker=3]
+BODY:
+[25079] Studio One and Ableton are also having a different approach
+[END R5762]
+
+[R5763 C 2026-12-10 parent=UNSPECIFIED speaker=4]
+BODY:
+[25080] this thread won't be reliable since people just say whatever daw they use without saying why. [25081] this is completely personal preference and you should try the trial versions of various saws and see what you like best.
+[END R5763]
+
+[R5764 C 2026-12-09 parent=UNSPECIFIED speaker=5]
+BODY:
+[25082] If you can understand Logic you can understand any DAW. [25083] Best thing you can do is just watch some “getting started” videos on YT and see what one fits your work flow best and comes with the features you want.
+[END R5764]
+
+[R5765 C 2026-12-09 parent=UNSPECIFIED speaker=6]
+BODY:
+[25084] Studio one to me is very easy to use. [25085] The new fender version has stock guitar rigs that are great.
+[END R5765]
+
+[R5766 C 2026-12-09 parent=UNSPECIFIED speaker=7]
+BODY:
+[25086] Studio One / Studio Pro
+[END R5766]
+
+[R5767 C 2026-12-09 parent=UNSPECIFIED speaker=8]
+BODY:
+[25087] Studio one or now its called Fender Studio Pro
+[END R5767]
+
+[R5768 C 2026-12-10 parent=UNSPECIFIED speaker=9]
+BODY:
+[25088] None. [25089] I went from Studio One to Bitwig and while I love using it because it loads quickly, rarely if ever crashes and has a ton of built-in plugins, I am still learning it. [25090] They are, by design, complex. [25091] Shift your thinking away from 'what's like pro x' and accept you'll have to relearn a new DAW.
+[END R5768]
+
+[R5769 C 2026-12-09 parent=UNSPECIFIED speaker=10]
+BODY:
+[25092] Studio one or cubase. [25093] Imo
+[END R5769]
+
+[R5770 C 2026-12-09 parent=UNSPECIFIED speaker=11]
+BODY:
+[25094] Studio One
+[END R5770]
+
+[R5771 C 2026-12-10 parent=UNSPECIFIED speaker=12]
+BODY:
+[25095] Studio One/Pro for sure. [25096] My first DAW I truly learned and understood after trying a couple others that didn't take.
+[END R5771]
+
+[R5772 C 2026-12-10 parent=UNSPECIFIED speaker=13]
+BODY:
+[25097] It’s more what you’re used to vs what’s “good”.I find Logic confusing and inefficient, but I rarely use it.
+    
+      [25098] Fender Studio One Pro may be a solid middle ground.
+[END R5772]
+
+[R5773 C 2026-12-10 parent=UNSPECIFIED speaker=14]
+BODY:
+[25099] I'd say they are all somewhat equally difficult to get into. [25100] Pick the one you prefer based on features and look and feel.
+[END R5773]
+
+[R5774 C 2026-12-10 parent=UNSPECIFIED speaker=15]
+BODY:
+[25101] Studio One is so intuitive it's insane
+[END R5774]
+
+[R5775 C 2026-12-10 parent=R5774 speaker=15]
+BODY:
+[25102] It's also called Fender Studio now and as you can imagine comes stock with a load of amazing amp sims and has a full suite of mix and effect plugins, the EQ and comp are great too
+[END R5775]
+
+[R5776 C 2026-12-10 parent=UNSPECIFIED speaker=16]
+BODY:
+[25103] Easy is not the same as capable. [25104] All the production paradigms you learnt in Logic are present in other tools. [25105] In 2026, you should honestly be able to find those paradigms in pretty much any DAW.
+    
+      [25106] If you want to record live instruments, get Pro Tools.
+    
+      [25107] If you are sticking with electronic music production, Reaper, FL Studio, Ableton Live, Cubase, Cakewalk, they are all good. [25108] Pick whatever suits your budget.
+[END R5776]
+
+[R5777 C 2026-12-10 parent=UNSPECIFIED speaker=17]
+BODY:
+[25109] Cubase is probably the closest in concept and you won’t need to change your way of thinking too much just learn where the new buttons are
+[END R5777]
+
+[R5778 C 2026-12-10 parent=UNSPECIFIED speaker=18]
+BODY:
+[25110] Lmms
+[END R5778]
+
+[R5779 C 2026-12-10 parent=UNSPECIFIED speaker=19]
+BODY:
+[25111] I’ve enjoyed Luna
+[END R5779]
+
+[R5780 C 2026-12-10 parent=UNSPECIFIED speaker=20]
+BODY:
+[25112] Caustic, which can hardly be called a DAW, but is easy to begin with.
+[END R5780]
+
+[R5781 C 2026-12-10 parent=UNSPECIFIED speaker=21]
+BODY:
+[25113] Reaper creates the bus you're sending to automatically like Logic
+[END R5781]
+
+[R5782 C 2026-12-10 parent=UNSPECIFIED speaker=22]
+BODY:
+[25114] Ableton is 100x easier than logic. [25115] Once I switched I never looked back
+[END R5782]
+
+[R5783 C 2026-12-11 parent=UNSPECIFIED speaker=23]
+BODY:
+[25116] Reaper. [25117] Best $60 I've ever spent.
+    
+      [25118] Does the lot, including basic video editing.
+    
+      [25119] Use the official "This is Reaper" beginners' guides on reaper.fm, and you're away...
+[25120] http://reaper.fm
+[END R5783]
+
+[R5784 C 2026-12-09 parent=UNSPECIFIED speaker=3]
+BODY:
+[25121] Cubase. [25122] If you want it cheap: Reaper.
+[END R5784]
+
+[R5785 C 2026-12-10 parent=R5784 speaker=24]
+BODY:
+[25123] But let’s not assume cheap means shitty. [25124] It’s a very powerful DAW.
+    
+      [25125] Cheap means they don’t gouge you w stupid high prices or stupid high subscription rates.$60 I’m on year 6 w consistent updates.
+[END R5785]
+
+=== THREAD t3_1yi8hqj | root=R6297 ===
+
+[R6297 P 2026-12-11 parent=- speaker=1]
+TITLE: [27662] I built native Linux VST3 plugins & offline audio stem separation / transcription tools in pure Rust (no Wine, no iLok, no cloud)
+BODY:
+[27663] Hey r/linuxaudio — I'm an independent developer who got tired of running Windows audio plugins through Wine/yabridge or uploading rehearsal recordings to cloud credit sites, so over the past couple of years I've been building a suite of native Linux audio tools in pure Rust + egui (shared DSP cores, zero Electron/WebView, native x86_64 AppImages + Linux .vst3 bundles).
+    
+      [27664] Being 100% upfront on licensing before anyone clicks:
+    
+        
+      
+      [27665] Closed-source indie software, no telemetry, no account login, no iLok, no mandatory subscription.
+    
+    
+      
+      [27666] 2 completely free apps (no paid tier at all): Type Pad (16-pad drum machine & drag-and-drop WAV sampler, standalone + native Linux VST3) and Type Piano (88-key virtual piano with built-in sampled grand piano + Web/USB MIDI).
+    
+    
+      
+      [27667] Freemium apps ship a permanent Free Community Edition with an optional one-time desktop Pro unlock (paid tiers cover things like full MIDI/PDF/MusicXML export or the extra Pro FX modules).
+    
+    
+      [27668] Native Linux VST3 + Standalone Plugins
+        
+      
+      [27669] Session Craft — 100% offline 6-stem audio stem splitter, pitch-locked slow-down, and A/B looper (standalone + VST3).
+    
+    
+      
+      [27670] Practice Rack — standalone + VST3 guitar amp sim (15 free modules + 6 Pro, custom WAV Cab IR loader, looper, tuner).
+    
+    
+      
+      [27671] Thump Forge — dedicated bass amp sim VST3 with split-band SUB-LOCK keeping sub-150 Hz clean under driven tube grit (11 free modules + 5 Pro).
+    
+    
+      
+      [27672] Vocal Forge — 21-module vocal plugin chain VST3 (de-esser, opto comp, pitch tune, harmony, delay/reverb — 14 free + 7 Pro).
+    
+    
+      
+      [27673] Tone Forge — native modular synth VST3 with 64-bit PolyBLEP oscillators, analog-modeled filters, patch cables & live oscilloscope.
+    
+    
+      
+      [27674] Type Pad — 100% free 16-pad 808/909 drum machine & WAV sampler VST3.
+    
+    
+      [27675] Offline Local Transcription & Vocal Workbenches (Linux AppImage)
+        
+      
+      [27676] Backbeat Forge — local drum stem separation to editable 5-line drum sheet music, A4 PDF, and GM Channel 10 drum to MIDI.
+    
+    
+      
+      [27677] LowEnd Forge — offline bass tab generator isolating bass stems into synced 4/5-string bass TAB, PDF & MIDI.
+    
+    
+      
+      [27678] Keys Forge — piano audio to grand-staff sheet music, chord symbols, MusicXML & two-staff MIDI.
+    
+    
+      
+      [27679] Pitch Craft — offline note-blob vocal pitch, vibrato, formant & harmony editor (honest boundary: standalone offline vocal workstation rather than a live ARA2 DAW insert).
+    
+    
+      
+      [27680] Score Craft — offline PDF & scanned sheet music OMR to editable MusicXML/MIDI for MuseScore.
+    
+    
+      [27681] Honest caveats & what I'd love feedback on
+        
+      
+      [27682] Dense cymbal-heavy live takes or heavily pedaled jazz piano still benefit from a quick human cleanup pass in the built-in editors or MuseScore — local AI gets you 80–90% there fast without uploading unreleased tracks.
+    
+    
+      
+      [27683] I test primarily on Linux x86_64 with PipeWire/ALSA, REAPER, Ardour, and Bitwig. [27684] If you hit any Wayland scaling quirks, HiDPI issues, or VST3 host quirks in Carla / Renoise / Qtractor, I genuinely want to hear about them so I can fix them.
+    
+    
+      
+      [27685] Direct signed Linux downloads + SHA-256 checksums + 45s browser audio demos live at https://hannes-software.com/music-tools/ (and there are 33 free zero-upload Web Audio browser tools at https://hannes-software.com/tools/ if you don't want to install anything).
+    
+      [27686] Happy to answer any technical questions about the Rust audio thread, Linux VST3 packaging, or offline stem separation!
+[END R6297]
+
+[R6298 C 2026-12-11 parent=UNSPECIFIED speaker=2]
+BODY:
+[27687] Consideration for LV2? [27688] XD
+[END R6298]
+
+[R6299 C 2026-12-11 parent=R6298 speaker=1]
+BODY:
+[27689] Haha fair ask, definitely on my radar!
+    
+      [27690] I shipped native Linux VST3 first mostly for cross-platform sanity: the same Rust DSP + egui wrapper compiles for Linux (REAPER, Bitwig, Ardour, Carla), Windows, and macOS (alongside AU), whereas maintaining LV2's RDF/TTL manifests and separate X11 UI embedding across 7 plugins is a whole extra layer.
+    
+      [27691] That said, for pure Linux workflows I'm seriously weighing whether native CLAP (which also gets clean LV2 support via clap-wrapper) or direct LV2 makes more sense next. [27692] What host are you running on Linux — Ardour, Qtractor, Carla, or something else?
+[END R6299]
+
+[R6300 C 2026-12-11 parent=R6299 speaker=2]
+BODY:
+[27693] I currently have a funky routing using Raysession to push signal through Carla nodes for live productions xD I've had nothing but troubles, with VSTs with and without yabridge, most typically resulting in crashes of things. [27694] Discovering LV2s resulted in no issues, so I've more or less forsaken VSTs in my work flow xD I don't fully get the technical side of it all beyond VSTs apparently being more Windows friendly and LV2s (and i think CLAPs? [27695] Haven't played with them yet) being linux minded.
+[END R6300]
+
+[R6422 C 2026-12-13 parent=R6300 speaker=1]
+BODY:
+[28238] Totally makes sense for a live rig. [28239] Once a plugin crashes Carla mid-set, you never really trust that format again. [28240] Since Carla supports CLAP now, building native CLAP plus an LV2 wrapper on top of my Rust DSP core is moving way up my list. [28241] Thanks for sharing the real setup details, that helps a lot when deciding what to prioritize next.
+[END R6422]
+
+[R6301 C 2026-12-11 parent=UNSPECIFIED speaker=3]
+BODY:
+[27696] I am just starting in Linux and want to know if I could check out other plug-ins you have developed? [27697] I don't mind purchasing because I am tired of windows even though I have dual boot I am mostly on Linux using either my Reaper or Mixbus 32C.
+[END R6301]
+
+[R6302 C 2026-12-13 parent=R6301 speaker=1]
+BODY:
+[27698] Thanks a ton for the award and welcome to Linux audio! [27699] Everything I've built is listed in the pinned post on my profile, including a new mix-bus processor called Bus Forge I just shipped yesterday alongside Vocal Forge, Practice Rack, Thump Forge, Tone Forge, and Session Craft. [27700] All of the plugins ship a free tier with no time limit, so definitely test them inside your REAPER and Mixbus 32C sessions first before spending anything. [27701] I test mainly in REAPER and Ardour (which Mixbus is built on), so if you hit any Mixbus 32C UI scaling or scanning quirks let me know and I'll patch them.
+[END R6302]
+
+[R6303 C 2026-12-12 parent=UNSPECIFIED speaker=4]
+BODY:
+[27702] Cool! [27703] I will try some of those when I get home!
+[END R6303]
+
+[R6304 C 2026-12-13 parent=R6303 speaker=1]
+BODY:
+[27704] Appreciate it! [27705] Just pushed a big UI cleanup across the apps yesterday too, so grab the latest builds when you get a chance. [27706] Let me know what distro or DAW you end up trying them on if anything acts weird.
+[END R6304]
+
+[R6305 C 2026-12-12 parent=UNSPECIFIED speaker=5]
+BODY:
+[27707] Have you considered making your website and plugins not look like slop?
+[END R6305]
+
+=== THREAD t3_1v1h9wy | root=R5631 ===
+
+[R5631 P 2026-07-20 parent=- speaker=1]
+TITLE: [24483] My experience of using Linux for Audio Production/Recording
+BODY:
+[24484] I switched to Linux Mint last year after getting very frustrated with Windows. [24485] I had to do a lot of internet surfing and spent over 8 hours setting it up.
+    
+      [24486] I use Wine 10.0 and Yabridge works good in it. [24487] Any more than wine 10 and vsts don't work.
+    
+      [24488] My DAW is Reaper
+    
+      [24489] I use STL Emissary and STL Nadir
+    
+      [24490] ReEQ
+    
+      [24491] Gateway (NAM)
+    
+      [24492] Dragon Fly Reverb
+    
+      [24493] MT Power Drum kit
+    
+      [24494] All of these plugins work great in Linux
+    
+      [24495] I am in search of a good compressor.
+[END R5631]
+
+[R5632 C 2026-07-20 parent=UNSPECIFIED speaker=2]
+BODY:
+[24496] Have you tried Tukan? [24497] You install a bunch of Tukan jsFX via Reapack.
+    
+      [24498] There's some compressors there.
+    
+      [24499] Damn i was sleeping on ReEQ. [24500] MUST check that out!
+[END R5632]
+
+[R5633 C 2026-07-20 parent=R5632 speaker=1]
+BODY:
+[24501] It's an awesome EQ, it's probably a Pro EQ copy. [24502] And I will check out Tukan.
+[END R5633]
+
+[R5634 C 2026-07-20 parent=UNSPECIFIED speaker=3]
+BODY:
+[24503] Was yabridge updated to play nice with wine 10 recently? [24504] I use 9.21 since that's the last wine version that yabridge fully supports (unless they fixed that). [24505] With wine 10 you can't control some VSTs interface with the mouse properly.
+[END R5634]
+
+[R5635 C 2026-07-20 parent=R5634 speaker=1]
+BODY:
+[24506] Umm... [24507] I don't know about wine 9.21 but yes some vst interfaces do glitch temporarily but on restarting the DAW it works good. [24508] I guess i also need to downgrade wine. [24509] You can check more in the Yabridge git hub page.
+[END R5635]
+
+[R5636 C 2026-07-20 parent=R5635 speaker=4]
+BODY:
+[24510] You can install "beta" build of yabridge that supposedly works with latest wine. [24511] Much easier to try that than to downgrade an pin wine.
+[END R5636]
+
+[R5637 C 2026-07-20 parent=UNSPECIFIED speaker=5]
+BODY:
+[24512] I would look at LV2 plugins rather than VSTs. [24513] I've noticed that on Arch I am always fighting with VSTs crashing everything (especially when i attempt to mix it into a live chain with Carla for streams). [24514] As for resources, you can find a pretty good list of free and paid software on linuxdaw.org and some good plugins on lsp-plug.in
+    
+      [24515] Honestly pro audio and audio production seems to be something that needs more discussion on the face of Linux in general. [24516] I didn't even realize that LV2s (or the predecessor, LADSPA) were a thing before xD but definitely switching to a pure LV2 workload with plugins have fixed the last of my major audio workload issues. [24517] I still have a few quirks I'm trying to figure out for automation, but nothing more than things that I just take 5-10 seconds doing.
+[END R5637]
+
+[R5638 C 2026-07-20 parent=R5637 speaker=1]
+BODY:
+[24518] I am knowing about the LV2 plugins after reading your comments.
+[END R5638]
+
+[R5639 C 2026-07-20 parent=UNSPECIFIED speaker=6]
+BODY:
+[24519] the Air-G suite has 4 compressors and a really good clipper that let's you audition the delta's. [24520] There's always LSP plugin suite. [24521] I use their stereo-dynamics plugin often. [24522] I see ReEQ is reaper native, but have a look at ZL equalizer 2, it's an absolute banger of a free eq with 8 modes for phase perfection and all the fancy slopes and dynamics and stuff. [24523] GFractor is the best spectrum analyzer one could ever hope for. [24524] These would be my suggestions to get started with al free open source.
+    
+      [24525] I do love me some dragonfly reverbs, but I try to stay away from convolution reverbs as they sack my dsp to hard. [24526] Air-G has a damn good reverb as well, non convolution
+[END R5639]
+
+[R5640 C 2026-07-20 parent=UNSPECIFIED speaker=7]
+BODY:
+[24527] TDR Molotok (and Nova) work for me
+[END R5640]
+
+[R5641 C 2026-07-20 parent=R5640 speaker=1]
+BODY:
+[24528] I used to use TDR on my windows but it crashed on my machine this time. [24529] Which version of wine are you using?
+[END R5641]
+
+[R5642 C 2026-07-20 parent=R5641 speaker=8]
+BODY:
+[24530] TDR has released a few plugins in Linux natively
+[END R5642]
+
+[R5643 C 2026-07-20 parent=UNSPECIFIED speaker=9]
+BODY:
+[24531] The LSP plugin suite is free and native lv2/clap and has a ton of utility type plugins for all sorts of things.
+[END R5643]
+
+[R5644 C 2026-07-20 parent=R5643 speaker=10]
+BODY:
+[24532] To add the calf plugin suite also is free and native. [24533] Worth checking out
+[END R5644]
+
+[R5645 C 2026-07-20 parent=MISSING:t1_oyprtt1 speaker=11]
+BODY:
+[24534] Seconding Toneboosters. [24535] Really high quality work all around; I love MBC especially.
+[END R5645]
+
+[R5646 C 2026-07-20 parent=UNSPECIFIED speaker=1]
+BODY:
+[24536] $150 in my currency = ₹14467.30 which is like 40% of my paycheck. [24537] :v
+[END R5646]
+
+[R5647 C 2026-07-20 parent=UNSPECIFIED speaker=12]
+BODY:
+[24538] Toneboosters is pretty solid. [24539] Everything they have works on Linux and it's affordable, but the compressor in particular is a pretty good all-purpose comp.
+[END R5647]
+
+[R5648 C 2026-07-20 parent=UNSPECIFIED speaker=13]
+BODY:
+[24540] Try Zam plugins. [24541] They work natively in all OSs.
+[END R5648]
+
+[R5649 C 2026-07-20 parent=UNSPECIFIED speaker=14]
+BODY:
+[24542] I'd love a good mastering plugin like Brainworks Masterdesk.
+[END R5649]
+
+[R5650 C 2026-07-20 parent=UNSPECIFIED speaker=15]
+BODY:
+[24543] If you're open to paid compressors, I've had Goodhertz's Vulf Compressor working via Yabridge with zero issues. [24544] $150 is not cheap by any means for a plugin, but you can stress test it with the free trial, if you can wait until their next sale it'll be discounted to around $100, and I've definitely gotten my money's worth from it. [24545] The branding implies it's a one-trick lofi compressor, but while it's good at that, it does well at way more than just that.
+[END R5650]
+
+[R5651 C 2026-07-21 parent=UNSPECIFIED speaker=16]
+BODY:
+[24546] Make sure to give https://linuxdaw.org/ a visit. [24547] It's a directory of native Linux plugins.
+    
+      [24548] Also, have a look at https://linuxaudio.dev/.
+[24549] https://linuxdaw.org/
+https://linuxaudio.dev/
+[END R5651]
+
+[R5652 C 2026-07-21 parent=R5651 speaker=17]
+BODY:
+[24550] Here is another list with screenshots: https://linuxsynths.com/
+https://linuxsynths.com/
+[END R5652]
+
+[R5653 C 2026-07-21 parent=UNSPECIFIED speaker=18]
+BODY:
+[24551] fircomp 2 is my go-to compressor. [24552] Very versatile, and I rarely use anything else.
+[END R5653]
+
+[R5654 C 2026-07-21 parent=UNSPECIFIED speaker=19]
+BODY:
+[24553] Check out Audio Assault's Mixlocker plugins. [24554] I have not tried them, but I'm a big fan of their amps. [24555] Super cheap, no overcomplicated activation hassle, and native Linux versions.
+[24556] https://audioassault.mx/mixlocker
+[END R5654]
+
+=== THREAD t3_rub1l5 | root=R6461 ===
+
+[R6461 P 2022-01-02 parent=- speaker=1]
+TITLE: [28413] Basic knowledge about music production on Linux
+BODY:
+[28414] Hey,
+    
+      [28415] I'm a producer and developer of audio plugins, I am making music for a long time but only on Windows and Mac. [28416] However I'm a big fan of the philosophy behind Linux and in generell I'm a fan of software that is crossplattform and the bisggest compatibility possible. [28417] because of that I plan to port my plugins to linux as well, but I don't really know much about audioproduction on linux mainly which plugin formats are important. [28418] I've seen that it is possible to make a native vst3 version for linux, which would be the easiest way as I allredy have working VST3 version on Windows and Mac. [28419] But is VST3 a thing on linux is it supported by the most hosts?
+    
+      [28420] Thanks in advance.
+[END R6461]
+
+[R6462 C 2022-01-02 parent=MISSING:t1_hqxx354 speaker=1]
+BODY:
+[28421] That's good to know as VST3 should be easy to port, I just could find much about (native) vsts on linux which made me wonder if it is a thing there.
+[END R6462]
+
+[R6463 C 2022-01-02 parent=MISSING:t1_hqxx354 speaker=2]
+BODY:
+[28422] What was so bad about VST2? [28423] I still have some plugins that are VST2-only.
+[END R6463]
+
+[R6464 C 2022-01-03 parent=R6463 speaker=3]
+BODY:
+[28424] Technically speaking, VST2 is bad about using threads when it doesn't need them. [28425] VST3 shouldn't consume any resources when it isn't recieving input.
+    
+      [28426] VST2 is also fully proprietary, whereas VST3 is GPL-compatible
+[END R6464]
+
+[R6465 C 2022-01-03 parent=R6463 speaker=4]
+BODY:
+[28427] You can't legally publish new VST2 plugins any more without violating Steinbergs License Agreement. [28428] VST2 is deprecated.
+[END R6465]
+
+[R6500 C 2022-01-03 parent=R6465 speaker=2]
+BODY:
+[28573] Thanks, makes sense.
+[END R6500]
+
+[R6466 C 2022-01-02 parent=UNSPECIFIED speaker=5]
+BODY:
+[28429] JUCE can compile native Linux VST3. [28430] If you’re making plugins with JUCE it’s as easy as flipping a switch (a line in the cmake file or a checkbox in the projucer, as the case may be).
+[END R6466]
+
+[R6467 C 2022-01-02 parent=R6466 speaker=1]
+BODY:
+[28431] Yep that's why I wanted to use VST3 there as well. [28432] I was just curious if VST3 is relly supported by hosts. [28433] As if I was searching for VST on Linux I only found tutorials on how to use Windows VSTs on Linux, which made me belive theres not much support for native linux VSTs :P
+[END R6467]
+
+[R6468 C 2022-01-02 parent=R6467 speaker=5]
+BODY:
+[28434] Ah yeah. [28435] I see. [28436] Well I think they’re supported by almost all hosts on Linux now! [28437] I’ve mainly just tested with Ardour and Carla though. [28438] I’m pretty sure if any host doesn’t already support vst3, it will support it very soon. [28439] Compiling LV2 would probably be a big hassle for you, so I’d recommend just sticking to VST3.
+[END R6468]
+
+[R6469 C 2022-01-02 parent=MISSING:t1_hqy58yk speaker=1]
+BODY:
+[28440] That's good to know, thanks.
+[END R6469]
+
+[R6470 C 2022-01-02 parent=UNSPECIFIED speaker=6]
+BODY:
+[28441] Thanks for supporting Linux, making sure plugins can run natively is very helpful to us! [28442] Post here when you're ready and done.
+[END R6470]
+
+[R6471 C 2022-01-03 parent=R6470 speaker=1]
+BODY:
+[28443] I will do that.
+[END R6471]
+
+[R6472 C 2022-01-02 parent=UNSPECIFIED speaker=7]
+BODY:
+[28444] There's a new cross-platform plugin format called CLAP being developed which may be of tangential interest:
+    
+      [28445] https://www.kvraudio.com/forum/viewtopic.php?f=31&t=574861
+    
+      [28446] I wouldn't expect to see support in DAWs such as Logic or Cubase anytime soon, but looking at the examples and source might at least help you end up with a flexible architecture so your plugins can support a wider range of features.
+[28447] https://www.kvraudio.com/forum/viewtopic.php?f=31&t=574861
+[END R6472]
+
+[R6473 C 2022-01-02 parent=UNSPECIFIED speaker=8]
+BODY:
+[28448] For crossplatform plugin building - consider checking outhttps://github.com/DISTRHO/DPF
+    
+      [28449] Could check in with falktx and others over at https://chat.kx.studio/channel/dpf and probly get some really good insights
+https://github.com/DISTRHO/DPF
+https://chat.kx.studio/channel/dpf
+[END R6473]
+
+[R6499 C 2022-01-07 parent=MISSING:t1_hr10y1a speaker=1]
+BODY:
+[28571] Well that's good to know that VST3 will work for most users. [28572] I will then probably stay on VST3, this should be the format that should be easies to port, as I already have a working VST3 version on Windows and Mac.
+[END R6499]
+
+=== THREAD t3_1vjkzq8 | root=R0921 ===
+
+[R0921 P 2026-08-09 parent=- speaker=1]
+TITLE: [4594] Switched to linux 2 years ago and never looked back
+EXTERNAL: https://www.reddit.com/r/FuckMicrosoft/comments/1vh8lln/switched_to_linux_2_years_ago_and_never_looked/
+BODY:
+[4595] Ubuntu 🗿
+[END R0921]
+
+[R0922 C 2026-08-09 parent=UNSPECIFIED speaker=2]
+BODY:
+[4596] One of the weakest temptations ever. [4597] I don't feel the slightest need for having my PC's performance and privacy ruined.
+[END R0922]
+
+[R0923 C 2026-08-09 parent=R0922 speaker=3]
+BODY:
+[4598] there is only one thing we say to Death Windows: 'Not today.
+[END R0923]
+
+[R0924 C 2026-08-09 parent=UNSPECIFIED speaker=4]
+BODY:
+[4599] I wish, I love performance and customization of Linux, especially as a developer. [4600] My issue is I'm a jack of all trades (art, music, programming , game development, etc) and music creation on Linux is possible but it means I have to do a lot of messing around to get many of my plugins working properly. [4601] I really can't be bothered with it all, especially when Windows just works for everything I use. [4602] Someday it will get there and that day I will fully switch. [4603] Until then, I will be jealous of everyone able to fully switch lol.
+[END R0924]
+
+[R0925 C 2026-08-09 parent=R0924 speaker=3]
+BODY:
+[4604] For sure, real time media production like DAWs are all made for Mac or PC and if and you are doing serious work they are your only options.
+    
+      [4605] I used to work as a post production audio engineer, so of course in Pro Tools, and you just build your system to recommended specs if you are working out of multiple facilities or just need to make absolutely sure your shit works.
+[END R0925]
+
+[R0926 C 2026-08-09 parent=UNSPECIFIED speaker=5]
+BODY:
+[4606] I switched to linux a few months ago and I still look back
+    
+      [4607] Office has a few specific things for writing equations in regular documents (without needing to format the whole doc in LaTeX) and even though OnlyOffice has something similar it doesn't work as well
+    
+      [4608] I still hop onto my windows dualboot whenever I take notes during lectures because Word just works better for me than anything else
+[END R0926]
+
+[R0927 C 2026-08-09 parent=R0926 speaker=6]
+BODY:
+[4609] Have you tried WinBoat? [4610] It allows you to run Windows applications in a virtual machine container of your choice. [4611] I use it alongside Docker as it is easier to set up but it can be used with Podman as well.
+    
+      [4612] I use it with Microsoft Office and it works well. [4613] The only quirk that I have with it is that I couldn't find a way to make a desktop shortcut or a menu entry for the installed programs.
+    
+      [4614] Someone made a Reddit post about this and said that it is possible if you were to use WinApps instead of WindBoat for this. [4615] WinBoat has a nice user interface however, WinApps has everything working out of the box.
+[4616] https://github.com/winboat-org/winboat
+https://github.com/winapps-org/winapps
+[END R0927]
+
+[R0928 C 2026-08-09 parent=R0927 speaker=5]
+BODY:
+[4617] I'll have to give it a try, if I have my Office I don't need anything from windows, except for the Tomax SEB (an exam framework to take exams from home) since that requires kernal access from window
+[END R0928]
+
+[R0929 C 2026-08-09 parent=MISSING:t1_p2n5z5o speaker=5]
+BODY:
+[4618] I tried LaTeX and the formatting just requires way too many keystrokes to take notes while also learning a new subject
+    
+      [4619] Word is a much better tool for the niche usecase I have
+[END R0929]
+
+[R0930 C 2026-08-09 parent=UNSPECIFIED speaker=7]
+BODY:
+[4620] I love Linux 2. [4621] Best version yet!
+[END R0930]
+
+[R0931 C 2026-08-10 parent=UNSPECIFIED speaker=8]
+BODY:
+[4622] Two PC's. [4623] Both of them running Ubuntu.
+[END R0931]
+
+[R0932 C 2026-08-10 parent=UNSPECIFIED speaker=9]
+BODY:
+[4624] I've been using Linux since 2024 iirc, I have a dual boot of windows for EFT, but it's windows 10, and microslop can pry it from my cold dead hands before I switch to 11
+[END R0932]
+
+[R0933 C 2026-08-10 parent=UNSPECIFIED speaker=10]
+BODY:
+[4625] Depends, the majority of population still use Windows or IOS, sadly.
+[END R0933]
+
+[R0934 C 2026-08-10 parent=UNSPECIFIED speaker=11]
+BODY:
+[4626] Same ,i don't need it ,I don't want it
+[END R0934]
+
+=== THREAD t3_1yi2s4f | root=R5979 ===
+
+[R5979 P 2026-12-11 parent=- speaker=1]
+TITLE: [26069] Linux + Ableton
+BODY:
+[26070] i’m thinking about getting the FW 16 and installing linux on it and running ableton through QEMU but i’m wondering if anyone has done this before and what latency is like? [26071] i saw a video where someone is doing this and to solve latency hes using a dedicated PCI card but im not sure if id be able to do that on a FW 16. [26072] any advice at all on this is appreciated!
+[END R5979]
+
+[R5980 C 2026-12-11 parent=UNSPECIFIED speaker=2]
+BODY:
+[26073] I don't have a lot of experience personally but the Ableton on Linux community is wonderful and would be happy to help!
+    
+      [26074] https://discord.gg/wJMsajRqEh
+    
+      [26075] They provide support for Wires, which uses a modified Wine made specifically for Ableton and some other proprietary software: https://wires.sh/
+    
+      [26076] And Ableton Native: https://github.com/velkajelka/linux-native-ableton which runs the software natively without Wine
+https://discord.gg/wJMsajRqEh
+https://wires.sh/
+https://github.com/velkajelka/linux-native-ableton
+[END R5980]
+
+[R5981 C 2026-12-11 parent=R5980 speaker=1]
+BODY:
+[26077] this is so awesome! [26078] thank you!
+[END R5981]
+
+[R5982 C 2026-12-11 parent=R5980 speaker=3]
+BODY:
+[26079] had no idea someone was working on a native wrapper for that, looks super promising.
+[END R5982]
+
+[R5983 C 2026-12-11 parent=UNSPECIFIED speaker=4]
+BODY:
+[26080] It's not worth trying to use Ableton on linux. [26081] I switching to Bitwig and actually prefer it. [26082] I'm a bit annoyed at spending a couple hundred dollars to switch, but there are "Crossgrade" packages you can buy for Bitwig that give you some money off the regular purchase price if you have a valid Ableton license.
+    
+      [26083] The Ableton Push 2 controller even has VERY DECENT support on Bitwig using a long-running third party project of plugins for Bitwig.
+[END R5983]
+
+[R5984 C 2026-12-11 parent=R5983 speaker=1]
+BODY:
+[26084] yeah i have bitwig but im so locked into ableton rn that the only way for me to switch would be slowly but surely, its mainly annoying having to move all my ableton devices and presets over
+[END R5984]
+
+[R5985 C 2026-12-11 parent=R5984 speaker=4]
+BODY:
+[26085] I just record basic rock music so I don't need an the custom digital instrumentation. [26086] That sounds like a blocker.
+[END R5985]
+
+[R5986 C 2026-12-11 parent=UNSPECIFIED speaker=5]
+BODY:
+[26087] trust me switch to bitwig. [26088] i ended up liking it more due to modulation options.
+[END R5986]
+
+=== THREAD t3_1y56qi1 | root=MISSING ===
+
+[R1447 C 2026-11-25 parent=UNSPECIFIED speaker=1]
+BODY:
+[6895] Too much attention grabbing AI writing
+[END R1447]
+
+[R1448 C 2026-11-25 parent=R1447 speaker=2]
+BODY:
+[6896] Larping for Linux is the grit nowadays.
+[END R1448]
+
+[R1449 C 2026-11-25 parent=UNSPECIFIED speaker=3]
+BODY:
+[6897] What's wrong with Lineage? [6898] Open source and easy to fully de-Google. [6899] I would use it full time if my work would support it.
+[END R1449]
+
+[R1450 C 2026-11-25 parent=UNSPECIFIED speaker=4]
+BODY:
+[6900] I really like Linux, but it's a tool, and I've never had a tool that changed my whole life in the span of a year.  [6901] I'm happy for you, though; Linux could use more converts.
+[END R1450]
+
+[R1451 C 2026-11-25 parent=R1450 speaker=5]
+BODY:
+[6902] Windows is a tool. [6903] I prefer not to buy my tools from (and therefore fund) companies that sell me products that harm me, and whose business model is based upon that. [6904] So, I don't use Windows.
+[END R1451]
+
+[R1452 C 2026-11-25 parent=R1451 speaker=4]
+BODY:
+[6905] I used Windows for work because I had to. [6906] Now that I'm retired, I don't.
+[END R1452]
+
+[R1631 C 2026-11-26 parent=R1452 speaker=5]
+BODY:
+[7800] At work, yes, we may have no choice. [7801] But, at work, we don't have to pay for it ourselves or have our money going to MS.
+[END R1631]
+
+[R1453 C 2026-11-25 parent=UNSPECIFIED speaker=6]
+BODY:
+[6907] You don't need to use banking apps? [6908] Maps? [6909] No web browsing??? [6910] Hell, most things are locked behind smartphones these days like parking apps, electricity bills etc etc. [6911] Not having access to all of these would be insane to me.
+[END R1453]
+
+[R1454 C 2026-11-25 parent=UNSPECIFIED speaker=7]
+BODY:
+[6912] why is Graphene so unreliable? [6913] its the most stable phone ive had in years, i have a 6a since jan of last year
+[END R1454]
+
+[R1455 C 2026-11-25 parent=R1454 speaker=8]
+BODY:
+[6914] I think he meant the recent Pixels, not Graphene
+[END R1455]
+
+[R1456 C 2026-11-25 parent=UNSPECIFIED speaker=9]
+BODY:
+[6915] After M$ threatened 3x to lock my account bc my pihole was blocking their telemetry, I made the switch. [6916] The feeling of freedom was worth the learning curve and the inability to run a couple of programsIt's more than a tool like Windows. [6917] It allows freedom to use your hardware without being spied on and a full account of everything you do with it. [6918] It shows us that there is a way to get out from under M$'s thumb. [6919] It shows us that there is a giant community of people willing to donate their time and knowledge to making a better experience for the users, rather than finding new ways to collect data and revenue  from the user
+[END R1456]
+
+[R1457 C 2026-11-25 parent=R1456 speaker=10]
+BODY:
+[6920] Lock your account because of blocked telemetry? [6921] Sorry, I'm new to this stuff - what exactly does that mean? [6922] What were you blocking, how could they tell, and what did the threat entail?
+[END R1457]
+
+[R1458 C 2026-11-25 parent=R1457 speaker=11]
+BODY:
+[6923] It doesn't do that. [6924] It's just part of rhetoric from people who say "microslop"
+[END R1458]
+
+[R1459 C 2026-11-25 parent=R1457 speaker=9]
+BODY:
+[6925] I had just installed pihole on a Raspberry Pi and downloaded some lists. [6926] One of those lists blocked some of the their telemetry.They texted  me. [6927] I thought it was a scam at first. [6928] The text said something about having to verify my account due to suspicious activity.The link took me to Microsoft Account page where I had to login and verify my account. [6929] I got the 2nd email about 10 days later and the 3rd about 10 more days later.My guess is since I was using the pc, logged into my account, it is attempting to send/receive data as M$ does. [6930] One of those lists blocked some of those requests is the most likely guessI never had an issue until days after installing the piholeThey monitor and record everything you do on your pc. [6931] Some say it's to improve the experience. [6932] It's log data to help devs and stuff like that, but I don't see why it's mandatoryI don't like having everything I do put into their data base.
+[END R1459]
+
+[R1460 C 2026-11-25 parent=UNSPECIFIED speaker=12]
+BODY:
+[6933] You have more agency than I do, but that doesn't mean I'm doing nothing.  [6934] I saved my main machine from death because of AI. [6935] It had Win 11 on it and long story short I put  Linux on it, saved a perfectly good machine, and is 10 years old with 12 GiB RAM 10th Gen i5.
+    
+      [6936] I'm a manager so at the moment I need my smart phone.  [6937] I might try to de-Google a future phone when I learn Linux better and get some extra cash.
+    
+      [6938] My employer uses Win11 and it always has problems. [6939] Win fan boys that say it just works has a $1000 machine less that 3 years old and isn't connected to legacy mainframes.  [6940] I've never had so many issues at work and I have a i7 ultra and runs like garbage on and off the network.
+    
+      [6941] The fact there is an alternative for people who are tech adjacent is bliss.  [6942] Live to fight another day.
+[END R1460]
+
+[R1461 C 2026-11-25 parent=UNSPECIFIED speaker=13]
+BODY:
+[6943] Similar turning point for me. [6944] When I got into programming, I bought a new laptop and set it up with Linux from the first boot, no "I'll switch later." It shaped how I think about owning my tools and my data. [6945] Enjoy the simpler life, on your own terms.
+[END R1461]
+
+[R1462 C 2026-11-27 parent=UNSPECIFIED speaker=14]
+BODY:
+[6946] The new Motorola Signature 27 phone supports Graphene OS out of the box and it's a nice flagship device.
+[END R1462]
+
+[R1463 C 2026-11-25 parent=UNSPECIFIED speaker=15]
+BODY:
+[6947] So Sam Tucker did it for you? [6948] Always good to have a laugh. [6949] Welcome to Linux.
+[END R1463]
+
+=== THREAD t3_1frq8p3 | root=R1260 ===
+
+[R1260 P 2024-09-28 parent=- speaker=1]
+TITLE: [5975] Things I found out 1 year daily driving Linux
+BODY:
+[5976] I had the idea recently to record a few not exactly niche scenarios that noobs in Linux would try and do and ways on how to achieve them but I wouldn't know whether people would be interested in such cases because for some scenarios I did find 3 or 4 people interested in case topics. [5977] Welp at least I tried to help them.
+    
+      [5978] Recent case for example is a downloaded file for example that has one exe and several linked archives(all yall know what's up) and decided to run it through lutris. [5979] Of course it didn't work and the reason for it actually lies down to the way the file system in Linux vs the one in windows (default are ext4 and ntfs) who you guessed it are really different in some aspects. [5980] When trying to read an archive packed under ntfs system ext 4 tries to interpret most commands with additional prepacked goodies in the kernel. [5981] Sometimes that's not enough though so what I found out best was to download such files in an Ntfs partition, ntfs hard drive (external) or flash drive specifically set to ntfs and THEN try to do it with Lutris. [5982] The reason for this may be with downloading through kTorrent on an ext 4 filesystem it expects a file archived under its condition and when it doesn't meet the requirements it breaks the torrent. [5983] That will overall better your results in installing windows apps and clearing some weird errors especially with Rip apps.
+    
+      [5984] Thanks for the attention ☺️
+[END R1260]
+
+[R1261 C 2024-09-29 parent=UNSPECIFIED speaker=2]
+BODY:
+[5985] if i'm supposed to know what "exe and archives" are, sorry i do not know, i assume it's multipart self-extracting archive, can't you just unpack it with wine file.exe ? [5986] shouldn't be connected to file system at all
+[END R1261]
+
+[R1262 C 2024-09-29 parent=R1261 speaker=1]
+BODY:
+[5987] In fact it is. [5988] However a lot of the times under ext4 it will show its broken so gotta download it on ntfs
+[END R1262]
+
+[R1263 C 2024-09-29 parent=R1261 speaker=1]
+BODY:
+[5989] Oh sorry. [5990] Exe is a windows executable and archive is files that end in. [5991] Rar OR. [5992] zip files. [5993] Basically compressed files.
+[END R1263]
+
+[R1264 C 2024-09-30 parent=MISSING:t1_lph8ldz speaker=1]
+BODY:
+[5994] Do share please. [5995] I admit I may have said it as you said out of my arse, but you did mention several things that pop out on top of your head. [5996] Unless you just wanted to vent which is fine also. [5997] There's days like that. [5998] P. [5999] S. [6000] I'm sharing those things cuz it worked for me 😂 and based on things I've tried beforehand that didn't work.
+[END R1264]

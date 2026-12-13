@@ -1,0 +1,2035 @@
+
+=== THREAD t3_pn7v4p | root=R3440 ===
+
+[R3440 P 2021-09-13 parent=- speaker=1]
+TITLE: Battery dies completely if in suspend for more than about an hour
+BODY:
+Title pretty much says it all.  I'm working on a new HP Spectre laptop in Ubuntu 20.04 (Gnome) and either manually suspending or simply shutting the laptop leaves me with no battery if I come back to the computer in about an hour or more, unless of course it's plugged in.  This is getting really frustrating; there are no USB devices that could be interfering with battery life (and I've disabled [I forget the name but the relationship between USB and power in BIOS]), and I attempted the solution put forward here, but received a bash error/permission denied.  Any help would be greatly appreciated!!
+    
+      I installed tlp; here's the status output, for whatever it's worth.
+     --- TLP 1.3.1 --------------------------------------------
+
++++ Configured Settings:
+defaults.conf L0004: TLP_ENABLE="1"
+defaults.conf L0005: TLP_PERSISTENT_DEFAULT="0"
+defaults.conf L0006: DISK_IDLE_SECS_ON_AC="0"
+defaults.conf L0007: DISK_IDLE_SECS_ON_BAT="2"
+defaults.conf L0008: MAX_LOST_WORK_SECS_ON_AC="15"
+defaults.conf L0009: MAX_LOST_WORK_SECS_ON_BAT="60"
+defaults.conf L0010: CPU_ENERGY_PERF_POLICY_ON_AC="balance_performance"
+defaults.conf L0011: CPU_ENERGY_PERF_POLICY_ON_BAT="balance_power"
+defaults.conf L0012: SCHED_POWERSAVE_ON_AC="0"
+defaults.conf L0013: SCHED_POWERSAVE_ON_BAT="1"
+defaults.conf L0014: NMI_WATCHDOG="0"
+defaults.conf L0015: DISK_DEVICES="nvme0n1 sda"
+defaults.conf L0016: DISK_APM_LEVEL_ON_AC="254 254"
+defaults.conf L0017: DISK_APM_LEVEL_ON_BAT="128 128"
+defaults.conf L0018: DISK_IOSCHED="keep keep"
+defaults.conf L0019: SATA_LINKPWR_ON_AC="med_power_with_dipm max_performance"
+defaults.conf L0020: SATA_LINKPWR_ON_BAT="med_power_with_dipm min_power"
+defaults.conf L0021: AHCI_RUNTIME_PM_TIMEOUT="15"
+defaults.conf L0022: PCIE_ASPM_ON_AC="default"
+defaults.conf L0023: PCIE_ASPM_ON_BAT="default"
+defaults.conf L0024: RADEON_POWER_PROFILE_ON_AC="default"
+defaults.conf L0025: RADEON_POWER_PROFILE_ON_BAT="default"
+defaults.conf L0026: RADEON_DPM_PERF_LEVEL_ON_AC="auto"
+defaults.conf L0027: RADEON_DPM_PERF_LEVEL_ON_BAT="auto"
+defaults.conf L0028: WIFI_PWR_ON_AC="off"
+defaults.conf L0029: WIFI_PWR_ON_BAT="on"
+defaults.conf L0030: WOL_DISABLE="Y"
+defaults.conf L0031: SOUND_POWER_SAVE_ON_AC="0"
+defaults.conf L0032: SOUND_POWER_SAVE_ON_BAT="1"
+defaults.conf L0033: SOUND_POWER_SAVE_CONTROLLER="Y"
+defaults.conf L0034: BAY_POWEROFF_ON_AC="0"
+defaults.conf L0035: BAY_POWEROFF_ON_BAT="0"
+defaults.conf L0036: BAY_DEVICE="sr0"
+defaults.conf L0037: RUNTIME_PM_ON_AC="on"
+defaults.conf L0038: RUNTIME_PM_ON_BAT="auto"
+defaults.conf L0039: RUNTIME_PM_DRIVER_BLACKLIST="amdgpu mei_me nouveau nvidia pcieport radeon"
+defaults.conf L0040: USB_AUTOSUSPEND="1"
+defaults.conf L0041: USB_BLACKLIST_BTUSB="0"
+defaults.conf L0042: USB_BLACKLIST_PHONE="0"
+defaults.conf L0043: USB_BLACKLIST_PRINTER="1"
+defaults.conf L0044: USB_BLACKLIST_WWAN="0"
+defaults.conf L0045: USB_AUTOSUSPEND_DISABLE_ON_SHUTDOWN="0"
+defaults.conf L0046: RESTORE_DEVICE_STATE_ON_STARTUP="0"
+defaults.conf L0047: RESTORE_THRESHOLDS_ON_BAT="0"
+defaults.conf L0048: NATACPI_ENABLE="1"
+defaults.conf L0049: TPACPI_ENABLE="1"
+defaults.conf L0050: TPSMAPI_ENABLE="1"
+
++++ System Info
+System         = HP  HP Spectre x360 Convertible 15-eb1xxx
+BIOS           = F.06
+Release        = Ubuntu 20.04.3 LTS
+Kernel         = 5.11.0-34-generic #36~20.04.1-Ubuntu SMP Fri Aug 27 08:06:32 UTC 2021 x86_64
+/proc/cmdline  = BOOT_IMAGE=/boot/vmlinuz-5.11.0-34-generic root=UUID=d1196c2b-c84b-4bc1-a324-065fdbfc4950 ro quiet splash vt.handoff=7
+Init system    = systemd v245 (245.4-4ubuntu3.11)
+Boot mode      = UEFI
+
++++ TLP Status
+State          = enabled
+RDW state      = enabled
+Last run       = 08:45:12 PM,      0 sec(s) ago
+Mode           = AC
+Power source   = AC
+
++++ Processor
+CPU model      = 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_driver    = intel_pstate
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor  = powersave
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors = performance powersave
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq  =   400000 [kHz]
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq  =  4700000 [kHz]
+/sys/devices/system/cpu/cpu0/cpufreq/energy_performance_preference = balance_performance [HWP.EPP]
+/sys/devices/system/cpu/cpu0/cpufreq/energy_performance_available_preferences = default performance balance_performance balance_power power 
+
+/sys/devices/system/cpu/cpu1/cpufreq/scaling_driver    = intel_pstate
+/sys/devices/system/cpu/cpu1/cpufreq/scaling_governor  = powersave
+/sys/devices/system/cpu/cpu1/cpufreq/scaling_available_governors = performance powersave
+/sys/devices/system/cpu/cpu1/cpufreq/scaling_min_freq  =   400000 [kHz]
+/sys/devices/system/cpu/cpu1/cpufreq/scaling_max_freq  =  4700000 [kHz]
+/sys/devices/system/cpu/cpu1/cpufreq/energy_performance_preference = balance_performance [HWP.EPP]
+/sys/devices/system/cpu/cpu1/cpufreq/energy_performance_available_preferences = default performance balance_performance balance_power power 
+
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_driver    = intel_pstate
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_governor  = powersave
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_available_governors = performance powersave
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_min_freq  =   400000 [kHz]
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_max_freq  =  4700000 [kHz]
+/sys/devices/system/cpu/cpu2/cpufreq/energy_performance_preference = balance_performance [HWP.EPP]
+/sys/devices/system/cpu/cpu2/cpufreq/energy_performance_available_preferences = default performance balance_performance balance_power power 
+
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_driver    = intel_pstate
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_governor  = powersave
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_available_governors = performance powersave
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_min_freq  =   400000 [kHz]
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_max_freq  =  4700000 [kHz]
+/sys/devices/system/cpu/cpu3/cpufreq/energy_performance_preference = balance_performance [HWP.EPP]
+/sys/devices/system/cpu/cpu3/cpufreq/energy_performance_available_preferences = default performance balance_performance balance_power power 
+
+/sys/devices/system/cpu/cpu4/cpufreq/scaling_driver    = intel_pstate
+/sys/devices/system/cpu/cpu4/cpufreq/scaling_governor  = powersave
+/sys/devices/system/cpu/cpu4/cpufreq/scaling_available_governors = performance powersave
+/sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq  =   400000 [kHz]
+/sys/devices/system/cpu/cpu4/cpufreq/scaling_max_freq  =  4700000 [kHz]
+/sys/devices/system/cpu/cpu4/cpufreq/energy_performance_preference = balance_performance [HWP.EPP]
+/sys/devices/system/cpu/cpu4/cpufreq/energy_performance_available_preferences = default performance balance_performance balance_power power 
+
+/sys/devices/system/cpu/cpu5/cpufreq/scaling_driver    = intel_pstate
+/sys/devices/system/cpu/cpu5/cpufreq/scaling_governor  = powersave
+/sys/devices/system/cpu/cpu5/cpufreq/scaling_available_governors = performance powersave
+/sys/devices/system/cpu/cpu5/cpufreq/scaling_min_freq  =   400000 [kHz]
+/sys/devices/system/cpu/cpu5/cpufreq/scaling_max_freq  =  4700000 [kHz]
+/sys/devices/system/cpu/cpu5/cpufreq/energy_performance_preference = balance_performance [HWP.EPP]
+/sys/devices/system/cpu/cpu5/cpufreq/energy_performance_available_preferences = default performance balance_performance balance_power power 
+
+/sys/devices/system/cpu/cpu6/cpufreq/scaling_driver    = intel_pstate
+/sys/devices/system/cpu/cpu6/cpufreq/scaling_governor  = powersave
+/sys/devices/system/cpu/cpu6/cpufreq/scaling_available_governors = performance powersave
+/sys/devices/system/cpu/cpu6/cpufreq/scaling_min_freq  =   400000 [kHz]
+/sys/devices/system/cpu/cpu6/cpufreq/scaling_max_freq  =  4700000 [kHz]
+/sys/devices/system/cpu/cpu6/cpufreq/energy_performance_preference = balance_performance [HWP.EPP]
+/sys/devices/system/cpu/cpu6/cpufreq/energy_performance_available_preferences = default performance balance_performance balance_power power 
+
+/sys/devices/system/cpu/cpu7/cpufreq/scaling_driver    = intel_pstate
+/sys/devices/system/cpu/cpu7/cpufreq/scaling_governor  = powersave
+/sys/devices/system/cpu/cpu7/cpufreq/scaling_available_governors = performance powersave
+/sys/devices/system/cpu/cpu7/cpufreq/scaling_min_freq  =   400000 [kHz]
+/sys/devices/system/cpu/cpu7/cpufreq/scaling_max_freq  =  4700000 [kHz]
+/sys/devices/system/cpu/cpu7/cpufreq/energy_performance_preference = balance_performance [HWP.EPP]
+/sys/devices/system/cpu/cpu7/cpufreq/energy_performance_available_preferences = default performance balance_performance balance_power power 
+
+/sys/devices/system/cpu/intel_pstate/min_perf_pct      =   8 [%]
+/sys/devices/system/cpu/intel_pstate/max_perf_pct      = 100 [%]
+/sys/devices/system/cpu/intel_pstate/no_turbo          =   0
+/sys/devices/system/cpu/intel_pstate/turbo_pct         =  44 [%]
+/sys/devices/system/cpu/intel_pstate/num_pstates       =  44
+
+/sys/module/workqueue/parameters/power_efficient       = Y
+/proc/sys/kernel/nmi_watchdog                          = 0
+
++++ Temperatures
+CPU temp               =    37 [°C]
+Fan speed              = (not available)
+
++++ File System
+/proc/sys/vm/laptop_mode               =     0
+/proc/sys/vm/dirty_writeback_centisecs =  1500
+/proc/sys/vm/dirty_expire_centisecs    =  1500
+/proc/sys/vm/dirty_ratio               =    20
+/proc/sys/vm/dirty_background_ratio    =    10
+
++++ Storage Devices
+Devices = nvme0n1 sda
+
+/dev/nvme0n1:
+  Type      = NVMe
+  Model     = INTEL HBRPEKNX0202AH                    
+  Firmware  = HPS3    
+  Scheduler = [none] mq-deadline (multi queue)
+
+  Runtime PM: control = auto, autosuspend_delay_ms = (not available)
+
+/dev/sda: not present.
+
++++ AHCI Link Power Management (ALPM)
+No AHCI-enabled host controller detected.
+
++++ Intel Graphics
+/sys/module/i915/parameters/enable_dc        = -1 (use per-chip default)
+/sys/module/i915/parameters/enable_fbc       = -1 (use per-chip default)
+/sys/module/i915/parameters/enable_psr       = -1 (use per-chip default)
+/sys/module/i915/parameters/modeset          = -1 (use per-chip default)
+
+/sys/class/drm/card0/gt_min_freq_mhz         =   100 [MHz]
+/sys/class/drm/card0/gt_max_freq_mhz         =  1300 [MHz]
+/sys/class/drm/card0/gt_boost_freq_mhz       =  1300 [MHz]
+/sys/kernel/debug/dri/0/i915_ring_freq_table: 100 150 200 250 300 350 400 450 500 550 600 650 700 750 800 850 900 950 1000 1050 1100 1150 1200 1250 1300 [MHz] 
+
++++ Wireless
+bluetooth = off (software)
+wifi      = on
+wwan      = none (no device)
+
+hci0(btusb)                   : bluetooth, not connected
+wlo1(iwlwifi)                 : wifi, connected, power management = off
+
++++ Audio
+/sys/module/snd_hda_intel/parameters/power_save            = 0
+/sys/module/snd_hda_intel/parameters/power_save_controller = N
+
++++ PCIe Active State Power Management
+/sys/module/pcie_aspm/parameters/policy = [default] performance powersave powersupersave (using BIOS preferences)
+
++++ Runtime Power Management
+Device blacklist = (not configured)
+Driver blacklist = amdgpu mei_me nouveau nvidia pcieport radeon
+
+/sys/bus/pci/devices/0000:00:00.0/power/control = on   (0x060000, Host bridge, no driver)
+/sys/bus/pci/devices/0000:00:02.0/power/control = on   (0x030000, VGA compatible controller, i915)
+/sys/bus/pci/devices/0000:00:04.0/power/control = on   (0x118000, Signal processing controller, proc_thermal)
+/sys/bus/pci/devices/0000:00:07.0/power/control = auto (0x060400, PCI bridge, pcieport)
+/sys/bus/pci/devices/0000:00:07.1/power/control = auto (0x060400, PCI bridge, pcieport)
+/sys/bus/pci/devices/0000:00:08.0/power/control = on   (0x088000, System peripheral, no driver)
+/sys/bus/pci/devices/0000:00:0d.0/power/control = on   (0x0c0330, USB controller, xhci_hcd)
+/sys/bus/pci/devices/0000:00:0d.2/power/control = on   (0x0c0340, USB controller, thunderbolt)
+/sys/bus/pci/devices/0000:00:0e.0/power/control = on   (0x010400, RAID bus controller, vmd)
+/sys/bus/pci/devices/0000:00:12.0/power/control = on   (0x070000, Serial controller, intel_ish_ipc)
+/sys/bus/pci/devices/0000:00:14.0/power/control = on   (0x0c0330, USB controller, xhci_hcd)
+/sys/bus/pci/devices/0000:00:14.2/power/control = on   (0x050000, RAM memory, no driver)
+/sys/bus/pci/devices/0000:00:14.3/power/control = on   (0x028000, Network controller, iwlwifi)
+/sys/bus/pci/devices/0000:00:15.0/power/control = on   (0x0c8000, Serial bus controller [0c80], intel-lpss)
+/sys/bus/pci/devices/0000:00:15.1/power/control = on   (0x0c8000, Serial bus controller [0c80], intel-lpss)
+/sys/bus/pci/devices/0000:00:16.0/power/control = auto (0x078000, Communication controller, mei_me)
+/sys/bus/pci/devices/0000:00:1c.0/power/control = auto (0x060400, PCI bridge, pcieport)
+/sys/bus/pci/devices/0000:00:1d.0/power/control = on   (0x088000, System peripheral, no driver)
+/sys/bus/pci/devices/0000:00:1f.0/power/control = on   (0x060100, ISA bridge, no driver)
+/sys/bus/pci/devices/0000:00:1f.3/power/control = on   (0x040100, Multimedia audio controller, sof-audio-pci)
+/sys/bus/pci/devices/0000:00:1f.4/power/control = on   (0x0c0500, SMBus, i801_smbus)
+/sys/bus/pci/devices/0000:00:1f.5/power/control = on   (0x0c8000, Serial bus controller [0c80], no driver)
+/sys/bus/pci/devices/0000:57:00.0/power/control = on   (0xff0000, Unassigned class [ff00], rtsx_pci)
+/sys/bus/pci/devices/0000:10000:e0:1d.0/power/control = (not available) (, PCI bridge, no driver)
+/sys/bus/pci/devices/0000:10000:e0:1d.2/power/control = (not available) (, PCI bridge, no driver)
+/sys/bus/pci/devices/0000:10000:e1:00.0/power/control = (not available) (, Non-Volatile memory controller, no driver)
+/sys/bus/pci/devices/0000:10000:e2:00.0/power/control = (not available) (, Non-Volatile memory controller, no driver)
+
++++ USB
+Autosuspend         = enabled
+Device whitelist    = (not configured)
+Device blacklist    = (not configured)
+Bluetooth blacklist = disabled
+Phone blacklist     = disabled
+WWAN blacklist      = disabled
+
+Bus 004 Device 001 ID 1d6b:0003 control = auto, autosuspend_delay_ms =    0 -- Linux Foundation 3.0 root hub (hub)
+Bus 003 Device 003 ID 06cb:00c9 control = auto, autosuspend_delay_ms = 2000 -- Synaptics, Inc.  (no driver)
+Bus 003 Device 002 ID 0408:5442 control = auto, autosuspend_delay_ms = 2000 -- Quanta Computer, Inc. HP True Vision HD Camera (uvcvideo)
+Bus 003 Device 004 ID 8087:0026 control = auto, autosuspend_delay_ms = 2000 -- Intel Corp.  (btusb)
+Bus 003 Device 001 ID 1d6b:0002 control = auto, autosuspend_delay_ms =    0 -- Linux Foundation 2.0 root hub (hub)
+Bus 002 Device 001 ID 1d6b:0003 control = auto, autosuspend_delay_ms =    0 -- Linux Foundation 3.0 root hub (hub)
+Bus 001 Device 001 ID 1d6b:0002 control = auto, autosuspend_delay_ms =    0 -- Linux Foundation 2.0 root hub (hub)
+
++++ Battery Features: Charge Thresholds and Recalibrate
+natacpi    = inactive (laptop not supported)
+tpacpi-bat = inactive (laptop not supported)
+tp-smapi   = inactive (laptop not supported)
+
++++ Battery Status: BAT0
+/sys/class/power_supply/BAT0/manufacturer                   = HP
+/sys/class/power_supply/BAT0/model_name                     = Primary
+/sys/class/power_supply/BAT0/cycle_count                    =      6
+/sys/class/power_supply/BAT0/energy_full_design             =  72903 [mWh]
+/sys/class/power_supply/BAT0/energy_full                    =  73284 [mWh]
+/sys/class/power_supply/BAT0/energy_now                     =  19542 [mWh]
+/sys/class/power_supply/BAT0/power_now                      = (not available) 
+/sys/class/power_supply/BAT0/status                         = Charging
+
+Charge                                                      =   26.7 [%]
+Capacity                                                    =  100.5 [%]
+
++++ Recommendations
+* Install smartmontools for disk drive health info
+[END R3440]
+
+[R3441 C 2021-09-13 parent=MISSING:t1_hcni7cx speaker=1]
+BODY:
+Thanks—I’ll have to wait to see if that did the trick, but cat /sys/power/mem_sleep still returns [s2idle], not deep
+[END R3441]
+
+[R3442 C 2021-09-13 parent=UNSPECIFIED speaker=2]
+BODY:
+I have a similar issue and I haven't found any solution. My workaround is to use hibernate instead of suspend.
+https://www.linuxuprising.com/2021/08/how-to-enable-hibernation-on-ubuntu.html
+[END R3442]
+
+=== THREAD t3_1e4x2m4 | root=R3726 ===
+
+[R3726 P 2024-07-16 parent=- speaker=1]
+TITLE: Is there any way to disable the battery for a short time via Linux if I want to use my laptop plugged in?
+BODY:
+I'm using an Thinkpad X1 Carbon Gen 6 off eBay, and even though it's easy to open up and disconnect the battery, I'm wondering if I could use Linux to just power off the battery and have the machine use the charging cable as a power source, since some days I just keep my laptop in place without transporting it anywhere. I'm hoping that the battery life can be better maintained this way.
+    
+      If this is a stupid idea please let me know; will this screw up my battery life?
+[END R3726]
+
+[R3727 C 2024-07-16 parent=UNSPECIFIED speaker=2]
+BODY:
+Check ‘natacpi‘.If your laptop supports it you can program the charge threshold, I have it set to 75% to keep the battery from becoming a r/spicypillow
+/r/spicypillow/
+[END R3727]
+
+[R3728 C 2024-07-16 parent=UNSPECIFIED speaker=3]
+BODY:
+Usually, if a laptop is plugged in, it charges the battery and allows you to use the same power source as the battery.
+    
+      Now, I'm not sure if these laptops just run off the battery and the power supply just keeps the battery charged or if there's a switch that switches the laptop over to DC power once the battery is fully charged. I think my old HP does this.
+    
+      But, even with the laptop not plugged in and powered on, the battery still drains because, well... It's a battery and I think there is a time keeping device in that (mine anyways) laptop that keeps the clock set at all times. Or at least It keeps the clock battery charged if it has one of those.
+    
+      But to reanswer your question, I believe once the battery has fully charged while you are using it, it will run off the DC power supply.
+[END R3728]
+
+[R3729 C 2024-07-18 parent=UNSPECIFIED speaker=4]
+BODY:
+it is not a stupid idea and many laptops come with this option of charging threshold to avoid premature degradation of battery due to connecting power source all the time.
+    
+      Command line
+    
+      echo '75' | sudo tee /sys/class/power_supply/BAT0/charge_control_start_threshold
+    
+      echo '80' | sudo tee /sys/class/power_supply/BAT0/charge_control_end_threshold
+    
+      Note1: you can have to check if battery is BAT0 or BAT1,
+    
+      Note2: while applying command charge_control_end_threshold > charge_control_start_threshold so accordingly you have to echo charge_control_end_threshold or charge_control_start_threshold first.
+    
+      Note3: this will reset on every boot so you need to come up with the script to apply it on every boot.
+    
+      Note4: If your laptop is very old, and the existing commands doesnt work for you, you might have to install tsmapi kernel module.
+    
+      GUI option.
+    
+      For Gnome Desktop enviroment, you have Gnome extension Battery Health Charging
+    
+      https://extensions.gnome.org/extension/5724/battery-health-charging/
+    
+      It will also apply threshold on every boot so you do not have to worry about it.
+    
+      For KDE charging threshold are built in the settings.
+    
+      There is also TLP which is independent of desktop enviroment, but it also comes with lot of cpu/power management options but need a bit of learning curve to optimize.
+https://extensions.gnome.org/extension/5724/battery-health-charging/
+[END R3729]
+
+[R3730 C 2024-07-17 parent=UNSPECIFIED speaker=5]
+BODY:
+This is almost certainly not possible, here’s why;
+    
+      When flashing the bios on any modern laptop, all of the chips get flashed as well, Bluetooth, usb etc. Well many modern laptops take power via USB-C, and when you’re flashing this, it cannot provide power so the laptop depends on power from the battery. So most designs don’t allow for a battery to be disconnected. This is actually noncompliant with the USB spec but most manufacturers do this. Even so, disconnecting the battery on a modern laptop mostly means disconnecting it physically.
+    
+      You may have a unicorn laptop, but probably not.
+[END R3730]
+
+[R3731 C 2024-07-17 parent=UNSPECIFIED speaker=6]
+BODY:
+Just set battery charging thresholds in Linux. You can use tlp, upower, GNOME, or KDE Plasma 6.1.
+    
+      A start (lower) limit of 60% and stop (upper) limit of 80% will keep your battery just as healthy as unplugging it.
+https://www.baeldung.com/linux/limit-battery-charge-level
+https://vdwaa.nl/gnome-upower-charge-thresholds.html
+https://www.phoronix.com/news/Plasma-6.1-Last-Minute-Features
+[END R3731]
+
+[R3732 C 2024-07-17 parent=UNSPECIFIED speaker=7]
+BODY:
+the best way to preserve a battery is to only charge it 80% and keep it there.
+    
+      so if there is some software you can use to limit the battery charge to 80% , i would just do that.
+[END R3732]
+
+[R3733 C 2024-07-17 parent=UNSPECIFIED speaker=8]
+BODY:
+If your laptop supports it, KDE Plasma 6.1  has this Charging Limit setting to limit battery charging.
+https://preview.redd.it/is-there-any-way-to-disable-the-battery-for-a-short-time-v0-kmw1b38uazcd1.png?width=653&format=png&auto=webp&s=0d5e9afd039a3dfa4d4119bd7147036abfb29a69
+[END R3733]
+
+[R3734 C 2024-07-16 parent=UNSPECIFIED speaker=9]
+BODY:
+I doubt you'd be able to do this as it would mean the operating system would need to control the sub systems of the main board, if the OS is not created by Lenovo with these functions then it won't happen, the amount of code that would be needed for all the different systems might be colossal ?
+    
+      Most machines will stop charging the battery anyway when you connect the ac adapter if the battery is at a certain level or above, my laptop often shows the battery at 95% (Status = Waiting to charge) and it will remain there, other times it will show 98% or even 100% (or any number in between).
+    
+      I'd just use it and not worry, batteries now days are better than they've ever been, we don't suffer memory effects like the old Ni-Cad ones, that was genuinely a horrible time to use laptops on batteries.
+[END R3734]
+
+[R3735 C 2024-07-16 parent=UNSPECIFIED speaker=10]
+BODY:
+The way batteries charge nowadays are way better than before. They discharge to about 85% then charge back up. I have two laptops that are always on chargers that have no issues so far. Plus with Linux you can check the health of the battery too.
+[END R3735]
+
+=== THREAD t3_1c2k1i0 | root=R3570 ===
+
+[R3570 P 2024-04-12 parent=- speaker=1]
+TITLE: A dire warning for all laptop users concerning battery health
+BODY:
+I was like many of you not thinking about what the consequences of just leaving the charger in all the time would have on battery health. So I did just that.
+    
+      Now a couple years later I see my laptops BAT0 has only around 36wh capacity compared to the 48wh that it was brand new. So I started looking into it and downloaded programs like TLP and powertop etc, you name it. All of it.
+    
+      After two days the battery was still losing its health slowly, like 0.2% for each day.
+    
+      And then it dawned upon me, leaving the charger in even if it was 100% charged still kept it pumping around 30W constantly for many hours. This was the reason it strained my battery!
+    
+      So I figured out you can activate driver for your laptop inside TLP and did just that. Now the fans are silent as ninjas and the temperatures cold as ice while I am smiling and happy for finally figuring it out!
+    
+      Just a shout out to you guys on laptops running arch. I use upower -d to monitor the charge current to confirm that its not sendings watts when it is full.
+    
+      Reason I write this is because most of the google searches about "linux + dying batteries" etc are full of stuff like you need to unplug at 100% and charge up again, this will again cause strain on battery. Others are saying its the operating temperatures.
+    
+      
+    
+      Truth is you need to absolutely disconnect all sorts of power transmission to and from the battery when you are at a certain threshold. Also leaving it full isnt good for the health.
+[END R3570]
+
+[R3571 C 2024-04-12 parent=UNSPECIFIED speaker=2]
+BODY:
+"Dire" only in that laptop batteries (that naturally wear out in any case)  are so effing expensive to replace.
+    
+      For example, the OEM Thinkpad battery set in my T480 was $170 at Lenovo. I did order an internal battery from Aliexpress for about $30, that has been decent. ~170 was what I paid for the laptop. I know, such is life.
+    
+      My batteries are dead easy to pull and replace, but many laptops don't make that very easy.
+    
+      I don't see a place in KDE settings to set the charge threshold values; TLP had been problematic for me in the past.
+[END R3571]
+
+[R3572 C 2024-04-12 parent=R3571 speaker=3]
+BODY:
+You can usually set the thresholds manually in /sys/ somewhere. A systemd service that sets them on boot works fine if you don't want to use TLP.
+[END R3572]
+
+[R3573 C 2024-04-12 parent=R3572 speaker=2]
+BODY:
+I need to investigate that. Tks
+[END R3573]
+
+[R3574 C 2024-04-12 parent=R3571 speaker=1]
+BODY:
+Just edit the tlp.config file in etc
+[END R3574]
+
+[R3575 C 2024-04-12 parent=UNSPECIFIED speaker=3]
+BODY:
+Laptops absolutely do not keep charging the battery once they hit 100%. If it kept "pumping 30W constantly" into the battery for hours it would be on fire.
+    
+      Lithium batteries just don't like to stay at 100%, this has been known for many years. By default some laptops will start recharging if the battery goes down to 99%, so it is cycling just from self discharge causing further wear.
+    
+      Also, not all laptops allow charge thresholds and not all that do can be controlled by Linux.
+[END R3575]
+
+[R3576 C 2024-04-12 parent=UNSPECIFIED speaker=4]
+BODY:
+Now a couple years later see my laptops BATO has only around 36wh capacity compared to the 48wh that it was brand new.
+    
+    
+      This is normal and expected. Batteries maximum capacity wanes over their lifetime. Two or three years is about the right timeframe for this.
+[END R3576]
+
+[R3577 C 2024-04-13 parent=UNSPECIFIED speaker=5]
+BODY:
+That is not how batteries in laptops work.  Batteries can't take any more current than they need.
+    
+      If you have something like both an AC adapter port but also a USB-C charge port -- the USB-C port could have the effect of worsening your battery health.  The reason why is that some configurations will not actually run the laptop from the USB-C power, but constantly discharge then recharge the battery while it is hanging around 100%.
+[END R3577]
+
+[R3578 C 2024-04-13 parent=R3577 speaker=6]
+BODY:
+Could you elaborate on this?
+    
+      Do laptops treat USB-C charging differently? Is it manufacturer or model specific?
+[END R3578]
+
+[R3579 C 2024-04-13 parent=R3578 speaker=5]
+BODY:
+Yes, it depends on how the manufacturer has implemented it.
+    
+      ASUS ROG Zephyrus G14 for example. It doesn’t pass-through USB-C power — so, for example, if there was no battery or a dead battery, the computer couldn’t run off USB-C.
+    
+      But this also means any power draw comes from the battery, even when plugged in. So the battery is constantly discharging even on wall power.
+    
+      I have to imagine there are other manufacturers who have done similar things.
+[END R3579]
+
+[R3580 C 2024-04-13 parent=UNSPECIFIED speaker=7]
+BODY:
+You should update your battery knowladges. The battery capacity straining rate of your laptop is absolutely normal.
+    
+      The Lithinum batteries we used in every consumor electroic devices today, have only two working status: charging status and discharging status. the battery can only state on one of these two status, not both of them.
+    
+      When you using your laptop with the charger pluged in, the charger is powering your laptop while charging the battery at the same time, and the battery is on charging status. The only except is when using some of gaming laptops in heavey workload of CPU and GPU, the gaming laptop is powered by both charger (or power supply) and battery, whitch is on discharging status.
+    
+      If you're anxiety about the battery health and want to keep it healthy as much as you can, you should control the battery percentage within the inverval between 20% ~ 80%, whitch means never drop down the battery percentage below 20% and stop charging it when reachs 80%.
+[END R3580]
+
+[R3581 C 2024-04-12 parent=UNSPECIFIED speaker=8]
+BODY:
+Nope.
+    
+      Batteries go bad.  Just like the little ones in your remote control for the TV.
+    
+      You have not needed to unplug laptops for decades.  Not since the 90's.
+    
+      Go on Amazon and buy a new battery if you're worried about it.
+[END R3581]
+
+[R3582 C 2024-04-12 parent=R3581 speaker=3]
+BODY:
+There is no sense in degrading the battery for no reason, it is just a waste of money.
+    
+      Setting thresholds when the laptop is plugged in for extended periods of time really does help save the battery. With almost all laptops having annoying to replace batteries it is more necessary than ever. It also stops the pouch cells from going puffy.
+[END R3582]
+
+[R3583 C 2024-04-12 parent=R3582 speaker=8]
+BODY:
+All of it is false.
+    
+      Source:  Have been a computer tech since 1995 and have repaired hundreds of laptops, and am Dell and Apple certified.
+[END R3583]
+
+[R3706 C 2024-04-12 parent=R3583 speaker=3]
+BODY:
+Dell has battery thresholds, at least on their business class machines. You can see it in the manual. It says to use the "Primarily AC" setting if you keep it plugged in most of the time. Most business class machines have similar settings, all ThinkPads do. Why would they have this setting if it was not useful?
+    
+      Electric car batteries are not charged to 100% in normal use, if this is all false can you explain that? I'll give you a hint, it is because the batteries are under warranty and this makes them last longer.
+    
+      Properly using thresholds is good for the battery in the long term. Of course if you make money selling overpriced batteries for Apple then you could be led to believe that is false.
+    
+      Oh, I forgot. Source: I've built battery packs from scratch and worked with real BMSs.
+https://dl.dell.com/topicspdf/dell-command-power-manager-v2.2_User's%20Guide_en-us.pdf
+[END R3706]
+
+[R3584 C 2024-04-12 parent=MISSING:t1_kzaklw2 speaker=1]
+BODY:
+I cap it at 80% because my laptop kernel driver is only accepting numbers like 40, 60, 80. Set recharge at 70%. Cuz why not? Its not getting drained anyway as long as the plug is in
+[END R3584]
+
+[R3725 C 2024-04-12 parent=MISSING:t1_kzb32u4 speaker=3]
+BODY:
+Leaving it at 100% charge for months straight is degrading the battery for no reason. You gain nothing by doing that. You're not using the battery in that situation.
+    
+      There is a reason any decent laptop has thresholds, it costs you nothing to use them.
+    
+      Also, most Amazon batteries are fake Chinese garbage. A well cared for 2 year old OEM battery is often better than one of those.
+[END R3725]
+
+=== THREAD t3_1qtarhw | root=R3501 ===
+
+[R3501 P 2026-02-01 parent=- speaker=1]
+TITLE: For your laptops running Linux, how important is battery health and setting a charge limit for you?
+BODY:
+Setting charge limit => less battery degradation => the life of your battery lasts longer
+[END R3501]
+
+[R3502 C 2026-02-01 parent=UNSPECIFIED speaker=2]
+BODY:
+My Probook got the charging limit baked into the UEFI. They advised to use it, when mostly plugged in, to avoid degradation and bloating of the cells. It's not much of a hassle to turn it on/off before booting into the OS ... but then I looked up the part number of the battery in the service manual, checked Aliexpress, the replacement battery is around 30EUR and I stopped bothering, hehe.
+[END R3502]
+
+[R3503 C 2026-02-01 parent=R3502 speaker=3]
+BODY:
+My ThinkPad 25th Anniversary Edition (basically a T470) ultimately had horrible battery life at the end of its use, but by then I as long as there was an outlet near where I was using it it didn't matter so much.
+[END R3503]
+
+[R3504 C 2026-02-01 parent=UNSPECIFIED speaker=4]
+BODY:
+I used to not allow it to go over 80%, but it got so annoying to deal with low battery since battery saver kicks in at 15% so really id only have 65% to work with.
+    
+      Now i just charge to 100. If battery degrades enough I’ll buy a new battery. Its not like they aren’t user replaceable.
+    
+      Maybe if it’s a brand spanking new laptop and you REALLY want to baby it, and it already has incredible battery life then why not.  Or if you are ALWAYS plugged in.  But if you are normally using off the charger on a daily basis just use the damn thing.
+[END R3504]
+
+[R3505 C 2026-02-02 parent=UNSPECIFIED speaker=5]
+BODY:
+Charge it until light changes to white (HP)
+[END R3505]
+
+[R3506 C 2026-02-02 parent=UNSPECIFIED speaker=6]
+BODY:
+I have a Framework 12 with Ubuntu. It drinks battery power like a fish. I'd like better performance, but I bought it knowing it wasn't going to be perfect.
+[END R3506]
+
+[R3507 C 2026-02-02 parent=R3506 speaker=7]
+BODY:
+Are framework 12 still relatively available? The price for a replacement battery seems to look nice, around 80 bucks ?!
+[END R3507]
+
+[R3508 C 2026-02-02 parent=R3507 speaker=6]
+BODY:
+Only released last year and still going. No complaints about repairability. I bought it for light work, so not stressed.
+[END R3508]
+
+[R3509 C 2026-02-02 parent=UNSPECIFIED speaker=8]
+BODY:
+Honestly, I just send it and replace the battery when needed. The battery limiting stuff doesn’t make sense to me.
+[END R3509]
+
+[R3510 C 2026-02-02 parent=UNSPECIFIED speaker=9]
+BODY:
+Battery health and charging limits are important, but less so than:
+    
+        
+      
+      Sleep/wake that actually/reliably works.
+    
+    
+      
+      Battery lasting for days (proper power states/management support)
+    
+    
+      
+      Trackpad that is free of brain damage.
+    
+    
+      
+      Properly driving my external display(s).
+[END R3510]
+
+[R3511 C 2026-02-02 parent=UNSPECIFIED speaker=10]
+BODY:
+I never really bother setting a top limit unless it's a device that will live attached to AC power - there I'll do 40%/70%. For a regular daily driver laptop I'll usually just set the lower charge threshold to 70 or 80%, leave the upper threshold at 100% and be done with it - that way I've always got enough in the tank for a few hours (or ideally a full day of intermittent use).
+    
+      Making sure that the device isn't constantly charging from 95% to 100% once per day will get you 99% of the way there in terms of battery longevity. Additionally limiting your total capacity with an uper charge limit is not worth the payoff in my experience.
+[END R3511]
+
+[R3512 C 2026-02-03 parent=UNSPECIFIED speaker=11]
+BODY:
+Not important that much.  Laptop is just computer with integrated UPS. Extra charger is always inside laptop bag and it is really not a swiss watch complication to plug it into wall.
+    
+      Plugged in and at desk with docking station just about 99% of time.
+[END R3512]
+
+[R3513 C 2026-02-04 parent=UNSPECIFIED speaker=12]
+BODY:
+My ThinkPad E495 (Ryzen 5 with Vega8 APU) has hideous battery life - no difference running Pop!_OS 22 or Ubuntu 24.04...  But I use it more than my 2021 MacBook Pro M1 - 'cause the touchbar on the Apple is dead - which makes media control impossible (and no F1-F12 keys!) - and I'm mostly using a laptop on battery when listening to music or watching media...  I get maybe 2 hours on the Thinkpad (vs 10+ hours on the MBP)...  Still pissed off I got the MBP - I could have saved $300+ and got an Air instead...  BTW - I'm mostly a Linux user - but I consider MacOS UNIX anyway...
+[END R3513]
+
+[R3514 C 2026-02-02 parent=UNSPECIFIED speaker=13]
+BODY:
+I don't have laptop
+[END R3514]
+
+=== THREAD t3_11b0vci | root=R3240 ===
+
+[R3240 P 2023-02-24 parent=- speaker=1]
+TITLE: TIP: How I doubled my laptop's battery life.
+BODY:
+Strategy:
+    
+        
+      
+      Lowered screen brightness
+    
+    
+      
+      Found high CPU processes
+    
+    
+      
+      Found out how to lower CPU usage of processes
+    
+    
+      
+      Power management package
+    
+    
+      
+      After some research I found these things helped when I was on battery:
+    
+        
+      
+      Dim display when on battery
+    
+    
+      
+      TLP package
+    
+    
+      
+      "Auto Tab Discard" web extension suspends unused tabs.  (Also, cuts down on memory usage)
+    
+    
+      
+      Open a blank tab in every browser window.  I also had to configure new tabs to open to blank page.
+    
+    
+      
+      Disable bluetooth (temporarily while on battery)
+    
+    
+      
+      Things very specific to my setup and won't apply to 99% of people:
+    
+        
+      
+      Disable a Neovim plugin that takes +5% CPU (marks.nvim)
+    
+    
+      
+      Kill a dashboard I usually have running on a spare monitor (wtfutil)
+    
+    
+      
+      I automated this with a script that I run before and after I plug into A/C power:
+    #!/bin/bash
+
+# Power saving script
+# Usage:
+# psave ac
+# psave battery
+
+set -ac
+
+main() {
+  "$@"
+}
+
+# marks.nvim enable/disable
+_marksToggle() {
+  tmux list-panes -F '#{pane_id}' \
+      -a -f '#{==:#{pane_current_command},nvim}' | \
+    xargs -tI{} tmux send-keys -t {} :MarksToggleSigns Enter
+}
+
+_brightness() {
+  # $1 = % backlight brightness
+  gdbus call --session \
+    --dest org.gnome.SettingsDaemon.Power \
+    --object-path /org/gnome/SettingsDaemon/Power \
+    --method org.freedesktop.DBus.Properties.Set \
+    org.gnome.SettingsDaemon.Power.Screen Brightness "<int32 $1>"
+
+  # Same as:
+  # max="$(cat /sys/class/backlight/intel_backlight/max_brightness)"
+  # echo "$max * $1 / 100" | bc > /sys/class/backlight/intel_backlight/brightness
+}
+
+_bluetooth() {
+  # $1 = block|unblock
+  rfkill list bluetooth -o ID -n | xargs -rn1 rfkill "$1"
+}
+
+_hinting() {
+  # $1 = full|medium|none
+  gsettings set \
+    org.gnome.settings-daemon.plugins.xsettings hinting "$1"
+}
+
+# tweaks to take less battery.
+battery() {
+
+  # dashboard
+  killall --wait wtfutil
+  tmux send-keys -t 'left:0.0' 'stty sane' Enter
+
+  _marksToggle
+  _brightness 15
+  _bluetooth block
+  _hinting none
+
+  # Open empty tab in all firefox windows
+  origwin="$(xdotool getactivewindow)"
+  ffmain="$(xdotool search --onlyvisible --classname '^firefox$')"
+  for win in $(xdotool search --onlyvisible --class '^firefox$'); do
+    if ! [[ "$win" == "$ffmain" ]]; then
+      xdotool windowactivate --sync "$win"
+      firefox about:blank
+    fi
+  done
+  xdotool windowactivate "$origwin"
+}
+
+# undo battery()
+ac() {
+  # start dashbaord
+  tmux send-keys -t 'left:0.0' 'DISPLAY=:0 wtfutil' Enter
+
+  _marksToggle
+  _brightness 70
+  _bluetooth unblock
+  _hinting full
+}
+
+main "$@"
+      UPDATE: I'd like to make the point that this is more about how make use of htop, than what I did specifically.
+    
+      Based on feedback I think I should add to the script:
+    
+        
+      
+      Turn off Bluetooth while on battery (use USB w/keyboard or wired ear buds as necessary).  (done)
+    
+    
+      
+      Disable font hinting.  I added it, but I'm not sure it works; I have to test it, somehow.
+    
+    
+      
+      Temporarily increase themes' contrast so I can further dim backlight.  Probably only for: Alacritty, Vim, and some web sites via Stylus (e.g. reddit.com, Startpage).
+    
+    
+      
+      I'll update this post when I've updated my script.
+[END R3240]
+
+[R3241 C 2023-02-24 parent=UNSPECIFIED speaker=2]
+BODY:
+I use `acpid` with a lot of custom scripts, recommendations from powertop, and whatnot, but what definitely works is to just lower the brightness a lot, I can survive 12h with an old battery like this, the other stuff I do am not really sure helps anything, a tiny bit it seems.
+[END R3241]
+
+[R3242 C 2023-02-24 parent=R3241 speaker=1]
+BODY:
+My script consistently cuts idle CPU usage from 8% to 2%, which I believe is enough to make a difference.  Dimming of course is as big or bigger.
+    
+      The other day I forgot and left my laptop lid open and unplugged.  It was on battery from 5pm to 8am and charge only dropped by -40%.  I wouldn't believe it if I hadn't seen it.  My laptop never suspends because of a fedora bug.  I am certain that wasn't possible before I started doing these things, and I've always dimmed my screen (manually in the past).
+[END R3242]
+
+[R3243 C 2023-02-24 parent=R3242 speaker=2]
+BODY:
+I did see that with my old laptop, it had 2 batteries, I replaced both with cheap copies, but brand new. The laptop was basically rarely on AC, when it complains after 2 days you plugged it in.
+    
+      I guess the huge difference is also that I use a custom system for many years, every service or app that is running or polling something is there because I need it, and I explicitly installed it, but it didn't come with the installation. Compared to what you get with some "standard" distro today, I am at least 3x lighter. But again, IMO the screen light is what sucks the battery most.
+[END R3243]
+
+[R3244 C 2023-02-24 parent=UNSPECIFIED speaker=3]
+BODY:
+You can also:
+    
+      1-Use preemptible kernel
+    
+      2-Disable font hinting
+    
+      3-Turn off bluetooth if you're not using it
+    
+      4-Turn off animations
+    
+      5-Use dark theme if your monitor is amoled
+[END R3244]
+
+[R3245 C 2023-02-24 parent=R3244 speaker=1]
+BODY:
+Thanks for the feedback.
+    
+      
+      1-Use preemptible kernel
+    
+    
+      I don't want to go that far.  My changes are simple.  But wouldn't this take more CPU?
+    
+      
+      2-Disable font hinting
+    
+    
+      I couldn't find anything discussing how much this impacts battery.  Do you have an references?  I primarily use Firefox and Alacritty, btw.
+    
+      
+      4-Turn off animations
+    
+    
+      I doubt this would save much, unless you are constantly managing windows.  I generally run apps full screen, primary either Alacritty or Firefox.
+    
+      
+      3-Turn off bluetooth if you're not using it
+    
+    
+      I had that in my script at one point.  I think I removed it because I often carry my mechanical BT keyboard.  That's a good idea.  Maybe I should carry a USB cable instead of using BT.
+    
+      
+      5-Use dark theme if your monitor is amoled
+    
+    
+      It's not OLED, which is why I instead reduce the backlight, but I like dark themes anyways.  I've thought about increasing my theme's contrast when on battery, so I could further dim the backlight.  I could make the background #000 and brighten up the other colors,   I use Dracula, btw.
+[END R3245]
+
+[R3246 C 2023-02-24 parent=R3245 speaker=3]
+BODY:
+I don't want to go that far.  My changes are simple.  But wouldn't this take more CPU?
+    
+    
+      Yes, but overall time it takes is much less, therefore increases battery usage. It's just installing the rt kernel and restarting btw, not a destructive process and does not require any special configuration, you can still load regular kernel after installing if you want :-)
+    
+      
+      I couldn't find anything discussing how much this impacts battery. Do you have an references? I primarily use Firefox and Alacritty, btw.
+    
+    
+      No references but i noticed my computer lasts longer with hinting off, visual difference is not much anyways.
+    
+      
+      I had that in my script at one point. I think I removed it because I often carry my mechanical BT keyboard. That's a good idea. Maybe I should carry a USB cable instead of using BT.
+    
+    
+      Oh, in this case turning off bluetooh does not make sense.
+    
+      
+      It's not OLED, which is why I instead reduce the backlight, but I like dark themes anyways. I've thought about increasing my theme's contrast when on battery, so I could further dim the backlight. I could make the background #000 and brighten up the other colors, I use Dracula, btw.
+    
+    
+      I see, lcd backlight is an issue i myself still couldn't figure out how to optimize as dimmer you get harder you see the screen, especially on outside. Maybe use auto brightness if your laptop supports it?
+[END R3246]
+
+[R3247 C 2023-02-24 parent=R3244 speaker=4]
+BODY:
+What is font hinting and how can I turn it off?
+[END R3247]
+
+[R3248 C 2023-02-24 parent=R3247 speaker=3]
+BODY:
+It's to make small fonts more readable but just antialiasing alone does this job well.
+    
+      You can turn it off from your DE's settings app, for Gnome you can find it in Gnome Tweaks.
+[END R3248]
+
+[R3249 C 2023-02-24 parent=MISSING:t1_j9vn9k1 speaker=3]
+BODY:
+Overall time cpu is active much less compared to regular kernel. And yes, i'm using rt kernel for 3 years never experienced any issue, in fact my desktop experience is more fluid :-)
+[END R3249]
+
+[R3250 C 2023-02-25 parent=MISSING:t1_j9vxkz0 speaker=1]
+BODY:
+I don't understand how this reduces battery.  It manages niceness, which doesn't reduce CPU, it changes how CPU work is scheduled/ordered.  CPU still does the same amount of total work.
+[END R3250]
+
+[R3251 C 2023-02-25 parent=UNSPECIFIED speaker=5]
+BODY:
+8% idle sounds like something is wrong. Do you mean when inside gnome doing nothing?
+[END R3251]
+
+[R3252 C 2023-02-25 parent=R3251 speaker=1]
+BODY:
+I didn't say with zero apps running; I implied the opposite.
+    
+      8% is an underestimate.  I have Neovim and Firefox often with over 100 tabs in 4 FF windows.  8% is actually an underestimate as that's after I installed "Auto Tab Discard".
+    
+      There's nothing wrong.  There are apps running.  The same things happens on Windows and Mac.
+    
+      Do you never look at top/htop to see what's going on?
+[END R3252]
+
+[R3253 C 2023-02-25 parent=R3252 speaker=5]
+BODY:
+I used to when I had issues, yeah. :)
+[END R3253]
+
+[R3254 C 2023-03-06 parent=UNSPECIFIED speaker=6]
+BODY:
+you should try s2idle / s0ix , if your system support it
+[END R3254]
+
+[R3255 C 2023-10-24 parent=UNSPECIFIED speaker=7]
+BODY:
+Open a blank tab in every browser window.
+    
+    
+      I've found this to be very helpful, at least with Firefox as it's the browser I use. However, I haven't had to do this in every window, but do have to do this in every desktop; it appears Firefox will happily allow the active tab in each desktop to have it's way with the CPU.
+    
+      That said, have you ever found a workaround for this? Needing to do this is unnecessarily cumbersome IMHO.
+[END R3255]
+
+[R3256 C 2023-02-24 parent=MISSING:t1_j9vgf47 speaker=1]
+BODY:
+TLP is very configurable.  You can tell it to leave audio alone.
+https://linrunner.de/tlp/settings/audio.html
+[END R3256]
+
+[R3257 C 2023-02-26 parent=MISSING:t1_ja2y5q3 speaker=1]
+BODY:
+Sure.  But why not be able to go a full day without charging as well?  Access to A/C power isn't always possible.  I'm now set on all fronts.   I'm done and happy with the result.
+[END R3257]
+
+[R3258 C 2023-02-25 parent=MISSING:t1_j9xlmiw speaker=1]
+BODY:
+You did not read or comprehend what I said.  This is mostly about apps not the OS.  I could use the same strategy with Windows or Mac and get a boost in battery life.
+    
+      I'm not wasting my time as I greatly increased battery life by managing what the apps are doing (or not doing), so I no longer worry about my battery as it lasts longer than I need now.  It was time well spent (past tense).
+[END R3258]
+
+[R3259 C 2023-02-26 parent=MISSING:t1_j9xlmiw speaker=8]
+BODY:
+A lot of the people who make good salaries off of Linux skills get started by doing this kind of stuff. Most of my Linux skills come from trying to do weird stuff like get Flash running in Firefox on an amd64 Debian install.
+[END R3259]
+
+=== THREAD t3_1debgjg | root=R3759 ===
+
+[R3759 P 2024-06-12 parent=- speaker=1]
+TITLE: How do I really tune Linux for battery life on my laptop?
+BODY:
+A quick overview of my system:
+    
+      ASUS ROG Zephyrus G16 2024 GU605MVIntel Core Ultra 7 155HNVidia RTX 4060 Mobile32GB LPDDR5X RAM1 TB Storage2.5K IPS Panel Screen (NOT OLED)
+    
+      I'm currently on 6.9.3 Kernel, Fedora 40 Workstation Edition
+    
+      I want to tune my laptop so that it'll have the best efficiency and battery life when unplugged. On stock Windows 11, I'm using G-helper app to help limit power to the CPU and turn off the dGPU when my laptop is unplugged. The result is satisfactory with only 5 - 7W discharge rate when idle and around steady 8 - 11W when surfing the web using Edge. The picture below shows the CPU clocks on HWInfo and discharge rate of the G-helper app when my laptop is in idle. Note that while being limited to low power, I can still use my laptop just fine and I have no issues running or opening programs, albeit not as fast as when plugged in.
+     
+      
+      
+    
+      Operating status when unplugged on Windows
+    
+      However, when I switch to Fedora, the power saving scheme seems not as aggressive as in Windows. I have tried auto-cpufreq and tlp (seperately) and neither achieved same results as in Windows. One of the things I have noticed is that on Windows, the CPU clocks are able to reduce even further to as low as 0.3MHz, while on Linux I cannot lower my CPU clock any further below 400 Mhz. I tried setting both the max and min frequency to low numbers but it just capped both maximum and minimum scaling frequencies to 400Mhz. I also tried both intel_pstate and intel_cpufreq, and in addition to that, I have:
+    
+        
+      
+      Disabled the RTX dGPU
+    
+    
+      
+      Limit screen refresh rate to 60Hz
+    
+    
+      
+      Lower brightness to 30 - 40%
+    
+    
+      
+      Turn off keyboard backlight, backslash light
+    
+    
+      
+      Turn off bluetooth and location service
+    
+    
+      
+      Set the platform profile to "Silent" so that all internal fans are off
+    
+    
+      
+      No matter how hard I try it can't be as power-saving as in Windows. I'm currently using TLP. The lowest I can go is 10W in idle and as soon as I open ANY program, the power consumption goes up and holds steady at 14 to 19W. And it is not even faster or any more snappy than Windows in this unplugged mode.
+    
+      The screenshot below shows the current state of my powersave profile on TLP
+     
+      
+      
+    
+      Power save profile on Fedora 40
+    
+      So, my question is: How do I really tune my laptop so that the unplugged battery life is as good as Windows? Is there any way, or I'm stuck at this?
+    
+      I'm happy to provide any more details to help me reach my end goal. Thanks in advance!
+[END R3759]
+
+[R3760 C 2024-06-12 parent=UNSPECIFIED speaker=2]
+BODY:
+Decrease cpu frequency to minimal.
+[END R3760]
+
+[R3761 C 2024-06-12 parent=R3760 speaker=1]
+BODY:
+I already did. Previously and currently I tried specifying CPU frequency to lower than 400Mhz when on battery. Still, the measured result and the tlp-stat report shows that it cant be lower than 400MHz
+[END R3761]
+
+[R3762 C 2024-06-12 parent=MISSING:t1_l8as8ma speaker=1]
+BODY:
+Thanks! Powertop is my next method to try it is!
+[END R3762]
+
+[R3763 C 2024-06-12 parent=UNSPECIFIED speaker=3]
+BODY:
+Reaching the window level is probably imposible unless the display brightness is dimmer. It sounds like minimum frequency is one of the example, sounds like windows supports lower, which I find weird.
+    
+      some bios might allow you to turn off usb and peripheral stuff. for wireless, you could try prefering the one with lower frequency. i think depending on hardware it supports low power mode as well.
+    
+      you can also turn off cpu cores as well, but I recommend keeping two at least. with fedora there are a lot you can disable. audit, selinux, mitigation from boot param, networkmanager, timer services and many more.
+[END R3763]
+
+=== THREAD t3_1vkhs8n | root=R3661 ===
+
+[R3661 P 2026-08-10 parent=- speaker=1]
+TITLE: Battery on linux
+BODY:
+Is it true that laptop batteries last longer on Linux than on Windows, or is that just a myth? My laptop only lasts 2–3 hours, so I'm considering switching
+[END R3661]
+
+[R3662 C 2026-08-10 parent=UNSPECIFIED speaker=2]
+BODY:
+It's not a hard and fast rule, but it totally can happen. If your laptop has a high compatibility with Linux (lots of drivers ready, firmware integrated into the os) then the laptop can make use of all the power saving features it has on windows combined with the lower load and far decreased bloat of a Linux distro to get much better battery life. Otherwise if your laptop doesn't necessarily have the best compatibility with Linux, then important power saving features like turning off I/o or the CPU doesn't go into a lower idle state would cause it use more power. I think you should first check if certain background applications on windows are causing the increased power consumption on your laptop cause 2 to 3 hours is bad unless you are doing a very intense tasks.
+[END R3662]
+
+[R3663 C 2026-08-10 parent=UNSPECIFIED speaker=3]
+BODY:
+it usually helps, especially on badly tuned windows machine, think your run-of-the-mill hp office laptop.
+[END R3663]
+
+[R3664 C 2026-08-10 parent=UNSPECIFIED speaker=4]
+BODY:
+for me it doubled!
+    
+      but my laptop is oled, and I set most things trueblack, so mileage may wary
+[END R3664]
+
+[R3665 C 2026-08-10 parent=UNSPECIFIED speaker=5]
+BODY:
+If it's an old laptop, the battery capacity will have deteriorated. On windows you can open an admin prompt and put in the command
+    
+      powercfg /batteryreport
+    
+      to see stats on your battery. If its really deteriorated, switching to Linux won't solve much.
+[END R3665]
+
+[R3666 C 2026-08-10 parent=UNSPECIFIED speaker=6]
+BODY:
+My battery was already dead when I switched to Linux ¯\_(ツ)_/¯
+[END R3666]
+
+[R3667 C 2026-08-10 parent=UNSPECIFIED speaker=7]
+BODY:
+Definitely depends on the machine. Some higher end machines by well known brands are very nicely tuned for Windows out of the box. If you reinstalled Windows, you'd probably notice a slight drop in battery life on this type, and if you installed Linux, you'd likely see similar battery life until you took time to set it up deliberately to conserve battery life, then you'd probably only see modest gains, maybe 5% more than the OOTB tuned experience.
+    
+      Midgrade machines? You'll see a noticeable bump in Linux, but we're talking 10-15% here..
+    
+      Low end Windows machines will usually help a decent amount.
+    
+      Chromebooks? I've got a HP Chromebook 11 Gen8EE, and in ChromeOS it gets about 13 hours. With Void Linux on it and proper sleep modes enabled and super low power draw environment (think 95+% command line use, because thats just how I use that machine), and I'm seeing like 16-20 depending on whether I'm also using BT & Wifi.
+[END R3667]
+
+[R3668 C 2026-08-10 parent=UNSPECIFIED speaker=8]
+BODY:
+Mine has, I haven't measured it though. But butt dyno says I charge it less on Linux than windows.
+[END R3668]
+
+[R3669 C 2026-08-10 parent=UNSPECIFIED speaker=9]
+BODY:
+Linux almost always has worse battery life on recent hardware.  On older hardware (more than a few years old) it's possible to get better battery life on Linux after some optimization.
+[END R3669]
+
+[R3670 C 2026-08-10 parent=UNSPECIFIED speaker=10]
+BODY:
+probably?
+    
+      I noticed a slightly worse battery life on my laptop after installing Linux on it, but I think it's because windows automatically changes the CPU frequency and hard disk power based on what are you doing.
+    
+      I managed to increase it's life by using a lightweight desktop and limiting the CPU frequency, I prefer a little lag over than limit myself to 30 mins of battery.
+    
+      But I also noticed a better battery life when I switched from Debian 12 to 13, the new kernel seems to be more optimized.
+    
+      After all, the best you might get is installing something like TLP, reduce screen brightness, maybe change from an HDD to an SSD if possible, and keep your system up-to-date.
+[END R3670]
+
+[R3671 C 2026-08-10 parent=UNSPECIFIED speaker=11]
+BODY:
+Because linux is overall less heavy on system resources than windows, it does often result in better battery life.
+    
+      In my case, my laptop went from maybe 3 hours to about 6 hours with power saving on.
+[END R3671]
+
+[R3672 C 2026-08-10 parent=UNSPECIFIED speaker=12]
+BODY:
+It's an "it depends" thing.  I switched a chromebook from "Lubuntu" to "NixOS" and dang if the battery didn't last a surprisingly long time on the latter.  You really have to do trial and error.
+[END R3672]
+
+[R3673 C 2026-08-10 parent=UNSPECIFIED speaker=13]
+BODY:
+I use Linux and I've seen an improvement in battery life when under a moderate load. Like, noticeable improvement. It depends on how good your battery is and how optimized the Linux distro is (and how unoptimized your setup of Windows is). For a normal user and most distros I'd say yes. You should use a tool to get a full battery report and decide.
+    
+      Apart from that, Linux is very different from Windows. If you like Linux and your workflow is OK with it, switch. Otherwise, just use Windows.
+    
+      Also. Do you use your laptop more at home or outside? I make a habit of plugging in my laptop every time I sit down, and I mainly use it at home. I never run out of battery, and it's always charged. Maybe you can try that
+[END R3673]
+
+[R3674 C 2026-08-10 parent=UNSPECIFIED speaker=14]
+BODY:
+If the power profile for the hardware is good in Linux then generally it increases, sometimes significantly in certain workloads. Vice-versa if the power profile is bad.
+    
+      There is no general hard and fast rule, it's very hardware dependent.
+[END R3674]
+
+[R3675 C 2026-08-10 parent=UNSPECIFIED speaker=15]
+BODY:
+I had Windows 11 on my Surface Go 2 with 8 GB RAM for a few years and it got progressively worse at battery drain. By last year I was down to 2-3 hours WITH Battery Saver on. I decided to wipe it and put a Linux on - Q4OS, a Debian-based distro. Honestly, now Q4OS takes much less resources (Win 11 can take up to 6 GB of RAM at start up just idling, Q4OS 2.5 GB). I get 7-9 hours now. So yeah, better battery life and less sluggish. NO telemetry or AI built in.
+[END R3675]
+
+[R3676 C 2026-08-10 parent=UNSPECIFIED speaker=16]
+BODY:
+Windows on average has better battery life on laptops because it generally has better vendor driver support and hardware-specific power optimization.
+    
+      You might find some cases where older hardware or specific builds that Linux wins with (like my thinkpad).
+    
+      Someone trying to convince you to use their platform might skew some numbers.
+[END R3676]
+
+[R3677 C 2026-08-11 parent=UNSPECIFIED speaker=17]
+BODY:
+How long a laptop battery can last rather depends on CPU type and/or usage than on your OS. CPUs which need more power consume the battery's energy faster than those which are not so "hungry".
+    
+      Plus, it's also a question of background processes. The more processes are working, the more a CPU has got to do and the more energy is needed from battery.
+    
+      Thus, saying laptop batteries last longer on Linux than on Windows, is partially a myth. You cannot generalize it.
+[END R3677]
+
+=== THREAD t3_17i5xek | root=R3411 ===
+
+[R3411 P 2023-10-28 parent=- speaker=1]
+TITLE: Got terrible battery life on Linux Laptops? I got ya! (Targeted at Nvidia Users but should work for most people)
+BODY:
+Many people (including me) had horrible battery life when migrating to Linux. I know I went from 6.5-7 hours from Windows to about 2 hours on Linux. But don't worry, not all is lost. After all these tweaks, my battery life is up to around 10 hours (Longer than Windows).
+    
+      I'll go over my laptop specs, as thats is always useful and may affect how you implement these solutions.
+    
+      # System Details Report
+    
+      ---
+    
+      
+    
+      ## Report details
+    
+      ## Hardware Information:
+    
+      Laptop Model: HP OMEN by HP Gaming Laptop 16
+    
+      16.0 GB ram
+    
+      CPU: AMD Ryzen™ 7 6800H with Radeon™ Graphics × 16
+    
+      GPU: AMD Radeon™ Graphics and NVIDIA RTX 3060 Laptop GPU.
+    
+      SSD: 512 GB
+    
+      Software Info
+    
+      Distro: EndeavourOS (Basically Arch but easy to install and not a flex)
+    
+      Desktop Environment:  45.0
+    
+      Display Server: Wayland
+    
+      Kernel: Linux 6.5.9-zen2-1-zen
+    
+      Hybrid Graphics with EnvyControl. (You should have something similar on your distro)
+    
+      Using Proprietary Nvidia Driver
+    What can you change to get better battery life?
+      Before you do any of this, you should make a timeshift backup of your system, just in case anything breaks.
+    
+      Dedicated Graphics Card. (If you have one, specifically Nvidia)
+    
+      The dedicated Nvidia GPU on your laptop is a power hog. But, for most things you do, you don't need all that GPU power.
+    
+      On Linux Mint, just use the driver manager, install the recommended driver, reboot, and there should be a tray icon in your panel next to the other system information, you can switch to Hybrid mode from there.
+    
+      install the proprietary Nvidia Driver if you don't have that installed already. For distro-specific instructions go to https://linuxconfig.org/installing-nvidia-drivers-all-major-linux-distributions
+    
+      Install EnvyControl, which is a useful package that can offload applications to the integrated GPU and turn off the dedicated Nvidia GPU. This will add a few hours at least to your battery life. Distro-specific instructions: https://github.com/bayasdev/envycontrol
+    
+      Once you have installed envy control. run sudo envycontrol -S hybrid
+    
+      For some reason I get far better battery life running in hybrid mode rather than integrated mode. I think there may by an issue with Nvidia Driver.
+    
+      CPU usage optimization
+    
+      These are easier, but still impactful changes you can make to improve laptop battery life. These revolve around optimizing the CPU's battery drain.
+    
+      There are a couple of tools I recommend, power-profiles-daemon or tlp and Laptop Mode Tools. I find that power-profiles-daemon gives me better battery life, as well as good integration into my DE, GNOME. and Laptop Mode Tools just squeaks out a bit better battery life by disabling certain features you're not using (Like ethernet when you're on battery).
+    
+      Here is Distro-Specific installation instructions of power-profiles-daemon https://linuxconfig.org/how-to-manage-power-profiles-over-d-bus-with-power-profiles-daemon-on-linux
+    
+      I couldn't find a set of instructions for installing  Laptop Mode Tools for the major Linux Distros, so you'll have to look that up yourself.
+    
+      Once you have these installed. Reboot, and you should notice a difference.
+    
+      Potentially Major changes and maybe some instability?
+    
+      So, the older rendering server, X.org, is a great piece of software and has been serving users for almost 4 decades now, however its clunky and tends to be a drain on battery life. If you can switch to a Desktop environment that supports Wayland, like GNOME, You should notice a significant improvement in battery life. GNOME is a beautiful and polished desktop environment, however It can be a big shock as it is not like a traditional windows-style desktop. You can also try KDE plasma on Wayland, however that has some stability issues and overall is just not as good an experience yet as GNOME's Wayland Session.
+    
+      Note, You don't have to switch distros to change desktop environments. You can install them like anything else through the package manager, and can even have multiple installed at once. If you don't like something, you can just remove it.
+    
+      Basic Stuff that you probably already know
+    
+      Screen brightness, turn this down and your battery life will go up.
+    
+      Refresh rate. If you have a 144 or 165 hz screen, you can change the refresh rate in the display settings down to 60 hz. it will be less smooth, but should increase battery life significantly.
+    
+      Turn off bluetooth when not in use. Bluetooth is a power hog, turn it off when you're not using it.
+    
+      Conclusion
+    
+      I hope this guide is helpful and that you don't break your system. (:.
+    
+      ALWAYS MAKE TIMESHIFT BACKUPS OF YOUR SYSTEM YOU WILL NOT REGRET IT. (also learn to how restore from the commandline)
+    
+      Good luck!
+[END R3411]
+
+[R3412 C 2023-10-28 parent=UNSPECIFIED speaker=2]
+BODY:
+I did absolutely nothing and got better battery life by switching to linux (pop os, so might be that system76 does some out of the box configuring since they also sell laptops)
+    
+      It also fixed a problem with the CPU fan, on windows it seems to ramp up with cpu load which is really annoying since every time you open anything you have a short spike in load so the fan also just ramps up for no reason. On linux the fan ramps with cpu temps how it should. Also on window the fan was always very audible
+[END R3412]
+
+[R3413 C 2023-10-28 parent=R3412 speaker=1]
+BODY:
+Yeah, PopOS has very good compatibility with Nvidia Cards.
+[END R3413]
+
+[R3414 C 2023-10-28 parent=UNSPECIFIED speaker=3]
+BODY:
+envycontrol??
+      I literally got an HP Envy 17 a few weeks ago and have been fighting it tooth and nail. Finally got Nvidia drivers and Steam, and got to play a few games.
+    
+      I'm running Debian.
+    
+      I'm going to go play with it. I might bug you later if I have issues.
+[END R3414]
+
+[R3415 C 2023-10-28 parent=R3414 speaker=1]
+BODY:
+Envycontrol has nothing to do with the HP Envy laptops line. Envy is sounds like NV for NVidia, and its controling the power usage. I'm sorry you're having trouble with Debian.
+[END R3415]
+
+[R3416 C 2023-10-28 parent=UNSPECIFIED speaker=4]
+BODY:
+https://forum.manjaro.org/t/how-to-choose-the-proper-acpi-kernel-argument/1405
+    
+      https://forum.manjaro.org/t/howto-power-savings-setup-2021-01-25/1394
+    
+      https://wiki.archlinux.org/title/kernel_parameters
+    
+      https://www.kernel.org/doc/html/v6.4/admin-guide/kernel-parameters.html#
+    
+      https://www.kernel.org/doc/html/v6.4/admin-guide/pm/index.html#
+https://forum.manjaro.org/t/how-to-choose-the-proper-acpi-kernel-argument/1405
+https://forum.manjaro.org/t/howto-power-savings-setup-2021-01-25/1394
+https://wiki.archlinux.org/title/kernel_parameters
+https://www.kernel.org/doc/html/v6.4/admin-guide/kernel-parameters.html#
+https://www.kernel.org/doc/html/v6.4/admin-guide/pm/index.html#
+[END R3416]
+
+[R3417 C 2023-10-28 parent=UNSPECIFIED speaker=5]
+BODY:
+I use tlp with auto-cpufreq and get 8-10 hours of continuous use, when I used to get 4-6 hours in windows
+[END R3417]
+
+[R3418 C 2023-10-29 parent=R3417 speaker=6]
+BODY:
+Hey, did you have to change any settings to make those two work at the same time without any issues? I'm using auto-cpufreq, but 2 hours is the most I can get. I heard they can work in parrarel, but haven't found which settings of tlp I should disable and how
+[END R3418]
+
+[R3419 C 2023-10-29 parent=R3418 speaker=5]
+BODY:
+no, I just installed tlp and then auto-cpufreq, didn't change much in the default configuration
+[END R3419]
+
+[R3420 C 2023-10-28 parent=UNSPECIFIED speaker=7]
+BODY:
+Try the migration page in our wiki! We also have some migration tips in our sticky.
+    
+      Try this search for more information on this topic.
+    
+      ✻ Smokey says: only use root when needed, avoid installing things from third-party repos, and verify the checksum of your ISOs after you download! :)
+    
+      Comments, questions or suggestions regarding this autoresponse? Please send them here.
+    
+      I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.
+http://www.reddit.com/r/linux4noobs/wiki/migration
+https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/
+https://www.reddit.com/r/linux4noobs/search?q=flair%3A'migrating'&sort=new&restrict_sr=on
+https://www.reddit.com/message/compose/?to=Pi31415926&subject=autoresponse+tweaks+-+linux4noobs+-+migrating
+/message/compose/?to=/r/linux4noobs
+[END R3420]
+
+[R3421 C 2023-10-28 parent=UNSPECIFIED speaker=8]
+BODY:
+https://www.reddit.com/r/archlinux/comments/u4fldv/comment/i4vk3sx/
+    
+      
+      I don't use tlp or laptop-mode-tools on my laptop. What I use instead is powertop and thermald - just run powertop --auto-tune on startup and enable thermald service. Using these I find my battery life on my xps13 very good, on par with Windows. Modern Intel CPU's do frequency scaling automatically pretty well, I don't have need to manually tweak it.
+    
+    
+      Has anyone used those packages before?
+https://www.reddit.com/r/archlinux/comments/u4fldv/comment/i4vk3sx/
+[END R3421]
+
+[R3422 C 2023-10-28 parent=R3421 speaker=9]
+BODY:
+tlp and laptop mode tools do the same thing it's just that tlp is easier to configure. Thermald is supposed to tweak performance on intel cpus according to the thermals. Haven't tried it because it seems like it only makes sense for gaming or any intense sustained workload.
+    
+      auto-cpufreq is another utility often compared to those but personally I couldn't manage to make it work the way I wanted. tlp was easier and had sensible defaults already
+[END R3422]
+
+=== THREAD t3_sizkw8 | root=R3707 ===
+
+[R3707 P 2022-02-02 parent=- speaker=1]
+TITLE: My Win11 laptop's battery can barely last through a class. Can linux help me?
+BODY:
+I just bought a Dell G15 5155 (Ryzen 5 5800H + RTX 3060) for occasional gaming and to take notes at my uni. It's a pretty decent laptop, but the battery life is pretty underwhelming. I am currently getting 2 hours with every possible battery saving trick on windows 11, and this is a huge hassle since my classroom only has one (very disputed) power outlet.
+    
+      Could switching to linux extend my battery life a bit? If I could get to 4 hours, that would be so great.
+[END R3707]
+
+[R3708 C 2022-02-02 parent=UNSPECIFIED speaker=2]
+BODY:
+Although we will try to give support, it is not guaranteed and you may not receive an answer. If you are not getting timely or accurate help here, you can also try r/linuxquestions or r/linux4noobs.
+    
+      I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.
+/r/linuxquestions/
+/r/linux4noobs/
+/message/compose/?to=/r/linuxmasterrace
+[END R3708]
+
+[R3709 C 2022-02-03 parent=MISSING:t1_hvbs7s0 speaker=3]
+BODY:
+Unfortunately you will find the proprietary NVIDIA drivers to be more efficient than the open source version.
+[END R3709]
+
+[R3710 C 2022-02-03 parent=R3709 speaker=4]
+BODY:
+Yes, I used them and have a really good performance
+[END R3710]
+
+[R3711 C 2022-02-03 parent=R3709 speaker=5]
+BODY:
+I have the propietary drivers and no problem or anything in normal destop usage on arch. Gaming is a whole other story.
+[END R3711]
+
+[R3712 C 2022-02-02 parent=UNSPECIFIED speaker=6]
+BODY:
+While its true that Linux is easier on resources rather than Windows, it usually fall short on battery life, at least on devices with dGPU. Windows just has more quality drivers to handle Optimus configurations.
+    
+      You may want to deploy some diagnostic tool to watch your battery usage and whats causing the drain ( even HWMonitor could do it, but there are plenty of other tools i used that now fail to catch my mind ) and possibly act on it.
+    
+      Also yours is a laptop more focused on performance rather than power efficiency, altough 2hrs is a pretty shitty life by today standards, so something should be wrong.
+    
+      EDIT: Be sure to set the display at 60hz on battery
+[END R3712]
+
+[R3713 C 2022-02-03 parent=R3712 speaker=1]
+BODY:
+Thanks for the tips! I used the inbuilt battery usage tracker in win11, and it said that windows chugged 41% of the charge. Something definitely is wrong.
+    
+      The weirdest thing about this laptop is that lots of users report 8 hours of use, while others report 3 or less. It's like dell is sticking random batteries that they found in the trash in there.
+[END R3713]
+
+[R3714 C 2022-02-02 parent=UNSPECIFIED speaker=7]
+BODY:
+It looks like you don't have hybrid-graphics enabled, rather it's using Nvidia all the time. Check in the BIOS. Battery life will easily double.
+[END R3714]
+
+[R3715 C 2022-02-02 parent=R3714 speaker=1]
+BODY:
+I actually disabled the RTX 3060. I checked the task manager and it's not being used.
+[END R3715]
+
+[R3716 C 2022-02-02 parent=R3715 speaker=7]
+BODY:
+How did you disable it? I don't know Windows too much, but on Linux, simply disabling Nvidia card in system, not bios, makes it draw 20W constantly (instead to <1W), because driver cannot comunicate to card, and tell it to enter power saving mode. Making battery life horible. I guess it can be similar here, or can be not.
+[END R3716]
+
+[R3717 C 2022-02-02 parent=UNSPECIFIED speaker=8]
+BODY:
+Linux is notoriously bad when it comes to switchable graphics, your nvidia gpu is newer so you may get better battery life than let's say a gtx 1000 series and below but the only real way is to try it out for yourself, a live usb without even installing can be more than enough to guage your system, if you do end up installing a Linux distro (highly recommend Zorin) use prime-select hybrid (use internet for exact command) restart, install auto-cpufreq and you'll be alright I guess, I get a little less than windows 10, mainly because my 1060 uses 3-4 watts when doing nothing, your gpu will probably use around 1 watt at best, give it a go
+[END R3717]
+
+[R3718 C 2022-02-03 parent=UNSPECIFIED speaker=9]
+BODY:
+I’m not sure what windows is doing but my laptop fans were always on and it was always hot. My battery would last 4 hours. On Linux, that doesn’t happen and I get 10 hours of battery.
+[END R3718]
+
+[R3719 C 2022-02-03 parent=R3718 speaker=10]
+BODY:
+I had Ubuntu & Windows 11 dual booted on my laptop for a bit and my laptop was silent for hours while I was using Ubuntu but as soon as I'd have to switch to windows it sounded like it was going to explode lol
+[END R3719]
+
+[R3720 C 2022-02-02 parent=UNSPECIFIED speaker=11]
+BODY:
+Turn off gpu when not needed, it'll save power and yes it might double the duration
+[END R3720]
+
+[R3721 C 2022-02-03 parent=UNSPECIFIED speaker=12]
+BODY:
+buy a power strip so people can share said disputed outlet.
+[END R3721]
+
+[R3722 C 2022-02-03 parent=R3721 speaker=1]
+BODY:
+There is already a massive strip, but there are only 5 tables near the outlet. That is the real problem
+[END R3722]
+
+[R3723 C 2022-02-03 parent=UNSPECIFIED speaker=13]
+BODY:
+I find totally disabling my dGPU is easier in Linux (using optimus-manager) and also throttling the CPU is easier (I'm lucky enough to have a tuxedo control centre compatible laptop)
+    
+      But you can also do these with Windows I'd wager.
+    
+      It's also worth noting your laptop manufacturer is more likely to have built windows compatible optimisation tools. Although it's not impossible they'd work under wine.
+    
+      In short: maybe, maybe not. But I'd definitely give a live usb a shot.
+[END R3723]
+
+[R3724 C 2022-02-03 parent=UNSPECIFIED speaker=14]
+BODY:
+You may get somewhat upto 3 hours on linux
+    
+      Edit: even if nothing changes on linux, try tlp (power saving utility on linux)
+[END R3724]
+
+=== THREAD t3_kmt4e2 | root=R3764 ===
+
+[R3764 P 2020-12-30 parent=- speaker=1]
+TITLE: Is battery life in laptop that bad when using linux?
+BODY:
+
+[END R3764]
+
+[R3765 C 2020-12-30 parent=UNSPECIFIED speaker=2]
+BODY:
+In most cases it’s certainly worse compared to Windows. Something about Windows being optimized for each hardware it runs on
+[END R3765]
+
+[R3766 C 2020-12-30 parent=R3765 speaker=1]
+BODY:
+I'm gonna have to do some scientifically accurate battery testing on my laptop then. I'll let you guys know how it goes.
+[END R3766]
+
+[R3767 C 2020-12-30 parent=UNSPECIFIED speaker=3]
+BODY:
+If your laptop is from dell or Lenovo and it has no or post-2018 Nvidia card you can get about the same battery life as on windows. Linux optimized laptops like System76 or Tuxedo might even have better battery life on Linux than on windows.
+[END R3767]
+
+[R3768 C 2020-12-30 parent=R3767 speaker=1]
+BODY:
+How about HP?
+[END R3768]
+
+[R3769 C 2020-12-31 parent=R3768 speaker=4]
+BODY:
+Mine is actually 2.5 times better on pop
+[END R3769]
+
+[R3770 C 2020-12-30 parent=R3768 speaker=3]
+BODY:
+I honestly just don't know about HP.
+    
+      I mentioned Lenovo and Dell because they have laptops supporting Linux officially and because a lot of parts are shared between designs support for Linux in general is improved for these laptops.
+[END R3770]
+
+[R3771 C 2020-12-30 parent=R3768 speaker=5]
+BODY:
+Taking a look at the Ubuntu desktop certified hardware list for compatibility. You may also refer to Debian Wiki / Hardware as Pop OS is a fork of Debian/Ubuntu.
+    
+      Talking about power optimization most well known tool is TLP. Others include powertop and LMT. TLP, being the oldest, is the most commonly used tool.
+    
+      For detailed information on this topic refer to ArchWiki Power Management page.
+https://certification.ubuntu.com/desktop
+https://wiki.debian.org/Hardware
+https://linrunner.de/tlp/
+https://wiki.archlinux.org/index.php/Power_management
+[END R3771]
+
+[R3772 C 2020-12-30 parent=UNSPECIFIED speaker=6]
+BODY:
+It's better if the firmware supports Linux
+[END R3772]
+
+[R3773 C 2020-12-30 parent=UNSPECIFIED speaker=7]
+BODY:
+There’s going to be a definite bias towards pop here.
+    
+      That said, yes, battery life is worse in Linux. Sometimes 5%, sometimes 50%. Roll a dice
+[END R3773]
+
+[R3774 C 2020-12-30 parent=UNSPECIFIED speaker=8]
+BODY:
+I just got an XPS 13 and played around with Windows and PopOS. In PopOS I installed tlp and power top by following system 76 recommendations . I can honestly say that the battery is pretty much on par with Windows if not better especially when running docker. Docker seems to use more memory and battery in Windows because of the virtualization layer.
+https://support.system76.com/articles/battery/
+[END R3774]
+
+[R3775 C 2020-12-30 parent=UNSPECIFIED speaker=9]
+BODY:
+Depends on the laptop. Generic laptops sold in stores are generally not optimised for anything and rely on drivers for windows that most people will use anyway. Gaming laptops will definitely suffer.
+    
+      Which leaves corporate grade laptops that their manufacturers expect  them to be used by demanding professionals in various software environments. Such are the ThinkPads and many Dells and other brands' laptops that are sold online for business and not as much on retail.
+    
+      That's why when people ask for Linux laptops, the (used) ThinkPads and those (XPS) Dells and such are the standard answer.
+[END R3775]
+
+[R3776 C 2020-12-30 parent=UNSPECIFIED speaker=10]
+BODY:
+Depends if your lucky I think. I have an Asus laptop and it's battery life increased but your milage would vary.
+[END R3776]
+
+[R3777 C 2020-12-30 parent=UNSPECIFIED speaker=11]
+BODY:
+I haven’t noticed any difference
+[END R3777]
+
+[R3778 C 2020-12-30 parent=MISSING:t1_ghgnwsd speaker=12]
+BODY:
+not necessarily. temperature can affect battery life
+[END R3778]
+
+[R3779 C 2020-12-30 parent=MISSING:t1_ghgnwsd speaker=13]
+BODY:
+I have installed Pop on my Dell machine. You are right about the fan. But Battery life is way better in Windows. It has something to worry about in all Linux laptops.
+    
+      P.s. My dell laptop was preinstalled with Ubuntu
+[END R3779]
+
+[R3780 C 2020-12-30 parent=UNSPECIFIED speaker=14]
+BODY:
+I get like 5 hours. I have an IdeaPad s540 14". Just make sure your settings are right, or else your battery life will suck.
+[END R3780]
+
+[R3781 C 2020-12-30 parent=UNSPECIFIED speaker=13]
+BODY:
+Yes, battery life is way better in Windows. But it has been improving in linux since Kernel 5.0
+    
+      The previous kernel versions were very mediocre in managing the battery.
+[END R3781]
+
+[R3782 C 2020-12-30 parent=MISSING:t1_ghhjef4 speaker=15]
+BODY:
+Well... Your new laptop is way more powerful than a Macbook pro.
+    
+      That being said Macbook does have an awesome battery life. Even more so with it's new arm processor.
+    
+      Can't wait to have a risc-v laptop!
+[END R3782]
+
+[R3783 C 2020-12-30 parent=UNSPECIFIED speaker=16]
+BODY:
+My tuf 505dy give 6hr battery life on Linux on windows it comes down to 4.30hr.
+    
+      But I changed so many things to get that battery life. Although it affect on performance heavily.
+[END R3783]
+
+[R3784 C 2020-12-30 parent=UNSPECIFIED speaker=17]
+BODY:
+Yes Windows has better battery backup
+[END R3784]
+
+[R3785 C 2020-12-31 parent=UNSPECIFIED speaker=4]
+BODY:
+It became 2.5 times better in my case :) Just select battery saver at start
+[END R3785]
+
+=== THREAD t3_zdjqc9 | root=R3585 ===
+
+[R3585 P 2022-12-05 parent=- speaker=1]
+TITLE: Battery life on Linux sucks out of the box. I got 50%+ power savings, that's 8+ hours of battery life, on my Ubuntu laptop with some simple tweaks. Here is a guide on everything I did to achieve that so you can too. Please post other power saving tips you've found too.
+BODY:
+Really it's not a hard process, you've just got to install a few programs and do some basic configuration. On top of that I've also started to keep a better eye on my power consumption, I even managed to get 9 hours of battery life one work day.
+    
+      Here's a TLDR. I've written very detailed instructions with lots of screenshots in this blog post here.
+    First up, get a base measurement:
+      Run powertop and watch the discharge rate. I measured idle and under load wattages.
+    Optimizations:
+        
+      
+      Optimize with PowerTOP
+    
+    
+      
+      Install/Configure TLP and TLP RDW
+    
+    
+      
+      Install/Configure Slimbook Battery
+    
+    
+      Testing
+      Comparing pre-optimization power consumption to post optimization with powertop.
+    
+        
+      
+      I get a 25% power consumption reduction when idling with only a terminal open
+    
+    
+      
+      56% power consumption reduction when under heavy load
+    
+    
+      Detailed Guide
+      I've written an extensive blog post on this here: https://arcadian.cloud/linux/2022/10/06/optimizing-ubuntu-battery-life/
+[END R3585]
+
+[R3586 C 2022-12-06 parent=UNSPECIFIED speaker=2]
+BODY:
+Classic Linux stuff happened to me. I went through the guide, power usage went from around 10W to around 5, great!
+    
+      But now my laptop crashes when waking from suspend :/ crap... disabling tlp didn't stop this, so I guess it was something to do with the settings powertop changed.
+    
+      Arch, it's a learning process :D
+[END R3586]
+
+[R3587 C 2022-12-06 parent=R3586 speaker=1]
+BODY:
+Sorry to hear that. When you figure it out let me know and I'll add a warning to article. Do you see anything in Journalctl?
+[END R3587]
+
+[R3588 C 2022-12-06 parent=UNSPECIFIED speaker=3]
+BODY:
+Really curious on this
+    
+      
+      56% power consumption reduction when under heavy load
+    
+    
+      Under heavy load, I’d expect the power consumption to go up, not down.
+[END R3588]
+
+[R3589 C 2022-12-06 parent=R3588 speaker=4]
+BODY:
+Maybe OP is comparing heavy load at baseline vs heavy load post tweaks?
+[END R3589]
+
+[R3590 C 2022-12-06 parent=R3589 speaker=1]
+BODY:
+This
+[END R3590]
+
+[R3591 C 2022-12-06 parent=R3588 speaker=5]
+BODY:
+They probably throttled the CPU so powerload goes down 56% but execution time is up 70%.
+[END R3591]
+
+[R3592 C 2022-12-06 parent=R3591 speaker=3]
+BODY:
+Exactly.
+    
+      They need the same  workload and measure time to complete too because if they just change the cpu governor, then that’s not the only thing affected.
+[END R3592]
+
+[R3593 C 2022-12-06 parent=R3588 speaker=1]
+BODY:
+Bad wording on my part. It's detailed in the blog post. I ran a test of "heavy everyday usage load" with GIMP, a ton of docker containers, an IDE, and a lot of  intensive pages loaded in the browser. This is the max of what I'm typically doing so it was a good test for me.
+    
+      The "56% power consumption reduction" comes from comparing my preoptimized power consumption to my post.
+[END R3593]
+
+[R3594 C 2022-12-06 parent=UNSPECIFIED speaker=6]
+BODY:
+cpupower allows me to squeeze 6 hours of my 2.5h battery.
+[END R3594]
+
+[R3595 C 2022-12-06 parent=UNSPECIFIED speaker=7]
+BODY:
+Typo first sentence.
+    
+      
+    
+      Linux battery life on laptops is knowN not to be great.
+[END R3595]
+
+[R3596 C 2022-12-06 parent=R3595 speaker=1]
+BODY:
+Good catch, fixed it, thank you.
+[END R3596]
+
+[R3597 C 2022-12-06 parent=UNSPECIFIED speaker=8]
+BODY:
+great guide on your blog! I think battery usage is one of the key weaknesses for Windows users converting to linux. For many it's a no-go if their notebook can't last at least 5 hours without a recharge.
+[END R3597]
+
+[R3598 C 2022-12-05 parent=UNSPECIFIED speaker=9]
+BODY:
+No it doesn’t.
+[END R3598]
+
+[R3599 C 2022-12-06 parent=R3598 speaker=10]
+BODY:
+My 8 year old Toshiba gets about 2 hours on windows 10 (came with windows 7 factory installed).
+    
+      I get a half hour on Mint.
+[END R3599]
+
+[R3600 C 2022-12-06 parent=R3599 speaker=1]
+BODY:
+I'd be curious to hear if you can get a better battery life with any of these tweaks. Use powertop to measure your wattage and post it here. I was able to get down to 3.14 W idling with just a terminal open in Ununtu.
+[END R3600]
+
+[R3601 C 2022-12-06 parent=R3599 speaker=9]
+BODY:
+Sweet anecdote.
+    
+      My laptop gets about 2 days with fedora.
+[END R3601]
+
+[R3744 C 2022-12-06 parent=R3601 speaker=1]
+BODY:
+That's awesome. How big is your battery and what does Powertop say your wattage is? After doing this battery optimization and traveling more I sort of regret not getting a t480 which has a bigger battery than the t480s.
+[END R3744]
+
+[R3745 C 2022-12-06 parent=R3601 speaker=10]
+BODY:
+2 days under load? Lmfao sure thing my guy. That's totally believable.
+    
+      You do realize by making up such inane bullshit you only further degrade your point, right? Why do you lie? There's not a single consumer grade device on earth that has a 2-day battery life that's actually being used.
+[END R3745]
+
+[R3602 C 2022-12-06 parent=R3598 speaker=1]
+BODY:
+In my experience over the last decade of using Linux, for the typical user, it does. Any freshly installed popular distro is going to have a much higher power consumption that Windows out of the box. Of course, if you are starting with Arch or Gentoo this isn't going to be the case, but the average person is not.
+[END R3602]
+
+[R3603 C 2022-12-06 parent=MISSING:t1_iz2pt4j speaker=9]
+BODY:
+Exactly, almost like making post number 8262759272 with a bot account to say “hurr durr Linux battery sux” is ridiculous.
+    
+      Just say “look at my blog.” It’ll be less ridiculous.
+[END R3603]
+
+[R3736 C 2022-12-06 parent=R3603 speaker=1]
+BODY:
+Wanted to give people the TLDR without forcing them to look at my blog.
+[END R3736]
+
+=== THREAD t3_ttue3m | root=R3876 ===
+
+[R3876 P 2022-04-01 parent=- speaker=1]
+TITLE: Why is laptop battery life on linux so bad?
+BODY:
+I really wanna make linux my daily driver but the  its battery life is so bad on laptop it barely lasts 2 hours.
+[END R3876]
+
+[R3877 C 2022-04-02 parent=UNSPECIFIED speaker=2]
+BODY:
+This can occur for many reasons:
+    
+      Your laptop is not optimized for linux
+    
+      You didn’t optimize your laptop
+    
+      Cpu settings (sometimes you may find that Linux allows you to use a lot more of the cpu/gpu/ram therefore whatever software wants to use it can use more. This can be seen with browsers.)
+    
+      In general, try optimizing ;).
+[END R3877]
+
+[R3878 C 2024-10-25 parent=MISSING:t1_lto7r6i speaker=2]
+BODY:
+When hardware are designed with the software (windows) in mind, it tends to run better. Not only that, some of the components drivers are proprietary making it harder to optimize with reverse-engineered drivers. I understand your ignorance as a former member of "oh I don't understand this so I'm going to talk crap about something" club. While yes, Linux distros may not run as well as Windows on certain hardware, the opposite can also be true.
+[END R3878]
+
+[R3879 C 2022-04-01 parent=UNSPECIFIED speaker=3]
+BODY:
+I also struggle with this. Windows gives me good battery (almost 7-8 hrs)... Linux gives me only 4, at max 5 hrs. I have tried tlp, autocpufreq, power profiles in all combinations... Nothing has given me good battery. I think it's a compromise we have to make.
+[END R3879]
+
+[R3880 C 2022-04-22 parent=R3879 speaker=4]
+BODY:
+Hey you might wanna only use autocpu since it is said in their wiki that tlp and other combination will screw up autocpu
+[END R3880]
+
+[R3881 C 2022-04-22 parent=R3880 speaker=3]
+BODY:
+Yeah, I only use autocpu now.
+[END R3881]
+
+[R3882 C 2022-04-01 parent=UNSPECIFIED speaker=5]
+BODY:
+Check if tlp is installed if not it might help
+[END R3882]
+
+[R3883 C 2022-04-01 parent=UNSPECIFIED speaker=6]
+BODY:
+If you haven't already, I'd recommend installing tlp. It'll make a few tweaks that can massively boost battery life.
+[END R3883]
+
+[R3884 C 2022-04-02 parent=MISSING:t1_i308pas speaker=7]
+BODY:
+You have to run it once I think
+[END R3884]
+
+[R3885 C 2022-04-02 parent=UNSPECIFIED speaker=8]
+BODY:
+I get significantly better battery life using Wayland instead of X.
+[END R3885]
+
+[R3886 C 2022-04-02 parent=UNSPECIFIED speaker=9]
+BODY:
+Maybe I'm the exception but my laptop (ASUS UX-305) battery life is about the same on Ubuntu MATE as it was on Win10. I have tinkered with the power settings and it seems great now. All I have to do is remember to put the lid down when I walk away, it suspends correctly and everything is still fine when I return.
+[END R3886]
+
+=== THREAD t3_1mnomj0 | root=R3786 ===
+
+[R3786 P 2025-08-11 parent=- speaker=1]
+TITLE: Should some laptops just not run Linux due to battery drain?
+BODY:
+Title pretty much says it all. I've got a Dell Precision 5530 that I want to get off of Windows. i7, 32GB of RAM, 1 M.2 drive, 1 SATA SSD, discrete Nvidia graphics. I've tried Linux Mint, Ubuntu, Ubuntu Mate, and Ubuntu Cinnamon, all basically suck where battery life is concerned. It never Suspends correctly, so it's constantly draining the battery. Lid closed, doesn't matter. Manually suspending through GUI, doesn't matter.
+    
+      I had 3 other laptops that I tested against, granted they're different models of Latitudes with no discrete GPU, so a very "loose" test. They're all varying ages, so varying battery lifespans, but the Precision totally sucks compared to them. Precision installed Ubuntu, charged to 100%, unplugged, lid shut, totally dead at 7:30 the next morning. Contrast that with the Latitudes, that have all been suspended since the same time (10:00AM last Wednesday), 1 died after 48 hours (but it's a decade old), 1 died over the weekend, and 1 of them, a Latitude 5580 still has 49% battery life left today, so it'll probably clear 10 days on Suspend.
+    
+      I thought I needed to temper my expectations of Linux battery life based on the Precision, but the Latitudes seem to be doing just fine. Thus the question...are there some laptops that you just shouldn't bother trying to run Linux on?
+    
+      Note: Not intending to cross-post, initially had this on r/linux, was advised to move it here.
+[END R3786]
+
+[R3787 C 2025-08-11 parent=UNSPECIFIED speaker=2]
+BODY:
+It sounds like you need to look into GPU switching and sleep states for the Precision, since that's the one getting slammed.
+[END R3787]
+
+[R3788 C 2025-08-11 parent=R3787 speaker=1]
+BODY:
+Getting ready to load Mint back on it, that's my preferred distro, only went with Ubuntu because it supposedly had some additional battery mgmt. baked in.  When I had Mint on it the first time, I was using the Intel GPU, theoretically Nvidia was not in use.  Sleep states didn't seem to matter and Mint forums had be digging into Slimbook, CPUfreqs, etc., trying to get something decent working.
+[END R3788]
+
+[R3789 C 2025-08-12 parent=MISSING:t1_n89igjf speaker=1]
+BODY:
+Nvidia was what I was suspecting, as the other laptops I've played around with didn't have discrete graphics.  I never put the time into figuring out what was pulling the battery down, which I should, but seemed the Nvidia card was almost a foregone conclusion, so I went straight to how to resolve the computer not Suspending correctly.
+[END R3789]
+
+[R3790 C 2025-08-31 parent=MISSING:t1_n89igjf speaker=3]
+BODY:
+I did have the same issue with my Razer Blade 14 because the GPU always drained the battery even when not using it. I used a program to disable the gpu but had to restart every time which was a bit annoying. Do you have to restart when doinh this?
+[END R3790]
+
+[R3791 C 2025-08-11 parent=UNSPECIFIED speaker=4]
+BODY:
+Have you tried switching to the internal intel gpu before suspending?
+[END R3791]
+
+[R3792 C 2025-08-12 parent=R3791 speaker=1]
+BODY:
+I'm new to switching GPUs in Linux, but in theory I was only using the Intel GPU after the initial setup.
+[END R3792]
+
+[R3793 C 2025-08-11 parent=UNSPECIFIED speaker=5]
+BODY:
+linux mint only tickles your battery :)
+[END R3793]
+
+[R3794 C 2025-08-11 parent=R3793 speaker=1]
+BODY:
+3 out of 4 laptops agree....problem is, I want the 4th to be my daily driver and Linux Mint dropped the atomic elbow on the Precision's battery.
+[END R3794]
+
+[R3795 C 2025-08-11 parent=UNSPECIFIED speaker=6]
+BODY:
+I get better battery life with Linux than when I boot to windows?
+[END R3795]
+
+[R3796 C 2025-08-11 parent=R3795 speaker=7]
+BODY:
+Just because this r/linuxquestions, doesn't mean you can't your sentences with a period.
+/r/linuxquestions/
+[END R3796]
+
+[R3797 C 2025-08-12 parent=UNSPECIFIED speaker=8]
+BODY:
+I have a 5520 with the same specs and a 97Whr 6cell battery running Cinnamon 22.1 that doesn't seem to have any problem (windows 11 run's a few hours longer but that's to be expected).  Do you know for sure you don't have a lame battery?
+[END R3797]
+
+[R3798 C 2025-08-12 parent=R3797 speaker=1]
+BODY:
+It seemed fine on Win11, but I may have to check again. Glad to hear yours is working well,that give me some hope. Curious, how much do you think you can trust Mint's  battery capacity measurement?
+[END R3798]
+
+[R3799 C 2025-08-12 parent=R3798 speaker=8]
+BODY:
+I use the BIOS battery health to monitor battery status. I haven't noticed mint being a complete fantasy (but dont really watch the os status).
+[END R3799]
+
+[R3913 C 2025-08-12 parent=R3799 speaker=1]
+BODY:
+BIOS Battery Health says it's Excellent, so ruling out bad battery.
+[END R3913]
+
+[R3941 C 2025-08-31 parent=MISSING:t1_nbn1f2d speaker=3]
+BODY:
+thats actually pretty sick, that might give the possibility to switch back to linux again! Do you mind sharing it?
+[END R3941]
+
+=== THREAD t3_1keypgv | root=R3737 ===
+
+[R3737 P 2025-05-05 parent=- speaker=1]
+TITLE: Battery dies within hours while on, off or in sleep(suspend) modes. Linux Mint.
+BODY:
+Doesn’t seem to matter if I turn off my laptop, put it in sleep mode or hibernation mode (if hibernate even works is beyond me..) my battery dies in a couple hours if unplugged. I’ve been running Linux Mint for a few weeks now and can’t seem to figure out the issue. Never had the issue on windows. I could leave it unplugged for days and still have battery left. Now it’s like a constant parasitic draw but super heavy. I’m not sure where to look or how to fix it.  Also see that suspend mode seems to leave some rgbs going on the keyboard. Switching to Linux seems to have removed all rgb controls except the brightness ASUS TUF F15 Intel i5 Any ideas welcome!
+[END R3737]
+
+[R3738 C 2025-05-05 parent=UNSPECIFIED speaker=2]
+BODY:
+Which power mode/gps mode are you using? Spot of times that can make a big difference
+[END R3738]
+
+[R3739 C 2025-05-05 parent=R3738 speaker=1]
+BODY:
+Doesn’t seem to make a difference I’ve tried them all balanced performance or auto. If I unplug this thing it’s dead. And it’s a basically a new computer that wasn’t doing this a couple weeks ago.
+[END R3739]
+
+[R3740 C 2025-05-05 parent=R3739 speaker=2]
+BODY:
+Hmm. In that case I’m not really sure what to try other than making sure everything is updated. Linux does normally have worse battery life than windows, especially on higher end hardware, but from what you have described it seem a little extreme
+    
+      Sorry, wish I could help more
+    
+      Edit: I did a little bit of research, and you could try this solution, but I can’t really say how well it works or not because I haven’t tried it before
+    
+      https://www.reddit.com/r/linuxmint/comments/18bwlj2/battery_drain_issue/  (In the comments)
+https://www.reddit.com/r/linuxmint/comments/18bwlj2/battery_drain_issue/
+[END R3740]
+
+[R3741 C 2025-05-05 parent=UNSPECIFIED speaker=3]
+BODY:
+I'm currently using a little Dell chromebook and it's gotten like that a couple of times where the battery would drain at about the same rate even when fully shut down. The solution that worked both times for me was to open it up and unplug the battery for a bit. So you might try that. In my case, it didn't need to be done often.
+    
+      I never figured out what caused it because it happened so rarely. It hasn't happened at all since I switched to a custom firmware  eiyher, so I figure it was some bad interaction between Linux and the stock firmware.
+[END R3741]
+
+[R3742 C 2025-05-05 parent=R3741 speaker=1]
+BODY:
+I’ll give it a shot after work today, thanks for the suggestion
+[END R3742]
+
+[R3743 C 2025-05-05 parent=UNSPECIFIED speaker=4]
+BODY:
+I have a Tuf 15a (forget model).  I use a wireless USB mouse, and found sometimes it would "wake up", even with the lid closed, if the mouse was still plugged in and the desk got " bumped ".  Once or twice even when the USB plug for the mouse was removed, just  moving the laptop turned it on.  Before I noticed this behavior I was very confused about what was going on with battery.
+    
+      Now I unplug the mouse before putting it to sleep, and I don't close the lid, so I can see if it wakes up "on it's own".  Haven't noticed this behavior in over a year since I started these habits.  I also just COMPLETELY shut it down when not going to use it again for a few hours.
+    
+      Not saying this us your issue, just sharing.  Interestingly this never happened when I was running the machine off a live Linux usb, only under windows.  There's probably a "feature"  I could turn off, but...shrug
+[END R3743]
+
+=== THREAD t3_183gs5o | root=R7582 ===
+
+[R7582 P 2023-11-25 parent=- speaker=1]
+TITLE: A good docking station for Linux?
+BODY:
+I have an HP EliteBook 845 G9 [AMD] running Fedora 39. I'd like a powerful USB-C Docking Station with power delivery, multiple hdmi monitors, and Ethernet.
+    
+      I'm looking at Amazon.ca but I don't know which one to buy.
+[END R7582]
+
+[R7583 C 2023-11-25 parent=UNSPECIFIED speaker=2]
+BODY:
+I use the StarTech DK31C2DHSPD. It gives me 100W PD and drives two external monitors at 1440p/120Hz and 4K/60Hz (I never tested with a third monitor). The audio quality from  the headphone jack is pretty good, too. This dock supports USB 10 gigabit speeds. I've used it extensively with an Acer Swift X (AMD 5800u) and an Asus G14 (2022, AMD 6900HS). I also actually did briefly test it with an HP EliteBook 845 G9, and it performed the same.
+    
+      Remember though, that your laptop supports USB 4, so it would support many TB3/4 docks. FWIW, I also tested the HP Open Accelerator (TB3 eGPU/dock) with a GPU inside, on an 845 G9 and it just worked.
+[END R7583]
+
+[R7584 C 2023-11-25 parent=R7583 speaker=1]
+BODY:
+Thank you. This is what i was loocking for.
+[END R7584]

@@ -1,0 +1,1869 @@
+{
+  "batch": "batch-010.txt",
+  "claims": [
+    [
+      "Un freelancer 3D a folosit aproape patru luni Zorin OS 16 pe Ryzen 7 3800X, 32 GB RAM, GTX 1660, B450 Aorus și stocare 3 TB, cu obiectivul de a lucra ziua și a se juca seara.",
+      [
+        [
+          "R1589",
+          "b",
+          "Been daily driving linux for almost 4 months now"
+        ]
+      ]
+    ],
+    [
+      "Motivațiile migrării autorului au fost transparența software-ului, confidențialitatea, învățarea și personalizarea.",
+      [
+        [
+          "R1589",
+          "b",
+          "I like the challenge of learning something new and different"
+        ]
+      ]
+    ],
+    [
+      "Blender și GIMP native îi acoperă o parte din activitatea profesională 3D.",
+      [
+        [
+          "R1589",
+          "b",
+          "Blender, works natively, its my main piece of software."
+        ]
+      ]
+    ],
+    [
+      "Versiunea veche Substance Painter funcționează prin Lutris, dar cu glitch-uri vizuale și baking uneori defect; Blender servește drept soluție de rezervă pentru baking.",
+      [
+        [
+          "R1589",
+          "b",
+          "sometimes the baking dosen't work"
+        ]
+      ]
+    ],
+    [
+      "Marvelous Designer funcționează prin Lutris fără configurare, dar simularea îngheață ocazional și autorul reîncarcă fișierul; cauza ar putea exista și pe Windows.",
+      [
+        [
+          "R1589",
+          "b",
+          "just reload the file."
+        ]
+      ]
+    ],
+    [
+      "Unity nativ necesită forțarea Vulkan în proiectele autorului pentru a evita lag-ul; autorul percepe GPU mai cald, dar nu are o comparație obiectivă cu Windows.",
+      [
+        [
+          "R1589",
+          "b",
+          "i have to force all of my projects to run on VULKAN"
+        ]
+      ]
+    ],
+    [
+      "În Unity, cursorul inversat este atribuit ipotetic temei Nordic; problema este vizuală.",
+      [
+        [
+          "R1589",
+          "b",
+          "it seems to be a theme problem with my nordic cursor"
+        ]
+      ]
+    ],
+    [
+      "Aplicația veche Adobe Fuse funcționează prin Lutris fără configurare pentru baze umane 3D rapide.",
+      [
+        [
+          "R1589",
+          "b",
+          "it works on lutris with no tweaking too"
+        ]
+      ]
+    ],
+    [
+      "Autorul folosește rar VM Windows, inclusiv pentru FiberShop aproximativ o dată pe an.",
+      [
+        [
+          "R1589",
+          "b",
+          "i had to use a VM once to run fibershop"
+        ]
+      ]
+    ],
+    [
+      "Autorul apreciază GNOME pentru căutarea și gruparea aplicațiilor; navigarea web este echivalentă cu Windows.",
+      [
+        [
+          "R1589",
+          "b",
+          "Web experience is just exactly the same"
+        ]
+      ]
+    ],
+    [
+      "Crearea unui launcher pentru aplicații GNOME a necesitat fișier .desktop; autorul critică lipsa unei opțiuni grafice directe și tutorialele centrate pe terminal pentru începători.",
+      [
+        [
+          "R1589",
+          "b",
+          "all i had to do was to create an text file .desktop"
+        ]
+      ]
+    ],
+    [
+      "După acomodare, autorul a început să prefere terminalul pentru sarcini precum crearea rapidă a fișierelor cu nano.",
+      [
+        [
+          "R1589",
+          "b",
+          "i often use nano to create quick files"
+        ]
+      ]
+    ],
+    [
+      "Comparativ cu o încercare Mint cu circa șase ani înainte, autorul percepe progrese majore în gaming prin Lutris, Proton și Proton-GE.",
+      [
+        [
+          "R1589",
+          "b",
+          "gaming came A LONG way since then"
+        ]
+      ]
+    ],
+    [
+      "În perioada testului autorul a jucat Max Payne 1/2, osu!lazer AppImage, Sekiro, SkaterXL, NFS Hot Pursuit, Euro Truck cu Proton, RE2 Remake, RE7, Witcher 3 și League of Legends; compatibilitatea este istorică, nu verificată curent.",
+      [
+        [
+          "R1589",
+          "b",
+          "If the game worked it pretty much worked nicely out of the box"
+        ]
+      ]
+    ],
+    [
+      "Schimbarea versiunii Proton la GE a rezolvat frecvent problemele jocurilor autorului.",
+      [
+        [
+          "R1589",
+          "b",
+          "changing proton version to the EG version"
+        ]
+      ]
+    ],
+    [
+      "RDR2 nu a funcționat după încercări repetate și a rămas motivul păstrării dual boot Windows.",
+      [
+        [
+          "R1589",
+          "b",
+          "Arthur is the only thing keeping my windows instaltion here"
+        ]
+      ]
+    ],
+    [
+      "Aim Lab nu se lansa; Vampyr nu a funcționat, dar autorul suspectează propriile fișiere vechi deteriorate.",
+      [
+        [
+          "R1589",
+          "b",
+          "aimlab, not exatcly a game but it just dosen't lunch at all."
+        ]
+      ]
+    ],
+    [
+      "Autorul a evitat testarea Rainbow Six Siege în VM din cauza temerii de sancționare a contului, fără verificare efectivă.",
+      [
+        [
+          "R1589",
+          "b",
+          "i got scared of losing my account so i did not try that"
+        ]
+      ]
+    ],
+    [
+      "Urmând un tutorial video, autorul a obținut single-GPU passthrough în VM într-o după-amiază, cu experiență limitată de terminal.",
+      [
+        [
+          "R1589",
+          "b",
+          "in about an afternoon i got it fully working"
+        ]
+      ]
+    ],
+    [
+      "Passthrough al controllerului USB împiedica bootul VM, dar passthrough pentru tastatură, mouse și headset a funcționat.",
+      [
+        [
+          "R1589",
+          "b",
+          "i could not pass my USB controler"
+        ]
+      ]
+    ],
+    [
+      "În VM, RDR2 a rămas nefuncțional, dar Cyberpunk a rulat la testul scurt.",
+      [
+        [
+          "R1589",
+          "b",
+          "Cyberpunk did work on it"
+        ]
+      ]
+    ],
+    [
+      "La dezinstalarea editorului Atom cu apt, autorul a eliminat accidental GNOME pentru că nu citise dependențele afișate.",
+      [
+        [
+          "R1589",
+          "b",
+          "it was trying to remove gnome"
+        ]
+      ]
+    ],
+    [
+      "Un potențial migrant raportează că o actualizare Windows a impus cod la fiecare wake/boot, iar încărcarea desktopului a crescut la 30 secunde față de 2–3 secunde de la BIOS anterior.",
+      [
+        [
+          "R1590",
+          "b",
+          "it takes 30 seconds to load the desktop"
+        ]
+      ]
+    ],
+    [
+      "Autorul invocă solicitările Microsoft de date personale și intenționează dual boot urmat de migrare completă.",
+      [
+        [
+          "R1590",
+          "b",
+          "I'm not willing to give up my total privacy"
+        ]
+      ]
+    ],
+    [
+      "Experiența cu Tails și Raspberry Pi nu elimină dificultățile perifericelor, precum iluminarea tastaturii.",
+      [
+        [
+          "R1590",
+          "b",
+          "getting a backlit keyboard to light up"
+        ]
+      ]
+    ],
+    [
+      "Autorul folosește Piper cu succes pentru mouse Logitech; tastatura nu necesită software proprietar.",
+      [
+        [
+          "R1591",
+          "b",
+          "piper works great for it"
+        ]
+      ]
+    ],
+    [
+      "Autorul recomandă tutorialul video folosit pentru GPU passthrough, menționând utilizarea GPU-Z pentru extragerea BIOS-ului plăcii video.",
+      [
+        [
+          "R1591",
+          "b",
+          "i did that on windows with GPU-Z with no problems"
+        ]
+      ]
+    ],
+    [
+      "Oprirea Windows în VM poate dura cinci minute înainte ca autorul să revină în Linux.",
+      [
+        [
+          "R1592",
+          "b",
+          "windows decides to take 5 minutes to shutdown"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul atribuie dificultățile de creare a launcherelor GNOME designului DE; alte desktopuri cunoscute de el oferă meniuri contextuale pentru shortcuturi.",
+      [
+        [
+          "R1593",
+          "b",
+          "you just right click things and create whatever you want"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul preferă Xfce pentru configurabilitate și utilizarea cu mouse-ul.",
+      [
+        [
+          "R1594",
+          "b",
+          "configurable and mouse friendly"
+        ]
+      ]
+    ],
+    [
+      "Autorul evită Xfce implicit din motive estetice, preferând un aspect inițial atractiv.",
+      [
+        [
+          "R1595",
+          "b",
+          "I prefer to start at a good looking default"
+        ]
+      ]
+    ],
+    [
+      "Autorul precizează că dorea shortcut pentru Unity AppImage, nu o modificare complexă GNOME, și că problema vizează mai ales utilizatorii neobișnuiți cu terminalul.",
+      [
+        [
+          "R1596",
+          "b",
+          "a shortcut for my unity app image"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul sugerează existența unei versiuni native Substance Painter (neconfirmată inițial).",
+      [
+        [
+          "R1597",
+          "b",
+          "has native version afaik."
+        ]
+      ]
+    ],
+    [
+      "Autorul confirmă că a găsit versiune nativă Substance Painter, dar utiliza o versiune veche din considerente de licențiere.",
+      [
+        [
+          "R1598",
+          "b",
+          "i'm using an older version of it"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator a migrat treptat PC-urile la Fedora 35, cu SSD separat pentru PC-ul principal; Windows nu a mai pornit când a încercat să ruleze un script PowerShell.",
+      [
+        [
+          "R1599",
+          "b",
+          "tried to boot into Windows and it's dead."
+        ]
+      ]
+    ],
+    [
+      "Comentatorul indică versiunea nativă Linux Substance Painter disponibilă pe Steam în contextul discuției.",
+      [
+        [
+          "R1601",
+          "b",
+          "Steam has a native Linux version. by Adobe?"
+        ]
+      ]
+    ],
+    [
+      "Autorul a cumpărat versiunea perpetuă Substance Painter pe Steam și raportează funcționare bună.",
+      [
+        [
+          "R1602",
+          "b",
+          "I got it today and its working great."
+        ]
+      ]
+    ],
+    [
+      "Autorul confirmă din nou cumpărarea versiunii Steam și funcționarea sa bună.",
+      [
+        [
+          "R1603",
+          "b",
+          "just bought today, its working great"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul consideră terminalul util pentru automatizarea sarcinilor repetitive și recomandă Guake, cu terminal accesibil prin F12.",
+      [
+        [
+          "R1604",
+          "b",
+          "Pull it up with f12 and you have a terminal anywhere"
+        ]
+      ]
+    ],
+    [
+      "Autorul folosește Guake cu Super+R și preferă CLI la editarea configului jocurilor, dar susține învățarea graduală și opțiuni GUI pentru sarcini simple.",
+      [
+        [
+          "R1605",
+          "b",
+          "Making the terminal a gradual change or optional for simpler tasks"
+        ]
+      ]
+    ],
+    [
+      "Un alt utilizator Zorin 16 a stricat GNOME chiar în ziua instalării, încercând upgrade la GNOME 41.",
+      [
+        [
+          "R1608",
+          "b",
+          "wanted to update to gnome 41, n messed everything up"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul recomandă cartea gratuită The Linux Command Line pentru învățarea terminalului.",
+      [
+        [
+          "R1609",
+          "b",
+          "the book the linux command line (its free)"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul avertizează să nu se acorde încredere automată comunității sau comenzilor de instalare nesigure; percepe solidaritatea comunității ca diminuată față de acum zece ani.",
+      [
+        [
+          "R1610",
+          "b",
+          "Don't overestimate someone else's authority"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator preferă metoda istorică Wine, Winetricks și instrucțiuni WineHQ; PlayOnLinux facilita prefixe și versiuni Wine separate per joc, cu cost de spațiu.",
+      [
+        [
+          "R1610",
+          "b",
+          "a waste of space, but convenient."
+        ]
+      ]
+    ],
+    [
+      "Un utilizator Lilidog raportează stabilitate și scripturi utile în distribuția derivată Debian, de la Debian 12 la 13; sugerează și Waydog și TileOS.",
+      [
+        [
+          "R1612",
+          "b",
+          "using Lilidog since it was on Debian 12"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul sugerează Archman și Swaybang ca distribuții Arch mai puțin cunoscute, fără experiență detaliată.",
+      [
+        [
+          "R1614",
+          "b",
+          "Archman is pretty vanilla, but solid AF too."
+        ]
+      ]
+    ],
+    [
+      "Comentatorul avertizează că Nyarch este o distribuție-joke, neorientată spre utilizare de durată.",
+      [
+        [
+          "R1615",
+          "b",
+          "It's not meant to be used long term."
+        ]
+      ]
+    ],
+    [
+      "Un utilizator Nyarch zilnic raportează buguri, dar menționează actualizarea care a adăugat KDE Plasma și a corectat probleme.",
+      [
+        [
+          "R1617",
+          "b",
+          "enabling KDE Plasma support and fixing a lot of stuff"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul citează avertismentul site-ului Nyarch împotriva utilizării zilnice.",
+      [
+        [
+          "R1619",
+          "b",
+          "It is generally not suggested to use it as a daily drive"
+        ]
+      ]
+    ],
+    [
+      "După cel puțin doi ani de Nyarch, autorul raportează buguri audio și curbă mare de învățare Arch; a învățat să rezolve singur problemele.",
+      [
+        [
+          "R1620",
+          "b",
+          "there are bugs that is very specific like audio problems"
+        ]
+      ]
+    ],
+    [
+      "Utilizatorul a configurat criptare LUKS, sortare automată a descărcărilor și scripturi pentru căști care evită deschiderea repetată a alsamixer.",
+      [
+        [
+          "R1620",
+          "b",
+          "create scripts for my headphone"
+        ]
+      ]
+    ],
+    [
+      "Un dezvoltator Nyarch declară că site-ul nu recomandă daily drive, dar el și membri ai comunității îl folosesc, raportând îmbunătățirea stabilității.",
+      [
+        [
+          "R1621",
+          "b",
+          "We say on our website it's not recommended."
+        ]
+      ]
+    ],
+    [
+      "Alt comentariu confirmă utilizare Nyarch timp de doi ani (posibil același utilizator R1620).",
+      [
+        [
+          "R1624",
+          "b",
+          "I use Nyarch BTW for 2 years now."
+        ]
+      ]
+    ],
+    [
+      "Un utilizator relatează în ucraineană că CachyOS îngheța după două minute pe Wayland și X11, iar Nobara și Ubuntu dădeau erori de instalare; Nyarch funcționează bine.",
+      [
+        [
+          "R1627",
+          "b",
+          "А нярч працює як годинник."
+        ]
+      ]
+    ],
+    [
+      "Comentatorul caracterizează Nyarch drept Arch aproape nemodificat cu aplicații suplimentare Nyarch.",
+      [
+        [
+          "R1628",
+          "b",
+          "vanila arch with nyarch bloatware"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul avertizează că distribuțiile cu puțini utilizatori și dezvoltatori pot avea stabilitate mai redusă, exceptând simplele reskin-uri.",
+      [
+        [
+          "R1629",
+          "b",
+          "the smaller the user base and number of developers"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator Nyarch instalat de o zi păstrează dual boot și consideră sistemul utilizabil dacă este configurat corect, fără experiență de durată.",
+      [
+        [
+          "R1630",
+          "b",
+          "If you configure it correctly, it's pretty usable"
+        ]
+      ]
+    ],
+    [
+      "După experiențe negative de performanță în gaming pe alte PC-uri, autorul a încercat Kubuntu pe laptop și a obținut performanță bună în People Playground și alte jocuri.",
+      [
+        [
+          "R1634",
+          "b",
+          "I installed steam, installed my favourite low performance game"
+        ]
+      ]
+    ],
+    [
+      "Autorul a șters Windows după instalarea aplicațiilor, personalizarea desktopului și învățarea câtorva comenzi terminal, când a constatat că Linux îi satisface nevoile.",
+      [
+        [
+          "R1634",
+          "b",
+          "I can do everything I'd want on Linux"
+        ]
+      ]
+    ],
+    [
+      "Touchpadul nefuncțional pe Windows funcționează pe Kubuntu pe același laptop.",
+      [
+        [
+          "R1634",
+          "b",
+          "on Windows the touchpad didn't work, while on Kubuntu it works fine!"
+        ]
+      ]
+    ],
+    [
+      "Un potențial migrant invocă experiența negativă cu Microsoft, inclusiv Teams.",
+      [
+        [
+          "R1636",
+          "b",
+          "Looking at you, Teams."
+        ]
+      ]
+    ],
+    [
+      "După ani de dual boot și eșecuri în gaming, utilizatorul joacă cu succes pe LMDE 6, inclusiv titluri nefuncționale pe Windows 10, atribuind rezultatul PlayOnLinux.",
+      [
+        [
+          "R1637",
+          "b",
+          "Play On Linux is the main factor."
+        ]
+      ]
+    ],
+    [
+      "Un utilizator Linux de servere de peste 20 de ani raportează probleme în trei luni de Fedora/CachyOS pentru gaming, pe care le-a rezolvat cu experiență anterioară și ChatGPT bazat pe discuții Reddit.",
+      [
+        [
+          "R1639",
+          "b",
+          "would have failed to address in a timely manner without my Linux background of 20+ years"
+        ]
+      ]
+    ],
+    [
+      "Un dezvoltator exclusiv Linux din 2001, pe Arch de circa șapte ani, afirmă că și după peste 20 de ani întâmpină probleme peste nivelul său de competență.",
+      [
+        [
+          "R1640",
+          "b",
+          "I still hit problems occasionally that are beyond my ability"
+        ]
+      ]
+    ],
+    [
+      "Autorul consideră că problemele rare pot fi dificile fără cunoașterea CLI, package management, module kernel și init systems, dar nu exclusiv Linux.",
+      [
+        [
+          "R1640",
+          "b",
+          "if you do no already understand the command line tools"
+        ]
+      ]
+    ],
+    [
+      "După două săptămâni Bazzite, jocurile obișnuite rulează bine, dar novicele nu știe să distingă cauza hardware versus OS a stutterului.",
+      [
+        [
+          "R1641",
+          "b",
+          "What is the source and how do I go about fixing it?"
+        ]
+      ]
+    ],
+    [
+      "Erorile terminalului și soluțiile online incompatibile cu distribuția concretă îi complică depanarea, deși are experiență DOS.",
+      [
+        [
+          "R1641",
+          "b",
+          "the solution that pops up first isn't always the right one"
+        ]
+      ]
+    ],
+    [
+      "Pe Steam Deck, utilizatorul a făcut să funcționeze o singură dată dongle-ul USB PowerA Fusion Pro cu driverul Savagecore Xbox; după reboot nu a mai funcționat nici prin reinstalarea driverului.",
+      [
+        [
+          "R1642",
+          "b",
+          "I got it to work once! And only once."
+        ]
+      ]
+    ],
+    [
+      "După doi ani de explorare Linux și două luni de daily drive, un designer grafic a ales Mint pentru familiaritatea cu Windows și CLI opțional.",
+      [
+        [
+          "R1643",
+          "b",
+          "it was easy to understand coming from Windows"
+        ]
+      ]
+    ],
+    [
+      "Autorul consideră dificilă oferta redusă de software de design grafic, dar lucrează cu alternativele disponibile și revine la Mint după încercări CachyOS.",
+      [
+        [
+          "R1643",
+          "b",
+          "rough getting used to the very few options available on Linux"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator a migrat deoarece trebuia să reinstaleze Windows la câteva luni; pe Linux raportează remedierea rapidă a componentelor și persistența soluțiilor după update.",
+      [
+        [
+          "R1644",
+          "b",
+          "reinstall my OS every couple of months"
+        ]
+      ]
+    ],
+    [
+      "Autorul construiește un script post-install cu ajustări descoperite prin încercări, pentru viitoare reinstalări.",
+      [
+        [
+          "R1646",
+          "b",
+          "creating a “post install” script"
+        ]
+      ]
+    ],
+    [
+      "Pe Fedora/CachyOS, Chrome incognito trimite căutările din address bar la CAPTCHA când monitorul principal este în dreapta; cauza Wayland este doar presupusă.",
+      [
+        [
+          "R1646",
+          "b",
+          "because my primary monitor is on the right"
+        ]
+      ]
+    ],
+    [
+      "Chrome Flatpak produce două iconițe în taskbar în lipsa StartupWMClass; editarea manuală a launcherului este workaround-ul autorului.",
+      [
+        [
+          "R1646",
+          "b",
+          "Flatpak Chrome not setting StartupWMClass"
+        ]
+      ]
+    ],
+    [
+      "Chrome Remote Desktop nu funcționează pentru autor; RustDesk îl înlocuiește, dar redimensionarea desktopului la distanță rămâne defectuoasă.",
+      [
+        [
+          "R1646",
+          "b",
+          "Chrome Remote Desktop not working at all"
+        ]
+      ]
+    ],
+    [
+      "Figma instalat din AUR avea un bug WebGL, pentru care autorul a dezactivat un flag din setări.",
+      [
+        [
+          "R1646",
+          "b",
+          "a weird webGL bug that required turning off a flag"
+        ]
+      ]
+    ],
+    [
+      "Autorul preferă Linux pentru controlul operațiunilor sistemului, după dezvoltare pe Mac și nemulțumire față de Windows.",
+      [
+        [
+          "R1647",
+          "b",
+          "doesn't do anything i don't ask it to do"
+        ]
+      ]
+    ],
+    [
+      "Utilizatorul păstrează Windows pe desktop gaming pentru anticheat, dar folosește Bazzite pe laptop GTX 1650 Max-Q pentru jocuri casual mai vechi și uz cotidian.",
+      [
+        [
+          "R1648",
+          "b",
+          "on my laptop with a GTX 1650 MaxQ"
+        ]
+      ]
+    ],
+    [
+      "LibreOffice îi acoperă documentele Word, iar sincronizarea conturilor Brave/Firefox facilitează continuitatea browserului.",
+      [
+        [
+          "R1648",
+          "b",
+          "synced through the online accounts"
+        ]
+      ]
+    ],
+    [
+      "Utilizatorul raportează autonomie mai bună în Linux deoarece aplicațiile nu activează aleatoriu GPU NVIDIA ca pe Windows.",
+      [
+        [
+          "R1648",
+          "b",
+          "apps don't randomly activate the Nvidia GPU"
+        ]
+      ]
+    ],
+    [
+      "După deteriorarea a trei distribuții Debian-based și abandonarea Debian 12, autorul a ales Fedora; percepe performanță bună când funcționează, dar defecte potențial severe.",
+      [
+        [
+          "R1649",
+          "b",
+          "after breaking 3 different Debian based distros"
+        ]
+      ]
+    ],
+    [
+      "Un migrant recent de două zile raportează satisfacție preliminară în gaming, fără dovezi de durată.",
+      [
+        [
+          "R1652",
+          "b",
+          "I joined it two days ago"
+        ]
+      ]
+    ],
+    [
+      "După migrarea Windows 10–Zorin, Helldivers a necesitat circa 30 minute pentru funcționare, apoi performanța a fost comparabilă Windows.",
+      [
+        [
+          "R1654",
+          "b",
+          "took about 30 mins to get it to work"
+        ]
+      ]
+    ],
+    [
+      "După două zile, Zorin nu a mai pornit și a fost necesară reinstalarea; jocurile pe disc separat au fost recuperate prin montare după instalarea Steam, Discord și mesa-utils.",
+      [
+        [
+          "R1654",
+          "b",
+          "Thankfully my games are on a separate hardrive"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator declară patru ani de Linux zilnic.",
+      [
+        [
+          "R1655",
+          "b",
+          "daily OS for 4 years now"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul joacă Doom pe Bazzite.",
+      [
+        [
+          "R1656",
+          "b",
+          "Currently playing Doom on bazzite."
+        ]
+      ]
+    ],
+    [
+      "După o încercare Bazzite pe RTX 3070 cu stutter sever și performanță slabă, autorul a șters partiția Linux și a revenit temporar la Windows.",
+      [
+        [
+          "R1657",
+          "b",
+          "Most games had heavy stuttering"
+        ]
+      ]
+    ],
+    [
+      "După 100 de zile de CachyOS, autorul raportează jocuri lansate direct cu performanțe aproape identice Windows în teste aproximative.",
+      [
+        [
+          "R1657",
+          "b",
+          "Performance has been almost identical to Windows"
+        ]
+      ]
+    ],
+    [
+      "Actualizările CachyOS sunt inițiate prin iconiță, durează aproximativ 1–2 minute și necesită eventual reboot pentru kernel.",
+      [
+        [
+          "R1657",
+          "b",
+          "let it do its thing for a minute or two"
+        ]
+      ]
+    ],
+    [
+      "Autorul păstrează Windows pe SSD separat de 500 GB pentru jocurile incompatibile cu anticheat, inclusiv Tarkov, LoL, Valorant, Arena Breakout și Rainbow Six Siege, din cauza preferințelor grupului de prieteni.",
+      [
+        [
+          "R1657",
+          "b",
+          "Some of them still use kernel level anti cheat"
+        ]
+      ]
+    ],
+    [
+      "Un shortcut KDE care repornește direct în instalarea Windows simplifică dual boot pentru jocuri incompatibile.",
+      [
+        [
+          "R1657",
+          "b",
+          "a shortcut in KDE that reboots directly into my Windows installation"
+        ]
+      ]
+    ],
+    [
+      "La revenirea ocazională în Windows, autorul a întâmpinat actualizări obligatorii, configurare startup mai dificilă, OBS defect intermitent și AMD ReLive nefuncțional corespunzător.",
+      [
+        [
+          "R1657",
+          "b",
+          "OBS would randomly stop working"
+        ]
+      ]
+    ],
+    [
+      "Schimbarea fontului sistemului după circa 20 de zile a provocat crash la pagina KDE Fonts; autorul a remediat problema prin depanare și GPT.",
+      [
+        [
+          "R1657",
+          "b",
+          "It would instantly crash every time I opened it."
+        ]
+      ]
+    ],
+    [
+      "Autorul raportează că update-urile Proton au remediat unele probleme și percepe actualizările CachyOS ca aducând frame times și stabilitate mai bune.",
+      [
+        [
+          "R1657",
+          "b",
+          "several of the problems I originally encountered have already been fixed through updates"
+        ]
+      ]
+    ],
+    [
+      "Lista jocurilor raportate include Warframe, SPT, Path of Exile 2, Rocket League, Deadlock, Cyberpunk 2077, Garry's Mod, Cult of the Lamb, Terraria vanilla/modded, CS2, Forza Horizon 6, Wuthering Waves, ZZZ, Honkai Star Rail, Arknights Endfield, Project Zomboid, Schedule I, Cities Skylines II, Diablo IV, Dead by Daylight și Civilization VI; nu sunt oferite teste individuale.",
+      [
+        [
+          "R1657",
+          "b",
+          "Games I've Played"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator a instalat CachyOS pe PC de gaming în circa 20 de minute, inclusiv USB și dezactivarea Secure Boot, apoi Steam fără dificultăți.",
+      [
+        [
+          "R1658",
+          "b",
+          "it took me 20 minutes to download"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul atribuie ipotetic încărcările Warframe mai rapide filesystemelor Btrfs/ext4 comparativ cu NTFS.",
+      [
+        [
+          "R1658",
+          "b",
+          "as btrfs"
+        ]
+      ]
+    ],
+    [
+      "Autorul păstrează jocurile pe SSD ext4 de 2 TB, programele pe boot drive și două HDD-uri de 1 TB pentru stocare partajată Windows-Linux.",
+      [
+        [
+          "R1659",
+          "b",
+          "All of my games are installed on the 2TB ext4 SSD"
+        ]
+      ]
+    ],
+    [
+      "Pe alt PC, instalarea CachyOS de pe live ISO a durat sub zece minute incluzând downloadurile; autorul estimează instalarea Windows și actualizările ca mai lente.",
+      [
+        [
+          "R1659",
+          "b",
+          "installed it in like less than 10 minutes total"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul indică posibilitatea configurării Secure Boot pentru CachyOS și dual boot Windows.",
+      [
+        [
+          "R1661",
+          "b",
+          "you can still enable secure boot to use cachyos"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul evită jocurile cu anticheat kernel-level din motive de securitate percepută, nu doar compatibilitate.",
+      [
+        [
+          "R1667",
+          "b",
+          "for a whole different reason than not running on Linux"
+        ]
+      ]
+    ],
+    [
+      "Autorul acceptă dual boot și anticheat pentru a putea juca împreună cu prietenii, fără a-i abandona când schimbă jocul.",
+      [
+        [
+          "R1668",
+          "b",
+          "i cant just go and abandon them each time"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul propune alegerea altor jocuri împreună cu prietenii pentru a evita anticheat intruziv.",
+      [
+        [
+          "R1669",
+          "b",
+          "You and your friends can always play something else"
+        ]
+      ]
+    ],
+    [
+      "Un novice Linux nu știe cum să aplice fișierul de configurare Fastfetch oferit în discuție.",
+      [
+        [
+          "R1672",
+          "b",
+          "idk how to use this file"
+        ]
+      ]
+    ],
+    [
+      "După nouă luni CachyOS, autorul păstrează Windows pe SSD separat cu Limine pentru Valorant, dar nu l-a pornit de două luni.",
+      [
+        [
+          "R1673",
+          "b",
+          "I havent booted into windows since 2 months now."
+        ]
+      ]
+    ],
+    [
+      "Singura dificultate importantă raportată a fost configurarea dual boot; autorul consideră instalarea Windows înaintea Linux mai simplă.",
+      [
+        [
+          "R1673",
+          "b",
+          "Which wouldnt be a problem if windows was installed first"
+        ]
+      ]
+    ],
+    [
+      "Un inginer utilizează Linux pe PC-ul de călătorie pentru email, hărți, banking și Office simplu, dar păstrează Windows 10 pe PC-ul principal pentru gaming și software.",
+      [
+        [
+          "R1677",
+          "b",
+          "I use Linux on my travel PC since it's way lighter"
+        ]
+      ]
+    ],
+    [
+      "Pentru hobby fotografie, autorul depinde de Adobe Lightroom și nu a găsit încă un substitut complet satisfăcător.",
+      [
+        [
+          "R1677",
+          "b",
+          "haven't found anything that can really replace LR in a definitive way"
+        ]
+      ]
+    ],
+    [
+      "Autorul are nevoie și de aplicații pentru focus stacking, proiectarea locuinței și semnarea documentelor; compatibilitatea lor este necunoscută.",
+      [
+        [
+          "R1677",
+          "b",
+          "focus stacking, home design, digital document signing"
+        ]
+      ]
+    ],
+    [
+      "Jocurile multiplayer și anticheat sunt preocupări principale ale potențialului migrant, inclusiv Squad, Deadlock, Arc Raiders, Broken Arrow și Foxhole.",
+      [
+        [
+          "R1677",
+          "b",
+          "The last few years i've been playing more MP than SP games"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul indică Fedora, Arch și Debian drept baze pentru multe distribuții populare, reducând complexitatea aparentă a alegerii.",
+      [
+        [
+          "R1678",
+          "b",
+          "Most popular ones however are based on fedora, arch or debian."
+        ]
+      ]
+    ],
+    [
+      "Un utilizator raportează Foxhole funcțional fără probleme pe CachyOS și recomandă ProtonDB pentru verificarea jocurilor.",
+      [
+        [
+          "R1679",
+          "b",
+          "it work flawlessly. check protondb.com"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul sugerează OnlyOffice pentru interfață, funcțiile de bază Word/Excel/PowerPoint și orientare spre formate Microsoft.",
+      [
+        [
+          "R1680",
+          "b",
+          "primarily designed for the Microsoft formats like docx"
+        ]
+      ]
+    ],
+    [
+      "Autorul raportează că Resident Evil 9 Requiem și Pragmata au funcționat în ziua lansării.",
+      [
+        [
+          "R1680",
+          "b",
+          "on release day."
+        ]
+      ]
+    ],
+    [
+      "Comentatorul consideră jocurile vechi precum Knights of the Old Republic potențial mai ușor de rulat decât pe Windows modern.",
+      [
+        [
+          "R1680",
+          "b",
+          "actually tend to require fewer workarounds compared to Windows"
+        ]
+      ]
+    ],
+    [
+      "Pe i5-14600K și RX 9070 XT, autorul nu percepe diferențe de performanță Windows-CachyOS; estimează dezavantaj posibil NVIDIA modern fără test propriu indicat.",
+      [
+        [
+          "R1680",
+          "b",
+          "I can't tell the difference on my i5 14600K and RX 9070 XT"
+        ]
+      ]
+    ],
+    [
+      "Se recomandă înlocuirea aplicațiilor Windows-only și documentarea problemelor întâlnite, KDE fiind familiar utilizatorilor Windows 7.",
+      [
+        [
+          "R1680",
+          "b",
+          "the default settings are pretty much how Windows 7 worked"
+        ]
+      ]
+    ],
+    [
+      "Autorul este dispus la configurare, dar nu la rescrierea aplicațiilor; raportează Fedora mai performant decât Windows 10 pe PC-ul de călătorie cu resurse reduse.",
+      [
+        [
+          "R1681",
+          "b",
+          "Fedora runs better than Win10"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator CachyOS a păstrat dual boot ca tranziție fără a mai porni Windows; folosește AI pentru depanare și impune Wiki CachyOS ca sursă inițială.",
+      [
+        [
+          "R1682",
+          "b",
+          "force it to use cachyos wiki as a first source"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul explică ipotetic performanța similară prin resursele economisite de Linux compensate de overhead Wine/Proton; jocurile native pot beneficia mai mult.",
+      [
+        [
+          "R1683",
+          "b",
+          "a translation layer like Proton or Wine can take away those gains"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator acceptă diferențe marginale de performanță și păstrează discul Windows pentru anticheat, dar nu a pornit Windows după instalarea CachyOS.",
+      [
+        [
+          "R1683",
+          "b",
+          "haven’t booted into Windows since I installed Cachy"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul estimează performanță GPU Radeon Mesa apropiată de driverul Windows; a observat rezultate mai bune în Stellaris, HOI4 și Victoria 3, posibil datorită versiunilor native.",
+      [
+        [
+          "R1684",
+          "b",
+          "CPU-limited games like Stellaris, HOI4, and Victoria 3 tend to run appreciably better"
+        ]
+      ]
+    ],
+    [
+      "Un game developer trecut de la artă la programare raportează că poate efectua toate sarcinile necesare, dar încă nu s-a adaptat complet la Krita în loc de Photoshop.",
+      [
+        [
+          "R1685",
+          "b",
+          "I haven't adjusted to Krita instead of Ps"
+        ]
+      ]
+    ],
+    [
+      "După circa o lună pe CachyOS, autorul raportează Arc Raiders funcțional și performanțe similare sau mai bune pe RTX 3080 Ti în majoritatea jocurilor sale.",
+      [
+        [
+          "R1688",
+          "b",
+          "I get similar or better performance on most games."
+        ]
+      ]
+    ],
+    [
+      "Bottles este sugerat pentru Lightroom datorită containerelor cu dependențe Windows precum Visual Basic și .NET; nu este raportat un test Lightroom.",
+      [
+        [
+          "R1688",
+          "b",
+          "It might actually be worth looking into for getting Lightroom running"
+        ]
+      ]
+    ],
+    [
+      "Minecraft Bedrock Windows nu a putut fi rulat de autor din cauza formatului pachetului; Java funcționează, iar varianta Android este doar sugerată.",
+      [
+        [
+          "R1688",
+          "b",
+          "Java version works fine though"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul contestă afirmația generală că EAC nu funcționează pe Linux, menționând Arc Raiders și Squad ca exemple contradictorii.",
+      [
+        [
+          "R1689",
+          "b",
+          "it does work and it does use Easy Anticheat"
+        ]
+      ]
+    ],
+    [
+      "Autorul își corectează afirmația: EAC poate funcționa cu Linux/Proton dacă dezvoltatorul activează suportul (afirmație de verificat extern).",
+      [
+        [
+          "R1690",
+          "b",
+          "the developer has to enable that functionality"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul explică faptul că Steam Machine este x86-64, iar Steam Frame ARM, contestând ipoteza că focalizarea ARM ar afecta Proton x64.",
+      [
+        [
+          "R1691",
+          "b",
+          "The Steam Machine is a commodity x86-64 machine"
+        ]
+      ]
+    ],
+    [
+      "Pentru fotografie, comentatorul care a depins mult timp de Windows recomandă adaptarea la workflow-ul Darktable în locul forțării Adobe.",
+      [
+        [
+          "R1694",
+          "b",
+          "the workfkow has some differences"
+        ]
+      ]
+    ],
+    [
+      "VM este considerată o soluție aproape sigură pentru aplicații Windows, cu excepții precum anticheat; pentru focus stacking sugerează Wine sau alternativă open source, iar pentru semnare servicii web în funcție de caz.",
+      [
+        [
+          "R1694",
+          "b",
+          "The only almost sure thing is a VM"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator apreciază Bottles pentru software Windows, în special jocuri non-Steam mai vechi.",
+      [
+        [
+          "R1695",
+          "b",
+          "particularly older non-steam games"
+        ]
+      ]
+    ],
+    [
+      "Autorul a încercat WinBoat integrat în CachyOS și îl consideră simplu pentru pornirea VM Windows, dar nepotrivit gamingului în testul limitat.",
+      [
+        [
+          "R1695",
+          "b",
+          "definitely not a good option for gaming"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator migrează gradual în dual boot CachyOS/Windows 11 pe SSD separat, găsind soluții pentru sarcini, fără probleme observate pe GPU probabil RTX 3050.",
+      [
+        [
+          "R1696",
+          "b",
+          "Using an NVidia 3050 I think. No issues so far"
+        ]
+      ]
+    ],
+    [
+      "Un migrant CachyOS afirmă că Claude l-a ajutat să rezolve numeroase probleme; un exemplar neoficial Forza Horizon 6 nu a funcționat, fără a stabili compatibilitatea jocului oficial.",
+      [
+        [
+          "R1697",
+          "b",
+          "Claude helped me iron all of them"
+        ]
+      ]
+    ],
+    [
+      "Se sugerează Lightroom CC prin Wine sau Darktable, RawTherapee, RapidRAW ca alternative, fără test raportat.",
+      [
+        [
+          "R1698",
+          "b",
+          "Darktable,RawTherapee,RapidRAW"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul avertizează că unele jocuri funcționează numai cu versiuni Proton specifice sau opțiuni de lansare și recomandă ProtonDB.",
+      [
+        [
+          "R1698",
+          "b",
+          "only work with specific versions or require options"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul enumeră EAC/BattlEye ca potențial compatibile și Vanguard, EA AntiCheat, Ricochet, nProtect GameGuard și ACE ca incompatibile, fără verificare externă sau universalizare per joc.",
+      [
+        [
+          "R1698",
+          "b",
+          "Anti-Cheat_Expert (ACE)"
+        ]
+      ]
+    ],
+    [
+      "După aproximativ două luni CachyOS KDE pe Ryzen 5 7600 și RTX 2070 Super, utilizatorul raportează gaming direct și performanță mai bună decât Windows; un joc a necesitat versiune Proton custom.",
+      [
+        [
+          "R1699",
+          "b",
+          "ran better than on windows (r5 7600 & rtx2070Super)"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul consideră WinBoat adecvat pentru MS Office.",
+      [
+        [
+          "R1700",
+          "b",
+          "winboat is decent for ms office"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul citează recomandarea Nyarch de a instala altă distribuție dacă utilizatorul nu are experiență anterioară cu Linux.",
+      [
+        [
+          "R1702",
+          "b",
+          "please consider installing another distribution"
+        ]
+      ]
+    ],
+    [
+      "Un jucător casual raportează UT99, UT2004, Elder Scrolls single-player și Starfield funcționale, inclusiv instalarea modurilor; UT are versiuni native, dar nevoile gamerilor competitivi pot diferi.",
+      [
+        [
+          "R1722",
+          "b",
+          "I have had no problemming installing mods"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul preferă PC-ul deschis și reparabil față de adaptarea unei console PS5 pentru Linux.",
+      [
+        [
+          "R1724",
+          "b",
+          "Great for repairability too"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul consideră utilizarea zilnică PS5 Linux discutabilă dacă utilizatorul nu deține deja consolă compatibilă.",
+      [
+        [
+          "R1728",
+          "b",
+          "unless you already have a ps5 that can do it"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator raportează folosirea PS5 cu Linux drept unic PC timp de aproape o săptămână, cu experiență pozitivă, fără detalii în corpul disponibil.",
+      [
+        [
+          "R1729",
+          "b",
+          "using my PS5 as my only PC for almost a week"
+        ]
+      ]
+    ],
+    [
+      "Se recomandă hardware BC-250 în locul PS5 pentru configurare mai ușoară.",
+      [
+        [
+          "R1730",
+          "b",
+          "BC250 is easier to deal with."
+        ]
+      ]
+    ],
+    [
+      "Autorul a construit sistem BC-250 mai ieftin decât PS5 second hand compatibil; raportează gaming pe SteamOS/Bazzite, inclusiv Spiderman 2 și MotoGP 2026 cu frame generation/upscaling, cu excepții pentru unele jocuri online.",
+      [
+        [
+          "R1732",
+          "b",
+          "I played Spiderman 2 at 80fps lock"
+        ]
+      ]
+    ],
+    [
+      "După acumularea dificultăților minore, autorul Ubuntu Studio intenționează să abandoneze daily drive pe PC, deși Linux îi funcționează bine pe Steam Deck și VPS.",
+      [
+        [
+          "R1734",
+          "b",
+          "probably gonna abandon linux as a daily driver"
+        ]
+      ]
+    ],
+    [
+      "Placa Creative ZX a necesitat configurare prin utilitare de consolă; actualizările majore obligă frecvent refacerea setărilor cu instrucțiuni salvate sau căutări noi.",
+      [
+        [
+          "R1734",
+          "b",
+          "Many times when a major update hits the OS, I have to reconfigure it"
+        ]
+      ]
+    ],
+    [
+      "Pe Ubuntu Studio, Discover a raportat erori repetate de dependențe și aproape nicio instalare nu a reușit; autorul a recurs la apt.",
+      [
+        [
+          "R1734",
+          "b",
+          "I think only a single app ever installed through Discover"
+        ]
+      ]
+    ],
+    [
+      "Autorul consideră magazinele alternative inconsistente, cu aplicații învechite sau fără semnalizarea încetării suportului.",
+      [
+        [
+          "R1734",
+          "b",
+          "not clearly labeled as \"no longer supported\""
+        ]
+      ]
+    ],
+    [
+      "Autorul preferă interfețe grafice funcționale, inclusiv GUI cu CLI integrat precum VS Code, și percepe obligativitatea terminalului ca barieră.",
+      [
+        [
+          "R1734",
+          "b",
+          "I want an interface that gives me power and control over my app."
+        ]
+      ]
+    ],
+    [
+      "Chrome și Brave îi solicită reinstalarea în loc să se actualizeze normal, conform relatării.",
+      [
+        [
+          "R1734",
+          "b",
+          "Google Chrome doesn't like to update"
+        ]
+      ]
+    ],
+    [
+      "Autorul a migrat din nemulțumire față de Windows; MacBook îi acoperă aplicațiile, dar nu dorește costul unui desktop Mac suplimentar.",
+      [
+        [
+          "R1734",
+          "b",
+          "I'm not made of money"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul sugerează învățarea graduală a comenzilor apt de bază și eventual înlocuirea plăcii audio cu un model cunoscut compatibil.",
+      [
+        [
+          "R1735",
+          "b",
+          "maybe buy something that’s known to work better"
+        ]
+      ]
+    ],
+    [
+      "Autorul confirmă că Discover a eșuat pe instalare Ubuntu Studio din surse oficiale înainte de configurarea plăcii audio, deși comenzile CLI funcționau.",
+      [
+        [
+          "R1736",
+          "b",
+          "Command line worked every time."
+        ]
+      ]
+    ],
+    [
+      "Autorul intenționează să testeze Mint; consideră obligativitatea învățării CLI în acel moment o problemă personală de adaptare.",
+      [
+        [
+          "R1736",
+          "b",
+          "being forced to learn something when I'm not mentally ready"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul consideră cunoașterea mecanismelor Linux și CLI necesară pentru depanare și avertizează asupra așteptării comportamentului Windows.",
+      [
+        [
+          "R1737",
+          "b",
+          "you need to understand how Linux works under the shiny desktop environment"
+        ]
+      ]
+    ],
+    [
+      "Autorul respinge presupunerea că va prefera terminalul în loc de GUI și consideră Linux adecvat doar unor proiecte specifice viitoare.",
+      [
+        [
+          "R1738",
+          "b",
+          "Linux is not for me, except for a few key projects"
+        ]
+      ]
+    ],
+    [
+      "Se recomandă testarea live a mai multor distribuții înainte de instalare dacă prima nu corespunde nevoilor.",
+      [
+        [
+          "R1740",
+          "b",
+          "You can test a bunch of them without installing."
+        ]
+      ]
+    ],
+    [
+      "Comentatorul recomandă salvarea comenzilor utile în notițe pentru reutilizare.",
+      [
+        [
+          "R1740",
+          "b",
+          "If you find commands that are useful, note them."
+        ]
+      ]
+    ],
+    [
+      "Se recomandă păstrarea OS-ului familiar prin dual boot sau VM pentru sarcini urgente, până la acomodare.",
+      [
+        [
+          "R1740",
+          "b",
+          "being stuck on Linux when you need something to work NOW sucks"
+        ]
+      ]
+    ],
+    [
+      "Pentru instalarea grafică de pachete când app store Ubuntu eșuează, se sugerează Synaptic, fără confirmare de test.",
+      [
+        [
+          "R1740",
+          "b",
+          "I hear Synaptic might be useful for you."
+        ]
+      ]
+    ],
+    [
+      "Autorul păstrează Windows pe o partiție și folosește rEFInd pentru a evita posibilele probleme GRUB după actualizări Windows.",
+      [
+        [
+          "R1741",
+          "b",
+          "I am using rEFInd so I don't risk GRUB giving me problems"
+        ]
+      ]
+    ],
+    [
+      "Autorul identifică erorile AppImage și dependențele Discover drept dificultăți cumulative și a căutat alte utilitare pentru a le reduce.",
+      [
+        [
+          "R1741",
+          "b",
+          "from AppImages, to dependency issues in apps like Discover"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul recomandă Mint și consideră terminalul mai ușor de folosit decât GUI după adaptare.",
+      [
+        [
+          "R1742",
+          "b",
+          "Have you tried linux mint?"
+        ]
+      ]
+    ],
+    [
+      "După câteva luni, micile probleme cumulate au devenit frustrări serioase; autorul ezită să reinstaleze și ar renunța dacă Mint nu reduce efortul față de Windows/Mac.",
+      [
+        [
+          "R1743",
+          "b",
+          "any little normally-trivial annoyances start to snowball"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator început în 2001 și-a redus treptat dependența de Windows, dar păstrează două programe cu funcții disponibile numai pe Windows.",
+      [
+        [
+          "R1747",
+          "b",
+          "I still rely on two programs that have a feature that only works on windows"
+        ]
+      ]
+    ],
+    [
+      "Pentru sarcini audio-video specializate se sugerează AV Linux, fără certitudine că rezolvă hardware-ul autorului.",
+      [
+        [
+          "R1747",
+          "b",
+          "It may or may not solve your problems."
+        ]
+      ]
+    ],
+    [
+      "Comentatorul atribuie inconsistența magazinelor de aplicații fragmentării formatelor și distribuirii pachetelor, inclusiv Flatpak, Snap și AppImage.",
+      [
+        [
+          "R1748",
+          "b",
+          "Fragmentation in package delivery is challenging to users and developers alike."
+        ]
+      ]
+    ],
+    [
+      "Un utilizator nu a găsit pinch-to-zoom în browser pe laptop în patru distribuții, gest folosit pe Windows încă din 2008.",
+      [
+        [
+          "R1750",
+          "b",
+          "it doesn't exist on 4 different distros I tried."
+        ]
+      ]
+    ],
+    [
+      "Comentatorul critică răspunsurile care trimit începătorii înapoi la Windows sau le cer să contribuie la driver în loc de ajutor practic.",
+      [
+        [
+          "R1750",
+          "b",
+          "telling him to go back to windows"
+        ]
+      ]
+    ],
+    [
+      "Se propune plata unei persoane pentru configurare sau instruire, dacă utilizatorul nu dorește să o facă singur.",
+      [
+        [
+          "R1754",
+          "b",
+          "pay someone to do it for you"
+        ]
+      ]
+    ],
+    [
+      "Se sugerează Linux Mint.",
+      [
+        [
+          "R1755",
+          "b",
+          "Give Linux Mint a try."
+        ]
+      ]
+    ],
+    [
+      "Autorul a migrat întâi la Krita, Blender, LibreOffice și Firefox pe Windows pentru a evita învățarea simultană a aplicațiilor și a OS-ului.",
+      [
+        [
+          "R1756",
+          "b",
+          "rather than relearning both the apps and the OS at the same time"
+        ]
+      ]
+    ],
+    [
+      "După încercări Ubuntu/Mint/Pop!_OS, autorul a rămas la Bazzite datorită KDE familiar, magazinului Bazaar Flatpak și componentelor gaming preinstalate.",
+      [
+        [
+          "R1756",
+          "b",
+          "Bazaar flatpack hub having a great \"app store\" experience"
+        ]
+      ]
+    ],
+    [
+      "Pe laptopul autorului, toate driverele erau incluse; folosește Ubuntu Distrobox pentru o aplicație și a făcut layering doar pentru un manager teme KDE.",
+      [
+        [
+          "R1756",
+          "b",
+          "all the drivers were included"
+        ]
+      ]
+    ],
+    [
+      "Autorul apreciază evitarea lansării accidentale Copilot/Edge și a solicitărilor comerciale Microsoft/Lenovo, compensând neajunsurile Linux.",
+      [
+        [
+          "R1756",
+          "b",
+          "No more accidentally hitting the \"copilot\" button"
+        ]
+      ]
+    ],
+    [
+      "Pentru problema lățimii numelui OS în Fastfetch se propune ipotetic limitarea lungimii variabilei name în configurație.",
+      [
+        [
+          "R1798",
+          "b",
+          "And it should be short"
+        ]
+      ]
+    ],
+    [
+      "Comentatorul a scurtat denumirea OS Fastfetch prin proprietatea format cu pretty-name în JSON, indicând documentația pentru alte variabile.",
+      [
+        [
+          "R1799",
+          "b",
+          "I found {pretty-name} do be a good and concise option"
+        ]
+      ]
+    ],
+    [
+      "Un utilizator preferă dual boot Windows pentru câteva jocuri cu anticheat, deoarece scopul este timpul petrecut cu prietenii, nu neapărat titlul ales.",
+      [
+        [
+          "R1833",
+          "b",
+          "The game itself often isn't the important part"
+        ]
+      ]
+    ]
+  ],
+  "none": [
+    "R1600",
+    "R1606",
+    "R1607",
+    "R1611",
+    "R1613",
+    "R1616",
+    "R1618",
+    "R1622",
+    "R1623",
+    "R1625",
+    "R1626",
+    "R1635",
+    "R1638",
+    "R1645",
+    "R1650",
+    "R1651",
+    "R1653",
+    "R1660",
+    "R1662",
+    "R1663",
+    "R1664",
+    "R1665",
+    "R1666",
+    "R1670",
+    "R1671",
+    "R1674",
+    "R1675",
+    "R1676",
+    "R1686",
+    "R1687",
+    "R1692",
+    "R1693",
+    "R1701",
+    "R1703",
+    "R1721",
+    "R1723",
+    "R1725",
+    "R1726",
+    "R1727",
+    "R1731",
+    "R1733",
+    "R1739",
+    "R1744",
+    "R1745",
+    "R1746",
+    "R1749",
+    "R1751",
+    "R1752",
+    "R1753",
+    "R1834",
+    "R1860"
+  ],
+  "pending": []
+}

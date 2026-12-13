@@ -1,0 +1,9 @@
+{
+  "records": 8398,
+  "segments": 36150,
+  "batches": 41,
+  "all_numbered_text_reconstructed_exactly_from_original_and_pointer_index": true,
+  "resolver_valid_pointer_and_processed_ids_test": "pass",
+  "resolver_invalid_pointer_test": "pass",
+  "semantic_extraction_verified": false
+}

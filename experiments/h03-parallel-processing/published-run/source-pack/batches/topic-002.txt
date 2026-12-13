@@ -1,0 +1,1142 @@
+
+=== THREAD t3_1vfwg4h | root=R6157 ===
+
+[R6157 P 2026-08-05 parent=- speaker=1]
+TITLE: [26773] How seriously do you take music? [26774] + thoughts after production on Linux for 3 years
+BODY:
+[26775] I don't often interact in communities online for things I use so I want a place to share all my thoughts on Linux audio production. [26776] In my experience, the issue really does lie in the developers at this point. [26777] There was a time where it was quite an involved process to prepare your distro for low-latency recording, but Pipewire makes that very easy. [26778] The only complaint I have at ALL outside of big DAW developers, is that in nearly all of my recording sessions in Pipewire, I encounter infrequent pops. [26779] They are very subtle and easy to hide in post, but still there nontheless and annoy me during the recording process. [26780] They are not common and this has happened on all the different computers I've used for recording. [26781] But the real issue is software support. [26782] Everyone talks about yabridge, and even I use yabridge because I depend on stuff like the FabFilter suite, some NI plugins and XLN Audio as well, some others too. [26783] But yabridge is almost completely abandoned and has not been updated in a couple years now. [26784] And using any double-digit Wine version is bound to present some issues!
+    
+      [26785] The question I want to ask to all of you is, how serious are you about music production?
+    
+      [26786] That is not a trick question, but I just want to know if most of you are hobbyists or actually do this for a living. [26787] In my experience, earlier on, it was a lot more worth it (and fun/rewarding) to make Linux (gentoo specifically) my new home, for everything including music production. [26788] As I've gotten older and my life began to entirely revolve around music, and my living is made off of it, and I frequently work with other people and do shows and all that, it no longer felt suitable for me personally. [26789] There are just standards in general that I struggled with. [26790] It's really not the fault of any distro, but just the fact that I'm having to either jump through hoops to get Windows plugins running, or completely give in and settle for a native alternative that doesn't entirely fulfill what I'm needing. [26791] It's not because the alternatives are simply not good or don't have great intentions, but it's because the developers of these alternatives are not multi-million dollar companies like Spectrasonics, Native Instruments or Apple. [26792] Software like Logic have had decades and millions of dollars worth of work to make it what it is today, and it became very hard for me to ignore what it offers. [26793] It does break my heart though. [26794] It absolutely feels so much morally better to be using something like Reaper which has a great business model and was made by cool people rather than a big evil corporation, just like I hate the idea of using any Microsoft/Apple products, but unfortunately that's where I am. [26795] I need all my tools to be extremely reliable, and I need the absolute best performance out of the tools that I am extremely familiar with. [26796] Reaper totally is one of the best DAWs in my opinion but I really can't make the best use of it outside of Mac or Windows, and as I said before Logic has a ton to offer even without third-party additional plugins.
+    
+      [26797] This is the really unfortunate type of circumstance where refusing to use a conventional OS will actually negatively impact me. [26798] This is not to say that it will be the same for you, and it's not to say that I would completely commit to Apple. [26799] I still run Gentoo on my main desktop and even on my laptop that travels with me (my mac mini is for music now), but with the way things are looking with new digital laws, it doesn't seem like there's very much time left where Apple or Windows are even suitable options at all anymore. [26800] And I hope by that time there are some big leaps in the audio world on Linux.
+[END R6157]
+
+[R6158 C 2026-08-05 parent=UNSPECIFIED speaker=2]
+BODY:
+[26801] Less seriously than I used to. [26802] Mostly because I see music as an activity to do with other people and currently living in a remote location. [26803] I also don't enjoy either making or listening to music that is overly dependent on technology for it's sound. [26804] As a rule of thumb, I like to spend less than half my time on the computer side of the microphone.
+    
+      [26805] I don't know what you mean by there being standards to be struggled with. [26806] I can see a situation where if you are getting payed to make music for other people that those people will want access to the modern tricks.
+    
+      [26807] Now because I have been on Linux since before Apple bought out Logic and made it Mac only I am more in the position mentally of having more toys to play with every year rather than having to give up toys that I already know and love.
+    
+      [26808] So I guess I have some questions.
+    
+        
+      
+      [26809] What is Music for in your life?
+    
+    
+      
+      [26810] What type of music are you trying to create?
+    
+    
+      
+      [26811] What does the type of music that you are making money with entail that requires things that Linux doesn't provide you with.
+[END R6158]
+
+[R6159 C 2026-08-05 parent=R6158 speaker=1]
+BODY:
+[26812] What do you mean? [26813] It's my job, my hobby, it's for shows and tours, it's everything
+    
+    
+      
+      [26814] Anything. [26815] But it's mostly anything from metal/hardcore/punk when it comes to real life stuff
+    
+    
+      
+      [26816] There are no alternatives to plugins like Addictive Drums or Kontakt or Omnisphere, etc. [26817] It's simply because those plugins are made by multi-million dollar companies who have the funding to make giant high-quality libraries and effects. [26818] There just simply are no companies like that developing for Linux right now. [26819] Fender is the most promising example, since they are testing the Fender Studio Pro DAW on Linux now, and that DAW (in my opinion) is very similar to Logic and is one of the best.
+[END R6159]
+
+[R6160 C 2026-08-05 parent=UNSPECIFIED speaker=3]
+BODY:
+[26820] Almost everyone I know uses Macs to record music. [26821] My nephew is putting together some cool stuff from home using his little MacBook I think it is. [26822] He brings it over every now and then to show us (my wife and I) a new song he wrote. [26823] He says after he gets 10 songs he's putting them on Spotify.
+    
+      [26824] Me personally, Linux does what I need it to do. [26825] I play drums and make videos. [26826] So when the day is done, I need my 15-16 mics to go down to a stereo mix. [26827] My mixer (a Tascam Model 24) does this perfectly in Linux. [26828] I don't need a MacBook or anything that sophisticated with pro audio because my mixer is doing what I need it to do just fine.
+    
+      [26829] Is Linux for professional musicians? [26830] Depends. [26831] If you have the right hardware and can get the software to work correctly with the proper drivers for it, yeah, possibly. [26832] But from what I hear, if you want to do multi-tracking like record acoustic guitar, then vocals, then some other things... [26833] a more professional computer setup (Mac type setup) is probably the way to go.
+    
+      [26834] This is coming from someone who said they'd NEVER use a Mac in their life. [26835] But if I absolutely HAD to do multi-session multi-track recordings, Mac would probably be the way I'd have to go. [26836] While PCs and currently Linux are my top favorites right now, a MacBook is the way I'd go for truly professional home music production.
+[END R6160]
+
+[R6161 C 2026-08-05 parent=R6160 speaker=1]
+BODY:
+[26837] Yeah I am often recording a drumkit with 11 mics, or a couple guitars, or a couple vocal mics, or all at the same time. [26838] I NEVER want to find myself in a position where I'm thinking "damn my setup is really just not capable of doing what I need to do today". [26839] And with audio production, Mac is the only way I can really avoid that. [26840] Linux does everything else I need it to do and better, but with audio, I think at the moment Mac is the tool for me. [26841] I would love for things to change in a couple years.
+[END R6161]
+
+[R6162 C 2026-08-05 parent=UNSPECIFIED speaker=4]
+BODY:
+[26842] Pls ask again in 12 month, when musicians have likely to show their passport or their face to the PC on Win/Apple to get access to their *own* music. [26843] Hopefully by then, the extra loops and hassles on Linux are justified. [26844] Hobbyiest here. [26845] Like you, I need samplers, and that's tougher to get running than synthesizer on linux. [26846] But found yesterday some alternative decent orchestral sample libraries for soundbox/Audiomodern to my own suprise, native on linux, but not on the soundbox site itself. [26847] I read yesterday, Serum is coming over to Linux! [26848] They will all come.
+[END R6162]
+
+[R6163 C 2026-08-05 parent=R6162 speaker=1]
+BODY:
+[26849] The age verification is a serious concern and I value privacy. [26850] At that point, if it really does end up coming to all Mac and Windows systems, the only options will be to keep that music production computer completely off the internet, VPN, or completely switch over to Linux. [26851] If there is enough support and movement towards production on Linux I would absolutely commit again
+[END R6163]
+
+[R6164 C 2026-08-05 parent=UNSPECIFIED speaker=5]
+BODY:
+[26852] I've ditched windows for good since Steam got good at running games on Linux. [26853] My productivity stack has been based on FOSS  for the past 20+ years. [26854] Except for the music where I use proprietary plugins. [26855] I am not a pro, but often work with other pro musicians and need to keep up with them.
+    
+      [26856] That being said, I'm in the process of getting a Mac for one purpose only  - making music. [26857] Until there's someone who'll do to VSTs what valve did to windows games. [26858] I just treat the computer as another piece of music gear. [26859] If I can have a $600 midi controller, I can have a $900 DAW computer too. [26860] I don't give a f how it works as long as it makes music.
+    
+      [26861] The older I get, the more I find having everything centralised in one computer to be mentally draining, and leading to option paralysis: I can do anything on this machine, so I do nothing.
+[END R6164]
+
+[R6165 C 2026-08-05 parent=R6164 speaker=6]
+BODY:
+[26862] I am similar in that I like to have a computer dedicated to music - I chose an older iMac running OSX 10.15. [26863] It still runs FLStudio v20 or v21 (pre-AI infestation), but barely anything else supports it - it's not really powerful enough for the "high powered, low return" Web 2.0, which suits me fine. [26864] It can do music well enough, and I don't have to jump through Wine/yabridge hoops.
+    
+      [26865] I like the separation, it means I know that when I'm using that machine, I'm making music. [26866] I literally have to move to a different room to procrastinate, so it's good at keeping my hectic brain on task.
+    
+      [26867] I think I paid like $20 for it, because of course it's unsupported and old, so real Apple users don't want it, and I was happy to make use of it.
+    
+      [26868] Audio isn't very demanding - at least not for my use cases. [26869] I see many people stressing that their machine isn't powerful enough, but that's a them problem, and I have no need for a powerful machine - just a compatible one.
+[END R6165]
+
+[R6166 C 2026-08-05 parent=UNSPECIFIED speaker=7]
+BODY:
+[26870] I make all my plugins compatible with Linux natively. [26871] Wish more people did the same.
+[END R6166]
+
+[R6167 C 2026-08-05 parent=UNSPECIFIED speaker=8]
+BODY:
+[26872] how serious are you about music production?
+    
+      [26873] 0%, it's purely a hobby.
+    
+      [26874] If your income depends on it just use whatever everyone else uses, that's kinda the obvious thing to do. [26875] My income depends on working with Linux daily so might as well use it for my personal stuff, that's about it.
+    
+      [26876] I don't particularly care about Linux either, i like FOSS but i won't die nor kill for it, IMHO as long as it's posix or unix-like it allows me to do my job, i'm used to it, i'm happy with it, macos is cool. [26877] Modern Windows just happens to be unbearable and i'm familiar with Linux so i use Linux.
+    
+      [26878] Software wise i bought Bitwig Studio 5 couple years ago, couldn't be happier, bought amp locker some time ago, couldn't be happier. [26879] That's about all i run. [26880] Being honest i got lucky my audio interface is audio class compliant and doesn't need any drivers at all, i didn't even check back then. [26881] I also have quite a collection of 'analog' (some is digital, physical should i say) stuff so lot's of the work happens outside of the pc, that helps a lot, as long as the interfaces inputs and outputs work i'm kinda golden.
+    
+      [26882] I swap the scheduler using sched_ext for a fifo one when using bitwig, that helps with latency a lot (and specially latency consistency under load, i can get a consistent 4~5ms -96k 64 samples- which is more than enough for me, i know some people are pickier about it, the 'pops' you are experiencing are probably latency spikes). [26883] Tried a full blown hard RT kernel but the drawbacks for everything else were way worse than the marginal benefit over a regular kernel with the fifo scheduler.
+    
+      [26884] Also i don't think stuff is inherently evil just because it comes out of a big corpo, the people working at things like Logic Pro don't take the 'evil' decisions, they are just passionate nerds just like you and me lol.
+    
+      [26885] And the people that make Windows/Mac only software are also not evil, Linux is a pain in the ass to develop for with all the package managers and glib targets and all the possible combinations of display server / compositor / de / wm / shell / audio stack / gpu drivers / filesystems / different distros shipping stuff as a shared library while some others don't and so on.. [26886] Flatpaks are just a wonky workaround that somehow got to be the new default, it's the worst possible solution, appimages are far superior, even snaps are far superior, they give you a single target to worry about but introduce another gazillion issues due to sandboxing.
+    
+      [26887] If you are a dev just ship a .deb that works in the latest Ubuntu LTS maybe an rpm that works in the latest Fedora and maaayyybe submit a pkgbuild to the aur, that's it, people that are on weird ass distros can figure it out themselves, native packages are ALWAYS better, thank you. [26888] (or just do a universal install script and make people curl it | bash, make it install to /home and ship your own statically linked deps, it's 2026 no one gives a fuck about 20 extra mb being used)
+[END R6167]
+
+[R6168 C 2026-08-05 parent=R6167 speaker=1]
+BODY:
+[26889] The only reason I said "evil corporation" is because Apple often implements (or considers) features that don't respect privacy which is huge to me. [26890] Apple products tend to be more locked down, which doesn't necessarily equate to "evil" but I'm exaggerating with that word, since that aspect also doesn't give much respect to the user. [26891] Logic Pro itself actually seems very innocent and there's not really much to hate on it for unless you just think it's ugly or don't like the workflow. [26892] Your response is one of the most reasonable here though. [26893] I also didn't mention that most people in my scene/circle are using Logic (some are using studio one, some are using reaper etc). [26894] Most people here may be like "your standards are really just you being trapped in a corporate ecosystem" but like, these people are admitting that they just do music as a hobby, and forgetting there is no equal free alternative for plugins like Addictive Drums or Kontakt or FabFilter stuff. [26895] There is just simply not a company yet who develops that kinda software for Linux and has a huge enough budget for it. [26896] As I said, those pieces of software are made by multi-million dollar companies. [26897] There aren't really any of those developing audio production software for  Linux yet. [26898] The most promising thing right now is the fact that Studio One (fender studio pro) is testing on Linux. [26899] That is a pretty huge step but I really hope it goes far.
+[END R6168]
+
+[R6169 C 2026-08-05 parent=UNSPECIFIED speaker=9]
+BODY:
+[26900] In short: don't expect a piano to be a guitar, even if the foundation of both is vibrating strings.
+    
+      [26901] It seems to me that "quality" and "standards" are being confused with being locked into a corporate ecosystem. [26902] Adopting Linux doesn't equate to abandoning quality, and the essence of GNU/Linux (IMO) is a rebellion against the standards of a world built on corporate greed. [26903] Apple started from more DIY roots, but Microsoft had corporate intentions from the start, and both became capitalist juggernauts. [26904] As each grew, greater numbers of companies hitched their wagons to those two horses, and more recently, those two horses started devouring wagons... [26905] not sure that metaphor keeps working... [26906] (here, I refer to Apple's acquisition of Emagic)
+    
+      [26907] I'm a hobbyist who takes the quality of his efforts seriously. [26908] I started decades ago in the Mac side of things, and have only grudgingly waded into the Windows world, solely for professional reasons. [26909] I've used Linux for over 25 years, and consider myself an advanced hacker, but not a programmer. [26910] Creatively, I treat each operating system as a unique platform. [26911] As I do in my tech profession, I cross-pollinate and hybridize, but I don't expect one platform to become another.
+    
+      [26912] Virtualization and emulation - here: WINE and yabridge - are attempts to make one platform into the other, and they will always fall short of that goal. [26913] It's unreasonable to expect any community-driven project to smoothly replicate the product ecosystem of a profit-driven corporation, to say nothing of the inefficiencies introduced by layering an application on top of an emulation.
+    
+      [26914] I take Linux for what it is. [26915] I work with the best it has to offer, and that means what I create on Linux is going to be shaped by the choices made by its creators and those who choose to create applications and plugins on Linux. [26916] A great example is ZynFusion (or ZynAddSubFX as I usually encounter it), an astonishing piece of software, and it was created on Linux, for Linux. [26917] I don't expect it to work on the other two platforms, even though one can get it to work on Intel Mac with significant additional effort.
+[END R6169]
+
+[R6170 C 2026-08-06 parent=UNSPECIFIED speaker=10]
+BODY:
+[26918] I work as an audio engineer and most of my personal time is spent working on my own music. [26919] I have always loved linux and I would love to use it for all my music, but mostly I just use it for my own stuff right now because:
+    
+        
+      
+      [26920] I work in a recording studio and sorta need to use pro tools there, because it's built around an HDX system.
+    
+    
+      
+      [26921] in general for most client projects I use my mac because of soooo much software I've purchased that isn't on linux and it's generally more than worth the extra money for a mac to "just work" for client stuff.
+    
+    
+      
+      [26922] It seems there is a surge in popularity of linux right now and I think as long as people keep using it more audio companies will start to support it, they don't care what people use if they can make money. [26923] I've noticed lots of companies who's plugins I own starting to release linux plugins (Kazrog, TDR, Korneff...  [26924] Serum 2 has a linux beta right now)
+[END R6170]
+
+[R6171 C 2026-08-07 parent=R6170 speaker=1]
+BODY:
+[26925] Yeah that is exactly right. [26926] There are more and more big audio companies developing for Linux as time goes on. [26927] Linux already has Reaper which is one of the best DAWs for home studios. [26928] I personally don't use it much (I rely on Logic) but I know what it's capable of and have friends who use it full time. [26929] Fender Studio Pro (Studio One) is also testing on Linux now. [26930] I think the future actually looks very hopeful for Linux, as the userbase continues to grow, and as users require a larger variety of needs. [26931] In this current moment it makes the most sense for me to stick with Logic but I'm pretty confident that in maybe 5-6 more years, Linux may actually be a suitable option for me full-time.
+[END R6171]
+
+[R6172 C 2026-08-05 parent=UNSPECIFIED speaker=11]
+BODY:
+[26932] I've been making music on Linux for 25 years and it's becoming more serious only recently. [26933] I've bought a second hand MacBook Pro so I don't waste time with trying to get anything to work if I need it fast but I never actually use it. [26934] I only use yabridge for one vst and even that one I don't use often so my experience on Linux is really smooth with all native tools. [26935] That being said I would not recommend Linux for audio professionals unless they already know Linux inside out. [26936] My collaboration with other musicians doesn't involve exchanging recording sessions or finishing mixes, I work with instrumentalists and singers so I'm free to pick my tools.
+[END R6172]
+
+[R6173 C 2026-08-05 parent=UNSPECIFIED speaker=12]
+BODY:
+[26937] I can sympathise. [26938] I've spent a lot of time and effort trying to get any Linux or windows (!?) laptop to play nice with my interface for tracking etc, and in the end the only solution for me was a MacBook. [26939] I still use reaper and it's super rock solid on MacOS. [26940] Unless you're doing plugin heavy stuff almost any Mac even from the intel era, running MacOS will be more reliable for tracking with almost any interface than any alternative. [26941] I really hope that one day this changes, but if you're feeling disappointed that you have to join the apple herd to track nicely- you can always get something used and cheap and keep the rest of your production stack where it is, where pops are fleeting rather than baked in.
+[END R6173]
+
+[R6174 C 2026-08-05 parent=UNSPECIFIED speaker=13]
+BODY:
+[26942] Here are my honest thoughts: https://youtu.be/lqAAv-_48Jc
+    
+      [26943] Remember that the recommened way to use DAWs is with ALSA. [26944] That takes exclusive control of the audio interface similar to what ASIO (and WASAPI in exclusive mode) does in Windows. [26945] PipeWire (and/or JACK) adds extra convenience that you can route audio across applications and the audio interface can be used at the same time by other apps, but such convenience is of course never free. [26946] Although from performance point of view it is very very cheap, from stability point of view your entire pro audio stack is at the mercy of all running applications.
+    
+      [26947] I personally use PipeWire only for two reasons: I use Hydrogen linked to Ardour, and I stream/record videos of me working. [26948] If I wouldn't need those, I'd definitely use ALSA.
+    
+      [26949] I prefer Ardour as a DAW. [26950] I do get xruns while adding tracks and plugins, but usually not at all when recording, which is what actually matters. [26951] In case there's an xrun during recording, Ardour marks those clearly to the waveform which is very nice. [26952] Ardour also has very nice plugin load view! [26953] Performance of the audio stack is always only as good as its weakeast link, so performance of every single plugin matters. [26954] In case you start getting xruns and you don't want to introduce more latency with larger buffer, simply take a look at the plugin load, order by worst load, and temporarily disable high load plugins. [26955] When you move from recording to mixing, latency is no longer an issue and you can change the buffer very high and re-enable all plugins.
+[26956] https://youtu.be/lqAAv-_48Jc
+[END R6174]
+
+[R6175 C 2026-08-05 parent=UNSPECIFIED speaker=14]
+BODY:
+[26957] I have never touched yabridge at all, so I can't comment or speculate on it or any proprietary plugins, as I have never used any of those either, let alone "serious" DAWs (EG Pro Tools, Logic etc).
+    
+      [26958] I'm in a bit of a unique position (if I can be so bold as to call it that) in the sense that I'm a "Linux native, Windows convert, then came back home to Linux", and all my time has mainly spent using open source software majority of my life, and I have carried that philosophy over to my music and the only proprietary programme I use is Guitar Pro and that works flawlessly in Bottles. [26959] With Guitar Pro being the only exception, every part of my music production pipeline is FOSS and I learned how to use things like DrumGizmo, Ardour, and Linux Studio Plugins.
+    
+      [26960] My instruments of choice is mainly guitar and my own voice, and I don't consider myself a "professional" by any standard, other than the fact that I have been doing this shit since 2011 and I have learned a lot along the way. [26961] The only thing I struggle with is my own indecision about getting my music and what-not up onto my YouTube channel ('cause I've had that thing since 2012, and haven't done anything with it for that entire time).
+[END R6175]
+
+[R6176 C 2026-08-05 parent=UNSPECIFIED speaker=15]
+BODY:
+[26962] The most albums on any 100 greatest records of all time lists are made with analogue tape machines. [26963] Including some, that are made in times, where DAWs are the quasi standard in music production.
+    
+      [26964] What equipment you use is your decision and it heavily depends on what do you want to achieve. [26965] I would not use or recommend Ardour for modern R&B/Rap and I would not know, why somone would use anything else but Ardour for a traditional folk trio or a Punkrock Band.
+[END R6176]
+
+[R6177 C 2026-08-05 parent=UNSPECIFIED speaker=16]
+BODY:
+[26966] I take music very seriously, as many others, but that of itself is not business acumen, which I am developing in parallel.
+[END R6177]
+
+[R6178 C 2026-08-05 parent=UNSPECIFIED speaker=17]
+BODY:
+[26967] I'm a hobbyist with over 14 years of experience. [26968] I started out when I was a teen and as for today, I would gauge my production skill level to be around professional electronic music producers. [26969] I collected a fair share of studio equipment which I utilize in my production process.
+    
+      [26970] I absolutely feel you. [26971] Most of the advice here feels like it's targeted towards people who don't yet have elaborate workflows involving heavy processing or expensive gear. [26972] Most people report their latency as good whereas it's not even close to what I get on my 10 years old Windows desktop. [26973] I could not get below 512 samples on Linux with my setup. [26974] Connecting multiple gear pieces to my audio interface, doing intermediate processing, recording it all on different tracks while jamming live... [26975] seems like a far reach. [26976] Few people have interest in developing actual pro-audio tools for Linux and that interest or capability to maintain them seem to be fragile. [26977] I myself don't have the spare time necessary to involve myself and even if I had, it would likely raise some legal issues in my case.
+    
+      [26978] It's time to finally update my PC, while that still an option within my financial reach as it seems that personal computing is on it's way to become a luxury good for the wealthy. [26979] I'm on crossroads. [26980] I could either drop some $$$ on an expensive Linux machine or a Mac.
+    
+      [26981] I'm fine with Apple's OS on terms of how the system works and I even sympathize with their holistic approach to hardware and software development, despite it resulting in a higher price tag. [26982] Mac OS has much better options than Linux in terms of audio software and to my pleasant surprise, I find it overall much more tolerable than Windows. [26983] For all my other Linux activities a VM on a powerful system does a satisfyingly good job (I did not believe it myself, until I tried that setup at work). [26984] However, with the current political climate irt digital rights, I'm reluctant to put my money on a system that can be forced to become a surveillance tool. [26985] Maybe I would be less so, if I had a backup option, but Asahi Linux for anything past M2 is nowhere to be seen. 
+    
+      [26986] On the other hand, the alternatives on the horizon are not bright either. [26987] I could be struggling to produce on Linux, hoping that one day the tools I did not like today will click with me (it's still worth a try for sure, but I don't feel I can just bet on it), dual boot Windows (which solves nothing), or get an offline dedicated Windows machine (extremely inconvenient and comes with extra price tag unless I just keep riding that old box I have which, at this point may fail on me at any moment).
+    
+      [26988] I know there are some commercial plugins and DAWs available, but overall audio developers show very little interest in Linux.
+    
+      [26989] Seems like there's no safe future-proof option to rely on. [26990] Perhaps I could diversify my toolset and buy two machines - that raises the price even further if I wanted at least one of them to serve as a modern, powerful computing platform.
+    
+      [26991] I hate where it's all going.
+[END R6178]
+
+[R6179 C 2026-08-05 parent=UNSPECIFIED speaker=18]
+BODY:
+[26992] For me it's a hobby for now.
+[END R6179]
+
+[R6180 C 2026-08-05 parent=UNSPECIFIED speaker=19]
+BODY:
+[26993] I make music for a hobby, i have spent way too much on my win and mac plugins and ableton so i still have a dual boot of win to use them without hassle im hoping things slowly change but yeah it is a bummer, i have really been able to use linux pretty much 90% of my time though for everything else and am learning bitwig too which has kept me there, i may just sell all my licenses and use native stuff not sure yet my windows drive is wasted space lol
+[END R6180]
+
+[R6181 C 2026-08-05 parent=UNSPECIFIED speaker=20]
+BODY:
+[26994] I run a dedicated highly tuned windows VM with hacked asio drivers (thx Claude; tldr I 4x’d my buffer size on my focusrite interface). [26995] I tried the wine/bottles approach but this proved easier.
+    
+      [26996] I’ve been producing in FL for around 8 years and have switched to Linux around April. [26997] I’ve spent.. [26998] maybe too much time on this switcharoo :P
+[END R6181]
+
+[R6182 C 2026-08-06 parent=UNSPECIFIED speaker=21]
+BODY:
+[26999] I consider myself a semi-pro musician, in that I make some money off of it. [27000] Even though it's nowhere near being my intended main source of income. [27001] I would say I'm serious about it and that it's very important to me and I want to keep doing it.
+    
+      [27002] I don't really do a lot when it comes to plugins, most of the time. [27003] I want to be able to record and multitrack in my computer, both for working on my own projects and just for practicing. [27004] I started doing it with Linux because I was already comfortable with Linux, and didn't really want to bring in another platform just for music. [27005] And honestly, I think it's improved quite a bit. [27006] I use Ubuntu Studio, Ardour, and a Focusrite interface. [27007] I'm amazed at how plug and Play The experience has been.
+    
+      [27008] I haven't had to tweak my system for audio in a while, although I do remember doing that with Gentoo back in the day. [27009] What I have right now is really the best tool for me because it just works. [27010] I'm not swapping DAW sessions with other musicians, just WAV or MP3 files. [27011] And I'm comfortable enough with Linux that I can keep this working smoothly.
+    
+      [27012] Like the recurring theme seems to be with Linux, not everything somebody might need is supported there, and if I was doing a lot more in music, I'd probably keep a MacBook around or something. [27013] That said, I'm not sure it would replace a Linux setup for me.
+[END R6182]
+
+=== THREAD t3_1uvb1sq | root=R5736 ===
+
+[R5736 P 2026-07-13 parent=- speaker=1]
+TITLE: [24855] After 25 years of producing music on Linux, what does your workflow actually look like?
+BODY:
+[24856] Hi everyone,I’m curious to hear from people who have been producing music on Linux for a long time—especially those with 10, 20, or even 25+ years of experience.I’d love to know:What does your current workflow look like?Which DAW do you use?Which stock plugins do you rely on?Which third-party plugins are essential for you?Are there any Windows plugins you still run through Wine or yabridge, or have you gone fully native?Could you list the plugins you use most often for mixing, mastering, synths, and effects?The biggest question for me is this:Do you genuinely feel you can achieve world-class, commercial-quality results entirely on Linux?I’ve been using CachyOS for about two months now, and honestly, I love the system. [24857] It’s fast, stable, and a pleasure to work with.That said, I still occasionally catch myself wondering whether I should go back to Windows or even switch to macOS. [24858] I want to stay on Linux, but there’s always that small voice asking if I’m giving something up.For those of you who have fully committed to Linux:How did you overcome that mindset?Did you change your hardware, plugins, or workflow?Was there a moment when you realized Linux was “good enough” and stopped looking back?I’d really appreciate hearing your experiences. [24859] I think this discussion could also help other producers who are considering making the switch.
+[END R5736]
+
+[R5737 C 2026-07-13 parent=UNSPECIFIED speaker=2]
+BODY:
+[24860] Start Ardour, connect a microphone and a Guitarix patch in Carla, load some template tracks with Drumgizmo, mostly Red Zeppelin...
+[END R5737]
+
+[R5738 C 2026-07-13 parent=UNSPECIFIED speaker=3]
+BODY:
+[24861] The main thing you’re giving up is a shit tonne of software, including plugins and DAWs.
+    
+      [24862] The main thing you get is the freedom of linux and a smaller but sizeable amount of foss plugins and DAWs, with a sprinkle of 3rd party stuff with compatible releases.
+    
+      [24863] Windows VST compatibility software is a thing, but heavily varies with success.
+    
+      [24864] Hardware support is fantastic for anything usb compliant, generic. [24865] Better than windows! [24866] Perhaps equal with macos.
+    
+      [24867] I 100% believe you can make world class music on Linux. [24868] You’re just doing it with less common tools, and things like most sample libraries/plugins and some industry standard stuff just are not available or reliable to convert.
+    
+      [24869] I stopped doing things with Linux a couple years ago because of vendor buy-in with plugins just leaving me feel duped and an insatiable curiosity to DAW hop.
+    
+      [24870] I try to keep an eye in things though because the reality of upgrading hardware on Apple’s timeline isn’t my prerogative.
+[END R5738]
+
+[R5739 C 2026-07-13 parent=UNSPECIFIED speaker=4]
+BODY:
+[24871] I've been using Ardour for about 15+ years. [24872] I've learned the best thing you can do when it comes to audio production on Linux is not to focus on proprietary plugins, but generic plugins.
+    
+      [24873] Realistically, there are only a few plugins you really need for most audio production.
+    
+        
+      
+      [24874] Parametric EQ
+    
+    
+      
+      [24875] Compressor
+    
+    
+      
+      [24876] Saturation/Distortion
+    
+    
+      
+      [24877] Reverb
+    
+    
+      
+      [24878] Delay
+    
+    
+      
+      [24879] Synths
+    
+    
+      
+      [24880] Obviously if you need to get more deep in the nitty-gritty of things and your selection of synthesizers might not be what you're looking for. [24881] Having said that, there are a lot of open source tools that work really, really good. [24882] And as they say, a bad artist blames their tools.
+[END R5739]
+
+[R5740 C 2026-07-14 parent=R5739 speaker=5]
+BODY:
+[24883] Any good saturation plugin recommendation? [24884] For voice
+[END R5740]
+
+[R5741 C 2026-07-14 parent=R5740 speaker=4]
+BODY:
+[24885] I've been VERY impressed with LSP (Linux Studio Plugins). [24886] Some of these plugins are very high quality. [24887] You can also find lots of awesome plugins on the Linux DAW website.
+[24888] https://lsp-plug.in/
+https://linuxdaw.org/
+[END R5741]
+
+[R5742 C 2026-07-14 parent=UNSPECIFIED speaker=6]
+BODY:
+[24889] I've been using Linux exclusively for audio probably around 16 years? [24890] The main reason is I was broke and I was sick and tired of using cracked copies of cubase and Max/MSP on Windows XP. [24891] I figured I'd rather learn and contribute to an entirely different ecosystem than be stuck there.
+    
+      [24892] The answer is my workflow is constantly changing and I'm constantly learning new things. [24893] The first Linux distro I really fell in love with was APODIO which I doubt is still around but it was Ubuntu based. [24894] I've used Ubuntu Studio (which I think was better before they went to snaps which I discovered recently even I tried to switch back.) I used AV LINUX for a long time and the maintainer Gmaq really taught me a lot. [24895] He inspired me to try configuring my own Mint audio setup which lasted a few years. [24896] Then to PopOS, and when I ran into problems with that I switched to Arch based distros which I found to be the easiest to configure with mostly great documentation (too much docs honestly because sometimes I'd "READ THE DAMN WIKI" and realize most of what I just followed was outdated information.) But every once in a while something would stop working how I expected especially since PipeWire. [24897] Mind you I was keeping this install offline and not updating once it worked. [24898] Not sure how that happens, but I blame the user (me!) So I went back to Ubuntu Studio for a few months, hated it. [24899] And now I'm giving openSUSE tumbleweed with GeekOS a go and I'm so far really happy with it. [24900] It really is a nice combo of "it just works" and when you find your way around you can push the limits and BORK YOUR OWN all you want and then just roll back to a stable system. [24901] And the community is very chill.
+    
+      [24902] As far as DAWs and workflow goes... [24903] I love Ardour, but buying Mixbus32C was a big game changer for me. [24904] I'm a little miffed at them for discontinuing further Linux plugin development so I'm going to try to use it for strictly final mixes now. [24905] But every update I paid for had useful new features, sometimes ones that completely replaced weird midi data workarounds I had going with pureData. [24906] So it was a big time saver.
+    
+      [24907] I started learning Reaper a few months back to replace Mixbus but it has so many features it's a little daunting. [24908] I'll continue to learn it and will definitely use it when I need one of it's many features especially for more electronic based recordings.
+    
+      [24909] But the minute I learned about Tape 16 I installed it and I felt like I was back home. [24910] I learned on tape machines and while digital recording has allowed me lots of shortcuts I don't think it's made me that much more productive. [24911] I've learned a lot about Linux in general the last few weeks tweaking the MIDI bindings from my Akai controller to Tape 16 via some Python scripts and I'll nearly never need to look at the screen again while tracking and I really love this development.
+    
+      [24912] As far as other software goes, CARLA is a life saver. [24913] I've used Hydrogen for drums mostly. [24914] I'm just really comfortable with it. [24915] Never been a big fan of drum plugins. [24916] I'd rather print some initial drums down and either go back and edit them or print a new track at the end. [24917] DrumGizmo is great but I don't see the advantages of it if you don't have the sample libraries with the multi mic bleed. [24918] I'm not seeing many people sharing their drum gizmo libraries and the standard ones are a little too heavy sounding for my taste. [24919] But somewhere down the pipeline I want to contribute to that. [24920] I've been testing out DrumLaboo and it seems cool... [24921] If anything is a contender to replace Hydrogen this is the one for me.
+    
+      [24922] PureData really comes in handy for messing with MIDI data and honestly I got into it as a replacement for Max/MSP because I used Max to address shortcomings when I couldn't afford new plugins or needed to fix a problem... [24923] But I'm finding myself using it a lot less and I'm not terribly familiar with plugdata or how most people are using it these days since the deprecation of pd-extended.
+    
+      [24924] And here's my big plug-in list. [24925] Air windows has great stuff. [24926] Moddart's Pianoteq is really the only VST instrument I use consistently, especially for electric piano and clavs. [24927] SetBFree is my go to drawbar organ but I'll use FOO-YC20 for transistor organ sounds, but most of the time I can do better with a hardware synth.
+    
+      [24928] OverTone DSP FC70 is a great Fairchild compressor that pairs well with Mixbus and Tape 16. [24929] There may be better Linux native Fairchild emulations available but this is the one I paid for a while back and isn't leaving my rotation. [24930] I will be trying out their other stuff soon for sure.
+    
+      [24931] I'm only dabbling in NAM and IRQs as of recently. [24932] So not many thoughts on that. [24933] Meanwhile I have like 500 maybe plugins that just came with my install and I'll just give a calf or an also a go and have rarely been disappointed. [24934] They are there for the testing/tasting.
+    
+      [24935] That's my long screed... [24936] No definitive answers, always learning, trying new things. [24937] That's why I use Linux! [24938] It's too fun to not! [24939] The headaches are worth it.
+    
+      [24940] If there was a moment of no looking back out was one new years day morning. [24941] I was hung over and I couldn't sleep so I decided this was the best time to fix my borked system so I needed to use my roommate's Mac to download a fresh ISO of Mint. [24942] I couldn't remember how to burn a CD on Mac and his system was running so slowly. [24943] I remembered Mac was Unix based and I opened up the terminal and used the command line to burn that CD. [24944] If I had done it the Mac way the computer would have been hung up and busy got 30 minutes staring at a spinning beach ball, but instead this process went on in the background and I was able to check my email and watch a YouTube video at the same time. [24945] That's when I knew, Linux was my baby, and the fact that I could do it with a splitting headache. [24946] There's never any turning back now!
+[END R5742]
+
+[R5743 C 2026-07-13 parent=UNSPECIFIED speaker=7]
+BODY:
+[24947] I believe someone is not being honest if they start a sentence with "After 25 years of producing music on Linux"..
+    
+      [24948] The Linux audio stack was not realistically usable for music production 20 years ago.
+[END R5743]
+
+[R5744 C 2026-07-13 parent=UNSPECIFIED speaker=8]
+BODY:
+[24949] After only about 25 days say still under 500 active hours not linear time manhour time.
+    
+      [24950] I'm using Waveform for the bulk of my workflow when I'm actually working, not actually work just a hobby at this juncture.
+    
+      [24951] It works alright but I bought a pro license and can't use half of the features in Linux.. [24952] They sold it to me anyway despite *Linux being in the support ticket I created to ask a credit on the upgrades I had already bought.
+    
+      [24953] On that note I got a MacBook to cash my licenses out from controllers I bought.
+    
+      [24954] From there I like the Zyklop because it runs on Mac OS, and so do all the other features that I know of. [24955] Haven't really dug into that can of worms yet.
+    
+      [24956] I bought the recommended bundle because it was the most I could get packaged out the gate before all the included VSTs wouldn't really work anyway.
+    
+      [24957] I'm considering getting a studio one controller seeing it comes with a perpetual license, but Fender studio likes, needs, requires Wayland to my knowledge. [24958] So if I do go this route I'll probably wait till Christmas and see if I can get the 32 key controller on a black Friday sale. [24959] If and when I do I'll probably migrate what workflow I can there seeing it's a way to pick up more effects and whatnot but I'd like to stay in one program if I can't stay on one platform and use all my stuff.
+    
+      [24960] I don't and will not use wine/ya bridge, if I wanted those headaches I'd just stay with Windows and actually have fewer of them.
+    
+      [24961] Anyway I mostly re mix stuff from my youth considering doing a Pulp Fiction Hamburgers/Royàlé w cheese mix, considering actually doing an entire of not at least an abridged underground album seeing the soundtracks banter and such in Tarantino movies kind lean towards memery anyway.
+    
+      [24962] Get it's a wall of txt that doesn't address your 25 year mark but it's where I am at being how I just started..
+    
+      [24963] One thing I'll say though.
+    
+      [24964] I effin hate all the non standardized audio drivers, I try to not even touch Jackt and when I have to use it I'll just suck it up and make sure I switch it out back to something else that respects the hand off that the rest of the system respects and expects.
+[END R5744]
+
+[R5745 C 2026-07-13 parent=UNSPECIFIED speaker=9]
+BODY:
+[24965] I've been using Linux for over 25 years to produce music, I used to mainly compose or record in Ardour but I recently got an MPC and now I use the instruments on that. [24966] I sequence in Ardour and record the output, use the Calf plugins for mixing. [24967] I recently started releasing music and everything I make was done on Linux or on hardware.
+[END R5745]
+
+[R5746 C 2026-07-13 parent=UNSPECIFIED speaker=10]
+BODY:
+[24968] My current workflow is mostly to do as little in software as possible to minimize the potential points of friction. [24969] I try and minimize my use of software instruments because that’s where I struggle the most. [24970] So I have a hardware modeler (and a real live amp) for guitar tones, hardware synths, and drum machines.
+    
+      [24971] I use Reaper, and no stock plugins because I never got on with them really. [24972] I’ve got a small handful of Windows plugins that work through Yabridge, and a few Linux native plugs that I like. [24973] Windows stuff is Fabfilter and Klanghelm for EQ, saturation, and compression, Valhalla for reverb.
+    
+      [24974] I actually quite like some of the Linux Studio Project plugins. [24975] Their EQ and compressor are very much serviceable, and I really like the delay and flanger. [24976] U-he is a great commercial brand that offers first class Linux support. [24977] I love their Presswerk compressor and their synths. [24978] No compromise options for sure. [24979] DDMF has also started updating some of their offerings for Linux.
+    
+      [24980] My biggest sticking point is drums. [24981] Right now I have Addictive Drums running through WINE with a MIDI pad control to trigger things. [24982] But it’s a little cumbersome to use, so I’ve started exploring some hardware drum machines to just move that out of the box. [24983] I also wish I had a wider selection of reverb plugins that I like, so I’ll buss audio out to my Eventide Space for some mixes.
+[END R5746]
+
+[R5747 C 2026-07-13 parent=R5746 speaker=11]
+BODY:
+[24984] Maybe you can check mt power drum kit. [24985] Trying to record an album with it and sounds quite nice!!
+[END R5747]
+
+[R5748 C 2026-07-13 parent=UNSPECIFIED speaker=12]
+BODY:
+[24986] Almost exactly what u/Miserable-Decision81 said.
+    
+      [24987] Using ardour for ~5 years.
+    
+      [24988] For messing around, I have a older foucrite scarlet, where I connect my guitar into guitarix and feed that to ardour to record it. [24989] Guitarix can produce very good sounds, remember to chose lower latency. [24990] To compare, it is like a helix kinda (guitarix I mean). [24991] You can download some recipes or arrangements online for free.
+    
+      [24992] Drumgizmo has lv2 drum plugins which are ok, but proper drumgizmo with multitrack drum recording with surround and feedback simulation, you can do real professional studio level drum sounds.
+    
+      [24993] I record vocals with my sm57 also acoustic guitar with it if required. [24994] I don't have sm58 at home. [24995] I have recorded and mixed some decent demo at home. [24996] If I learnt to mix better and with good mixing setup, I bet it could be proper production quality. [24997] I just don't own good enough equipment or have talent and experience for mixing.
+    
+      [24998] A tidbid, if you have seen a proper studio with a harrison mixbus consoles that costs a fortune,  it runs on their proprietary software which is based on ardour. [24999] They also sell a DAW (based on ardour) for about €100. [25000] So, yeah it can produce professional grade recording. [25001] btw people produce professional grade recordings on audacity, you just need to be good at mixing.
+[25002] /user/Miserable-Decision81/
+[END R5748]
+
+[R5749 C 2026-07-13 parent=R5748 speaker=2]
+BODY:
+[25003] I got an Soundcraft Mixer with 4 discrete channels USB compliant, a AKG Perception 150 small membrane condenser mic and sometimes I use a Mackie Chromium mic, that is really good for spoken voice....
+    
+      [25004] I can record MIDI from an Alesis Perc Pad(4drumpads) and a Behringer UControl Keyboard but more often I use these to play synths/samplers and record the audio in Ardour...
+    
+      [25005] Have the same problem: never learned to mix properly and I am no great virtuoso as well. [25006] Still I made some okayish and even good recordings...
+[END R5749]
+
+[R5750 C 2026-07-13 parent=UNSPECIFIED speaker=13]
+BODY:
+[25007] I'll let you know in 24 years...
+    
+      [25008] So far my workflow involves using qpwgraph to route audio (Interface + computer apps) and MIDI (USB, Interfaces) into Reaper.
+    
+      [25009] Then using Reaper as one would a console, limiting myself to ReaPlugs as much as possible. [25010] Using only 1 reverb (Yamaha REV-X) and a few FOSS here and there for creative effects (mostly delays and saturation/distortion). [25011] The only instrument plugins I use are Pianoteq 9 and mt power drum kit 2, every other sound source is generated in hardware or mic'd.
+    
+      [25012] I'm more of an amateur hobbyist, not a pro though. [25013] But this workflow has been pretty smooth, much smoother than Windows even though I had much more options in Windows. [25014] It has made me realize I need to focus on composition and playing, since I really have the workflow pretty good. [25015] I've done some exercises to record covers and jazz standards and it's pretty much smooth sailing.
+[END R5750]
+
+[R5751 C 2026-07-13 parent=UNSPECIFIED speaker=14]
+BODY:
+[25016] Para mí que trabajo con instrumentos de orquesta el mayor problema siempre han sido los instrumentos virtuales. [25017] En sintetizadores la cosa anda bien, pero aún hay pocas alternativas y de calidad media a baja para instrumentos de orquesta.
+[END R5751]
+
+[R5752 C 2026-07-14 parent=UNSPECIFIED speaker=15]
+BODY:
+[25018] Just when ffado was getting good fw died. [25019] Just when pulse and jack were playing nice with alsa, pipewire turned up. [25020] Really you wouldn't be using linux for audio 25 years ago. [25021] As a creative midi sequencer maybe. [25022] Right now wine and usb class compatible interfaces are making everything viable,  but things like orchestral instrumentation isn't there yet. [25023] And there seems to be a slight performance drop compared to windows.
+[END R5752]
+
+[R5753 C 2026-07-13 parent=UNSPECIFIED speaker=16]
+BODY:
+[25024] I use Reaper with JSFX and stock plugins - makes hopping between Linux, Windows and MacOS a breeze.
+    
+      [25025] Tukan, Jclones, Sonic Anomaly and embeDDed JSFX for most hardware emulations (compressors, saturators, delays, etc).
+    
+      [25026] Recently TDR announced that all of their plugins will come to Linux - looking forward to adding those to my arsenal.
+    
+      [25027] Reverbs - ReaVerb with lots of IR.
+    
+      [25028] You certainly can get most of the way there with these.
+    
+      [25029] I'm mostly working on indie and punk stuff. [25030] For pop you'll probably need more sophisticated pitch correction, but I get by with ReaPitch just fine.
+[END R5753]
+
+[R5754 C 2026-07-13 parent=UNSPECIFIED speaker=17]
+BODY:
+[25031] I use Reaper and a lot of windows plugins through yabridgectl. [25032] Sometimes plugins have a native version which is nice. [25033] Sometimes they don't work, I find a replacement. [25034] Dropped a black metal mini album recently, decide for yourself whether it's world class or not.
+    
+      [25035] Kurgans Whisper - What the Cold Remembers
+https://youtu.be/66GJYUFFGAg?si=iDlfOGSC92Hx4kT2
+[END R5754]
+
+[R5755 C 2026-07-13 parent=UNSPECIFIED speaker=18]
+BODY:
+[25036] Renoise tracker and Vital and Pianoteq for tracking.
+    
+      [25037] Ardour and its plugins along with airwave plugins for mixing.
+    
+      [25038] I also use mics and an external Tascam digital multitrack along with Ardour—If I ever use all the tracks, I can just export them and copy to the Linux machine. [25039] Then mix in Ardour or by bouncing on the Tascam and recording more tracks. [25040] Eventually I get all the discrete tracks, even when I had an 8-track Tascam and like 32 tracks of audio.
+[END R5755]
+
+[R5756 C 2026-07-14 parent=UNSPECIFIED speaker=19]
+BODY:
+[25041] Recorded with reaper on windows for ten to fifteen years.Basically since reaper came out. [25042] switch to linux a year ago, and now on endeavour o s. [25043] i swear it actually seemed to sound better! [25044] i can't tell you how that works or why.But it may just be my subjective experience about using an operating system that I actually really like, instead of one that basically sucks. [25045] either way, the thing you'll find with recording and linux is professional results are not only possible, but for the first time within reach, coming from windows. [25046] i've heard it said for a long time that professionals use mac, but no one can seem to say why other than pro tools, and that advice has been dated for some time. [25047] as for plugins et cetera, there are some very decent ones out there these days, though, certainly not as much as windows. [25048] thank you.I think maybe two or three long term supported decent companies out there, putting out very decent plugins at present. [25049] another plug for reaper is rock solid on Linux, and I have had no issues with routing or anything like that. [25050] And have not had to do any setup, or pay special attention to it in any way. [25051] i'm not a big synth, so I can't really tell you
+[END R5756]
+
+[R5757 C 2026-07-14 parent=UNSPECIFIED speaker=20]
+BODY:
+[25052] I made my best music over 10 years ago completely with linux. [25053] DAW: Rosegarden; Synths: GeneralUser GS Fluidsynths; Percussion: Hydrogen; Midi controller: M-Audio Keystation 61 es. [25054] It really takes a lot of uncommon effort to produce music with linux. [25055] It helps if you're an electrical engineer with software development experience. [25056] However, I've decided that I get the best results if I have more control over everything. [25057] That's after trying GarageBand and Logic Pro on a Mac. [25058] Using linux for everything takes more time and effort but it's worth it for the result, IMHO. [25059] I am not a professional music person.
+[END R5757]
+
+[R5758 C 2026-07-18 parent=UNSPECIFIED speaker=21]
+BODY:
+[25060] Je suis musicien professionnel et j'utilise entièrement Linux que ce soit pour faire de la composition, écrire des partitions ou autres. [25061] Cela fait maintenant plus de 20 ans sans Windaube et c'est absolument sans regret. [25062] Pour ma part, Linux a l'avantage de proposer de multiples outils pour le travail artistique et ce, sans avoir besoin d'engager des sommes considérables en licences ou autres. [25063] On fait un don et c'est tout, voire parfois acheter une licence pour avoir accès à certaines fonctionnalités, mais c'est tout. [25064] J'ai fait l'acquisition d'un clavier maître que je branche à ma prise usb et c'est parti. [25065] Bien entendu, cela demande une bonne prise en main et un peu de temps pour lire et comprendre comment fonctionnent les divers outils gracieusement mis à ta disposition pour pouvoir commencer à travailler sérieusement. [25066] La courbe d'apprentissage est un peu abrupte, mais cela en vaut vraiment la peine. [25067] Pour ce qui est de l'ordinateur de base, je te conseillerais un ordi bien équipé en mémoires et beaucoup d'espace disque également, mais la mémoire vive est plus importante. [25068] Il existe des distributions spécifiques et déjà pré-réglées pour les applications musicales sous linux. [25069] Pour commencer, renseignes-toi ici : https://linuxmao.org/Accueil
+https://linuxmao.org/Accueil
+[END R5758]
+
+[R5759 C 2026-11-26 parent=UNSPECIFIED speaker=22]
+BODY:
+[25070] Ubuntu Studio its good think
+[END R5759]
+
+=== THREAD t3_1d37gjc | root=R6248 ===
+
+[R6248 P 2024-05-29 parent=- speaker=1]
+TITLE: [27325] Linux and Audio production? 
+BODY:
+[27326] This is really huge for me. [27327] And I think I am not alone.
+    
+      [27328] As I linux user myself (I use it for not that demanding tasks) I think that it is better and better for users that knows what they are doing. [27329] For minus I wouldtake that it is for most part an always online OS.
+    
+      [27330] But I am a music producer. [27331] And I think my group is somewhat neglected by linux as a whole. [27332] We have got updated audio drivers, but when I tried linux for my audio production needs, my experience just sucked.
+    
+      [27333] For plus is that we have that audio service, and native plugin format. [27334] But the standard is vst and au. [27335] We have limited support, and the only good DAW we have is Reaper.
+    
+      [27336] Thats my opinion. [27337] But maybe you can tell me, what's your experience with music production and linux? [27338] Ican takecriticism and advices - because maybe I need to optimize the OS and tailor it for my specific needs?
+    
+      [27339] I think if average Joe would be tired of Windows, the only option for him is Apple ecosystem.
+    
+      [27340] EDIT—————————————————————————————————————————————
+    
+      [27341] So much priceless information! [27342] Thank you guys, keep it coming! [27343] I'm using Reaper on Windows mainly because of my hard time getting everything to run smoothly on linux but I'm gonna do and try setup similar setup on linux. [27344] I though about trying mentioned distros, but at my heart I am a debian guy. [27345] I'd like to hear about more of your setups.
+[END R6248]
+
+[R6249 C 2024-05-29 parent=UNSPECIFIED speaker=2]
+BODY:
+[27346] Depending what music production you do. [27347] I use Ardour for audio multitracking / mixing and it is really good and stable these days. [27348] Don't do it professionally any longer, but still having fun with it from time to time.
+    
+      [27349] Linux has its own plugins formats (LADSPA, LV2, etc), but modern Linux DAWs support VST plugins as well. [27350] I don't know Reaper, but reading about it now and seems like it also supports VST
+    
+      [27351] My advise is - do not update OS (or at least audio components like jack / pipewire, etc) in the middle of an important projects. [27352] And choose a stable version of your distro.
+    
+      [27353] I don't think a modern Linux OS needs any extra optimization for audio. [27354] I used to use low-latency kernel specifically for that around 15 years ago. [27355] I still use low-latency these days, but not sure if this is needed any longer.
+    
+      [27356] Find the software you like (check if it's still a a live project) and just use it.
+    
+      [27357] I'm not sure what other type of audio software you are looking for. [27358] I think Ubuntu Studio still exists and it may be a good library of audio software available on Linux. [27359] Check what they include there and if you find something interesting - install it in your distro.
+[END R6249]
+
+[R6250 C 2024-05-29 parent=R6249 speaker=1]
+BODY:
+[27360] Yes, Reaper is ProTools but better and is cheap. [27361] Is founded and developed by the guy who developed Winamp and Shoutcast. [27362] It supports VST, CLAP DX, and LV2 plugins. [27363] I heard about using VST bridges and WINE for windows native VSTs on linux, but did not test that. [27364] I had always problems with alsa drivers and later pipewire.
+[END R6250]
+
+[R6251 C 2024-05-29 parent=R6250 speaker=3]
+BODY:
+[27365] I continue to use jack audio for all things linux audio. [27366] It can be a pain to get it configured right, but when you do it's solid. [27367] I would also recommend you Google "rtcqs", there's a python script out there that will check your system for a number of settings and tweaks to help with real time audio, and provide you links and information about how to fix them.
+[END R6251]
+
+[R6252 C 2024-05-29 parent=UNSPECIFIED speaker=4]
+BODY:
+[27368] I think if average Joe would be tired of Windows, the only option for him is Apple ecosystem.
+    
+    
+      [27369] Windows & Apple ecosystem mean paying lots of monies. [27370] How much money have you invested into Linux software? [27371] I don't understand your attitude: you want to get good software for free, and when it's not there you say that "your group is neglected by Linux as a whole"? [27372] Maybe "your group" hasn't sponsored open-source projects enough?
+[END R6252]
+
+[R6253 C 2024-05-29 parent=R6252 speaker=1]
+BODY:
+[27373] I think time is also valuable "currency".
+    
+      [27374] And I think if linux community want people to contribute and adopt linux, shouldnt they open themselves, help and I think offer also paid software so could both parties benefit? [27375] Reaper is not free, yet it is fairly popular. [27376] Ardour is another story, because it is open source and best OS DAW out there.
+    
+      [27377] What my other point is (from your citation): as I am linux adopter since 2007, I was using several distros. [27378] I think linux is still hard for average user. [27379] Even as today there are tons of problems with printer setup, as like audio setup for music production. [27380] Maybe that's why linux on desktop always have that 3% of marketshare.
+    
+      [27381] And I know linux could be viable option because, looking at Android and multum music apps for it (like FL Studio, Cubase, Caustic etc).
+[END R6253]
+
+[R6254 C 2024-05-29 parent=R6253 speaker=5]
+BODY:
+[27382] IMO Linux is easy for average user right now. [27383] Music production is a specialized use case. [27384] The only specialized use case Linux is really good is programming imo. [27385] Linux doesn't have adoption because more laptops don't come with it as default and because governments and educational institutions use windows.
+[END R6254]
+
+[R6415 C 2024-05-29 parent=R6254 speaker=1]
+BODY:
+[28221] I dunno. [28222] Last time I checked I had trouble setting up printer. [28223] I spend at least hour to set up CUPS service.
+[END R6415]
+
+[R6411 C 2024-05-30 parent=R6253 speaker=6]
+BODY:
+[28194] Those are not really linux issues, the issue is hardware manufactures for these printers or what ever do not feel the need to support linux or release linux drivers
+    
+      [28195] Also the linux community is not really one monolithic community , there are hundreds of distros focusing on their own things
+    
+      [28196] Linux is not a replacement for windows , linux is a unix clone, lots of people including my self really do not care if people switch from windows to linux thats not my goal as I really could care less what OS people use
+    
+      [28197] I use linux because its the best tool for me. [28198] Instead of "demanding" the linux community work on what you want, well become the change.
+    
+      [28199] Get together with people and write or help fund a audio project, even if you do not know how to code you could get involved with some project and write up bugs or feature request and throw money to help the developers write or improve it.
+[END R6411]
+
+[R6412 C 2024-05-29 parent=R6253 speaker=7]
+BODY:
+[28200] The Linux community as users are just users.  [28201] The community as developers are either volunteers working on what they personally feel like or corporate employees at companies like IBM and Canonical working on what enhances their corporate business model.
+    
+      [28202] As to being hard for the average user... [28203] That depends entirely on what the user is trying to do.  [28204] If the user is specifically trying to make Windows apps and stuff work on Linux or have niche interests involving less common (non average) setups then they'll have a hard time.  [28205] If they just wanna use the app store, browse the web, etc then it's easy as pie.  [28206] And I don't know what printer problems you're having but my printer was detected without issue.
+[END R6412]
+
+[R6255 C 2024-05-29 parent=UNSPECIFIED speaker=8]
+BODY:
+[27386] And I think my group is somewhat neglected by linux as a whole.
+    
+    
+      [27387] Hi! [27388] Linux user since 2003, and bedroom music maker/REAPER user since 2005.
+    
+      [27389] Linux isn't neglecting us, the folks making the software we rely on are. [27390] But you knew that already if you've ever had a valid vst license shit the bed on you for no reason.
+    
+      [27391] Linux is my main OS, and has been for two decades. [27392] Can I run REAPER on Linux? [27393] Absolutely! [27394] Natively, even! [27395] Does the JACK audio stack combined with my USB compliant interface put the latency of my windows machine to shame? [27396] You betcha. [27397] If I'm micing an amp and getting all of my sounds out of the box, will my Linux machine get the job done? [27398] Definitely.
+    
+      [27399] But when push comes to shove, when I have a project to complete or a song to put down where I have to rely on my vst library, my time is better spent using my windows box. [27400] Time is money, and the last time I messed with VST on Linux (approx 3 years ago) it was still translation layers (linvst, carla, etc) that worked in many instances, but not all. [27401] Great solution for some folks! [27402] But as much as I love getting under the hood in *nix, in this situation, I'll choose to keep the creative juices flowing smoothly every time.
+    
+      [27403] It's not the fault of Linux. [27404] It's the reality of a software niche that is already full of asinine software policies and shitty development practices courtesy of the VST plugin manufacturers.
+[END R6255]
+
+[R6256 C 2024-05-30 parent=R6255 speaker=9]
+BODY:
+[27405] Out of pure curiosity because I always love hearing stories from Linux audio professionals, have you found LADSPA or LV2 equivalents to your VST plugins?
+    
+      [27406] I only do basic podcasting stuff so its mostly voice and mic clean up and I find that LSP plugins are actually pretty functional for what I need to do. [27407] Curious about what you're using and what FOSS equivalents have come close.
+[END R6256]
+
+[R6257 C 2024-05-30 parent=R6256 speaker=8]
+BODY:
+[27408] Not particularly, but I could stand to look more into it. [27409] But again, that comes down to tinker vs be creative, and with music I always choose the latter.
+    
+      [27410] I play music semi professionally, but not produce. [27411] Bedroom producer, is more apt. [27412] For myself, with friends, or ideas for my bands. [27413] Professionally, I work in IT. [27414] And to be real, here. [27415] When my band records, it's usually on a Mac in someone else's studio with Logic.
+    
+      [27416] Truthfully, those stock reaper plugins can get a lot done for many people, they just don't have the eye candy or workflows many people are used to. [27417] So I'm sure there's non vst stuff out there for many of the big ones.
+    
+      [27418] Off the top of my head plugins from my default reaper project: Superior drummer, fab family, valhalla, pod farm, amplitube, and addictive keys.* I've got a pretty extensive library built up over the years, so even if I got my defaults running fine, I'm likely to add one I haven't used in a while to a project months down the line and hit a wall.
+    
+      [27419] *I actually did get most, if not all of these working with linvst when I tried a few years back. [27420] Ported my reaper setup over to my tumbleweed box but down the road I would find plug-ins I didn't use often that wouldn't work and it would slow down the creative process. [27421] So it was back to windows in the music room.
+[END R6257]
+
+[R6414 C 2024-05-30 parent=R6257 speaker=9]
+BODY:
+[28210] I totally get it. [28211] I used to do photography professionally and I was very used to the Lightroom + Photoshop workflow. [28212] Finally got fed up with Lightroom's slow performance and the monthly subscription fee so I decided to learn Darktable. [28213] It took me a long time to understand its intricacies because it really puts a lot of the math and light science front and center instead of hiding them behind intuitive sliders. [28214] I managed to port my headshot preset over to Darktable and was genuinely quite impressed with the results. [28215] I even delivered several photo sets to clients with entirely FOSS tools.
+    
+      [28216] However, I had a whole library of Lightroom presets that I had created over the years for various types of photography like landscape, street, night time, etc. [28217] and the idea of spending the time to port all of that over was a big hurdle. [28218] Because of that, I still occasionally pay for a month of Adobe CC just to get my now hobbyist photography done.
+    
+      [28219] Like, it's certainly possible for me to port everything over to Darktable, and I might get around to it eventually, but sometimes you're just entrenched in a certain workflow and don't yet have the motivation to completely adopt a new one.
+    
+      [28220] Thanks for explaining more about your setup btw!
+[END R6414]
+
+[R6258 C 2024-05-29 parent=UNSPECIFIED speaker=10]
+BODY:
+[27422] I don't know dude from all the creative areas music production seems to be the most supported on Linux, just look at all the awesome DAWs we have:
+    
+        
+      
+      [27423] Bitwig https://www.bitwig.com/
+    
+    
+      
+      [27424] Reaper https://www.reaper.fm/
+    
+    
+      
+      [27425] Tracktion Waveform https://www.tracktion.com/
+    
+    
+      
+      [27426] Zrythm https://www.zrythm.org/en/index.html
+    
+    
+      
+      [27427] Renoise https://www.renoise.com/
+    
+    
+      
+      [27428] Ardour https://ardour.org/
+    
+    
+      
+      [27429] LMMS https://lmms.io/
+    
+    
+      
+      [27430] Studio One https://www.presonus.com/en-US/studio-one.html
+    
+    
+      
+      [27431] We only have 1 professional DJ application: https://mixxx.org/ but after proper configuration it does the job second to none.
+    
+      [27432] For windows exclusive VST plug-ins you can run them with Yabridge: https://github.com/robbert-vdh/yabridge it has trouble with anti-piracy/authorisation measures NI and other companies use but what pro people do is to buy the license then use a cracked version with Yabridge and they have no problems.
+    
+      [27433] For Linux native plug-ins take a look at this list: https://www.reddit.com/r/linuxaudio/comments/wntpyd/linux_plugins_thread_2022/
+    
+      [27434] You also have a full virtual rack system commercial or community supported that has an immense number of effects, synths, instruments and the works:  https://vcvrack.com/Rack
+    
+      [27435] If that wasn't enough we now have the most advanced audio system API of any OS ever, it's called Pipewire: https://www.pipewire.org/ it basically allows you to connect any application as input or output to each other, the possibilities are endless but depending on your hardware and distro some people prefer to stay on ALSA+Pulseaudio+Jack while Pipewire matures.
+    
+      [27436] Granted, you need to set-up your audio workstation properly and this takes some time and effort but:
+    
+        
+      
+      [27437] If you are serious about audio production spending a week configuring your workstation is nothing compared to the years you are going to use it.
+    
+    
+      
+      [27438] Some will argue that for serious work Windows has a lot of quirks that need to be solved too, specially things related to latency and stability when having several external devices connected.
+    
+    
+      
+      [27439] Purpose built Linux distros like Ubuntu Studio, KX Studio, Av Linux and Fedora Jam come almost ready to start producing.
+    
+    
+      
+      [27440] Conclusion: as always things on gnu/linux give more work to set-up but I believe we are now very much at a good point for audio production, you can configure a stable linux distro once and never have to worry again for years.
+[27441] https://www.bitwig.com/
+https://www.reaper.fm/
+https://www.tracktion.com/
+https://www.zrythm.org/en/index.html
+https://www.renoise.com/
+https://ardour.org/
+https://lmms.io/
+https://www.presonus.com/en-US/studio-one.html
+https://mixxx.org/
+https://github.com/robbert-vdh/yabridge
+https://www.reddit.com/r/linuxaudio/comments/wntpyd/linux_plugins_thread_2022/
+https://vcvrack.com/Rack
+https://www.pipewire.org/
+[END R6258]
+
+[R6259 C 2025-02-05 parent=R6258 speaker=11]
+BODY:
+[27442] 8 months later, after struggling with windows 11  + Live 12 crashes, this post convinced me to format a hard drive and install Linux and Bitwig. [27443] I am jumping in.
+[END R6259]
+
+[R6421 C 2026-06-25 parent=R6259 speaker=12]
+BODY:
+[28237] How'd it go?
+[END R6421]
+
+[R6416 C 2025-11-16 parent=R6258 speaker=13]
+BODY:
+[28224] 1 year later, hoping to play around with digital audio production on linux using a free Akai MPK MIni (which is admittedly so ancient it's prettymuch completely unsupported on any platform). [28225] So far I've sunk hours into setup, installed lmms, ardour, yoshimi, qsynth, and only in yoshimi have I had any semblance of success in literally making any noise occur when I press buttons.
+    
+      [28226] My main dilemma is that IDK if I'm as few as 3 minutes away from CRACKING IT, and finally happening to choose the correct combo of hardware settings which allows me to noodle around with rich tactile soundboards and keys, simple looping controls, intuitive walkthroughs, etc.... [28227] or could sink another another 15+ hours blindly trying to configure something that fundamentally won't work, and I should just take a knee & boot to my windows install. [28228] And/or buy another MINI player (which feels like a copout but IDK, none of the software works).
+[END R6416]
+
+[R6260 C 2024-05-29 parent=UNSPECIFIED speaker=14]
+BODY:
+[27444] I’m not sure what’s a good DAW to you but we have some other options apart from REAPER. [27445] There’s Bitwig, Renoise and StudioOne too. [27446] With yabridge there’s a good way to use VSTs in Linux and there’s also the CLAP plugin format which works on Linux too.
+[END R6260]
+
+[R6261 C 2024-05-29 parent=UNSPECIFIED speaker=15]
+BODY:
+[27447] We have Bitwig too!
+[END R6261]
+
+[R6262 C 2024-05-29 parent=UNSPECIFIED speaker=16]
+BODY:
+[27448] Well yes audio production on Linux kinda sucks. [27449] Yes it is possible to make something out of your bedroom, but professional audio production is very annoying.
+    
+      [27450] Reaper is good enough even for industrial use and I have no complaint about it. [27451] So DAW is actually not an issue.
+    
+      [27452] The thing you will need to explicitly make sure is that your hardware is class compliant. [27453] Your audio interface, your midi controller, your keyboard, etc., anything that you run thru your USB port has to be class compliant. [27454] Otherwise, good luck finding a non-existing Linux driver.
+    
+      [27455] VSTs are a hit-and-miss. [27456] Yabridge can get you thru many common VSTs but if yours doesn't work there is usually no easy workarounds.
+    
+      [27457] Honestly, if you ever want to do things at a professional level, just use Mac for general production/performance and Windows for anything that requires computational power. [27458] Trying things on Linux is usually just a waste of time. [27459] You don't want to be halfway thru and suddenly find that something isn't working.
+[END R6262]
+
+[R6263 C 2024-05-29 parent=UNSPECIFIED speaker=17]
+BODY:
+[27460] Bitwig + LSP for native plugins + yabridge for Wine/Windows plugins works great!Then there is also the synth Vital which is >= Serum and runs natively.
+    
+      [27461] I use Pipewire and run Easyeffects for Room EQ, everything works like a charm
+[END R6263]
+
+[R6264 C 2024-05-29 parent=UNSPECIFIED speaker=18]
+BODY:
+[27462] Check out Ubuntu studio. [27463] It is specifically designed for audio/video production.
+    
+      [27464] All apps (Jack, Ardour, Carla, hydrogen, etc), are pre-installed and setup for best performance.
+[END R6264]
+
+[R6265 C 2024-05-29 parent=UNSPECIFIED speaker=19]
+BODY:
+[27465] Honestly if your only job is producing music then MacOS is the OS for you. [27466] It’s basically linux (Free BSD behind the scenes actually, most Linux users dont seem to know this) with low latency audio baked in to the OS with Core audio. [27467] Apple DESIGNED MacOS (OSX at the time) from the ground up to be good at audio. [27468] MacOS hands down is the best OS for audio production from a technical standpoint. [27469] Linux is #2 because you can also get it to act the same, with low latency audio baked in to the kernel with a few tweaks.
+    
+      [27470] That being said, Linux is amazing but it doesn’t hold your hand and you kinda have to figure it out for yourself. [27471] I am a long time music producer and engineer and I have a record deal and put out many records and mixed even more over the years. [27472] It was how I made my living for years but then I moved to IT and music and touring is a hobby that still makes me money overall. [27473] For making music and writing in a traditional sense, bitwig is probably your best bet, It’s made by ex ableton enginners and they wanted to go in a different direction. [27474] For me, my brain just works with Reason. [27475] I know it’s old school but it just works for me. [27476] But when I am working on my own music I like to write in one program and mix in an another, just to change my thinking. [27477] So I write in Reason and mix in Logic. [27478] It’s a pretty good workflow. [27479] But I have used every major DAW at length minus digital performer. [27480] Just never vibed with that one. [27481] I have made entire albums recorded in ardour and that thing works pretty great.
+    
+      [27482] Personally I love open source and Linux, and have for decades now. [27483] So I am trying to move to Bitwig with Reaper. [27484] I have been using Harrison mix bus for recording and mixing https://store.harrisonaudio.com/all-products/mixbus-10 and it’s based on Ardour and it is an AMAZING software. [27485] I am moving my entire live studio that I track drummers and bands in to Mixbus full stop. [27486] And I am using the Harrison plugins. [27487] The thing is a beast.
+    
+      [27488] Also Studio One is putting out a Linux version so I will look at that as well https://support.presonus.com/hc/en-us/articles/19214558269581-Linux-Getting-Started
+    
+      [27489] With Linux you will run in to issues where you can‘t get a plugin to work and you wont get any help. [27490] You are limited a bit by what audio interface you can use. [27491] If something breaks you are fixing it yourself. [27492] But it sure is cool to not have to pay Apple or Microsoft any money to use a computer. [27493] And Linux lets you change ANYTHING. [27494] It’s crazy flexible.
+    
+      [27495] My advice is the opposite of other people probably and that is to use only native stuff. [27496] Forget about wine. [27497] Producers need stability first and foremost. [27498] So go only native. [27499] Check out the C.L.A.P. [27500] Plugin format over VST/AU/RTAS etc, U-he already supports it as does audio thing https://www.audiothing.net (They are pretty innovative IMHO) and CLAP works on Linux/Mac/Windows all the same. [27501] It’s the plugin format of the future. [27502] Both Bitwig and Reaper supports it.
+    
+      [27503] I am also working on a huge live show production with a 80’s new wave tribute band that will play 500-1000 seat rooms and I am using reaper in Linux to power huge video screens behind the band and run the lights with midi etc. [27504] I can literally put Linux and reaper and all my files on a thumb drive AND BOOT OFF IT. [27505] And run the entire show that way in case a computer dies. [27506] Linux can really save the day for weird use case scenarios like that.
+    
+      [27507] So TL/DR is if you want to tweak and make an OS do ANYTHING you want Linux is for you. [27508] It’s amazing. [27509] If you want to get to work and not worry about technology and just make music, get a Mac.
+[27510] https://store.harrisonaudio.com/all-products/mixbus-10
+https://support.presonus.com/hc/en-us/articles/19214558269581-Linux-Getting-Started
+https://www.audiothing.net
+[END R6265]
+
+[R6266 C 2024-05-29 parent=UNSPECIFIED speaker=20]
+BODY:
+[27511] And I think my group is somewhat neglected by linux as a whole
+    
+    
+      [27512] That's not how it works. [27513] You aren't customers, but you can be contributors. [27514] If there is something missing, look for a way to contribute the missing features, either by directly implementing them or alternatively by sponsoring someone.
+    
+      [27515] Otherwise: Unless someone is interested in your need, you will stay "neglected". [27516] And I kind of dislike your use of this word. [27517] It implies that someone owes you...
+    
+      [27518] According to the Cambridge dictionary, this is the definition of neglect:
+    
+      
+      [27519] to not give enough care or attention to people or things that are your responsibility
+    
+    
+      [27520] Well, no one is responsible for providing audio production support for Linux. [27521] Nobody can neglect this.
+[27522] https://dictionary.cambridge.org/dictionary/english/neglect
+[END R6266]
+
+[R6267 C 2024-05-29 parent=UNSPECIFIED speaker=21]
+BODY:
+[27523] shameless plug, may I add ? [27524] :)
+    
+      [27525] Qtractor
+    
+      [27526] cheers
+[END R6267]
+
+[R6268 C 2024-05-29 parent=UNSPECIFIED speaker=22]
+BODY:
+[27527] But I am a music producer. [27528] And I think my group is somewhat neglected by linux as a whole.
+    
+    
+      [27529] I'm a producer too and I think that for the most part it's Linux that's neglected as a whole.
+    
+      [27530] For starters, there's a near-total lack of incentive among audio devs to support FOSS. [27531] The most popular plugin format you have mentioned - VST is licensed under Steinberg's abusive terms that go against the free software philosophy of Linux. [27532] Somehow audio developers still favor that over more reasonable formats. [27533] Nowadays you can't even make new VST2 host, if you haven't been granted VST2 SDK license back when they were available. [27534] So, the only people who can develop bridges for that on Linux are those who got that license. [27535] I've been saying that over and over and I'll say it again whenever there's an occasion to do so - fuck Steinberg, it's a company of lawyers.
+    
+      [27536] Same company licenses ASIO, which arguably has even worse license, no wonder, we never got that on Linux. [27537] And without ASIO on Linux, the incentive to port DAWs to it and write a completely new code for JACK/Pipewire or whatever else is even lower.
+    
+      [27538] Of course, you can make proprietary software for Linux too. [27539] Bitwig is a good example. [27540] However, I don't know of any professional audio interface manufacturer who would create Linux drivers, be it proprietary or free for their audio interfaces that would go beyond class-compliant mode.
+    
+      [27541] Even hardware seems to rely more and more on some software companion apps, often with no support for Linux.
+    
+      [27542] The music production world has some bad apples that infected the whole thing imo. [27543] We probably won't get the most popular music production software on Linux because it's too entangled in shady licensing and anti-consumer practices.
+[END R6268]
+
+[R6269 C 2024-05-29 parent=UNSPECIFIED speaker=23]
+BODY:
+[27544] i agree, pulseaudio was constantly cracking, pissed me off.    [27545] servers do not need audio, i understand /s
+    
+      [27546] but pipewire + qpwgraph + yabridge + reaper works fine for me, also chowtape, dexed, TAL, dragonfly have great native VSTs
+[END R6269]
+
+[R6270 C 2024-05-29 parent=UNSPECIFIED speaker=24]
+BODY:
+[27547] Have you taken a look over in r/linuxaudioIt is not specific to Music Production, but there are all sorts of Music discussions over there.
+[27548] /r/linuxaudio/
+[END R6270]
+
+[R6413 C 2024-05-30 parent=MISSING:t1_l66cq0q speaker=9]
+BODY:
+[28207] Works ootb, no latency issues.
+    
+    
+      [28208] You should at least configure pipewire-jack to use a smaller buffer than 1024 though. [28209] I find the default 1024 to be a bit too slow if I need to monitor my own voice.
+[END R6413]
+
+[R6417 C 2024-05-29 parent=UNSPECIFIED speaker=25]
+BODY:
+[28229] First thing I would make sure is using Pipewire for audio on your system. [28230] Then you might want to look into applications like Carla which works over a JACK bridge.
+[28231] https://kx.studio/Applications:Carla
+[END R6417]
+
+[R6418 C 2024-05-30 parent=UNSPECIFIED speaker=26]
+BODY:
+[28232] btw airwindows is a code wizard that makes sick plugins natively for linux. [28233] They have a learning curve as the guy is a programmer and doesn't make GUIs, but there's pretty much everything you could want
+    
+      [28234] https://www.airwindows.com/
+https://www.airwindows.com/
+[END R6418]
+
+[R6419 C 2024-05-31 parent=UNSPECIFIED speaker=27]
+BODY:
+[28235] I still using Ableton Live on WINE, because LMMS definitely its not for me
+[END R6419]
+
+[R6420 C 2024-05-31 parent=UNSPECIFIED speaker=28]
+BODY:
+[28236] wine+fl
+[END R6420]
+
+[R6495 C 2024-05-29 parent=UNSPECIFIED speaker=29]
+BODY:
+[28557] If you're new to audio production, Linux should work fine. [28558] However, for those who have spend hundreds or thousands on VST software, you'll have to live with the fact that many of the tools you're used to using won't have Linux native versions and thus you'll be forced to try to make them work through compatibility layers, which may or may not work and even if it works, may take a lot of time and technical knowledge, or to find new tools that work natively on Linux. [28559] Generally it's still instruments with crappy copy protection schemes that are hardest to "install" on Linux.
+    
+      [28560] As far as software goes, there are now good DAWs for Linux (Reaper, Studio One, Bitwig), good synths (Surge XT, U-He synths, etc.) and good effects as well. [28561] You might have some issues finding good orchestral instruments or sampled instruments though, as there's nothing as powerful as Kontact for Linux. [28562] I don't use external hardware except for a MIDI keyboard, so I can't advise you in this area, but I've also seen complaints that some hardware isn't compatible with Linux due to requiring special Windows or Mac only software.
+[END R6495]
+
+[R6496 C 2024-05-29 parent=UNSPECIFIED speaker=30]
+BODY:
+[28563] Reaper is the only good DAW. [28564] You need Yabridge for plugins and you must install it from GitHub, not your package manager.
+[END R6496]
+
+=== THREAD t3_zqzv3p | root=MISSING ===
+
+[R6366 C 2022-12-20 parent=UNSPECIFIED speaker=1]
+BODY:
+[27900] Recording and mastering, making money with it, but not full time.I  use ardour for recording, Mixbus 32C and plugins (commercial and free) for mixing, or an analog desk/hardware. [27901] I master in ardour using only free software and hardware.
+    
+      [27902] I only have RME interfaces/soundcards: Babyface pro, HDSPe AES, MADIface with ExpressCard. [27903] I did some live recording using my SSL converters and some external preamps.
+    
+      [27904] I used mainly jack as an audio backend, but I just switched to Pipewire for mastering and some light recording sessions. [27905] So far so good.I can't really compare to other setups as I started music production directly with linux, and though I sometimes use Win or Mac if I record in a studio with a non linux compatible soundcard, they never were my main platforms.
+    
+      [27906] I have a full rack of API 500 series hardware and some external compressors and EQ. [27907] I also us a full fledged studio with every hardware you could ever dream of, but I mainly mix in the box when working from home.
+[END R6366]
+
+[R6367 C 2022-12-20 parent=R6366 speaker=2]
+BODY:
+[27908] Hey! [27909] I was looking to upgrade to something similar to your setup. [27910] I've had two daisy chained Echo Audiofire 12s for ages, but RME has always been a draw and I was looking at their gear, wondering how it's all set up and how it works with Linux. [27911] If you could bear it, could you give a simple overview of how your soundcard / remote stuff is connected and what models it is? [27912] How do you get from analog into something like the HDSPe AES? [27913] Very thankful for anything you can tell me.
+[END R6367]
+
+[R6368 C 2022-12-21 parent=R6367 speaker=1]
+BODY:
+[27914] I have 2 setups:
+    
+      [27915] 1 Desktop with the HDSPe AES. [27916] My converters are an SSL Alpha Link MADI SX that I can either connect over MADI or AES. [27917] This isn't Linux specific. [27918] I have an audient ASP 008 preamp unit, and quite some API 500/51X stuff, as well as other hardware. [27919] Most of it is DIY (SKNOTE Leso, Studer EQ, tube preamps etc.).The SSL converters are connected to the AES card with custom dB25 cables as the pinout is different between RME and SSL. [27920] It's a hassle to solder, but well, I needed to do it, so I did it.
+    
+      [27921] I run Ubuntu 22.04 and jack with qjackctl. [27922] I do low-latency monitoring using hdspmixer, a special RME mixer for linux.
+    
+      [27923] Setup 2 is a laptop, running the Babyface Pro and Pipewire. [27924] Nothing really fancy here as it "just works".
+[END R6368]
+
+[R6369 C 2022-12-20 parent=UNSPECIFIED speaker=3]
+BODY:
+[27925] I am an IT professional as well as a semi-professional engineer and producer.  [27926] I develop in Linux, and have a clear handle on Windows and Mac environments.
+    
+      [27927] I must say I am pleasantly surprised at the breadth and maturity of the Linux options now available.  [27928] I would not hesitate to go full-on Ardour, as well as Reaper, alongside my Logic Pro Mac workstation and Cakewalk and PT-teaser for the PC.
+    
+      [27929] More than that, I'm hella impressed with JACK across ALL platforms, and Pipewire from within Linux.  [27930] Indeed, it's impressive how you can leverage JACK to bring legacy hardware out of the cobwebs and back into productive use - I scored a Presonus Firepod 10x10 for peanuts, connected it to my PC (using drivers installed with the appropriate Windows compatibility flags), then routed all 10 inputs to my Mac to sit alongside my Focusrite 18x8.  [27931] Logic Pro sees all 28 ins and 18 outs!
+    
+      [27932] (In fact the only problem I encountered was with firewire on my newer motherboard - of all things, a BIOS update fixed the Windows performance problems.  [27933] Ironically, the firewire problems were not present when I booted Linux on this machine, even before the BIOS update!)
+    
+      [27934] P.S. [27935] With 28 inputs, I can now transfer hours of 2" 24 track analog tape.  [27936] I just need a machine, LOL!
+[END R6369]
+
+[R6370 C 2022-12-21 parent=UNSPECIFIED speaker=4]
+BODY:
+[27937] I would suggest, if you haven't already, you join unfa's server on Discord: https://discord.gg/ShHtbEr
+    
+      [27938] We are a growing community of Linux Audio FOSS users. [27939] The developer of Ardour hangs out there in the Ardour Channel. [27940] The developer of the upcoming Zrythm hangs out there. [27941] The developer of Yabridge (software that allows you to run windows vst's in Linux) hangs out there. [27942] unfa himself is developing a Linux game called liblast there.
+    
+      [27943] It's a great and active community where you can get any and all Linux Audio questions answered.
+[27944] https://discord.gg/ShHtbEr
+[END R6370]
+
+[R6371 C 2022-12-21 parent=UNSPECIFIED speaker=5]
+BODY:
+[27945] I'm a professional musician / producer. [27946] Switched to linux from OSX and Logic 10 years ago.
+    
+      [27947] I use mostly Mixbus32C (sometimes Ardour) and occasionally Reaper for a few things (there are a lot of good scripts and tools for many missing plugins in the Linux ecosystem, eg a vocaligne tool). [27948] Also Musescore for when I'm writing arrangements for the clients.
+    
+      [27949] Plugins wise, a good blend of proprietary and open-source : U-he, X42, LSP, Pianoteq, Drumgizmo, Aupburn Sound, Audio Assault, etc. [27950] The list goes on.
+    
+      [27951] On the gear side, I decided to go with the X32 a few years ago because it's fully integrated (class compliant and the official app to control it as well as MixingStation both works on Linux natively). [27952] I also use the X32 when I'm mixing live (concert, conference and hybrid events). [27953] I consider it a good semi-long-term solution but am looking at switching to AES67 when possible but the X32 has been very flexible in the studio so far (expandable IOs, routing, cue mixes, DAW control). [27954] I was afraid clients would feel weird about a behringer mixer but in the end, all they see is the big live room (50m²+), the nice mics (Neumann, Royer, etc) and preamps (summit, ssl, neve) and the cool backline (vintage Fender, Marshall, Rhodes, etc).
+    
+      [27955] Being one of the only pro working with open source in my area (Burssels) has proved to be a good buisness niche for me as I have been hired a few times to give workshops subsidized by the EU. [27956] Also, the occasional clients who switches to Ardour so he can get the sessions files, that's a plus for them.
+    
+      [27957] All in all, I'm glad I'm on Linux and have never looked back. [27958] It just works for me.
+[END R6371]
+
+[R6372 C 2025-06-03 parent=R6371 speaker=6]
+BODY:
+[27959] Hello,
+    
+      [27960] Reviving an old one here but such great info.
+    
+      [27961] For straight audio recording and being able to manipulate, or at least, clean up audio recordings (background static et cetera) specifically voice, would Mixbus32c or Reaper or Ardour be better with specific plugins?
+[END R6372]
+
+[R6373 C 2022-12-21 parent=UNSPECIFIED speaker=7]
+BODY:
+[27962] Only amateur, but been around the stuff a long time. [27963] Apple gear is nice but so closed, and costs an arm and a leg just to look shiny. [27964] MS Windows is unreliable, crashy. [27965] It is only fairly recently that Linux setups have become properly user-friendly. [27966] But they are, and once set up, pretty solid. [27967] Reaper is really good.
+[END R6373]
+
+[R6374 C 2022-12-21 parent=UNSPECIFIED speaker=8]
+BODY:
+[27968] Everything in the studio is running Debian Linux. [27969] Recording & live streaming podcasts plus the occasional game stream.
+    
+      [27970] The DAW is running Reaper with a RME AIO Pro and connects to the streaming server & cos-host PCs using netjack2.
+    
+      [27971] Using a mix of Reaper, LSP, and ACM plugins along with an Aphex 301 + Orban 526 for the live stream.
+    
+      [27972] Linux is a reliable operating system for live production but if you're coming from mac/win with no previous experience the learning curve is going to be steep.
+[END R6374]
+
+[R6375 C 2022-12-20 parent=UNSPECIFIED speaker=9]
+BODY:
+[27973] live DJ`ing... [27974] novation audio4dj card, 4 outputs configured as two decks in mixxx, mixing it on an analog mixer. [27975] midi controller for controlling it.  [27976] is working rock solid never let me down during a set. [27977] all running on Jack setup.
+[END R6375]
+
+[R6376 C 2022-12-28 parent=R6375 speaker=10]
+BODY:
+[27978] I've been writing some DJ software for JACK. [27979] I'd be interested what you think of it(?). [27980] It gets about 1.33ms latency at 96khz for my mixer. [27981] Some pretty rough and ready old school delay, reverb, LPF, looper, beat repeat, wah, and a random dub siren button).
+    
+      [27982] I've got the one deck demo, free at rechade.gumroad.com. [27983] Let me know if you're interested, I'll shoot you the 2 deck version I mess about on. [27984] I meant it to be a skratch DJ teaching tool for TTM notation but you can mix on it as well.
+    
+      [27985] I made it to run on raspi so you can run 2 decks on a raspberry pi 400 2Gb RAM. [27986] One of the 4 cores gets to about 80% CPU (for graphics).
+    
+      [27987] I've got an Arch boot and it runs fine with wayland and pipewire as well. [27988] No setup, no install, just different target executables in the downloads if you're interested (ARM64 / AMD64 - I run the same AMD file on ubuntu and arch)
+[END R6376]
+
+[R6377 C 2022-12-20 parent=UNSPECIFIED speaker=11]
+BODY:
+[27989] I'm an amateur audio hack, but I program for a living and have been using Linux every day for like 30 years now.
+    
+      [27990] I think that the choice about whether to take the Linux route really depends on how comfortable you are with troubleshooting problems related to running software on Linux. [27991] When I transitioned from home recording on analog stuff to a DAW, there just wasn't any interface support in Linux, so I did everything in Windows with stuff like Tracktion or Cubase before finally switching to Reaper (I'll never change again). [27992] A year or so ago I had switched to Pipewire on the Linux box I use for work and needed to do some voiceover work for a class I was teaching at my job, so I thought I'd give Reaper on Linux using Pipewire a try.
+    
+      [27993] The results were fantastic, but there were definitely some hiccups along the way. [27994] I was able to fix that stuff myself since I spend hours every day fixing problems on Linux boxes, but I think that some of those issues would have been pretty tough to fix for someone who didn't have that experience. [27995] Not that I'm some badass, but its just what I do for a living so I know it.
+    
+      [27996] So my advice as a Linux professional but audio amateur is that you should expect to run into some obstacles that may be tough to solve if you try to make the transition today. [27997] If you enjoy that kind of struggle, you will probably enjoy making the switch. [27998] If you hate computer problems and just want stuff to work, I'd stick with Windows or OSX. [27999] As the Linux distros all transition to pipewire and the plugin story starts to get better, I suspect maybe 2-3 years from now it'll start to become a pretty practical choice.
+[END R6377]
+
+[R6378 C 2022-12-21 parent=UNSPECIFIED speaker=12]
+BODY:
+[28000] There's also https://linuxmusicians.com/
+https://linuxmusicians.com/
+[END R6378]
+
+[R6379 C 2022-12-22 parent=UNSPECIFIED speaker=13]
+BODY:
+[28001] I'm IT professional (software development) developing solely on Linux since many years (embedded automotive software) as well as a semi-professional musician and linux audio enthusiast since more than 15 years. [28002] I have experience with a  wide range of hardware I own or owned.
+    
+      [28003] As a start I recommend looking at linuxaudio.org:https://linuxaudio.org/resources.htmlLinux Audio community always was very active and did make one of the most professional conferences I'm aware of in the Linux community (incl. [28004] live video streaming around the world) up until Covid pandemic (afterwards only one virtual conference was made). [28005] The number of available software and possibilities is overwhelming. [28006] The Audio software is made up of a very modular software environment, even though there are several bigger programs like the already mentioned Ardour. [28007] Everything resolved around jack audio server (that is used to connect the software pieces together be it midi or audio).
+    
+      [28008] Personally I used mainly a midi keyboard and very few controllers apart from several external audio cards (settled down in the end with USB based card) for better quality. [28009] I always research how well hardware work on Linux before buying a new one. [28010] You can go buy blindly any midi controller / keyboard and most USB Audio as long as they follow standards. [28011] Since many years I had no problems connecting USB interfaces from multi effect devices (I had three different ones).
+    
+      [28012] As distribution I use Ubuntu Linux Studio, recently updated to 22.04 (which was more difficult than I would have expected). [28013] I recommend doing a new installation instead of update because of the many changes on system level.
+    
+      [28014] If you need Windows software for VI (VST or Samplers), I recommend to use software for managing multiple wine prefixes. [28015] This way you can setup ideal environment for each software (if you use multiple ones) and try out if one wine environment fits or if you need to adjust the environment. [28016] I use phoenicis ( https://github.com/PhoenicisOrg/phoenicis ).
+[28017] https://linuxaudio.org/resources.html
+https://github.com/PhoenicisOrg/phoenicis
+[END R6379]
+
+[R6380 C 2025-03-17 parent=UNSPECIFIED speaker=14]
+BODY:
+[28018] I use Ardour, Vitalium, Surge XT, Cardinal and other FOSS plug-ins for game SFX production professionally from time to time.
+    
+      [28019] I could link you to some games on Steam that use my work, but don't want to spam.
+[END R6380]
+
+[R6381 C 2022-12-29 parent=UNSPECIFIED speaker=15]
+BODY:
+[28020] Not an amateur (used to be a sound engineer 15 years ago for some time), but neither a pro. [28021] Anyway, my 2 cents:
+    
+        
+      
+      [28022] Recording: Linux is great for recording stuff, hardware requirements are pretty low, and there are out-of-the-box drivers for some old, but great hardware (like M-Audio Delta, good luck to find ones for modern Windows versions).
+    
+    
+      
+      [28023] Effects/Instruments: if you want a "plug and play" preset-based solution, like "make the guitar sound like Band X on track Y from the album Z" - Linux is most likely not for you (well, there's Wine and emulation wrappers, but IMO it's still not as robust as the native stuff). [28024] Most popular plugin makers just don't support Linux (hello, NI!). [28025] But if you know what the words like LFO, Envelope, Q, bandwidth, and other low-level setting mean, and you're ok with tuning things manually - probably you'll be fine with it, there are great plugins almost for everything, the choice is pretty limited though.
+    
+    
+      
+      [28026] Given those, Linux is great for recording live music, so if your main goal is to record live bands (the real live bands, not slicing/sampling/based ones), and you have some experience in working with hardware based solutions - I see no reasons not to try.
+    
+    
+      
+      [28027] Experimental electronic music? [28028] Sure, why not, the problem is in this case most musicians are already capable of making music themselves.
+    
+    
+      
+      [28029] Popular stuff: if sound engineering is your bread and butter, I wouldn't do that if I were you.
+[END R6381]
+
+[R6382 C 2022-12-21 parent=UNSPECIFIED speaker=16]
+BODY:
+[28030] Part of being professional is respecting people's time.  [28031] Linux doesn't quite do that.  [28032] There's so LITTLE "it just works" going on in Linux, that i would call all the extra effort involved to be not professional.
+[END R6382]
+
+[R6383 C 2022-12-21 parent=R6382 speaker=17]
+BODY:
+[28033] What? [28034] Just bung on Ubuntu studio and it is all set up ready to go. [28035] It just works.
+[END R6383]
+
+[R6384 C 2022-12-22 parent=R6383 speaker=16]
+BODY:
+[28036] for you.  [28037] for other's sometimes.  [28038] and then sometimes updates break things.  [28039] repeatedly.
+    
+      [28040] i've used studio distro.  [28041] can it work sometimes?  [28042] Sure.  [28043] Is it PROFESSIONAL grade -- hell no.  [28044] If you're in the middle of a $50,000 session, and something goes wrong, just try to call up Ubuntu and get help from someone to save your session.
+    
+      [28045] Good luck with that.
+    
+      [28046] It's not even 'professional' to put your clients at risk of that.
+[END R6384]
+
+[R6492 C 2022-12-22 parent=R6384 speaker=17]
+BODY:
+[28547] Try calling up Microsoft in the middle of a session due to a forced update screwed you over.
+[END R6492]
+
+=== THREAD t3_1phmxwf | root=R5839 ===
+
+[R5839 P 2025-12-08 parent=- speaker=1]
+TITLE: [25426] What are some good beginner audio interfaces that are plug and play with Linux?
+BODY:
+[25427] I'm would like to get an audio interface, though I'm using Fedora 43, and I'm not quite sure what are some good audio interfaces that are plug and play with Linux. [25428] Have any recommendation for under $50? [25429] I'm also not opposed to getting an older used audio interface if that helps.
+    
+      [25430] Thanks in advance
+[END R5839]
+
+[R5840 C 2025-12-08 parent=UNSPECIFIED speaker=2]
+BODY:
+[25431] Everybody just gets a focusrite Scarlet 2i2
+[END R5840]
+
+[R5841 C 2025-12-08 parent=R5840 speaker=1]
+BODY:
+[25432] I've heard they are pretty good, though I've also heard that you do need to configure some stuff with them to get them running properly on linux. [25433] I'm not opposed to it, though I was wondering if there is anything that is 100% plug and play for a decent price.
+[END R5841]
+
+[R5842 C 2025-12-08 parent=R5841 speaker=2]
+BODY:
+[25434] I think mine is an mk2, I never had to do any configuring to make it work.
+[END R5842]
+
+[R5843 C 2025-12-09 parent=UNSPECIFIED speaker=3]
+BODY:
+[25435] Behringer UPhoria is nice, I used one for awhile. [25436] Everyone loves the Scarlet.
+    
+      [25437] There's plenty under $50, just look for USB Compliant, and you should be good.
+[END R5843]

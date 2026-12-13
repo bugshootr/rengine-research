@@ -1,0 +1,624 @@
+
+=== THREAD t3_1x0xksm | root=R6989 ===
+
+[R6989 P 2026-10-08 parent=- speaker=1]
+TITLE: [30595] OneDrive Sync client and student accounts
+BODY:
+[30596] Just curious, how is everyone preventing their internet connections getting hammered for 20 minutes solid at the beginning of every lesson?
+    
+      [30597] The obvious answer is to not let them use it, but what method? [30598] Uninstall/Applocker/Add the exe to non allowed/GPO?
+    
+      [30599] Having it enabled is finally catching up with our internet connection and it's starting to hurt.
+[END R6989]
+
+[R6990 C 2026-10-11 parent=UNSPECIFIED speaker=2]
+BODY:
+[30600] You 100% want students to be using OneDrive to save their work.
+    
+      [30601] Are you trying to install any applications via GPO or have scripts that run on user logon as I am very doubtful this is a OneDrive issue.
+[END R6990]
+
+[R6991 C 2026-10-09 parent=UNSPECIFIED speaker=3]
+BODY:
+[30602] I think there is still allot of information gathering yet to do.
+    
+      [30603] Is there proxy involved, if not that many devices and that small of pipe it would definitely help.
+    
+      [30604] What kind of devices? [30605] I'm dealing with 1:1 apple devices Mac/ipads and 40% of ofour bandwidth is apple services, ie updates os and vpp. [30606] So we are getting Mac minis and using as apple caching servers.
+    
+      [30607] Also, is there additional services going of this pipe, like website traffic or backups?
+    
+      [30608] More info please :)
+[END R6991]
+
+[R6992 C 2026-10-08 parent=UNSPECIFIED speaker=4]
+BODY:
+[30609] You can throttle the amount of bandwidth available to the client through policy
+[END R6992]
+
+[R6993 C 2026-10-08 parent=UNSPECIFIED speaker=5]
+BODY:
+[30610] You narrowed down the bandwidth consumption to the exact process?   [30611] We never really have this issue.  [30612] Usually, it’s updates that are hungry.
+[END R6993]
+
+[R6994 C 2026-10-08 parent=R6993 speaker=1]
+BODY:
+[30613] I'm in the process of narrowing down, this is the current target.
+[END R6994]
+
+[R6995 C 2026-10-08 parent=UNSPECIFIED speaker=6]
+BODY:
+[30614] Files on demand configured? [30615] We have around 8k windows devices and our average bandwidth used throughout the day is between 3-4 gigs
+[END R6995]
+
+[R6996 C 2026-10-08 parent=R6995 speaker=1]
+BODY:
+[30616] Can confirm. [30617] Files on demand is enabled.
+    
+      [30618] I've got around 1,200 windows devices, 2 x 1GB connections load balanced, the one connection is pinned at 100%.
+    
+      [30619] Did a test after school today, logged in a test user on around 100 devices, bandwidth shot up to around 500mb/s for around 15 minutes.
+[END R6996]
+
+[R6997 C 2026-10-08 parent=R6996 speaker=7]
+BODY:
+[30620] 2 Gbps (2000 Mbps) internet bandwidth / 1200 devices = ~1.6 Mbps per user.  [30621] That's optimistically assuming those 1200 windows devices are the ONLY devices on your network, each user gets less than a slow DSL connection from the mid 2000s.
+    
+      [30622] If we assume those 1,200 Windows devices are staff and you have 10+ times that many Chromebooks or iPads on your network for students, now we are looking at each user on average having closer to a 1990s dial up connection.
+    
+      [30623] If you are using Microsoft 365 and cloud storage, or Google Workspace, get with the times.  [30624] Get a 10 gig connection.
+    
+      [30625] Or, if you can't increase your bandwidth, block the OneDrive client in AppLocker or strip it out of your golden image, and run file servers and folder redirection.  [30626] If you're going to have early 2000s bandwidth, you gotta play the early 2000s way.
+[END R6997]
+
+[R7057 C 2026-10-08 parent=R6997 speaker=1]
+BODY:
+[30892] Absolutely, couldn't agree more on this. [30893] Mostly entirely Windows based, 600 Chromebooks on top!
+    
+      [30894] It's not a lot of bandwidth when divided equally I know, sadly this argument doesn't go down well, even when put into the "imagine a 5 lane motorway trying to go down a dirt path" analogy.
+    
+      [30895] I am in the process of getting a quote for a bigger pipe, but that's going to be a long process unfortunately. [30896] So I'm trying everything to conserve bandwidth
+[END R7057]
+
+[R6998 C 2026-10-08 parent=R6996 speaker=6]
+BODY:
+[30627] You may want to do some more bandwidth utilization  investigation on your firewall to see what traffic is actually being used and also your load balancing configuration because one pipe being maxed while the other isn’t is strange.
+    
+      [30628] You should also verify your delivery optimization configuration is correct too as updates are usually what does it.
+    
+      [30629] Files on demand and OneDrive shouldn’t be the culprit as it’s just downloading placeholders not the full files
+[END R6998]
+
+[R7054 C 2026-10-08 parent=R6998 speaker=1]
+BODY:
+[30881] I've had the firewall vendor connect in today and they've confirmed that the load balancing rules are correct and should be an even split. [30882] I thought it was strange too.
+    
+      [30883] Delivery optimisation is configured to group mode same local peer, I can confirm that's working properly.
+    
+      [30884] After another comment regarding Edge, went to have a look at what I have there, I have an ADR in place through SCCM that handles the edge updates on a schedule. [30885] But the settings in edge://policy didn't have anything configured under updates. [30886] Some googling hints at disabling edge updates via policy and letting SCCM do them.
+    
+      [30887] Onedrive shouldn't be the culprit, but the logs and behaviour patterns are putting it up there as a contender. [30888] Just want to make sure I get the settings right on this one to at least rule it out.
+[END R7054]
+
+=== THREAD t3_rqobxv | root=R6768 ===
+
+[R6768 P 2021-12-28 parent=- speaker=1]
+TITLE: [29642] Work Advice for One Drive
+BODY:
+[29643] Hello, long story short, most of my files including previous files before I came on, months ago from my work lab top are synced to One Drive (which is already overflowing now), I also understand that One Drive deletes files (but so far, I've been able to get stuff from File History from another email I logged into). [29644] My boss isn't a fan of putting everything on Cloud, what can I do to remediate this because it seems like we are enmeshed and are losing files (when I log into I only see more recent stuff like when I am here). [29645] I could be inflate things though.
+    
+      [29646] All in all, how do I redirect things to the labtop hardrive and not depend on One Drive?
+[END R6768]
+
+[R6769 C 2021-12-28 parent=UNSPECIFIED speaker=2]
+BODY:
+[29647] I would:
+    
+        
+      
+      [29648] Set all files to 'always keep on device'.
+    
+    
+      
+      [29649] Let that download all files locally.
+    
+    
+      
+      [29650] Make a backup of the full set of OD files on USB drive or other media.
+    
+    
+      
+      [29651] Delink OneDrive from the computer.
+    
+    
+      
+      [29652] Move the backup copies wherever you need them on local drive.
+    
+    
+      
+      [29653] Only snag could be if your OneDrive library is larger than the hard disk of your computer.
+[END R6769]
+
+[R6770 C 2021-12-28 parent=R6769 speaker=1]
+BODY:
+[29654] Thank you, regarding the "Always keep on drive" I unclicked the last checkbox on the bottom of settings in the "On Demand" box that says "Save and download files as you use them" and I believe the delinked from Office Accounts as well.
+    
+      [29655] If you don't mind getting into nitty gritty with me. [29656] How do I migrate my an entire cache of files into my hard drive even though it's already "on file" if you get me? [29657] The other challenge is what to do on old files (so far, file history seems to bring them up).
+[END R6770]
+
+[R6771 C 2021-12-28 parent=R6770 speaker=1]
+BODY:
+[29658] Okay I look stuck, because it seems like I need One Drive or the Microsfot email to access old files; if I unsync, I can stop future files from ending up in One Drive, but it seems like I'd risk access to older files (which I don't think I find on IOne Drive itself and even if I could, don't really know how to migrate into hard drive itself).
+[END R6771]
+
+[R6841 C 2021-12-28 parent=R6771 speaker=2]
+BODY:
+[30049] Re comment #2: It sounds like you have emails that may have attachments stored in OneDrive. [30050] That shouldn't pose a problem for this case. [30051] Your OD files are all still in the service, and emails can still fetch their attachments.
+    
+      [30052] Re your first comment: I'm not totally sure what happens when you unlink OD from the computer. [30053] It will either leave all the files 'as they were', or it'll remove them. [30054] If they are removed on the unlink, then use the backup snapshot. [30055] If they aren't removed, then no problem. [30056] You have your files and they are unlinked at that point.
+[END R6841]
+
+=== THREAD t3_1wbw6d9 | root=R7006 ===
+
+[R7006 P 2026-09-09 parent=- speaker=1]
+TITLE: [30646] Has anyone here gotten Microsoft OneNote (with cloud sync) working on WINE or another similar platform?
+BODY:
+[30647] This is the one thing that is preventing me to moving to Linux - I use OneNote for everything, and I do not like the alternatives.
+[END R7006]
+
+[R7007 C 2026-09-09 parent=UNSPECIFIED speaker=2]
+BODY:
+[30648] I just use the web version (installed as a PWA).
+[END R7007]
+
+[R7008 C 2026-09-09 parent=R7007 speaker=1]
+BODY:
+[30649] The web version is so bad though...
+[END R7008]
+
+[R7009 C 2026-09-09 parent=R7008 speaker=3]
+BODY:
+[30650] Unfortunately I think this is the only option.
+[END R7009]
+
+[R7010 C 2026-09-09 parent=UNSPECIFIED speaker=4]
+BODY:
+[30651] No.
+[END R7010]
+
+[R7011 C 2026-09-09 parent=R7010 speaker=1]
+BODY:
+[30652] Have you attempted?
+[END R7011]
+
+[R7012 C 2026-09-09 parent=UNSPECIFIED speaker=5]
+BODY:
+[30653] What do you use it for?
+[END R7012]
+
+[R7013 C 2026-09-13 parent=UNSPECIFIED speaker=6]
+BODY:
+[30654] I have had OneNote 2010 working through Wine. [30655] It worked well.
+    
+      [30656] It's been a while since I used it though, and I don't think I tried using it with OneDrive (Microsoft cloud sync).
+    
+      [30657] However, there's nothing stopping you from using another sync provider with OneNote files. [30658] SyncThing is a great local option. [30659] But there is also Dropbox and Google Drive and other options known to work on Linux.
+[END R7013]
+
+[R7014 C 2026-09-18 parent=UNSPECIFIED speaker=7]
+BODY:
+[30660] Replying to save this conversation. [30661] I also am just waiting for a OneNote alternative with automatic handwritten notes indexing to appear before I switch to Linux full-time. [30662] The web version of OneNote is missing some features including handwritten notes indexing. [30663] :(
+[END R7014]
+
+=== THREAD t3_pr0ear | root=R7560 ===
+
+[R7560 P 2021-09-19 parent=- speaker=1]
+TITLE: [32716] Looking for a USB fingerprint scanner
+BODY:
+[32717] I've looked at some on amazon and the reviews all seem mixed with the majority denying compatibility.
+    
+      [32718] What I'm looking for is something flat and preferably one I could swipe my finger across.
+    
+      [32719] Ideally I'd have one on the pass-through port on the back of my keyboard.
+    
+      [32720] While I'm at it, I also have an HP Elite X2 612 G2 with a built-in scanner that fprint can't detect if anyone knows what I might need for that.
+[END R7560]
+
+[R7561 C 2021-09-19 parent=MISSING:t1_hdgc599 speaker=1]
+BODY:
+[32721] I was looking at that one yesterday.
+    
+      [32722] The only ones saying it 'should' work in Linux were Windows users with reviews from Linux users saying it doesn't work in Linux. [32723] lol
+    
+      [32724] I'll go ahead and give it a try though. [32725] From that thread, it sounds like a gamble.
+    
+      [32726] It's also been a year since that thread so the library probably expanded a bit since then.
+[END R7561]
+
+[R7562 C 2021-09-21 parent=MISSING:t1_hdgc599 speaker=1]
+BODY:
+[32727] Looks like I got a 04f3:0c3d which is supported :D
+[END R7562]
+
+[R7563 C 2022-06-14 parent=R7562 speaker=2]
+BODY:
+[32728] which one did you buy, if you don't mind? [32729] sorry for reviving an old thread
+[END R7563]
+
+[R7594 C 2022-06-14 parent=R7563 speaker=1]
+BODY:
+[32822] I got this Benss one. [32823] It 'works'
+    
+      [32824] So it does work but you have to be extremely precise when using it. [32825] At first I thought it didn't work at all until some reads went through
+    
+      [32826] https://www.amazon.com/gp/product/B07MYZBJD3/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+https://www.amazon.com/gp/product/B07MYZBJD3/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+[END R7594]
+
+[R7564 C 2021-09-19 parent=UNSPECIFIED speaker=3]
+BODY:
+[32730] HP Elite X2 612 G2
+    
+    
+      [32731] If that is like my Spectre, it is connected to the SPI bus and the only windows driver uses Intel SGX. [32732] That makes reverse engineering very hard and nobody has done anything.
+[END R7564]
+
+[R7565 C 2021-09-19 parent=R7564 speaker=1]
+BODY:
+[32733] Oof. [32734] Ty
+    
+      [32735] I kinda figured I wasn't going to get anything positive on it
+[END R7565]
+
+[R7566 C 2021-09-19 parent=UNSPECIFIED speaker=4]
+BODY:
+[32736] !remindme 12hours
+[END R7566]
+
+=== THREAD t3_1yie2dq | root=R2205 ===
+
+[R2205 P 2026-12-11 parent=- speaker=1]
+TITLE: [10789] [Niri] Yes, this is my new love! [10790] From Windows To Linux.
+EXTERNAL: https://www.reddit.com/gallery/1yie2dq
+BODY:
+
+[END R2205]
+
+[R2206 C 2026-12-11 parent=UNSPECIFIED speaker=2]
+BODY:
+[10791] wallpaper link please
+[END R2206]
+
+[R2207 C 2026-12-11 parent=R2206 speaker=3]
+BODY:
+[10792] https://old.reddit.com/r/unixporn/comments/1yie2dq/niri_yes_this_is_my_new_love_from_windows_to_linux/19tzaigp9fwlh/
+https://old.reddit.com/r/unixporn/comments/1yie2dq/niri_yes_this_is_my_new_love_from_windows_to_linux/19tzaigp9fwlh/
+[END R2207]
+
+[R2208 C 2026-12-11 parent=UNSPECIFIED speaker=4]
+BODY:
+[10793] Nice work.  [10794] What PDF reader are you using?
+[END R2208]
+
+[R2209 C 2026-12-11 parent=UNSPECIFIED speaker=5]
+BODY:
+[10795] any chance you could share your dots?
+[END R2209]
+
+[R2210 C 2026-12-11 parent=UNSPECIFIED speaker=6]
+BODY:
+[10796] Second the request for wallpaper (and the artist name)!
+[END R2210]
+
+[R2211 C 2026-12-11 parent=R2210 speaker=3]
+BODY:
+[10797] https://old.reddit.com/r/unixporn/comments/1yie2dq/niri_yes_this_is_my_new_love_from_windows_to_linux/19tzaigp9fwlh/
+https://old.reddit.com/r/unixporn/comments/1yie2dq/niri_yes_this_is_my_new_love_from_windows_to_linux/19tzaigp9fwlh/
+[END R2211]
+
+[R2212 C 2026-12-11 parent=UNSPECIFIED speaker=7]
+BODY:
+[10798] love the wallpaper!! [10799] could you share a link?
+[END R2212]
+
+[R2213 C 2026-12-11 parent=R2212 speaker=3]
+BODY:
+[10800] https://old.reddit.com/r/unixporn/comments/1yie2dq/niri_yes_this_is_my_new_love_from_windows_to_linux/19tzaigp9fwlh/
+https://old.reddit.com/r/unixporn/comments/1yie2dq/niri_yes_this_is_my_new_love_from_windows_to_linux/19tzaigp9fwlh/
+[END R2213]
+
+[R2214 C 2026-12-11 parent=UNSPECIFIED speaker=8]
+BODY:
+[10801] wallpaper pls
+[END R2214]
+
+[R2215 C 2026-12-11 parent=R2214 speaker=3]
+BODY:
+[10802] looks like either a bot, or someone reposting screens.
+    
+      [10803] everytime these screens are posted everyone asks about the wallpaper and OP doesnt reply.
+    
+      [10804] anyways, i removed the UI elements and scaled it to 4k. [10805] enjoy, https://files.catbox.moe/qu1yon.jpg
+https://files.catbox.moe/qu1yon.jpg
+[END R2215]
+
+[R2216 C 2026-12-12 parent=R2215 speaker=2]
+BODY:
+[10806] I love these type of wallpaper can I get original artist and source
+[END R2216]
+
+[R2345 C 2026-12-12 parent=R2216 speaker=3]
+BODY:
+[11335] It was probably ai to begin with as reverse image search only shows similar style landscapes.
+[END R2345]
+
+[R2217 C 2026-12-12 parent=R2215 speaker=9]
+BODY:
+[10807] Este muchacho me llena de orgullo 🙏
+[END R2217]
+
+[R2218 C 2026-12-11 parent=UNSPECIFIED speaker=3]
+BODY:
+[10808] we're going to need that wallpaper, friend.
+[END R2218]
+
+[R2219 C 2026-12-12 parent=UNSPECIFIED speaker=10]
+BODY:
+[10809] Music player?
+[END R2219]
+
+[R2220 C 2026-12-12 parent=UNSPECIFIED speaker=11]
+BODY:
+[10810] Do you have the dotfiles, please?
+[END R2220]
+
+[R2221 C 2026-12-12 parent=UNSPECIFIED speaker=12]
+BODY:
+[10811] What are the news apps to the left and the text reading ones?
+[END R2221]
+
+[R2222 C 2026-12-13 parent=UNSPECIFIED speaker=13]
+BODY:
+[10812] you sir, are a maximalist. [10813] Nice rice!
+[END R2222]
+
+[R2223 C 2026-12-11 parent=UNSPECIFIED speaker=14]
+BODY:
+[10814] If you love Niri, you should definitely try Umbriel
+[END R2223]
+
+=== THREAD t3_6fozlc | root=R7538 ===
+
+[R7538 P 2017-06-06 parent=- speaker=1]
+TITLE: [32661] All Printers Put A Near Invisible Fingerprint In Documents Identifying Its Origin
+EXTERNAL: http://blog.erratasec.com/2017/06/how-intercept-outed-reality-winner.html?m=1
+BODY:
+
+[END R7538]
+
+[R7539 C 2017-06-06 parent=UNSPECIFIED speaker=1]
+BODY:
+[32662] Stick to writing your documents in crayon on the back of chocolate bar wrappers
+[END R7539]
+
+[R7540 C 2017-06-07 parent=R7539 speaker=2]
+BODY:
+[32663] Actually the wrapper has a serial number that traces back to the store, who can then find the time that chocolate bar was purchased, which will lead them to the security cameras and then voila, right back to you.
+[END R7540]
+
+[R7541 C 2017-06-07 parent=R7540 speaker=3]
+BODY:
+[32664] I dumpster dive for a living. [32665] Which is where this computer came from Unfortunately I found out the nic card is infected and there's not much I can do about it atm.
+[END R7541]
+
+[R7542 C 2017-06-07 parent=UNSPECIFIED speaker=4]
+BODY:
+[32666] https://www.eff.org/fr/pages/list-printers-which-do-or-do-not-display-tracking-dots
+https://www.eff.org/fr/pages/list-printers-which-do-or-do-not-display-tracking-dots
+[END R7542]
+
+[R7543 C 2017-06-07 parent=UNSPECIFIED speaker=5]
+BODY:
+[32667] Almost all color laser printers. [32668] Ink jet and b/w laser printers aren't affected, afaik.
+[END R7543]
+
+[R7544 C 2017-06-07 parent=UNSPECIFIED speaker=6]
+BODY:
+[32669] Scanners also have micro-flaws that can confirm if a suspected device was used to scan.  [32670] Fingerprints that will stay with the scanned image.
+[END R7544]
+
+[R7545 C 2017-06-07 parent=MISSING:t1_dikb4v1 speaker=7]
+BODY:
+[32671] I'm quite certain that it is not a misspelling.
+    
+    
+      [32672] Counterfeit.  [32673] Counterfeiting.
+[END R7545]
+
+[R7546 C 2017-06-07 parent=MISSING:t1_dikb4v1 speaker=8]
+BODY:
+[32674] They don't embed personal information, they embed the serial number of the printer, the time of printing and a couple of other things. [32675] Whether or not it's possible to work backwards from this to "you" is a function of the environment in which the printer operates, where it was purchased etc.
+    
+      [32676] The manner in which it prevents counterfeiting is by making self-printed banknotes be traceable back to the printer so that the counterfeiter can be arrested... [32677] not by saying "hey this is a self-printed banknote".
+    
+      [32678] Real banknotes sort of have that in reverse though, look up the EURion constellation.
+[END R7546]
+
+[R7547 C 2017-06-07 parent=MISSING:t1_dikb4v1 speaker=6]
+BODY:
+[32679] The purpose of the info is to trace the print back to the printer, not thwart the use of the counterfeit bill.
+[END R7547]
+
+=== THREAD t3_hilnj8 | root=R7578 ===
+
+[R7578 P 2020-06-30 parent=- speaker=1]
+TITLE: [32777] [r/Thinkpad] Do you actually use the fingerprint reader?
+EXTERNAL: https://www.reddit.com/r/thinkpad/comments/hilg00/do_you_actually_use_the_fingerprint_reader/
+BODY:
+
+[END R7578]
+
+[R7579 C 2020-06-30 parent=UNSPECIFIED speaker=2]
+BODY:
+[32778] No, because they didn't give me a driver for Linux. [32779] =(
+[END R7579]
+
+[R7580 C 2020-07-01 parent=UNSPECIFIED speaker=3]
+BODY:
+[32780] Sadly no, because no drivers are available for my machine [T480s/Ubuntu].
+[END R7580]
+
+[R7581 C 2020-07-01 parent=UNSPECIFIED speaker=4]
+BODY:
+[32781] I used to, but it just annoyed me when it failed more than typing.
+[END R7581]
+
+=== THREAD t3_ttiide | root=MISSING ===
+
+[R2560 C 2022-04-01 parent=UNSPECIFIED speaker=1]
+BODY:
+[12322] Dear Troll, I want my 45 seconds back
+[END R2560]
+
+[R2561 C 2022-04-01 parent=UNSPECIFIED speaker=2]
+BODY:
+[12323] I think your "!" key is stuck
+[END R2561]
+
+[R2562 C 2022-04-01 parent=UNSPECIFIED speaker=3]
+BODY:
+[12324] We all hope you enjoy Solitare on Windows 7!!!
+    
+      [12325] Happy April 1st to you too.
+[END R2562]
+
+[R2563 C 2022-04-01 parent=UNSPECIFIED speaker=4]
+BODY:
+[12326] LMAO, I needed a laugh!!!
+[END R2563]
+
+[R2564 C 2022-04-01 parent=UNSPECIFIED speaker=5]
+BODY:
+[12327] Well happy 1st April I guess.
+[END R2564]
+
+[R2565 C 2022-04-01 parent=UNSPECIFIED speaker=6]
+BODY:
+[12328] funny how some people are actually like this
+[END R2565]
+
+[R2566 C 2022-04-01 parent=UNSPECIFIED speaker=7]
+BODY:
+[12329] is it April 1st already?... [12330] yup it is
+[END R2566]
+
+[R2567 C 2022-04-01 parent=UNSPECIFIED speaker=8]
+BODY:
+[12331] Happy April 1st!
+[END R2567]
+
+[R2568 C 2022-04-01 parent=MISSING:t1_i2yldef speaker=9]
+BODY:
+[12332] Fuck u/spez
+    
+      [12333] Join Lemmy
+/user/spez/
+https://join-lemmy.org/
+[END R2568]
+
+[R2569 C 2022-04-01 parent=UNSPECIFIED speaker=10]
+BODY:
+[12334] Nice April fools dude ;)
+[END R2569]
+
+[R2570 C 2022-04-01 parent=UNSPECIFIED speaker=11]
+BODY:
+[12335] Does it a kind of April fool or smth?
+[END R2570]
+
+[R2571 C 2022-04-01 parent=UNSPECIFIED speaker=9]
+BODY:
+[12336] Fuck u/spez
+    
+      [12337] Join Lemmy
+/user/spez/
+https://join-lemmy.org/
+[END R2571]
+
+[R2572 C 2022-04-10 parent=UNSPECIFIED speaker=12]
+BODY:
+[12338] dude, word and excel is always in Windows not in Linux, "Edge" IS MICROSOFT APPS IN LINUX????????????? [12339] LINUX HAVE OTHERS APPS, And, are you an idiot?
+[END R2572]
+
+[R2573 C 2022-04-10 parent=UNSPECIFIED speaker=12]
+BODY:
+[12340] YOU ARE AN IDIOT OR YES?
+[END R2573]
+
+=== THREAD t3_1uf5kou | root=R2874 ===
+
+[R2874 P 2026-06-25 parent=- speaker=1]
+TITLE: [13758] Over the Years, I've collected the Solutions to Common Linux Problems
+EXTERNAL: https://i.redd.it/odut86unhe9h1.png
+BODY:
+
+[END R2874]
+
+[R2875 C 2026-06-25 parent=UNSPECIFIED speaker=2]
+BODY:
+[13759] Wrong distro is missing
+[END R2875]
+
+[R2876 C 2026-06-25 parent=R2875 speaker=1]
+BODY:
+[13760] I just chose 'distro hop' instead. [13761] -Needed a short quippy one for their 'articulated' solutions rather than: 'you're fault; you chose the wrong distro!'
+[END R2876]
+
+[R2877 C 2026-06-25 parent=UNSPECIFIED speaker=3]
+BODY:
+[13762] Lmao!
+[END R2877]
+
+[R2878 C 2026-06-26 parent=MISSING:t1_otvzytk speaker=1]
+BODY:
+[13763] They don't even realize how crazy they sound.
+[END R2878]
+
+=== THREAD t3_1yj8ahj | root=R0457 ===
+
+[R0457 P 2026-12-12 parent=- speaker=1]
+TITLE: [2542] Completed Nearly 7 Months on Linux Mint
+EXTERNAL: https://i.redd.it/c4qnrx4ds57i1.png
+BODY:
+
+[END R0457]
+
+[R0458 C 2026-12-12 parent=UNSPECIFIED speaker=2]
+BODY:
+[2543] What's the window theme?
+[END R0458]
+
+[R0459 C 2026-12-12 parent=R0458 speaker=1]
+BODY:
+[2544] Whitesur GTK theme
+[END R0459]
+
+[R0460 C 2026-12-12 parent=UNSPECIFIED speaker=3]
+BODY:
+[2545] Well done
+[END R0460]
+
+[R0461 C 2026-12-12 parent=UNSPECIFIED speaker=4]
+BODY:
+[2546] Does your PC fight off hordes of demons every night?
+[END R0461]
+
+[R0462 C 2026-12-12 parent=UNSPECIFIED speaker=5]
+BODY:
+[2547] Berk
+[END R0462]
+
+[R0463 C 2026-12-13 parent=UNSPECIFIED speaker=6]
+BODY:
+[2548] Cool!  [2549] Is this the evil alternate universe version?
+[END R0463]
