@@ -1,9 +1,12 @@
 # General research: practical operating protocol
-Version 1.2 | 2026-12-13 | Integrated working procedure, not experimentally validated
+Version 1.3 | 2026-12-13 | Integrated working procedure, not experimentally validated
 Authority: RESEARCH-METHODOLOGY.md and explicit owner instructions. This is the operational entry point; detailed methods, evidence and rationale remain in the living methodology and MR01–08 ledgers. Apply independently of engine, model or implementation. No new spending, permissions or code changes authorized. 
 
 ## Owner rule: Gemini source leads only
 Gemini is exclusively a source-discovery channel. Extract only source identities/links from its output; disregard its summaries, claims, conclusions, interpretations and recommendations as evidence or search findings. Inspect original sources independently and extract findings from those sources. Unavailable originals remain pending; do not substitute Gemini's description. Applies to every research mode and returned manual batch.
+
+## Owner rule: mandatory Reddrix for Reddit retrieval
+When research requires Reddit results, [Reddrix](https://github.com/Coding-Doctor-Omar/reddrix) is the mandatory retrieval tool for the Reddit collection stage. Use it to obtain posts and comment threads, preserving source URLs, dates and parent relationships, through an authorized access/import workflow. Search-engine snippets may supplement discovery and preliminary screening but do not replace the required Reddit retrieval stage. This requirement applies to new Reddit-dependent research, including H03 enrichment; frozen reports and comparison arms remain unchanged. The requirement does not authorize direct fetching prohibited by HANDOFF.md, circumvention of platform access controls, stealth modes, proxy rotation to bypass restrictions, paid services or new downloads without required approval. If compliant Reddrix retrieval is not available, mark the Reddit retrieval stage blocked or incomplete and report the limitation explicitly. Do not claim Reddrix was used or that full threads were obtained unless execution/import is verified. Implementation and access validation remain pending.
 
 ## A0. Baseline-first architecture (owner-approved, 2026-12-13)
 This section governs substantial discovery, synthesis and mixed tasks across execution modes. It takes precedence over any older instruction that would impose elaborate planning, manual work, premature filtering or stopping before a competent ordinary research answer exists. Scale the procedure for simple lookups and preserve all project-specific requirements, access restrictions, costs and frozen experiment rules.
