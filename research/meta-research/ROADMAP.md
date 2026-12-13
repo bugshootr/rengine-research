@@ -1,5 +1,5 @@
 # Meta-Research Roadmap
-Version 1.7 | 2026-12-13 | Current working methodology: [v1.16](../RESEARCH-METHODOLOGY.md)
+Version 1.8 | 2026-12-13 | Current working methodology: [v1.17](../RESEARCH-METHODOLOGY.md)
 Scope: optimize general-purpose research methodology independently of implementation; engine-specific implications are secondary. Research Director: ChatGPT/Claude; implementation: Claude on the owner's PC. No competitive target, global time limit, fixed source quota or automatic adoption of published techniques. Preserve frozen experiments, existing access restrictions and validated code.
 
 ## Research workstreams
@@ -34,3 +34,8 @@ MR-06: [pass 1](2026-12-13-MR06-pass1.md), [pass 2](2026-12-13-MR06-pass2.md), [
 MR-07: [pass 1](2026-12-13-MR07-pass1.md), [pass 2](2026-12-13-MR07-pass2.md). Preliminary consolidation under methodology-first owner instruction v1.14; no controlled research-workflow comparison yet. Next MR-08: evidence-based reflective practice, learning from prior searches, reproducible evaluation and revision of research methodology.
 
 MR-08: [pass 1](2026-12-13-MR08-pass1.md), [pass 2](2026-12-13-MR08-pass2.md). All eight directions provisionally consolidated. Next: Stage 2, integrate and audit methodology as an implementation-independent practical protocol; resolve contradictions, separate general procedures from optional techniques, define manual/hybrid/automatic workflows and validation plan. No controlled improvement established; source audit and nonacademic transfer gaps remain. Do not equate consolidation with validation.
+
+## Stage 2 integration (2026-12-13)
+Provisionally complete. Operational deliverable: [General Research Protocol v1.0](../GENERAL-RESEARCH-PROTOCOL.md). [Integration audit and validation plan](2026-12-13-STAGE2-INTEGRATION-AUDIT.md) reconciles conclusions of all 21 MR01–08 ledgers, core versus conditional techniques, manual/hybrid/automatic execution, and comparative evaluation. Existing detailed methodology and constraints preserved. No new source-level audit or experiment. Technical implementation backlog remains separate and follows methodological validation.
+
+**Current next step: Stage 3, practical validation.** Begin with a fresh non-holdout manual development pilot to test feasibility and friction, then freeze procedures for independent comparative trials. Do not equate pilot success with superiority. Do not access or modify frozen evaluation gold or resume held engine experiments without applicable approval.
