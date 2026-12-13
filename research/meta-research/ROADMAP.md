@@ -1,5 +1,5 @@
 # Meta-Research Roadmap
-Version 1.8 | 2026-12-13 | Current working methodology: [v1.17](../RESEARCH-METHODOLOGY.md)
+Version 1.9 | 2026-12-13 | Current working methodology: [v1.17](../RESEARCH-METHODOLOGY.md)
 Scope: optimize general-purpose research methodology independently of implementation; engine-specific implications are secondary. Research Director: ChatGPT/Claude; implementation: Claude on the owner's PC. No competitive target, global time limit, fixed source quota or automatic adoption of published techniques. Preserve frozen experiments, existing access restrictions and validated code.
 
 ## Research workstreams
@@ -39,3 +39,6 @@ MR-08: [pass 1](2026-12-13-MR08-pass1.md), [pass 2](2026-12-13-MR08-pass2.md). A
 Provisionally complete. Operational deliverable: [General Research Protocol v1.0](../GENERAL-RESEARCH-PROTOCOL.md). [Integration audit and validation plan](2026-12-13-STAGE2-INTEGRATION-AUDIT.md) reconciles conclusions of all 21 MR01–08 ledgers, core versus conditional techniques, manual/hybrid/automatic execution, and comparative evaluation. Existing detailed methodology and constraints preserved. No new source-level audit or experiment. Technical implementation backlog remains separate and follows methodological validation.
 
 **Current next step: Stage 3, practical validation.** Begin with a fresh non-holdout manual development pilot to test feasibility and friction, then freeze procedures for independent comparative trials. Do not equate pilot success with superiority. Do not access or modify frozen evaluation gold or resume held engine experiments without applicable approval.
+
+## Stage 3 — manual feasibility pilot P01
+[Completed P01](pilots/2026-12-13-P01-window-collisions.md) as a development exercise under protocol v1.0: 17 web search strings (including verification), one returned manual batch, all four scoped facets addressed with limitations. Complementary discovery added residential evidence and corrected unsupported numerical claims in AI suggestions. No independent reviewer, effort measurements, complete source audit or baseline comparison; no superiority claim. Next: define and freeze the ordinary manual baseline and candidate evaluation procedure, select new development tasks outside known frozen evaluation topics, and conduct matched-effort comparative trials where authorized. No changes to engine or frozen experiments.
