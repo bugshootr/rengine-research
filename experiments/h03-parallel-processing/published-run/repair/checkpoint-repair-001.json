@@ -1,0 +1,28 @@
+{
+  "checkpoint_base": "002",
+  "confirmed_after_repairs_and_partial_extraction": 2359,
+  "records_remaining": 6039,
+  "repairs": {
+    "R1781-R1797": {
+      "cited": 15,
+      "none": [
+        "R1789",
+        "R1791"
+      ]
+    },
+    "R7614-R7639": {
+      "cited": 26
+    }
+  },
+  "new_partial_discussion": {
+    "thread": "topic-011 R2516-R2532",
+    "cited": 17,
+    "pending": "R2503 remains pending"
+  },
+  "semantic_status": "Mechanical pointer resolution passed for each partial file; semantic completeness not audited independently.",
+  "measurement": {
+    "repair_window_seconds": null,
+    "records_per_minute": null,
+    "note": "No trustworthy start/end wall-clock markers were recorded across the interrupted environment turn; per-agent runtimes were not exposed. Reported record count is retained; throughput is unreported."
+  }
+}
