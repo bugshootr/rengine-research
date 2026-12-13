@@ -1,7 +1,8 @@
 # Research methodology: living operating protocol
-Version 1.13 | 2026-12-13 | Owner decisions + Director's proposed operational procedure
+Version 1.14 | 2026-12-13 | Owner decisions + Director's proposed operational procedure
 
 ## Current owner decisions (supersede conflicting older design proposals)
+- Meta-research priority: optimize the general research methodology independently of any particular engine, model or implementation. Investigate how to plan, search, assess, organize, synthesize, verify and learn effectively in manual, AI-assisted and automated research. Engine-specific implications are secondary and recorded separately; do not let implementation constraints or existing components prematurely narrow methodological exploration. MR-07 concerns research decision-making, division of intellectual labor, independent critique and coordination, not primarily agent runtime architecture or token optimization.
 - Objective: maximize usefulness, breadth, quality and efficiency of our own general-purpose research system. No competitive target against Hyperresearch; discontinue E9 head-to-head as a project priority. Existing evidence and comparisons remain archived. Consider any component or workflow with plausible incremental value, test against our own baseline and integrate demonstrated improvements.
 - Three modes remain: manual, hybrid, fully automatic. Resume automatic implementation with Claude when the owner's quota resets, Wednesday 2026-12-16 (owner-stated plan; not an automated appointment).
 - Keep Director (ChatGPT or Claude), Analyst and Critic/Verifier as distinct logical roles. They need not be separate simultaneous agents or separate model instances. Director has controlled access to the project, corpus, runs, metrics and methods; implementation of that access is pending.
@@ -150,3 +151,5 @@ Earlier manual seed-first draft: branch research/manual-seed-methodology-2026-12
 - v1.12 (2026-12-13): MR-05 preliminary consolidation: distinct quality dimensions, task-specific appraisal, claim/evidence verification, masking and bias trials, selective escalation and E10 reconciliation. No runtime or frozen experiment changes.
 
 - v1.13 (2026-12-13): MR-06 preliminary consolidation: layered evidence representation, reversible near-duplicate handling, provenance-aware grouping, evidence-linked digests, raw evidence recovery and compression/synthesis evaluation. No code or frozen experiment changes.
+
+- v1.14 (2026-12-13): owner corrected the emphasis of meta-research: general research methodology first, engine implementation implications secondary. No runtime changes.
