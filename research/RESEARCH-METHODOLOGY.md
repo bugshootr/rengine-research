@@ -1,5 +1,5 @@
 # Research methodology: living operating protocol
-Version 1.3 | 2026-12-13 | Owner decisions + Director's proposed operational procedure
+Version 1.4 | 2026-12-13 | Owner decisions + Director's proposed operational procedure
 
 ## Current owner decisions (supersede conflicting older design proposals)
 - Objective: maximize usefulness, breadth, quality and efficiency of our own general-purpose research system. No competitive target against Hyperresearch; discontinue E9 head-to-head as a project priority. Existing evidence and comparisons remain archived. Consider any component or workflow with plausible incremental value, test against our own baseline and integrate demonstrated improvements.
@@ -50,6 +50,9 @@ For each relevant platform, the Director:
 
 Applies in manual, hybrid and automatic modes, subject to all existing access and expenditure constraints. The Director remains responsible for strategy, Analyst for analysis, Critic/Verifier for verification. The music pilot's Gemini batches provide an observed example of both useful seed discovery and diminishing returns, not a controlled comparison. No source-specific AI integration or benchmark is implemented by this section.
 
+## 1.3 Temporal coverage and currency
+For substantial tasks, explicitly decide whether evidence currency affects applicability. Preserve foundational theory and historical primary evidence when relevant; conduct a separate recent-evidence search when methods, software, capabilities, evidence or circumstances evolve. Choose date windows appropriate to the topic and record rationale, rather than a universal year cutoff. Use publication and underlying study/data dates, forward citation searching, recent reviews, replications, negative findings and superseding versions to test whether older methods remain applicable. Date filters supplement unbounded searches; do not silently discard classic work or favor recency over relevance and evidence quality. For fast-changing AI and retrieval systems, check current capabilities and modern comparisons. Meta-research initial working strata (pre-2010, 2010–2019, 2020 onward) are task-specific lenses, not global eligibility rules. Record what could not be verified and distinguish old theory from current empirical support.
+
 ## 2. Explore, harvest and adapt
 Distinguish patch (collection/community/index), seed (specific discovery page), lead (candidate resource/claim/entity), evidence (inspected support). Canonicalize duplicates while preserving all source/query relationships. Capture snippets vs actual text, access state, provenance and confidence. Extract new terms (pearl growing), backward/forward references and related works (snowballing), author/collection browsing, recommendations and independent queries (berrypicking). Prioritize expected *novel useful* information, gap closure and source diversity relative to effort (information foraging). Switch low-yield patches, revisit important unresolved facets, and preserve deferred candidates. No arbitrary source quota or automatic rejection by score, rank, authority or inability to extract. Distinguish evidence quality from retrieval priority.
 
@@ -91,3 +94,5 @@ Earlier manual seed-first draft: branch research/manual-seed-methodology-2026-12
 - v1.2 (2026-12-13): added mandatory consideration and explicit use/trial/skip decision for source-specific AI-assisted discovery, with independent verification, marginal-value measurement and provenance. No runtime changes.
 
 - v1.3 (2026-12-13): introduced dedicated meta-research cycle and linked initial audit/evidence ledger; search quality pre-flight and differential query analysis marked as working trials, not validated defaults. No runtime changes.
+
+- v1.4 (2026-12-13): added explicit temporal coverage and currency decision, following MR-01 pass 2 user observation. Preserve classics while searching for newer evaluations, corrections and superseding methods. Working procedural refinement, not a measured improvement.
