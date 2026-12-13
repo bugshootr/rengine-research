@@ -1,5 +1,8 @@
 # Research methodology: living operating protocol
-Version 1.16 | 2026-12-13 | Owner decisions + Director's proposed operational procedure
+Version 1.17 | 2026-12-13 | Owner decisions + Director's proposed operational procedure
+
+## Operational entry point
+Use [General Research Protocol v1.0](GENERAL-RESEARCH-PROTOCOL.md) as the integrated practical workflow, especially for manual research. This living methodology remains the detailed reference and authority for owner decisions and technique rationale. The protocol separates core research logic from optional methods, supports task-dependent execution modes, and preserves mandatory manual-batch rules. See [Stage 2 integration audit and validation plan](meta-research/2026-12-13-STAGE2-INTEGRATION-AUDIT.md) for reconciliations, evidence limitations and proposed comparative trials. Integration is provisional; controlled validation is next. No implementation or frozen experiment changes.
 
 ## Current owner decisions (supersede conflicting older design proposals)
 - Meta-research priority: optimize the general research methodology independently of any particular engine, model or implementation. Investigate how to plan, search, assess, organize, synthesize, verify and learn effectively in manual, AI-assisted and automated research. Engine-specific implications are secondary and recorded separately; do not let implementation constraints or existing components prematurely narrow methodological exploration. MR-07 concerns research decision-making, division of intellectual labor, independent critique and coordination, not primarily agent runtime architecture or token optimization.
@@ -164,3 +167,5 @@ Earlier manual seed-first draft: branch research/manual-seed-methodology-2026-12
 - v1.15 (2026-12-13): MR-07 preliminary consolidation: task-dependent division of intellectual labor, independent critique, evidence-based disagreement resolution, user agency, distinction between delegated research and learning, and comparative validation. No runtime changes.
 
 - v1.16 (2026-12-13): MR-08 preliminary consolidation: after-action review based on observable feedback, versioned lessons, task-sensitive comparative validation, auditability and reproducibility limits. All eight meta-research directions provisionally consolidated; integration and independent validation pending. No runtime changes.
+
+- v1.17 (2026-12-13): Stage 2 provisional integration of 21 MR01–08 ledgers into an implementation-independent operational protocol, conditional strategy library and validation plan. No new empirical evaluation or primary-source re-audit performed. Stage 3 begins with a fresh manual development pilot, outside frozen evaluation tasks.
