@@ -1,0 +1,4 @@
+semhash==0.6.0
+model2vec==0.11.0
+
+huggingface-hub==1.2.1

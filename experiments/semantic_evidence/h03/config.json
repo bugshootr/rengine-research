@@ -1,0 +1,16 @@
+{
+  "categories": {
+    "problem": "Linux migration compatibility problem, failed workflow or drawback",
+    "solution": "Linux workaround, migration strategy or alternative that helped",
+    "success": "Reported working Linux application, device or workflow",
+    "condition": "Relevant limits, hardware, software, timeframe or user circumstances",
+    "decision": "Decision or recommendation to switch, wait, dual boot or use Windows"
+  },
+  "gliner": {"model":"fastino/gliner2.5-small-v1","revision":"b5d42bf7dc7d01c40304ae4ed43c2f13c325a75b","threshold":0.30,"window_words":90,"stride_words":65},
+  "nuextract": {"model":"numind/NuExtract-2.0-2B-GGUF","revision":"d038fea37fabeac3b790964dd3d2a5061dcbb110","artifact":"NuExtract-2.0-2B-Q4_K_M.gguf","temperature":0,"max_tokens":768,"context":4096,"seed":42,"quote_keys":{"problem":"migration_problem","solution":"workaround","success":"working_linux_setup","condition":"limiting_condition","decision":"migration_decision"}},
+  "model2vec": {"model":"minishlab/potion-multilingual-128M","revision":"73908c3438cf03b6a01bcb9611d62b23d0726f08"},
+  "pair_thresholds":[0.8,0.9,0.95],
+  "threads":2,
+  "engine_review_batch_tokens":2400,
+  "dedup_links_only":true
+}
