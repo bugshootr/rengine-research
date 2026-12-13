@@ -13,6 +13,11 @@ archives = [
 ]
 if DEST.exists():
     raise SystemExit("Destination already exists; choose a fresh directory.")
+archives.append(("H03-Numbered-Progress-002.zip", b"".join((ROOT / "parts" / f"progress-002-{i:02d}.bin").read_bytes() for i in range(3)), 918077, "7a1d9258ff44046e96e0dfdf88da8a9482794712ad38d32c54f9d55a59cf4a21"))
+
+def destination(name):
+    return DEST / "H03-Numbered-Progress-002" if name == "H03-Numbered-Progress-002.zip" else DEST
+
 for name, data, size, digest in archives:
     if len(data) != size or hashlib.sha256(data).hexdigest() != digest:
         raise SystemExit(f"Integrity failure: {name}")
@@ -20,12 +25,12 @@ for name, data, size, digest in archives:
         if z.testzip() is not None:
             raise SystemExit(f"Corrupt archive: {name}")
         for member in z.infolist():
-            target = (DEST / member.filename).resolve()
-            if not target.is_relative_to(DEST):
+            target = (destination(name) / member.filename).resolve()
+            if not target.is_relative_to(destination(name)):
                 raise SystemExit(f"Unsafe archive member: {member.filename}")
 DEST.mkdir(parents=True)
 for name, data, size, digest in archives:
     with zipfile.ZipFile(io.BytesIO(data)) as z:
-        z.extractall(DEST)
+        z.extractall(destination(name))
     print(f"Verified and extracted: {name}")
 print(DEST)
