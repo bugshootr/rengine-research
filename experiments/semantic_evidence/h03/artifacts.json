@@ -1,0 +1,82 @@
+[
+  {
+    "model": "fastino/gliner2.5-small-v1",
+    "revision": "b5d42bf7dc7d01c40304ae4ed43c2f13c325a75b",
+    "license": "Apache-2.0",
+    "file": "gliner/config.json",
+    "bytes": 4104,
+    "sha256": "1b4e63ac964dc4204165bd1420735cd4c2e4bce97394d0b69fa3f7ea192a8e97"
+  },
+  {
+    "model": "fastino/gliner2.5-small-v1",
+    "revision": "b5d42bf7dc7d01c40304ae4ed43c2f13c325a75b",
+    "license": "Apache-2.0",
+    "file": "gliner/encoder_config/config.json",
+    "bytes": 856,
+    "sha256": "db837d0dc587f5858687ef860c1f400de10f3c3e44f88daef8cbda80d74e4c9c"
+  },
+  {
+    "model": "fastino/gliner2.5-small-v1",
+    "revision": "b5d42bf7dc7d01c40304ae4ed43c2f13c325a75b",
+    "license": "Apache-2.0",
+    "file": "gliner/model.safetensors",
+    "bytes": 295567700,
+    "sha256": "4ee982787ace270d4bf15dbcb28ced38e0aa201372347114ceedd6336055de2b"
+  },
+  {
+    "model": "fastino/gliner2.5-small-v1",
+    "revision": "b5d42bf7dc7d01c40304ae4ed43c2f13c325a75b",
+    "license": "Apache-2.0",
+    "file": "gliner/tokenizer.json",
+    "bytes": 8341713,
+    "sha256": "cbc8ae6037812709c9c26f2a160f8dc48b0440bcb79c8141804259ae2d6adac3"
+  },
+  {
+    "model": "fastino/gliner2.5-small-v1",
+    "revision": "b5d42bf7dc7d01c40304ae4ed43c2f13c325a75b",
+    "license": "Apache-2.0",
+    "file": "gliner/tokenizer_config.json",
+    "bytes": 645,
+    "sha256": "0bf3ea0873234bd9bfdd3853c440395009ac6365a925b91654daed5396d655e1"
+  },
+  {
+    "project": "ggml-org/llama.cpp",
+    "revision": "b13171 (88405c1af)",
+    "license": "MIT",
+    "file": "llama.tar.gz",
+    "bytes": 23947989,
+    "sha256": "9dfd06783e12d2d03db426fa77497f380acea847b8b3ce1c24b9d6b11b401e9b"
+  },
+  {
+    "model": "numind/NuExtract-2.0-2B-GGUF",
+    "revision": "d038fea37fabeac3b790964dd3d2a5061dcbb110",
+    "license": "MIT",
+    "file": "nu/NuExtract-2.0-2B-Q4_K_M.gguf",
+    "bytes": 986051360,
+    "sha256": "4725ac4d8437b8657005de6c5fb2de8dea186e654e9331a092f1c1146bc9582e"
+  },
+  {
+    "model": "minishlab/potion-multilingual-128M",
+    "revision": "73908c3438cf03b6a01bcb9611d62b23d0726f08",
+    "license": "MIT",
+    "file": "potion/config.json",
+    "bytes": 271,
+    "sha256": "595e4cab2093732efd5dbe084fd5c1826b5eea693b73b4c1fd971672867d2e54"
+  },
+  {
+    "model": "minishlab/potion-multilingual-128M",
+    "revision": "73908c3438cf03b6a01bcb9611d62b23d0726f08",
+    "license": "MIT",
+    "file": "potion/model.safetensors",
+    "bytes": 512361560,
+    "sha256": "14b5eb39cb4ce5666da8ad1f3dc6be4346e9b2d601c073302fa0a31bf7943397"
+  },
+  {
+    "model": "minishlab/potion-multilingual-128M",
+    "revision": "73908c3438cf03b6a01bcb9611d62b23d0726f08",
+    "license": "MIT",
+    "file": "potion/tokenizer.json",
+    "bytes": 18616131,
+    "sha256": "19f1909063da3cfe3bd83a782381f040dccea475f4816de11116444a73e1b6a1"
+  }
+]

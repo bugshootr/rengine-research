@@ -1,0 +1,206 @@
+{
+  "span_availability": {
+    "review_excerpt": {
+      "units": 10,
+      "units_total": 12,
+      "missing_units": [
+        "curl",
+        "spacer"
+      ],
+      "occurrences": 13,
+      "occurrences_total": 15,
+      "rare_units": 2,
+      "rare_total": 3,
+      "contradictions": 1,
+      "contradictions_total": 1,
+      "characters": 3327,
+      "pieces": 15
+    },
+    "review_windows": {
+      "units": 11,
+      "units_total": 12,
+      "missing_units": [
+        "blue"
+      ],
+      "occurrences": 14,
+      "occurrences_total": 15,
+      "rare_units": 2,
+      "rare_total": 3,
+      "contradictions": 1,
+      "contradictions_total": 1,
+      "characters": 5402,
+      "pieces": 18
+    },
+    "exact_windows": {
+      "units": 12,
+      "units_total": 12,
+      "missing_units": [],
+      "occurrences": 15,
+      "occurrences_total": 15,
+      "rare_units": 3,
+      "rare_total": 3,
+      "contradictions": 1,
+      "contradictions_total": 1,
+      "characters": 5403,
+      "pieces": 18
+    },
+    "excerpt_plus_exact_windows": {
+      "units": 12,
+      "units_total": 12,
+      "missing_units": [],
+      "occurrences": 15,
+      "occurrences_total": 15,
+      "rare_units": 3,
+      "rare_total": 3,
+      "contradictions": 1,
+      "contradictions_total": 1,
+      "characters": 8730,
+      "pieces": 33
+    }
+  },
+  "lexical_pair_scores": [
+    {
+      "ids": [
+        "a",
+        "e"
+      ],
+      "label": "equivalent",
+      "cosine": 0.12093113589414892,
+      "links_at": {
+        "0.8": false,
+        "0.9": false,
+        "0.95": false,
+        "0.99": false
+      }
+    },
+    {
+      "ids": [
+        "a",
+        "f"
+      ],
+      "label": "equivalent",
+      "cosine": 1.0000000000000002,
+      "links_at": {
+        "0.8": true,
+        "0.9": true,
+        "0.95": true,
+        "0.99": true
+      }
+    },
+    {
+      "ids": [
+        "e",
+        "f"
+      ],
+      "label": "equivalent",
+      "cosine": 0.12093113589414892,
+      "links_at": {
+        "0.8": false,
+        "0.9": false,
+        "0.95": false,
+        "0.99": false
+      }
+    },
+    {
+      "ids": [
+        "a",
+        "b"
+      ],
+      "label": "contradiction",
+      "cosine": 0.7258667631609597,
+      "links_at": {
+        "0.8": false,
+        "0.9": false,
+        "0.95": false,
+        "0.99": false
+      }
+    },
+    {
+      "ids": [
+        "f",
+        "b"
+      ],
+      "label": "contradiction",
+      "cosine": 0.7258667631609597,
+      "links_at": {
+        "0.8": false,
+        "0.9": false,
+        "0.95": false,
+        "0.99": false
+      }
+    },
+    {
+      "ids": [
+        "a",
+        "c"
+      ],
+      "label": "qualifier",
+      "cosine": 0.8331969701129849,
+      "links_at": {
+        "0.8": true,
+        "0.9": false,
+        "0.95": false,
+        "0.99": false
+      }
+    },
+    {
+      "ids": [
+        "g",
+        "h"
+      ],
+      "label": "qualifier",
+      "cosine": 1.0000000000000002,
+      "links_at": {
+        "0.8": true,
+        "0.9": true,
+        "0.95": true,
+        "0.99": true
+      }
+    },
+    {
+      "ids": [
+        "a",
+        "d"
+      ],
+      "label": "related",
+      "cosine": 0.3483580954096688,
+      "links_at": {
+        "0.8": false,
+        "0.9": false,
+        "0.95": false,
+        "0.99": false
+      }
+    }
+  ],
+  "quote_probes": {
+    "verbatim": {
+      "engine": true,
+      "substring": true
+    },
+    "altered_case_accent_spacing": {
+      "engine": true,
+      "substring": false
+    },
+    "invented_negation": {
+      "engine": false,
+      "substring": false
+    },
+    "embedded_inside_word": {
+      "engine": true,
+      "substring": true
+    },
+    "true_short_quote": {
+      "engine": false,
+      "substring": true
+    }
+  },
+  "peak_rss_kib": 13824,
+  "wall_seconds": 0.012400771999978133,
+  "cpu_seconds": 0.012387502000000009,
+  "python": "3.13.5",
+  "platform": "Linux",
+  "corpus_sha256": "74b7f89574e00cd2d5c492bdc6bf4c616a0e038107c47ca5d8954b8e74062616",
+  "reference_sha256": "50e4ccd16da52604bc6452c57818392e4c1696495efa02644163d71573a9eda9",
+  "records": 12,
+  "input_utf8_bytes": 4549
+}

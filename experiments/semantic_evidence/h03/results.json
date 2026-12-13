@@ -1,0 +1,242 @@
+{
+  "records": 12,
+  "target_body_characters": 5763,
+  "original_records_preserved": 12,
+  "document_pair_count": 66,
+  "maximum_lexical_document_cosine": 0.24332951982841727,
+  "maximum_model2vec_document_cosine": 0.7149692177772522,
+  "gold_equivalent_document_pair_count": 0,
+  "reference_sha256": "69f7e2de5598453dff93a8e95c58b84e6407c2f2a9c4ab472904ceefac6594f8",
+  "corpus_sha256": "27b3d8a279f1de2126686b3666c2876632f4916e24f2b154397ca960afac30ca",
+  "engine_lexical": {
+    "span_exposure": {
+      "units": 22,
+      "units_total": 22,
+      "rare": 6,
+      "rare_total": 6,
+      "scope_contrasts_both_sides": 4,
+      "scope_contrasts_total": 4,
+      "direct_contradictions_both_sides": 0,
+      "direct_contradictions_total": 0
+    },
+    "dedup_stats": {},
+    "cosine_candidates": {
+      "0.8": 0,
+      "0.9": 0,
+      "0.95": 0
+    },
+    "dedup_eligibility": {
+      "30": 7,
+      "60": 3,
+      "80": 3
+    },
+    "resources": {
+      "wall_seconds": 0.12752192799985096,
+      "cpu_seconds": 0.25363800000000003,
+      "self_peak_rss_kib": 29056,
+      "largest_child_peak_rss_kib": 0
+    }
+  },
+  "gliner": {
+    "units": 0,
+    "units_total": 22,
+    "rare": 0,
+    "rare_total": 6,
+    "scope_contrasts_both_sides": 0,
+    "scope_contrasts_total": 4,
+    "direct_contradictions_both_sides": 0,
+    "direct_contradictions_total": 0,
+    "qualifier_spans": 1,
+    "qualifier_spans_total": 22,
+    "evidence_spans_with_any_overlap": 15,
+    "unique_proposals": 50,
+    "exact_proposals": 50,
+    "record_arm_states": {
+      "succeeded": 10,
+      "empty": 2
+    },
+    "resources": {
+      "wall_seconds": 12.259489557000052,
+      "cpu_seconds": 15.859584,
+      "self_peak_rss_kib": 1074896,
+      "largest_child_peak_rss_kib": 48504
+    }
+  },
+  "nuextract": {
+    "units": 0,
+    "units_total": 22,
+    "rare": 0,
+    "rare_total": 6,
+    "scope_contrasts_both_sides": 0,
+    "scope_contrasts_total": 4,
+    "direct_contradictions_both_sides": 0,
+    "direct_contradictions_total": 0,
+    "qualifier_spans": 0,
+    "qualifier_spans_total": 22,
+    "evidence_spans_with_any_overlap": 0,
+    "unique_proposals": 2,
+    "exact_proposals": 2,
+    "record_arm_states": {
+      "empty": 11,
+      "succeeded": 1
+    },
+    "resources": {
+      "wall_seconds": 56.00913620799997,
+      "cpu_seconds": 107.0854,
+      "self_peak_rss_kib": 19136,
+      "largest_child_peak_rss_kib": 1863332
+    },
+    "tokens": {
+      "prompt_tokens": 2459,
+      "completion_tokens": 361
+    }
+  },
+  "union": {
+    "units": 0,
+    "units_total": 22,
+    "rare": 0,
+    "rare_total": 6,
+    "scope_contrasts_both_sides": 0,
+    "scope_contrasts_total": 4,
+    "direct_contradictions_both_sides": 0,
+    "direct_contradictions_total": 0,
+    "qualifier_spans": 1,
+    "qualifier_spans_total": 22,
+    "evidence_spans_with_any_overlap": 15,
+    "unique_proposals": 52,
+    "exact_proposals": 52,
+    "record_arm_states": {
+      "succeeded": 11,
+      "empty": 13
+    }
+  },
+  "gliner_plus_paragraphs": {
+    "units": 19,
+    "units_total": 22,
+    "rare": 6,
+    "rare_total": 6,
+    "scope_contrasts_both_sides": 2,
+    "scope_contrasts_total": 4,
+    "direct_contradictions_both_sides": 0,
+    "direct_contradictions_total": 0,
+    "qualifier_spans": 19,
+    "qualifier_spans_total": 22,
+    "evidence_spans_with_any_overlap": 19,
+    "unique_proposals": 19,
+    "exact_proposals": 19,
+    "record_arm_states": {
+      "succeeded": 10,
+      "empty": 2
+    },
+    "unique_passages": 19,
+    "passages_covering_at_least_one_labeled_unit": 14,
+    "characters": 4902
+  },
+  "model2vec_semhash": {
+    "engine_dedup_stats": {},
+    "cosine_candidates": {
+      "0.8": 0,
+      "0.9": 0,
+      "0.95": 0
+    },
+    "document_duplicate_link_counts": {
+      "0.8": 0,
+      "0.9": 0,
+      "0.95": 0
+    },
+    "combined_claim_items": 52,
+    "combined_claim_links": {
+      "0.8": {
+        "exact": 10,
+        "cross_source": 3,
+        "total": 13
+      },
+      "0.9": {
+        "exact": 10,
+        "cross_source": 2,
+        "total": 10
+      },
+      "0.95": {
+        "exact": 10,
+        "cross_source": 2,
+        "total": 10
+      }
+    },
+    "resources": {
+      "wall_seconds": 10.682125302000031,
+      "cpu_seconds": 10.610482000000001,
+      "self_peak_rss_kib": 2439248,
+      "largest_child_peak_rss_kib": 1280
+    },
+    "document_only_resources": {
+      "wall_seconds": 17.23888408400012,
+      "cpu_seconds": 17.527377,
+      "self_peak_rss_kib": 2448888,
+      "largest_child_peak_rss_kib": 10372
+    }
+  },
+  "nuextract_initial_legacy_parser": {
+    "units": 0,
+    "units_total": 22,
+    "rare": 0,
+    "rare_total": 6,
+    "scope_contrasts_both_sides": 0,
+    "scope_contrasts_total": 4,
+    "direct_contradictions_both_sides": 0,
+    "direct_contradictions_total": 0,
+    "qualifier_spans": 0,
+    "qualifier_spans_total": 22,
+    "evidence_spans_with_any_overlap": 1,
+    "unique_proposals": 1,
+    "exact_proposals": 1,
+    "record_arm_states": {
+      "empty": 11,
+      "succeeded": 1
+    },
+    "resources": {
+      "wall_seconds": 108.47130037500006,
+      "cpu_seconds": 198.30257600000002,
+      "self_peak_rss_kib": 18560,
+      "largest_child_peak_rss_kib": 1875688
+    },
+    "tokens": {
+      "prompt_tokens": 2939,
+      "completion_tokens": 831
+    }
+  },
+  "engine_review_same_specialist_backend": {
+    "units": 0,
+    "units_total": 22,
+    "rare": 0,
+    "rare_total": 6,
+    "scope_contrasts_both_sides": 0,
+    "scope_contrasts_total": 4,
+    "direct_contradictions_both_sides": 0,
+    "direct_contradictions_total": 0,
+    "qualifier_spans": 0,
+    "qualifier_spans_total": 22,
+    "evidence_spans_with_any_overlap": 0,
+    "unique_proposals": 0,
+    "exact_proposals": 0,
+    "record_arm_states": {
+      "failed": 12
+    },
+    "resources": {
+      "wall_seconds": 49.06444013100008,
+      "cpu_seconds": 93.559285,
+      "self_peak_rss_kib": 20412,
+      "largest_child_peak_rss_kib": 1826272
+    },
+    "tokens": {
+      "completion_tokens": 50,
+      "prompt_tokens": 2490,
+      "total_tokens": 2540,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "import_error_type": null,
+    "engine_normalized_quotes_verified": 0
+  }
+}

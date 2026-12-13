@@ -1,0 +1,265 @@
+[
+  {
+    "candidate": "GLiNER2",
+    "repository": "https://github.com/fastino-ai/GLiNER2",
+    "sources": [
+      {
+        "path": "pyproject.toml",
+        "url": "https://github.com/fastino-ai/GLiNER2/blob/main/pyproject.toml",
+        "blob_sha": "ac03c42f1798176af20dab7f39651447a4ce806a"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/fastino-ai/GLiNER2/blob/main/README.md",
+        "blob_sha": "431f0c6cbbf51dbc59b10383f6749756012773a8"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/fastino-ai/GLiNER2/blob/main/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    ]
+  },
+  {
+    "candidate": "ctxgraph",
+    "repository": "https://github.com/rohansx/ctxgraph",
+    "sources": [
+      {
+        "path": "Cargo.toml",
+        "url": "https://github.com/rohansx/ctxgraph/blob/main/Cargo.toml",
+        "blob_sha": "e60727764dd5e3ab3385f043af108275aabb9d5c"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/rohansx/ctxgraph/blob/main/README.md",
+        "blob_sha": "beca5cb7d81fa7847324c1106d8398fd574e2396"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/rohansx/ctxgraph/blob/main/LICENSE",
+        "blob_sha": "1a0cff54d9e89ec177028cb6ddcd6168b4d29b55"
+      }
+    ]
+  },
+  {
+    "candidate": "LangExtract",
+    "repository": "https://github.com/google/langextract",
+    "sources": [
+      {
+        "path": "pyproject.toml",
+        "url": "https://github.com/google/langextract/blob/main/pyproject.toml",
+        "blob_sha": "1258200eb65ad58b8b3bd8043169bd7e4e0d6672"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/google/langextract/blob/main/README.md",
+        "blob_sha": "7fdba9d5d447e20aeabbf58288ed523d8ef5c43b"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/google/langextract/blob/main/LICENSE",
+        "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      }
+    ]
+  },
+  {
+    "candidate": "ContextGem",
+    "repository": "https://github.com/shcherbak-ai/contextgem",
+    "sources": [
+      {
+        "path": "pyproject.toml",
+        "url": "https://github.com/shcherbak-ai/contextgem/blob/main/pyproject.toml",
+        "blob_sha": "5c4f2530dcb6fe382d32f1e2cda3ad87a8b032e6"
+      },
+      {
+        "path": "package.json",
+        "url": "https://github.com/shcherbak-ai/contextgem/blob/main/package.json",
+        "blob_sha": "bd6e241cd6a8f6854d9097e992a555ddb0d34778"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/shcherbak-ai/contextgem/blob/main/README.md",
+        "blob_sha": "05d25890748d158c3d01c8412756678a52c7c029"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/shcherbak-ai/contextgem/blob/main/LICENSE",
+        "blob_sha": "559f8bd2e344d4136af07667bcd6976c2e0550cf"
+      }
+    ]
+  },
+  {
+    "candidate": "SemHash",
+    "repository": "https://github.com/MinishLab/semhash",
+    "sources": [
+      {
+        "path": "pyproject.toml",
+        "url": "https://github.com/MinishLab/semhash/blob/main/pyproject.toml",
+        "blob_sha": "0703c977db302a7e9aa0e13331ffea851be9dbdb"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/MinishLab/semhash/blob/main/README.md",
+        "blob_sha": "de94f45dd14ec3f12a872f55daa901229dcc0231"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/MinishLab/semhash/blob/main/LICENSE",
+        "blob_sha": "91de9ab60dda409df0ee5dc5c52db7eedb706bb7"
+      }
+    ]
+  },
+  {
+    "candidate": "EntropyGuard",
+    "repository": "https://github.com/DamianSiuta/entropyguard",
+    "sources": [
+      {
+        "path": "pyproject.toml",
+        "url": "https://github.com/DamianSiuta/entropyguard/blob/main/pyproject.toml",
+        "blob_sha": "167d57dead45323512a705e6b34e291ee5d88e7a"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/DamianSiuta/entropyguard/blob/main/README.md",
+        "blob_sha": "29a72bd5b407455475c2e16ad56a37c30d08edf0"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/DamianSiuta/entropyguard/blob/main/LICENSE",
+        "blob_sha": "e55899f45e6b5f7b0d5d7e4c4884ecfd59054b6e"
+      }
+    ]
+  },
+  {
+    "candidate": "llmbatch",
+    "repository": "https://github.com/mehuljariwala/llm-batch-processor",
+    "sources": [
+      {
+        "path": "pyproject.toml",
+        "url": "https://github.com/mehuljariwala/llm-batch-processor/blob/main/pyproject.toml",
+        "blob_sha": "5208f100257f55d4db5b20310849e802f7007531"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/mehuljariwala/llm-batch-processor/blob/main/README.md",
+        "blob_sha": "0cbd3d9758c80159f1dffe3cc5a5df67faa7ba09"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/mehuljariwala/llm-batch-processor/blob/main/LICENSE",
+        "blob_sha": "155e2bd3963d242e88e098e0c79f0fadcb8689cb"
+      }
+    ]
+  },
+  {
+    "candidate": "Ondine",
+    "repository": "https://github.com/ptimizeroracle/ondine",
+    "sources": [
+      {
+        "path": "pyproject.toml",
+        "url": "https://github.com/ptimizeroracle/ondine/blob/main/pyproject.toml",
+        "blob_sha": "6c0609c74d4e622fad1ac147ebad74f4e743bb32"
+      },
+      {
+        "path": "Cargo.toml",
+        "url": "https://github.com/ptimizeroracle/ondine/blob/main/Cargo.toml",
+        "blob_sha": "4b4efc23b869f8d0f31fe560096d9b4033d300a6"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/ptimizeroracle/ondine/blob/main/README.md",
+        "blob_sha": "fa802f54fe3672f5beb9ad7ebc2f21d42ee7f5dc"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/ptimizeroracle/ondine/blob/main/LICENSE",
+        "blob_sha": "8fb5f72ae2cff66002dab87d37f69512dfb936f7"
+      }
+    ]
+  },
+  {
+    "candidate": "DocETL",
+    "repository": "https://github.com/ucbepic/docetl",
+    "sources": [
+      {
+        "path": "pyproject.toml",
+        "url": "https://github.com/ucbepic/docetl/blob/main/pyproject.toml",
+        "blob_sha": "74646613ddd5fb2557cb91b2abd9b762b918f4cf"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/ucbepic/docetl/blob/main/README.md",
+        "blob_sha": "f8e7542e23bc5dd7a202be13f03193c7aa2a5ba8"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/ucbepic/docetl/blob/main/LICENSE",
+        "blob_sha": "a5412595fa7c2f62014ae7ed7be3009851e7db6c"
+      }
+    ]
+  },
+  {
+    "candidate": "FlashQDA",
+    "repository": "https://github.com/nmkearney/flashqda",
+    "sources": [
+      {
+        "path": "pyproject.toml",
+        "url": "https://github.com/nmkearney/flashqda/blob/main/pyproject.toml",
+        "blob_sha": "ea08a83cfaad11fdc4b7fc692c97e8a48fe469dc"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/nmkearney/flashqda/blob/main/README.md",
+        "blob_sha": "f1b9d3bf5c863ebcaea6392b02bc6c6921eb5f60"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/nmkearney/flashqda/blob/main/LICENSE",
+        "blob_sha": "e72bfddabc15be5718a7cc061ac10e47741d8219"
+      }
+    ]
+  },
+  {
+    "candidate": "Fenic",
+    "repository": "https://github.com/typedef-ai/fenic",
+    "sources": [
+      {
+        "path": "pyproject.toml",
+        "url": "https://github.com/typedef-ai/fenic/blob/main/pyproject.toml",
+        "blob_sha": "73d466db39c3e0592e57a3b12297ee5be86faa9d"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/typedef-ai/fenic/blob/main/README.md",
+        "blob_sha": "b821fa480ec0530c6637a30f510b63eca3144169"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/typedef-ai/fenic/blob/main/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    ]
+  },
+  {
+    "candidate": "Exegete",
+    "repository": "https://github.com/nicotem/exegete",
+    "sources": [
+      {
+        "path": "pyproject.toml",
+        "url": "https://github.com/nicotem/exegete/blob/main/pyproject.toml",
+        "blob_sha": "d932b9a0ad4e37a98524e7cc6c7c06b56b68681c"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/nicotem/exegete/blob/main/README.md",
+        "blob_sha": "86606305e0e6a60dea7a1b7b89174fdc6963bed6"
+      }
+    ]
+  },
+  {
+    "candidate": "NuExtract",
+    "repository": "https://huggingface.co/numind/NuExtract-2.0-2B-GGUF",
+    "sources": [],
+    "note": "Model-card lead from the supplied research report. No artifact or model license was independently verified."
+  }
+]

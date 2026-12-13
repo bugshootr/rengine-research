@@ -1,0 +1,30 @@
+{
+  "fresh": {
+    "wall_seconds": 3.771097150999992,
+    "cpu_seconds": 1.26926851,
+    "calls": 8398,
+    "bytes": 2126455
+  },
+  "resume": {
+    "wall_seconds": 0.034913147999986904,
+    "cpu_seconds": 0.03436218699999993,
+    "calls": 0,
+    "recovered": 8398
+  },
+  "changed_prompt_same_id_reused": true,
+  "changed_versioned_id_processed": true,
+  "calls_on_clean_partial_resume": 2,
+  "duplicate_input_id_successes": 2,
+  "injected_failed": 2,
+  "initial_success": 1,
+  "retry_success": 1,
+  "retry_failed": 1,
+  "retry_skipped": 1,
+  "torn_resume_success": 2,
+  "torn_visible_after_reopen": 1,
+  "torn_duplicate_calls_on_second_restart": 2,
+  "peak_rss_kib": 20360,
+  "arm": "llmbatch",
+  "count": 8398,
+  "python": "3.13.5"
+}
