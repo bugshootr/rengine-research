@@ -1,0 +1,154 @@
+=== THREAD t3_1d8obik | root=R6320 ===
+
+[R6320 P 2024-06-05 parent=- speaker=1]
+TITLE: [27764] Audio Interfaces and Linux
+BODY:
+[27765] Hello everyone
+    
+      [27766] I've been thinking about buying an audio interface for my setup so I can record my guitar and some vocals for little fun projects for myself.Being a linux user, it's always going to take some time to do some research when buying hardware and making sure it works with linux and so I asked a friend of mine who does music production and did a tiny bit of digging and narrowed myself down to a singular option: Scarlett 2i2.
+    
+      [27767] The Scarlett 2i2 has exactly what I need, no more no less and it seems that all Scarlett products work on linux because of it's functional mode. [27768] However I can't shake the feeling that I'm missing something because it didn't take long arrive at this conclusion so I ask you:
+    
+      [27769] What are some audio interfaces that work with linux? [27770] They don't to match the features of the Scarlett 2i2. [27771] As long as they work on linux, it's good enough for me
+[END R6320]
+
+[R6321 C 2024-06-05 parent=UNSPECIFIED speaker=2]
+BODY:
+[27772] The 2i2 works well in Linux. [27773] Support for Scarlett 4th gen was merged into the 6.8 kernel.
+    
+      [27774] In the fall of last year Geoffrey Bennett, the developer behind the Linux support for Scarlett gen 2 and gen 3 interfaces, launched a fundraiser for gen 4 support.
+    
+      [27775] Focusrite supported the effort and donated equipment. [27776] They pledged support from their own engineering team as well.
+    
+      [27777] See Focusrite Linux
+    
+      [27778] Edit: fix url
+https://news.itsfoss.com/focusrite-linux/
+[END R6321]
+
+[R6322 C 2024-06-05 parent=R6321 speaker=1]
+BODY:
+[27779] That's amazing! [27780] Just the fact that they are doing this makes me want to their product just to support them! [27781] I love to see this like this! [27782] Thank you!
+[END R6322]
+
+[R6323 C 2024-06-05 parent=UNSPECIFIED speaker=3]
+BODY:
+[27783] I maintain a list of the audio interfaces I have tested with Linux over the years, along with round-trip latency measurements.
+[27784] https://interfacinglinux.com/linux-compatible-audio-interfaces/
+[END R6323]
+
+[R6324 C 2024-06-05 parent=R6323 speaker=1]
+BODY:
+[27785] Omg this is amazing!
+[END R6324]
+
+[R6325 C 2024-06-05 parent=UNSPECIFIED speaker=4]
+BODY:
+[27786] I've just bought a MOTU Ultralight, which works flawlessly on Linux, and performs well.
+[END R6325]
+
+[R6326 C 2024-06-05 parent=UNSPECIFIED speaker=5]
+BODY:
+[27787] I've been using a 2i2 on linux for years without having to think about it at all fwiw. [27788] Multiple distros, daws, etc, even with a raspberry pi.
+[END R6326]
+
+[R6327 C 2024-06-05 parent=UNSPECIFIED speaker=6]
+BODY:
+[27789] I've been using a MOTU m4 and it works fine now with an updated version of pipewire.
+    
+      [27790] When I first got it, there were some frustrating problems to fix though. [27791] I probably would have gotten a Scarlett back then if I'd known it would save me trouble.
+[END R6327]
+
+[R6328 C 2024-06-05 parent=UNSPECIFIED speaker=7]
+BODY:
+[27792] Unfa has a review on the 2i2 specifically for linux.
+[27793] https://youtu.be/5zFA5piXf8Q?si=KFKXSd9J729v4xQs
+[END R6328]
+
+[R6329 C 2024-06-05 parent=UNSPECIFIED speaker=8]
+BODY:
+[27794] I use both the umc1820 and x32 rack with no problems on Ubuntu and reaper
+[END R6329]
+
+[R6330 C 2024-06-05 parent=UNSPECIFIED speaker=9]
+BODY:
+[27795] Whenever I use a friend's 2i2 I have to use pw-metadata to force clock to 44100 otherwise it sounds nasty. [27796] OTOH, my UMC404HD doesn't have such issue and runs fine at any of its supported sample rates
+[END R6330]
+
+[R6331 C 2024-06-05 parent=UNSPECIFIED speaker=10]
+BODY:
+[27797] I've been using a Behringer UMC202HD. [27798] Its basic but has gotten the job done.
+[END R6331]
+
+[R6332 C 2024-06-06 parent=UNSPECIFIED speaker=11]
+BODY:
+[27799] Behringer UMC404HD user here and was running flawlessly this interface with Fedora 40.
+[END R6332]
+
+[R6333 C 2024-06-05 parent=UNSPECIFIED speaker=12]
+BODY:
+[27800] Check out the RME line of audio interfaces. [27801] Their entire hardware line was designed for seamless Linux compatibility from the outset, ~2 decades ago.* Apparently not so, my bad. [27802] They have had Linux drivers available for their internal interfaces since the 2000's.
+[27803] https://www.rme-usa.com/external-cards.html
+[END R6333]
+
+[R6334 C 2024-06-05 parent=UNSPECIFIED speaker=13]
+BODY:
+[27804] I have a Focusrite too, and it works. [27805] I also have a Sterling H224 that worked out of the box.
+[END R6334]
+
+[R6335 C 2024-06-05 parent=UNSPECIFIED speaker=14]
+BODY:
+[27806] Digidesign Mbox3, working beautifully
+[END R6335]
+
+[R6336 C 2024-06-05 parent=UNSPECIFIED speaker=15]
+BODY:
+[27807] I have a Solo (3rd Gen.) and it worked out of the box. [27808] However I'm not doing much music nowadays and I mostly using it to play Rocksmith. [27809] It needed some tinkering to make it work on proton - wine (especially on NixOS) but that's a very specific use case.
+[END R6336]
+
+[R6337 C 2024-06-05 parent=UNSPECIFIED speaker=16]
+BODY:
+[27810] I'm using an Audient EVO4 without a hassle. [27811] The native loopback functionalities aren't available, but that isn't a problem since we have Pipewire and always had JACK. [27812] The only thing is with firmware updates - they have to be done on Windows or maybe Mac.
+    
+      [27813] As some users already said, Focusrite has been working with Linux devs for support. [27814] I have some Novation gear (which is a Focusrite company) around and I'm very happy to know that their web config app works really fine on Linux. [27815] PreSonus could also be a good choice for being class-compliant and because of Studio One recently compatibility with Linux, but I don't know if they are as supported as the Scarlett.
+    
+      [27816] When choosing my interface, I considered a PreSonus, a Behringer and a MOTU, but ended up choosing the EVO4 because of the price and it's no more no less than what I needed at the time. [27817] I'll maybe buy the MOTU or even a Keith McMillen K-Mix one day, but I don't know if they're working without headaches nowadays and, about the Behringer, I've read that their Linux support has become somewhat wonky recently.
+[END R6337]
+
+[R6338 C 2024-06-05 parent=UNSPECIFIED speaker=17]
+BODY:
+[27818] SSL2 works fine on Ubuntu 20 and 22
+[END R6338]
+
+[R6339 C 2024-06-05 parent=UNSPECIFIED speaker=18]
+BODY:
+[27819] I've got a 2i4, and Ive tried it w Ubuntu, Manjaro, and popOS.  [27820] Works fine, except for some reason, the USB-B cable always gives me trouble at some point.  [27821] I've tried two of them.  [27822] Annoying lol
+    
+      [27823] Maybe it's my computer tho, x1 Thinkpad 🤔
+[END R6339]
+
+[R6340 C 2024-06-06 parent=UNSPECIFIED speaker=19]
+BODY:
+[27824] I use Scarlett interfaces, including a 2i2, with GNU/Linux + Bitwig all the time. [27825] It works great out of the box for me
+[END R6340]
+
+[R6341 C 2024-06-06 parent=UNSPECIFIED speaker=20]
+BODY:
+[27826] UAD Volt series works great out of the box.
+[END R6341]
+
+[R6342 C 2024-06-06 parent=UNSPECIFIED speaker=21]
+BODY:
+[27827] I use a tascam model 12, which is likely overkill if you only want a couple inputs, but it has the benefit of also being a mixer and you can do multi track recording.  [27828] The main thing to look for is class compliant devices.  [27829] If it doesn’t say class compliant, I suggest just not buying it, also I would not buy something that requires special software unless it’s browser based.
+[END R6342]
+
+[R6343 C 2024-06-06 parent=UNSPECIFIED speaker=22]
+BODY:
+[27830] I use Behringer U-Phoria UMC404HD, but they have a UMC202HD and UMC204HD that would be in the same class as the 2i2 and both would work perfectly for you.
+[END R6343]
+
+[R6344 C 2024-06-06 parent=UNSPECIFIED speaker=23]
+BODY:
+[27831] I’ve got a lexicon alpha which works perfectly. [27832] I’ve also got a couple of mbox 2 which also work perfectly. [27833] The normal mbox 2 also has midi which is nice.
+[END R6344]
+

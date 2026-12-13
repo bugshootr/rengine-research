@@ -1,0 +1,12 @@
+{
+  "batch": "topic-026.txt",
+  "expected_records": 250,
+  "previously_processed": 0,
+  "new_cited_records": 23,
+  "new_reported_no_findings": 2,
+  "pending": 225,
+  "missing": 0,
+  "errors": 0,
+  "state": "incomplete_or_invalid",
+  "semantic_review_verified": false
+}

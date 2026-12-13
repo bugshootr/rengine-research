@@ -1,0 +1,153 @@
+=== THREAD t3_1w48av9 | root=R3302 ===
+
+[R3302 P 2026-09-01 parent=- speaker=1]
+TITLE: [15925] Best linux laptop for battery life?
+BODY:
+[15926] What's the best laptop right now for installing Linux and maximising it to one charge per day, something like 6 to 8 hours of moderate use with docker, IDEs and that kind of stuff running?
+    
+      [15927] Totally new to this but I did some research and I land upon a few routes as far as I can tell right now.  [15928] Been looking around and checking out what people has been doing recently and eyeballing second hand devices. [15929] I personally have a razorblade 16 with me so I'm not gonna bother playing games on this device, the goal is a highly mobile device that I can take with me on the move for work.
+    
+        
+      
+      [15930] macbook air or pro, 13" or 14", m1 or m2 or soon m3 as asahi announced, I know any linux on it is going to drain a bit more power on it, but I hate macOS as much as windows thus we know what to try out next. [15931] I'm hoping It'll probably be 6 to 8 hours of real use battery. [15932] So I need your thoughts and if it is really a big tax on the battery. [15933] (I'm leaning on trying out m1 pro 14" cuz they have higher ram options)
+    
+    
+      
+      [15934] or take the compromise of using older generations of thinkpad, x1 carbon, T14s or T14 which will have less battery hours, I'm thinking potentially 4 to 6 hours could be less... [15935] and it definitely differ by generations and cpu chip, more importantly most of my locally sourced second hands are old power hungry intels, 11th to 13th gen cpu.
+    
+    
+      
+      [15936] or is this simply not viable and macbook with macOS is the only way.
+    
+    
+      
+      [15937] If any of you have those setup or you have a different solution please let me know what your model is and how well it behave.
+[END R3302]
+
+[R3303 C 2026-09-01 parent=UNSPECIFIED speaker=2]
+BODY:
+[15938] Asahi consumes 3x more idle power than MacOS and has no graphics drivers capable of using hw-acceleration features, dedicated encoders, ANE, etc., so at present it is essentially a huge waste to buy any Apple Silicon Macbook for the purpose of running Linux.
+    
+      [15939] Lenovo E14 Gen7 (2025 model with Intel chipset) works great with Linux, supports fingerprint reader OOTB, up to 64GB of DDR5 removable SO-DIMM RAM, two removable M2 SSD slots, M2 WIFI card & 16:10 1800p matt display, full aluminum body is a $10 option. [15940] With optional 64Wh battery 8hrs of standard work day is easily possible.
+[END R3303]
+
+[R3304 C 2026-09-01 parent=R3303 speaker=3]
+BODY:
+[15941] Full aluminum???? [15942] I had no idea the e series offered that.  [15943] I’ve only been using x13, x1c or t14s because i hate the plastic feel to it.
+    
+      [15944] Sounds perfect though.
+[END R3304]
+
+[R3305 C 2026-09-04 parent=R3303 speaker=4]
+BODY:
+[15945] You can get second hand MacBook decently cheaply (I paid 350 for a MacBook pro m1 with 16gb/1tb), and Asahi works great IMO. [15946] Power drain might be higher than on MacOS but it's still better than the other laptops I've tried.
+[END R3305]
+
+[R3306 C 2026-09-04 parent=R3305 speaker=2]
+BODY:
+[15947] Sure, for a light use case, but OP needs something with >=32GB RAM.
+[END R3306]
+
+[R3307 C 2026-09-01 parent=UNSPECIFIED speaker=5]
+BODY:
+[15948] FW13 Pro with Intel series 3 motherboard.
+[END R3307]
+
+[R3308 C 2026-09-01 parent=UNSPECIFIED speaker=6]
+BODY:
+[15949] ThinkPad x1 Carbon
+[END R3308]
+
+[R3309 C 2026-09-01 parent=UNSPECIFIED speaker=7]
+BODY:
+[15950] Lenovo t480 with power bridge 24wh + 72wh batteries. [15951] Heavy. [15952] But you're gonna get 15 hours.
+[END R3309]
+
+[R3310 C 2026-09-04 parent=R3309 speaker=8]
+BODY:
+[15953] Thinkpads  8th gen or newer on Linux are surprisingly efficient I was getting over 8 hrs of development on mine
+[END R3310]
+
+[R3311 C 2026-09-05 parent=R3310 speaker=7]
+BODY:
+[15954] Yeah, I get about 8-9 hours of dev time on my 13th gen x1c.
+[END R3311]
+
+[R3312 C 2026-09-02 parent=UNSPECIFIED speaker=9]
+BODY:
+[15955] Kubuntu Focus Ar GEN 1 Panther Lake 16". [15956] Great screen, web cam, battery life. [15957] Very thin and light, validated Linux.
+[END R3312]
+
+[R3313 C 2026-09-03 parent=UNSPECIFIED speaker=10]
+BODY:
+[15958] Anything with Panther Lake
+[END R3313]
+
+[R3314 C 2026-09-05 parent=R3313 speaker=11]
+BODY:
+[15959] Why not an ARM chip? [15960] If power-efficiency/battery life is No. [15961] 1 priority.
+[END R3314]
+
+[R3315 C 2026-09-05 parent=R3314 speaker=10]
+BODY:
+[15962] Because Linux on ARM sucks. [15963] Compatibility is scarce and battery life is bad.
+[END R3315]
+
+[R3316 C 2026-09-03 parent=UNSPECIFIED speaker=12]
+BODY:
+[15964] Newest intel portable mobile processors are pretty efficent. [15965] Panther lake
+[END R3316]
+
+[R3317 C 2026-09-01 parent=UNSPECIFIED speaker=13]
+BODY:
+[15966] Framework 13 Pro with Panther Lake
+[END R3317]
+
+[R3318 C 2026-09-01 parent=UNSPECIFIED speaker=14]
+BODY:
+[15967] System76 Lemur Pro
+[END R3318]
+
+[R3319 C 2026-09-02 parent=UNSPECIFIED speaker=15]
+BODY:
+[15968] My X1 carbon 13th lasts around 12 hours on balanced with office, browsing or IDE's. [15969] Hefty price tag tho.
+[END R3319]
+
+[R3320 C 2026-12-04 parent=R3319 speaker=16]
+BODY:
+[15970] Mine is being delivered today. [15971] What distro are you on? [15972] Any configuration tips?
+[END R3320]
+
+[R3321 C 2026-12-04 parent=R3320 speaker=15]
+BODY:
+[15973] I run arch with kde and the scx_lavd scheduler in powersafe mode.
+    
+      [15974] I can't say much about device specific configurations, it's pretty much a flawless device without any quirks linux wise. [15975] The only thing that comes to my mind is the WWAN module. [15976] If you want use cell network, you have to run the lenovo fcc unlock. [15977] I use this repo for that, with a slightly different setup for arch.
+[15978] https://github.com/twh/wwan-unlock
+[END R3321]
+
+[R3322 C 2026-09-02 parent=UNSPECIFIED speaker=17]
+BODY:
+[15979] Thinkpad X9p
+[END R3322]
+
+[R3323 C 2026-09-01 parent=UNSPECIFIED speaker=18]
+BODY:
+[15980] I would definitely have a look at the new ThinkPad T14s (Gen 7) or the cheaper Asus Zenbook, both with Snapdragon x2. [15981] Battery life and performance are great. [15982] Linux compatibility should be good now.
+[END R3323]
+
+[R3324 C 2026-09-01 parent=R3323 speaker=19]
+BODY:
+[15983] Should be or is?
+[END R3324]
+
+[R3325 C 2026-09-01 parent=R3324 speaker=18]
+BODY:
+[15984] Just checked quickly using Gemini for ASUS Zenbook A16 : remaining issues concern NPU performance, infrared camera and fans fine tuning.
+[END R3325]
+
+[R3326 C 2026-09-01 parent=UNSPECIFIED speaker=20]
+BODY:
+[15985] For software development my 14" ZenBook lasts ~12h because almost the entire screen is black and it has an OLED display.
+[END R3326]
+

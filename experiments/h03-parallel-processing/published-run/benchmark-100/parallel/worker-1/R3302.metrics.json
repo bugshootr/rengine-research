@@ -1,0 +1,10 @@
+{
+  "start_utc": "2026-12-13T18:46:04.224252+00:00",
+  "end_utc": "2026-12-13T18:47:07.353448+00:00",
+  "elapsed_seconds": 63.129196,
+  "discussion_records": 25,
+  "discussion_characters": 6770,
+  "response_bytes": 6062,
+  "resolver_errors": 0,
+  "model_token_usage": "unavailable"
+}
