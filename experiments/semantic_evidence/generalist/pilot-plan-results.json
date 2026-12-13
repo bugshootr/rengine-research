@@ -1,0 +1,11 @@
+{
+  "mode": "plan_only",
+  "sources": 12,
+  "planned_calls": 36,
+  "max_rendered_input_tokens": 115200,
+  "max_generated_tokens": 18432,
+  "body_characters_by_condition": {
+    "single": 5763,
+    "dual": 11526
+  }
+}

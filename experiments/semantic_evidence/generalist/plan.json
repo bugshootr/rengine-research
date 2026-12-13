@@ -1,0 +1,7 @@
+{
+  "status": "development proposal, review and freeze before a fresh holdout",
+  "backend": {"runtime": "llama.cpp b13171", "context_tokens": 4096, "max_prompt_tokens": 3200, "temperature": 0, "seed": 42, "reasoning": false, "concurrency": 1, "cloud_threads": 2, "target_pc_threads": 8, "over_limit": "explicit unsupported, no truncation"},
+  "conditions": {"single": {"passes": ["single"], "output_tokens_per_pass": 768}, "dual": {"passes": ["primary", "counterexamples"], "output_tokens_per_pass": 384}},
+  "development_max_records": 12,
+  "holdout_design": {"probability_records": 48, "challenge_records": 24, "sampling_unit": "thread", "reference_reviewers": 2}
+}
