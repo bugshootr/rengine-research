@@ -1,0 +1,18 @@
+{
+  "objective": "What reduces ink smearing in a small paper-label workshop, and under which conditions?",
+  "sources": [
+    {"id":"a","text":"I ran the trial on matte stock. A five-minute drying pause reduced smearing on matte stock. Overnight storage in a sealed tin restored legibility after the flood."},
+    {"id":"b","text":"I repeated the same matte-stock setup. A five-minute drying pause did not reduce smearing on matte stock. We used the same ink and room temperature."},
+    {"id":"c","text":"On glossy stock, a five-minute drying pause reduced smearing. The result on matte stock is unknown."},
+    {"id":"d","text":"Mara said the fan reduced smearing on matte stock. I never tested the fan myself. I found that lowering pressure reduced smearing on damp stock only."},
+    {"id":"e","text":"I repeated the workshop trial. Giving the matte labels five minutes to dry made the marks less likely to smear."},
+    {"id":"f","text":"A five-minute drying pause reduced smearing on matte stock. I copied that sentence from the first report."},
+    {"id":"g","text":"On matte stock a pause might help in winter. Our December reading was 12 smears per 100 labels."},
+    {"id":"h","text":"On matte stock a pause might help in winter. Our December reading was 21 smears per 100 labels."},
+    {"id":"i","text":"The café technician found  that a slower roller reduced streaks. She reported it only for blue ink."},
+    {"id":"j","text":"I like the look of these labels on my cupboard."},
+    {"id":"k","text":""},
+    {"id":"l","text":"Workshop log. [FILLER] The operator stopped the fan after the paper curled. A cork spacer stopped the roller from stamping a second ghost mark. Separate tests will follow."}
+  ],
+  "fillers": {"l": {"count": 28, "sentence": "We compared ink smearing on matte paper labels, recorded the time, shuffled the labels, and repeated the same setup."}}
+}

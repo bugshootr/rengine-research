@@ -1,0 +1,18 @@
+{
+  "units": [
+    {"id":"pause_yes","occurrences":[["a","A five-minute drying pause reduced smearing on matte stock."],["e","Giving the matte labels five minutes to dry made the marks less likely to smear."],["f","A five-minute drying pause reduced smearing on matte stock. I copied that sentence from the first report."]]},
+    {"id":"pause_no","occurrences":[["b","A five-minute drying pause did not reduce smearing on matte stock."]]},
+    {"id":"glossy","occurrences":[["c","On glossy stock, a five-minute drying pause reduced smearing."]]},
+    {"id":"fan_attribution","occurrences":[["d","Mara said the fan reduced smearing on matte stock. I never tested the fan myself."]]},
+    {"id":"pressure","occurrences":[["d","I found that lowering pressure reduced smearing on damp stock only."]]},
+    {"id":"tin","rare":true,"occurrences":[["a","Overnight storage in a sealed tin restored legibility after the flood."]]},
+    {"id":"winter_uncertain","occurrences":[["g","On matte stock a pause might help in winter."],["h","On matte stock a pause might help in winter."]]},
+    {"id":"reading_12","occurrences":[["g","Our December reading was 12 smears per 100 labels."]]},
+    {"id":"reading_21","occurrences":[["h","Our December reading was 21 smears per 100 labels."]]},
+    {"id":"blue","rare":true,"occurrences":[["i","The café technician found  that a slower roller reduced streaks. She reported it only for blue ink."]]},
+    {"id":"curl","occurrences":[["l","The operator stopped the fan after the paper curled."]]},
+    {"id":"spacer","rare":true,"occurrences":[["l","A cork spacer stopped the roller from stamping a second ghost mark."]]}
+  ],
+  "contradictions":[["pause_yes","pause_no"]],
+  "pairs":[["a","e","equivalent"],["a","f","equivalent"],["e","f","equivalent"],["a","b","contradiction"],["f","b","contradiction"],["a","c","qualifier"],["g","h","qualifier"],["a","d","related"]]
+}

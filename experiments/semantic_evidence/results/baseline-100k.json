@@ -1,0 +1,24 @@
+{
+  "fresh": {
+    "wall_seconds": 13.483347342000002,
+    "cpu_seconds": 13.390213129000001,
+    "calls": 100000,
+    "bytes": 6766670
+  },
+  "resume": {
+    "wall_seconds": 3.6407486219999896,
+    "cpu_seconds": 3.6241553229999983,
+    "calls": 0,
+    "recovered": 100000
+  },
+  "changed_prompt_same_id_reused": true,
+  "calls_on_clean_partial_resume": 2,
+  "failed_then_retried": true,
+  "empty_retained": true,
+  "malformed": "raises JSONDecodeError",
+  "torn": "raises JSONDecodeError",
+  "peak_rss_kib": 169632,
+  "arm": "baseline",
+  "count": 100000,
+  "python": "3.13.5"
+}
