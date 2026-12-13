@@ -1,0 +1,11 @@
+# T02 information-count reevaluation (2026-12-13)
+Source: owner supplied evaluator transcript, summarized here; not an independent re-verification of claims by Director. Mapping verified against T02-blind-administration.md: X integrated candidate, Y conventional baseline.
+Exact-brief evaluation: common 37, X-only 12, Y-only 18, X total 49, Y total 55, union 67. Y leads by six units (+12.24% relative to X); 19 vs 12 reported web query strings, respectively. No query/time penalty. 
+| Sensitivity scenario | Integrated X | Conventional Y |
+|---|---:|---:|
+| Main, moderate granularity | 49 | 55 |
+| Stricter citation support | 48 | 52 |
+| Coarser granularity | 46 | 50 |
+| Very coarse granularity | 45 | 45 |
+Common evidence: environment/light 9, enclosures 10, material differences 6, handling/remediation 9, experiments/limits 3. Candidate-exclusive contributions emphasize low RH risks, paper/plastic tradeoffs, adhesion, fragile media, historical albums, film incompatibility, display copies/spacers, longitudinal aging study and avoiding home chemical treatment. Conventional-exclusive contributions emphasize more specific humidity and refrigeration targets, hydrolysis, cumulative light exposure, dye/pigment inkjet differences, acetate autocatalysis, iron-gall ink, mold/water incident handling, pollutants/pests, 2012 dose-response experiment and periodic inspection. Evaluator removed X12 and Y01/Y17/Y18 under direct-citation-only scenario; complementary corroboration was otherwise allowed. No findings newly discovered by evaluator credited to reports. Access limitations: abstract for Zou, public ISO description, indexed NEDCC excerpts, selective verification. Granularity is not standardized. 
+Combined descriptive counts of final exact-brief T01 and T02: conventional 83, candidate 74, but cross-topic sums are not a validated pooled effect; T01 tie under alternative segmentation and T02 tie under coarsest segmentation. No demonstrated Web-Search-only candidate advantage, no causal conclusion (unequal query counts in T02, incomplete symmetric discovery traces, different tasks, partial source verification). Preserve negative results and all earlier evaluations. Per owner, web-only series suspended; full hybrid H01 is next. This attachment is T02 evaluation, not H01 search results. No methodology changes or new engine work.
