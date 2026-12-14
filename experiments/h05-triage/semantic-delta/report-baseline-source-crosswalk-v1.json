@@ -1,0 +1,1246 @@
+{
+  "schema": "report-baseline-source-crosswalk-v1",
+  "baselineFile": "raport_migrare_windows_linux_extins.md",
+  "baselineSha256": "331ba022adab27e93f295fe6e8090f1521067c523385cef8632eeda6c316affe",
+  "baselineEntries": 246,
+  "entriesWithRecordMentions": 199,
+  "distinctRecordMentions": 216,
+  "entries": [
+    {
+      "id": "C001",
+      "recordIds": [
+        "R1055",
+        "R0861"
+      ]
+    },
+    {
+      "id": "C002",
+      "recordIds": [
+        "R1235"
+      ]
+    },
+    {
+      "id": "C003",
+      "recordIds": [
+        "R0444"
+      ]
+    },
+    {
+      "id": "C004",
+      "recordIds": [
+        "R0385"
+      ]
+    },
+    {
+      "id": "C005",
+      "recordIds": [
+        "R0031"
+      ]
+    },
+    {
+      "id": "C006",
+      "recordIds": [
+        "R7988"
+      ]
+    },
+    {
+      "id": "C007",
+      "recordIds": [
+        "R0001"
+      ]
+    },
+    {
+      "id": "C008",
+      "recordIds": [
+        "R7991"
+      ]
+    },
+    {
+      "id": "C009",
+      "recordIds": [
+        "R3217"
+      ]
+    },
+    {
+      "id": "C010",
+      "recordIds": [
+        "R0456"
+      ]
+    },
+    {
+      "id": "C011",
+      "recordIds": [
+        "R1148"
+      ]
+    },
+    {
+      "id": "C102",
+      "recordIds": [
+        "R1313"
+      ]
+    },
+    {
+      "id": "C104",
+      "recordIds": [
+        "R1553"
+      ]
+    },
+    {
+      "id": "C110",
+      "recordIds": [
+        "R0359"
+      ]
+    },
+    {
+      "id": "C111",
+      "recordIds": [
+        "R2845"
+      ]
+    },
+    {
+      "id": "C118",
+      "recordIds": [
+        "R0056"
+      ]
+    },
+    {
+      "id": "C012",
+      "recordIds": [
+        "R7020"
+      ]
+    },
+    {
+      "id": "C013",
+      "recordIds": [
+        "R7013"
+      ]
+    },
+    {
+      "id": "C014",
+      "recordIds": [
+        "R6910"
+      ]
+    },
+    {
+      "id": "C015",
+      "recordIds": [
+        "R6505",
+        "R6796",
+        "R6687"
+      ]
+    },
+    {
+      "id": "C016",
+      "recordIds": [
+        "R2977"
+      ]
+    },
+    {
+      "id": "C017",
+      "recordIds": [
+        "R2436"
+      ]
+    },
+    {
+      "id": "C018",
+      "recordIds": [
+        "R1281"
+      ]
+    },
+    {
+      "id": "C098",
+      "recordIds": [
+        "R0444"
+      ]
+    },
+    {
+      "id": "C112",
+      "recordIds": [
+        "R6628"
+      ]
+    },
+    {
+      "id": "C113",
+      "recordIds": [
+        "R6575",
+        "R6705"
+      ]
+    },
+    {
+      "id": "C114",
+      "recordIds": [
+        "R6713"
+      ]
+    },
+    {
+      "id": "C123",
+      "recordIds": [
+        "R1077"
+      ]
+    },
+    {
+      "id": "C019",
+      "recordIds": [
+        "R5335"
+      ]
+    },
+    {
+      "id": "C020",
+      "recordIds": [
+        "R5407"
+      ]
+    },
+    {
+      "id": "C021",
+      "recordIds": [
+        "R0320"
+      ]
+    },
+    {
+      "id": "C022",
+      "recordIds": [
+        "R0349"
+      ]
+    },
+    {
+      "id": "C023",
+      "recordIds": [
+        "R0759"
+      ]
+    },
+    {
+      "id": "C024",
+      "recordIds": [
+        "R5588"
+      ]
+    },
+    {
+      "id": "C025",
+      "recordIds": [
+        "R5232"
+      ]
+    },
+    {
+      "id": "C026",
+      "recordIds": [
+        "R0681"
+      ]
+    },
+    {
+      "id": "C027",
+      "recordIds": [
+        "R0247"
+      ]
+    },
+    {
+      "id": "C028",
+      "recordIds": [
+        "R0247",
+        "R0779"
+      ]
+    },
+    {
+      "id": "C101",
+      "recordIds": [
+        "R0796"
+      ]
+    },
+    {
+      "id": "C108",
+      "recordIds": [
+        "R2068"
+      ]
+    },
+    {
+      "id": "C029",
+      "recordIds": [
+        "R2067"
+      ]
+    },
+    {
+      "id": "C030",
+      "recordIds": [
+        "R6255"
+      ]
+    },
+    {
+      "id": "C031",
+      "recordIds": [
+        "R6425"
+      ]
+    },
+    {
+      "id": "C032",
+      "recordIds": [
+        "R5918"
+      ]
+    },
+    {
+      "id": "C033",
+      "recordIds": [
+        "R6478"
+      ]
+    },
+    {
+      "id": "C034",
+      "recordIds": [
+        "R5828"
+      ]
+    },
+    {
+      "id": "C035",
+      "recordIds": [
+        "R5814"
+      ]
+    },
+    {
+      "id": "C036",
+      "recordIds": [
+        "R6167"
+      ]
+    },
+    {
+      "id": "C037",
+      "recordIds": [
+        "R6426"
+      ]
+    },
+    {
+      "id": "C038",
+      "recordIds": [
+        "R5742"
+      ]
+    },
+    {
+      "id": "C105",
+      "recordIds": [
+        "R6377"
+      ]
+    },
+    {
+      "id": "C127",
+      "recordIds": [
+        "R5918",
+        "R5910"
+      ]
+    },
+    {
+      "id": "C039",
+      "recordIds": [
+        "R1055"
+      ]
+    },
+    {
+      "id": "C040",
+      "recordIds": [
+        "R1055"
+      ]
+    },
+    {
+      "id": "C041",
+      "recordIds": [
+        "R2387"
+      ]
+    },
+    {
+      "id": "C042",
+      "recordIds": [
+        "R2387",
+        "R2014"
+      ]
+    },
+    {
+      "id": "C043",
+      "recordIds": [
+        "R2022"
+      ]
+    },
+    {
+      "id": "C044",
+      "recordIds": [
+        "R4468"
+      ]
+    },
+    {
+      "id": "C045",
+      "recordIds": [
+        "R1657"
+      ]
+    },
+    {
+      "id": "C046",
+      "recordIds": [
+        "R1989"
+      ]
+    },
+    {
+      "id": "C047",
+      "recordIds": [
+        "R1989"
+      ]
+    },
+    {
+      "id": "C048",
+      "recordIds": [
+        "R4110"
+      ]
+    },
+    {
+      "id": "C049",
+      "recordIds": [
+        "R2250"
+      ]
+    },
+    {
+      "id": "C097",
+      "recordIds": [
+        "R1235"
+      ]
+    },
+    {
+      "id": "C099",
+      "recordIds": [
+        "R0886"
+      ]
+    },
+    {
+      "id": "C106",
+      "recordIds": [
+        "R3911"
+      ]
+    },
+    {
+      "id": "C050",
+      "recordIds": [
+        "R0861",
+        "R1055"
+      ]
+    },
+    {
+      "id": "C051",
+      "recordIds": [
+        "R0861"
+      ]
+    },
+    {
+      "id": "C052",
+      "recordIds": [
+        "R0713"
+      ]
+    },
+    {
+      "id": "C053",
+      "recordIds": [
+        "R0065"
+      ]
+    },
+    {
+      "id": "C054",
+      "recordIds": [
+        "R2231"
+      ]
+    },
+    {
+      "id": "C055",
+      "recordIds": [
+        "R1055"
+      ]
+    },
+    {
+      "id": "C056",
+      "recordIds": [
+        "R1055"
+      ]
+    },
+    {
+      "id": "C057",
+      "recordIds": [
+        "R0247"
+      ]
+    },
+    {
+      "id": "C058",
+      "recordIds": [
+        "R3931"
+      ]
+    },
+    {
+      "id": "C059",
+      "recordIds": [
+        "R7400"
+      ]
+    },
+    {
+      "id": "C060",
+      "recordIds": [
+        "R7400"
+      ]
+    },
+    {
+      "id": "C061",
+      "recordIds": [
+        "R7218"
+      ]
+    },
+    {
+      "id": "C062",
+      "recordIds": [
+        "R7242"
+      ]
+    },
+    {
+      "id": "C063",
+      "recordIds": [
+        "R7272"
+      ]
+    },
+    {
+      "id": "C064",
+      "recordIds": [
+        "R1908"
+      ]
+    },
+    {
+      "id": "C065",
+      "recordIds": [
+        "R1757"
+      ]
+    },
+    {
+      "id": "C066",
+      "recordIds": [
+        "R2243"
+      ]
+    },
+    {
+      "id": "C067",
+      "recordIds": [
+        "R8001"
+      ]
+    },
+    {
+      "id": "C100",
+      "recordIds": [
+        "R0861"
+      ]
+    },
+    {
+      "id": "C103",
+      "recordIds": [
+        "R0145"
+      ]
+    },
+    {
+      "id": "C115",
+      "recordIds": [
+        "R7158"
+      ]
+    },
+    {
+      "id": "C122",
+      "recordIds": [
+        "R2705"
+      ]
+    },
+    {
+      "id": "C068",
+      "recordIds": [
+        "R3411"
+      ]
+    },
+    {
+      "id": "C069",
+      "recordIds": [
+        "R3759"
+      ]
+    },
+    {
+      "id": "C070",
+      "recordIds": [
+        "R3299"
+      ]
+    },
+    {
+      "id": "C071",
+      "recordIds": [
+        "R3529"
+      ]
+    },
+    {
+      "id": "C072",
+      "recordIds": [
+        "R3931"
+      ]
+    },
+    {
+      "id": "C073",
+      "recordIds": [
+        "R3786"
+      ]
+    },
+    {
+      "id": "C074",
+      "recordIds": [
+        "R3800"
+      ]
+    },
+    {
+      "id": "C075",
+      "recordIds": [
+        "R2231"
+      ]
+    },
+    {
+      "id": "C076",
+      "recordIds": [
+        "R1055"
+      ]
+    },
+    {
+      "id": "C077",
+      "recordIds": [
+        "R0872"
+      ]
+    },
+    {
+      "id": "C078",
+      "recordIds": [
+        "R7634"
+      ]
+    },
+    {
+      "id": "C079",
+      "recordIds": [
+        "R3110"
+      ]
+    },
+    {
+      "id": "C080",
+      "recordIds": [
+        "R1584"
+      ]
+    },
+    {
+      "id": "C081",
+      "recordIds": [
+        "R7622"
+      ]
+    },
+    {
+      "id": "C082",
+      "recordIds": [
+        "R7637"
+      ]
+    },
+    {
+      "id": "C083",
+      "recordIds": [
+        "R7631"
+      ]
+    },
+    {
+      "id": "C084",
+      "recordIds": [
+        "R2050"
+      ]
+    },
+    {
+      "id": "C085",
+      "recordIds": [
+        "R2240"
+      ]
+    },
+    {
+      "id": "C107",
+      "recordIds": [
+        "R1654"
+      ]
+    },
+    {
+      "id": "C116",
+      "recordIds": [
+        "R7873"
+      ]
+    },
+    {
+      "id": "C126",
+      "recordIds": [
+        "R2735"
+      ]
+    },
+    {
+      "id": "C128",
+      "recordIds": [
+        "R8074"
+      ]
+    },
+    {
+      "id": "C086",
+      "recordIds": [
+        "R2067"
+      ]
+    },
+    {
+      "id": "C087",
+      "recordIds": [
+        "R0866"
+      ]
+    },
+    {
+      "id": "C088",
+      "recordIds": [
+        "R1300"
+      ]
+    },
+    {
+      "id": "C089",
+      "recordIds": [
+        "R1545"
+      ]
+    },
+    {
+      "id": "C090",
+      "recordIds": [
+        "R1925"
+      ]
+    },
+    {
+      "id": "C091",
+      "recordIds": [
+        "R2068"
+      ]
+    },
+    {
+      "id": "C117",
+      "recordIds": [
+        "R0409"
+      ]
+    },
+    {
+      "id": "C121",
+      "recordIds": [
+        "R1646"
+      ]
+    },
+    {
+      "id": "C124",
+      "recordIds": [
+        "R0315"
+      ]
+    },
+    {
+      "id": "C092",
+      "recordIds": [
+        "R0251"
+      ]
+    },
+    {
+      "id": "C093",
+      "recordIds": [
+        "R2083"
+      ]
+    },
+    {
+      "id": "C094",
+      "recordIds": [
+        "R3053"
+      ]
+    },
+    {
+      "id": "C095",
+      "recordIds": [
+        "R1154"
+      ]
+    },
+    {
+      "id": "C096",
+      "recordIds": [
+        "R2953"
+      ]
+    },
+    {
+      "id": "C109",
+      "recordIds": [
+        "R0255"
+      ]
+    },
+    {
+      "id": "C119",
+      "recordIds": [
+        "R0806"
+      ]
+    },
+    {
+      "id": "C120",
+      "recordIds": [
+        "R1500"
+      ]
+    },
+    {
+      "id": "C125",
+      "recordIds": [
+        "R2924"
+      ]
+    },
+    {
+      "id": "X001",
+      "recordIds": [
+        "R0015",
+        "R0024"
+      ]
+    },
+    {
+      "id": "X002",
+      "recordIds": [
+        "R0188"
+      ]
+    },
+    {
+      "id": "X003",
+      "recordIds": [
+        "R0217"
+      ]
+    },
+    {
+      "id": "X004",
+      "recordIds": [
+        "R0090"
+      ]
+    },
+    {
+      "id": "X005",
+      "recordIds": [
+        "R1124"
+      ]
+    },
+    {
+      "id": "X006",
+      "recordIds": [
+        "R0077"
+      ]
+    },
+    {
+      "id": "X007",
+      "recordIds": [
+        "R0062",
+        "R0641"
+      ]
+    },
+    {
+      "id": "X008",
+      "recordIds": [
+        "R0008"
+      ]
+    },
+    {
+      "id": "X009",
+      "recordIds": [
+        "R1043"
+      ]
+    },
+    {
+      "id": "X010",
+      "recordIds": [
+        "R1547"
+      ]
+    },
+    {
+      "id": "X011",
+      "recordIds": [
+        "R0620"
+      ]
+    },
+    {
+      "id": "X012",
+      "recordIds": [
+        "R0030"
+      ]
+    },
+    {
+      "id": "X013",
+      "recordIds": [
+        "R0596",
+        "R0597"
+      ]
+    },
+    {
+      "id": "X014",
+      "recordIds": [
+        "R0037"
+      ]
+    },
+    {
+      "id": "X015",
+      "recordIds": [
+        "R1279"
+      ]
+    },
+    {
+      "id": "X016",
+      "recordIds": [
+        "R0689",
+        "R0691"
+      ]
+    },
+    {
+      "id": "X017",
+      "recordIds": [
+        "R1082"
+      ]
+    },
+    {
+      "id": "X018",
+      "recordIds": [
+        "R1085",
+        "R1070"
+      ]
+    },
+    {
+      "id": "X019",
+      "recordIds": [
+        "R1781"
+      ]
+    },
+    {
+      "id": "X020",
+      "recordIds": [
+        "R1787"
+      ]
+    },
+    {
+      "id": "X021",
+      "recordIds": [
+        "R0841"
+      ]
+    },
+    {
+      "id": "X022",
+      "recordIds": [
+        "R0054"
+      ]
+    },
+    {
+      "id": "X023",
+      "recordIds": [
+        "R0792"
+      ]
+    },
+    {
+      "id": "X024",
+      "recordIds": [
+        "R1464"
+      ]
+    },
+    {
+      "id": "X025",
+      "recordIds": [
+        "R1589"
+      ]
+    },
+    {
+      "id": "X026",
+      "recordIds": [
+        "R0025"
+      ]
+    },
+    {
+      "id": "X027",
+      "recordIds": [
+        "R0210"
+      ]
+    },
+    {
+      "id": "X028",
+      "recordIds": [
+        "R2234"
+      ]
+    },
+    {
+      "id": "X029",
+      "recordIds": [
+        "R2439"
+      ]
+    },
+    {
+      "id": "X030",
+      "recordIds": [
+        "R6157",
+        "R6159",
+        "R6161",
+        "R6163",
+        "R6168",
+        "R6171"
+      ]
+    },
+    {
+      "id": "X031",
+      "recordIds": [
+        "R6170"
+      ]
+    },
+    {
+      "id": "X032",
+      "recordIds": [
+        "R6172"
+      ]
+    },
+    {
+      "id": "X033",
+      "recordIds": [
+        "R6094",
+        "R6096",
+        "R6098"
+      ]
+    },
+    {
+      "id": "X034",
+      "recordIds": [
+        "R6173"
+      ]
+    },
+    {
+      "id": "X035",
+      "recordIds": [
+        "R6174"
+      ]
+    },
+    {
+      "id": "X036",
+      "recordIds": [
+        "R6330",
+        "R6336",
+        "R6337"
+      ]
+    },
+    {
+      "id": "X037",
+      "recordIds": [
+        "R6379"
+      ]
+    },
+    {
+      "id": "X038",
+      "recordIds": [
+        "R6371"
+      ]
+    },
+    {
+      "id": "X039",
+      "recordIds": [
+        "R6374",
+        "R6375"
+      ]
+    },
+    {
+      "id": "X040",
+      "recordIds": [
+        "R6249",
+        "R6381"
+      ]
+    },
+    {
+      "id": "X041",
+      "recordIds": [
+        "R0048",
+        "R0050"
+      ]
+    },
+    {
+      "id": "X042",
+      "recordIds": [
+        "R0029"
+      ]
+    },
+    {
+      "id": "X043",
+      "recordIds": [
+        "R1057",
+        "R1058",
+        "R1059"
+      ]
+    },
+    {
+      "id": "X044",
+      "recordIds": [
+        "R0332"
+      ]
+    },
+    {
+      "id": "X045",
+      "recordIds": [
+        "R2328"
+      ]
+    },
+    {
+      "id": "X046",
+      "recordIds": [
+        "R2327",
+        "R2332"
+      ]
+    },
+    {
+      "id": "X047",
+      "recordIds": [
+        "R2333",
+        "R2334"
+      ]
+    },
+    {
+      "id": "X048",
+      "recordIds": [
+        "R0702",
+        "R1648"
+      ]
+    },
+    {
+      "id": "X049",
+      "recordIds": [
+        "R2241"
+      ]
+    },
+    {
+      "id": "X050",
+      "recordIds": [
+        "R3209"
+      ]
+    },
+    {
+      "id": "X051",
+      "recordIds": [
+        "R0338"
+      ]
+    },
+    {
+      "id": "X052",
+      "recordIds": [
+        "R2232"
+      ]
+    },
+    {
+      "id": "X053",
+      "recordIds": [
+        "R0093"
+      ]
+    },
+    {
+      "id": "X054",
+      "recordIds": [
+        "R1150"
+      ]
+    },
+    {
+      "id": "X055",
+      "recordIds": [
+        "R1421",
+        "R1435"
+      ]
+    },
+    {
+      "id": "X056",
+      "recordIds": [
+        "R0794"
+      ]
+    },
+    {
+      "id": "X057",
+      "recordIds": [
+        "R2225"
+      ]
+    },
+    {
+      "id": "X058",
+      "recordIds": [
+        "R1581"
+      ]
+    },
+    {
+      "id": "X059",
+      "recordIds": [
+        "R0100"
+      ]
+    },
+    {
+      "id": "X060",
+      "recordIds": [
+        "R3326"
+      ]
+    },
+    {
+      "id": "X061",
+      "recordIds": [
+        "R3302",
+        "R3303"
+      ]
+    },
+    {
+      "id": "X062",
+      "recordIds": [
+        "R2867",
+        "R2868",
+        "R2869",
+        "R2872",
+        "R2873"
+      ]
+    },
+    {
+      "id": "X063",
+      "recordIds": [
+        "R7628"
+      ]
+    },
+    {
+      "id": "X064",
+      "recordIds": [
+        "R7632"
+      ]
+    },
+    {
+      "id": "X065",
+      "recordIds": [
+        "R7625",
+        "R7626"
+      ]
+    },
+    {
+      "id": "X066",
+      "recordIds": [
+        "R7623",
+        "R7631"
+      ]
+    },
+    {
+      "id": "X067",
+      "recordIds": [
+        "R0355"
+      ]
+    },
+    {
+      "id": "X068",
+      "recordIds": [
+        "R1586",
+        "R1577"
+      ]
+    },
+    {
+      "id": "X069",
+      "recordIds": [
+        "R0092"
+      ]
+    },
+    {
+      "id": "X070",
+      "recordIds": [
+        "R2441"
+      ]
+    },
+    {
+      "id": "X071",
+      "recordIds": [
+        "R2242"
+      ]
+    }
+  ],
+  "limitations": [
+    "Derived from uploaded baseline report, not from new extraction. Record IDs are mentions within entries; source overlap does not establish claim equivalence. W/G/T entries have no R IDs and need semantic comparison. Full baseline remains the uploaded file. Compact map transcribed from local parser output and checked for size and counts; not byte-hash verified in connector."
+  ]
+}
