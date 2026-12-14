@@ -1,0 +1,260 @@
+{
+  "schema": "thematic-retention-audit-v1",
+  "sampleSha": "908ed3fd839f3aba82766287611244bcdda5f817",
+  "method": "Compare full corrected row topic, subject, claim, qualifier and evidence membership against all primary thematic units representing it. Follow aliases if applicable. This is a downstream retention audit, not benchmark gold or full raw truth audit. Independently reopen raw thread to resolve discrepancy on P035:68.",
+  "summary": {
+    "sampleRows": 25,
+    "retainedWithoutMaterialChange": 23,
+    "retainedWithSourceSupportedAttributionCorrection": 1,
+    "deferredMediaPreserved": 1,
+    "materialOmissionsObserved": 0
+  },
+  "decisions": [
+    {
+      "theme": "stability",
+      "row": "E007:25",
+      "units": [
+        "ST008"
+      ],
+      "verdict": "preserved",
+      "reason": "Rollback tools, proposed variants and no-guarantee caveat."
+    },
+    {
+      "theme": "stability",
+      "row": "E007:24",
+      "units": [
+        "ST095"
+      ],
+      "verdict": "preserved",
+      "reason": "Device histories, failed update, KDE/Discover issues, proposed diagnostics retained."
+    },
+    {
+      "theme": "adoption",
+      "row": "P003:18",
+      "units": [
+        "AD024"
+      ],
+      "verdict": "preserved",
+      "reason": "Professional exceptions and Autodesk/Maya correction retained."
+    },
+    {
+      "theme": "adoption",
+      "row": "P013:18",
+      "units": [
+        "AD084"
+      ],
+      "verdict": "preserved",
+      "reason": "Exact Brave version, 15min research, downgrade and failed Flatpak retained."
+    },
+    {
+      "theme": "ergonomics",
+      "row": "E007:15",
+      "units": [
+        "ER004"
+      ],
+      "verdict": "preserved",
+      "reason": "Satire attribution, customization and unread media retained."
+    },
+    {
+      "theme": "ergonomics",
+      "row": "P007:4",
+      "units": [
+        "ER014"
+      ],
+      "verdict": "preserved",
+      "reason": "Contrasting suspend/display cases and untested proposals retained."
+    },
+    {
+      "theme": "coexistence",
+      "row": "P003:31",
+      "units": [
+        "CO003"
+      ],
+      "verdict": "preserved",
+      "reason": "Separate VDI and VFIO speakers, resources and unanswered project scale retained."
+    },
+    {
+      "theme": "coexistence",
+      "row": "P003:30",
+      "units": [
+        "CO014"
+      ],
+      "verdict": "preserved",
+      "reason": "VM risk, noncompetitive counterexample and AutoCAD scope retained."
+    },
+    {
+      "theme": "gaming",
+      "row": "P035:68",
+      "units": [
+        "GA072"
+      ],
+      "verdict": "attribution_correction",
+      "reason": "Corrected row said same commenter; raw R4195 speaker14 and R4186 speaker5 are different. Unit correctly separates them, but blanket firsthand qualifier should distinguish bare compatibility assertions from personal use."
+    },
+    {
+      "theme": "gaming",
+      "row": "E007:20",
+      "units": [
+        "GA137"
+      ],
+      "verdict": "preserved",
+      "reason": "Keyboard remap suggestions and actual OP action retained."
+    },
+    {
+      "theme": "creative",
+      "row": "E007:14",
+      "units": [
+        "CR143"
+      ],
+      "verdict": "preserved",
+      "reason": "Reported preference vs functionality, format claims and untested files retained."
+    },
+    {
+      "theme": "creative",
+      "row": "E007:12",
+      "units": [
+        "CR141"
+      ],
+      "verdict": "preserved",
+      "reason": "Contrary AI views and unread-media caveat retained."
+    },
+    {
+      "theme": "hardware",
+      "row": "P018:9",
+      "units": [
+        "HW061"
+      ],
+      "verdict": "preserved",
+      "reason": "Technician setup, privacy, diagnostics and disputed support scope retained."
+    },
+    {
+      "theme": "hardware",
+      "row": "E004:7",
+      "units": [
+        "HW118"
+      ],
+      "verdict": "preserved",
+      "reason": "Hardware model, date, troubleshooting and unresolved gallery retained."
+    },
+    {
+      "theme": "anticheat",
+      "row": "P035:56",
+      "units": [
+        "AC150"
+      ],
+      "verdict": "preserved",
+      "reason": "Almost exclusively single-player no-issue report separately scoped in group."
+    },
+    {
+      "theme": "anticheat",
+      "row": "P035:57",
+      "units": [
+        "AC140"
+      ],
+      "verdict": "preserved",
+      "reason": "Potential future barrier retained as speculation."
+    },
+    {
+      "theme": "audio",
+      "row": "E007:27",
+      "units": [
+        "AU275"
+      ],
+      "verdict": "preserved",
+      "reason": "Video lead, research-method criticism and no verified conclusions retained."
+    },
+    {
+      "theme": "audio",
+      "row": "P034:24",
+      "units": [
+        "AU202"
+      ],
+      "verdict": "preserved",
+      "reason": "Audio device, errors, prior platform, attempted switch and unresolved outcome retained."
+    },
+    {
+      "theme": "office",
+      "row": "P042:16",
+      "units": [
+        "OF100"
+      ],
+      "verdict": "preserved",
+      "reason": "Personal/work account case, generic allegations, jurisdiction and no established legal determination retained."
+    },
+    {
+      "theme": "office",
+      "row": "P042:17",
+      "units": [
+        "OF093",
+        "OF104"
+      ],
+      "verdict": "preserved",
+      "reason": "Split units jointly retain software alternatives and contrary web-only policy scope."
+    },
+    {
+      "theme": "energy",
+      "row": "P039:9",
+      "units": [
+        "EN087"
+      ],
+      "verdict": "preserved",
+      "reason": "Separate Dell/TLP/PPD reports and awake/suspend distinction retained."
+    },
+    {
+      "theme": "energy",
+      "row": "P039:8",
+      "units": [
+        "EN086"
+      ],
+      "verdict": "preserved",
+      "reason": "Hybrid graphics proposals, SSH diagnosis, BIOS uncertainty and distinct Intel issue retained."
+    },
+    {
+      "theme": "adjacent",
+      "row": "P030:20",
+      "units": [
+        "adjacent/AD022"
+      ],
+      "verdict": "preserved",
+      "reason": "Speculative thesis and infrastructure rationale retained."
+    },
+    {
+      "theme": "adjacent",
+      "row": "P030:21",
+      "units": [
+        "adjacent/AD009"
+      ],
+      "verdict": "preserved",
+      "reason": "33 versions, maintenance history and contrast with disposable project retained."
+    },
+    {
+      "theme": "media",
+      "row": "E007:10",
+      "units": [
+        "ME006"
+      ],
+      "verdict": "preserved_deferred",
+      "reason": "Title/thread context and image-only status retained; asset content not assessed."
+    }
+  ],
+  "rawResolution": {
+    "row": "P035:68",
+    "unit": "gaming/GA072",
+    "commit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+    "path": "source-pack/batches/topic-027.txt",
+    "lines": [
+      494,
+      667
+    ],
+    "evidence": "19011,19024,19029,19042,19056-19058",
+    "finding": "R4195 speaker14 asserts Overwatch works since day one; R4186 speaker5 explicitly plays Overwatch and Marvel Rivals and says both work. R4183/R4187/R4202 are separate assertions. The corrected row's same-commenter wording is inaccurate; the consolidated unit improved this. Refine its evidence type.",
+    "suggestedReplacement": "Mar2026: several commenters assert Overwatch works (R4183/R4187/R4202); R4195 separately claims it has worked since day one. R4186 explicitly reports playing Overwatch and Marvel Rivals, both working. Dated assertions and one explicit firsthand use report, not current universal support."
+  },
+  "limitations": [
+    "25 stratified rows are not representative of information volume; two rows per theme except media; sample author and reviewer same model/context.",
+    "No independent reviewer, no exhaustive original-corpus audit, no estimated corpus-wide retention percentage.",
+    "One media dependency sampled as preserved status only; assets uninspected.",
+    "Raw source was reopened for one attribution discrepancy; remaining 24 comparisons were corrected-row to thematic-unit only.",
+    "Suggested replacement is append-only audit recommendation, not yet applied to frozen V1 view."
+  ]
+}
