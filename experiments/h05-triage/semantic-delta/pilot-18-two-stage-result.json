@@ -1,0 +1,249 @@
+{
+  "claims": [
+    [
+      "Cititor biometric FIDO2 cu pam_u2f: autorul a căutat dispozitiv compact și de marcă, compatibil cu Linux; datele biometrice stocate pe dispozitiv, PAM autentificat prin U2F, PIN configurabil, utilizabil și pentru conturi web. Compatibilitatea Fedora/Arch/Cachy/Ubuntu/Debian raportată, însă testarea Ubuntu incertă și Debian dedusă; afirmația că furtul laptopului nu permite deblocarea nu constituie garanție. Resursa produsului și documentația PAM rămân piste.",
+      [
+        31322,
+        31323,
+        31324,
+        31325,
+        31326,
+        31327,
+        31329,
+        31330,
+        31336,
+        31337,
+        31370,
+        31371,
+        31384,
+        31385,
+        31386
+      ]
+    ],
+    [
+      "Biometria nu poate fi schimbată ușor după compromitere și este expusă în mediul fizic; respondenții recomandă combinarea cu PIN/parolă/dispozitiv. Modelul propus cu fingerprint, secret secundar, lockout strict și TPM este conceptual, fără implementare FOSS identificată; nu prezenta drept soluție validată.",
+      [
+        31331,
+        31332,
+        31333,
+        31343,
+        31344,
+        31345,
+        31346,
+        31348,
+        31349,
+        31351,
+        31352,
+        31353,
+        31354,
+        31355,
+        31356,
+        31357,
+        31358,
+        31359
+      ]
+    ],
+    [
+      "Fedora Workstation: fingerprint funcțional pentru login/sudo/pkexec cu senzor suportat, însă GNOME Keyring încă solicită parola după autentificare; Ubuntu utilizator raportează prompturi ulterioare, posibil configurare greșită. Dezactivarea parolei keyring reduce securitatea; respondentul folosește Bitwarden și dezactivează keyring în browsere.",
+      [
+        31360,
+        31361,
+        31362,
+        31363,
+        31364,
+        31365,
+        31366,
+        31367,
+        31368
+      ]
+    ],
+    [
+      "Synaptics 06cb:00dc nesuportat: utilizatorul declară că a realizat reverse engineering asistat Gemini/GPT în mai puțin de o zi, cu corecturi umane; REA-FS GitHub, codul și securitatea nevalidate.",
+      [
+        31372,
+        31374,
+        31375,
+        31376,
+        31377,
+        31378
+      ]
+    ],
+    [
+      "DigitalPersona 05ba:000a funcțional la login/sudo, distribuit și altor utilizatori Linux/Windows; driver Windows manual. ThinkPad T14 funcționează imediat pentru unul, T14 Gen7 recunoaștere inconsistentă și fallback parolă pentru altul.",
+      [
+        31387,
+        31388,
+        31389,
+        31390,
+        31391,
+        31392,
+        31393,
+        31394
+      ]
+    ],
+    [
+      "Void Linux/i3wm/X11: fprintd și PAM în /etc/pam.d funcționează pentru sudo/su conform autorului; i3lock afișează prompt parolă apoi acceptă fingerprint. Lipsa suportului UI pentru fingerprint sugerată drept explicație; tutorial Ubuntu/GNOME nepotrivit direct pentru Void. ArchWiki, fprint și dotfiles surse de consultat.",
+      [
+        32578,
+        32580,
+        32581,
+        32589,
+        32590,
+        32591,
+        32592,
+        32593,
+        32594,
+        32595,
+        32597,
+        32600,
+        32601,
+        32602,
+        32603,
+        32815,
+        32816,
+        32818
+      ]
+    ],
+    [
+      "NOPASSWD sugerat pentru comoditate, respins de autor și alți respondenți: eliminarea autentificării sudo crește riscul de escaladare, persistență, propagare laterală și greșeli; alt respondent consideră documentele deja vulnerabile la malware cu acces utilizator. Backup incremental recomandat, fără a înlocui controlul privilegiilor.",
+      [
+        32583,
+        32584,
+        32585,
+        32586,
+        32587,
+        32588,
+        32811,
+        32812,
+        32813,
+        32814
+      ]
+    ],
+    [
+      "LG Gram Elan nesuportat oficial în libfprint: script Python din discuția Omarchy a permis senzorul pe Fedora45 instalat pe NVMe separat, cu lib→lib64. Bazzite imuabil: script eșuat, necesitatea persistenței după update nerezolvată; utilizatorul a trecut la Ultramarine unde scriptul funcționează și păstrează majoritatea aplicațiilor Flathub; instalarea gaming RPM/Flatpak rămâne neclară.",
+      [
+        32753,
+        32754,
+        32755,
+        32756,
+        32757,
+        32758,
+        32759,
+        32760,
+        32761,
+        32762,
+        32763,
+        32764,
+        32765,
+        32766
+      ]
+    ],
+    [
+      "elan-fingerprint-linux: ramura comunitară elanmoc2 cu injectare ID senzor, link repo; script nereușit pe Bazzite, ulterior confirmat funcțional Fedora45 KDE. Vechimea repo nu explică singură eșecul; upstream bug report/PR propus.",
+      [
+        32768,
+        32769,
+        32770,
+        32771,
+        32773,
+        32774,
+        32827,
+        32775
+      ]
+    ],
+    [
+      "Compatibilitatea cititorului depinde de model/driver și DE/distro: Dell Vostro14 vechi de 4 ani suportat, unele XPS nu; Inspiron14 întrebare fără răspuns specific; Fedora KDE funcționează pentru un respondent. Alt utilizator a migrat la Arch cu resurse Asus Linux pentru funcțiile laptopului; Ubuntu audio direcționa bass către tweeters, risc de deteriorare invocat, fără verificare.",
+      [
+        32163,
+        32164,
+        32165,
+        32167,
+        32168,
+        32169,
+        32170,
+        32171,
+        32172,
+        32173,
+        32174,
+        32175,
+        31065,
+        31074,
+        31075
+      ]
+    ],
+    [
+      "ThinkPenguin TPE-F4500 funcționează imediat pe Fedora44/Ubuntu26.04 după încercări eșuate cu cititoare ieftine. Cititor HID capacitiv perceput mai consistent; USB necunoscut funcționează dar nu mai rapid decât parola. Site-uri cu aspect vechi ridică problema actualității documentației, nu dovedesc că aceasta e depășită.",
+      [
+        31076,
+        31077,
+        31078,
+        31079,
+        31080,
+        31081,
+        31085,
+        31266
+      ]
+    ],
+    [
+      "Fusion blochează migrarea hobby CAD parametric (sketch→model și dimensionare), dual boot pentru un singur program nedorit. FreeCAD funcțional pentru lucrări moderate, UI greoaie; lipsa timeline-ului și regenerarea la erori timpurii reclamate, afirmații tehnice de verificat. SolveSpace extrudare parametrică testată scurt de unul, altul netestat; LibreCAD 2D și OpenSCAD limitări de constraints invocate, Blender nu răspunde cerinței specifice. Fusion Wine instabil conform informației indirecte, alt respondent menține dual boot.",
+      [
+        23036,
+        23037,
+        23038,
+        23039,
+        23040,
+        23041,
+        23042,
+        23043,
+        23044,
+        23045,
+        23046,
+        23047,
+        23048,
+        23049,
+        23050,
+        23056,
+        23057,
+        23058,
+        23059,
+        23060,
+        23067,
+        23068,
+        23069,
+        23070,
+        23080,
+        23081
+      ]
+    ],
+    [
+      "Alternative CAD: Onshape web utilizat pentru printare 3D, majoritatea funcțiilor Fusion și pluginuri ușor instalabile conform respondentului; subscription web poate fi compromis. Varicad/Plasticity/BricsCADShape enumerate fără teste; WinBoat/VM/Wine sugerate fără validare CAD. Presupusă versiune Linux Fusion și abandonul ei sunt relatări incerte. Lista ItsFOSS și ghid FreeCAD rămân piste.",
+      [
+        23053,
+        23062,
+        23063,
+        23064,
+        23065,
+        23066,
+        23078,
+        23079,
+        23083,
+        23084,
+        23085,
+        23086,
+        23087,
+        23088
+      ]
+    ]
+  ],
+  "source": "pilot-18-id-groups.json",
+  "records": 85,
+  "timing": {
+    "selectionMs": 15170,
+    "stage2Ms": 42959,
+    "totalElapsedMs": 71595,
+    "scope": "first fetch through grouped source resolution and formulation; includes intermediate commit and reads, excludes final commit and independent audit"
+  },
+  "baselineMs": 52678,
+  "fullMinutes": 117.8931,
+  "limitations": "Replay with prior baseline exposure; source selection preserved 80.6% of words, not measured recall. Groups are compound, not independent fact units. No acceleration inferred solely from short intermediate representation."
+}
