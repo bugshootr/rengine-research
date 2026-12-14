@@ -1,0 +1,509 @@
+{
+  "schema": [
+    "entity",
+    "configuration",
+    "finding",
+    "qualifiers/status",
+    "evidence"
+  ],
+  "rows": [
+    [
+      "Civil engineer",
+      "Win11 MX110/i7 10th/8GB/500GB HDD",
+      "slow/background processes/inconvenient updates despite disabling/privacy; personal work review requires PowerBI/MS Project/Excel/AutoCAD/QGIS; DWG/MPP/PBIX",
+      "novice; QGIS native known; no migration outcome",
+      [
+        21735,
+        21736,
+        21737,
+        21738,
+        21739,
+        21740,
+        21741,
+        21751,
+        21752,
+        21753
+      ]
+    ],
+    [
+      "Same user",
+      "GeoJSON/Python; MTGO/Warcraft3/AOE3/Brood War/TF2/Battle.net",
+      "VS alternative, gaming/launcher, antivirus, MTR requirements",
+      "questions unresolved specifically; Mint/Pop candidates",
+      [
+        21742,
+        21743,
+        21744,
+        21745,
+        21746,
+        21747,
+        21748,
+        21749,
+        21750,
+        21754
+      ]
+    ],
+    [
+      "CAD professional",
+      "15y drafter; Debian Minecraft/Ubuntu Jellyfin Audiobookshelf/Cachy gaming",
+      "keeps Win11 production; test Wine/AutoCAD and learn terminal on spare retired employer hardware before deadline-critical migration",
+      "dual boot possible but disliked; employer permission/wipe required",
+      [
+        21755,
+        21756,
+        21757,
+        21758,
+        21759,
+        21760,
+        21761,
+        21762,
+        21763,
+        21764
+      ]
+    ],
+    [
+      "Old PC",
+      "10th-gen i7/8GB/HDD",
+      "SSD + RAM upgrade suggested; CPU suitability depends exact U/P/H model; GPU uncertain",
+      "other Dell i5 7700/8GB Win11 smooth vs similar HDD slow boot; shop migration assistance suggested",
+      [
+        21765,
+        21766,
+        21767,
+        21768,
+        21769,
+        21772,
+        21773,
+        21774,
+        21775,
+        21776,
+        21777,
+        21796,
+        21797,
+        21810,
+        21811,
+        21812,
+        21813
+      ]
+    ],
+    [
+      "PowerBI/AutoCAD",
+      "corporate",
+      "mechanical engineer considers alternatives inadequate; ordinary Excel via LibreOffice/OnlyOffice; Python/Matlab/PSPP/SPSS possible analytics substitutes with expertise",
+      "employer/client compatibility mandatory; no PBIX/MPP solution tested",
+      [
+        21778,
+        21779,
+        21780,
+        21781,
+        21782,
+        21783,
+        21784,
+        21785,
+        21786,
+        21787,
+        21788
+      ]
+    ],
+    [
+      "Corporate migration",
+      "Office Ribbon update/CAD interchange",
+      "2-week staff disruption led IT rollback; AutoCAD→SolidWorks visual fidelity not guaranteed per respondent",
+      "licensing arrangement claim unverified; employer should supply required machine per dissent",
+      [
+        21789,
+        21790,
+        21791,
+        21792,
+        21793,
+        22698,
+        22699
+      ]
+    ],
+    [
+      "AutoCAD",
+      "Linux",
+      "VM claimed only reliable route; BricsCAD trial Manjaro solid for tested 2D DWG",
+      "not full feature equivalence; Revit dependency matters; paid Ares/GstarCAD, free LibreCAD/QCAD, ODA viewer, SketchUp Wine versions suggested; historical DraftSight2019 workaround unverified",
+      [
+        21794,
+        21795,
+        21809,
+        21819,
+        21820,
+        21821,
+        21822
+      ]
+    ],
+    [
+      "Migration planning",
+      "app inventory",
+      "spreadsheet Windows apps/utilities vs equivalents; mixed findings; keep Windows for AutoCAD-specific work",
+      "author not yet migrated; AlternativeTo links",
+      [
+        21770,
+        21771,
+        21798,
+        21799,
+        21800
+      ]
+    ],
+    [
+      "General migration",
+      "Mint/PopOS",
+      "QGIS/Python native; Proton/Lutris gaming suggested; Battle.net tricky; antivirus usually unnecessary per commenter",
+      "generic advice not specific tests or security guarantee; work/personal OS separation via dual boot suggested",
+      [
+        21801,
+        21802,
+        21803,
+        21804,
+        21805,
+        21806,
+        21807,
+        21814,
+        21815,
+        21816,
+        21817,
+        21818
+      ]
+    ],
+    [
+      "Fusion360",
+      "migration",
+      "export existing files STEP; FreeCAD download; rejects Windows VM on policy grounds",
+      "export planned not confirmed; privacy/ads/AI CPU concerns",
+      [
+        22136,
+        22137,
+        22138,
+        22139,
+        22140,
+        22149,
+        22874
+      ]
+    ],
+    [
+      "Windows VM",
+      "Mint Dell/KVM QEMU Win11 guest tools SPICE virtual viewer",
+      "Wine-incompatible apps; multiple monitors; near-native feel; VM movable/remote access; BIOS key used",
+      "reported activation not universal; other licensing/telemetry/update advice unverified, sandbox not guarantee",
+      [
+        22141,
+        22142,
+        22143,
+        22144,
+        22145,
+        22146,
+        22147,
+        22148,
+        22150,
+        22151,
+        22152
+      ]
+    ],
+    [
+      "FreeCAD",
+      "former Fusion/Creo users",
+      "happy switch; clunky but sufficient solids; learning curve; missing pull tool for extrusion-like functions",
+      "Onshape familiar paid alternative; other respondent claims licensing independence, lacks direct CAD experience; SolidWorks feature gaps reported",
+      [
+        22153,
+        22154,
+        22155,
+        22156,
+        22157,
+        22158,
+        22159,
+        22172,
+        22173,
+        22176,
+        22177,
+        22178,
+        22179,
+        22180,
+        22181,
+        22187,
+        22188,
+        22189,
+        22190,
+        22191,
+        22192
+      ]
+    ],
+    [
+      "SolidWorks",
+      "Win10 IoT extended dual boot debloated",
+      "reported workaround; support until2032 claimed",
+      "future Linux/cloud/passthrough expectations speculative; Win10 laptop install question unresolved",
+      [
+        22160,
+        22161,
+        22162,
+        22163,
+        22174,
+        22175
+      ]
+    ],
+    [
+      "OS separation",
+      "two physical PCs KVM-like",
+      "avoids VM complexity; physical separation",
+      "Microsoft avoidance motivation; other user considers; parent concerned about engineering CAD learning",
+      [
+        22165,
+        22166,
+        22167,
+        22168,
+        22169,
+        22170
+      ]
+    ],
+    [
+      "Ares Commander",
+      "Graebert",
+      "Linux installer; AutoCAD-like 3D/BIM; ~$400/year reported",
+      "price/features current verification needed; hypothetical AutoCAD Linux surcharge speculation",
+      [
+        22171,
+        22182,
+        22183,
+        22184,
+        22185,
+        22186
+      ]
+    ],
+    [
+      "CATIA V5",
+      "ThinkPad T530/Wine",
+      "school Windows CAD reportedly runs; rotary tool model; FreeCAD transition too time-consuming despite FOSS preference",
+      "image not inspected; no Wine config; T530 continues useful",
+      [
+        23690,
+        23691,
+        23696,
+        23697,
+        23706,
+        23707,
+        23708,
+        23709,
+        23727,
+        23731
+      ]
+    ],
+    [
+      "FreeCAD",
+      "CATIA comparison",
+      "slow Boolean operations/instability including complex Python macros; improved since0.18; learning difficulty",
+      "other user positive; core C++/OCCT and Python API correction to Python-only claim",
+      [
+        23702,
+        23703,
+        23704,
+        23705,
+        23710,
+        23711,
+        23712,
+        23713,
+        23714,
+        23715,
+        23716
+      ]
+    ],
+    [
+      "Education/hardware",
+      "Octave vs Matlab; ThinkPad",
+      "university uses Octave; Python preferred by dissent; used T480s i5-8350U/16GB/500GB SSD $200 Fedora zero issues",
+      "individual reports; T530 modification/longevity preference",
+      [
+        23692,
+        23698,
+        23699,
+        23700,
+        23701,
+        23719,
+        23720,
+        23721,
+        23722,
+        23723,
+        23724
+      ]
+    ],
+    [
+      "CAD career",
+      "CATIA vs SolidWorks",
+      "CATIA recommended for complex assembly/PLM in large firms; learning CATIA may ease SolidWorks transition",
+      "opinion; Brics native paid suggested; Fusion Linux attempt failed years ago; Onshape browser alternative; CATIA AIX/new Linux versions claimed, verify",
+      [
+        23732,
+        23734,
+        23735,
+        23736,
+        23737,
+        23738,
+        23739,
+        23740,
+        23741,
+        23742
+      ]
+    ],
+    [
+      "Linux CAD/CAM",
+      "Wayland/X11",
+      "one reports intermittent issues/dependencies; another year each no difference",
+      "applications unspecified; full migrant mostly OK except 1–2 programs",
+      [
+        23450,
+        23451,
+        23452,
+        23453,
+        23454,
+        23474,
+        23475,
+        23476
+      ]
+    ],
+    [
+      "Proprietary software",
+      "Creo/ENVI Classic",
+      "Windows port via virtual UNIX session claimed",
+      "unverified architecture",
+      [
+        23455,
+        23456,
+        23458,
+        23460,
+        23461
+      ]
+    ],
+    [
+      "Animation",
+      "Linux HPC",
+      "RenderMan native server, Maya/Substance Painter native reported; AutoCAD .NET dependency explanation/Maya kernel DRM claimed",
+      "technical/vendor claims verify; industry dominance opinion",
+      [
+        23463,
+        23464,
+        23466,
+        23467,
+        23468,
+        23469,
+        23470,
+        23471
+      ]
+    ],
+    [
+      "FreeCAD",
+      "pre1.0→1.0",
+      "previous stable unusable for respondent; now usable",
+      "version-specific subjective improvement",
+      [
+        23478,
+        23479
+      ]
+    ],
+    [
+      "Industry",
+      "LinuxCNC/Terco CNC",
+      "user made aluminium scooter parts successfully; industrial Linux use claimed",
+      "dentistry/medicine Windows dependence including old versions reported by another",
+      [
+        23485,
+        23486,
+        23487,
+        23488,
+        23489,
+        23490
+      ]
+    ],
+    [
+      "Onshape",
+      "student license",
+      "browser professional CAD suggested; free student lacks CAM/simulation per source",
+      "verify license; SolidWorks/3DExperience PLM Linux success question unresolved",
+      [
+        23492,
+        23493,
+        23494,
+        23495
+      ]
+    ],
+    [
+      "CAD skills",
+      "10+y Creo/ProE→SolidWorks/AutoCAD",
+      "transferable design/GA drawings/BOM/PLM ERP; Teamcenter/JD Edwards/SAP background; disclose exact app experience if explanation possible",
+      "nontechnical recruiters may filter; design skill valued over app familiarity per opinion",
+      [
+        23106,
+        23107,
+        23108,
+        23109,
+        23110,
+        23113,
+        23114,
+        23116,
+        23117,
+        23118,
+        23119,
+        23120,
+        23121,
+        23125,
+        23126,
+        23127,
+        23128,
+        23129,
+        23138,
+        23139
+      ]
+    ],
+    [
+      "Creo→SolidWorks",
+      "10y experienced user",
+      "easy transition; SolidWorks shortcuts sometimes frustrating; ProE model-tree discipline due failures; similar capabilities, SolidWorks UI emphasis",
+      "personal experience; another long gap in 2D drafting",
+      [
+        23131,
+        23132,
+        23133,
+        23134,
+        23135,
+        23136,
+        23137,
+        23141,
+        23142
+      ]
+    ]
+  ],
+  "sourceCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "sourcePath": "source-pack/batches/topic-033.txt",
+  "threads": [
+    "R4972",
+    "R5078",
+    "R5439",
+    "R5379",
+    "R5314"
+  ],
+  "records": 92,
+  "validation": {
+    "invalid": [],
+    "unlinkedRecords": [
+      "R5449",
+      "R5450",
+      "R5452",
+      "R5453",
+      "R5455",
+      "R5458",
+      "R5379",
+      "R5384",
+      "R5387",
+      "R5391",
+      "R5392",
+      "R5394",
+      "R5396",
+      "R5397"
+    ]
+  },
+  "elapsedMs": 41744,
+  "fullMinutes": 63.508353623188405,
+  "limitations": "User-reported Instant; all records pending historical checkpoint, not proven never seen in any earlier experiment; source fetch through structural validation excludes commit and semantic audit."
+}
