@@ -1,8 +1,0 @@
-{
- "gold_sha256": "1b0b37dae17319871bae42dfd06d4a8f65ca38c39938aa2e98451294859a933d",
- "prompts": {
-  "theory": "Find educational resources that teach practical music theory and composition to electronic music producers and beatmakers, including rhythm, scales, chord progressions, melody, phrasing and arrangement. Include free and paid resources, distinguish formats and assess level and applicability to a DAW.",
-  "mixing": "Which free or low-cost resources best teach mixing and mastering to a beginner home producer, and what do learners criticise about them?",
-  "synthesis": "Where can a beginner learn sound design on free synthesizers (courses, channels, communities), and for whom does each resource fit?"
- }
-}
