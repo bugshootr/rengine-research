@@ -1,0 +1,507 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "E008",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "6926835bc6306106d0d040e368af834b3f2aa431",
+  "sourceBlobSha": "369a6d197bb4f3fb44ea81ce815c5c6fed0a88b2",
+  "auditBlobSha": "23cb1121236005f651e23a4af5afe58e88180169",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R7961",
+    "R7962",
+    "R7963",
+    "R7964",
+    "R7965",
+    "R7966",
+    "R7967",
+    "R7968",
+    "R7969",
+    "R7970",
+    "R7971",
+    "R7972",
+    "R7973",
+    "R7974",
+    "R7975",
+    "R7976",
+    "R7977",
+    "R7978",
+    "R7979",
+    "R7980",
+    "R7981",
+    "R7798",
+    "R7799",
+    "R7800",
+    "R7801",
+    "R7802",
+    "R7803",
+    "R7804",
+    "R7805",
+    "R7806",
+    "R7807",
+    "R7808",
+    "R7809",
+    "R7810",
+    "R7811",
+    "R7812",
+    "R7813",
+    "R7814",
+    "R7815",
+    "R7816",
+    "R7817",
+    "R7818",
+    "R7819",
+    "R7820",
+    "R7821",
+    "R7822",
+    "R7823",
+    "R4631",
+    "R4632",
+    "R4633",
+    "R4634",
+    "R4635",
+    "R4636",
+    "R4637",
+    "R4638",
+    "R4639",
+    "R4640",
+    "R4641",
+    "R4642",
+    "R4643",
+    "R4644",
+    "R4645",
+    "R4646",
+    "R4647",
+    "R4648",
+    "R4649",
+    "R4650",
+    "R4651",
+    "R4652",
+    "R4653",
+    "R4654",
+    "R4655",
+    "R4656",
+    "R2149",
+    "R2150",
+    "R2151",
+    "R2152",
+    "R2153",
+    "R2319",
+    "R2154",
+    "R2155",
+    "R2156",
+    "R2157",
+    "R1195",
+    "R8252",
+    "R8253",
+    "R8254",
+    "R8255",
+    "R8365",
+    "R8256",
+    "R8257",
+    "R8258",
+    "R8259",
+    "R8260",
+    "R8261",
+    "R8262",
+    "R8263",
+    "R8264",
+    "R3375",
+    "R3376",
+    "R3377",
+    "R3378",
+    "R3379",
+    "R3380",
+    "R3381",
+    "R3382",
+    "R3383",
+    "R3384",
+    "R3385",
+    "R3386",
+    "R3387",
+    "R3388",
+    "R3389",
+    "R3390",
+    "R3391",
+    "R3392",
+    "R3393",
+    "R3394",
+    "R3395",
+    "R3396",
+    "R3397",
+    "R3398",
+    "R3399",
+    "R3400"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 34,
+    "uniqueEvidence": 287,
+    "coveredTargets": 112,
+    "excludedTargets": 12,
+    "totalTargets": 124,
+    "contextCount": 25
+  },
+  "ledger": "# Deepin daily driver\nDeepin25 Aug2025 R7961|OP testing polished premium-looking UI/smooth animations, occasional freezes/crashes especially updates, app store behind other distros requires Flatpak/Snap/manual installs, update breakage, OP acknowledges Deepin improvement (unspecified), residual user privacy skepticism due past, drivers less smooth than Ubuntu/Fedora/Mint; not dependable enough for professional daily use in OP view; video https://youtu.be/bbHdEHWGmUs |firsthand impressions, video unread, no performance/security audit|34229-34240\nDeepin UI/localization|lab tester rejects distro for broken/inconsistent UI, poor language-file standards/translations, dependability/privacy concerns and missing features; suspects hardware focus Chinese OEM systems, later clarifies localization not origin, major distros better multilingual support; acknowledges Deepin strengths but regards support beyond initial China-market focus weaker, largely due outdated components; OP-style criticism reinvents apps vs Mint simplicity; other user all Linux DEs inconsistent with third-party apps; Chinese names difficult to read for commenter|reports/opinions, lab methods and hardware focus unverified|34241-34251,34254-34258,34262\nDeepin former user|liked removed settings sidebar; unstable, many apps outdated/uninstallable, UI blur disappears; another few-month user loved DE but one required program failed, app store issues and vendor sites needed; earlier PC insufficient per user|independent firsthand reports, exact versions/apps unspecified|34263-34268,34285-34290\nDeepin privacy debate|one refuses due China, another alleges Chinese spyware/AI; rebuttal open-source and no evidence found per commenter, asks proof; another claims surveillance across Apple/Google/MS and China alike; community Telegram admin occasional use meets needs, closed→open source trust argument, Deepin DE on other distro alternative but slightly unmaintained per admin|conflicting opinions/allegations, no proof of spyware or absence|34261,34267-34275,34297-34303\nDeepin old PC May2026|parents' older PC, kernel/OS upgrades painful, reportedly requires reinstall, easy Mac/iPad-like UI; scam caller's downloaded tools failed on Linux, protecting user in that incident|firsthand, scam tools and upgrade process unspecified|34276-34280\nDeepin visual alternatives|KDE can reproduce Deepin icons/style easily, Hyprland alternative if different look desired; some prefer KDE vs Apple/Windows-like aesthetic; video viewer unimpressed vs other says more modern than KDE/GNOME but aesthetics alone insufficient|subjective preferences, video not inspected|34281-34284,34308-34313\nDeepin10d Sep2025|former longtime Mint user, polished immediately postsetup, systemwide speech-to-text and local1.5B LLM correction/summary/translation claimed, local models regarded safe; Wireshark observed nothing suspicious so far; broken English present but minor to user|limited firsthand observation, no comprehensive privacy audit|34291-34296\nDeepin25.2.1 Aug2026|over1wk no major problems except European keyboard @ not working while other language letters work; best distro in10+y experience per user; tested only mail/network shares/app installs|firsthand narrow workload|34304-34307\nVideo voice|OP says unnamed open-source project under testing, recorded and lowered pitch by1 in response to AI voice question|textual author statement, video/audio unread|34259-34260\n# Distro experience vs update speed\nR7798 matrix Mar2026|image https://i.redd.it/yznfx79xvprg1.png ; OP maps real usage/expected UX vs update speed, intentional higher=harder axis, other suggests easy on top; revised matrix https://www.reddit.com/r/linuxmemes/comments/1s60kmh/revised_linux_distros_map_by_user_experience_vs/ |both matrices unread; placements only from textual discussion|33715-33719,33733-33734\nVoid difficulty|question Void grouped with Gentoo/Slackware vs Arch/Alpine; author found less guidance/manual setup, Alpine setup scripts, Void easier than Gentoo after familiarity; counterpoints Void installer/guide covers steps, another finds Void easier than Arch/Gentoo|subjective comparisons, no image verification|33720-33722,33759\nUpdate frequency|Alpine edge less bleeding-edge than Arch maybe but packages generally up-to-date comparable Void/NixOS; OP mapped NixOS unstable, Alpine placement conservative; Gentoo faster than Arch in one experience, experimental/git builds enable faster updates, another disputes equal placement Gentoo/Nix unstable vs Fedora/openSUSE|opinions, no release metrics, matrix unread|33723-33727,33751,33755-33757\nKDE Linux vs Neon|Ubuntu LTS+bleeding Plasma claim corrected to KDE Linux Arch-based https://kde.org/linux/ vs KDE Neon Ubuntu LTS, original commenter agrees; experienced NixOS/manual Arch user seeks working stable KDE Linux, calls it best KDE/immutable implementation|dated statements/preferences|33728-33732,33737-33741\nKDE Linux intended use|question test/dev distro like GNOME Linux; response GNOME Linux standardized dev implementation not intended daily use, KDE Linux intended usable daily KDE, maintenance tools/new Distrobox-like alternative rumored, planned real hardware sales and distribution expansion|commenter claims/roadmap, not independently verified|33742-33750\nEndeavourOS|years user sees preconfigured Arch GUI installer, similar breakage risk but never beyond repair with chroot, dracut instead of mkinitcpio; Yocto placement near Slackware proposed|firsthand Endeavour, Yocto placement speculative|33753-33754,33758\n# Darling/League macOS compatibility\nDarling LoL Dec2026 R4631|OP reports Windows-equivalent performance, no launcher delay, one-command install, i5-7600 ~30min compile vs longer AUR-git Wine builds; prior wine-lol/wine-lol-ge late patches artificial5min launcher delay for Chromium, fonts/fullscreen/audio/cursor/performance issues, possible3d suspension; image https://i.redd.it/eouyzrjqhu6i1.png |firsthand claims, screenshot unread, no measured benchmark, not official support|20511-20515\nWine LoL history|maintenance stopped after Vanguard announced per commenter; another says5min delay fixed before Vanguard; former Wine/Lutris user wonders modern Proton performance, hopes Linux without bans; Riot macOS access permission desired but unlikely per commenters|historical recollections/expectations|20519-20521,20532,20561\nDarling scope|potential mainstream macOS games but companies moved away from Mac, Photoshop/Adobe/pro apps potential suggested; macOS Unix/POSIX Darwin and XNU open-source https://github.com/apple-oss-distributions/xnu , FreeBSD/4.3BSD heritage claimed as explanation for proximity to Linux, Windows comparison subjective|architecture claims/opinion, no Adobe test or source review|20516-20518,20533-20542\nLinux game alternatives|Dota2 native, Heroes of the Storm revival and Blizzard relatively Linux-friendly without official support claimed; Fortnite Linux with tweaks alleged and used as precedent for future Riot support; Linux growth may prompt support|commenter assertions, no compatibility verification|20522-20527\nDarling account risk|main account safety asked, some3d suspensions reported, future detection updates/permanent bans feared; users discuss alternate accounts and waiting for fewer bans; actual enforcement questioned, no guaranteed safe use|reports/speculation, no circumvention guidance|20546-20548,20562-20564\nDarling project reference|installation guide requested; commenter points to experimental Darling runtime patches/tools for testing macOS League client on Linux https://github.com/lucannez64/darling-lol , commenter notes cross-distribution dependency differences; experimental project lead only|repo/script unread/unexecuted; no endorsed setup or safe-use assurance|20549-20552\nDarling longevity|concern Apple x86 removal and eventual Rosetta removal; separate commenter speculates ARM Linux could differ, untested; League Mac x86-only as far as commenter knows, Apple Silicon via Rosetta, live service may move ARM or drop macOS in coming years; archived x86 versions possible for other apps, Wine/Proton Valve resources vs small community Darling|speculation/technical claims, no roadmap confirmation|20553-20560\n# Rocket League/Epic migration\nR2149 Jul2026|OP regrets returning Windows but can play Rocket League, wishes Epic supports Linux; image https://i.redd.it/7saj7j1y2tfh1.jpeg ; commenters say RL works, ProtonDB Platinum, OP reportedly cited poor Linux performance on hardware rather than OS incompatibility|image unread, hardware unspecified, reported cross-thread explanation|10622-10627,10631\nEpic Linux stance|CEO alleged against Linux, source requested, rebuttal lack of support due small market share/anti-cheat security not opposition; another attributes Canada/US politics analogy and opposition to Valve push|contested opinions/attribution, quote source unverified|10625,10628-10630,11254-11255\nEpic launchers|Heroic recommended best Epic library management/Linux play even if official launcher ported; Nov27 commenter claims both Heroic and official launcher available Linux|dated claims, no link/test confirming official native availability|10632,10634\n# Cinnamon daily driver Dec2024\nR1195 gallery|[Cinnamon] My first Linux Daily Driver after1y https://www.reddit.com/gallery/1hd97lo |target title only, gallery uninspected; contextual workflow and appearance separately retained|5654\n# NVIDIA/AMD driver support Dec2025\nR8252 driver stability|title took1y on Linux to get stable vs Windows worked throughout, image https://i.redd.it/u32jnvtvc68g1.png ; commenters blame NVIDIA proprietary drivers/slower support, old GPU support dropped, dual boot Windows gaming if needed; opposing OP concern practical migration failure regardless vendor fault; AMD recommended but counterexample Chris Titus allegedly GPU≤50% utilization/half fps across kernels/distros switched NVIDIA, RT/DLSS requirements; others AMD majority apps fine and amdgpu+Mesa praised|image unread, device and driver unspecified in OP text, anecdotes/secondhand|35557-35583,36007-36008,35596\nGPU legacy and driver versions|Radeon HD2000 still supported ~18y and HD7000 ~12y modern driver claim; correction NVIDIA590 Windows also released weeks earlier https://www.nvidia.com/en-us/drivers/details/258749/ , naming not start RTX50 support, prior580 and RTX50 Linux since summer per commenter|dated claims, source page unread, screenshot not interpreted|35584-35589\nNVIDIA RTD3 regression|commenter asks whether fixed since525.85.05, last working driver1065d earlier claimed; quoted forum GPU active→suspended ~1s→active10+s, enters D3cold ~20s then immediately D0 even TTY without SDDM; https://forums.developer.nvidia.com/t/nvidia-gpu-fails-to-power-off-prime-razer-blade-14-2022/250023 |quoted symptoms, fix unresolved, forum unread|35590-35595\nProprietary driver maintenance|Linux kernel API changes more than Win/Mac claimed, maintaining proprietary drivers harder, stable might target Ubuntu LTS kernel only per speculation|commenter explanation, not verified support policy|35600-35601\n# Legacy laptop boot failure Dec2026\nR3375 Dell laptop|OP uncertain Inspiron13/14, old kernel ~6–8mo ago Mint XFCE worked decently; now Dell→Arch logo→systemctl text→black screen/poweroff before greeter, nomodeset boots but extremely slow, iGPU/driver/kernel update suspected; gallery https://www.reddit.com/gallery/1yim0zw unread; uses ~12y laptop coding Python/JS/C not gaming|firsthand symptoms, exact model/kernel/cause not established|16123-16126,16145-16148,16157-16158\nLegacy hardware upgrades|commenters identify Braswell Celeron N3060/4GB, propose inspection/clean/repaste, DDR3L8GB and SSD vs HDD; OP cleaned/inspected broke screw, plans paste and upgrades if money; CPU soldered, fanless claim contested by model dust/powdered paste video https://youtu.be/aYfjrLQznYs ; nomodeset software rendering burdens weak CPU, HDD bottleneck; proposed DVD-bay HDD caddy for500GB disk, old emulators possible; dual-channel suggestion corrected only1 slot|commenter hardware assertions not gallery-verified, upgrades not performed, video unread|16127-16144\nKernel boot diagnosis|full /boot from old kernels hypothesized, boot previous working kernel via GRUB TAB/SHIFT, verify drivers, purge failed/older kernels (apt suggestion may not fit Arch); keep current+known-good; switch LTS suggested, GPU issues past6.18.xxx alleged; Timeshift working config snapshot before update, EXT4 space cost keep one|untested suggestions, no disk/kernel diagnostics or confirmed resolution|16149-16155,16164-16170\nLegacy distro/workload|FreeBSD fixed other user's support issues, XFCE suggested despite prior Mint XFCE success; LCOS/Void legacy hardware, antiX/MX problems absent LCOS/Void per reporter, antiX suggested by other; HP Stream similar specs decent, Tiny Core suggested; 15y T520 gaming,17y upgraded laptop vector art, SNES performance pessimism rebutted historic512MB DDR/800MHz single-core era emulation|individual comparisons/advice, no test on OP laptop|16156,16159-16163,16171-16178\n# UNLINKED\nR7965|personal attack about national bias, no distinct distro evidence\nR7810|EndeavourOS praise without feature or test\nR7811|Garuda praise without feature or test\nR7818|Red Star OS name only, no comparison data\nR7823|generic negative Slackware opinion without dimension or experience\nR4639|drug metaphor joke, no game compatibility evidence\nR4640|reply joke\nR4641|spelling correction\nR4645|explains joke only\nR4646|Windows version pun\nR2156|unspecified teaser, no verifiable claim\nR8263|deleted content placeholder, original unavailable",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 26,
+      "operation": "split_context",
+      "decision": "applied",
+      "pointers": [
+        5654,
+        5655,
+        5656,
+        5657,
+        5661,
+        5665,
+        5666,
+        5667,
+        5681,
+        5682
+      ],
+      "justification": "Target title/gallery checked; workflow claims and prospective Lutris use separated with original context pointers."
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 27,
+      "operation": "split_context",
+      "decision": "applied",
+      "pointers": [
+        5654,
+        5657,
+        5662,
+        5668,
+        5669,
+        5670,
+        5671,
+        5672,
+        5673,
+        5674,
+        5675,
+        5689,
+        5690,
+        5691,
+        5692,
+        5693,
+        5694,
+        5695
+      ],
+      "justification": "Theme/monitor details derive from contextual replies, preserved separately; no inference from gallery."
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 1,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        34238
+      ],
+      "justification": "OP acknowledges improvement without specifying verified security change; preserved as opinion."
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 4,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        34274,
+        34275
+      ],
+      "justification": "Source 34275 supports vendor comparison; add missing pointer, allegation remains unverified."
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 2,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        34254,
+        34255,
+        34256,
+        34257,
+        34258
+      ],
+      "justification": "Tester explicitly credits strengths and attributes weaker support largely to outdated components."
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 22,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        20553,
+        20554,
+        20555,
+        20556,
+        20559,
+        20560
+      ],
+      "justification": "ARM Linux exception is speculative and untested; keep separate from actual compatibility."
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 21,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        20549,
+        20550,
+        20551,
+        20552
+      ],
+      "justification": "Keep experimental lead and dependency differences; remove operational setup detail, no assurance of safe use."
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": null,
+      "operation": "retain_unreviewed_media",
+      "decision": "unresolved",
+      "pointers": [
+        34229,
+        33715,
+        33733,
+        33734,
+        20511,
+        10622,
+        5654,
+        35557,
+        16123,
+        16133,
+        16134,
+        16135
+      ],
+      "justification": "All eight indexed URLs retained; media uninspected and cannot resolve content-dependent observations."
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    },
+    {
+      "original": 21,
+      "corrected": 21
+    },
+    {
+      "original": 22,
+      "corrected": 22
+    },
+    {
+      "original": 23,
+      "corrected": 23
+    },
+    {
+      "original": 24,
+      "corrected": 24
+    },
+    {
+      "original": 25,
+      "corrected": 25
+    },
+    {
+      "original": 26,
+      "corrected": 26,
+      "contextualEvidence": 1
+    },
+    {
+      "original": 27,
+      "corrected": null,
+      "contextualEvidence": 2
+    },
+    {
+      "original": 28,
+      "corrected": 27
+    },
+    {
+      "original": 29,
+      "corrected": 28
+    },
+    {
+      "original": 30,
+      "corrected": 29
+    },
+    {
+      "original": 31,
+      "corrected": 30
+    },
+    {
+      "original": 32,
+      "corrected": 31
+    },
+    {
+      "original": 33,
+      "corrected": 32
+    },
+    {
+      "original": 34,
+      "corrected": 33
+    },
+    {
+      "original": 35,
+      "corrected": 34
+    }
+  ],
+  "contextualEvidence": [
+    {
+      "originalRow": 26,
+      "configuration": "Cinnamon contextual workflow",
+      "finding": "OP contextual reply reports after1y reliable no issues, secondary computer mainly2000s games, Lutris Wine frontend and Steam, other machines different distros; older titles work despite possibly old Lutris Wine, tool-specific OS preference; general compatibility affirmation includes queried Neighbours from Hell, no inferred complete game list; separate R1211 user mostly plays Steam/FOSS games and may try Lutris in future, not tested use.",
+      "qualifier": "Context only, not new target finding; gallery uninspected; attributed text, not image evidence",
+      "pointers": [
+        5655,
+        5656,
+        5657,
+        5658,
+        5659,
+        5660,
+        5661,
+        5662,
+        5663,
+        5664,
+        5665,
+        5666,
+        5667,
+        5681,
+        5682
+      ],
+      "contextIds": [
+        "R1196",
+        "R1197",
+        "R1198",
+        "R1199",
+        "R1200",
+        "R1201",
+        "R1202",
+        "R1211",
+        "R1212"
+      ],
+      "relatedTargetIds": [
+        "R1195"
+      ]
+    },
+    {
+      "originalRow": 27,
+      "configuration": "Cinnamon customization",
+      "finding": "theme Semabe Legacy Grey Opaque https://www.gnome-look.org/p/2025684 ; Mint-X Orange icons some replaced, Neutrality cursor https://www.gnome-look.org/p/2146575 ; rest system settings, intended2008 build look, commenters XP resemblance; resolution1280x1024 discussed, Dell2007FPb1600x1200 suggested, OP main Fujitsu L20T1600x900/inherited pictured monitor",
+      "qualifier": "Context only, not new target finding; gallery uninspected; attributed text, not image evidence",
+      "pointers": [
+        5657,
+        5662,
+        5668,
+        5669,
+        5670,
+        5671,
+        5672,
+        5673,
+        5674,
+        5675,
+        5689,
+        5690,
+        5691,
+        5692,
+        5693,
+        5694,
+        5695
+      ],
+      "contextIds": [
+        "R1196",
+        "R1199",
+        "R1203",
+        "R1204",
+        "R1205",
+        "R1206",
+        "R1207",
+        "R1208",
+        "R1218",
+        "R1219",
+        "R1220"
+      ],
+      "relatedTargetIds": [
+        "R1195"
+      ]
+    }
+  ],
+  "limitations": [
+    "Targeted source verification only. All original canonical pointer memberships retained across ledger and contextualEvidence; all eight indexed media URLs retained and uninspected. No production acceptance."
+  ],
+  "elapsedMs": 39947
+}
