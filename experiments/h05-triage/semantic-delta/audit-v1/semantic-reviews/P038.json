@@ -1,0 +1,164 @@
+{
+  "schema": "semantic-audit-v1-pack",
+  "pack": "P038",
+  "candidateBlobSha": "bae3f62208a50a2ff8425da27315830eb0f98a73",
+  "sourceBlobSha": "358f2a69a23677c9caa9e65a9c0820e1cfb6673b",
+  "chunkCountRead": 2,
+  "targetsReviewed": 49,
+  "contextReviewed": 0,
+  "rowsReviewed": 14,
+  "exclusionsReviewed": 5,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 2,
+      "pointers": [
+        21621,
+        21622
+      ],
+      "targetIds": [
+        "R4943"
+      ],
+      "detail": "Personal laptop migration advice omits claimed advantage of more configurable remote access.",
+      "proposedRepair": "Switch personal laptop only; unchanged Windows workstation accessed remotely; more configurable Linux remote access claimed."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 3,
+      "pointers": [
+        21634,
+        21642
+      ],
+      "targetIds": [
+        "R4946",
+        "R4947"
+      ],
+      "detail": "OP specifically expects both GPUs usable on Linux when guest off; source describes hybrid graphics analogy, not guaranteed compatibility.",
+      "proposedRepair": "Host can reclaim guest GPU when VM off per reporter, hybrid-graphics-like; OP proposes 12600K iGPU + RTX, not tested."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 6,
+      "pointers": [
+        21688
+      ],
+      "targetIds": [
+        "R4958"
+      ],
+      "detail": "Source names Fusion 360 'crinkfly' repository as written, ledger normalizes to cryinkfly without an exact URL. Likely intended project but not verified.",
+      "proposedRepair": "Fusion 360 Wine repository named 'crinkfly' in source; somewhat usable but not advised professionally; exact link unresolved."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 7,
+      "pointers": [
+        21701
+      ],
+      "targetIds": [
+        "R4960"
+      ],
+      "detail": "DraftSight was a free option according to commenter; paid-vs-free distinction lost.",
+      "proposedRepair": "BricsCAD/GstarCAD/ARES paid; formerly free DraftSight2019 ceased working per commenter, unsupported workaround claim."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 8,
+      "pointers": [
+        21824
+      ],
+      "targetIds": [
+        "R4991"
+      ],
+      "detail": "Motivation Windows10 end of support and Windows11 dissatisfaction omitted.",
+      "proposedRepair": "SolidWorks engineer wants migration due Win10 support end and Win11 dissatisfaction."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 10,
+      "pointers": [
+        21859,
+        21860,
+        21862,
+        21879
+      ],
+      "targetIds": [
+        "R4999"
+      ],
+      "detail": "Firsthand no perceived lag retained, but categorical zero downsides claim omitted, and app identity/size not actually specified. Preserve distinction from SolidWorks large assembly test.",
+      "proposedRepair": "CAD VM user asserts zero downsides/no perceived lag >1y, unspecified CAD workload; no proof for SolidWorks 10k–50k parts."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 12,
+      "pointers": [
+        21906,
+        21908,
+        21909
+      ],
+      "targetIds": [
+        "R5005",
+        "R5006"
+      ],
+      "detail": "Source says GPU for '5% Linux host'; OP interprets as 5% performance loss. Ledger merges resource and performance estimate, despite unmeasured qualifier.",
+      "proposedRepair": "Commenter suggests GPU for 5% host; OP interprets as 5% performance loss and asks how; neither measured."
+    },
+    {
+      "kind": "material omission",
+      "severity": "material",
+      "rowOrdinal": 12,
+      "pointers": [
+        21907
+      ],
+      "targetIds": [
+        "R5005"
+      ],
+      "detail": "Dedicated Windows workstation with internet access removed and separate Linux PC suggested as specific alternative; network-isolation condition omitted.",
+      "proposedRepair": "Alternative dedicated offline Windows SolidWorks PC plus Linux general-use PC; advice, not tested and may conflict with needed online services."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 14,
+      "pointers": [
+        21928,
+        21929
+      ],
+      "targetIds": [
+        "R5012"
+      ],
+      "detail": "AtlasOS efficiency/bearability claim retained as bare tool name, not stated predicted outcome.",
+      "proposedRepair": "Separate SSDs and AtlasOS suggested to make Windows more efficient/bearable; no measurements."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 11,
+      "pointers": [
+        21890,
+        21893
+      ],
+      "targetIds": [
+        "R5001"
+      ],
+      "detail": "External Wine project link retained; compatibility claims not verified from linked repo.",
+      "proposedRepair": "Keep repository lead unreviewed; preserve user's barebones assessment and macros/add-ins constraints."
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "No inventory media links; linked repositories/tutorials not inspected. No adjudicated atomic gold set or exact recall.",
+    "All five exclusions inspected, no decision-relevant distinct proposition identified. Row ordinals 1-based.",
+    "Same assistant previously produced P038; separate full reread, not independent human/model adjudication."
+  ],
+  "elapsedMs": 44723,
+  "origin": "A05",
+  "originalUnchanged": true
+}
