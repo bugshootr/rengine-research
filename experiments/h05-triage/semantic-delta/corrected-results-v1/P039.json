@@ -1,0 +1,485 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P039",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "4ab0b3c7407d05236802b41b2b26b25235dd3a4b",
+  "sourceBlobSha": "131e38d7bfb88f47bc60ffd81e8a6fab54643194",
+  "auditBlobSha": "150f2109b4ce0be9dc82eaf77044b3ed61910fde",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R2845",
+    "R2846",
+    "R2847",
+    "R2848",
+    "R2849",
+    "R2850",
+    "R2851",
+    "R2852",
+    "R2853",
+    "R2854",
+    "R2855",
+    "R2856",
+    "R2857",
+    "R2858",
+    "R2859",
+    "R2860",
+    "R2861",
+    "R2862",
+    "R2863",
+    "R2864",
+    "R3359",
+    "R3360",
+    "R3361",
+    "R3362",
+    "R3363",
+    "R3364",
+    "R3365",
+    "R3366",
+    "R3367",
+    "R3368",
+    "R3369",
+    "R3370",
+    "R3371",
+    "R3548",
+    "R3549",
+    "R3550",
+    "R3551",
+    "R3552",
+    "R3553",
+    "R3554",
+    "R3555",
+    "R3752",
+    "R3753",
+    "R3754",
+    "R3755",
+    "R3756",
+    "R3757",
+    "R3758",
+    "R3454",
+    "R3455",
+    "R3456",
+    "R3457",
+    "R3560",
+    "R3458",
+    "R3459",
+    "R3460",
+    "R3461",
+    "R3462",
+    "R3463",
+    "R3481",
+    "R3482",
+    "R3483",
+    "R3484",
+    "R3485",
+    "R3486",
+    "R3487",
+    "R3488",
+    "R3489",
+    "R3490",
+    "R3491",
+    "R3492",
+    "R3493",
+    "R3494",
+    "R3495",
+    "R3496",
+    "R3497",
+    "R3498",
+    "R3499",
+    "R3500",
+    "R3689",
+    "R3690",
+    "R3691",
+    "R3692",
+    "R3693",
+    "R3694",
+    "R3695",
+    "R3696",
+    "R3832",
+    "R3697",
+    "R3698",
+    "R3699",
+    "R3700",
+    "R3701",
+    "R3833",
+    "R3702",
+    "R3703",
+    "R3704",
+    "R3705",
+    "R3423",
+    "R3424",
+    "R3425",
+    "R3426",
+    "R3427",
+    "R3428",
+    "R3557",
+    "R3429",
+    "R3430",
+    "R3431",
+    "R3432",
+    "R3433",
+    "R3434",
+    "R3435",
+    "R3558",
+    "R3436",
+    "R3437",
+    "R3438",
+    "R3559",
+    "R3439"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 25,
+    "uniqueEvidence": 444,
+    "coveredTargets": 108,
+    "excludedTargets": 10,
+    "totalTargets": 118,
+    "contextCount": 0
+  },
+  "ledger": "# Family migration Mint Aug2026\nContext|OP tinkered years/Mint daily4y mostly satisfied, usually works around rather than through problems; parents willing learn, Win10 EOL/Win11 and Copilot intrusions motivate move, several days forum diving basic tasks vs single-button workflows 20y earlier, frustrated support effort; retired engineer Excel muscle memory, mother panics at password/update prompts|OP|13489-13505,13532-13534,13559,13606-13609\niPhone|iTunes Windows previously; VM USB passthrough phone unrecognized, WinBoat untested; playlist+files export to Syncthing folder considered, beets only discovered destination export|OP unresolved|13494-13495,13545-13546,13561-13564\nInterrupt|CtrlAltDel task manager desired, VT kill too hard; System Monitor hotkey/right-click kill suggested but Cinnamon hard freeze blocks it, CtrlAltEsc restarts Cinnamon, keep CtrlAltDel logout; Mission Center separate X session idea untested|reports/advice|13496-13497,13547-13548,13565-13566,13578-13581,13605,13610-13612\nOffice|OnlyOffice closer Excel muscle memory than Libre not exact; Libre basic calculations fine unless heavy functions/macros, formatting less convenient; FreeOffice recommended as affordable/high MS Office compatibility; OP values cross-platform; LibreOffice broad functionality conceded; SoftMaker favored for compatibility, paid higher compatibility/track changes, 30+y Word/Excel user; SoftMaker Android replaces Windows Mobile6.5 Excel when Android MS Excel unsuitable; online Excel option|reports/advice|13498-13499,13512-13514,13549-13552,13567,13587-13599,13600-13602,13605\nPasswords|commenter reports login password once then prompts only for root/install/update in own workflow; autologin may increase prompts, setup-dependent; privileged install/update authentication remains; standard user no admin recommended, simple vs no password, update notifications off with caregiver weekly/monthly or scheduled auto updates; LMDE less frequent updates claim; untested root-user suggestion|advice not verified, avoid weak password/root usage|13500-13501,13515-13518,13535-13541,13553-13558,13605\nMigration support|return Windows if resistance/high support burden and missing apps; trial Linux as main on second device, Win10 only for problems; allow learning time vs 10+y Windows familiarity or postpone1–2mo; Cricut Win10 with Syncthing always-on central device then isolate network/sunset; mother's macOS→mac-like Linux years success standard user caregiver updates, scattered file saving grep retrieval|opinions/reports|13519-13531,13542-13544,13569-13577,13582-13586\n# Suspend 2024 Acer and related\nAcer Aspire A514-54G|Intel11th MX350 Linux standby drain across distros, /sys/power/mem_sleep [s2idle] deep, forced S3 resume black screen, BIOS no Modern Standby toggle; Windows suspend/resume fast normal; kernel latest ambiguous 6.9 question|duplicate OP threads May16|16078-16085,16100-16103,16115-16116,16850-16861\nDiagnosis|hybrid graphics suggested (another user fix hearsay), same laptop no issue recommends hybrid or disable NVIDIA on battery; separate last-resort full NVIDIA disable; SSH/logs distinguish graphics failure; latest BIOS proposed as likely black-screen fix, unconfirmed; spec-specific Arch forum advice transferable, 6.5 kernel test; separate laptop refuses hibernate/S3 resume low-power Intel CPU bug suspected https://wiki.archlinux.org/title/intel_graphics#Crash/freeze_on_low_power_Intel_CPUs vendor fix and Windows laptops affected|reports/advice|16104-16105,16107-16114,16862-16872\nDell Latitude Mint|originally shipped Ubuntu, kernel upgrade/autocpuconfig helped awake but lid suspend drains, long-time user Linux power management criticism; TLP user fans spin asleep without it, Fedora power-profiles-daemon only CPU claim|separate reports|16092-16095,16873-16876\nSleep alternatives|hibernate saves state shuts down vs suspend residual draw, enabling difficult; SSD shutdown fast, hybrid sleep/poweroff alternative slower resume objection; TLP https://linrunner.de/tlp/ systemctl suspend https://wiki.archlinux.org/title/Power_management/Suspend_and_hibernate hibernate https://wiki.archlinux.org/title/Power_management/Suspend_and_hibernate#Hibernation|advice|16096-16099,16112-16113,17604-17610\ns2idle troubleshooting|cat /sys/power/mem_sleep bracket active; if deep supported write deep via sudo tee (runtime), BIOS option sometimes required/absent, sleep hooks disable WiFi/devices then resume, newer kernel; distro-specific S3 instructions needed|advice|17575-17586,16493-16499\nAsus G16 2024|Linux sleep8–10%/h vs Win11~2%/h, idle13–14W vs7–8W; Intel S0ixSelftestTool https://github.com/intel/S0ixSelftestTool showed CPU not low-power PCIe NVMe controller SSD; disabling Intel VMD BIOS solved, RAID feature single SSD default possible, Linux VMD inhibits SSD PM claim; commenter claims 2024 hardware needs newer unofficial kernel on Ubuntu/Mint/PopOS/Debian, Fedora expected OK (not independently tested); https://www.reddit.com/r/archlinux/comments/yes44f/psa_disable_vmd_on_an_intel_laptop_if_you_have/|July2024 report|17587-17603\n# Suspend incidents 2020–25\nWarm sleep possibly kernel5.16|OP warm after1h/drains despite closed programs, [s2idle] deep; mem_sleep_default=deep two tentative success replies, not confirmed independent repeat trials; other user similar defaults low power insufficient; later systemctl suspend warm/hard reset lid no resume; LTS downgrade/swap recreate/memory test and logged-out suspend no fix, startup service suspected, journalctl watchdog CPU#5 stuck1553s, intel_pch_thermal 0000:00:12.0 51C >50C sleep6x100ms, first suspend after reboot fine subsequent warm|2022 reports, unresolved follow-up|16488-16501,16893,16516-16528\nUPower|update broke lid suspend detected by loud notification, manual sleep on AC overnight burning hot/smell, powered on after minute and cooled by fans, another update apparently fixed lid but next unplugged night battery0%; charges normally no apparent damage|separate 2022 report|16502-16515\nArch Secure Boot|sbctl https://github.com/Foxboron/sbctl reportedly simpler than wiki complex instructions perceived as device-bricking risk|peripheral technical lead|16529\nDell XPS13 2in1 Ubuntu20.04|suspend62→56% under8h, auto suspend battery20min; [s2idle] deep changed runtime root sudo -i needed for redirection, deep STR/S2RAM lower power except RAM https://www.kernel.org/doc/html/v4.15/admin-guide/pm/sleep-states.html|2020 report/docs lead|16585-16596\nPersistent deep|GRUB_CMDLINE_LINUX_DEFAULT quiet splash mem_sleep_default=deep in /etc/default/grub then sudo update-grub, one success; runtime root change resets on reboot; another still s2idle even adding GRUB_CMDLINE_LINUX; another only s2idle available; link https://www.reddit.com/r/Ubuntu/comments/k24okb/comment/i30maqy/|2022–23 mixed reports|16597-16616\nDell Latitude7420 2in1 Ubuntu22.04|echo deep write Invalid argument, GRUB deep still s2idle; same error separate users incl XPS13; BIOS disk RAID→AHCI separate respondent short test seemed work https://www.dell.com/community/XPS/XPS-13-9310-Ubuntu-deep-sleep-missing/td-p/7734008/page/6, Latitude owner2%/3h then5%/7h not impressive; resort hibernate, Dell BIOS criticized, owner says never buy Dell again; Ubuntu20.04 Dell OEM linux-image-oem suggestion|2022–23 reports/advice|16618-16648\nThinkPad X1 Nano G1 Ubuntu24.04LTS|after unspecified updates~10%/h sleep, BIOS Linux(S3) reduced ~1%/h; many consumer laptops s0ix only allegedly for Windows compliance, Z13 lacks option counterexample, highest available suspend mode suggestion|Apr2025 OP and replies|17341-17362,17867\nAcer Swift3|post~23.04 updates drain persists clean install; GRUB nvme.noacpi=1 lowered to10–20%/night still worse vs before, mem_sleep_default=deep alternative; noacpi may fix bad firmware ACPI but prevent NVMe low power awake, ThinkPads generally don't need; kernel regression/external driver incompatibility possibility test previous kernel|2025 report/advice|17363-17373,17868-17870\nHibernate/VMD|Ubuntu allegedly no hibernate/suspend-then-hibernate OOTB vs Debian/Fedora defaults, enable hibernate first https://discourse.ubuntu.com/t/re-visiting-hibernate-on-ubuntu/15953; user asks distinction Windows sleep unresolved; Asus Intel VMD disable switches normal NVMe driver solves awake/sleep drain per report, Windows boot breaks unless safe-mode reconfiguration|2025 advice/report|17374-17380,17383-17388\n# Dell XPS9350 Arch Sway 2023\nSuspend shutdown|hours after suspend shuts down, awake/hibernate OK, battery near expected after restart, not exhaustion; LTS kernel/hibernate setup/suspend-then-hibernate no fix, latest BIOS; sleep.conf SuspendState=freeze mem standby worked but manual hibernate required, battery impact unmeasured light use|OP|16334-16348,16365-16366,16378-16380,16385-16387\nConfiguration|/etc/suspend.conf snapshot /dev/snapshot resume device UUID6c21c22e-9311-4bf9-929b-fb28a4e19075 offset50309120; logind lid suspend-then-hibernate external power suspend dock ignore; sleep AllowSuspend/Hibernation/SuspendThenHibernate/HybridSleep yes, default commented SuspendState mem standby freeze, commented HibernateDelaySec=120min (not explicit active setting); Mem7969884 KiB used1680480, swap16777212 unused|OP config|16349-16364\nOther suspend failures|systemctl suspend + ACPI script worked then stopped; freeze state wake light but display dark; Lenovo IdeaPad530S lid closed woke/drained to shutdown, journalctl filtering diagnosed, not OP's case but journalctl still advised for OP; another mem_sleep_default=deep causes raw reboot1min after resume, persists Windows firmware suspected; separate hardware-level solution reported, third-party/replacement battery question unresolved|reports|16370-16374,16375-16387,16388-16390,16884-16885\nFirmware limitations|S3 absent when ACPI not exposing, modern standby s2idle instead; BIOS injection S3 success on recent unspecified laptop vs warning verify actual S3 firmware implementation first (ThinkPad T example), hidden S3 on certified ThinkPad/Latitude/EliteBook/System76 may be broken, Huawei Matebook16 DSDT override audio falls off bus after S3 resume, laptop returned, current Yoga lid/button miscount may immediate wake on close; 2022 Linux-certified ThinkPad BIOS removed broken S3, fixed s0ix overnight4–5% loss reliable resume; modern CPUs/peripherals declining S3, suspend-then-hibernate or off for days, commenter blames Microsoft industry-wide sleep shift, claims 2–3y older hardware misses substantial efficiency/performance improvements; image https://imgur.com/a/Al6XPHZ unreviewed|contrasting reports/opinions|16391-16406,16886-16892\n# UNLINKED\nR2846|automated flair bot; flair tutorial link https://imgur.com/a/wH3hPrj unreviewed (13511)\nR2862|rhetorical criticism of migration, no specific finding\nR3360|automated flair bot; flair tutorial link https://imgur.com/a/wH3hPrj unreviewed (16091)\nR3366|username mention only\nR3555|generic agreement on importance of suspend\nR3491|thanks only\nR3703|thanks only\nR3424|sarcasm only\nR3425|reaction only\nR3557|no answer\n",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 1,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        13490,
+        13491,
+        13492,
+        13493,
+        13502,
+        13608
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 4,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        13589,
+        13590,
+        13596,
+        13601
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 5,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        13516,
+        13517,
+        13536,
+        13537,
+        13538
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 6,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        13572,
+        13573,
+        13574,
+        13575
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 8,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16862,
+        16867,
+        16868,
+        16869,
+        16870,
+        16871,
+        16872
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 12,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17594,
+        17595,
+        17596
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 13,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16489,
+        16500,
+        16893
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 14,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16503,
+        16506,
+        16507,
+        16508,
+        16509
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 15,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16529
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 10,
+      "originalRow": 18,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16626,
+        16627,
+        16629,
+        16630,
+        16633
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 11,
+      "originalRow": 18,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16639,
+        16640
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 12,
+      "originalRow": 19,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17359,
+        17360,
+        17361,
+        17867
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 13,
+      "originalRow": 23,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16364
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 14,
+      "originalRow": 24,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16381,
+        16382
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 15,
+      "originalRow": 25,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16887,
+        16888,
+        16889,
+        16890,
+        16891,
+        16892
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 16,
+      "originalRow": 25,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16402,
+        16403,
+        16404,
+        16405
+      ],
+      "justification": "Source passage checked; original valid clauses and pointer ranges retained, targeted clarification added."
+    },
+    {
+      "auditFinding": 17,
+      "originalRow": null,
+      "operation": "retain_exclusion_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        13511
+      ],
+      "justification": "Reference retained; asset not inspected; no substantive media inference."
+    },
+    {
+      "auditFinding": 18,
+      "originalRow": null,
+      "operation": "retain_exclusion_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        16091
+      ],
+      "justification": "Reference retained; asset not inspected; no substantive media inference."
+    },
+    {
+      "auditFinding": 19,
+      "originalRow": 25,
+      "operation": "retain_existing_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        16406
+      ],
+      "justification": "Reference retained; asset not inspected; no substantive media inference."
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    },
+    {
+      "original": 21,
+      "corrected": 21
+    },
+    {
+      "original": 22,
+      "corrected": 22
+    },
+    {
+      "original": 23,
+      "corrected": 23
+    },
+    {
+      "original": 24,
+      "corrected": 24
+    },
+    {
+      "original": 25,
+      "corrected": 25
+    }
+  ],
+  "limitations": [
+    "Targeted source passages reviewed, not a full re-audit. All original rows and pointers retained; three media observations remain unresolved (two same moderation asset). No production acceptance."
+  ],
+  "elapsedMs": 27342
+}
