@@ -1,0 +1,6 @@
+name,claims,pointers,minified,pretty,ranges,pointerArrays,pointerRanges,roundtrip
+topic-001-extraction.json,16,130,6515,8222,6023,813,321,true
+topic-002-extraction.json,78,802,34171,43850,30727,4969,1525,true
+topic-003-extraction.json,46,670,25410,33027,22596,4113,1299,true
+topic-004-extraction.json,20,624,16505,22789,13559,3785,839,true
+topic-039-extraction.json,8,111,4960,6483,4516,683,239,true
