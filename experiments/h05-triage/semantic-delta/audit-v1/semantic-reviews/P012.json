@@ -1,0 +1,167 @@
+{
+  "id": "P012",
+  "candidateBlobSha": "99ca8d91a9d7fd052e309d3e4231cf5486e77aba",
+  "sourceBlobSha": "4f7cd27cc4d9d6f43ea548c9c0581727b8ec282b",
+  "chunkCountRead": 4,
+  "targetsReviewed": 113,
+  "contextReviewed": 0,
+  "rowsReviewed": 36,
+  "exclusionsReviewed": 19,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 6,
+      "pointers": [
+        22042,
+        22043,
+        22044,
+        22045
+      ],
+      "targetIds": [
+        "R5043"
+      ],
+      "explanation": "The Windows engineering-tool dependency is retained but the author's pessimistic forecast of future native support is omitted; it is an opinion rather than a prediction established by evidence.",
+      "proposedRepair": "Engineering workflow|multiple Windows tools and old music hardware required; commenter doubts future native engineering support; separate Windows bare-metal PC remotely accessed from Debian|personal report/forecast|22042-22045"
+    },
+    {
+      "category": "material omission",
+      "severity": "material",
+      "rowOrdinal": 11,
+      "pointers": [
+        24771,
+        24772,
+        24773,
+        24775,
+        24777,
+        24778
+      ],
+      "targetIds": [
+        "R5707"
+      ],
+      "explanation": "Successful low-latency setup omits the explicit cumbersome initial setup and that only most requirements were made to work. A reader may infer full compatibility.",
+      "proposedRepair": "Arch/Reaper + MOTU UltraLite Mk5|cumbersome setup, most requirements working, backup MacBook retained; Wine/yabridge; PipeWire Cable GUI ProAudio recalled; <8ms Helix Native live guitar monitoring|firsthand, not full compatibility|24771-24778"
+    },
+    {
+      "category": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 16,
+      "pointers": [
+        25974
+      ],
+      "targetIds": [
+        "R5953"
+      ],
+      "explanation": "The source says essentially no nonlinear tools in Reaper, rather than merely weak nonlinear tools; this is a subjective comparison.",
+      "proposedRepair": "Reaper|commenter considers nonlinear tools effectively absent, comping/routing/UI poor, scripting less liked|personal comparative opinion|25974"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 24,
+      "pointers": [
+        27039,
+        27043,
+        27048,
+        27049,
+        27050
+      ],
+      "targetIds": [
+        "R6190"
+      ],
+      "explanation": "Manjaro's Arch base and up-to-date packages were stated as context; bridge evaluation only recent and not many plugins. Timing is a proposed trial, not setup benchmark. Preserve those distinctions explicitly.",
+      "proposedRepair": "Manjaro (Arch-based)|Bitwig/Tidal/SuperCollider, Wine Max/MSP+some VST; yabridge recently tried with few plugins; possible small overhead problematic for already CPU-bound projects; evening/weekend trial suggested|limited firsthand, not benchmark|27039-27050"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 30,
+      "pointers": [
+        25881,
+        25882,
+        25883
+      ],
+      "targetIds": [
+        "R5931"
+      ],
+      "explanation": "The source explicitly allows slightly improved stability after tuning, not just small latency variation; semi-pro native-only qualification is important and retained.",
+      "proposedRepair": "RT tuning|once configured, possibly slightly more stable than Windows; latency slightly lower or higher depending on system, no huge difference|semi-pro native-only user opinion|25881-25883"
+    },
+    {
+      "category": "material omission",
+      "severity": "material",
+      "rowOrdinal": 31,
+      "pointers": [
+        25892,
+        25893,
+        25894,
+        25895,
+        25896,
+        25897,
+        25898,
+        25899
+      ],
+      "targetIds": [
+        "R5935"
+      ],
+      "explanation": "Negative Arch/Carla experience omits that plugin set and Linux knowledge determine practical setup time. This condition matters when extrapolating the failure to other users.",
+      "proposedRepair": "Arch/Reaper + Carla|Windows plugins ran but some severely limited; native plugins latency/slowness, Ardour similar; practicality depends on plugin set and Linux skill, effort not worthwhile for reporter; test own setup|firsthand|25892-25899"
+    },
+    {
+      "category": "unsupported claim",
+      "severity": "minor",
+      "rowOrdinal": 35,
+      "pointers": [
+        25953
+      ],
+      "targetIds": [
+        "R5948"
+      ],
+      "explanation": "Qualifier 'all disputed scope' implies a dispute in the source; no reply disputes the assertion about standalone effects. It is an unverified universal claim, not a documented contradiction.",
+      "proposedRepair": "Reaper effects|commenter claims all available standalone for other DAWs e.g. Bitwig|scope unverified, no corroboration in thread|25953"
+    },
+    {
+      "category": "unresolved media dependency",
+      "severity": "requirement",
+      "rowOrdinal": 23,
+      "pointers": [
+        27030,
+        27031,
+        27032,
+        27034,
+        27036
+      ],
+      "targetIds": [
+        "R6186",
+        "R6187"
+      ],
+      "explanation": "Indexed YouTube link retained; OP reports having watched Unfa, but auditor and extractor did not inspect video. No content beyond textual recommendation can be accepted.",
+      "proposedRepair": "Unfa|intro video link https://www.youtube.com/watch?v=KYeTg4_k1Q0 ; OP reports watching Unfa|video unreviewed|27030-27036"
+    },
+    {
+      "category": "unresolved media dependency",
+      "severity": "requirement",
+      "rowOrdinal": 34,
+      "pointers": [
+        25938,
+        25939,
+        25940,
+        25941,
+        25948
+      ],
+      "targetIds": [
+        "R5945"
+      ],
+      "explanation": "Spotify album is a useful additional media lead not listed in the index. Ledger retains a resolvable canonical album URL and correctly marks the recording unreviewed.",
+      "proposedRepair": "Vitruvian Devenir|creator claims recorded/mixed/mastered on Mint+Arch; Reaper/Wine/yabridge; album URL retained|audio not independently inspected|25938-25948"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Text-only audit; YouTube and Spotify media and other linked resources not inspected. All 19 exclusions reviewed; no material false exclusion identified.",
+    "No adjudicated atomic gold set; no precision/recall estimate. No production acceptance."
+  ],
+  "elapsedMs": 60837,
+  "origin": "A03; full source and ledger compared; global audit part-02 SHA verified"
+}
