@@ -1,0 +1,137 @@
+{
+  "thread": "R5696",
+  "sourceCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "sourcePath": "source-pack/batches/topic-013.txt",
+  "selection": "whole pending thread, purposive",
+  "review": "same assistant, before viewing retrieved ledger for this thread; earlier H03 context known",
+  "direct": [
+    [
+      "D01",
+      "Utilizator openSUSE Tumbleweed mulțumit pe desktop păstrează Windows 11 pe laptop din cauza colecției de software muzical de circa 2.000 de dolari, inclusiv Ableton, Bitwig prin Splice, Serum 2, iZotope și Kiloheartz; a decis să amâne migrarea în urma discuției, nu a unui test propriu al acelor pluginuri.",
+      [
+        24730,
+        24731,
+        24732,
+        24733,
+        24734,
+        24746,
+        24747,
+        24748,
+        24763,
+        24764
+      ]
+    ],
+    [
+      "D02",
+      "Bitwig are versiune Linux, dar accesul prin Splice este raportat ca limitat la Windows/macOS; comentatorul citează o pagină Splice fără URL în export. Verifică separat canalul de licențiere, nu doar compatibilitatea DAW.",
+      [
+        24737,
+        24738,
+        24739,
+        24740
+      ]
+    ],
+    [
+      "D03",
+      "Decizia de înlocuire a software-ului trebuie să compare utilitatea și costul tranziției, fără a lăsa costurile deja suportate să dicteze alegerea; un comentator recomandă testarea alternativelor în dual boot sau pe desktopul Linux existent înainte de migrare.",
+      [
+        24752,
+        24753,
+        24754,
+        24755,
+        24756
+      ]
+    ],
+    [
+      "D04",
+      "Un utilizator Linux de foarte lungă durată a folosit DeMuDi/Planet CCRMA, a mutat înregistrarea pe Windows și în 2024 pe Mac Mini, invocând pluginurile cumpărate disponibile doar Windows/macOS. Alt utilizator Fedora, fost utilizator Ableton, a cumpărat un Mac M1 pentru Logic după timpul pierdut cu VST Linux, deși aprecia Bitwig/Reaper.",
+      [
+        24742,
+        24743,
+        24750,
+        24765,
+        24766,
+        24767
+      ]
+    ],
+    [
+      "D05",
+      "Ubuntu Studio, AV Linux și Fedora audio spin sunt recomandări nevalidate aici; alt comentator susține că suportul realtime din kernel permite și distribuții obișnuite, dar configurarea serverului audio și a bridgingului rămâne necesară. Afirmațiile tehnice necesită verificare.",
+      [
+        24744,
+        24757,
+        24758
+      ]
+    ],
+    [
+      "D06",
+      "Un migrant Windows→Arch folosește Reaper nativ, Wine/Yabridge și PipeWire cu interfața Cable și profil ProAudio (din memorie); cu MOTU UltraLite MK5 raportează latență sub 8 ms și monitorizare live la chitară cu Helix Native. Păstrează un MacBook de rezervă; nu e benchmark controlat.",
+      [
+        24771,
+        24772,
+        24773,
+        24775,
+        24777,
+        24778
+      ]
+    ],
+    [
+      "D07",
+      "Un comentator cu setup similar recomandă o versiune Wine mai veche, aproximativ 9.21, deoarece versiunile noi pot rupe Yabridge; versiunea exactă este nesigură. Altul avertizează să nu presupui compatibilitatea pluginurilor.",
+      [
+        24779,
+        24780,
+        24781
+      ]
+    ],
+    [
+      "D08",
+      "WineHQ AppDB poate orienta testarea Ableton; comentatorul invocă versiunea 8, fără dovadă că versiunea curentă sau pluginurile funcționează.",
+      [
+        24782,
+        24783,
+        24784,
+        24785
+      ]
+    ],
+    [
+      "D09",
+      "WinBoat este sugerat fără testare a DAW/pluginurilor; QEMU și dual boot sunt propuse ca alternative; VM nu garantează latență, licențiere sau acces audio. Nu se atribuie succes acestor sugestii.",
+      [
+        24786,
+        24787,
+        24788,
+        24789,
+        24809,
+        24810
+      ]
+    ],
+    [
+      "D10",
+      "Un muzician amator acceptă compromisuri și avertizează că Carla și bridgingul VST adaugă complexitate și comportamente neobișnuite chiar dacă pluginurile pornesc; sugerează un laptop mai vechi ca DAW dedicat.",
+      [
+        24796,
+        24797,
+        24798,
+        24799
+      ]
+    ],
+    [
+      "D11",
+      "Un utilizator descrie compatibilitatea Bottles/Yabridge drept variabilă, dar setupul care a trecut configurarea poate funcționa satisfăcător; nu implică compatibilitatea tuturor pluginurilor.",
+      [
+        24800,
+        24801,
+        24802
+      ]
+    ],
+    [
+      "D12",
+      "LMMS, Ardour și PipeWire-JACK au fost suficiente pentru nevoile simple de drum machine și înregistrare chitară ale unui utilizator; nu dovedește adecvarea pentru proiecte profesionale complexe.",
+      [
+        24807,
+        24808
+      ]
+    ]
+  ]
+}
