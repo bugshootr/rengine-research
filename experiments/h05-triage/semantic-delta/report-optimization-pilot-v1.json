@@ -1,0 +1,69 @@
+{
+  "schema": "report-optimization-pilot-v1",
+  "baseline": {
+    "file": "raport_migrare_windows_linux_extins.md",
+    "sha256": "331ba022adab27e93f295fe6e8090f1521067c523385cef8632eeda6c316affe",
+    "entries": 246,
+    "types": {
+      "C": 128,
+      "W": 22,
+      "G": 17,
+      "X": 71,
+      "T": 8
+    },
+    "directRecordIds": 216,
+    "fullReportChars": 162819,
+    "inventoryChars": 124987,
+    "compactRetrievalChars": 85541,
+    "candidateSpans": 484,
+    "byteExactReconstruction": true
+  },
+  "pilot": {
+    "entries": [
+      "C002",
+      "C041",
+      "C068",
+      "C069",
+      "C070",
+      "C112",
+      "C113",
+      "G03",
+      "X030",
+      "X036",
+      "X062",
+      "T06"
+    ],
+    "atoms": 43,
+    "originalInventoryChars": 9211,
+    "flatAtomicChars": 9037,
+    "groupedAtomicChars": 5803,
+    "thematicAtomicChars": 5578,
+    "groupedVsFlatReductionPct": 35.79,
+    "thematicVsFlatReductionPct": 38.28
+  },
+  "retrieval": {
+    "method": "word 1-2 grams plus character 3-5 grams TF-IDF, mean cosine score",
+    "queries": 10,
+    "top1": 10,
+    "top8": 10,
+    "seconds": 3.558,
+    "diagnosticOnly": true
+  },
+  "artifact": {
+    "name": "H03-report-optimization-pilot.zip",
+    "sha256": "37010846440cd98a463df34feca4091418ff4b8b1591b25c62aeb3eac52bd3cc",
+    "bytes": 154258,
+    "location": "session-local downloadable artifact, not committed to repository"
+  },
+  "limitations": [
+    "484 mechanical spans are not semantic atoms. 43 pilot atoms were checked against baseline, not original raw evidence; multi-source evidence kept at entry scope. Not independently adjudicated.",
+    "Character counts only, no token/latency benchmark. Flat atomic is simulated, not original V3. V6 thematic view does not yet consolidate equivalent claims.",
+    "Queries constructed from known entries, not an unbiased benchmark. No embeddings used. No media inspected. Report unchanged."
+  ],
+  "next": [
+    "Validate all corrected candidates and compare against original ledgers and audit decisions.",
+    "Atomize selectively, preserve shared configuration/case metadata and scope; route contextual evidence separately.",
+    "Use direct source crosswalk plus lexical candidate ranking to shortlist potential matches; absence of source overlap is not novelty.",
+    "Compare semantic groups with baseline and preserve all distinct additions, corrections and contradictions."
+  ]
+}
