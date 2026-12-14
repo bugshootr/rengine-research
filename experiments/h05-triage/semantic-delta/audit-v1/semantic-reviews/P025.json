@@ -1,0 +1,299 @@
+{
+  "id": "P025",
+  "candidateBlobSha": "a4d1b20f58b8f83c0cf899a805911bd6679f67f7",
+  "sourceBlobSha": "f451101746774be062dd309f7fb114879cde45c8",
+  "chunkCountRead": 4,
+  "targetsReviewed": 138,
+  "rowsReviewed": 40,
+  "exclusionsReviewed": 11,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "rowOrdinal": 2,
+      "type": "scope distortion",
+      "severity": "minor",
+      "pointers": [
+        19531,
+        19532,
+        19533,
+        19534,
+        19535,
+        19536,
+        19537,
+        19538,
+        19559,
+        20378
+      ],
+      "targetIds": [
+        "R4335",
+        "R4336",
+        "R4337",
+        "R4338",
+        "R4346",
+        "R4576"
+      ],
+      "explanation": "The comparative security discussion includes a stronger opposing view that eBPF can be sufficiently powerful to spy or break things; 'not automatically safe' is weaker than this stated concern.",
+      "proposedRepair": "eBPF|kernel-space sandboxed; some favor over closed kernel modules, another fears comparable spying/breakage risk; privileges and helper access matter|competing community assessments|19531-19538,19559,20378"
+    },
+    {
+      "rowOrdinal": 6,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        19539,
+        19540,
+        19541,
+        19542
+      ],
+      "targetIds": [
+        "R4339"
+      ],
+      "explanation": "Concern specifically extends to games already working if migrated to EACv2; commenter plays Fortnite on console and is not seeking Fortnite support personally. Scope matters to compatibility decision.",
+      "proposedRepair": "NVIDIA/Arch|console Fortnite player fears EACv2 adoption by other games may break existing Linux compatibility via signing requirements; Epic-maintainer collaboration may resolve|prediction|19539-19542"
+    },
+    {
+      "rowOrdinal": 16,
+      "type": "misattribution",
+      "severity": "minor",
+      "pointers": [
+        19555,
+        19556,
+        19557,
+        19558
+      ],
+      "targetIds": [
+        "R4345"
+      ],
+      "explanation": "Commenter explicitly refers to EA, including conditional applicability claim; row generalizes to new support and loses distinction between EA and Epic (possible source confusion).",
+      "proposedRepair": "Adoption|commenter refers to previously unavailable EA online games; sees potential new distro support as improvement if stated applicability holds, EA/Epic identity not resolved|opinion|19555-19558"
+    },
+    {
+      "rowOrdinal": 18,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        19607,
+        19608,
+        19609
+      ],
+      "targetIds": [
+        "R4363"
+      ],
+      "explanation": "Specific example Destiny 2 and alleged Bungie/BattlEye refusal absent despite citing passage; useful concrete game-specific compatibility lead.",
+      "proposedRepair": "Destiny2|commenter alleges Bungie declines enabling BattlEye Linux support|June2026 attributed claim, not verified or proof of easy enablement|19607-19609"
+    },
+    {
+      "rowOrdinal": 18,
+      "type": "scope distortion",
+      "severity": "material",
+      "pointers": [
+        18381,
+        18382,
+        18383,
+        18384,
+        19614,
+        19615,
+        19638,
+        19639,
+        19640,
+        19648,
+        19649,
+        19650,
+        19651,
+        19652,
+        20903,
+        20904,
+        20907,
+        20908
+      ],
+      "targetIds": [
+        "R3988",
+        "R3989",
+        "R4365",
+        "R4373",
+        "R4377",
+        "R4770",
+        "R4771"
+      ],
+      "explanation": "Merged developer-enablement row does not explicitly distinguish simplistic claims of a single toggle/no extra programming from separate support/QA objection; latter exists in historical row but cross-era conflation remains a risk.",
+      "proposedRepair": "Linux AC enablement|community repeatedly claims publisher opt-in is enough, some assert no additional programming; distinguish compatibility toggle from full QA/support burden, actual requirements vary and unverified|claims and disagreement|18381-18384,19614-19615,19638-19640,19648-19652,20903-20908"
+    },
+    {
+      "rowOrdinal": 21,
+      "type": "scope distortion",
+      "severity": "minor",
+      "pointers": [
+        18420,
+        18421,
+        18646,
+        18647,
+        18648,
+        18649,
+        18650,
+        18659,
+        18660
+      ],
+      "targetIds": [
+        "R4003",
+        "R4083"
+      ],
+      "explanation": "Source includes absolute Windows-kernel trust assertion and competing acknowledgement hardware trust is limited. Do not normalize the absolute claim into established comparative security.",
+      "proposedRepair": "Kernel trust|one commenter asserts Windows kernel cannot be tricked; others discuss trusted baseline and limits even at hardware level; server-side behavioral approaches preferred|unverified arguments, no operational details|18420-18421,18646-18660"
+    },
+    {
+      "rowOrdinal": 25,
+      "type": "scope distortion",
+      "severity": "minor",
+      "pointers": [
+        18365,
+        18366,
+        18367,
+        18368,
+        18369,
+        18370
+      ],
+      "targetIds": [
+        "R3983"
+      ],
+      "explanation": "Valorant 'most certainly won't' is prediction; other named games described as currently unsupported by commenter. Avoid treating Deck Linux support as a native-port requirement.",
+      "proposedRepair": "Games Nov2026|Fortnite support reportedly in development, Valorant Linux support considered unlikely, Rust/R6/CoD reportedly unsupported, Overwatch works, Marvel Rivals unsure; Deck compatibility requires Linux-compatible execution per commenter, not necessarily native port|dated reports|18365-18370"
+    },
+    {
+      "rowOrdinal": 28,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        18399,
+        18400,
+        18401,
+        18402,
+        18403,
+        18404,
+        18405
+      ],
+      "targetIds": [
+        "R3997"
+      ],
+      "explanation": "Objection to dismissive advice also explicitly agrees intrusive kernel AC is undesirable and argues for developers implementing support across OSes; preserve paired position.",
+      "proposedRepair": "Migration tradeoff|commenter rejects dismissive 'other games' advice while opposing intrusive kernel AC; wants cross-OS-compatible implementation by game developers, cites prospective GTA6 Online players|opinion|18399-18405"
+    },
+    {
+      "rowOrdinal": 29,
+      "type": "contradiction loss",
+      "severity": "material",
+      "pointers": [
+        19353,
+        19354,
+        19355,
+        19356,
+        19357,
+        19359,
+        19361,
+        19362,
+        19364,
+        19366,
+        19413,
+        19414,
+        19415,
+        19391,
+        19411,
+        19412
+      ],
+      "targetIds": [
+        "R4291",
+        "R4292",
+        "R4308",
+        "R4300",
+        "R4306",
+        "R4307"
+      ],
+      "explanation": "R4308 explicitly claims no game had managed to make the newly available legacy support work yet; other commenters name working games. Ledger mentions initial rollout but drops categorical negative report and does not resolve contradiction by legacy/EOS version.",
+      "proposedRepair": "EAC Feb2022|initial EOS-only easy support, legacy support reportedly added end Jan; R4308 says none had made it work yet, conflicting with other named working-game reports; version distinctions unresolved, no universal conclusion|historical community reports|19353-19367,19413-19415,19391,19411-19412"
+    },
+    {
+      "rowOrdinal": 29,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        19359
+      ],
+      "targetIds": [
+        "R4291"
+      ],
+      "explanation": "Apex example reported as working 100% apart from anti-cheat in OP's preorder expectations; this is a subjective compatibility claim, not confirmed result.",
+      "proposedRepair": "Steam Deck preorder|OP expected titles such as Apex, claimed otherwise100% functional except anti-cheat; no actual post-rollout result|historical OP claim|19359"
+    },
+    {
+      "rowOrdinal": 31,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        19368,
+        19369,
+        19370,
+        19385,
+        19386,
+        20891,
+        20892,
+        20893,
+        20894,
+        20895
+      ],
+      "targetIds": [
+        "R4292",
+        "R4295",
+        "R4296",
+        "R4768"
+      ],
+      "explanation": "Source distinction EAC reportedly sufficient for vast majority of non-Fortnite-scale games omitted; central counterargument is scale and multiple mechanisms rather than distrust of EAC in general.",
+      "proposedRepair": "Fortnite scale 2022|Sweeney tweet expresses lack of confidence across varied/custom kernels; reply argues EAC adequate for most non-Fortnite-scale games and very large cross-platform games need multiple mechanisms, Fortnite Windows not solely EAC|attributed disputed interpretation|19368-19370,19385-19386,20891-20895"
+    },
+    {
+      "rowOrdinal": 33,
+      "type": "scope distortion",
+      "severity": "minor",
+      "pointers": [
+        19391,
+        19407,
+        19408,
+        19410,
+        19411,
+        19412
+      ],
+      "targetIds": [
+        "R4300",
+        "R4304",
+        "R4305",
+        "R4306",
+        "R4307"
+      ],
+      "explanation": "Initial list introduced by 'if I'm not wrong'; row labels reports but may imply confirmed compatibility for all named titles; separate firsthand Planetside2 from uncertain list.",
+      "proposedRepair": "EAC game list Feb2022|tentative Squadrons/Brawlhalla/Knockout City/Star Citizen list; separate reports Squadrons recently enabled, Planetside2 works but BattlEye correction, Battlebit specific Proton version reported|dated unverified reports|19391,19407-19412"
+    },
+    {
+      "rowOrdinal": 13,
+      "type": "unresolved media dependency",
+      "severity": "minor",
+      "pointers": [
+        19594,
+        19595,
+        19596
+      ],
+      "targetIds": [
+        "R4356"
+      ],
+      "explanation": "Index records exact screenshot URL absent; row retains canonical pointer and says screenshot unreviewed, so not proof of semantic defect. Preserve exact lead for independent media gate.",
+      "proposedRepair": "R4356|signed-kernel/reboot tradeoff stated in text; screenshot https://preview.redd.it/eac-linux-v2-does-not-install-a-kernel-anti-cheat-module-v0-dhfexoyl1nvh1.png?width=3101&format=png&auto=webp&s=11bd00d71d8d19e3cf2ca44db4790e510dd4babe |unreviewed media, no inferred content|19594-19596",
+      "status": "unresolved_requirement_not_semantic_error"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Full frozen text and all ledger rows reviewed; no independent atomic gold set or exact recall estimate.",
+    "Media index R4356 exact URL absent in ledger but canonical pointer retained and screenshot unreviewed; all linked sources unread, no media acceptance.",
+    "Exclusions individually checked: R4577 yes only; R4578 generic technical-understanding criticism; R4581 Android analogy with missing referent; R4582 unspecified Windows support referent; R4588 why without parent; R4362 site praise; R4370 assent; R4299 praise; R4298 unrelated 2013 industry anecdote; R4573 insult; R4764 biographical correction not decision-relevant to migration compatibility. No material false exclusion identified.",
+    "No operational bypass details added. Compatibility statements remain dated community claims, not verified current game support. No production acceptance."
+  ],
+  "elapsedMs": 96767,
+  "origin": "A04; independent source/ledger comparison"
+}
