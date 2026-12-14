@@ -1,0 +1,168 @@
+{
+  "schema": "global-structural-audit-v1-part",
+  "part": 6,
+  "planBlob": "ba4fef808fc987efb51702f794cfc2e2529b08f5",
+  "method": "Faithful reproduction of canonical validator, independent manifest/provenance checks",
+  "results": [
+    {
+      "id": "P041",
+      "resultBlobSha": "923c7e8406a29d330bfa50b3384fd1bf507b6e49",
+      "packBlobSha": "8f8bd071f59b31f8cfbf93db700f208962930ee3",
+      "errors": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "rows": 26,
+        "uniqueEvidence": 445,
+        "coveredTargets": 90,
+        "excludedTargets": 12,
+        "totalTargets": 102,
+        "contextCount": 0
+      },
+      "allPointers": 485,
+      "ledgerChars": 10603,
+      "elapsedMs": 131475,
+      "words": 7967
+    },
+    {
+      "id": "P042",
+      "resultBlobSha": "3d9b6dce8995567908458f82c8f08902a3c0ce72",
+      "packBlobSha": "8fd67d9dbdc9823da9168a8648e0711c38d49117",
+      "errors": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "rows": 20,
+        "uniqueEvidence": 401,
+        "coveredTargets": 101,
+        "excludedTargets": 6,
+        "totalTargets": 107,
+        "contextCount": 0
+      },
+      "allPointers": 411,
+      "ledgerChars": 9860,
+      "elapsedMs": 95102,
+      "words": 7048
+    },
+    {
+      "id": "P043",
+      "resultBlobSha": "fc94ee8745ef2ea80354a8f2cd487d817c4b2b29",
+      "packBlobSha": "7a58704f65361de16f6789e79b5f2202ed112a65",
+      "errors": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "rows": 20,
+        "uniqueEvidence": 428,
+        "coveredTargets": 109,
+        "excludedTargets": 8,
+        "totalTargets": 117,
+        "contextCount": 0
+      },
+      "allPointers": 450,
+      "ledgerChars": 9231,
+      "elapsedMs": 102220,
+      "words": 7809
+    },
+    {
+      "id": "P044",
+      "resultBlobSha": "173a66d8644a44cce7cbcf3800b6342f5df6c1ed",
+      "packBlobSha": "aaefd07c178ca53e142c2867d7df1fb189fd8158",
+      "errors": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "rows": 42,
+        "uniqueEvidence": 460,
+        "coveredTargets": 117,
+        "excludedTargets": 13,
+        "totalTargets": 130,
+        "contextCount": 0
+      },
+      "allPointers": 481,
+      "ledgerChars": 17213,
+      "elapsedMs": 144876,
+      "words": 7786
+    },
+    {
+      "id": "P045",
+      "resultBlobSha": "429fa00474ccfe8eecb03401318e49ff37de68bb",
+      "packBlobSha": "0cc0e7be3fce5ea14155a64e1c097cfe2b537a15",
+      "errors": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "rows": 38,
+        "uniqueEvidence": 453,
+        "coveredTargets": 113,
+        "excludedTargets": 10,
+        "totalTargets": 123,
+        "contextCount": 0
+      },
+      "allPointers": 473,
+      "ledgerChars": 12733,
+      "elapsedMs": 104482,
+      "words": 7936
+    },
+    {
+      "id": "P046",
+      "resultBlobSha": "1121472ce1733085986fb685411c1e9e1d07fafa",
+      "packBlobSha": "c1fe66793ac7967786eb37d8e5118d4de15522ed",
+      "errors": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "rows": 13,
+        "uniqueEvidence": 144,
+        "coveredTargets": 52,
+        "excludedTargets": 15,
+        "totalTargets": 67,
+        "contextCount": 16
+      },
+      "allPointers": 242,
+      "ledgerChars": 4947,
+      "elapsedMs": 54276,
+      "words": 4614
+    },
+    {
+      "id": "P047",
+      "resultBlobSha": "e6a9242ed4e310370fc6c3987eaa157a714deeaa",
+      "packBlobSha": "21c11b85ffe8da354200b1c99adcb54f4cd455fb",
+      "errors": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "rows": 32,
+        "uniqueEvidence": 400,
+        "coveredTargets": 125,
+        "excludedTargets": 3,
+        "totalTargets": 128,
+        "contextCount": 0
+      },
+      "allPointers": 404,
+      "ledgerChars": 11637,
+      "elapsedMs": null,
+      "words": 7086
+    },
+    {
+      "id": "P048",
+      "resultBlobSha": "9a8d97a2ca035d2f9ebb876d8866c99c1ad94992",
+      "packBlobSha": "9f56265f79e19eeb093bff4cc7d81969d16c5a32",
+      "errors": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "rows": 56,
+        "uniqueEvidence": 392,
+        "coveredTargets": 110,
+        "excludedTargets": 18,
+        "totalTargets": 128,
+        "contextCount": 0
+      },
+      "allPointers": 442,
+      "ledgerChars": 16329,
+      "elapsedMs": 138394,
+      "words": 7830
+    }
+  ]
+}
