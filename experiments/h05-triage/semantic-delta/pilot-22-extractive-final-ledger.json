@@ -1,0 +1,1503 @@
+{
+  "method": "one-pass extractive semantic ledger; original passages are final findings, not an intermediate requiring rewrite; grouping/selection/epistemic labels by model, text materialized by code",
+  "sourceCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "sourcePath": "source-pack/batches/topic-033.txt",
+  "threads": [
+    "R4972",
+    "R5078",
+    "R5439",
+    "R5379",
+    "R5314"
+  ],
+  "records": 92,
+  "ledger": [
+    {
+      "topic": "Win11 migration blockers",
+      "status": "case/question",
+      "evidence": [
+        {
+          "id": 21736,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "The performance on my PC with considerably outdated hardware has been terrible (NVIDIA MX110 / Intel I7 10th Gen / 500GB HD / 8GB RAM) , with many background processes running constantly, automatic updates at inconvenient times (even after disabling them), and increasingly concerning privacy and data usage policies."
+        },
+        {
+          "id": 21738,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "I'm a Civil Engineer who uses Power BI, MS Project, Excel, AutoCAD, and QGIS."
+        },
+        {
+          "id": 21739,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "On my personal PC, I often need to open work files to get ahead on projects or do reviews."
+        },
+        {
+          "id": 21740,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "I know QGIS has native Linux support, but the others don't."
+        },
+        {
+          "id": 21741,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "Are there viable Linux alternatives for opening .dwg, .mpp, and .pbix files?"
+        },
+        {
+          "id": 21742,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "What's the go-to alternative to Visual Studio on Linux?"
+        },
+        {
+          "id": 21743,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "I'm not a programmer, but I use VS mainly to support QGIS work with GeoJSON and Python code."
+        },
+        {
+          "id": 21744,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "I also enjoy gaming; primarily Magic: The Gathering Online, RTS games (Warcraft 3, Age of Empires 3, StarCraft Brood War), and various others like Team Fortress 2."
+        },
+        {
+          "id": 21745,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "How's the compatibility for games and launchers like Battle.net on Linux?"
+        },
+        {
+          "id": 21748,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "I know common sense is the best protection, but I prefer having antivirus software, just to be sure."
+        },
+        {
+          "id": 21749,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "I've noticed many Linux users don't run antivirus, is it really recommended to go without any antivirus protection on Linux?"
+        },
+        {
+          "id": 21750,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "Is there a MTR alternative on Linux?"
+        },
+        {
+          "id": 21752,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "I'm not a programmer and don't have deep technical knowledge; I'm just an average user who needs to work, game, and handle daily computing tasks."
+        },
+        {
+          "id": 21754,
+          "record": "R4972",
+          "root": "R4972",
+          "text": "From my research, Linux Mint and Pop!_OS seem like good starting points, but for those with more experience, which distro would you recommend for someone in my situation?"
+        }
+      ]
+    },
+    {
+      "topic": "CAD professional: spare test machine",
+      "status": "experience/advice",
+      "evidence": [
+        {
+          "id": 21755,
+          "record": "R4973",
+          "root": "R4972",
+          "text": "As a CAD drafter that uses Revit and AutoCAD I can't recommend Linux to you in good conscience."
+        },
+        {
+          "id": 21757,
+          "record": "R4973",
+          "root": "R4972",
+          "text": "But something I've done to build my home lab is ask for old hardware from my work when they do upgrades to laptops and desktops."
+        },
+        {
+          "id": 21758,
+          "record": "R4973",
+          "root": "R4972",
+          "text": "Engineer firms regularly upgrade laptops and desktops and usually don't have any problem with employees taking the hardware after its been wiped."
+        },
+        {
+          "id": 21759,
+          "record": "R4973",
+          "root": "R4972",
+          "text": "Get a laptop or desktop and put Linux on it and learn about it."
+        },
+        {
+          "id": 21760,
+          "record": "R4973",
+          "root": "R4972",
+          "text": "Distro hop, learn the terminal, put Wine on it and install AutoCAD and see how you like it."
+        },
+        {
+          "id": 21761,
+          "record": "R4973",
+          "root": "R4972",
+          "text": "But wait to do that on your main rig until you're much more knowledgeable, do not jump into the deep end with your only PC and need to get work done on deadlines."
+        },
+        {
+          "id": 21762,
+          "record": "R4973",
+          "root": "R4972",
+          "text": "You could dual boot, but I just hate dual booting."
+        },
+        {
+          "id": 21763,
+          "record": "R4973",
+          "root": "R4972",
+          "text": "Id get some 5 year old hardware and tinker on that until I was comfortable."
+        },
+        {
+          "id": 21764,
+          "record": "R4973",
+          "root": "R4972",
+          "text": "Source: Drafter/designer for 15 years, who runs a Debian Minecraft server/Ubuntu Jellyfin and Audiobookshelf server/CachyOS gaming rig, but I still use Win 11 for work production."
+        }
+      ]
+    },
+    {
+      "topic": "Old-PC bottlenecks",
+      "status": "mixed reports; CPU model unspecified",
+      "evidence": [
+        {
+          "id": 21766,
+          "record": "R4974",
+          "root": "R4972",
+          "text": "Definitely get an SSD."
+        },
+        {
+          "id": 21767,
+          "record": "R4974",
+          "root": "R4972",
+          "text": "And (maybe) more RAM."
+        },
+        {
+          "id": 21768,
+          "record": "R4974",
+          "root": "R4972",
+          "text": "But a tenth gen i7 is NOT \"considerably outdated\"."
+        },
+        {
+          "id": 21769,
+          "record": "R4974",
+          "root": "R4972",
+          "text": "Can't say anything about the Nvidia card."
+        },
+        {
+          "id": 21773,
+          "record": "R4975",
+          "root": "R4972",
+          "text": "Gen-wise yea it's not considerably outdated, but we don't know which syntax processor it is, it might be a P or a U for all we know, if it's an H or any of the 'power' or strong versions, then yea, the processor is pretty fine"
+        },
+        {
+          "id": 21775,
+          "record": "R4976",
+          "root": "R4972",
+          "text": "I'm running Windows 11 on an old Dell with an i5 7700 and 8Gb RAM and it's smooth as anything."
+        },
+        {
+          "id": 21776,
+          "record": "R4976",
+          "root": "R4972",
+          "text": "I have another tower with similar stats but a mechanical hard drive."
+        },
+        {
+          "id": 21777,
+          "record": "R4976",
+          "root": "R4972",
+          "text": "I press the power button and run out for coffee while it boots."
+        },
+        {
+          "id": 21796,
+          "record": "R4981",
+          "root": "R4972",
+          "text": "I think your biggest Windows problem with that PC is 8GB of RAM."
+        },
+        {
+          "id": 21811,
+          "record": "R4985",
+          "root": "R4972",
+          "text": "I like Linux, but it is time consuming learning the ins and outs."
+        },
+        {
+          "id": 21812,
+          "record": "R4986",
+          "root": "R4972",
+          "text": "Boost the RAM to as much as the PC can handle and replace the hard drive with a solid state drive."
+        },
+        {
+          "id": 21813,
+          "record": "R4986",
+          "root": "R4972",
+          "text": "You might want to have a computer shop to do this for you, as transferring all of your stuff between the drives can be slightly problematic."
+        }
+      ]
+    },
+    {
+      "topic": "PowerBI/AutoCAD workplace compatibility",
+      "status": "conflicting opinions; no tested PBIX/MPP workflow",
+      "evidence": [
+        {
+          "id": 21779,
+          "record": "R4977",
+          "root": "R4972",
+          "text": "There are no AutoCAD alternatives for Linux thay come even close to having the featureset you're likely to require (take it from a mechanical engineer)."
+        },
+        {
+          "id": 21780,
+          "record": "R4977",
+          "root": "R4972",
+          "text": "It's the same for PowerBI."
+        },
+        {
+          "id": 21781,
+          "record": "R4977",
+          "root": "R4972",
+          "text": "You can get away with using the LibreOffice or OnlyOffice spreadsheet editors rather than Excel for its more normal functions but no PowerBI."
+        },
+        {
+          "id": 21782,
+          "record": "R4978",
+          "root": "R4972",
+          "text": "You can substitute PowerBI with some other software if you are willing to do so and have the knowledge to do proper datanalysis."
+        },
+        {
+          "id": 21783,
+          "record": "R4978",
+          "root": "R4972",
+          "text": "Examples: Python, Matlab (yes I know it is expensive), pspp (or spss if you like paying money)."
+        },
+        {
+          "id": 21784,
+          "record": "R4979",
+          "root": "R4972",
+          "text": "Not if your employer expects you to use PowerBI."
+        },
+        {
+          "id": 21787,
+          "record": "R4979",
+          "root": "R4972",
+          "text": "It's fine to make all sorts of concessions in your private life to get it all to work, but in a corporate setting, you can't expect your boss, coworkers and clients to make even a single tiny concession."
+        },
+        {
+          "id": 21789,
+          "record": "R4979",
+          "root": "R4972",
+          "text": "At a company I worked with, I remember there being a two-week-long uproar because of a Microsoft Office update (I don't remember the name of the version anymore, but it was the one that introduced the \"Ribbon layout\") that broke people's workflow by looking slightly different than it did before."
+        },
+        {
+          "id": 21790,
+          "record": "R4979",
+          "root": "R4972",
+          "text": "The update was eventually rolled back by a very angry and tired IT department."
+        },
+        {
+          "id": 21792,
+          "record": "R4979",
+          "root": "R4972",
+          "text": "You can't even open a .cad file from AutoCAD in Solidworks and expect it to look identical in both programs every time, even though the Solidworks people actually pay AutoDesk to make it so."
+        },
+        {
+          "id": 22698,
+          "record": "R5197",
+          "root": "R4972",
+          "text": "If your employer expects you to use something they have to/should provide a machine that has this installed."
+        }
+      ]
+    },
+    {
+      "topic": "AutoCAD alternatives",
+      "status": "trial vs untested leads",
+      "evidence": [
+        {
+          "id": 21770,
+          "record": "R4974",
+          "root": "R4972",
+          "text": "https://alternativeto.net/software/power-bi-for-office-365/?platform=linux"
+        },
+        {
+          "id": 21771,
+          "record": "R4974",
+          "root": "R4972",
+          "text": "https://alternativeto.net/software/autocad/?platform=linux\nhttps://alternativeto.net/software/power-bi-for-office-365/?platform=linux\nhttps://alternativeto.net/software/autocad/?platform=linux"
+        },
+        {
+          "id": 21794,
+          "record": "R4980",
+          "root": "R4972",
+          "text": "The only reliable way to get AutoCAD working on Linux is by using a virtual machine, unfortunately."
+        },
+        {
+          "id": 21795,
+          "record": "R4980",
+          "root": "R4972",
+          "text": "Also, the alternatives don't come even close."
+        },
+        {
+          "id": 21819,
+          "record": "R4988",
+          "root": "R4972",
+          "text": "If you don´t need Revit, yes you can use Linux!"
+        },
+        {
+          "id": 21820,
+          "record": "R4988",
+          "root": "R4972",
+          "text": "Autocad paid alternatives available for Linux: Bricscad, Ares Commader, Gstarcad....Free ones: Librecad, Qcad, Draftsight2019 (You can still find it's installer on the web, to make it work just return the date of system, before open the program)....just to View DWG: Oda file explorer....Some versions of Sketchup works fine with wine..."
+        },
+        {
+          "id": 21822,
+          "record": "R4990",
+          "root": "R4972",
+          "text": "I installed the trial of BricsCAD on manjaro Linux, pretty solid dealing with 2D dwg files that I'm testing"
+        }
+      ]
+    },
+    {
+      "topic": "Migration inventory",
+      "status": "planned; not migrated",
+      "evidence": [
+        {
+          "id": 21798,
+          "record": "R4981",
+          "root": "R4972",
+          "text": "For myself, I made a spreadsheet with one column of all my Windows programs (even utilities I like) and another column of Linux equivalents."
+        },
+        {
+          "id": 21799,
+          "record": "R4981",
+          "root": "R4972",
+          "text": "I haven't made the move yet, but the news for \"equivalents\" is both good and bad."
+        },
+        {
+          "id": 21800,
+          "record": "R4981",
+          "root": "R4972",
+          "text": "If you're needing to be AutoCAD specific, as others have said, you should keep Windows."
+        }
+      ]
+    },
+    {
+      "topic": "General Linux suitability",
+      "status": "generic advice; security/gaming unverified",
+      "evidence": [
+        {
+          "id": 21801,
+          "record": "R4982",
+          "root": "R4972",
+          "text": "Linux can work fine for you, especially for QGIS, Python, and general stuff but tools like Power BI, MS Project, and AutoCAD won’t run natively."
+        },
+        {
+          "id": 21802,
+          "record": "R4982",
+          "root": "R4972",
+          "text": "You’ll need workarounds or keep Windows around for those."
+        },
+        {
+          "id": 21803,
+          "record": "R4982",
+          "root": "R4972",
+          "text": "Gaming’s pretty solid with Proton/Lutris, and Mint or PopOS is a good place to start."
+        },
+        {
+          "id": 21804,
+          "record": "R4983",
+          "root": "R4972",
+          "text": "Linux Mint or PopOS are good for older PCs and beginners."
+        },
+        {
+          "id": 21805,
+          "record": "R4983",
+          "root": "R4972",
+          "text": "But since Power BI, AutoCAD, and MS Project don’t run natively on Linux, you’ll need workarounds that aren’t perfect."
+        },
+        {
+          "id": 21806,
+          "record": "R4983",
+          "root": "R4972",
+          "text": "Gaming mostly works with tools like Proton, but some apps like Battle.net can be tricky.Antivirus isn’t usually needed on Linux."
+        },
+        {
+          "id": 21815,
+          "record": "R4987",
+          "root": "R4972",
+          "text": "Well then you definitely shouldn't be mixing business and pleasure on the same operating system."
+        },
+        {
+          "id": 21817,
+          "record": "R4987",
+          "root": "R4972",
+          "text": "Forgive the impertinence of this line of questioning, but wouldn't a civil engineer have a workstation and CAD license provided to them by whatever project they're employed on?"
+        },
+        {
+          "id": 21818,
+          "record": "R4987",
+          "root": "R4972",
+          "text": "If you have to use your personal hardware for this, I would recommend dual-booting and keeping your private life securely contained in Linux."
+        }
+      ]
+    },
+    {
+      "topic": "Fusion export and Windows avoidance",
+      "status": "plan, not completed export",
+      "evidence": [
+        {
+          "id": 22136,
+          "record": "R5078",
+          "root": "R5078",
+          "text": "any (former) hardcore fusion 360 users?"
+        },
+        {
+          "id": 22138,
+          "record": "R5078",
+          "root": "R5078",
+          "text": "edit, downloading freecad now, next steps will be to export all my fusion files to .STEP which is something I should have been doing from day one, but too lazy"
+        },
+        {
+          "id": 22140,
+          "record": "R5080",
+          "root": "R5078",
+          "text": "yes, because I am not fond of what is happening to windows"
+        },
+        {
+          "id": 22149,
+          "record": "R5082",
+          "root": "R5078",
+          "text": "I understand this option, but I am voting with my wallet in regards to windows policies"
+        },
+        {
+          "id": 22874,
+          "record": "R5236",
+          "root": "R5078",
+          "text": "you pay for windows with your data and incessant ads, and I am sick of working around their attempts to force AI to watch me and waste my CPU cycles"
+        }
+      ]
+    },
+    {
+      "topic": "Windows VM workaround",
+      "status": "reported setup; activation and sandbox claims not universal; unsafe update advice not endorsed",
+      "evidence": [
+        {
+          "id": 22141,
+          "record": "R5081",
+          "root": "R5078",
+          "text": "Use KVM/QEMU install Windows 11 with the guest tools and setup spice."
+        },
+        {
+          "id": 22142,
+          "record": "R5081",
+          "root": "R5078",
+          "text": "Then use virtual viewer to connect to it with spice."
+        },
+        {
+          "id": 22143,
+          "record": "R5081",
+          "root": "R5078",
+          "text": "I have a few programs that I use that do not behave well under wine."
+        },
+        {
+          "id": 22144,
+          "record": "R5081",
+          "root": "R5078",
+          "text": "This is the setup I use."
+        },
+        {
+          "id": 22145,
+          "record": "R5081",
+          "root": "R5078",
+          "text": "It enables me to use multiple monitors with the VM and it's basically like using Windows directly on my PC."
+        },
+        {
+          "id": 22146,
+          "record": "R5081",
+          "root": "R5078",
+          "text": "I had a Dell PC as my desktop that has Mint on it."
+        },
+        {
+          "id": 22147,
+          "record": "R5081",
+          "root": "R5078",
+          "text": "I was able to pull the key from the bios to license the Windows 11 VM."
+        },
+        {
+          "id": 22148,
+          "record": "R5081",
+          "root": "R5078",
+          "text": "This is also super handy because I can move the VM to run on a different pc or use the spice server to access it from a different PC."
+        },
+        {
+          "id": 22150,
+          "record": "R5083",
+          "root": "R5078",
+          "text": "You can have windows and not pay them?"
+        },
+        {
+          "id": 22151,
+          "record": "R5083",
+          "root": "R5078",
+          "text": "For one that it's free to install but \"unverified\"."
+        },
+        {
+          "id": 22152,
+          "record": "R5083",
+          "root": "R5078",
+          "text": "If you need verification you can early buy a refurbished OEM key which doesn't give microslop money, and there's utilities to disable the telemetry and you disable the updates (win10 won't get any anyway, and you're in a vm nice and sandboxed so there's not that much risk)"
+        }
+      ]
+    },
+    {
+      "topic": "FreeCAD substitution",
+      "status": "mixed experiences, learning/feature gaps",
+      "evidence": [
+        {
+          "id": 22153,
+          "record": "R5084",
+          "root": "R5078",
+          "text": "FreeCad is pretty good once you get over the learning curve."
+        },
+        {
+          "id": 22154,
+          "record": "R5084",
+          "root": "R5078",
+          "text": "OnShape for a more familiar feel."
+        },
+        {
+          "id": 22155,
+          "record": "R5084",
+          "root": "R5078",
+          "text": "(costs)"
+        },
+        {
+          "id": 22156,
+          "record": "R5085",
+          "root": "R5078",
+          "text": "I learnt pro engineer/ creo at uni and use FreeCAD now."
+        },
+        {
+          "id": 22157,
+          "record": "R5085",
+          "root": "R5078",
+          "text": "It's clunky but gets the job done for my solids modelling needs"
+        },
+        {
+          "id": 22158,
+          "record": "R5086",
+          "root": "R5078",
+          "text": "Was also a heavy F360 user."
+        },
+        {
+          "id": 22159,
+          "record": "R5086",
+          "root": "R5078",
+          "text": "Switched to FreeCAD and am quite happy with it."
+        },
+        {
+          "id": 22172,
+          "record": "R5091",
+          "root": "R5078",
+          "text": "FreeCAD does all this, Solidworks still has some tools that FreeCAD lacks but there's a few others I seen people using."
+        },
+        {
+          "id": 22176,
+          "record": "R5093",
+          "root": "R5078",
+          "text": "FreeCAD."
+        },
+        {
+          "id": 22177,
+          "record": "R5093",
+          "root": "R5078",
+          "text": "It's like autocad."
+        },
+        {
+          "id": 22178,
+          "record": "R5093",
+          "root": "R5078",
+          "text": "Same learning curve, and gets u out from under the licensing."
+        },
+        {
+          "id": 22179,
+          "record": "R5093",
+          "root": "R5078",
+          "text": "I don't use those types of CAD apps but people around me do (I use the 3d heavy ones and linux has some for that almost as good as ArchiCAD or ChiefArchitect etc)."
+        },
+        {
+          "id": 22180,
+          "record": "R5093",
+          "root": "R5078",
+          "text": "I'm not a fan of the VM solutions because when something goes wrong with licensing you're stuffed until you sort that out."
+        },
+        {
+          "id": 22188,
+          "record": "R5095",
+          "root": "R5078",
+          "text": "But you have to take the time to learn it, it's rewarding when you do."
+        },
+        {
+          "id": 22189,
+          "record": "R5095",
+          "root": "R5078",
+          "text": "But the only thing I miss is the pull tool for some functios like extrude."
+        },
+        {
+          "id": 22190,
+          "record": "R5095",
+          "root": "R5078",
+          "text": "It's different."
+        },
+        {
+          "id": 22191,
+          "record": "R5095",
+          "root": "R5078",
+          "text": "But I have managed to make stuff with freecad when learning."
+        }
+      ]
+    },
+    {
+      "topic": "SolidWorks dual boot",
+      "status": "reported; support date/future expectations unverified",
+      "evidence": [
+        {
+          "id": 22160,
+          "record": "R5087",
+          "root": "R5078",
+          "text": "Going through the same thing with Solidworks."
+        },
+        {
+          "id": 22161,
+          "record": "R5087",
+          "root": "R5078",
+          "text": "My solution is a secondary Win 10 IOT Extended support version as a dual boot that is debloated and gets updates until 2032."
+        },
+        {
+          "id": 22162,
+          "record": "R5087",
+          "root": "R5078",
+          "text": "I'm confident they will have a Linux version of Solidworks by then or will have shifted online."
+        },
+        {
+          "id": 22163,
+          "record": "R5087",
+          "root": "R5078",
+          "text": "I also expect that the GPU passthrough for VMs on Linux will have matured a good deal by then as well."
+        },
+        {
+          "id": 22174,
+          "record": "R5092",
+          "root": "R5078",
+          "text": "Is it still possible to install Win10 on a laptop nowadays?"
+        },
+        {
+          "id": 22175,
+          "record": "R5092",
+          "root": "R5078",
+          "text": "I'm in a similar boat as you, I need to use Solidworks but I dread Windows, especially Win11"
+        }
+      ]
+    },
+    {
+      "topic": "Physical OS separation",
+      "status": "reported; educational concern",
+      "evidence": [
+        {
+          "id": 22165,
+          "record": "R5088",
+          "root": "R5078",
+          "text": "my solution is a windows box and a Linux box with KVM-ish type stuff, no need to fuss with VMs and proper gap between the two OS's"
+        },
+        {
+          "id": 22166,
+          "record": "R5088",
+          "root": "R5078",
+          "text": "yes, Microsoft has really pissed me off to the point where I want to completely eliminate them wherever I can"
+        },
+        {
+          "id": 22167,
+          "record": "R5089",
+          "root": "R5078",
+          "text": "That solution is very much on the table to be honest."
+        },
+        {
+          "id": 22170,
+          "record": "R5090",
+          "root": "R5078",
+          "text": "My 15yr old son saw me install Linux on a bunch of computers at our house and since he's pursuing engineering was talking about wanting to use Linux for CAD, which after reading online made me worried, but I'm hoping from reading these posts I'll have some solutions for him."
+        }
+      ]
+    },
+    {
+      "topic": "Ares Commander",
+      "status": "price/features unverified",
+      "evidence": [
+        {
+          "id": 22182,
+          "record": "R5094",
+          "root": "R5078",
+          "text": "Ares Commander by Graebert..."
+        },
+        {
+          "id": 22183,
+          "record": "R5094",
+          "root": "R5078",
+          "text": "maker of Draftsight."
+        },
+        {
+          "id": 22184,
+          "record": "R5094",
+          "root": "R5078",
+          "text": "They have Linux installer on their website."
+        },
+        {
+          "id": 22185,
+          "record": "R5094",
+          "root": "R5078",
+          "text": "Autocad clone with 3d Modelling and BIM integration."
+        },
+        {
+          "id": 22186,
+          "record": "R5094",
+          "root": "R5078",
+          "text": "For about 400$/year."
+        }
+      ]
+    },
+    {
+      "topic": "CATIA V5 Wine",
+      "status": "claimed; image uninspected; FreeCAD retraining barrier",
+      "evidence": [
+        {
+          "id": 23690,
+          "record": "R5439",
+          "root": "R5439",
+          "text": "My school taught me this stupidly expensive CAD program that \"only runs on Windows\"."
+        },
+        {
+          "id": 23691,
+          "record": "R5439",
+          "root": "R5439",
+          "text": "Thanks, Wine!\nEXTERNAL: https://i.redd.it/4mqfrlpju7tb1.jpg\nBODY:"
+        },
+        {
+          "id": 23696,
+          "record": "R5441",
+          "root": "R5439",
+          "text": "T530, yep haha."
+        },
+        {
+          "id": 23697,
+          "record": "R5441",
+          "root": "R5439",
+          "text": "It's an oldie, but it has served me very well and continues to."
+        },
+        {
+          "id": 23706,
+          "record": "R5445",
+          "root": "R5439",
+          "text": "Yes, CATIA V5."
+        },
+        {
+          "id": 23707,
+          "record": "R5445",
+          "root": "R5439",
+          "text": "I've tried using FreeCAD, but it's too different from CATIA for me to get the hang of it quickly."
+        },
+        {
+          "id": 23708,
+          "record": "R5445",
+          "root": "R5439",
+          "text": "I would need to dedicate quite a bit of time to get used to it."
+        },
+        {
+          "id": 23709,
+          "record": "R5445",
+          "root": "R5439",
+          "text": "I'm all for using FOSS software as an alternative, and I want to one day, but right now it's hard to transition."
+        },
+        {
+          "id": 23727,
+          "record": "R5454",
+          "root": "R5439",
+          "text": "It's a rotary tool, but it does kind of look like a vape haha"
+        }
+      ]
+    },
+    {
+      "topic": "FreeCAD stability/API",
+      "status": "reported; implementation correction",
+      "evidence": [
+        {
+          "id": 23710,
+          "record": "R5446",
+          "root": "R5439",
+          "text": "Freecad is at best frustratingly slow (especially with Boolean operations) and at worst entirely unstable."
+        },
+        {
+          "id": 23711,
+          "record": "R5446",
+          "root": "R5439",
+          "text": "It doesn't stop me from using it but I couldn't imagine using it for something as complex as pictured."
+        },
+        {
+          "id": 23712,
+          "record": "R5446",
+          "root": "R5439",
+          "text": "The Python macro ability is nice (I've made very complex parts using it) but suffers from the same instability."
+        },
+        {
+          "id": 23713,
+          "record": "R5446",
+          "root": "R5439",
+          "text": "It has gotten a lot better from 0.18 days but it's still a problem."
+        },
+        {
+          "id": 23714,
+          "record": "R5447",
+          "root": "R5439",
+          "text": "I wouldn’t describe FreeCAD as a “CATIA ripoff but Python” but it certainly has similarities."
+        },
+        {
+          "id": 23715,
+          "record": "R5447",
+          "root": "R5439",
+          "text": "The core of FreeCAD is C++ (the geometry kernel it uses, OCCT/OpenCascade, is also C++) but it does have an extensive Python API and certain non critical parts are written in Python."
+        },
+        {
+          "id": 23716,
+          "record": "R5448",
+          "root": "R5439",
+          "text": "Free cad while great on paper suckkkkkssss to try and learn or swap over to."
+        }
+      ]
+    },
+    {
+      "topic": "Education and hardware",
+      "status": "individual experiences",
+      "evidence": [
+        {
+          "id": 23692,
+          "record": "R5440",
+          "root": "R5439",
+          "text": "My uni used Octave instead of matlab"
+        },
+        {
+          "id": 23698,
+          "record": "R5442",
+          "root": "R5439",
+          "text": ">oldie>i just bought it 2 years ago"
+        },
+        {
+          "id": 23699,
+          "record": "R5442",
+          "root": "R5439",
+          "text": "bro i'm just keeping modifying it it's perfect laptop for me"
+        },
+        {
+          "id": 23700,
+          "record": "R5443",
+          "root": "R5439",
+          "text": "I hate octave lol"
+        },
+        {
+          "id": 23701,
+          "record": "R5443",
+          "root": "R5439",
+          "text": "just use python"
+        },
+        {
+          "id": 23721,
+          "record": "R5451",
+          "root": "R5439",
+          "text": "I bought a T480s with i5-8350U, 16GB RAM, and 500GB SSD that was basically brand new for $200."
+        },
+        {
+          "id": 23722,
+          "record": "R5451",
+          "root": "R5439",
+          "text": "The only wear I could see was a tiny scratch on the lid."
+        },
+        {
+          "id": 23723,
+          "record": "R5451",
+          "root": "R5439",
+          "text": "Everything else looked right out of the box."
+        },
+        {
+          "id": 23724,
+          "record": "R5451",
+          "root": "R5439",
+          "text": "Booted Fedora and it’s been running like a beast with zero issues."
+        }
+      ]
+    },
+    {
+      "topic": "CAD software choice",
+      "status": "opinions/leads; Fusion attempt failed; native support unverified",
+      "evidence": [
+        {
+          "id": 23732,
+          "record": "R5457",
+          "root": "R5439",
+          "text": "Brics isn't free but it's supposed to run native to linux"
+        },
+        {
+          "id": 23734,
+          "record": "R5459",
+          "root": "R5439",
+          "text": "Solidworks is good for beginners but  if you’re managing a complex assembly with plm as most mech Es will be doing if they work for a large conpany, catia is the way to go."
+        },
+        {
+          "id": 23735,
+          "record": "R5459",
+          "root": "R5439",
+          "text": "They’re both made Bu dassault"
+        },
+        {
+          "id": 23736,
+          "record": "R5459",
+          "root": "R5439",
+          "text": "If Op is studying mech E they’re better off learning catia since it’s not the most easy to use cad software and if they can use catia they’ll easily be able to pick up solidworks later"
+        },
+        {
+          "id": 23737,
+          "record": "R5460",
+          "root": "R5439",
+          "text": "Has anyone had any luck getting AutoCAD Fusion 360 to work on Linux?"
+        },
+        {
+          "id": 23738,
+          "record": "R5460",
+          "root": "R5439",
+          "text": "I tried a few years ago but I failed..."
+        },
+        {
+          "id": 23739,
+          "record": "R5461",
+          "root": "R5439",
+          "text": "Try onshape."
+        },
+        {
+          "id": 23740,
+          "record": "R5461",
+          "root": "R5439",
+          "text": "Fairly similar to f360, runs in browser."
+        },
+        {
+          "id": 23741,
+          "record": "R5462",
+          "root": "R5439",
+          "text": "I mean the stupidly expensive CAD software actually runs on AIX so ....?"
+        },
+        {
+          "id": 23742,
+          "record": "R5462",
+          "root": "R5439",
+          "text": "and also the new versions run on linux ;)"
+        }
+      ]
+    },
+    {
+      "topic": "Wayland/X11",
+      "status": "conflicting experiences",
+      "evidence": [
+        {
+          "id": 23450,
+          "record": "R5380",
+          "root": "R5379",
+          "text": "It can but sometimes not."
+        },
+        {
+          "id": 23451,
+          "record": "R5380",
+          "root": "R5379",
+          "text": "Wayland/X11 is a regular pain in my backside."
+        },
+        {
+          "id": 23452,
+          "record": "R5380",
+          "root": "R5379",
+          "text": "It works and sometimes it doesn’t work."
+        },
+        {
+          "id": 23453,
+          "record": "R5380",
+          "root": "R5379",
+          "text": "Most Linux native software is excellent once the dependencies have been sorted."
+        },
+        {
+          "id": 23454,
+          "record": "R5381",
+          "root": "R5379",
+          "text": "To be honest with you I used both Wayland and x11 for year each and now I am using Wayland I haven't spotted any difference and trouble"
+        }
+      ]
+    },
+    {
+      "topic": "Proprietary UNIX ports",
+      "status": "unverified architecture",
+      "evidence": [
+        {
+          "id": 23455,
+          "record": "R5382",
+          "root": "R5379",
+          "text": "Well one of the biggest CAD softwares are ported to windows by running in a small virtual UNIX session."
+        },
+        {
+          "id": 23456,
+          "record": "R5383",
+          "root": "R5379",
+          "text": "https://en.wikipedia.org/wiki/Creo_Parametric\nhttps://en.wikipedia.org/wiki/Creo_Parametric"
+        },
+        {
+          "id": 23458,
+          "record": "R5385",
+          "root": "R5379",
+          "text": "Creo parametric (scroll)"
+        },
+        {
+          "id": 23460,
+          "record": "R5386",
+          "root": "R5379",
+          "text": "Many niche proprietary software are like this."
+        },
+        {
+          "id": 23461,
+          "record": "R5386",
+          "root": "R5379",
+          "text": "ENVI Classic is another one that does this but for geospatial imagery."
+        }
+      ]
+    },
+    {
+      "topic": "Animation/HPC",
+      "status": "vendor/technical claims unverified",
+      "evidence": [
+        {
+          "id": 23463,
+          "record": "R5388",
+          "root": "R5379",
+          "text": "3D Animation is ruled by Linux in the HPC enterprise sector."
+        },
+        {
+          "id": 23466,
+          "record": "R5389",
+          "root": "R5379",
+          "text": "Renderman has a native Linux server."
+        },
+        {
+          "id": 23467,
+          "record": "R5389",
+          "root": "R5379",
+          "text": "And oddly enough, even though Autodesk doesn’t offer AutoCAD for Linux, it does offer a native version of Maya."
+        },
+        {
+          "id": 23468,
+          "record": "R5389",
+          "root": "R5379",
+          "text": "The excuse given for AutoCAD  not supporting Linux is because AutoCAD is entangled in multiple dotnet dependencies."
+        },
+        {
+          "id": 23469,
+          "record": "R5389",
+          "root": "R5379",
+          "text": "Autodesk did write a kernel level drm for Linux that they’re using with Maya."
+        },
+        {
+          "id": 23470,
+          "record": "R5389",
+          "root": "R5379",
+          "text": "Just throwing this out there, but dotnet for Linux is a thing now, largely thanks to Azure Linux."
+        },
+        {
+          "id": 23471,
+          "record": "R5390",
+          "root": "R5379",
+          "text": "Same reason why Adobe has Substance Painter for Linux, they have literally NO choice at all."
+        }
+      ]
+    },
+    {
+      "topic": "Full Linux migration",
+      "status": "partial compatibility; programs unspecified",
+      "evidence": [
+        {
+          "id": 23474,
+          "record": "R5393",
+          "root": "R5379",
+          "text": "I finally broke down a few months ago and just went full Linux."
+        },
+        {
+          "id": 23475,
+          "record": "R5393",
+          "root": "R5379",
+          "text": "It’s been mostly ok."
+        },
+        {
+          "id": 23476,
+          "record": "R5393",
+          "root": "R5379",
+          "text": "But there’s one or two programs that just refuse to work properly"
+        }
+      ]
+    },
+    {
+      "topic": "FreeCAD 1.0",
+      "status": "version-specific reported improvement",
+      "evidence": [
+        {
+          "id": 23478,
+          "record": "R5395",
+          "root": "R5379",
+          "text": "Stable version of FreeCAD before 1.0 was horribly unusable."
+        },
+        {
+          "id": 23479,
+          "record": "R5395",
+          "root": "R5379",
+          "text": "Since 1.0, I can legitimately use FreeCAD now."
+        }
+      ]
+    },
+    {
+      "topic": "Medicine/dentistry",
+      "status": "Windows dependence reported",
+      "evidence": [
+        {
+          "id": 23485,
+          "record": "R5398",
+          "root": "R5379",
+          "text": "Medicine and dentistry is another weak spot for Linux."
+        },
+        {
+          "id": 23486,
+          "record": "R5398",
+          "root": "R5379",
+          "text": "I am actively trying to fix it for Dentistry but most hospitals rely on Windows (and often an old version of Windows)."
+        }
+      ]
+    },
+    {
+      "topic": "LinuxCNC",
+      "status": "reported machining success",
+      "evidence": [
+        {
+          "id": 23487,
+          "record": "R5399",
+          "root": "R5379",
+          "text": "Doing CAD/CAM just fine under linux."
+        },
+        {
+          "id": 23488,
+          "record": "R5399",
+          "root": "R5379",
+          "text": "Recently made my own aluminium parts for my electric scooter in our Terco CNC milling machine..."
+        },
+        {
+          "id": 23489,
+          "record": "R5399",
+          "root": "R5379",
+          "text": "powered by linuxcnc by the way."
+        },
+        {
+          "id": 23490,
+          "record": "R5399",
+          "root": "R5379",
+          "text": "You do know a lot of industrial machinery is powered by linux..."
+        }
+      ]
+    },
+    {
+      "topic": "Onshape student",
+      "status": "license limitation unverified; PLM question",
+      "evidence": [
+        {
+          "id": 23492,
+          "record": "R5400",
+          "root": "R5379",
+          "text": "The easiest professional and mainstream CAD software would propably be Onshape since its streamed to your browser."
+        },
+        {
+          "id": 23493,
+          "record": "R5400",
+          "root": "R5379",
+          "text": "Sadly the free student license doesnt include CAM or Simulation."
+        },
+        {
+          "id": 23494,
+          "record": "R5400",
+          "root": "R5379",
+          "text": "I dont know of other cloudbased CADs that run in the browser but would like suggestions if you know better."
+        },
+        {
+          "id": 23495,
+          "record": "R5400",
+          "root": "R5379",
+          "text": "If anyone has succesfully ran Solidworks or 3DExperience PLM in Linux please share how and if it was worth it."
+        }
+      ]
+    },
+    {
+      "topic": "CAD career transition",
+      "status": "transferable skills vs recruitment filters; honest software-specific years",
+      "evidence": [
+        {
+          "id": 23106,
+          "record": "R5314",
+          "root": "R5314",
+          "text": "I have well over ten years of experience in PTC/Creo."
+        },
+        {
+          "id": 23107,
+          "record": "R5314",
+          "root": "R5314",
+          "text": "If I apply for jobs where they use SolidWorks or Auto-CAD and they ask \"how many years experience do you have with this software?\" on the application page, is it all transferrable?"
+        },
+        {
+          "id": 23108,
+          "record": "R5314",
+          "root": "R5314",
+          "text": "If I put 10+ because of my ProE/Creo experience will they see that as 0 years of Auto-CAD?"
+        },
+        {
+          "id": 23110,
+          "record": "R5314",
+          "root": "R5314",
+          "text": "I have heard that Creo is very difficult due to the many modules and that SolidWorks is very intuitive."
+        },
+        {
+          "id": 23113,
+          "record": "R5315",
+          "root": "R5314",
+          "text": "With 10 years of experience with PTC/Creo, you’ll be absolutely fine with any other CAD applications."
+        },
+        {
+          "id": 23114,
+          "record": "R5315",
+          "root": "R5314",
+          "text": "You’ll just need to demonstrate that you have the transferable skills common to both, like creating GA drawings, generating BOMs using PLM / ERP systems."
+        },
+        {
+          "id": 23116,
+          "record": "R5316",
+          "root": "R5314",
+          "text": "I assumed so, but I've worked for two companies that both used PTC/ProE/Creo."
+        },
+        {
+          "id": 23117,
+          "record": "R5316",
+          "root": "R5314",
+          "text": "I'm also highly experienced in Teamcenter, JD Edwards, and SAP."
+        },
+        {
+          "id": 23118,
+          "record": "R5316",
+          "root": "R5314",
+          "text": "I just wasn't sure how to answer that question when submitting an online application with no chance to explain."
+        },
+        {
+          "id": 23119,
+          "record": "R5317",
+          "root": "R5314",
+          "text": "Opinion only / 10 years on Creo is true experience."
+        },
+        {
+          "id": 23120,
+          "record": "R5317",
+          "root": "R5314",
+          "text": "I’ve used both, with more time on solidworks."
+        },
+        {
+          "id": 23121,
+          "record": "R5317",
+          "root": "R5314",
+          "text": "It will transfer."
+        },
+        {
+          "id": 23125,
+          "record": "R5317",
+          "root": "R5314",
+          "text": "A second point; do the jobs have other skills needed."
+        },
+        {
+          "id": 23126,
+          "record": "R5317",
+          "root": "R5314",
+          "text": "If you are doing design, that is the skill of interest."
+        },
+        {
+          "id": 23127,
+          "record": "R5317",
+          "root": "R5314",
+          "text": "A hiring manager would likely be happier to teach a creo user to use solidworks, if other skills were already in place."
+        },
+        {
+          "id": 23128,
+          "record": "R5317",
+          "root": "R5314",
+          "text": "Alternately, have great cad skill, and no design sense is the (my opinion) harder bridge to cross."
+        },
+        {
+          "id": 23129,
+          "record": "R5317",
+          "root": "R5314",
+          "text": "If you have to put a zero, and there is somewhere to explain, that’s the move."
+        },
+        {
+          "id": 23138,
+          "record": "R5319",
+          "root": "R5314",
+          "text": "If you're talking to an engineer, should be no problem."
+        },
+        {
+          "id": 23139,
+          "record": "R5319",
+          "root": "R5314",
+          "text": "Non-technical recruiters may be more of an issue"
+        }
+      ]
+    },
+    {
+      "topic": "Creo to SolidWorks",
+      "status": "first-hand transition; UI/model discipline",
+      "evidence": [
+        {
+          "id": 23131,
+          "record": "R5318",
+          "root": "R5314",
+          "text": "I've done this exact same thing -- went from a job with 10 years ProE/Creo to a first-time Solidworks user."
+        },
+        {
+          "id": 23132,
+          "record": "R5318",
+          "root": "R5314",
+          "text": "Found it really easy to pick up, although sometimes maddening at the shortcuts that Solidworks allows."
+        },
+        {
+          "id": 23133,
+          "record": "R5318",
+          "root": "R5314",
+          "text": "ProE engineers tend to be more disciplined about setting up their models because if you don't, it will blow up."
+        },
+        {
+          "id": 23134,
+          "record": "R5318",
+          "root": "R5314",
+          "text": "I'm sure you've spent many many hours going through the ProE model tree to figure out why the damn thing won't load."
+        },
+        {
+          "id": 23135,
+          "record": "R5318",
+          "root": "R5314",
+          "text": "So I wouldn't be concerned at all with moving to a different cad package, especially Solidworks."
+        },
+        {
+          "id": 23136,
+          "record": "R5319",
+          "root": "R5314",
+          "text": "I find Creo and Solidworks similar-ish."
+        },
+        {
+          "id": 23137,
+          "record": "R5319",
+          "root": "R5314",
+          "text": "They do all the same stuff, Solidworks just pays way more attention to the UI."
+        },
+        {
+          "id": 23141,
+          "record": "R5320",
+          "root": "R5314",
+          "text": "I am old enough to have done both so that makes a lot of sense."
+        },
+        {
+          "id": 23142,
+          "record": "R5320",
+          "root": "R5314",
+          "text": "It has been a long while since I've used 2D drafting though."
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "invalid": [],
+    "missing": [
+      21735,
+      21737,
+      21751,
+      21753,
+      21746,
+      21747,
+      21756,
+      21765,
+      21772,
+      21774,
+      21797,
+      21810,
+      21778,
+      21785,
+      21786,
+      21788,
+      21791,
+      21793,
+      22699,
+      21809,
+      21821,
+      21807,
+      21814,
+      21816,
+      22137,
+      22139,
+      22173,
+      22181,
+      22187,
+      22192,
+      22168,
+      22169,
+      22171,
+      23731,
+      23702,
+      23703,
+      23704,
+      23705,
+      23719,
+      23720,
+      23464,
+      23109
+    ],
+    "extra": [],
+    "unlinkedRecords": [
+      "R4984",
+      "R4989",
+      "R5079",
+      "R5444",
+      "R5449",
+      "R5450",
+      "R5452",
+      "R5453",
+      "R5455",
+      "R5456",
+      "R5458",
+      "R5379",
+      "R5384",
+      "R5387",
+      "R5391",
+      "R5392",
+      "R5394",
+      "R5396",
+      "R5397"
+    ]
+  },
+  "metrics": {
+    "elapsedMs": 37853,
+    "fullMinutes": 57.58867644927537,
+    "baselineMs": 41744,
+    "generatedLabelWords": 179,
+    "selectedSourceWords": 3185,
+    "rawWords": 3827
+  },
+  "limitations": "Known cohort; High user-reported; comparison to Instant with another format and prior exposure confounds; code resolves exact original segment text, no independent semantic evaluation or global dedup; group status applies to several sources, use record-level attribution; timing excludes final commit."
+}
