@@ -1,0 +1,501 @@
+{
+  "sourceCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "sourceFile": "source-pack/batches/topic-003.txt",
+  "historicalRef": "exp/h03-worker",
+  "historicalPath": "experiments/h03-parallel-processing/published-run/checkpoint-002/topic-003-extraction.json",
+  "historicalBlobSha": "a83a5675c60a52283f8142813519aacec0f353b7",
+  "thread": "R2224",
+  "selection": "purposive previously completed thread; negative control for novelty, not representative",
+  "reviewType": "same-assistant semantic audit; no independent labels; no measured inference time",
+  "baseline": [
+    {
+      "id": "B1",
+      "claim": "Revenire după 1,5 ani Linux și distro hopping intens (Arch, Artix fără systemd, Void, multe DE, i3/BSPWM/XMonad, fără Gentoo din lipsă de răbdare): dependențe și actualizări au stricat sistemul; Windows update simplu, repornire necesară dar neforțată în experiența sa, instalare software ușoară/deplină, deși îi lipsește managerul de pachete. Contrapunct: un comentator atribuie instabilitatea rolling release și sugerează Ubuntu/Fedora, consideră Windows Beta comparabil riscant (ipoteză).",
+      "pointers": [
+        10815,
+        10818,
+        10821,
+        10822,
+        10823,
+        10824,
+        10825,
+        10826,
+        10827,
+        10829,
+        10830,
+        10831,
+        10832,
+        10833,
+        10834,
+        10835,
+        10836,
+        10837,
+        11032,
+        11033,
+        11034,
+        11035
+      ]
+    },
+    {
+      "id": "B2",
+      "claim": "Același utilizator a recuperat surround 7.1 Razer și Logitech G Hub mouse/tastatură pe Windows, evitând OpenRGB și compilarea libratbag/Piper pentru SVG. Roblox via Wine/Grapejuice obliga schimbarea BSPWM→XFCE din cauza tiling WM și închiderea proceselor pentru FPS; pe Windows mergea impecabil simultan browser, Spotify și Discord call, alte jocuri direct fără tweaking. Alt comentator invocă epuizarea după serviciu și preferința pentru utilizarea PC-ului fără depanare.",
+      "pointers": [
+        10838,
+        10839,
+        10840,
+        10841,
+        10842,
+        10843,
+        10844,
+        10845,
+        10846,
+        10847,
+        10848,
+        10849,
+        10930,
+        10931,
+        10932,
+        10933
+      ]
+    },
+    {
+      "id": "B3",
+      "claim": "Laptop: hardware video decoding dificil (vainfo, variabile mediu, căutări), rezolvat de un utilizator prin Chromium snap cu hwacc; fără accelerare laptopul se încălzește. Hibernarea necesită configurare specifică distro, offset swapfile în GRUB și extensie GNOME, hardware incert, risc pierdere lucru când bateria se termină. Alte dificultăți invocate: NVIDIA/X11/Wayland, recuperare tranzacție package manager întreruptă, pachete Flatpak/AppImage/Snap, funcții GNOME lipsă, consum idle ridicat, Qt/GTK, dependențe pachete vechi, lipsă suport publisher (2023, relatări/observații).",
+      "pointers": [
+        10855,
+        10856,
+        10857,
+        10858,
+        10859,
+        10860,
+        10861,
+        10862,
+        10863,
+        10864,
+        10866,
+        10867
+      ]
+    },
+    {
+      "id": "B4",
+      "claim": "Utilizare mixtă: NUC Mint pentru email/web și desktop Win11 gaming; altul folosește Linux pe PC-uri vechi pentru rude, perceput mai greu de stricat și mai puțin expus infecțiilor (nu garanție); Windows 11 integral cu Arch/Fedora în VM pentru experimentare, OS-uri diferite după scop.",
+      "pointers": [
+        10870,
+        10871,
+        10872,
+        10902,
+        10903,
+        10904,
+        10905,
+        10906,
+        10907
+      ]
+    },
+    {
+      "id": "B5",
+      "claim": "Pentru cei reveniți pe Windows, Winget+WSL/WSL2 pot acoperi workflow Linux; PowerToys FancyZones pentru layout, Color Picker, PowerRename, Keyboard Manager; Sysinternals Process Explorer pentru threaduri/servicii și verificări VirusTotal; Winstall generează scripturi Winget pentru reinstalare în masă, Chocolatey repo comunitar, Windows Terminal apreciat. Opinii ale utilizatorilor, afirmația că majoritatea funcțiilor Linux sunt replicabile nu constituie măsurătoare.",
+      "pointers": [
+        10873,
+        10874,
+        10875,
+        10896,
+        10897,
+        10898,
+        10908,
+        10909,
+        10910,
+        10911,
+        10912,
+        10913,
+        10914,
+        10915,
+        10916,
+        10917,
+        10918,
+        10919,
+        10920,
+        10921,
+        10922,
+        10923,
+        10924,
+        10925,
+        10926,
+        10927,
+        10928,
+        10929
+      ]
+    },
+    {
+      "id": "B6",
+      "claim": "Fost utilizator Ubuntu de lungă durată/Fedora revine Win11: scaling fracțional și multi-monitor prin hack-uri instabile la upgrade, Proton/Steam în mare parte funcțional dar instabil, USB/Bluetooth dispăreau aleator sau după suspend și cereau reboot. Laptop suspend la lid close doar pe alimentare, pe baterie nu; după suspend manual/lid cycle nu mai răspundea la suspend manual, scripturi nesigure. RTX2070 laptop comutare GPU activ/discret prin 4 pași GUI nescriptabili cu elevare și reboot. Păstrează Ubuntu în VM/home lab, Win11 relativ fără probleme.",
+      "pointers": [
+        10877,
+        10878,
+        10879,
+        10880,
+        10881,
+        10882,
+        10883,
+        10884,
+        10885,
+        10886,
+        10887,
+        10888,
+        10889,
+        10890,
+        10891,
+        10892
+      ]
+    },
+    {
+      "id": "B7",
+      "claim": "Dual boot Win11/KDE/GNOME: doar circa 20% dintre nevoile unui utilizator acoperite pe Linux; pentru muzică/filme/seriale cere surround virtual căști, DTS Sound Unbound/Atmos ori HeSuVi+Equalizer APO, indisponibile în workflow Linux; revenire Win11 integral.",
+      "pointers": [
+        10893,
+        10894,
+        10895
+      ]
+    },
+    {
+      "id": "B8",
+      "claim": "Lightroom și Canon Digital Photo Professional sunt blocajele declarate ale unui utilizator care apreciază ambele OS-uri și ar migra permanent dacă ar exista pe Linux.",
+      "pointers": [
+        10899,
+        10900,
+        10901
+      ]
+    },
+    {
+      "id": "B9",
+      "claim": "Fost utilizator Gentoo (~20 ani), Ubuntu/Fedora/Arch: compilarea din surse percepută fără câștig relevant, timp/curent pierdut; normele de omogenitate GTK/Qt în comunitate îl deranjează. Windows 98/Me/uneori XP aveau mai multe crashuri decât versiunile moderne; pe Arch update kernel putea face sistemul nebootabil, X crăpa la driver/config. Laptop serviciu Win11 Insider Beta stabil, rare crashuri posibil driver, fără gestionare versiune/config kernel.",
+      "pointers": [
+        10934,
+        10935,
+        10936,
+        10937,
+        10938,
+        10939,
+        10940,
+        10941,
+        10942,
+        10943,
+        10944,
+        10945,
+        10946,
+        10947,
+        10948,
+        10949,
+        10950
+      ]
+    },
+    {
+      "id": "B10",
+      "claim": "După ~2 luni Manjaro, revenire Win11 pe workstation cu 4K portrait + 4K landscape + FHD: ferestre deschise în afara ecranului (inclusiv setări), maximizare portrait defectă remediată prin reconfigurare/revenire, două monitoare fără semnal la boot necesitând reconectare, cursor flicker/invizibil în Telegram/desktop; schimbarea DE cerea pornirea manuală a serviciului la fiecare boot fără remediere. Tomb Raider audio defect, Borderlands2 jumătate în afara ecranului, VirtualBox Win10 uneori bloca controlul hostului până la shutdown VM. Windows gestiona monitoarele fără probleme.",
+      "pointers": [
+        10951,
+        10952,
+        10953,
+        10954,
+        10955,
+        10956,
+        10957,
+        10958,
+        10959,
+        10960,
+        10961,
+        10962,
+        10963,
+        10964,
+        10965
+      ]
+    },
+    {
+      "id": "B11",
+      "claim": "Utilizator mixt Mint pe laptop Celeron/32GB unde Windows nu mai încape deși certificat, Win11 laptop gaming NVIDIA (evită instalarea manuală drivere actuale), Steam Deck, Raspberry Pi LibreELEC/OpenWRT, file server Win10 pentru SMB/securitate integrată și familiaritate Windows Domains. Partenera folosește exclusiv Linux după Steam Deck fără nevoi Windows. Nemulțumiri Win: Edge impus deși Firefox, update automat dificil de oprit și Bluetooth stricat de update nesemnalat, cont Microsoft tot mai greu de evitat, instalare locală dificilă fără rețea.",
+      "pointers": [
+        10966,
+        10967,
+        10968,
+        10969,
+        10970,
+        10971,
+        10972,
+        10973,
+        10974,
+        10975,
+        10976,
+        10977,
+        10978,
+        10979,
+        10980,
+        10981,
+        10982,
+        10983,
+        10984,
+        10985,
+        10987
+      ]
+    },
+    {
+      "id": "B12",
+      "claim": "Distro hopper începător (Vanilla OS) preferă KDE/Cinnamon/Cosmic/GNOME, critică polish Deepin, apreciază Flatpak, progres gaming și cerințe reduse, dar stabilitatea desktop/update și consistența aplicațiilor Linux nu le consideră superioare Win11. Touch Windows 22H2 și aplicații vechi mai consistente decât GNOME în afara GDK/libadwaita, critică OSK GNOME și KDE; adaptor USB Wi-Fi principal nu merge, schimbă cu altul. Multi-display NVIDIA+Intel pe Wayland nu funcționează, rămâne X11; preferă predictibilitatea și suportul Windows și beneficiile contului MS, nu obligativitatea.",
+      "pointers": [
+        10989,
+        10990,
+        10991,
+        10992,
+        10993,
+        10994,
+        10995,
+        10996,
+        10997,
+        10998,
+        10999,
+        11000,
+        11001,
+        11002,
+        11003,
+        11004,
+        11005,
+        11006,
+        11007,
+        11008,
+        11009,
+        11010,
+        11011,
+        11012,
+        11013,
+        11014,
+        11015,
+        11016,
+        11017,
+        11018,
+        11019
+      ]
+    },
+    {
+      "id": "B13",
+      "claim": "După >1 an distro hopping, Win11 integral preferat pentru utilizare fără tweaking, deși apreciază AUR pentru fangames și DE Linux. Ryzen5 5600X/RX6600XT gaming 1440p fără dificultăți (folosește 1080p); păstrează Linux în Hyper-V.",
+      "pointers": [
+        11020,
+        11021,
+        11022,
+        11023,
+        11024,
+        11025,
+        11026,
+        11027,
+        11028,
+        11029
+      ]
+    }
+  ],
+  "review": [
+    [
+      "R2224",
+      [
+        "B1",
+        "B2"
+      ],
+      "covered"
+    ],
+    [
+      "R2225",
+      [
+        "B3"
+      ],
+      "covered"
+    ],
+    [
+      "R2226",
+      [
+        "B4"
+      ],
+      "covered"
+    ],
+    [
+      "R2227",
+      [
+        "B4"
+      ],
+      "covered"
+    ],
+    [
+      "R2228",
+      [
+        "B5"
+      ],
+      "covered"
+    ],
+    [
+      "R2229",
+      [
+        "B5"
+      ],
+      "covered"
+    ],
+    [
+      "R2230",
+      [],
+      "no material new content"
+    ],
+    [
+      "R2231",
+      [
+        "B6"
+      ],
+      "covered"
+    ],
+    [
+      "R2232",
+      [
+        "B7"
+      ],
+      "correct wording"
+    ],
+    [
+      "R2233",
+      [
+        "B5"
+      ],
+      "covered"
+    ],
+    [
+      "R2234",
+      [
+        "B8"
+      ],
+      "covered"
+    ],
+    [
+      "R2235",
+      [
+        "B4"
+      ],
+      "covered"
+    ],
+    [
+      "R2236",
+      [
+        "B4"
+      ],
+      "covered"
+    ],
+    [
+      "R2237",
+      [
+        "B5"
+      ],
+      "covered"
+    ],
+    [
+      "R2238",
+      [
+        "B5"
+      ],
+      "covered; unverified generalizations not added"
+    ],
+    [
+      "R2239",
+      [
+        "B2"
+      ],
+      "covered"
+    ],
+    [
+      "R2240",
+      [
+        "B9"
+      ],
+      "clarify date"
+    ],
+    [
+      "R2241",
+      [
+        "B10"
+      ],
+      "covered"
+    ],
+    [
+      "R2242",
+      [
+        "B11"
+      ],
+      "correct causal inference"
+    ],
+    [
+      "R2243",
+      [
+        "B12"
+      ],
+      "covered"
+    ],
+    [
+      "R2244",
+      [
+        "B13"
+      ],
+      "covered"
+    ],
+    [
+      "R2245",
+      [],
+      "greeting only"
+    ],
+    [
+      "R2246",
+      [
+        "B1"
+      ],
+      "covered"
+    ]
+  ],
+  "additions": [],
+  "corrections": [
+    {
+      "target": "B7",
+      "operation": "CORRECT",
+      "replace": "doar circa 20% dintre nevoile unui utilizator acoperite pe Linux",
+      "with": "utilizatorul spune că realiza pe Linux aproximativ 20% din ceea ce avea de făcut și folosea Windows majoritatea timpului; procentul nu dovedește incompatibilitatea celorlalte sarcini",
+      "pointers": [
+        10893,
+        10894,
+        10895
+      ],
+      "reason": "activity share vs demonstrated capability"
+    },
+    {
+      "target": "B9",
+      "operation": "CLARIFY",
+      "replace": "Fost utilizator Gentoo (~20 ani)",
+      "with": "utilizator Linux de mulți ani, care crede că Gentoo a fost primul său OS Linux, cu aproape 20 de ani în urmă",
+      "pointers": [
+        10934,
+        10935,
+        10936
+      ],
+      "reason": "avoid interpreting date as continuous duration"
+    },
+    {
+      "target": "B11",
+      "operation": "CORRECT",
+      "replace": "unde Windows nu mai încape deși certificat",
+      "with": "pe care autorul spune că nu mai poate rula Windows, deși avea etichetă Windows 10 Certified; nu precizează cauza exactă",
+      "pointers": [
+        10971,
+        10972
+      ],
+      "reason": "disk capacity is context, not demonstrated cause"
+    }
+  ],
+  "validation": {
+    "records": 23,
+    "checkpointProcessed": 23,
+    "baselineGroups": 13,
+    "additions": 0,
+    "corrections": 3,
+    "missingRecordIds": [],
+    "invalidCorrectionPointers": [],
+    "missingBaselineTargets": []
+  }
+}
