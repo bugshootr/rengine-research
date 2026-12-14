@@ -1,0 +1,651 @@
+{
+  "schema": "h03-ab-gold-draft-v1",
+  "status": "draft_evaluator_only",
+  "rawCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "rawPathPrefix": "source-pack/batches/",
+  "selection": {
+    "seed": "H03-AB-v1-20261214",
+    "method": "FNV-1a first eligible thread per index part; all targets; 8–25 records; 400–1100 indexed words; no externalIds",
+    "eligibleByPart": [
+      0,
+      2,
+      24,
+      16,
+      44,
+      26
+    ]
+  },
+  "summary": {
+    "threads": 5,
+    "records": 73,
+    "indexedWords": 4486,
+    "scoringUnits": 44
+  },
+  "groups": [
+    {
+      "root": "R4741",
+      "file": "topic-012.txt",
+      "sha": "259d61cb503d4b6ce142ab083e2c1f1bce3305f7",
+      "lines": [
+        1206,
+        1337
+      ],
+      "records": 21,
+      "words": 1031,
+      "eligible": 2,
+      "questions": [
+        "What effects can anti-cheat changes have on a successful migration and social gaming?",
+        "What explains divergent reports of the severity of the gaming barrier?"
+      ],
+      "facts": [
+        {
+          "id": "G001",
+          "claim": "OP's favorite games worked initially after Linux migration but later became inaccessible after anti-cheat changes; considering a new Windows gaming PC reluctantly.",
+          "records": [
+            "R4741"
+          ],
+          "pointerExpression": "20823-20825",
+          "tags": [
+            "experience",
+            "temporal"
+          ]
+        },
+        {
+          "id": "G002",
+          "claim": "OP avoids unsupported games but misses playing with old gaming friends.",
+          "records": [
+            "R4743"
+          ],
+          "pointerExpression": "20829",
+          "tags": [
+            "experience",
+            "social"
+          ]
+        },
+        {
+          "id": "G003",
+          "claim": "Commenter attributes limitation to kernel-level anti-cheat and publisher/developer support decisions, proposes communicating demand and withholding purchases; claim/opinion rather than verified universal mechanism.",
+          "records": [
+            "R4747"
+          ],
+          "pointerExpression": "20835-20839",
+          "tags": [
+            "mechanism",
+            "opinion"
+          ]
+        },
+        {
+          "id": "G004",
+          "claim": "Another commenter says Valve already offers a solution and mandatory Proton support could cause publishers to leave Steam; hypothetical consequence.",
+          "records": [
+            "R4748"
+          ],
+          "pointerExpression": "20840-20842",
+          "tags": [
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G005",
+          "claim": "Helldivers reportedly works on Proton despite a commenter describing its anti-cheat as kernel-level; OP disputes Linux kernel-mode compatibility. Do not equate game working with Windows kernel driver running.",
+          "records": [
+            "R4752",
+            "R4753"
+          ],
+          "pointerExpression": "20847-20849",
+          "tags": [
+            "contradiction",
+            "experience"
+          ]
+        },
+        {
+          "id": "G006",
+          "claim": "One commenter distinguishes publisher-disabled compatibility from anti-cheat with no Proton path and reports only 2–5 of 200 games incompatible in their library; no population inference.",
+          "records": [
+            "R4754"
+          ],
+          "pointerExpression": "20850-20854",
+          "tags": [
+            "quantitative",
+            "scope"
+          ]
+        },
+        {
+          "id": "G007",
+          "claim": "A single-player-only user reports never being affected; another says impact depends on games played.",
+          "records": [
+            "R4759",
+            "R4760"
+          ],
+          "pointerExpression": "20864-20867",
+          "tags": [
+            "experience",
+            "scope"
+          ]
+        },
+        {
+          "id": "G008",
+          "claim": "A commenter says Valve's leverage is convincing publishers to enable Linux userspace anti-cheat and believes that support is losing ground; unverified assessment as of Nov 2024.",
+          "records": [
+            "R4761"
+          ],
+          "pointerExpression": "20868",
+          "tags": [
+            "opinion",
+            "temporal"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "R3344",
+      "file": "topic-017.txt",
+      "sha": "cda9bd36e1736f3b8342fce18d4efdf89b3d2c25",
+      "lines": [
+        1613,
+        1724
+      ],
+      "records": 16,
+      "words": 972,
+      "eligible": 24,
+      "questions": [
+        "How does laptop battery life vary after migration, and under what configurations?",
+        "Which power-management trade-offs and limitations accompany the reported gains?"
+      ],
+      "facts": [
+        {
+          "id": "G009",
+          "claim": "ThinkPad X280/X390, both 8th-gen i7, respectively 16/32 GB RAM, dual-boot Fedora and Windows 11: Windows ThrottleStop balanced/power saver estimates 4–6 h; Fedora TLP balanced/power saver estimates 8–10 h.",
+          "records": [
+            "R3345"
+          ],
+          "pointerExpression": "16030-16034",
+          "tags": [
+            "quantitative",
+            "configuration"
+          ]
+        },
+        {
+          "id": "G010",
+          "claim": "Same user says estimates are fairly accurate for light browsing/email/docs, but actual runtime varies with usage.",
+          "records": [
+            "R3345"
+          ],
+          "pointerExpression": "16035-16038",
+          "tags": [
+            "qualifier"
+          ]
+        },
+        {
+          "id": "G011",
+          "claim": "Another commenter believes Windows power management is better but declines to quantify and suggests testing with powertop.",
+          "records": [
+            "R3347"
+          ],
+          "pointerExpression": "16040-16041",
+          "tags": [
+            "opinion"
+          ]
+        },
+        {
+          "id": "G012",
+          "claim": "A separate ThinkPad user noticed no meaningful difference across Windows, Mint and Fedora.",
+          "records": [
+            "R3348"
+          ],
+          "pointerExpression": "16042",
+          "tags": [
+            "counterexample",
+            "experience"
+          ]
+        },
+        {
+          "id": "G013",
+          "claim": "Modern-hardware hibernation issues reported as a concern; commenter uses automatic shutdown instead because cold boots seem faster; lower background activity proposed as efficiency explanation.",
+          "records": [
+            "R3350"
+          ],
+          "pointerExpression": "16053-16055",
+          "tags": [
+            "workaround",
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G014",
+          "claim": "Another user reports battery improvement with Linux but says power-saving configuration is needed.",
+          "records": [
+            "R3351"
+          ],
+          "pointerExpression": "16056-16058",
+          "tags": [
+            "experience",
+            "qualifier"
+          ]
+        },
+        {
+          "id": "G015",
+          "claim": "Acer user reports no noticeable difference moving from Windows to Mint.",
+          "records": [
+            "R3352"
+          ],
+          "pointerExpression": "16059",
+          "tags": [
+            "counterexample",
+            "experience"
+          ]
+        },
+        {
+          "id": "G016",
+          "claim": "Another user reports better battery life with Mint and Zorin than Windows 11.",
+          "records": [
+            "R3353"
+          ],
+          "pointerExpression": "16060",
+          "tags": [
+            "experience"
+          ]
+        },
+        {
+          "id": "G017",
+          "claim": "4050 GPU/32 GB laptop: Windows max around 1.5 h, Pop!_OS normal use up to 3 h.",
+          "records": [
+            "R3354"
+          ],
+          "pointerExpression": "16061-16064",
+          "tags": [
+            "quantitative",
+            "configuration"
+          ]
+        },
+        {
+          "id": "G018",
+          "claim": "Same Pop!_OS user has hibernation problem with fans continuing to spin.",
+          "records": [
+            "R3354"
+          ],
+          "pointerExpression": "16065",
+          "tags": [
+            "failure",
+            "qualifier"
+          ]
+        },
+        {
+          "id": "G019",
+          "claim": "Another X280 user reports significant battery improvement, depends on software used.",
+          "records": [
+            "R3355"
+          ],
+          "pointerExpression": "16066-16067",
+          "tags": [
+            "experience"
+          ]
+        },
+        {
+          "id": "G020",
+          "claim": "X1 Carbon Gen 6 at 61% battery health: Windows ~3 h versus Void 7–10 h idle/light browsing/terminal.",
+          "records": [
+            "R3356"
+          ],
+          "pointerExpression": "16069-16072",
+          "tags": [
+            "quantitative",
+            "configuration"
+          ]
+        },
+        {
+          "id": "G021",
+          "claim": "That Void setup required compiling software from source and TTY login instead of a login manager; user cautions that a normal desktop result depends on distro weight; Windows power management advantage is their opinion.",
+          "records": [
+            "R3356"
+          ],
+          "pointerExpression": "16068,16073-16075",
+          "tags": [
+            "qualifier",
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G022",
+          "claim": "Another commenter noticed no difference across laptops with initially poor battery life, suggests tuning may help but untested.",
+          "records": [
+            "R3357"
+          ],
+          "pointerExpression": "16076",
+          "tags": [
+            "counterexample",
+            "qualifier"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "R4729",
+      "file": "topic-021.txt",
+      "sha": "9f500dca0ea70d4089837cec6f89559402f0113c",
+      "lines": [
+        1241,
+        1323
+      ],
+      "records": 12,
+      "words": 1053,
+      "eligible": 16,
+      "questions": [
+        "What factors govern whether multiplayer games support Linux?",
+        "What game-specific evidence and limits should a migration report preserve?"
+      ],
+      "facts": [
+        {
+          "id": "G023",
+          "claim": "Publishers described as decision-makers; Valve can seek support and grow market share; consumer pressure proposed, not guaranteed.",
+          "records": [
+            "R4730",
+            "R4731",
+            "R4732",
+            "R4733"
+          ],
+          "pointerExpression": "20771-20775,20785-20791",
+          "tags": [
+            "opinion",
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G024",
+          "claim": "Apex Legends reported to have previously worked on SteamOS/Linux before a publisher decision removed support; dated Nov 2025 account, not present-day verified status.",
+          "records": [
+            "R4734"
+          ],
+          "pointerExpression": "20792-20799",
+          "tags": [
+            "temporal",
+            "experience"
+          ]
+        },
+        {
+          "id": "G025",
+          "claim": "Commenter cites 2% Steam users on Linux and proposes increased market share as pressure; figure unverified and dated.",
+          "records": [
+            "R4735"
+          ],
+          "pointerExpression": "20800-20804",
+          "tags": [
+            "quantitative",
+            "opinion"
+          ]
+        },
+        {
+          "id": "G026",
+          "claim": "Commenter describes Valve compatibility and publisher opt-in depending on anti-cheat version, points to Are We Anti-Cheat Yet list; characterization of denied games is their claim, link not inspected.",
+          "records": [
+            "R4736"
+          ],
+          "pointerExpression": "20805-20811",
+          "tags": [
+            "mechanism",
+            "unverified"
+          ]
+        },
+        {
+          "id": "G027",
+          "claim": "Server-side anti-cheat, Linux-only matchmaking and Valve server anti-cheat are proposed alternatives, not demonstrated fixes.",
+          "records": [
+            "R4736"
+          ],
+          "pointerExpression": "20812-20816",
+          "tags": [
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G028",
+          "claim": "Ubuntu user reports ARC Raiders and Helldivers launched without trouble, Battlefield would not open; most of their games worked.",
+          "records": [
+            "R4738"
+          ],
+          "pointerExpression": "20819",
+          "tags": [
+            "experience",
+            "configuration"
+          ]
+        },
+        {
+          "id": "G029",
+          "claim": "One commenter claims closed code prevents kernel hooks; reply notes proprietary Linux kernel modules exist but may require manual installation or distro packaging; competing technical assertions, not a confirmed anti-cheat solution.",
+          "records": [
+            "R4739",
+            "R4740"
+          ],
+          "pointerExpression": "20820-20821",
+          "tags": [
+            "contradiction",
+            "qualifier"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "R4963",
+      "file": "topic-031.txt",
+      "sha": "0090ed5501e254f48ed30d9ce51adc88aa5747fb",
+      "lines": [
+        1822,
+        1886
+      ],
+      "records": 9,
+      "words": 495,
+      "eligible": 44,
+      "questions": [
+        "What barriers arise for professional Adobe-dependent users?",
+        "Which proposed alternatives are demonstrated and which remain uncertain?"
+      ],
+      "facts": [
+        {
+          "id": "G030",
+          "claim": "Freelance video/motion graphics editor requires Premiere Pro and After Effects often daily; 5060 Ti 16 GB compatibility concern is hearsay; wants migration partly due to Windows AI features.",
+          "records": [
+            "R4963",
+            "R4968",
+            "R4971"
+          ],
+          "pointerExpression": "21707-21709,21720,21732",
+          "tags": [
+            "configuration",
+            "scope"
+          ]
+        },
+        {
+          "id": "G031",
+          "claim": "Dual boot work/personal OS suggested, but OP objects that work would keep them on Windows most of the time and wants uncompromised Linux workflow.",
+          "records": [
+            "R4964",
+            "R4965"
+          ],
+          "pointerExpression": "21710,21712-21713",
+          "tags": [
+            "tradeoff"
+          ]
+        },
+        {
+          "id": "G032",
+          "claim": "5060 Ti said to work with performance regression and predicted improvement, without a test presented.",
+          "records": [
+            "R4964"
+          ],
+          "pointerExpression": "21711",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "id": "G033",
+          "claim": "DaVinci Resolve, Blender, Natron suggested; changing workflow/learning tools is a burden for freelancers; no equivalence established.",
+          "records": [
+            "R4967"
+          ],
+          "pointerExpression": "21716-21719",
+          "tags": [
+            "advice",
+            "qualifier"
+          ]
+        },
+        {
+          "id": "G034",
+          "claim": "A remembered Adobe-on-Linux video is secondhand and vague; substantial effort reported, exact software/date unconfirmed.",
+          "records": [
+            "R4969"
+          ],
+          "pointerExpression": "21722-21723",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "id": "G035",
+          "claim": "Wine Staging 11.1 news linked but After Effects functionality explicitly uncertain; link not inspected.",
+          "records": [
+            "R4970"
+          ],
+          "pointerExpression": "21724-21725",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "id": "G036",
+          "claim": "Another user reports 4090 on Fedora KDE for over two years, conditional on correct setup; not evidence about the 5060 Ti.",
+          "records": [
+            "R4970"
+          ],
+          "pointerExpression": "21726-21728",
+          "tags": [
+            "experience",
+            "scope"
+          ]
+        },
+        {
+          "id": "G037",
+          "claim": "Vulkan descriptor extension/NVIDIA beta driver expected to address DX12 performance gap once VKD3D/Wine/Proton updates land, a prediction not a measured result.",
+          "records": [
+            "R4970"
+          ],
+          "pointerExpression": "21729-21731",
+          "tags": [
+            "hypothesis",
+            "temporal"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "R7741",
+      "file": "topic-034.txt",
+      "sha": "745fab2025f14c0c335a21072ebb6fb4eea4fe80",
+      "lines": [
+        220,
+        314
+      ],
+      "records": 15,
+      "words": 935,
+      "eligible": 26,
+      "questions": [
+        "Does migration extend physical hardware life or merely useful life?",
+        "What hardware-related counterexamples and attribution limitations are present?"
+      ],
+      "facts": [
+        {
+          "id": "G038",
+          "claim": "OP claims same game on NVIDIA may run around 5°C hotter on Linux and suspects less optimized drivers; has no AMD experience, no controlled measurement supplied.",
+          "records": [
+            "R7741"
+          ],
+          "pointerExpression": "33505-33508",
+          "tags": [
+            "quantitative",
+            "unverified"
+          ]
+        },
+        {
+          "id": "G039",
+          "claim": "OP questions SSD wear from frequent updates and potential hardware stress, explicitly has not deeply investigated SSD management; no causal evidence.",
+          "records": [
+            "R7741"
+          ],
+          "pointerExpression": "33509-33513",
+          "tags": [
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G040",
+          "claim": "Reply distinguishes extending useful life of hardware unable to run modern Windows from extending its physical lifespan.",
+          "records": [
+            "R7742"
+          ],
+          "pointerExpression": "33514-33515",
+          "tags": [
+            "distinction"
+          ]
+        },
+        {
+          "id": "G041",
+          "claim": "One commenter claims benefit limited to old Win7-era 2 GB devices and suggests Win10 LTSC at 4 GB; another reports poor Q4OS performance and Arch installation problem attributed to Ethernet requirement even on 2 GB device; anecdotes/opinions, not universal requirements.",
+          "records": [
+            "R7743",
+            "R7745"
+          ],
+          "pointerExpression": "33516-33518,33522",
+          "tags": [
+            "counterexample",
+            "configuration"
+          ]
+        },
+        {
+          "id": "G042",
+          "claim": "Separate ThinkPad owner reports Arch Wiki power solutions failed, attributes to proprietary EC; fans minimum 3700 RPM regardless; Windows did not exhibit problem.",
+          "records": [
+            "R7746"
+          ],
+          "pointerExpression": "33523-33526",
+          "tags": [
+            "quantitative",
+            "failure"
+          ]
+        },
+        {
+          "id": "G043",
+          "claim": "Ubuntu user reports sudden battery drain after one week while watching online video, firmware/manufacturer end-of-life warning after reboot; following reinstall of Win11 and a couple charge/discharge cycles returned to normal, two-hour unplugged Zoom call. Causation/physical battery damage not established.",
+          "records": [
+            "R7751"
+          ],
+          "pointerExpression": "33533-33541",
+          "tags": [
+            "experience",
+            "temporal",
+            "causal-limit"
+          ]
+        },
+        {
+          "id": "G044",
+          "claim": "Claim that Linux requires 6 GB while Windows 11 requires 4 GB is unsupported/generalized, not a demonstrated Linux-wide requirement; reply raises software dependency bloat concern and links unread image.",
+          "records": [
+            "R7752",
+            "R7753"
+          ],
+          "pointerExpression": "33542-33545",
+          "tags": [
+            "unverified",
+            "scope"
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Gold draft read directly from frozen raw numbered source passages; author previously saw some unrelated optimized examples and is not a fully blinded independent reviewer.",
+    "Grouped case-level scoring units may contain several tightly related subfacts; use partial credit only for minor omission, record material subfact errors explicitly.",
+    "Selection favors small complete new-target threads; two anti-cheat threads and one battery thread, not representative of all topics.",
+    "Some inline URLs and media are present despite no externalIds; no asset inspected.",
+    "Baseline novelty classification pending; no full benchmark result."
+  ]
+}
