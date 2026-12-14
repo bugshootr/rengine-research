@@ -1,0 +1,958 @@
+{
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "status": "routing prototype; no semantic deletion",
+  "rows": [
+    {
+      "id": "P001:001",
+      "topic": "Release models",
+      "config": "Stable desktop",
+      "claim": "Browsing YouTube/gaming existing software basic use; Debian13 Ubuntu26.04 Mint22 suggested; LTS security fixes up to10y claimed without specific entitlement; Debian releases roughly2y; Fedora newer nonrolling, Arch rolling",
+      "qualifier": "dated advice",
+      "pointers": "33263-33272,33278-33280,33294-33302,33324-33329,33337-33351",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:002",
+      "topic": "Release models",
+      "config": "Stable vs reliable",
+      "claim": "Stability describes permitted changes rather than frequency or reliability; breaking changes intentional interface changes e.g GTK3→4 OpenSSL1→3; rolling can introduce anytime, Tumbleweed reliable despite such changes; snapshot branches Debian stable/testing/unstable/backports/experimental",
+      "qualifier": "maintainer explanation and discussion",
+      "pointers": "33969-33999,34014-34038",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:003",
+      "topic": "Release models",
+      "config": "Maintenance",
+      "claim": "Fedora/Ubuntu six-month releases; maintainer describes RHEL/SLES minor-version stable, CentOS Stream/Debian/Fedora major-version stable with differing feature conservatism; Ubuntu interim9mo Fedora13mo Debian3y/5y LTS RHEL minor windows4–5y or6mo",
+      "qualifier": "2025 commenter claims, policy links",
+      "pointers": "33970-33990",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:004",
+      "topic": "Release models",
+      "config": "Dependency tradeoff",
+      "claim": "New feature on old base may require third-party binaries, newer glib/kernel/GTK, patches and parallel library paths, messy upgrades/reinstall; hypothetical extreme; Snap solved one actual case for longtime Debian user, GPU drivers exception; Flatpak/Docker/Snap separate app freshness but container approach may reduce overall stability/managed integration",
+      "qualifier": "reports/opinions",
+      "pointers": "33281-33292,33298-33302,33380-33387,34004-34013,34073-34079",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:005",
+      "topic": "Release models",
+      "config": "Hardware",
+      "claim": "New Ryzen 3 3600 as named by commenter ran hot and wasted idle energy until kernel development progressed; newer Mesa/kernel/drivers desired for gaming; module/kernel mismatch and third-party tweaks cited failure causes, AMD/Intel integrated kernel/Mesa drivers reduce risk per EndeavourOS user; Tumbleweed OpenQA/Btrfs mitigation",
+      "qualifier": "reports and claims",
+      "pointers": "33393-33398,33384-33386,34044-34053",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:006",
+      "topic": "Release models",
+      "config": "Workflow",
+      "claim": "LTS feature continuity vs rolling changes during project; new features/performance and bug reporting motivate twice-weekly bleeding-edge user; new bugs/UI changes downside; Fedora pace disliked after1–2y by one user, another prefers reliability vs rolling; Kubuntu Discover background updates occasional reboot",
+      "qualifier": "reports",
+      "pointers": "33308-33310,33320-33323,33367-33368,33388-33391,34000-34003,34054-34055,34075",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:007",
+      "topic": "Release models",
+      "config": "Alternatives",
+      "claim": "Fedora KDE with Terra/RPMFusion or Ultramarine preconfigured; CentOS Stream9/10 EPEL Plasma6.3.4 April2025; correction EPEL mostly security/bugfix until next major, KDE exception with policy links; AerynOS automatic rolling updates claimed, Gentoo suggested despite nonrolling requirement",
+      "qualifier": "leads/claims",
+      "pointers": "34039-34040,34082-34091",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:008",
+      "topic": "Release models",
+      "config": "Atomic",
+      "claim": "Nonwritable base rollback and dependency isolation appeal for monthly-use laptop vs EndeavourOS large update; Flatpak freshness and guaranteed boot claimed, not established",
+      "qualifier": "trial/opinion",
+      "pointers": "34066-34070",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:009",
+      "topic": "Security and update cadence",
+      "config": "Security",
+      "claim": "Known vulnerabilities remain unpatched, browser sandbox escape and subsequent OS compromise possible; distro-specific interactions and app/library fixes matter; trusted sites/home network/no IoT lower-risk scenario claimed, not guarantee; old browser website compatibility and new game GPU/library issues; ten-year reinstall easier than upgrade conjecture",
+      "qualifier": "advice/claims",
+      "pointers": "33311-33318,33352-33366,33369-33379,33399-33405,33407-33412",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:010",
+      "topic": "Security and update cadence",
+      "config": "Schedule",
+      "claim": "Security fixes ASAP vs nonsecurity convenient; LTS automatic security only suggested; monthly to weekly advice varies, no fixed release cadence; Debian separates security, some distros do not; LWN analysis allegedly Debian shortest zero-day unpatched period, article missing, Sid not security target when unfrozen, Fedora critique link",
+      "qualifier": "claims/advice",
+      "pointers": "33306-33307,33330-33336,33392,33406,33413-33419,34056-34065,34115-34121",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:011",
+      "topic": "Security and update cadence",
+      "config": "Actual schedules",
+      "claim": "Debian Bullseye5mo ambiguous update type; Debian stable unattended-upgrades daily email restart monthly, unstable daily; Ubuntu weekly GUI plus periodic CLI apt advice; Arco/Arch/Raspbian weekly no issues; another rolling user updates every2–3wk or new package; Arch daily pacman, Gentoo decade user every few months, eix-sync daily separate, Fedora twice weekly or several times daily",
+      "qualifier": "reports",
+      "pointers": "34103-34109,34122-34135,34137-34140,34162-34165",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:012",
+      "topic": "Security and update cadence",
+      "config": "Notifications",
+      "claim": "Desktop/store expected update notices; OP reports zero until apt update then100; Debian background update rarely reboot; monthly reviewer lists bubblewrap/libsoup/Thunderbird/SQLite/Brave/Bitwarden/LocalSend and defers noncore, security implications not established",
+      "qualifier": "reports",
+      "pointers": "33330-33336,33375-33378,34142-34145",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:013",
+      "topic": "Security and update cadence",
+      "config": "Exposure",
+      "claim": "Internet-facing services require prompt patches, internal lateral movement risk, offline relaxed; automatic updates/reboot advocated; Fedora latest upstream vs backports preferred by commenter citing failed fixes; SSH security key2FA and IPv6 link-local/Avahi suggested",
+      "qualifier": "advice",
+      "pointers": "34146-34161",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:014",
+      "topic": "Troubleshooting",
+      "config": "Hardware",
+      "claim": "Pop OS years issues resolved Omarchy unspecified; Windows laptop speakers worked Linux; Ubuntu22.04 keyboard backlight fixed after GPU GRUB argument/reboot despite earlier backlight argument and update-grub, Debian no GPU args needed",
+      "qualifier": "reports",
+      "pointers": "13852-13855,13858-13864",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:015",
+      "topic": "Troubleshooting",
+      "config": "Restart",
+      "claim": "Windows troubleshooting assumptions worsened issues; missed update/restart; Linux hundreds days uptime reported, counterexample Flatpak version mismatch and Steam/Proton issues, updates before shutdown; Alpine server fewer components; Arch weekly kernel updates require reboot vs LTS less often, nonloadable kernel changes",
+      "qualifier": "reports",
+      "pointers": "13868-13878,14582",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:016",
+      "topic": "Troubleshooting",
+      "config": "Storage/audio",
+      "claim": "Kubuntu Dolphin found NTFS HDDs absent fstab/CLI search; KVM bridge change coincided PipeWire restarts, EasyEffects reinstall factory config and preset restore fixed, causality unknown",
+      "qualifier": "reports",
+      "pointers": "13879-13888",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:017",
+      "topic": "Troubleshooting",
+      "config": "Virtualization",
+      "claim": "Historical XCP-ng boot failed with keyboard USB3, unplugging fixed, known issue per user; Alpine hypervisor Nobara GPU passthrough limited PCIe gen1 unresolved",
+      "qualifier": "reports",
+      "pointers": "13889-13895",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:018",
+      "topic": "Troubleshooting",
+      "config": "Fingerprint",
+      "claim": "Dell Precision7540 Ubuntu2020 OP tutorial second command unavailable repo; lsusb shows Broadcom58200 not Goodix27c6:533c; other Dell user reports Goodix driver unavailable; separate user successful linked Goodix27c6:538d Inspiron5490 guide, applicability unknown",
+      "qualifier": "reports/leads",
+      "pointers": "31646-31651,31656-31679",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P001:019",
+      "topic": "Troubleshooting",
+      "config": "Privacy",
+      "claim": "Only synced PC name visible according to isolated reply, service/context missing",
+      "qualifier": "unresolved scope",
+      "pointers": "29757-29758",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+    },
+    {
+      "id": "P002:001",
+      "topic": "Learning and adoption",
+      "config": "Debian novice",
+      "claim": "Brief Arch trial then Debian for stable base, Windows dualboot gaming/daily tasks, Debian coding/networking/IT study; difficulty finding fixes and AI failed to deliver usable answers; wants custom desktop from scratch",
+      "qualifier": "OP report",
+      "pointers": "14314-14318,14324-14326,15347",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:002",
+      "topic": "Learning and adoption",
+      "config": "Practice",
+      "claim": "Use terminal for actual tasks, research unfamiliar commands and flags, repeat; month to basic recall suggested; learn by breaking and recovering noncritical systems rather than reinstalling; OP prefers simpler tasks before kernel builds",
+      "qualifier": "advice",
+      "pointers": "14322,14331-14336,14361-14366,14372,14421-14437,14475-14477,15383-15393,15399-15400,15403",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:003",
+      "topic": "Learning and adoption",
+      "config": "Bare metal",
+      "claim": "Software engineering student Ubuntu VirtualBox stalled due convenient Windows and frustration; old slow 10y PC and no replacement budget prompted bare-metal Debian; after year terminal-centric, understands flags, filesystem, configs, scripts including temperature monitoring and priority process termination; initial climb slow",
+      "qualifier": "firsthand",
+      "pointers": "14389-14410",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:004",
+      "topic": "Learning and adoption",
+      "config": "Migration",
+      "claim": "Win10 support ending and Win11 hardware incompatibility prompted Debian13; sought replacement apps, extensions and workflow improvements, community/AI troubleshooting; learned terminal and terminology through needs",
+      "qualifier": "firsthand",
+      "pointers": "14461-14468",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:005",
+      "topic": "Learning and adoption",
+      "config": "Resources",
+      "claim": "Debian handbook/wiki/reference/forum, Debian Discord, IRC, LinuxQuestions and Ubuntu forums with specific problem statements, Stack Overflow Debian tag, German Debian forum/blogs, YouTube, ArchWiki cross-distro, Ubuntu server docs, RHEL7 admin guide, Linux Journey LabEx, roadmap.sh/linux, LabEx basic commands courses, Linux Documentation Project",
+      "qualifier": "unverified leads",
+      "pointers": "14319-14321,15348-15350,14342-14344,14351-14353,14368-14376,15363,15352-15357,14415-14418,14469-14470,14478-14480,14484,15373,15379-15381,15404",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:006",
+      "topic": "Learning and adoption",
+      "config": "Documentation friction",
+      "claim": "Debian official docs described as unfriendly, fragmented/outdated, download image selection confusing even experienced user; another attributes difficulty to terminology/man pages, another finds instructions easy but wiki search poor and uses external search engine",
+      "qualifier": "reports/opinions",
+      "pointers": "14377,15365-15370",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:007",
+      "topic": "Learning and adoption",
+      "config": "AI",
+      "claim": "OP unsuccessful AI trial; one prefers ChatGPT over Google AI for accuracy, another advises limiting AI and reading forums/man pages; Claude Code recommended without evidence",
+      "qualifier": "conflicting experiences/advice",
+      "pointers": "14317,14383,14415-14418,14482-14483",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:008",
+      "topic": "Learning and adoption",
+      "config": "Fundamentals",
+      "claim": "grep/cat and zgrep/zcat compressed logs, filesystem bin/etc/var and /var/log, bash aliases/functions for combined system dashboard, document changes, man appname and q; shell basics, services, networking configs, package management, compiling, systemd/bus/GRUB, caution sudo; Atuin searchable history",
+      "qualifier": "advice",
+      "pointers": "14378-14388,14471-14474,14484-14488,15374,15394-15398",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:009",
+      "topic": "Learning and adoption",
+      "config": "Projects",
+      "claim": "Compile GCC with march=native/LTO then trimmed kernel, Btrfs/ZFS/encryption/md RAID, firewall/Ceph multi-PC, compile sendmail/Apache, Gentoo VM or spare sub128GB SSD; homelab/open-source projects, Docker compose/reverse proxy, headless Ubuntu Samba NAS then Proxmox containers",
+      "qualifier": "suggestions and firsthand NAS progression",
+      "pointers": "14363-14366,14475-14477,15373-15375,15382,15401",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:010",
+      "topic": "Customization",
+      "config": "KDE",
+      "claim": "DE determines configuration, KDE System Settings and right-click windows/desktop/toolbars; OP KDE Plasma; unixporn inspiration but OP prefers own design; Sway suggested faster/customizable, no benchmark",
+      "qualifier": "advice/preferences",
+      "pointers": "14327-14330,15347,14345-14350,14354,15376-15377",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:011",
+      "topic": "Customization",
+      "config": "Fonts",
+      "claim": "Konsole Nerd Fonts extracted to mistaken path not detected; Debian Fonts wiki, apt list fonts-*partial*, prefer repo; user $HOME/.local/share/fonts vs system /usr/local/share/fonts with sudo, non-free sources and apt update for some licensed fonts",
+      "qualifier": "reported issue and advice",
+      "pointers": "14337-14341,15334-15346",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:012",
+      "topic": "Customization",
+      "config": "Wallpaper and terminal",
+      "claim": "DE built-in wallpaper, WM config/restart, multi-monitor extension; terminal background requires supporting emulator e.g Kitty; commenter distinguishes shell program from terminal emulator and describes historical teletype/60Hz and video terminals, historical assertions unverified",
+      "qualifier": "advice/explanation",
+      "pointers": "14438-14458",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P002:013",
+      "topic": "Customization",
+      "config": "Use-oriented learning",
+      "claim": "Debian intended unobtrusive tool; use settings/preferences and updates for ordinary tasks; no requirement to learn OS internals for browsing/music/email/docs, practice file operations/audio extraction/CLI updates as needs arise; contrasting opinion basic scripting useful to every user",
+      "qualifier": "opinions",
+      "pointers": "14355-14357,14459-14460,15383-15398",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783"
+    },
+    {
+      "id": "P004:001",
+      "topic": "Historical migration",
+      "config": "Hardware",
+      "claim": "Early Linux required supported ethernet/audio/modem/printer; one commenter could not get Broadcom wireless working; OP reported returning a laptop with unsupported Wi-Fi, separately named Realtek and needing another laptop, identity of incidents not explicit; current support-aware purchasing works for another user; historical budget constraint salvaged office PC without sound card; winmodems needed hardware modem US Robotics",
+      "qualifier": "reports",
+      "pointers": "10645-10650,10652,10656-10658,10666-10668",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:002",
+      "topic": "Historical migration",
+      "config": "Early distros",
+      "claim": "Missing codecs/drivers/gaming; Mandrake10 improved over earlier Mandrake/RedHat; Ubuntu free live CDs helped newcomers; Caldera user working install without kernel modifications around1997",
+      "qualifier": "reports",
+      "pointers": "10659-10665,10670-10671",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:003",
+      "topic": "Historical migration",
+      "config": "Desktop setup",
+      "claim": "Manual PPP dial strings text terminals IRC/email/Lynx, X config CRT refresh guesses week to working X then window manager,26400bps IRC/Usenet/web support; modern refurb Kubuntu plug/play; another 1995 user year to X, manual floppy mount",
+      "qualifier": "reports",
+      "pointers": "10699-10710,10715-10716,10718-10720",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:004",
+      "topic": "Historical migration",
+      "config": "Other history",
+      "claim": "Ubuntu mouse/kernel panics vs Fedora PS3 easy until Sony removed support; touchpad/WiFi autodetection formerly surprising; OpenSUSE audio issue and Windows gaming dualboot; 2008 XP laptop Ubuntu PulseAudio intermittent until2010 then Unity prompted Mint",
+      "qualifier": "reports",
+      "pointers": "10672-10678,10683-10685,10711-10714",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:005",
+      "topic": "Historical migration",
+      "config": "Progress",
+      "claim": "Early adopter testing bugs/workarounds professional development; Yggdrasil early90s Gentoo/Corel/Ubuntu RedHat work, now USB live/install desktop choice vs3h compilation followed by discovery of missing build flag, games/privacy motivated full switch; UNIX to Linux1998 separate",
+      "qualifier": "reports",
+      "pointers": "10679-10682,10686-10698,10725-10727",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:006",
+      "topic": "Historical migration",
+      "config": "Current OP",
+      "claim": "Ubuntu top bar removal failed, Kubuntu CS2 failed, Zorin other annoyances, SSD data preservation across reinstalls and old proprietary launchers difficult despite good basic experience; migration writeup lead",
+      "qualifier": "reports",
+      "pointers": "10635-10644,10653-10654",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:007",
+      "topic": "Gaming migration",
+      "config": "Requirements",
+      "claim": "i3-10100F RX6600 8GB16GB RAM Fedora KDE/CachyOS, prior laptop experience, single-player/old/emulation similar FPS acceptable, niche randomizers/mod managers/fan recompilations uncertain, limited SSD dualboot objection",
+      "qualifier": "OP",
+      "pointers": "9835-9855",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:008",
+      "topic": "Gaming migration",
+      "config": "Transition",
+      "claim": "Second disk dualboot gradual Zorin Feb to mostly Linux Apr/May; separate pre-Steam support dualboot now Linux only except annual Windows-only firmware update old laptop; Fedora small Windows anti-cheat partition, others unused months or repurposed gaming disk, work laptop two Windows-only tools",
+      "qualifier": "reports",
+      "pointers": "9857-9871,9987-9991,10026-10033",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:009",
+      "topic": "Gaming migration",
+      "config": "Risk mitigation",
+      "claim": "ProtonDB/Ventoy, backup/clone Windows, spare disk or second machine; avoid repartition risk by physically removing Windows disk or dedicated disks UEFI menu; verify actual niche compatibility, reinstall if needed",
+      "qualifier": "advice",
+      "pointers": "9874-9879,9921-9925,9951-9955,9984-9986,10035",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:010",
+      "topic": "Gaming migration",
+      "config": "Gaming successes",
+      "claim": "CachyOS6mo Oxygen Not Included/Dyson Sphere Program reported working on Steam; Linux-only3+y gamer Cyberpunk2077/Vampire Bloodlines unofficial patch/Skyrim hundreds mods Wabbajack Jackify, Battle.net Heroic/Lutris, Steam/GOG one old hidden-object game failed to launch and was returned, no kernel anti-cheat; learn Wine/Proton prefixes and INI troubleshooting",
+      "qualifier": "reports",
+      "pointers": "9882-9886,9903-9920,9926",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:011",
+      "topic": "Gaming migration",
+      "config": "Modding",
+      "claim": "Pre-Proton user old Steam games mostly stable some faster some janky, no MMO/competitive, manual mods same as Windows usually <=6; avoid day-one games/bleeding-edge hardware drivers first months; separate Jackify single installer Skyrim/Steam compatibility no anticheat, decade Windows-free",
+      "qualifier": "reports/advice",
+      "pointers": "9938-9950,9956-9959,9963-9983",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:012",
+      "topic": "Gaming migration",
+      "config": "Exceptions",
+      "claim": "Rufus Windows11 customization missed, Etcher/Ventoy disliked; MediaMonkey metadata migration MusicBrainz/beets hours unsatisfactory; light gamer no issue, privacy/time tradeoff Windows updates criticized",
+      "qualifier": "report",
+      "pointers": "9888-9902",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:013",
+      "topic": "Gaming migration",
+      "config": "Exceptions2",
+      "claim": "Corsair iCUE headset dongle pairing Windows, They Are Billions custom maps severe performance vs campaign/survival acceptable, GTA5 Online/BF6 unavailable, camera client absent phone workaround; remote exam proctor software potential spare laptop need",
+      "qualifier": "reports",
+      "pointers": "10017-10025",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:014",
+      "topic": "Gaming migration",
+      "config": "Compatibility",
+      "claim": "League/Fortnite lost friend gaming for one, rest daily hardware/Steam works; another claims Fortnite Linux and R6S GeForce Now, NixOS native mod tools KSP/Minecraft/Satisfactory, broad Wine claims unverified; BF6/League/Adobe exceptions, ProtonDB now fixes not prechecks",
+      "qualifier": "reports",
+      "pointers": "9960-9962,10036-10048",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:015",
+      "topic": "Gaming migration",
+      "config": "Advice",
+      "claim": "RX6600/Proton suitability claimed, distrochooser lead, CachyOS first-login game tweaks/Steam, mod manager underlying copy/config tasks, anti-cheat progress speculative; migration wiki/sticky and root/repo/checksum advice",
+      "qualifier": "advice",
+      "pointers": "9880,9992-9995,10001,10010-10016",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:016",
+      "topic": "Gaming migration",
+      "config": "Adoption",
+      "claim": "Bazzite >1y no return, university workstation reboot concern unwarranted, Windows-only tools no longer valued; decision depends actual needs/time to learn; gaming-only exceptions accepted for privacy",
+      "qualifier": "reports/opinions",
+      "pointers": "9927-9936,9978-9983,10009,10029-10030",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:017",
+      "topic": "Desktop suitability",
+      "config": "Negative experience",
+      "claim": "6y user Mint audio/Bluetooth/WiFi failed within weeks, Windows11 reliable despite RAM/start/UI/backcompat complaints; X11/Wayland/XWayland and ALSA/PulseAudio/PipeWire complexity, Office/proprietary needs; plans Macrium clone larger NVMe NixOS learning alongside Windows, documentation concern; M MacBook passive cooling appeal",
+      "qualifier": "OP",
+      "pointers": "8522-8551",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:018",
+      "topic": "Desktop suitability",
+      "config": "Hardware",
+      "claim": "Manufacturer Windows testing vs Linux driver/report gaps especially niche hardware; Win11→Mint minor issues fixed day; gaming laptops more hit/miss than selected tower; ARM and some x86 issues, Wayland transition, alternatives; commenter reports generally successful installations but numerical wording ambiguous",
+      "qualifier": "reports/opinions",
+      "pointers": "8560-8566,8602,8654",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:019",
+      "topic": "Desktop suitability",
+      "config": "Consumer fit",
+      "claim": "Browser workflows and novice friends mostly fine until failures; Windows update taskbar disappeared counterexample; engineer/developer ease vs general user difficulty; freedesktop standardization PipeWire/Wayland/systemd/Flatpak v2 claimed; decentralized coordination critique: independently developed components expected to interoperate without central coordination",
+      "qualifier": "opinions/reports",
+      "pointers": "8553-8555,8557-8559,8567-8579,8599-8600",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:020",
+      "topic": "Desktop suitability",
+      "config": "Learning",
+      "claim": "OP warns general consumers want work not mkinitcpio boot failure; counterclaim learning makes desktop ready; Windows experience may not transfer, elderly relatives stable Linux, admin prefers less maintenance where compatible; gaming improved but harder than Windows, VM/Bottles/Winboat not simple for novices",
+      "qualifier": "opinions/reports",
+      "pointers": "8590-8597,8603-8605",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:021",
+      "topic": "Desktop suitability",
+      "config": "Alternatives",
+      "claim": "Mac hardware optimization/common hardware support but fewer games claimed, OP only Terraria/Minecraft; LibreOffice docx no subscription vs MS Office preference/OpenOffice, Chrome parity; separate tinkering machine, Arch gaming user BTRFS/hardware backups accepts breakage and avoids ads",
+      "qualifier": "advice/reports",
+      "pointers": "8585-8588,8612-8635",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P004:022",
+      "topic": "Desktop suitability",
+      "config": "Counterexample",
+      "claim": "12th gen Intel DDR5 NVIDIA desktop onboard WiFi/Bluetooth/USB all work, Steam/emulators, VirtualBox Win10 one essential incompatible app flawless, basic use only; OP also basic use",
+      "qualifier": "reports",
+      "pointers": "8636-8647",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65"
+    },
+    {
+      "id": "P005:001",
+      "topic": "CAD market and porting",
+      "config": "Professional workflow",
+      "claim": "Rhino/Fusion dualboot disrupts file/project organization, FreeCAD maturity insufficient and Wine reliability concern; AutoCAD/Revit work requirement; separate CAD/PowerPoint Windows vs FEM Linux; Autodesk-only KVM switch laptop, FreeCAD wire not closed",
+      "qualifier": "reports",
+      "pointers": "21018-21029,21080-21086,21092-21093,22553-22559",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:002",
+      "topic": "CAD market and porting",
+      "config": "Economics",
+      "claim": "Windows dominance 99% estimates unverified, feedback loop availability/demand Valve analogy, decades workflows muscle memory months-years iteration, enterprises hundreds/thousands apps single desktop/AD policy, employees use employer OS; Rhino/Fusion market share no incentive; contractual/DRM conjecture",
+      "qualifier": "opinions",
+      "pointers": "21030-21039,21050-21056,21087-21090,21095,21125-21129,21255-21266,21331-21335,21340-21342",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:003",
+      "topic": "CAD market and porting",
+      "config": "Porting",
+      "claim": "Windows DLL/API/upstream dependencies may need rewrite, file/memory handling, testing supported1–2 distros hardware every significant update; OP summarizes respondents on support staffing/training and customer bugs/premium cost, small market and linked manufacturing/cost/materials software, conjectures porting could exceed cost of building anew; OP suggests smaller extensible CAD on stable distro container/VM",
+      "qualifier": "opinions; OP synthesis not independent corroboration",
+      "pointers": "21267-21268,21274-21300,21323-21330,21332-21335,21436-21440",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:004",
+      "topic": "CAD market and porting",
+      "config": "Platform",
+      "claim": "Distro dependency/ABI/display changes, wrapped Windows executable translation layer or single package format suggested; Qt already Maya Linux and commercial3D, KiCad wxWidgets Wayland limitation alleged, support configuration costs vs customers; Mac AutoCAD exists, Linux home vs business willingness to pay disputed, FOSS community motivation",
+      "qualifier": "claims/opinions",
+      "pointers": "21343-21385",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:005",
+      "topic": "CAD market and porting",
+      "config": "History",
+      "claim": "MCAD Unix AIX/IRIX/HPUX/Solaris/Tru64/OpenVMS proprietary workstations, Windows port after late1990s PC performance, Unix EOL/high POWER cost, multipurpose PCs; historical fractured ABI/audio/X11/Mesa/pro GPU barriers vs current RHEL clones and mature drivers/Wayland claims; BRL-CAD at RHEL/Alma workplace, integrated subscriptions likely cloud before Linux; separate university user adopted Linux because Windows X-terminal rendered color-coded Unix CAD/layout designs incorrectly",
+      "qualifier": "account",
+      "pointers": "21100-21122,21077-21079,21318-21320",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:006",
+      "topic": "CAD market and porting",
+      "config": "IC design",
+      "claim": "Counterexample serious EDA Linux Synopsys/Cadence/Mentor Siemens, Unix since late80s VAX/Daisy/Apollo→Sun→Linux, C shell four decades legacy, X11 remote display dependence and Wayland concern; CERN/research varied",
+      "qualifier": "reports",
+      "pointers": "21057-21067,21091,21129",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:007",
+      "topic": "CAD market and porting",
+      "config": "Other platforms",
+      "claim": "Mechanical engineer uncertain Inventor Linux/Mac and SolidWorks Mac product, CATIA Unix origin/current build uncertain; NX RedHat/SuSE claimed; Maya Linux/Mac, AutoCAD2018 browser Emscripten/WASM Google demo recalled; no verified current availability",
+      "qualifier": "claims",
+      "pointers": "21040-21049,21093,21349-21355,21417",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:008",
+      "topic": "CAD market and porting",
+      "config": "AutoCAD limitations",
+      "claim": "Workplace primarily AutoCAD single-threaded/limited GPU rendering alleged, 2D cultural inertia and declining relevance; mature specialized industry ecosystem, historical DOS command-only architecture classes1999–2003",
+      "qualifier": "reports/opinions",
+      "pointers": "21068-21076,21315-21316,21436-21440",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:009",
+      "topic": "Alternatives",
+      "config": "Commercial",
+      "claim": "BricsCAD/GStarCAD Linux reported good, BricsCAD Civil3D-like functions but less sophisticated than Civil3D/OpenRoads, plain AutoCAD mostly covered; ARES Commander/VariCAD; Bricsys user 2D/3D parity for own work perpetual license, BIM below Revit; Debian/Fedora packages AUR manually edited build installed trial, 3y vs lifetime pricing question",
+      "qualifier": "reports/leads",
+      "pointers": "21094,21121,21135-21146,21214-21215,21336,21418-21425,22615-22617",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:010",
+      "topic": "Alternatives",
+      "config": "OpenCADStudio",
+      "claim": "Decades AutoCAD/MicroStation user FreeCAD alien despite years trying, OpenCADStudio Hakan easier usable after months, financially supports; future superiority conjecture; IngeCAD native AutoCAD-like untested",
+      "qualifier": "reports/leads",
+      "pointers": "21301-21314,21337-21339,21421-21423,21433-21435",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:011",
+      "topic": "Alternatives",
+      "config": "FreeCAD",
+      "claim": "OP 2D okay 3D difficult, SolveSpace workflow/guide failure; 20y AutoCAD professional rejects FOSS for serious work; counterexamples FreeCAD1.0/1.1 improved, workflow video advised, Celeron friend satisfied, small earlier project completed, novice tweaks easy; Inventor easier but froze losing tens minutes, FreeCAD backups no crash since1.1 for modest work",
+      "qualifier": "reports",
+      "pointers": "21130-21134,21171-21174,21200-21205,21213,21426-21432",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:012",
+      "topic": "Alternatives",
+      "config": "Cloud",
+      "claim": "Onshape browser OS independence, version control better than PDM and stability better than SolidWorks claimed; online vendor lock-in/cloud file control and sensitive industrial designs concern, hobby 3D printing fine public files believed paid privacy, insufficient architecture complexity; FreeCAD local ownership and future source compilation preferred",
+      "qualifier": "reports/opinions",
+      "pointers": "21047-21048,21123,21147-21148,21165-21170,21269-21273,21321-21322,22560-22564",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:013",
+      "topic": "Alternatives",
+      "config": "Formats",
+      "claim": "DWG proprietary evolving de facto standard, ODA nonprofit Linux SDK paid strict membership/no source redistribution, FreeCAD DWG import/export external proprietary DWG↔DXF converter last checked; OP avoids DWG/vendor lock-in",
+      "qualifier": "claims",
+      "pointers": "21175-21185",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:014",
+      "topic": "Alternatives",
+      "config": "Domain tools",
+      "claim": "Architecture BricsCAD BIM/FreeCAD/Bonsai OpenBIM; structural FreeCAD/Bonsai/OpenSees/Code_Aster/SALOME analysis IFC; MEP same BIM trio less mature Windows; coordination IFC same trio; 2D LibreCAD/QCAD simple vs BricsCAD professional; surveying FreeCAD/QGIS/GRASS/Blender complementary; industrial NX/FreeCAD/BricsCAD NX not construction focused",
+      "qualifier": "unverified recommendations",
+      "pointers": "21387-21416",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:015",
+      "topic": "Alternatives",
+      "config": "Other tools",
+      "claim": "LibreCAD nonprofessional, Blender 2D/3D personal, OpenSCAD 3D printing poor part relationships; FluidCAD, IFC open standards, BricsCAD Shape free/DraftSight2019 2D lead, Creo Linux rumor repeated5y, Maya forum lead, Blender design plugins/FreeCAD tutorials",
+      "qualifier": "reports/leads",
+      "pointers": "21196-21199,21206-21211,21214-21215,21338-21339,22622-22624",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:016",
+      "topic": "Alternatives",
+      "config": "Workflow",
+      "claim": "Application maturity determines productivity, vendor support issue, use Windows if required; NixOS daily reliable non-Office job counterexample; AutoCAD 2.5D question; change workflow on Windows before OS switch",
+      "qualifier": "opinions",
+      "pointers": "21149-21164,21186-21195,22583-22584",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:017",
+      "topic": "Compatibility and virtualization",
+      "config": "Windows options",
+      "claim": "Dec2025 commenter claims neither AutoCAD nor SolidWorks has native Linux support or acceptable compatibility-layer execution; VM requires resources, dualboot or separate work/personal computers (20y experience); employer/vendor unsupported even VM and colleague interoperability concern; alleged deliberate Autodesk anti-Linux checks including Revit unverified; paid and open-source alternatives vary widely in quality/features",
+      "qualifier": "advice/claims",
+      "pointers": "22598-22613,22618-22620",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:018",
+      "topic": "Compatibility and virtualization",
+      "config": "Dualboot",
+      "claim": "Windows after Linux may overwrite boot record, separate SSD advised; OP75GB free500GB disk insufficient per replies; infrequent Windows boot updates resource lag up to hour Win10 worse Win11 report, Linux update timing controllable",
+      "qualifier": "reports/advice",
+      "pointers": "22566-22578,22582,22585-22593",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:019",
+      "topic": "Compatibility and virtualization",
+      "config": "VM GPU",
+      "claim": "Winboat/WinApps lack GPU acceleration claim, KVM GPU advanced; counterexample VMware free noncommercial GPU benchmarks ~80% bare metal unspecified workload, VirtualBox buggy for speaker",
+      "qualifier": "reports",
+      "pointers": "22579-22581,22594-22597",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P005:020",
+      "topic": "Compatibility and virtualization",
+      "config": "Compatibility leads",
+      "claim": "Bottles Fusion360 installer; SketchUp Wine, Open IFC Viewer; BricsCAD25 Wine reportedly better than native, Twinmotion Lutris Mint video lead, no Revit/Archicad equivalent, BricsCAD BIM limited vs Revit, KVM Tiny10 Revit resource-heavy attempt unresolved",
+      "qualifier": "reports/leads",
+      "pointers": "22560,22614-22617,22621,22625",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+    },
+    {
+      "id": "P010:001",
+      "topic": "Anti-cheat compatibility",
+      "config": "Architecture",
+      "claim": "Wine/Bottles/Proton implement Windows userspace APIs including some NT interfaces, no Windows kernel or general kernel driver support; full Windows VM adds overhead/license and detection/kick/ban risk; native/userland anti-cheat possible, kernel-level support distinct",
+      "qualifier": "claims",
+      "pointers": "20220-20223,20244-20250,20289-20304,20325-20335,20358-20363",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    },
+    {
+      "id": "P010:002",
+      "topic": "Anti-cheat compatibility",
+      "config": "VM experience",
+      "claim": "PUBG Win10 LTSC single GPU VFIO QEMU with SDDM restoration kicked by EAC, modified VM configuration reported ~30FPS unresolved; another commenter reports PUBG allowed VMs years earlier, conflicting with recent kick report; current policy unverified, GPU passthrough iGPU host alternative and reboot tradeoff; old video dual GPUs16GB VM RAM, not universal requirement; separate unverified kernel modification success claim",
+      "qualifier": "reports, no bypass instructions",
+      "pointers": "20224-20243",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    },
+    {
+      "id": "P010:003",
+      "topic": "Anti-cheat compatibility",
+      "config": "Publisher policy",
+      "claim": "EAC/BattlEye Proton support developer-enabled; Linux/Proton EAC runtime decision plus file, runs in userspace without Windows kernel module per commenters; effectiveness disputed, some claim near nonfunctional others limited actual impact; Steamworks announcement lead, PUBG/Riot exclusions, Apex EA/Respawn deliberate Linux block alleged; one user no issues limited library",
+      "qualifier": "claims",
+      "pointers": "19080-19088,19116-19139,20309-20315,20362-20363",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    },
+    {
+      "id": "P010:004",
+      "topic": "Anti-cheat compatibility",
+      "config": "Integrity",
+      "claim": "Userspace weaker in theory, native kernel module possible but mutable kernel makes trust difficult; signed kernel/driver/boot or common standard proposed, hardware trust uncertainty, administrator adversarial vs ordinary security, VM isolation no absolute guarantee; native Linux game/AC suggested, VAC Proton incompatibility Neotokyo lead unverified",
+      "qualifier": "claims",
+      "pointers": "19089-19097,19106-19115,19121-19124,19129-19130,19149-19155,19164-19169,19171-19182,20305-20308",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    },
+    {
+      "id": "P010:005",
+      "topic": "Anti-cheat compatibility",
+      "config": "Cross-platform risk",
+      "claim": "Linux userspace mode allegedly created Windows-side protection weakness, historical EAC issue reportedly patched after Apex support removal; War Thunder/Arc Raiders no influx claimed, Windows tooling ecosystem and low Linux ROI counterargument, higher adoption could change economics; no verified comparative detection rates",
+      "qualifier": "claims",
+      "pointers": "19131-19145,19146-19152,19166-19167,19171-19176,20316",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    },
+    {
+      "id": "P010:006",
+      "topic": "Security and fairness",
+      "config": "Kernel privilege",
+      "claim": "Privacy/security attack surface, liability and CrowdStrike analogy; blanket kernel driver prohibition would affect tablets/machinery/firmware/monitoring/virtualization/security; Steam overlay/MSI Afterburner/CPU-X examples, counterclaim Linux many functions without modules, selective signing and minimal kernel code proposed, Vista graphics userspace claim",
+      "qualifier": "opinions/claims",
+      "pointers": "20244-20269,19099-19103,20138-20141",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    },
+    {
+      "id": "P010:007",
+      "topic": "Security and fairness",
+      "config": "Alternatives",
+      "claim": "Server-authoritative validation and minimizing unnecessary client data, behavioral detection asynchronous server-side chess.com example; external hardware cheating limits client-side protection, high server compute cost vs player resources, subtle behavior detection limits, human review scaling and LAN monitoring imperfect; historical PunkBuster/CS1.6 and private-server moderation claims",
+      "qualifier": "proposals/claims",
+      "pointers": "20103-20127,20142-20147,20153-20158,19140-19145,19153-19163,20337-20349,20353-20357",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    },
+    {
+      "id": "P010:008",
+      "topic": "Security and fairness",
+      "config": "Deterrence economics",
+      "claim": "Riot Valorant strategy allegedly raises cheating cost and scarcity via reputation/difficulty, premium can attract development, relative advantage displaces cheating to other games and cannot scale to all publishers simultaneously",
+      "qualifier": "commenter analysis",
+      "pointers": "20128-20137",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    },
+    {
+      "id": "P010:009",
+      "topic": "Adoption",
+      "config": "Valve leverage",
+      "claim": "Server-side mandate suggested but open platform competing Epic/Activision stores limit leverage, Steam Machine adoption chicken-and-egg, publisher financial pressure/market share and consumer refusal, signed restricted SteamOS hypothetical requires widespread adoption, Proton compatibility may conflict with integrity; regulatory/hardware changes suggested",
+      "qualifier": "speculation",
+      "pointers": "20270-20288,20126,20148,20152,20159-20169,20174-20178",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    },
+    {
+      "id": "P010:010",
+      "topic": "Adoption",
+      "config": "Future",
+      "claim": "Multikernel proposal custom isolated kernel modules claimed possible, link lead, no evidence solves all games; Linux-native userland or kernel support developer cost, mutable system and privilege concerns; sandboxed GPU runtime idea adoption unresolved",
+      "qualifier": "speculation",
+      "pointers": "20317-20335,19173-19176",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    },
+    {
+      "id": "P010:011",
+      "topic": "Adoption",
+      "config": "Preferences",
+      "claim": "Some reject privileged anti-cheat even on Linux, prefer console or private small multiplayer, privacy over PUBG; others want competitive integrity without weakening protection, accept developer refusal, free-to-play caveat; no guarantee of eliminating cheating",
+      "qualifier": "opinions",
+      "pointers": "20149-20155,20161-20163,20170-20171,19104-19105,19156-19163,19183-19185,20359-20361",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    },
+    {
+      "id": "P010:012",
+      "topic": "Adoption",
+      "config": "Research limitations",
+      "claim": "Unverified claims of modified virtualization tools and external cheating hardware demonstrate asserted limitations, not validated solutions; fairness/privacy tradeoff and behavioral alternative",
+      "qualifier": "claims",
+      "pointers": "20350-20357,20105-20106,20117-20122,20142-20146,20156-20158",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+    }
+  ],
+  "routes": {
+    "release_update_security": [
+      "P001:001",
+      "P001:002",
+      "P001:003",
+      "P001:004",
+      "P001:005",
+      "P001:006",
+      "P001:007",
+      "P001:008",
+      "P001:009",
+      "P001:010",
+      "P001:011",
+      "P001:012",
+      "P001:013",
+      "P001:015",
+      "P004:017",
+      "P004:019",
+      "P004:020"
+    ],
+    "learning_customization": [
+      "P002:001",
+      "P002:002",
+      "P002:003",
+      "P002:004",
+      "P002:005",
+      "P002:006",
+      "P002:007",
+      "P002:008",
+      "P002:009",
+      "P002:010",
+      "P002:011",
+      "P002:012",
+      "P002:013",
+      "P004:005",
+      "P004:006",
+      "P004:019",
+      "P004:020"
+    ],
+    "historical_hardware": [
+      "P004:001",
+      "P004:002",
+      "P004:003",
+      "P004:004",
+      "P004:005",
+      "P004:006",
+      "P001:005",
+      "P001:014",
+      "P001:015",
+      "P001:016",
+      "P001:017",
+      "P001:018",
+      "P004:017",
+      "P004:018",
+      "P004:022"
+    ],
+    "migration_fallback": [
+      "P004:007",
+      "P004:008",
+      "P004:009",
+      "P004:012",
+      "P004:013",
+      "P004:014",
+      "P004:015",
+      "P004:016",
+      "P004:019",
+      "P004:020",
+      "P004:021",
+      "P004:022",
+      "P002:001",
+      "P002:003",
+      "P002:004",
+      "P005:001",
+      "P005:016",
+      "P005:017",
+      "P005:018"
+    ],
+    "gaming_compatibility": [
+      "P004:007",
+      "P004:008",
+      "P004:009",
+      "P004:010",
+      "P004:011",
+      "P004:012",
+      "P004:013",
+      "P004:014",
+      "P004:015",
+      "P004:016",
+      "P001:005",
+      "P001:015",
+      "P004:022",
+      "P010:001",
+      "P010:002",
+      "P010:003",
+      "P010:004",
+      "P010:005",
+      "P010:009",
+      "P010:010",
+      "P010:011",
+      "P010:012"
+    ],
+    "cad_professional": [
+      "P005:001",
+      "P005:002",
+      "P005:003",
+      "P005:004",
+      "P005:005",
+      "P005:006",
+      "P005:007",
+      "P005:008",
+      "P005:009",
+      "P005:010",
+      "P005:011",
+      "P005:012",
+      "P005:013",
+      "P005:014",
+      "P005:015",
+      "P005:016",
+      "P005:017",
+      "P005:018",
+      "P005:019",
+      "P005:020",
+      "P004:014",
+      "P004:020",
+      "P004:021"
+    ],
+    "virtualization_translation": [
+      "P001:017",
+      "P002:003",
+      "P002:009",
+      "P004:020",
+      "P004:022",
+      "P005:001",
+      "P005:004",
+      "P005:017",
+      "P005:018",
+      "P005:019",
+      "P005:020",
+      "P010:001",
+      "P010:002",
+      "P010:004",
+      "P010:010"
+    ],
+    "privacy_anticheat_integrity": [
+      "P001:019",
+      "P004:012",
+      "P004:016",
+      "P010:001",
+      "P010:002",
+      "P010:003",
+      "P010:004",
+      "P010:005",
+      "P010:006",
+      "P010:007",
+      "P010:008",
+      "P010:009",
+      "P010:010",
+      "P010:011",
+      "P010:012"
+    ]
+  },
+  "exactDuplicates": [],
+  "summary": {
+    "rows": 86,
+    "routed": 86,
+    "routeMemberships": 143,
+    "routes": {
+      "release_update_security": 17,
+      "learning_customization": 17,
+      "historical_hardware": 15,
+      "migration_fallback": 19,
+      "gaming_compatibility": 22,
+      "cad_professional": 23,
+      "virtualization_translation": 15,
+      "privacy_anticheat_integrity": 15
+    },
+    "exactDuplicateGroups": 0
+  }
+}
