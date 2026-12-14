@@ -1,0 +1,311 @@
+{
+  "id": "P015",
+  "candidateBlobSha": "c2b02738ca02cc14db356d506af2b4250146828f",
+  "sourceBlobSha": "49a593d90e7fd50380d7f4028703bb42290413ba",
+  "chunkCountRead": 4,
+  "targetsReviewed": 97,
+  "rowsReviewed": 30,
+  "exclusionsReviewed": 7,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "rowOrdinal": 1,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        30296,
+        30297,
+        30302,
+        30303,
+        30304
+      ],
+      "targetIds": [
+        "R6902"
+      ],
+      "explanation": "Shortened filename is now shorter than many working paths; useful evidence of stale reference rather than simply exceeding limit.",
+      "proposedRepair": "Mac OneDrive|filename shortened >100 chars, now shorter than many working paths; obsolete original path persists though no corresponding file remains, forced quit|unresolved OP|30296-30304"
+    },
+    {
+      "rowOrdinal": 4,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        30314,
+        30317,
+        30318,
+        30319,
+        30320,
+        30321,
+        30323
+      ],
+      "targetIds": [
+        "R6904"
+      ],
+      "explanation": "Commenter's reset recommendation is specifically based on repeated lengthy troubleshooting; path nesting and long user filenames are illustrated as contributing factors.",
+      "proposedRepair": "OneDrive reset|practitioner favors account removal/reindex despite cost after repeated time loss; long filenames deeply nested in SharePoint contribute; backup unsynced files before deleting folders|advice|30314-30323"
+    },
+    {
+      "rowOrdinal": 6,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        29109,
+        29110
+      ],
+      "targetIds": [
+        "R6629"
+      ],
+      "explanation": "Second documentation link abbreviated to fragment only; reconstruct full link for independently usable lead.",
+      "proposedRepair": "Selective sync|https://github.com/abraunegg/onedrive/blob/master/docs/usage.md#performing-a-selective-synchronisation-via-sync_list-file |documentation lead unread|29110"
+    },
+    {
+      "rowOrdinal": 8,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        29128,
+        29129
+      ],
+      "targetIds": [
+        "R6636"
+      ],
+      "explanation": "Newcomer explicitly reports Insync works well, but pointer 29129 missing; add direct supporting pointer rather than rely on adjacent opinion.",
+      "proposedRepair": "Insync|Linux newcomer calls it better option and reports working well|firsthand|29128-29129"
+    },
+    {
+      "rowOrdinal": 9,
+      "type": "scope distortion",
+      "severity": "material",
+      "pointers": [
+        29130,
+        29131,
+        29132,
+        29133,
+        29134,
+        29135,
+        29136,
+        29137,
+        29138
+      ],
+      "targetIds": [
+        "R6637"
+      ],
+      "explanation": "Remote/cache/local modes and scripted context-menu sharing are discoveries/proposals by user, not evidence of a complete tested Windows-client-equivalent workflow; exact folder mode implementation not provided.",
+      "proposedRepair": "rclone remote access|user reports using it, needs cache/poll tuning; explores remote/no-cache vs always-local sync vs usage cache and scripted share-link menu, friendly GUI contemplated not built|report/proposal|29130-29138"
+    },
+    {
+      "rowOrdinal": 9,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        29150,
+        29151,
+        29399
+      ],
+      "targetIds": [
+        "R6641",
+        "R6712"
+      ],
+      "explanation": "15min setup claim relies on uncited pointer 29151; time estimate explicitly reflects dated tutorials diverging from current setup.",
+      "proposedRepair": "rclone|beginner reports AI-assisted setup in15min because current steps differed from dated tutorials; another recommends understanding settings|firsthand/advice|29150-29151,29399"
+    },
+    {
+      "rowOrdinal": 11,
+      "type": "scope distortion",
+      "severity": "material",
+      "pointers": [
+        30562,
+        30563,
+        30564
+      ],
+      "targetIds": [
+        "R6980"
+      ],
+      "explanation": "German reply alleges copying without attribution; no proof list actually copied or disputed technical content. Label as attribution allegation, not disputed feature source.",
+      "proposedRepair": "OneDrive client list|2025 reply alleges prior list copied without citing https://wiki.ubuntuusers.de/OneDrive/ ; not independently verified, no technical correction offered|attribution dispute|30562-30564"
+    },
+    {
+      "rowOrdinal": 14,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        30572,
+        30573,
+        30574,
+        30575,
+        30576,
+        30577
+      ],
+      "targetIds": [
+        "R6982"
+      ],
+      "explanation": "rclone recommendation should distinguish simple sync/mount from periodic deduplicated encrypted BACKUP provided by restic, not claim rclone alone offers deduplication. Existing row largely preserves but 'encryption/compression' unspecified and scope deserves explicit split.",
+      "proposedRepair": "rclone/restic|rclone single-command sync/mount plus encryption/compression claimed; restic dedicated backup using rclone backend for deduplicated encrypted periodic backups via cron/systemd timer|proposal not deployment test|30572-30577"
+    },
+    {
+      "rowOrdinal": 17,
+      "type": "misattribution",
+      "severity": "material",
+      "pointers": [
+        29744,
+        29745,
+        29746,
+        29747,
+        29748,
+        29749,
+        29750
+      ],
+      "targetIds": [
+        "R6790",
+        "R6791",
+        "R6792"
+      ],
+      "explanation": "Successful Linux transition belongs to browser OneDrive/Calc/Dropbox commenter, not original OneNote-dependent OP. Existing row compresses several users and 'remains Linux' can be attributed to OP.",
+      "proposedRepair": "Browser OneDrive/Calc|separate commenter transitions successfully, tests free Dropbox native client, confirms still Linux Oct2025; recommends Fedora for family support otherwise Mint Cinnamon; no OP OneNote migration result|individual report|29744-29750"
+    },
+    {
+      "rowOrdinal": 19,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        29733,
+        29734,
+        29735,
+        29736,
+        29737,
+        29738
+      ],
+      "targetIds": [
+        "R6787"
+      ],
+      "explanation": "URL must be pasted into terminal after browser authorization; user threatened abandoning client if repeated. Existing row lacks explicit terminal destination and abandonment condition.",
+      "proposedRepair": "Mint22.1 onedrive2.5.9|browser redirect URL briefly visible then wrong-page tab; needed copy/paste into terminal, photo incomplete, bookmark manager succeeds; may abandon utility if repeats|Jan2026 report|29731-29738"
+    },
+    {
+      "rowOrdinal": 20,
+      "type": "scope distortion",
+      "severity": "minor",
+      "pointers": [
+        29370,
+        29371,
+        29372,
+        29378
+      ],
+      "targetIds": [
+        "R6705",
+        "R6706"
+      ],
+      "explanation": "Root names two unnamed programs, developer identifies OneDriveGUI only; other app remains unknown; precise identity not inferable from source.",
+      "proposedRepair": "Fedora38 university|two attempted programs required org admin consent, IT refused; maintainer identifies one as OneDriveGUI, other unnamed; directs to IT security/official security docs|reported constraint|29367-29382"
+    },
+    {
+      "rowOrdinal": 22,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        12639,
+        12663,
+        12709,
+        12728
+      ],
+      "targetIds": [
+        "R2646",
+        "R2648",
+        "R2666",
+        "R2671"
+      ],
+      "explanation": "OP used Debian with friend in 2018 on old PC; prefers Debian first partly because most prior experience, not entirely novice.",
+      "proposedRepair": "Migration OP|prior Mint/Bazzite trials, Debian experience with friend on old PC ~2018, wants Debian before Arch; desktop specs adequate|OP|12639,12709,12728"
+    },
+    {
+      "rowOrdinal": 23,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        12643,
+        12644,
+        12645,
+        12646,
+        12647,
+        12648,
+        12695,
+        12696,
+        12697
+      ],
+      "targetIds": [
+        "R2647",
+        "R2660"
+      ],
+      "explanation": "Retired engineer installed Linux for spouse; her no-terminal outcome may depend on initial setup by expert. Distinct second spouse was Linux user before relationship.",
+      "proposedRepair": "GUI daily use|engineer-installed spouse Linux never terminal; engineer uses CLI for career reasons; separate spouse Linux user >17y uses daily work/fun rarely terminal|firsthand, initial setup support distinct|12643-12648,12695-12697"
+    },
+    {
+      "rowOrdinal": 25,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        12719,
+        12720,
+        12721,
+        12722,
+        12723,
+        12724
+      ],
+      "targetIds": [
+        "R2670"
+      ],
+      "explanation": "Lower latency modified Proton and Steam market rank are unverified, correctly qualified, but community-help inference based on claimed rank omitted source-specific causal relation.",
+      "proposedRepair": "CachyOS|commenter claims biggest Steam distro excluding SteamOS, Plasma default, modified Proton lower latency; expects larger community help, RTX3080 some loss due NVIDIA support|dated claims no benchmark|12719-12724"
+    },
+    {
+      "rowOrdinal": 27,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        12263,
+        12265,
+        12266,
+        12267,
+        12268,
+        12269,
+        12270,
+        12271,
+        12272,
+        12273
+      ],
+      "targetIds": [
+        "R2541"
+      ],
+      "explanation": "OP's OS hopping and preference evolved with Win10 stabilization, CS coursework, Microsoft ecosystem and workarounds. Earlier Windows8.1 Update1 acceptable, initially dismissed Win10 as Plasma5 imitation; matters to longitudinal attitude change.",
+      "proposedRepair": "Windows return|Linux fan since2012, initially dismissive of Windows8.1/10 (8.1 Update1 OK, Win10 seen as Plasma5 ripoff); Win10 stability + Linux issues prompted open-minded OS hopping; MS Office class/CS workarounds and Android integration drove Win11 daily, WSL2/VM retains Linux|OP|12263-12274"
+    },
+    {
+      "rowOrdinal": 30,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        11729,
+        11730,
+        11731,
+        11732,
+        11733,
+        11734,
+        11735
+      ],
+      "targetIds": [
+        "R2458"
+      ],
+      "explanation": "Ventoy recommendation expressly keeps USB available for other storage and multiple ISOs conditional on available capacity; row conveys reusable storage but condition can be explicit.",
+      "proposedRepair": "Ventoy|USB≥8GB, reusable for other files, copy Windows/Linux ISOs and boot; multiple ISOs limited by capacity (user15–20 installers/tools)|advice|11729-11735"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Full frozen text and ledger reviewed; no independent atomic gold set or exact recall estimate.",
+    "No indexed media dependency; linked external pages not opened; organizational consent remains a policy constraint, no bypass tested or recommended.",
+    "Exclusions individually checked: R6630 thanks/intent, R6633 asks for further details, R7055 thanks/intent to try, R6988 thanks, R6909 acknowledges packaging explanation and newcomer status, R2547 generic welcome back, R2548 pop-culture joke. No material false exclusion identified.",
+    "Several findings refine already-present claims or clarify potential interpretation risks rather than establish wholly absent propositions. No production acceptance."
+  ],
+  "elapsedMs": 78332,
+  "origin": "A04; independent source/ledger comparison"
+}
