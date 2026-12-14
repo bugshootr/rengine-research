@@ -1,0 +1,29 @@
+{
+  "cohort": "S7",
+  "size": "small",
+  "mode": "user-reported Instant",
+  "start": 1797253944615,
+  "end": 1797253971941,
+  "elapsedMs": 27326,
+  "records": 61,
+  "rows": 18,
+  "uniqueEvidence": 196,
+  "invalid": [],
+  "unlinked": [
+    [
+      "R5000",
+      "acknowledgment or repeated question"
+    ],
+    [
+      "R3693",
+      "acknowledgment or repeated question"
+    ],
+    [
+      "R3703",
+      "acknowledgment or repeated question"
+    ]
+  ],
+  "sourceWords": 3426,
+  "ledger": "# Gaming\nEAC/BattlEye|Valve Proton bridges require developer opt-in; Apex/Halo MCC/New World/Arma3/DayZ/Division2 examples|2023 historical talk summary, not current compatibility|19262-19271\nFortnite|Epic refuses Proton opt-in despite EAC ownership; uses EAC and BattlEye; store rivalry suggested, Linux launcher absent|claims/speculation|19272-19278\nValve|Linux long-term diversification against Microsoft marketplace lockout; immediate financial impact disputed, Steam Deck counterpoint|opinions|19275,19824-19827\nCompatibility leads|AreWeAntiCheatYet/aclist/ProtonDB; VAC supported; Fall Guys/Elden Ring/DBD/Rocket League cited; Elden Ring confirmed June2024; Rust bare mention ambiguous Nov2025|historical reports|19279-19287\nCOD|Ricochet blocks newer COD including zombies for user; EAC activation in Steam/Lutris claimed; MCC single-player achievements unresolved|report/question|19288-19292\n# CAD\nSolidWorks|Freelancer 10000–50000 parts, 15y libraries/macros/add-ins, commercial API tools; CAD open95% time; i9-13900KF/A5000/128GB/2TB SSD+8TB HDD already slows; needs >=95% resources; factory/CNC/piping/ship frames|requirements|21823-21834,21903-21905\nWindows|LTSC used8y but dissatisfaction; stay Windows/IoT/LTSC/debloat suggested; Dassault VM support concern, OP prioritizes performance over support; WSL reverse option queried|opinions|21840-21850\nSeparate devices|12-person engineering firm reports costly Windows-only licenses, Mac alternatives less professional; separate work/personal suggested but OP one PC and file transfer friction; cheap laptop/shared keyboard, offline CAD PC alternatives|reports/proposals|21851-21858,21907,21914-21918\nLooking Glass|Year+ CAD VM zero perceived lag per user; KVM/VMM, ample RAM, motherboard IOMMU separation, 7900XTX host/W7500 guest, high-res dummy plug, Windows guest and Looking Glass; setup details incomplete|individual report|21859-21882\nPassthrough|Single GPU SolidWorks VM near bare-metal claimed except host cores/RAM; separate user six months no issues and similar performance; A5000 guest needs host GPU, 5% loss not measured; OP integrated graphics assumption unverified|reports/questions|21835-21839,21896-21909,21935-21936\nWine|cryinkfly SOLIDWORKS-for-Linux lead, lower overhead potential but imperfect compatibility; OP considers barebones insufficient for macros/add-ins/external apps|assessment|21886-21895\nAlternatives|NX not suitable to OP; Fusion web login issues; Winboat no GPU support Jan2026, small parts used, acceleration planned per commenters; separate SSDs/AtlasOS, Windows server RDP/Synergy, Onshape suggested|reports/proposals|21901,21910-21913,21919-21934,21937\n# Suspend\nThinkPad X1 Nano Gen1|Ubuntu24.04 after unspecified updates drain10%/h; BIOS Linux S3 reduced to1%/h|OP confirmed|17341-17355\nAvailability|Many consumer laptops only S0ix; ThinkPad Z13 counterexample to universal S3; highest available mode suggested|claims|17357-17362,17867\nAcer Swift3|After updates around23.04 drain persists clean install; nvme.noacpi=1 reduces to10–20%/night still worse than before; mem_sleep_default=deep suggested; noacpi may prevent drive low power while active|report/caveat|17363-17371\nKernel|Regression or external driver incompatibility hypothesized; boot previous kernel to test|suggestion|17372-17373,17868-17870\nHibernate|Ubuntu lacks default hibernate/suspend-to-hibernate per commenter; enable hibernate then transition; Debian/Fedora default claimed; Ubuntu discourse lead; sleep distinction queried|claims|17374-17380,17383-17384\nIntel VMD|Asus user reports sleep/awake drain from VMD driver; disabling BIOS VMD uses normal NVMe driver; Windows boot may break, safe-mode reconfiguration needed|report/caution|17385-17388\n# UNLINKED\nR5000|acknowledgment or repeated question\nR3693|acknowledgment or repeated question\nR3703|acknowledgment or repeated question",
+  "limitations": "Source displayed uncompressed, protocol deviation; no independent audit or token count."
+}
