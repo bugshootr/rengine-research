@@ -1,0 +1,1064 @@
+{
+  "schema": "historical-gap-recovery-v1",
+  "rawCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "scope": "Only 131 historical target IDs missing from collected prior extraction outputs; contextual IDs not counted as new targets.",
+  "summary": {
+    "units": 33,
+    "targetRecords": 131,
+    "covered": 113,
+    "excluded": 18,
+    "missing": 0,
+    "overlap": 0,
+    "unknownPointers": 0
+  },
+  "groups": [
+    {
+      "root": "R8239",
+      "theme": "stability",
+      "file": "topic-005.txt",
+      "sha": "71e79d7e4362211d285ee20a55f3eaf9b0a67c28",
+      "lines": [
+        1458,
+        1576
+      ],
+      "units": [
+        {
+          "id": "H-R001",
+          "claim": "Feb2021 Linux Mint community post relays Clement Lefebvre's Feb20 blog call for security updates and avoiding EOL Mint; OP extends to all distros, says stats show some users neglect updates without figures. Blog https://blog.linuxmint.com and DistroTube video https://lbry.tv/@DistroTube#2/many-computer-users-never-run-updates#8 uninspected.",
+          "pointers": [
+            35517,
+            35518,
+            35519,
+            35520,
+            35521,
+            35522,
+            35523,
+            35524,
+            35525,
+            35526,
+            35527,
+            35528,
+            35529
+          ],
+          "targetIds": [
+            "R8239"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R002",
+          "claim": "Ubuntu/Mint background updates claimed; procrastination, intentional delay and fear inherited from disruptive Windows updates or expected breakage proposed. Automatic security updates/daily checks and Ubuntu weekly prompts cited; one user updates daily out of fear of breakage. Dated advice/experience.",
+          "pointers": [
+            35530,
+            35531,
+            35532,
+            35533,
+            35534,
+            35535,
+            35536,
+            35537,
+            35538,
+            35539,
+            35544
+          ],
+          "targetIds": [
+            "R8240",
+            "R8241",
+            "R8242",
+            "R8244"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R003",
+          "claim": "Fedora dnf upgrade or offline-upgrade download/reboot recommended in 2021; apt update refreshes package lists, upgrade installs updates; commenter describes apt-get as automation-oriented, apt as human-readable (qualified recollection). Shell alias for apt update/upgrade, optional boot automation and automatic confirmation suggested; not current validated best practice.",
+          "pointers": [
+            35540,
+            35541,
+            35542,
+            35543,
+            35545,
+            35546,
+            35547,
+            35548,
+            35549,
+            35550,
+            35551,
+            35552
+          ],
+          "targetIds": [
+            "R8243",
+            "R8245",
+            "R8246",
+            "R8247"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R004",
+          "claim": "Arch yay invocation with sudo suggested and corrected: yay should not run with superuser privileges, will request elevation for pacman operations. Original speaker disagrees for convenience; another warns novice may copy it. Dated advice/dispute, not validated commands.",
+          "pointers": [
+            35553,
+            35554,
+            35555,
+            36009
+          ],
+          "targetIds": [
+            "R8248",
+            "R8249",
+            "R8250",
+            "R8366"
+          ],
+          "contextIds": []
+        }
+      ],
+      "none": [
+        [
+          "R8251",
+          "bare why question with missing parent"
+        ]
+      ]
+    },
+    {
+      "root": "R2516",
+      "theme": "adoption",
+      "file": "topic-011.txt",
+      "sha": "68caef004ab7d1e5c98b0238d4e85cdc004019d3",
+      "lines": [
+        361,
+        666
+      ],
+      "units": [
+        {
+          "id": "H-R005",
+          "claim": "July2025 nontechnical Mint novice wiped Windows entirely, expected EXE opening like Windows, spent ~3h unable to follow tutorials/create bootable USB (tools did not detect USB), frustrated and distressed; Etcher did not open by double-click, Wine or archive manager; executable permission suggested, no Etcher success reported. OP subsequently successfully restored Windows.",
+          "pointers": [
+            12051,
+            12052,
+            12053,
+            12054,
+            12055,
+            12056,
+            12057,
+            12058,
+            12059,
+            12104,
+            12105,
+            12165,
+            12166,
+            12167,
+            12168,
+            12169,
+            12170,
+            12252,
+            12253,
+            12254,
+            12258,
+            12259,
+            12260
+          ],
+          "targetIds": [
+            "R2516",
+            "R2518",
+            "R2526",
+            "R2537",
+            "R2539",
+            "R2540"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R006",
+          "claim": "OP's successful return instructions: save offline directions before reboot, backup files, empty USB (8GB minimum/10GB preferred per OP), Windows ISO plus Linux recovery image and Ventoy tar.gz; use hardware-specific boot menu, select ISO and follow installer; optional debloat. OP reports Secure Boot policy blue screen and drive missing in setup, attributes to firmware/security and VMD/AHCI settings; not universal safe fix, changing firmware/storage settings can affect boot/security. Preserve prior recovery/backup constraints. Source mentions linked resources without actual URLs for some links.",
+          "pointers": [
+            12060,
+            12061,
+            12062,
+            12063,
+            12064,
+            12065,
+            12066,
+            12067,
+            12068,
+            12069,
+            12070,
+            12071,
+            12072,
+            12073,
+            12074,
+            12075,
+            12076,
+            12077,
+            12078,
+            12079,
+            12080,
+            12081,
+            12082,
+            12083,
+            12084,
+            12085,
+            12086,
+            12087,
+            12088,
+            12089,
+            12090,
+            12091,
+            12092,
+            12093,
+            12094,
+            12095,
+            12096,
+            12097,
+            12098,
+            12099,
+            12100,
+            12101,
+            12102
+          ],
+          "targetIds": [
+            "R2516"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R007",
+          "claim": "Trial Mint/Debian live USB or VM before installing advised, cross-OS adaptation difficult even for experienced users; learn by failure, ask better questions. Another uses Windows/Linux/Mac daily, advises low-cost separate learning computer, notes exact application may be unavailable even if alternatives exist; preserve Windows key/recoverability.",
+          "pointers": [
+            12106,
+            12107,
+            12108,
+            12109,
+            12110,
+            12111,
+            12112,
+            12154,
+            12155,
+            12156,
+            12157,
+            12158,
+            12159,
+            12160,
+            12161,
+            12162
+          ],
+          "targetIds": [
+            "R2519",
+            "R2524"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R008",
+          "claim": "Several replies explain Windows EXEs not native Linux; Wine/Bottles may run some programs, compatibility incomplete; Linux package managers/app-store workflow recommended, inaccurate blanket 'Linux has no executables' statement should not be repeated as fact. Steam/Proton shortcut suggested for EXE. Advice and generalizations; OP wanted return, not compelled adaptation.",
+          "pointers": [
+            12113,
+            12125,
+            12126,
+            12127,
+            12128,
+            12129,
+            12130,
+            12131,
+            12132,
+            12133,
+            12134,
+            12135,
+            12136,
+            12137,
+            12138,
+            12139,
+            12184,
+            12185,
+            12186,
+            12230,
+            12231,
+            12232,
+            12233,
+            12234,
+            12235,
+            12244
+          ],
+          "targetIds": [
+            "R2520",
+            "R2522",
+            "R2530",
+            "R2533",
+            "R2534"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R009",
+          "claim": "Ventoy recommendation repeated: create bootable USB with Windows ISO, select via boot menu, archive Linux tar.gz and GUI; backup data before formatting. Official Microsoft media guide https://support.microsoft.com/en-us/windows/create-installation-media-for-windows-99a58364-8c02-206f-aa6f-40c3b507420d, Ventoy download https://www.ventoy.net/en/download.html, video https://youtube.com/watch?v=oGPVBR96Md0&pp=0gcJCfwAo7VqN5tD uninspected. Another advises raw ISO write and 16GB USB, correct Windows licensed edition (unverified suitability of raw write); exFAT preference.",
+          "pointers": [
+            12114,
+            12115,
+            12116,
+            12117,
+            12118,
+            12119,
+            12120,
+            12121,
+            12122,
+            12123,
+            12124,
+            12141,
+            12142,
+            12143,
+            12144,
+            12145,
+            12146,
+            12147,
+            12148,
+            12149,
+            12187,
+            12188,
+            12189,
+            12190,
+            12191,
+            12237,
+            12238,
+            12239,
+            12240,
+            12241,
+            12242,
+            12243
+          ],
+          "targetIds": [
+            "R2520",
+            "R2521",
+            "R2522",
+            "R2530",
+            "R2534"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R010",
+          "claim": "Alternative return path: commenter reports Linux tools frequently fail for Windows installer creation, recommends friend's Windows PC 30–45min, Microsoft Media Creation Tool and >=16GB USB, edition choice not borrowed PC settings; custom install deletes partitions (data loss, backup required), claims repeated success. Official downloads https://www.microsoft.com/en-us/software-download/windows11 and https://www.microsoft.com/en-us/software-download/windows10, Microsoft Community custom-install article/screenshot uninspected; not a guarantee.",
+          "pointers": [
+            12192,
+            12193,
+            12194,
+            12195,
+            12196,
+            12197,
+            12198,
+            12199,
+            12200,
+            12201,
+            12202,
+            12203,
+            12204,
+            12205,
+            12206,
+            12207,
+            12208,
+            12209,
+            12210,
+            12211,
+            12212,
+            12213,
+            12214,
+            12215,
+            12216,
+            12217,
+            12218,
+            12219,
+            12220,
+            12221,
+            12222,
+            12223,
+            12224,
+            12225,
+            12226,
+            12227
+          ],
+          "targetIds": [
+            "R2531"
+          ],
+          "contextIds": []
+        }
+      ],
+      "none": [
+        [
+          "R2532",
+          "general acceptance of individual OS choice; no distinct technical result"
+        ]
+      ]
+    },
+    {
+      "root": "R5266",
+      "theme": "coexistence",
+      "file": "topic-011.txt",
+      "sha": "68caef004ab7d1e5c98b0238d4e85cdc004019d3",
+      "lines": [
+        1637,
+        1708
+      ],
+      "units": [
+        {
+          "id": "H-R011",
+          "claim": "Nov2025 Adobe dual-boot user reports using NTFS drives for files shared between Linux and Windows; Linux can access NTFS, Windows does not see Linux drives in their workflow, programs do not operate across OSs. Personal file-sharing report, not universal filesystem guarantee.",
+          "pointers": [
+            22992,
+            22993,
+            22994
+          ],
+          "targetIds": [
+            "R5272"
+          ],
+          "contextIds": []
+        }
+      ],
+      "none": []
+    },
+    {
+      "root": "R3302",
+      "theme": "energy",
+      "file": "topic-017.txt",
+      "sha": "cda9bd36e1736f3b8342fce18d4efdf89b3d2c25",
+      "lines": [
+        843,
+        995
+      ],
+      "units": [
+        {
+          "id": "H-R012",
+          "claim": "Sep2026 prospective mobile development laptop buyer seeks 6–8h moderate Docker/IDE use, already has Razer Blade16 for gaming; considers used M1/M2 (anticipated M3 Asahi) MacBook Pro14 higher RAM vs older ThinkPad X1/T14/T14s mostly 11th–13th gen Intel, expects 4–6h or less, unsure whether macOS only viable. No OP measurements.",
+          "pointers": [
+            15925,
+            15926,
+            15927,
+            15928,
+            15929,
+            15930,
+            15931,
+            15932,
+            15933,
+            15934,
+            15935,
+            15936,
+            15937
+          ],
+          "targetIds": [
+            "R3302"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R013",
+          "claim": "Asahi debate: one commenter claims 3x macOS idle draw and lack of graphics HW acceleration/dedicated encoders/ANE, rejects Apple Silicon purchase for Linux; other reports used M1 MacBook Pro16GB/1TB bought for 350 (currency unspecified), Asahi works well and battery better than other tried laptops despite macOS gap; reply says OP needs >=32GB RAM and light use differs. Dated, conflicting claims not controlled tests.",
+          "pointers": [
+            15938,
+            15945,
+            15946,
+            15947
+          ],
+          "targetIds": [
+            "R3303",
+            "R3305",
+            "R3306"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R014",
+          "claim": "Lenovo E14 Gen7 2025 Intel recommended: fingerprint reader OOTB, 64GB removable DDR5 SO-DIMM, two removable M.2 SSD slots, M.2 Wi-Fi, 16:10 1800p matte panel, $10 full-aluminum option; optional 64Wh battery said capable of 8h standard workday. Another values aluminum over plastic X13/X1C/T14s. Community claim, no verified benchmark.",
+          "pointers": [
+            15939,
+            15940,
+            15941,
+            15942,
+            15943,
+            15944
+          ],
+          "targetIds": [
+            "R3303",
+            "R3304"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R015",
+          "claim": "ThinkPad T480 Power Bridge 24Wh+72Wh, heavy, claimed 15h. Separate 8th-gen-or-newer ThinkPad user reports >8h development; 13th-gen X1 Carbon user 8–9h dev. Another 13th-gen X1C reports ~12h balanced office/browsing/IDE, expensive; Dec4 Arch KDE scx_lavd powersafe, no major quirks except WWAN requiring Lenovo FCC unlock per user, repo https://github.com/twh/wwan-unlock uninspected.",
+          "pointers": [
+            15950,
+            15951,
+            15952,
+            15953,
+            15954,
+            15968,
+            15969,
+            15970,
+            15971,
+            15972,
+            15973,
+            15974,
+            15975,
+            15976,
+            15977,
+            15978
+          ],
+          "targetIds": [
+            "R3309",
+            "R3310",
+            "R3311",
+            "R3319",
+            "R3320",
+            "R3321"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R016",
+          "claim": "Recommendations without controlled results: Framework 13 Pro Intel series3/Panther Lake, X1 Carbon, Kubuntu Focus Ar GEN1 Panther Lake16 (thin/light/screen/webcam/validated Linux claims), System76 Lemur Pro, ThinkPad X9p. Panther Lake efficiency suggested; ARM efficiency questioned, reply claims scarce Linux ARM compatibility and poor battery (generalization).",
+          "pointers": [
+            15948,
+            15949,
+            15955,
+            15956,
+            15957,
+            15958,
+            15959,
+            15960,
+            15961,
+            15962,
+            15963,
+            15964,
+            15965,
+            15966,
+            15967,
+            15979
+          ],
+          "targetIds": [
+            "R3307",
+            "R3308",
+            "R3312",
+            "R3313",
+            "R3314",
+            "R3315",
+            "R3316",
+            "R3317",
+            "R3318",
+            "R3322"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R017",
+          "claim": "Snapdragon X2 ThinkPad T14s Gen7/cheaper Asus Zenbook suggested for battery and performance; Linux compatibility 'should be good' challenged, reply based on quick Gemini check says ASUS Zenbook A16 NPU, IR camera and fan tuning issues remain, not independent verification. Separate 14in OLED ZenBook user reports ~12h development, attributes to mostly black screen.",
+          "pointers": [
+            15980,
+            15981,
+            15982,
+            15983,
+            15984,
+            15985
+          ],
+          "targetIds": [
+            "R3323",
+            "R3324",
+            "R3325",
+            "R3326"
+          ],
+          "contextIds": []
+        }
+      ],
+      "none": []
+    },
+    {
+      "root": "R6086",
+      "theme": "audio",
+      "file": "topic-018.txt",
+      "sha": "12058ea2cb085ced34ee1f749b77be3fe464f7a3",
+      "lines": [
+        940,
+        1084
+      ],
+      "units": [
+        {
+          "id": "H-R018",
+          "claim": "July2025 discussion: user keeps Windows partition only for music production; native Reaper and FL Studio reportedly usable, Windows VST/plugin infrastructure difficult to maintain, varying from useless to usable but annoying. OP returned to Windows due to VST and Ableton limitations, mentions Wine uncertainty. Another suggests reevaluating native video/audio alternatives from fresh workflow; opinion, not equivalence.",
+          "pointers": [
+            26498,
+            26499,
+            26500,
+            26501,
+            26502,
+            26503,
+            26504,
+            26505,
+            26506,
+            26507
+          ],
+          "targetIds": [
+            "R6086",
+            "R6087",
+            "R6088",
+            "R6089"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R019",
+          "claim": "LMMS/soundfonts proposed by commenter not using FL Studio for ~15y, free soundfont lead https://www.deviantart.com/the-filmmusic-group/journal/Free-HQ-Orchestra-Soundfonts-224143947 unread; reply distinguishes LMMS from modern FL Studio, compares to historical Fruity Loops lacking audio recording and many VST support; historical opinion. Another argues current DAWs exceed old studio capabilities and skills matter, not benchmark.",
+          "pointers": [
+            26508,
+            26509,
+            26510,
+            26511,
+            26512,
+            26513,
+            26514,
+            26520,
+            26521,
+            26522,
+            26523,
+            26524,
+            26525,
+            26526
+          ],
+          "targetIds": [
+            "R6090",
+            "R6091",
+            "R6095"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R020",
+          "claim": "Wine VST support disputed: some run, others fail/partial and commenter claims no vendor support; separate user reports Ignite Emissary GUI not displaying, dealbreaker. Professional composer/producer dualboots for work after ~20y trying Linux, reports professional tools and external soundcard drivers/control apps unsuitable in own experience. Another recommends Mac for high-end tools due Wine/Proton tweaking. Another claims Logic/Cubase/Ableton with licensed VST and low latency unavailable; scoped opinions, not universal test.",
+          "pointers": [
+            26515,
+            26516,
+            26517,
+            26518,
+            26519,
+            26527,
+            26528,
+            26529,
+            26530,
+            26531,
+            26532,
+            26541,
+            26542
+          ],
+          "targetIds": [
+            "R6092",
+            "R6093",
+            "R6094",
+            "R6096",
+            "R6097",
+            "R6101"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R021",
+          "claim": "Counterexample audio engineer uses Reaper multitrack recording, occasional MIDI/controller, JACK then PipeWire/JACK; working well for last couple years, earlier rough, credits own learning and improvements. Another reports Reaper decent, uncertain other tools. Bitwig license owner says good. Separate user produces despite thinking not good idea.",
+          "pointers": [
+            26533,
+            26534,
+            26535,
+            26536,
+            26543,
+            26544,
+            26545,
+            26553,
+            26554,
+            26555,
+            26561,
+            26562
+          ],
+          "targetIds": [
+            "R6098",
+            "R6102",
+            "R6106",
+            "R6109"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R022",
+          "claim": "One commenter lists yabridge VST, Reaper via Wine (native Reaper reported by others), ffmpeg/VLC for scoring, Bitwig broken JACK timecode transport, FL via VST/Wine troublesome, Ardour old-school/not free per commenter, hackintosh suggested by another; attributed statements, no version or general validation. Browser Soundtrap (spelled Spundtrap) suggested.",
+          "pointers": [
+            26547,
+            26548,
+            26549,
+            26550,
+            26551,
+            26552,
+            26563
+          ],
+          "targetIds": [
+            "R6104",
+            "R6105",
+            "R6110"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R023",
+          "claim": "Community resource leads: freepats software list https://github.com/freepats/documentation/wiki/Free-software-programs, r/linuxaudio, Ubuntu Studio https://ubuntustudio.org/, Wes guide https://www.youtube.com/watch?v=idcGxMFwvv8, uninspected.",
+          "pointers": [
+            26537,
+            26538,
+            26546,
+            26556,
+            26557,
+            26558,
+            26559,
+            26560
+          ],
+          "targetIds": [
+            "R6099",
+            "R6103",
+            "R6107",
+            "R6108"
+          ],
+          "contextIds": []
+        }
+      ],
+      "none": [
+        [
+          "R6100",
+          "thanks and intent to get synth, no concrete result"
+        ]
+      ]
+    },
+    {
+      "root": "R6320",
+      "theme": "audio",
+      "file": "topic-026.txt",
+      "sha": "a5b9c4be68c63fbbce170c95c3f2f7f6a81c3053",
+      "lines": [
+        876,
+        1029
+      ],
+      "units": [
+        {
+          "id": "H-R024",
+          "claim": "Jun2024 Linux user researching guitar/vocal interface for small projects, shortlisted Scarlett 2i2 based on features and functional-mode compatibility assumption; positive reply reports 4th-gen support merged kernel6.8, Geoffrey Bennett's prior gen2/3 development and fundraiser for gen4, Focusrite equipment and engineering support claimed; OP more inclined to support vendor. Article https://news.itsfoss.com/focusrite-linux/ uninspected.",
+          "pointers": [
+            27764,
+            27765,
+            27766,
+            27767,
+            27768,
+            27769,
+            27770,
+            27771,
+            27772,
+            27773,
+            27774,
+            27775,
+            27776,
+            27777,
+            27778,
+            27779,
+            27780,
+            27781,
+            27782
+          ],
+          "targetIds": [
+            "R6320",
+            "R6321",
+            "R6322"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R025",
+          "claim": "Scarlett 2i2 user reports years across distros/DAWs/Raspberry Pi; other with Bitwig OOTB. Separate friend's 2i2 required pw-metadata forced clock44100 to avoid bad sound, while UMC404HD worked at supported rates. Solo gen3 OOTB general use, Rocksmith Proton/Wine needed tinkering particularly NixOS. 2i4 Ubuntu/Manjaro/PopOS fine except recurring USB-B cable trouble with two cables, X1 ThinkPad suspected, cause unknown.",
+          "pointers": [
+            27787,
+            27788,
+            27795,
+            27796,
+            27807,
+            27808,
+            27809,
+            27819,
+            27820,
+            27821,
+            27822,
+            27823,
+            27824,
+            27825
+          ],
+          "targetIds": [
+            "R6326",
+            "R6330",
+            "R6336",
+            "R6339",
+            "R6340"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R026",
+          "claim": "MOTU Ultralight (spelling as source) reported works flawlessly; M4 worked with updated PipeWire after frustrating early problems, user would have chosen Scarlett. UMC1820 and X32 Rack Ubuntu/Reaper no problems; UMC202HD basic satisfactory; UMC404HD Fedora40 flawless; another UMC404HD user recommends UMC202HD/204HD as 2i2-class (prediction not same device test).",
+          "pointers": [
+            27786,
+            27789,
+            27790,
+            27791,
+            27794,
+            27797,
+            27798,
+            27799,
+            27830
+          ],
+          "targetIds": [
+            "R6325",
+            "R6327",
+            "R6329",
+            "R6331",
+            "R6332",
+            "R6343"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R027",
+          "claim": "Other reported working interfaces: Sterling H224 OOTB, Digidesign Mbox3, SSL2 Ubuntu20/22, UAD Volt series OOTB, Lexicon Alpha and Mbox2 (normal Mbox2 MIDI). RME blanket all-hardware Linux design assertion explicitly withdrawn; internal interface drivers said available since 2000s; https://www.rme-usa.com/external-cards.html unread.",
+          "pointers": [
+            27800,
+            27801,
+            27802,
+            27803,
+            27804,
+            27805,
+            27806,
+            27818,
+            27826,
+            27831,
+            27832,
+            27833
+          ],
+          "targetIds": [
+            "R6333",
+            "R6334",
+            "R6335",
+            "R6338",
+            "R6341",
+            "R6344"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R028",
+          "claim": "Audient EVO4 user no hassle except unavailable native loopback (PipeWire/JACK alternative), firmware Windows or perhaps Mac; Novation web config works for speaker; PreSonus class compliant/Studio One Linux suggested but Scarlett-equivalent support unknown; price/needs selected EVO4; considering MOTU/Keith McMillen K-Mix uncertain, hearsay Behringer support concerns.",
+          "pointers": [
+            27810,
+            27811,
+            27812,
+            27813,
+            27814,
+            27815,
+            27816,
+            27817
+          ],
+          "targetIds": [
+            "R6337"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R029",
+          "claim": "Tascam Model12 used, mixer and multitrack recording, overkill for few inputs; class compliance and avoidance of required non-browser software recommended. Tested-interface/round-trip latency list https://interfacinglinux.com/linux-compatible-audio-interfaces/ and Unfa 2i2 review https://youtu.be/5zFA5piXf8Q?si=KFKXSd9J729v4xQs uninspected.",
+          "pointers": [
+            27783,
+            27784,
+            27792,
+            27793,
+            27827,
+            27828,
+            27829
+          ],
+          "targetIds": [
+            "R6323",
+            "R6328",
+            "R6342"
+          ],
+          "contextIds": []
+        }
+      ],
+      "none": [
+        [
+          "R6324",
+          "generic thanks"
+        ]
+      ]
+    },
+    {
+      "root": "R2292",
+      "theme": "ergonomics",
+      "file": "topic-031.txt",
+      "sha": "0090ed5501e254f48ed30d9ce51adc88aa5747fb",
+      "lines": [
+        256,
+        427
+      ],
+      "units": [
+        {
+          "id": "H-R030",
+          "claim": "Nov2025 Mint switch after repeated previous attempts/returns to Windows; OP describes smooth initial desktop customization, acknowledges time needed to learn commands and intends to work with Linux; one-day claim not long-term success, gallery https://www.reddit.com/gallery/1p2s8i9 uninspected.",
+          "pointers": [
+            11187,
+            11188,
+            11189,
+            11190,
+            11191,
+            11200,
+            11201,
+            11202,
+            11214,
+            11215,
+            11216,
+            11217,
+            11218,
+            11219
+          ],
+          "targetIds": [
+            "R2292",
+            "R2294",
+            "R2300",
+            "R2301"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R031",
+          "claim": "Desktop customization advice: hot corners for overview/virtual desktops, screenshot shortcuts/clipboard, xkill in context menu/corner, Firefox web apps for streaming; OP wallpaper lead https://motionbgs.com/nier-automata-of-the-moonlit-blossoms, reports htop Shift+C, unimatrix, tty clock, cavasik from GitHub, Hidamari live wallpaper, Cinnamenu. Another uses Hidamari on Mint Cinnamon i7 ThinkPad E560. Links/gallery uninspected.",
+          "pointers": [
+            11192,
+            11193,
+            11194,
+            11195,
+            11196,
+            11197,
+            11198,
+            11199,
+            11205,
+            11206,
+            11207,
+            11208,
+            11209,
+            11210,
+            11211,
+            11236
+          ],
+          "targetIds": [
+            "R2293",
+            "R2296",
+            "R2297",
+            "R2307"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R032",
+          "claim": "Longtime 30+y Linux user recommends manuals/search, ArchWiki, CLI and explains file abstraction (broad claim, not exhaustive); learning curve variable and community questions encouraged. Another advises experimenting and learning.",
+          "pointers": [
+            11220,
+            11221,
+            11222,
+            11223,
+            11224,
+            11225,
+            11226,
+            11227,
+            11228,
+            11229,
+            11239
+          ],
+          "targetIds": [
+            "R2302",
+            "R2309"
+          ],
+          "contextIds": []
+        },
+        {
+          "id": "H-R033",
+          "claim": "Separate user tried switching previous week, gaming poor on less-powerful PC reliant on frame generation, Mint perceived not optimized; no hardware model, game or benchmark.",
+          "pointers": [
+            11246,
+            11247
+          ],
+          "targetIds": [
+            "R2313"
+          ],
+          "contextIds": []
+        }
+      ],
+      "none": [
+        [
+          "R2295",
+          "praise/wallpaper request; actual link captured R2296"
+        ],
+        [
+          "R2298",
+          "anime wallpaper joke"
+        ],
+        [
+          "R2299",
+          "joke response"
+        ],
+        [
+          "R2303",
+          "welcome"
+        ],
+        [
+          "R2304",
+          "welcome"
+        ],
+        [
+          "R2305",
+          "generic praise"
+        ],
+        [
+          "R2306",
+          "app question answered by R2307"
+        ],
+        [
+          "R2308",
+          "welcome/hope"
+        ],
+        [
+          "R2310",
+          "welcome"
+        ],
+        [
+          "R2311",
+          "wallpaper question already addressed"
+        ],
+        [
+          "R2312",
+          "generic praise/question"
+        ],
+        [
+          "R2314",
+          "generic reaction"
+        ],
+        [
+          "R2315",
+          "subjective desktop appearance without distinct setup"
+        ],
+        [
+          "R2316",
+          "generic reaction"
+        ]
+      ]
+    }
+  ],
+  "missingAfter": [],
+  "overlap": [],
+  "unknown": [],
+  "limitations": [
+    "Manual one-pass extraction from exact frozen thread text reviewed in preceding turn; no independent semantic audit.",
+    "External assets and links uninspected.",
+    "Some historical target evidence could exist in previously uncollected artifacts; no claim that earlier extraction necessarily omitted it."
+  ]
+}
