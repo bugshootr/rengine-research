@@ -1,0 +1,275 @@
+{
+  "claims": [
+    [
+      "iRacing dual boot exclusiv, eliminare Windows condiționată de suport Linux",
+      [
+        19012,
+        19013,
+        19014
+      ]
+    ],
+    [
+      "Reboot întrerupe activități; utilizatori abandonează jocurile incompatibile chiar cu dual boot",
+      [
+        19020,
+        19021,
+        19022,
+        19023,
+        19039,
+        19040,
+        19041,
+        19049,
+        19050,
+        19051,
+        19078,
+        19079
+      ]
+    ],
+    [
+      "Consolă alternativă; Overwatch/Marvel Rivals funcționale pentru respondent",
+      [
+        19024,
+        19025,
+        19054,
+        19055
+      ]
+    ],
+    [
+      "Refuz anti-cheat kernel din motive privacy/securitate, acuzații spyware neverificate",
+      [
+        19026,
+        19027,
+        19028,
+        19048,
+        19075,
+        19076,
+        19077,
+        20466,
+        20467
+      ]
+    ],
+    [
+      "VM detectabilă/blocată conform respondentului; dual boot preferat GPU passthrough VM, doar 2–3 jocuri rămase; Apex exemplu istoric",
+      [
+        19032,
+        19033,
+        19069,
+        19070,
+        19071
+      ]
+    ],
+    [
+      "EAC/BattlEye Proton depind de activarea dezvoltatorului; verificare AWACY, ProtonDB, aclist; prag Gold preferință personală; liste istorice",
+      [
+        19031,
+        19038,
+        19043,
+        19264,
+        19265,
+        19266,
+        19267,
+        19268,
+        19269,
+        19279,
+        19281,
+        19282,
+        19743,
+        19744
+      ]
+    ],
+    [
+      "Fortnite incompatibil raportat, EAC și BattlEye; motive comerciale speculative",
+      [
+        19272,
+        19273,
+        19277,
+        19278
+      ]
+    ],
+    [
+      "Elden Ring funcțional; CoD recent inclusiv Zombies problematic; MCC achievements întrebare nerezolvată; alte titluri doar menționate",
+      [
+        19284,
+        19285,
+        19286,
+        19287,
+        19290,
+        19292
+      ]
+    ],
+    [
+      "GZW Debian elimină crash la intrarea în case de lemn avut pe Windows; alt utilizator descoperă ProtonDB după 3 ani Linux și percepe performanță superioară",
+      [
+        20427,
+        20428,
+        20429,
+        20430,
+        20445,
+        20446,
+        20447,
+        20448
+      ]
+    ],
+    [
+      "GZW SteamOS verificare fișiere la fiecare sesiune; două cache modificate, nu neapărat dispărute; read-only chmod444 propus, repetat după update, neconfirmat oficial",
+      [
+        20443,
+        20444,
+        20449,
+        20451,
+        20452,
+        20453,
+        20454,
+        20455,
+        20456,
+        20457,
+        20458,
+        20459
+      ]
+    ],
+    [
+      "GZW Debian/Arch/Bazzite/Fedora relatări funcționare/temeri anti-cheat; dev vlog fix EAC raportat, suport oficial absent conform comentatorului",
+      [
+        20430,
+        20433,
+        20438,
+        20439,
+        20442,
+        20472,
+        20473,
+        20474,
+        20475,
+        20476,
+        20478,
+        20479,
+        20480
+      ]
+    ],
+    [
+      "Bibliotecă diversă împiedică migrarea; Battlefield/Wardogs/Gaea/modding Arma mențin dual boot",
+      [
+        20461,
+        20462,
+        20463,
+        20468,
+        20469,
+        20470,
+        20471
+      ]
+    ],
+    [
+      "GTA V single-player funcțional, online incompatibil; BattlEye toggle launcher raportat; servere neoficiale neconfirmate",
+      [
+        18427,
+        18429,
+        18432,
+        18433,
+        18435,
+        18439,
+        18440,
+        18441,
+        18442,
+        18443,
+        18444,
+        18445,
+        18446
+      ]
+    ],
+    [
+      "Brawlhalla Ubuntu ranked EAC blocat și lag; Steam Flatpak rezolvă funcționarea; runtime EAC/alt Proton sugerate, cauza lag incertă",
+      [
+        19736,
+        19737,
+        19739,
+        19747,
+        19748,
+        19749,
+        19750,
+        19751
+      ]
+    ],
+    [
+      "Brawlhalla ranked funcțional pentru altul, ptrace_scope 1 vs 2 sugerat (reduce restricția); kernel6.8.1 Proton Experimental majoritatea jocurilor EAC funcționale, unul eșuat",
+      [
+        19753,
+        19754,
+        19755,
+        19756,
+        19757,
+        19758,
+        19759
+      ]
+    ],
+    [
+      "For Honor Steam Deck 90FPS portabilitate, restricția reduce jocul; Bazzite breach funcțional anterior; prevalența cheating/eficiența interdicției disputate fără date",
+      [
+        20484,
+        20485,
+        20486,
+        20487,
+        20490,
+        20491,
+        20495,
+        20498,
+        20872,
+        20500,
+        20501,
+        20507,
+        20508,
+        20509,
+        20873,
+        20874
+      ]
+    ],
+    [
+      "Forza Motorsport nefuncțional menționat, Horizon4/5 funcționale dar friends list/cross-platform limitate raportat",
+      [
+        20567,
+        20569,
+        20570
+      ]
+    ],
+    [
+      "Jocuri japoneze vechi .NET/Mono biblioteci lipsă; UWP Minecraft Bedrock problematic, Android launcher sugerat; afirmații tehnice neverificate",
+      [
+        20576,
+        20577,
+        20579,
+        20580,
+        20581,
+        20582
+      ]
+    ],
+    [
+      "Max Payne/Fallout3/NV limitare60FPS, patchuri/Proton/Lutris/Heroic, limitări și Windows; EA/Bnet/Ubisoft launcher regresii și remedieri rapide raportate",
+      [
+        20584,
+        20585,
+        20586,
+        20587,
+        20588,
+        20589,
+        20590
+      ]
+    ],
+    [
+      "Fallout NV GOG/Witcher II Bazzite/CachyOS eșec șase luni; ghid 20min CLI prea dificil; alt respondent NV funcțional indiferent distro",
+      [
+        20591,
+        20592,
+        20593,
+        20594,
+        20595,
+        20596,
+        20597,
+        20598
+      ]
+    ]
+  ],
+  "records": 117,
+  "source": "pilot-07-direct-batch.json",
+  "mode": "Instant reported by user; not independently verified",
+  "elapsedMs": 20972,
+  "scope": "raw fetch through draft generation; excludes subsequent validation and commit",
+  "limitations": "same assistant previously exposed to baseline; no independent recall assessment"
+}
