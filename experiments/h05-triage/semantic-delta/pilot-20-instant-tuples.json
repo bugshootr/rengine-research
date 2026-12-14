@@ -1,0 +1,357 @@
+{
+  "rows": [
+    [
+      "FIDO2 bio key",
+      "pam_u2f",
+      "compact alternative; on-device fingerprint; U2F PAM; online accounts; optional PIN",
+      "Ubuntu uncertain, Debian inferred; security guarantees unverified",
+      [
+        31322,
+        31323,
+        31324,
+        31325,
+        31326,
+        31327,
+        31329,
+        31330,
+        31336,
+        31337,
+        31369,
+        31370,
+        31371,
+        31385,
+        31386
+      ]
+    ],
+    [
+      "Biometrics",
+      "auth",
+      "non-revocable, exposed physically; combine possession/knowledge",
+      "security/convenience tradeoff",
+      [
+        31331,
+        31332,
+        31333,
+        31335,
+        31343,
+        31344,
+        31345,
+        31346,
+        31348,
+        31349
+      ]
+    ],
+    [
+      "Biometrics",
+      "TPM",
+      "secondary secret, strict 1–2 retry lockout, full password fallback",
+      "proposal; no known FOSS implementation; physical threat model",
+      [
+        31351,
+        31352,
+        31354,
+        31355,
+        31357,
+        31358,
+        31359
+      ]
+    ],
+    [
+      "Fingerprint",
+      "Fedora GNOME",
+      "login/sudo/pkexec work; keyring still asks password",
+      "Ubuntu later prompts possibly misconfigured; passwordless keyring less secure; Bitwarden/browser keyring alternative",
+      [
+        31360,
+        31361,
+        31362,
+        31363,
+        31364,
+        31365,
+        31366,
+        31367,
+        31368
+      ]
+    ],
+    [
+      "Synaptics 06cb:00dc",
+      "REA-FS",
+      "unsupported sensor reverse engineered with Gemini/GPT + manual fixes <1 day",
+      "reported; code/security unverified",
+      [
+        31372,
+        31374,
+        31375,
+        31376,
+        31377,
+        31378
+      ]
+    ],
+    [
+      "DigitalPersona 05ba:000a",
+      "Linux/Windows",
+      "login/sudo work; Windows manual driver",
+      "shared with family/friends",
+      [
+        31387,
+        31388,
+        31389,
+        31390
+      ]
+    ],
+    [
+      "ThinkPad T14",
+      "Gen unspecified/Gen7",
+      "OOTB vs intermittent recognition/password fallback",
+      "different users",
+      [
+        31391,
+        31392,
+        31393,
+        31394
+      ]
+    ],
+    [
+      "fprintd",
+      "Void/i3wm/X11/PAM",
+      "sudo/su success; i3lock password prompt then fingerprint",
+      "UI limitation suggested; Ubuntu/GNOME guide unsuitable; dotfiles/config evidence",
+      [
+        32580,
+        32581,
+        32589,
+        32590,
+        32591,
+        32592,
+        32593,
+        32594,
+        32595,
+        32597,
+        32600,
+        32601,
+        32602,
+        32603,
+        32815,
+        32816,
+        32818
+      ]
+    ],
+    [
+      "sudo",
+      "NOPASSWD",
+      "convenience vs escalation/persistence/lateral movement/mistakes",
+      "author rejects; dissent prioritizes documents; incremental backups",
+      [
+        32583,
+        32584,
+        32585,
+        32586,
+        32587,
+        32588,
+        32811,
+        32812,
+        32814,
+        32589
+      ]
+    ],
+    [
+      "LG Gram Elan",
+      "Fedora45/Omarchy",
+      "unsupported; Python libfprint ID patch lib→lib64; works separate NVMe",
+      "driver equivalence inferred",
+      [
+        32754,
+        32755,
+        32756,
+        32757,
+        32758,
+        32759
+      ]
+    ],
+    [
+      "LG Gram Elan",
+      "Bazzite→Ultramarine",
+      "Bazzite script fails; update persistence unresolved; Ultramarine works; retains Flathub",
+      "gaming RPM/Flatpak undecided",
+      [
+        32753,
+        32760,
+        32761,
+        32762,
+        32763,
+        32764,
+        32765,
+        32766
+      ]
+    ],
+    [
+      "Elan",
+      "elanmoc2 community script",
+      "sensor ID injection; Bazzite failure vs Fedora45 KDE success",
+      "repo age insufficient explanation; upstream bug/PR suggested",
+      [
+        32768,
+        32769,
+        32770,
+        32771,
+        32773,
+        32774,
+        32827,
+        32775
+      ]
+    ],
+    [
+      "Fingerprint",
+      "Dell/Fedora KDE",
+      "Vostro14 age4 supported; some XPS reportedly unsupported; Fedora KDE works",
+      "Inspiron14 unresolved; driver/model/DE matter",
+      [
+        32163,
+        32164,
+        32165,
+        32167,
+        32171,
+        32172,
+        32173,
+        32174,
+        32175,
+        31065,
+        31074,
+        31075
+      ]
+    ],
+    [
+      "Asus laptop",
+      "Ubuntu→Arch + Asus Linux",
+      "all features working; Ubuntu bass through tweeters",
+      "damage risk alleged",
+      [
+        32168,
+        32169,
+        32170
+      ]
+    ],
+    [
+      "ThinkPenguin TPE-F4500",
+      "Fedora44/Ubuntu26.04",
+      "OOTB after cheap readers failed",
+      "reported",
+      [
+        31076,
+        31077,
+        31078
+      ]
+    ],
+    [
+      "USB readers",
+      "HID/unknown",
+      "capacitive perceived more consistent; other reader works no faster than password",
+      "subjective; dated-looking documentation uncertainty",
+      [
+        31079,
+        31080,
+        31081,
+        31085,
+        31266
+      ]
+    ],
+    [
+      "Fusion",
+      "hobby parametric CAD",
+      "migration blocker; sketch/model/dimensions; single-app dual boot unwanted; Wine unstable hearsay",
+      "web subscription compromise; another user dual boots",
+      [
+        23036,
+        23037,
+        23038,
+        23039,
+        23040,
+        23041,
+        23042,
+        23043,
+        23044,
+        23045,
+        23050
+      ]
+    ],
+    [
+      "FreeCAD",
+      "parametric",
+      "moderate work sufficient; rough UI; timeline/early-edit regeneration concerns",
+      "opinions; technical verification needed",
+      [
+        23046,
+        23047,
+        23056,
+        23057,
+        23058,
+        23067,
+        23068,
+        23069,
+        23070,
+        23081
+      ]
+    ],
+    [
+      "CAD alternatives",
+      "SolveSpace/LibreCAD/OpenSCAD/Blender",
+      "short extrusion test SolveSpace; other user untested; LibreCAD 2D; OpenSCAD constraints/parameterization concerns; Blender wrong workflow",
+      "technical claims unverified",
+      [
+        23048,
+        23049,
+        23050,
+        23059,
+        23060,
+        23080
+      ]
+    ],
+    [
+      "Onshape",
+      "web",
+      "3D print models; most Fusion features + plugins per user",
+      "subscription compromise",
+      [
+        23040,
+        23083,
+        23084,
+        23085,
+        23086
+      ]
+    ],
+    [
+      "CAD",
+      "WinBoat/VM/Wine",
+      "suggested; Fusion native Linux history uncertain; Varicad/Plasticity/BricsCADShape leads",
+      "untested; ItsFOSS list",
+      [
+        23053,
+        23062,
+        23063,
+        23064,
+        23065,
+        23066,
+        23078,
+        23079,
+        23087,
+        23088
+      ]
+    ]
+  ],
+  "records": 85,
+  "source": "source-pack/batches/topic-032.txt",
+  "threads": [
+    "R7180",
+    "R7506",
+    "R7571",
+    "R7389",
+    "R7108",
+    "R5292"
+  ],
+  "elapsedMs": 22529,
+  "baselineMs": 42760,
+  "invalid": [],
+  "missing": [],
+  "fullMinutes": 37.09775333333334,
+  "limitations": "User-reported Instant; replay with previous output visible; no independent semantic audit; source fetch through structural validation, excludes commit."
+}
