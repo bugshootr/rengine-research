@@ -1,0 +1,1623 @@
+{
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "status": "non-destructive consolidation and audit scheduling pilot",
+  "summary": {
+    "rows": 125,
+    "routed": 125,
+    "memberships": 375,
+    "manualReview": 1,
+    "atoms": 18,
+    "crossPackAtoms": 13,
+    "crossPackEvidenceLinks": 28,
+    "pointerLinks": 109,
+    "originalRowsRemoved": 0
+  },
+  "atoms": [
+    {
+      "id": "A01",
+      "claim": "Fedora follows a roughly six-month release cadence.",
+      "scope": "Release cadence, not mandatory upgrade frequency or support window.",
+      "evidence": [
+        {
+          "row": "P001:003",
+          "p": [
+            33972
+          ],
+          "kind": "maintainer statement",
+          "resultBlob": "720c156993d5a857612e94a598d2e4322ee8d4b8"
+        },
+        {
+          "row": "P003:035",
+          "p": [
+            12934
+          ],
+          "kind": "commenter statement",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "claim": "Fedora users may skip one release and upgrade approximately annually.",
+      "scope": "Reported advice with official-documentation link; actual policy not independently fetched.",
+      "evidence": [
+        {
+          "row": "P003:035",
+          "p": [
+            12939,
+            12940,
+            13613,
+            13614
+          ],
+          "kind": "advice/link",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "claim": "BricsCAD is a commercial CAD option for Linux.",
+      "scope": "Availability report; no comprehensive feature parity assertion.",
+      "evidence": [
+        {
+          "row": "P003:022",
+          "p": [
+            22821,
+            22841,
+            22865
+          ],
+          "kind": "user report",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P005:009",
+          "p": [
+            21094,
+            21121,
+            22615
+          ],
+          "kind": "recommendations",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "claim": "BricsCAD is reported to cover ordinary AutoCAD 2D/3D needs for some users.",
+      "scope": "Workload-specific experiences and opinions; does not establish Civil3D/Revit parity.",
+      "evidence": [
+        {
+          "row": "P003:022",
+          "p": [
+            22821,
+            22833,
+            22834,
+            22840
+          ],
+          "kind": "report",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P005:009",
+          "p": [
+            21135,
+            21136
+          ],
+          "kind": "firsthand",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "claim": "A BricsCAD user cites native DWG support, familiar GUI/command line, configurable aliases, similar SDK and lower cost.",
+      "scope": "Compatibility/cost claims reported, not verified against vendor documentation.",
+      "evidence": [
+        {
+          "row": "P003:022",
+          "p": [
+            22833,
+            22834,
+            22835,
+            22836,
+            22837,
+            22838
+          ],
+          "kind": "report",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "claim": "Another BricsCAD user values a one-time lifetime license but says BIM is far below Revit; a trial user installed through a modified AUR package after finding Debian/Fedora packages.",
+      "scope": "Separate users and licensing/deployment details; no extrapolation to all projects.",
+      "evidence": [
+        {
+          "row": "P005:009",
+          "p": [
+            21137,
+            21138,
+            21139,
+            21140,
+            21142,
+            21143,
+            21144,
+            21145
+          ],
+          "kind": "firsthand reports",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "claim": "AutoCAD and SolidWorks are reported as Windows-dependent for professional workflows, with no acceptable Linux compatibility-layer execution claimed in one December 2025 comment.",
+      "scope": "Distinguish native absence from Wine performance; other Autodesk products including Maya have Linux support; current status unverified.",
+      "evidence": [
+        {
+          "row": "P003:018",
+          "p": [
+            22794,
+            22795,
+            22796,
+            22797
+          ],
+          "kind": "claim",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P005:017",
+          "p": [
+            22598,
+            22599
+          ],
+          "kind": "claim",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "claim": "Some Autodesk products, notably Maya, are available on Linux.",
+      "scope": "VFX worker's experience and separate commenter; not evidence AutoCAD is native.",
+      "evidence": [
+        {
+          "row": "P003:018",
+          "p": [
+            22807,
+            22808
+          ],
+          "kind": "firsthand/correction",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P005:004",
+          "p": [
+            21349
+          ],
+          "kind": "claim",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "claim": "Windows VM, dual boot or separate Windows/Linux computers can preserve access to required Windows software.",
+      "scope": "Practical options, not guaranteed compatibility; resource, support and workflow limitations remain.",
+      "evidence": [
+        {
+          "row": "P003:016",
+          "p": [
+            22786,
+            22787,
+            22799,
+            22800,
+            22801
+          ],
+          "kind": "advice/report",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P003:025",
+          "p": [
+            22816
+          ],
+          "kind": "advice",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P005:017",
+          "p": [
+            22600,
+            22601,
+            22602,
+            22603
+          ],
+          "kind": "advice",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "claim": "A commenter reports two decades using Windows and Linux side by side on separate computers.",
+      "scope": "Two very similar reports may refer to the same person; do not count as independent until identity/provenance checked.",
+      "evidence": [
+        {
+          "row": "P003:017",
+          "p": [
+            22799,
+            22800,
+            22801
+          ],
+          "kind": "firsthand",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P005:017",
+          "p": [
+            22604
+          ],
+          "kind": "firsthand",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "claim": "Professional MCAD porting is perceived as costly due to platform-specific APIs, libraries and maintenance, with uncertain market return.",
+      "scope": "Hypotheses and OP summary, not measured port cost or confirmed vendor motive.",
+      "evidence": [
+        {
+          "row": "P003:020",
+          "p": [
+            22803,
+            22830,
+            22831,
+            24092,
+            24095
+          ],
+          "kind": "speculation",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P005:003",
+          "p": [
+            21274,
+            21275,
+            21276,
+            21278,
+            21279,
+            21280,
+            21281,
+            21282
+          ],
+          "kind": "OP summary",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "claim": "Linux distribution fragmentation is cited as an obstacle for proprietary CAD support.",
+      "scope": "Commenters' proposed explanation; not proof it determines vendor decisions.",
+      "evidence": [
+        {
+          "row": "P003:020",
+          "p": [
+            24100,
+            24101
+          ],
+          "kind": "speculation",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P005:004",
+          "p": [
+            21343,
+            21344,
+            21345,
+            21348
+          ],
+          "kind": "opinion",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A13",
+      "claim": "Several established CAD products originated on Unix workstations before widespread Windows use.",
+      "scope": "Historical recollection; precise product/version chronology not verified.",
+      "evidence": [
+        {
+          "row": "P003:021",
+          "p": [
+            22832,
+            22851,
+            22852
+          ],
+          "kind": "historical reports",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P005:005",
+          "p": [
+            21100,
+            21101,
+            21102,
+            21103,
+            21104
+          ],
+          "kind": "historical account",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A14",
+      "claim": "Linux is reported to support serious chip-design workflows, including Cadence products.",
+      "scope": "EDA/IC design differs from mechanical CAD; no quantified market-share claim.",
+      "evidence": [
+        {
+          "row": "P003:015",
+          "p": [
+            22779,
+            22780
+          ],
+          "kind": "claim",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P005:006",
+          "p": [
+            21059,
+            21060,
+            21065
+          ],
+          "kind": "firsthand",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "claim": "A chip-design practitioner reports four decades of Unix/Linux use, legacy C shell, Synopsys/Cadence/Mentor Siemens and dependence on X11 remote display, with Wayland transition concerns.",
+      "scope": "Specific practitioner experience, distinct from general Linux EDA availability.",
+      "evidence": [
+        {
+          "row": "P005:006",
+          "p": [
+            21061,
+            21062,
+            21063,
+            21064,
+            21065,
+            21066,
+            21067
+          ],
+          "kind": "firsthand",
+          "resultBlob": "02118fba71528acaf129dc00217c80bb5f15dc87"
+        }
+      ]
+    },
+    {
+      "id": "A16",
+      "claim": "Windows VMs may be detected by game anti-cheat and players can be denied access or risk bans.",
+      "scope": "Game/publisher dependent; not a claim that every VM or Linux game is blocked.",
+      "evidence": [
+        {
+          "row": "P003:030",
+          "p": [
+            24066,
+            24067
+          ],
+          "kind": "claim",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        },
+        {
+          "row": "P010:001",
+          "p": [
+            20249,
+            20250
+          ],
+          "kind": "explanation",
+          "resultBlob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+        },
+        {
+          "row": "P010:002",
+          "p": [
+            20224,
+            20225,
+            20226
+          ],
+          "kind": "firsthand",
+          "resultBlob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+        }
+      ]
+    },
+    {
+      "id": "A17",
+      "claim": "One PUBG user reports Easy Anti-Cheat kicked their Windows 10 LTSC VFIO VM; another P003 author notes some noncompetitive games also fail on Linux.",
+      "scope": "Distinct reported constraints; no current publisher policy verification; no circumvention instructions.",
+      "evidence": [
+        {
+          "row": "P010:002",
+          "p": [
+            20224,
+            20225,
+            20226
+          ],
+          "kind": "firsthand",
+          "resultBlob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+        },
+        {
+          "row": "P003:030",
+          "p": [
+            24072
+          ],
+          "kind": "counterexample",
+          "resultBlob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132"
+        }
+      ]
+    },
+    {
+      "id": "A18",
+      "claim": "Wine/Proton/Bottles lack a full Windows kernel, unlike a Windows VM; full VM adds resource overhead and Windows licensing requirements according to commenter.",
+      "scope": "Architectural explanation separate from empirical game compatibility.",
+      "evidence": [
+        {
+          "row": "P010:001",
+          "p": [
+            20246,
+            20247,
+            20248,
+            20249
+          ],
+          "kind": "technical explanation",
+          "resultBlob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b"
+        }
+      ]
+    }
+  ],
+  "routed": [
+    {
+      "id": "P001:001",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "privacy-security",
+        "gaming",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P001:002",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release"
+      ]
+    },
+    {
+      "id": "P001:003",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release"
+      ]
+    },
+    {
+      "id": "P001:004",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "hardware-multimedia",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P001:005",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "gaming",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P001:006",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P001:007",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "privacy-security",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P001:008",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P001:009",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "privacy-security",
+        "professional-cad",
+        "gaming",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P001:010",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "privacy-security",
+        "professional-cad"
+      ]
+    },
+    {
+      "id": "P001:011",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "privacy-security",
+        "professional-cad",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P001:012",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "privacy-security",
+        "professional-cad"
+      ]
+    },
+    {
+      "id": "P001:013",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "privacy-security",
+        "professional-cad"
+      ]
+    },
+    {
+      "id": "P001:014",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P001:015",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "release",
+        "gaming",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P001:016",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "virtualization",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P001:017",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "virtualization",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P001:018",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P001:019",
+      "blob": "720c156993d5a857612e94a598d2e4322ee8d4b8",
+      "topics": [
+        "privacy-security"
+      ]
+    },
+    {
+      "id": "P002:001",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "release",
+        "virtualization",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P002:002",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P002:003",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "release",
+        "professional-cad",
+        "virtualization",
+        "hardware-multimedia",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P002:004",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "release",
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P002:005",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "release",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P002:006",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "release",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P002:007",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P002:008",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P002:009",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "privacy-security",
+        "virtualization",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P002:010",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "manual-review"
+      ]
+    },
+    {
+      "id": "P002:011",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "release"
+      ]
+    },
+    {
+      "id": "P002:012",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P002:013",
+      "blob": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+      "topics": [
+        "release",
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:001",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "privacy-security",
+        "gaming",
+        "hardware-multimedia",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:002",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:003",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:004",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:005",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:006",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "privacy-security",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:007",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "gaming",
+        "hardware-multimedia",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:008",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:009",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "privacy-security",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:010",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "privacy-security",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:011",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "privacy-security",
+        "gaming",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:012",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "privacy-security",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:013",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "privacy-security",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:014",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "privacy-security",
+        "gaming",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:015",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "professional-cad",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:016",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "professional-cad",
+        "virtualization",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:017",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "professional-cad",
+        "virtualization",
+        "gaming",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:018",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "professional-cad",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:019",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:020",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "professional-cad",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:021",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "professional-cad",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:022",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "professional-cad",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:023",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "professional-cad",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:024",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:025",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "professional-cad",
+        "virtualization",
+        "gaming",
+        "hardware-multimedia",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:026",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "virtualization",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P003:027",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "privacy-security",
+        "virtualization"
+      ]
+    },
+    {
+      "id": "P003:028",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "virtualization",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P003:029",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "virtualization",
+        "gaming",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P003:030",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "privacy-security",
+        "professional-cad",
+        "virtualization",
+        "gaming",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:031",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "professional-cad",
+        "virtualization",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P003:032",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "privacy-security",
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:033",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:034",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:035",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "release",
+        "professional-cad",
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:036",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "professional-cad",
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:037",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P003:038",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "virtualization",
+        "hardware-multimedia",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P003:039",
+      "blob": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+      "topics": [
+        "hardware-multimedia",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P004:001",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:002",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "gaming",
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:003",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:004",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "release",
+        "virtualization",
+        "gaming",
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:005",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "privacy-security",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:006",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:007",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "release",
+        "virtualization",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:008",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "release",
+        "privacy-security",
+        "virtualization",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:009",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:010",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "privacy-security",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:011",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "release",
+        "professional-cad",
+        "gaming",
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:012",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "release",
+        "privacy-security",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:013",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "gaming",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P004:014",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "gaming",
+        "hardware-multimedia",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P004:015",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "privacy-security",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:016",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "privacy-security",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:017",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "release",
+        "virtualization",
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:018",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "release",
+        "gaming",
+        "hardware-multimedia",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P004:019",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "release",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P004:020",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "release",
+        "virtualization",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P004:021",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "gaming",
+        "hardware-multimedia",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P004:022",
+      "blob": "f35ca4b54735364b77a46f64b70b34646a690b65",
+      "topics": [
+        "virtualization",
+        "gaming"
+      ]
+    },
+    {
+      "id": "P005:001",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "virtualization",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P005:002",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P005:003",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "release",
+        "professional-cad",
+        "virtualization",
+        "hardware-multimedia",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:004",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "hardware-multimedia",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:005",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "virtualization",
+        "hardware-multimedia",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:006",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "release",
+        "professional-cad",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P005:007",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad"
+      ]
+    },
+    {
+      "id": "P005:008",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P005:009",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "release",
+        "professional-cad",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:010",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:011",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:012",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "privacy-security",
+        "professional-cad",
+        "hardware-multimedia",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:013",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:014",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:015",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:016",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:017",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "professional-cad",
+        "virtualization",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P005:018",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "release",
+        "virtualization"
+      ]
+    },
+    {
+      "id": "P005:019",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "virtualization",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P005:020",
+      "blob": "02118fba71528acaf129dc00217c80bb5f15dc87",
+      "topics": [
+        "release",
+        "professional-cad",
+        "virtualization",
+        "gaming",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P010:001",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "privacy-security",
+        "virtualization",
+        "gaming",
+        "hardware-multimedia",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P010:002",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "privacy-security",
+        "virtualization",
+        "gaming",
+        "hardware-multimedia",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P010:003",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "privacy-security",
+        "gaming"
+      ]
+    },
+    {
+      "id": "P010:004",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "privacy-security",
+        "virtualization",
+        "gaming",
+        "hardware-multimedia",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P010:005",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "privacy-security",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P010:006",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "privacy-security",
+        "virtualization",
+        "gaming",
+        "hardware-multimedia"
+      ]
+    },
+    {
+      "id": "P010:007",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "privacy-security",
+        "hardware-multimedia",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P010:008",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "privacy-security",
+        "gaming"
+      ]
+    },
+    {
+      "id": "P010:009",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "gaming",
+        "hardware-multimedia",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P010:010",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "gaming",
+        "hardware-multimedia",
+        "learning-migration",
+        "software-deployment"
+      ]
+    },
+    {
+      "id": "P010:011",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "privacy-security",
+        "gaming",
+        "learning-migration"
+      ]
+    },
+    {
+      "id": "P010:012",
+      "blob": "0ed5df69caa5f99f6870c4d8e1c2268d3d87a80b",
+      "topics": [
+        "privacy-security",
+        "virtualization",
+        "hardware-multimedia",
+        "learning-migration",
+        "software-deployment"
+      ]
+    }
+  ],
+  "audit": {
+    "status": "experimental selective audit proposal; no skip gate authorized",
+    "steps": [
+      "Mechanical validation of every candidate against immutable manifest; record errors without promoting production checkpoint.",
+      "Source-first review on complete records: check omitted propositions and exclusions, attribution, qualifiers, numbers, versions, contradictions and dependency context. Separately check output-first evidence entailment.",
+      "Prioritize rows with compound propositions, mixed attribution, negatives, numerical/version claims, unresolved parent/external media, or cross-pack merge; review all exclusions until calibrated.",
+      "Use deterministic random sample of remaining low-risk records to estimate omissions; stratify by pack and risk, preserve sampling seed and denominator, report uncertainty. Sampling detects risk, never proves exhaustiveness.",
+      "If material omission found, repair and expand review to analogous rows and affected packs; do not use selective audit to replace full extraction.",
+      "Evaluate against a fresh independently annotated reference set before using any risk-based shortcut."
+    ],
+    "note": "No independent omission gold standard or timed comparison available. Risk routing is a scheduling aid, not elimination."
+  },
+  "limitations": "Selected overlap examples, not exhaustive; routing keywords tuned on these rows. Semantic checks use passages inspected in P003 previous extraction and selected P001/P005/P010 passages this turn; evidence membership validated against each immutable candidate and pack header. Atom A17 is a grouped contrast, not an equivalence merge. No claim of independent accuracy or global compression. Original rows and production state untouched."
+}
