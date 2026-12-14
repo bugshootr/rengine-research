@@ -1,0 +1,363 @@
+{
+  "id": "P021",
+  "candidateBlobSha": "cf409a9830d45549a658f575195929d5512afefb",
+  "sourceBlobSha": "e5d0e6e8ea9628b830b22a0e6549516a390fc54e",
+  "chunkCountRead": 4,
+  "targetsReviewed": 97,
+  "rowsReviewed": 25,
+  "exclusionsReviewed": 4,
+  "fullSourceRead": true,
+  "contextRecordsReviewed": 0,
+  "findings": [
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "targetIds": [
+        "R6119"
+      ],
+      "pointers": [
+        26583,
+        26584,
+        26585,
+        26587,
+        26588,
+        26589,
+        26590
+      ],
+      "explanation": "Commenter specifically suggests live recording in LMMS or Audacity, but no test is supplied and the LMMS edit is ambiguous. Source also notes troubleshooting on any OS. Preserve as disputed suggestion, not established functionality.",
+      "proposedRepair": "Workflow|R6119 suggests LMMS/Audacity for live tracks (unverified LMMS claim, edit unspecified), Ardour/Reaper as DAWs, troubleshooting on any OS|26583-26590"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 2,
+      "targetIds": [
+        "R6120"
+      ],
+      "pointers": [
+        26591,
+        26592,
+        26593,
+        26594,
+        26595,
+        26596,
+        26597
+      ],
+      "explanation": "Several DAW comparisons are impressions rather than usage reports: commenter owns only Reaper and explicitly never used Bitwig. Without that limitation, relative feature/cost assessment may be read as hands-on comparative evaluation.",
+      "proposedRepair": "DAWs|R6120 owns Reaper only; reports favorable ProTools→Reaper migration accounts, never used Bitwig (FL/Ableton/tracker resemblance impression), Renoise/Waveform look promising; lower-cost parity opinion untested|26591-26597"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 3,
+      "targetIds": [
+        "R6120"
+      ],
+      "pointers": [
+        26600,
+        26601,
+        26602,
+        26603,
+        26604,
+        26605
+      ],
+      "explanation": "Kontakt compatibility lacks exact version and workload; experimental PlayerPro is a learning project, not a practical replacement. Preserve that distinction explicitly.",
+      "proposedRepair": "Kontakt Wine|works well per R6120, version/library unspecified; SheepShaver OS9 PlayerPro experimental tracker learning, lacks modern techniques; 1:1 mainstream workflow harder|26600-26605"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 5,
+      "targetIds": [
+        "R6122"
+      ],
+      "pointers": [
+        26623,
+        26624,
+        26625,
+        26626,
+        26630,
+        26631,
+        26632,
+        26633,
+        26634,
+        26635
+      ],
+      "explanation": "Low-latency kernel proposal derives from commenter's stability/latency explanation, not a measured trade-off. Ubuntu Studio low latency is described as an option; hardware incompatibility most relevant to proprietary effects/control utilities, not general USB audio.",
+      "proposedRepair": "Kernel/routing|R6122 claims default kernel prioritizes stability over low latency, suggests low-latency option for recording; Ubuntu Studio option/curated tools; Windows-only dedicated effects/control drivers and Wine USB caveats, mic/MIDI/software synth less affected|26623-26635"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 8,
+      "targetIds": [
+        "R6277",
+        "R6278",
+        "R6287",
+        "R6288"
+      ],
+      "pointers": [
+        27579,
+        27580,
+        27581,
+        27582,
+        27622,
+        27623,
+        27624,
+        27625,
+        27626
+      ],
+      "explanation": "GUI request explicitly excludes file-manager-style management; feature set/reference Windows app asked but not answered. Command-free first setup and developer's goal omitted or overcompressed.",
+      "proposedRepair": "Audio UX|VST/CLAP management GUI beyond file manager requested, feature set/Windows reference unanswered; other user wants OOTB/CLI-free, developer aims command-line-free Linux audio|27579-27582,27622-27626"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 8,
+      "targetIds": [
+        "R6279"
+      ],
+      "pointers": [
+        27583,
+        27584,
+        27585,
+        27586,
+        27587,
+        27588,
+        27589
+      ],
+      "explanation": "About a week since upgrade, not necessarily total Linux or Ubuntu Studio use. Hardware hotplug/adjustment reported; non-native plugins and Ardour explicitly untested.",
+      "proposedRepair": "Ubuntu Studio23.10|~1wk since upgrade, preinstalled PipeWire auto-detect/hotplug, Patchance routing no CLI; nonnative plugins/Ardour not tested|27583-27589"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 9,
+      "targetIds": [
+        "R6281"
+      ],
+      "pointers": [
+        27591,
+        27592,
+        27593,
+        27594,
+        27595,
+        27596,
+        27597,
+        27598,
+        27599
+      ],
+      "explanation": "Comparison to Windows general-purpose API and JACK's extra functionality omitted; multi-device handling is specific benefit, user does not need it and stability opinion is explicitly tentative.",
+      "proposedRepair": "JACK/PipeWire|ALSA/Pulse compared to Windows general APIs, JACK ASIO-like plus extra functionality; commenter understands PipeWire as less stable JACK emulation but easier multiple devices (e.g. USB mics); single-device JACK/Cadence workflow adequate|27591-27599"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 11,
+      "targetIds": [
+        "R6292"
+      ],
+      "pointers": [
+        27631,
+        27632,
+        27633,
+        27634,
+        27635,
+        27636,
+        27637,
+        27638,
+        27639,
+        27640,
+        27641,
+        27642,
+        27643,
+        27644,
+        27645
+      ],
+      "explanation": "Professional trial had good results; hypothetical wrapped-plugin session corruption is a concern, not observed incident. Mastering-specific delicate work hybrid/ITB scope and uncommon overkillers use should be retained explicitly.",
+      "proposedRepair": "Mastering engineer|professional Linux experiment good; chooses tuned Win for client reliability, hypothetical wrapped-session corruption concern, refuses wrapping; analog capable, prefers hybrid/ITB delicate work; Prism control gaps rare but useful|27631-27645"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 14,
+      "targetIds": [
+        "R6130"
+      ],
+      "pointers": [
+        26667,
+        26668,
+        26669,
+        26670,
+        26671
+      ],
+      "explanation": "Original inquiry specifically asks real-world professional adoption of Fedora Design Suite/Ubuntu Studio and progress vs stagnation; ledger does not preserve this question, distinct from generic migration.",
+      "proposedRepair": "Professional audio inquiry2020|former Mac user asks serious engineer/producer/artist adoption, actual use of Fedora Design Suite/Ubuntu Studio, progress vs stagnation; no prevalence conclusion|26667-26671"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 15,
+      "targetIds": [
+        "R6136"
+      ],
+      "pointers": [
+        26685,
+        26686,
+        26687,
+        26688,
+        26689,
+        26690,
+        26691
+      ],
+      "explanation": "Half-cost zero-license report refers to consultant's usual small-business Linux server work; not clearly a comparable audio workstation cost. Studio workflow retooling is separate referral, not measured saving.",
+      "proposedRepair": "Consultant|non-audio specialist, small-business Linux server client at half previous cost/no licensing; helped pro audio contact; separate studio facing Apple/license costs tried demo workstation and retooled workflow, saving unquantified|26685-26691"
+    },
+    {
+      "type": "contradiction loss",
+      "severity": "material",
+      "rowOrdinal": 16,
+      "targetIds": [
+        "R6138",
+        "R6139"
+      ],
+      "pointers": [
+        26698,
+        26699,
+        26705,
+        26706,
+        26707,
+        26708,
+        26709,
+        26715,
+        26716,
+        26717,
+        26727,
+        26728,
+        26729
+      ],
+      "explanation": "Source argues tools ecosystem rather than OS itself is limiting; other commenter reports FL/Wine and HiDPI advantage but nevertheless says no professional benefits. Ledger groups negative UX claims with compatibility gaps, risking attributing all deficiencies to OS and losing conditional hobbyist/professional distinction.",
+      "proposedRepair": "Ecosystem|R6138 explicitly blames unavailable modular software/hardware not OS itself; NI example, native DAW insufficient for dependent workflows. R6139 reports FL Wine flawless/HiDPI better than LMMS but believes professional breadth inferior/no net benefits; individuals still encouraged|26698-26729"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 17,
+      "targetIds": [
+        "R6148"
+      ],
+      "pointers": [
+        26743,
+        26744
+      ],
+      "explanation": "Named Jupiter Broadcasting shows omitted; useful professional evidence leads and role specificity.",
+      "proposedRepair": "Jupiter Broadcasting audio engineer|100% Linux workflow with some Wine apps/plugins for Linux Unplugged, Self-Hosted, Linux Headlines, Jupiter Extras|26743-26744"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 19,
+      "targetIds": [
+        "R5995",
+        "R5996",
+        "R5999"
+      ],
+      "pointers": [
+        26131,
+        26132,
+        26133,
+        26134,
+        26135,
+        26136,
+        26137,
+        26138,
+        26139,
+        26140,
+        26141,
+        26149,
+        26150,
+        26151,
+        26152
+      ],
+      "explanation": "Serum availability explicitly tentative; $60–100 affordability is one user's budget objection not verified DAW pricing. Ableton preference and refusal to buy another Mac belong to R5995; OP hobby not strongly dependent on Ableton.",
+      "proposedRepair": "Migration Nov2026|R5995 thinks Serum Linux exists, Melodyne professional blocker, hardware-heavy hobbyist willing drop plugins→Bitwig, refuses another Mac; OP likes Ableton UI but not strongly dependent; R5999 cannot spend $60–100 and uses Ardour|26131-26152"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 21,
+      "targetIds": [
+        "R6005",
+        "R6006",
+        "R6007",
+        "R6014",
+        "R6019"
+      ],
+      "pointers": [
+        26166,
+        26167,
+        26168,
+        26169,
+        26170,
+        26171,
+        26172,
+        26173,
+        26174,
+        26175,
+        26176,
+        26177,
+        26213,
+        26214,
+        26229,
+        26230
+      ],
+      "explanation": "Performance loss is question/expectation about separate Wine project, not observed unresolved benchmark. Native Push3 build only developer laptop success with CPU constraints; a broad assertion of native Ableton support in R6014 is not confirmation of vendor-supported desktop release.",
+      "proposedRepair": "Live Linux|developer reports Push3-derived native Live on one laptop, AVX-512 restriction; wider CPU build promising but uncompleted; separate Wine compatibility project, performance impact asked not measured; R6014/R6019 claims/links not official support|26166-26177,26213-26214,26229-26230"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 22,
+      "targetIds": [
+        "R6012",
+        "R6017"
+      ],
+      "pointers": [
+        26201,
+        26202,
+        26203,
+        26204,
+        26205,
+        26225,
+        26226,
+        26227
+      ],
+      "explanation": "R6012 uses audio tools and is only trying video editors, merely knows photo alternatives; R6017 says several DAWs available in repos/Flatpaks and mentions Waveform, not necessarily available through both.",
+      "proposedRepair": "Mint22.3|uses Ardour/Mixbus/Reaper/LMMS, trying Kdenlive/Flowblade; knows GIMP/Darktable alternatives, video link uninspected. R6017 general repo/Flatpak DAW availability, Waveform suggested for low-cost paid ecosystem|26201-26205,26225-26227"
+    },
+    {
+      "type": "unresolved media dependency",
+      "severity": "requirement",
+      "rowOrdinal": 22,
+      "targetIds": [
+        "R6012"
+      ],
+      "pointers": [
+        26201,
+        26205
+      ],
+      "explanation": "Exact YouTube URL retained, but ledger's grouping of tool list and resource lead could imply video contents verified. Explicitly label uninspected lead; no loss of URL.",
+      "proposedRepair": "R6012|suggested resource https://youtu.be/Eeh_mOS3-cU?is=PtFB0FTzvcwaZ-nN uninspected, no content conclusions|26201,26205"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Independent single-model comparison of complete text; no adjudicated atomic gold set or exact recall/precision.",
+    "All four exclusions inspected: R6289 joke, R6290 clarification, R6140 sarcastic counter to claim professionals absent from Reddit but no workflow or evidence, R7288 thanks; no substantive distinct technical finding lost.",
+    "One indexed media dependency R6012 present verbatim and unresolved; no external videos/projects/docs inspected. Compatibility statements remain dated reports, not current verified facts.",
+    "Row ordinals 1-based excluding headings/UNLINKED. No production acceptance."
+  ],
+  "elapsedMs": 91353,
+  "origin": "A01"
+}
