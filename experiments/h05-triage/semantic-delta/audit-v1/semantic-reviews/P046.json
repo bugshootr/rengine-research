@@ -1,0 +1,205 @@
+{
+  "id": "P046",
+  "candidateBlobSha": "1121472ce1733085986fb685411c1e9e1d07fafa",
+  "sourceBlobSha": "c1fe66793ac7967786eb37d8e5118d4de15522ed",
+  "chunkCountRead": 2,
+  "targetsReviewed": 67,
+  "rowsReviewed": 13,
+  "exclusionsReviewed": 15,
+  "fullSourceRead": true,
+  "contextRecordsReviewed": 16,
+  "findings": [
+    {
+      "type": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 1,
+      "targetIds": [
+        "R7741"
+      ],
+      "pointers": [
+        33505,
+        33506,
+        33507,
+        33508,
+        33509
+      ],
+      "explanation": "The roughly 5°C NVIDIA temperature difference is a generalized assertion, not a documented matched test or measured result. The source supplies no GPU model, game, settings, driver versions, workload controls or measurement protocol; the author explicitly has no AMD experience and has not researched Linux SSD handling deeply. The compact configuration/result wording risks treating it as empirical evidence.",
+      "proposedRepair": "NVIDIA Linux vs Windows|OP asserts same-game temperatures usually higher on Linux (~5°C in a good case), less optimized drivers and possible lower performance; AMD untested, SSD handling not deeply investigated, daily-update longevity concern speculative; no documented measurements or lifespan result|33505-33509"
+    },
+    {
+      "type": "material omission",
+      "severity": "material",
+      "rowOrdinal": 1,
+      "targetIds": [
+        "R7741",
+        "R7748"
+      ],
+      "pointers": [
+        33509,
+        33510,
+        33511,
+        33512,
+        33513,
+        33528
+      ],
+      "explanation": "The source distinguishes the user's optimization/longevity preference from the separate SSD replacement-price argument. 'SSD price objection' does not retain the central condition that inexpensive replacement is irrelevant to avoiding unnecessary hardware stress, and another commenter separately disputes cheap SSD prices.",
+      "proposedRepair": "Longevity criterion|OP values optimized OS avoiding unnecessary hardware stress independent of replacement cost; questions frequent updates and possible gaming/physical-lifespan tradeoff; R7748 separately claims SSDs not currently cheap|33509-33513,33528"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "targetIds": [
+        "R7749",
+        "R7750"
+      ],
+      "pointers": [
+        33529,
+        33530,
+        33531,
+        33532
+      ],
+      "explanation": "Gaming suitability is criticized in R7749 even while other uses are acknowledged; the row cites it but does not state this distinct qualified opinion. Driver complaint by R7750 is a separate agreement.",
+      "proposedRepair": "Gaming suitability|R7749 considers desktop gaming a weak Linux use case despite other useful applications; R7750 calls drivers a major issue; opinions without benchmarks|33529-33532"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 4,
+      "targetIds": [
+        "R7751"
+      ],
+      "pointers": [
+        33533,
+        33534,
+        33535,
+        33536,
+        33537,
+        33538,
+        33539,
+        33540,
+        33541
+      ],
+      "explanation": "Battery failure sequence is well retained, but the positive usability and reduced-software/decluttering motivation under work-from-home conditions is omitted. No exact laptop model or battery capacity established.",
+      "proposedRepair": "Ubuntu early2026|older still-functional laptop, usable for WFH decluttering with fewer installable apps; after1wk video battery drain/manufacturer warning, Win11 reinstall + few cycles normal/2h unplugged Zoom; no quantified battery health or cause|33533-33541"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 6,
+      "targetIds": [
+        "R2183",
+        "R2200"
+      ],
+      "pointers": [
+        10728,
+        10729,
+        10730,
+        10731,
+        10732,
+        10773,
+        10775
+      ],
+      "explanation": "R2183 asserts most problems are not true with the right knowledge while onboarding is poor; 'onboarding poor despite knowledge' blurs this conditional counterpoint. R2200 says the particular newcomer does not know GUI utility names, not that names are generally unknown. Explicit rejection of elitism is also compressed away.",
+      "proposedRepair": "Onboarding|R2183 claims right knowledge resolves most complained-of problems, Linux onboarding poor, Bazzite gaming defaults vs Mint desktop; R2200 claims hardware/tweak GUIs exist but user lacks names, rejects elitism and criticizes Microsoft AI/cloud focus|10728-10732,10773-10775"
+    },
+    {
+      "type": "misattribution",
+      "severity": "minor",
+      "rowOrdinal": 8,
+      "targetIds": [
+        "R2187",
+        "R2191",
+        "R2199",
+        "R2200",
+        "R2201",
+        "R2279",
+        "R2282",
+        "R2283"
+      ],
+      "pointers": [
+        10751,
+        10752,
+        10760,
+        10771,
+        10772,
+        10774,
+        10776,
+        11163,
+        11173,
+        11174,
+        11175
+      ],
+      "explanation": "Only R2199 reports no noticeable difference from skipping; other replies advise skipping or claim one-time compilation, not comparable performance observations. R2282 attributes stutter to runtime compilation but original complaint is absent, so cause unconfirmed.",
+      "proposedRepair": "Shader compilation|Win11~25min firsthand (R2187); R2191/R2201/R2279 suggest skip, R2199 alone reports little difference, R2200 calls it one-time; R2282 says runtime compile slow and alleges missing OP's stutter cause, unverified|10751-10752,10760,10771-10776,11163,11173-11175"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 9,
+      "targetIds": [
+        "R2204"
+      ],
+      "pointers": [
+        10785,
+        10786,
+        10787,
+        10788
+      ],
+      "explanation": "Broad anti-Linux opinion includes alleged niche suitability for old hardware and servers, contrasted with browsing/light games and non-online gaming. Ledger keeps gaming allegation but drops this scope; preserve as viewpoint, not proof.",
+      "proposedRepair": "Linux use cases|R2204 alleges desktop workloads beyond browsing/light games problematic, characterizes Linux use as old hardware/servers and gaming mostly older/light/offline; polemical opinion, no prevalence or performance evidence|10785-10788"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 12,
+      "targetIds": [
+        "R2275",
+        "R2279",
+        "R2284"
+      ],
+      "pointers": [
+        11150,
+        11151,
+        11158,
+        11159,
+        11160,
+        11161,
+        11162,
+        11176,
+        11177
+      ],
+      "explanation": "Missing counterposition that Linux migration benefits may outweigh debugging burden; R2279 explicitly calls all problems fixable with knowledge and onboarding a community wake-up call. R2284 alleges OP did not troubleshoot before switching, but root missing so this cannot be treated as fact.",
+      "proposedRepair": "Migration tradeoff|R2275 thinks reasons to leave Windows can outweigh some debugging; R2279 credits fair Bazzite trial and claims knowledgeable fixes possible but onboarding barrier warrants improvement, Linux gaming requires willingness to investigate; R2284 alleges insufficient troubleshooting, unverified missing root|11150-11151,11158-11162,11176-11177"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 13,
+      "targetIds": [
+        "R2139",
+        "R2147"
+      ],
+      "pointers": [
+        10601,
+        10602,
+        10618,
+        10619,
+        10620
+      ],
+      "explanation": "OP returned from Linux after only a few days; recommendation explicitly discourages direct Win11 25H2, not just presents Win10-first as an equivalent alternative. Ledger otherwise correctly preserves the failure/success chronology and unknown cause.",
+      "proposedRepair": "Win11 return|after few days Linux, reset NVMe installer failed ~30%, later~85%, eventual success after diskpart both drives/repeated boot media trials; separate R2147 advises Win10 ISO→Win11 Windows Update, explicitly discourages direct25H2; no tested causal fix|10601-10602,10611,10618-10620"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Single-model independent semantic review, no adjudicated atomic gold set or exact recall/precision.",
+    "All 16 context records read and not counted as new target evidence. Context-only hardware damage allegations and other opinions deliberately not imported.",
+    "All 15 exclusions reviewed. R0610 contains GIF only with exact unresolved URL. R2186/R2188/R2189/R2190/R2192/R2193/R2194/R2197/R2198/R2276/R2280/R2285/R2286 contain jokes, generic frustration, agreement, or anecdotes lacking distinct decision-relevant technical findings. R2140 is automated generic Discord promotion.",
+    "R7753 embedded image exact URL preserved (media-link-retention-index-v1.json); R0610 GIF URL also preserved in UNLINKED. Both remain unresolved; no image/GIF content inferred or reviewed.",
+    "Two source threads have MISSING roots; statements about original user's hardware, problems, prior decisions and troubleshooting remain commenter allegations rather than verified OP facts.",
+    "Row ordinals 1-based excluding headings and UNLINKED; no production acceptance."
+  ],
+  "elapsedMs": 98884,
+  "origin": "A06"
+}
