@@ -1,0 +1,347 @@
+{
+  "method": "Same-conversation High review of original numbered sources and all 87 emitted rows; check uncited segments, linked content and canonical pointer identity. Findings are specific observed flags, not exhaustive gold-standard atomic claim scoring.",
+  "sourceCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "totals": {
+    "C1": {
+      "records": 70,
+      "rows": 20,
+      "used": 181,
+      "unlinked": 4,
+      "materialFlags": 3,
+      "minorFlags": 3,
+      "materialAffectedRows": 3
+    },
+    "C2": {
+      "records": 69,
+      "rows": 28,
+      "used": 178,
+      "unlinked": 16,
+      "materialFlags": 2,
+      "minorFlags": 3,
+      "materialAffectedRows": 2
+    },
+    "C3": {
+      "records": 69,
+      "rows": 20,
+      "used": 169,
+      "unlinked": 5,
+      "materialFlags": 2,
+      "minorFlags": 1,
+      "materialAffectedRows": 2
+    },
+    "C4": {
+      "records": 66,
+      "rows": 19,
+      "used": 180,
+      "unlinked": 7,
+      "materialFlags": 2,
+      "minorFlags": 2,
+      "materialAffectedRows": 1
+    }
+  },
+  "canonicalPointerChecks": {
+    "distinctAcrossCohorts": 708,
+    "invalid": 0,
+    "ranges": [
+      [
+        10728,
+        11186
+      ],
+      [
+        12979,
+        13043
+      ],
+      [
+        22073,
+        22697
+      ],
+      [
+        24457,
+        24556
+      ],
+      [
+        25071,
+        25125
+      ],
+      [
+        27250,
+        27314
+      ],
+      [
+        30185,
+        30273
+      ],
+      [
+        33503,
+        34704
+      ]
+    ],
+    "method": "Read pointer-index.jsonl exact line ranges and verify each emitted pointer maps to its frozen target record ID; not offset/hash resolver execution."
+  },
+  "unlinkedAudit": {
+    "count": 32,
+    "materialOmissionsIdentified": 0,
+    "borderline": [
+      [
+        "C2",
+        "R6230",
+        27265,
+        "Generic Windows dissatisfaction, redundant sentiment for benchmark"
+      ],
+      [
+        "C2",
+        "R2190",
+        10758,
+        "Long-term use anecdote in gender joke context; peripheral, not proven false"
+      ],
+      [
+        "C2",
+        "R2193",
+        10762,
+        "Possible unsupported joke about writing OS; no actionable detail"
+      ]
+    ],
+    "warning": "Do not treat unlinked exclusion decisions as independent ground truth. Cited records can still lose material content."
+  },
+  "findings": [
+    {
+      "c": "C1",
+      "row": 1,
+      "severity": "material",
+      "type": "omission",
+      "e": [
+        33764,
+        33765,
+        33766,
+        33767
+      ],
+      "note": "Source contrasts Fedora instability with user's Windows experience; output retains Fedora symptom but drops comparative baseline.",
+      "patch": "User reports Windows did not exhibit the same random crashes; no general reliability claim."
+    },
+    {
+      "c": "C1",
+      "row": 4,
+      "severity": "minor",
+      "type": "scope",
+      "e": [
+        33796,
+        33797
+      ],
+      "note": "Helix and mangowc named, but workload (NW.js projects, text/config files) omitted.",
+      "patch": "Battery report applies to W530/mangowc/Helix and personal NW.js/text/config workload; JetBrains untested."
+    },
+    {
+      "c": "C1",
+      "row": 8,
+      "severity": "material",
+      "type": "scope",
+      "e": [
+        33506,
+        33507
+      ],
+      "note": "Approximately +5 C was described as a good case, not an average or upper bound.",
+      "patch": "OP alleges NVIDIA gaming temperature ~5 C higher even in a good case; no AMD experience or controlled measurements."
+    },
+    {
+      "c": "C1",
+      "row": 8,
+      "severity": "minor",
+      "type": "omission",
+      "e": [
+        33527
+      ],
+      "note": "Speculative Vulkan/GPU-fan wear remark cited but not expressed.",
+      "patch": "If retained, label as speculative low-confidence fan-wear claim, with no measured wear."
+    },
+    {
+      "c": "C1",
+      "row": 14,
+      "severity": "material",
+      "type": "omission",
+      "e": [
+        22695
+      ],
+      "note": "Alternative Maya icon identification is retained but commenter specifically asserts Maya availability on RHEL.",
+      "patch": "Separate unverified Maya/RHEL native availability claim from icon identification."
+    },
+    {
+      "c": "C1",
+      "row": 14,
+      "severity": "minor",
+      "type": "context",
+      "e": [
+        22631,
+        22632,
+        22633,
+        22640
+      ],
+      "note": "OP's interest in MATE was motivated by studio footage; usual Mac on KVM switch is contextual evidence, not proof of actual execution.",
+      "patch": "Retain observation and explicitly attribute to OP if useful."
+    },
+    {
+      "c": "C2",
+      "row": 1,
+      "severity": "material",
+      "type": "omission",
+      "e": [
+        27266,
+        27267
+      ],
+      "note": "Output says FL native support disputed but loses distinct actual workaround: Arch user switches to Windows 11 whenever making music.",
+      "patch": "Arch user reports switching to Windows 11 for music because native FL is unavailable to them."
+    },
+    {
+      "c": "C2",
+      "row": 1,
+      "severity": "minor",
+      "type": "scope",
+      "e": [
+        27251
+      ],
+      "note": "Hardware incompatibility concerned old desktop, performance concern concerned laptop.",
+      "patch": "Separate the two devices; migration began early 2024 for gaming."
+    },
+    {
+      "c": "C2",
+      "row": 10,
+      "severity": "minor",
+      "type": "context",
+      "e": [
+        24484,
+        24485
+      ],
+      "note": "Mint migration in previous year due to Windows frustration omitted.",
+      "patch": "July 2026 OP reports switching in 2025 due to Windows frustration; >8h setup."
+    },
+    {
+      "c": "C2",
+      "row": 16,
+      "severity": "material",
+      "type": "attribution",
+      "e": [
+        24534,
+        24536,
+        24538,
+        24539,
+        24543,
+        24544
+      ],
+      "note": "The $150 affordability statement has unspecified parent and no product name. Its placement in Toneboosters row implies a link not established by source. Vulf has separate explicit $150 statement.",
+      "patch": "Keep Toneboosters recommendation separate from unattributed $150/40% salary affordability note; Vulf pricing remains its own attributed report."
+    },
+    {
+      "c": "C2",
+      "row": 13,
+      "severity": "minor",
+      "type": "scope",
+      "e": [
+        24524
+      ],
+      "note": "Free/open-source status claimed for recommendations; heading free retains price but omits asserted licensing.",
+      "patch": "State commenter describes suggestions as free/open source; verify licenses independently if needed."
+    },
+    {
+      "c": "C3",
+      "row": 15,
+      "severity": "material",
+      "type": "omission",
+      "e": [
+        30212,
+        30213,
+        30214
+      ],
+      "note": "Actual corporate VPN whitelist may block VM connectivity; broad traffic monitoring does not retain this distinct condition.",
+      "patch": "One employee reports corporate VPN whitelist could prevent VM networking; application and network restrictions depend on policy."
+    },
+    {
+      "c": "C3",
+      "row": 19,
+      "severity": "material",
+      "type": "scope",
+      "e": [
+        30258,
+        30259
+      ],
+      "note": "Guest visibility claim was conditional on host/guest integration assumptions, alongside explicit admission disk can be accessed; output does not preserve that conditional distinction.",
+      "patch": "A commenter suggests limited guest visibility under certain host/guest integration assumptions, but host tools and VM disk access remain possible; no guarantee."
+    },
+    {
+      "c": "C3",
+      "row": 20,
+      "severity": "minor",
+      "type": "omission",
+      "e": [
+        30224,
+        30225,
+        30234,
+        30235,
+        30238
+      ],
+      "note": "Specific Heroes III use case and user's statement that they already attempted to obtain work for two weeks omitted.",
+      "patch": "User wants Heroes III while awaiting access, says already sought additional work; personal device subject to employer policy."
+    },
+    {
+      "c": "C4",
+      "row": 4,
+      "severity": "minor",
+      "type": "omission",
+      "e": [
+        13024,
+        13025,
+        13026
+      ],
+      "note": "Tumbleweed user's intention to avoid updates when system works omitted; not evidence that no updates are required.",
+      "patch": "Retain as individual intention, not a maintenance recommendation."
+    },
+    {
+      "c": "C4",
+      "row": 6,
+      "severity": "minor",
+      "type": "scope",
+      "e": [
+        34649
+      ],
+      "note": "OP explicitly observed Arch main repository still used 6.19.xx and planned to follow that default; compressed into general wait advice.",
+      "patch": "Distinguish repository observation and OP decision from NTSync patch advice."
+    },
+    {
+      "c": "C4",
+      "row": 7,
+      "severity": "material",
+      "type": "attribution",
+      "e": [
+        34662,
+        34663,
+        34702,
+        34703,
+        34704
+      ],
+      "note": "List ending stable/no visible gain can imply no gains in all configs; slight max-frametime improvement reported by separate user, no visible improvement specifically on Cachy 9800X3D/RTX4070.",
+      "patch": "Bind outcomes to each configuration, especially performance gain vs no gain."
+    },
+    {
+      "c": "C4",
+      "row": 7,
+      "severity": "material",
+      "type": "scope",
+      "e": [
+        34700,
+        34701
+      ],
+      "note": "Gentoo user limited gaming evidence to BG3; scope should explicitly state only tested game.",
+      "patch": "Gentoo week+ issue-free, only BG3 played; no wider gaming coverage."
+    }
+  ],
+  "structuralCorrection": {
+    "priorReportedNumericMarkers": 36157,
+    "canonicalSegments": 36150,
+    "reason": "Regex counted numeric-looking bracket content as markers; C4 contains three [956] PID occurrences. Source validation.json authoritative segment count 36150. Codec exact round-trip remains valid."
+  },
+  "decision": "Do not claim quality equivalence or production readiness. Add targeted preservation instructions and canonical pointer membership validation; keep fast single-pass extraction and no separate triage. Run exploratory quality/speed test again on fresh cohorts after user switches Instant; High review thereafter.",
+  "limitations": [
+    "Reviewer saw method labels, prior extraction and source; no independent/blind gold.",
+    "C1 timing excluded; disjoint cohorts differ semantically and some were previously exposed.",
+    "Flags are not equally severe, and number of flags/rows is not recall or error probability. No external verification of source claims.",
+    "No full resolver executed in this environment; index membership checked. No production checkpoint or main changes."
+  ]
+}
