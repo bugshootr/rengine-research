@@ -1,0 +1,484 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P004",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "f35ca4b54735364b77a46f64b70b34646a690b65",
+  "sourceBlobSha": "0c4224515a80f94ce791739e935b0fdc72ba9c81",
+  "auditBlobSha": "2ee687df09c9d61748d87ab76c24c0cc374c11d3",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R2158",
+    "R2159",
+    "R2160",
+    "R2161",
+    "R2162",
+    "R2163",
+    "R2164",
+    "R2165",
+    "R2166",
+    "R2167",
+    "R2168",
+    "R2169",
+    "R2170",
+    "R2171",
+    "R2172",
+    "R2173",
+    "R2174",
+    "R2175",
+    "R2176",
+    "R2177",
+    "R2178",
+    "R2179",
+    "R2180",
+    "R2181",
+    "R2182",
+    "R2015",
+    "R2016",
+    "R2017",
+    "R2018",
+    "R2019",
+    "R2020",
+    "R2021",
+    "R2022",
+    "R2023",
+    "R2024",
+    "R2025",
+    "R2026",
+    "R2027",
+    "R2028",
+    "R2029",
+    "R2030",
+    "R2031",
+    "R2032",
+    "R2033",
+    "R2034",
+    "R2035",
+    "R2036",
+    "R2037",
+    "R2038",
+    "R2039",
+    "R2040",
+    "R1757",
+    "R1758",
+    "R1759",
+    "R1760",
+    "R1761",
+    "R1762",
+    "R1763",
+    "R1764",
+    "R1765",
+    "R1766",
+    "R1767",
+    "R1768",
+    "R1769",
+    "R1770",
+    "R1771",
+    "R1772",
+    "R1773",
+    "R1774",
+    "R1775",
+    "R1776",
+    "R1777",
+    "R1778",
+    "R1779",
+    "R1780"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 22,
+    "uniqueEvidence": 392,
+    "coveredTargets": 63,
+    "excludedTargets": 12,
+    "totalTargets": 75,
+    "contextCount": 0
+  },
+  "ledger": "# Historical migration\nHardware|Early Linux required supported ethernet/audio/modem/printer; one commenter could not get Broadcom wireless working; OP reported returning a laptop with unsupported Wi-Fi, separately named Realtek and needing another laptop, identity of incidents not explicit; current support-aware purchasing works for another user; historical budget constraint salvaged office PC without sound card; winmodems needed full 56K hardware modem, no software emulation (US Robotics example)|reports|10645-10650,10652,10656-10658,10666-10668\nEarly distros|Missing codecs/drivers/gaming; Mandrake10 improved over earlier Mandrake/RedHat; Ubuntu free live CDs helped newcomers; Caldera user working install without kernel modifications around1997|reports|10659-10665,10670-10671\nDesktop setup|Manual PPP dial strings text terminals IRC/email/Lynx, X config CRT refresh guesses week to working X then window manager,26400bps IRC/Usenet/web support; modern refurb Kubuntu plug/play; another 1995 user ~1y to X, difficult device support, needs then trivial vs today; manual floppy mount|reports|10699-10710,10715-10716,10718-10720\nOther history|Ubuntu mouse/kernel panics vs Fedora PS3 easy until Sony removed support; touchpad/WiFi autodetection formerly surprising; OpenSUSE audio issue and Windows gaming dualboot; 2008 XP laptop repurposed after inadequate WoW performance, Ubuntu basic tasks, PulseAudio intermittent until2010 then Unity prompted Mint; modern distros mostly work per user, ongoing steep learning curve but satisfying, values absence of forced MS features|reports|10672-10678,10683-10685,10711-10714\nProgress|Early adopter testing bugs/workarounds professional development; Yggdrasil early90s Gentoo/Corel/Ubuntu RedHat work, now USB live/install desktop choice vs3h compilation followed by discovery of missing build flag, longtime parallel Windows/Linux user acknowledges both strengths/weaknesses, recently games/privacy motivated full switch; UNIX to Linux1998 separate|reports|10679-10682,10686-10698,10725-10727\nCurrent OP|XP→7→10, first laptop, two weeks nitpicks; Ubuntu top bar removal failed, Kubuntu CS2 failed, Zorin other annoyances, SSD data preservation across reinstalls and old proprietary launchers difficult despite good basic experience; migration writeup https://www.reddit.com/r/linux/comments/1j8j2ud/distros_my_journey_and_advice_for_noobs/ unreviewed|reports|10635-10644,10653-10654\n# Gaming migration\nRequirements|i3-10100F RX6600 8GB16GB RAM Fedora KDE/CachyOS, prior laptop experience, single-player/old/emulation similar FPS acceptable, niche randomizers/mod managers/old games/fan recompilations hypothetical future needs, not current workflow; repeated compatibility research, limited SSD dualboot objection|OP|9835-9855\nTransition|Second disk dualboot gradual Zorin Feb to mostly Linux Apr/May; separate pre-Steam support dualboot (Rocket League/Witcher2/Counter-Strike worked, others did not; Linux daily, Windows gaming only), Win10 disk unused since before Win11 launch, now Linux only except annual Windows-only firmware update old laptop; Fedora small Windows anti-cheat partition, others unused months or repurposed gaming disk, separate gaming-box user tried multiple distros, no incompatible game in own library; work laptop two Windows-only tools|reports|9857-9871,9987-9991,10026-10033\nRisk mitigation|ProtonDB/Ventoy, backup/clone Windows, spare disk or second machine; avoid repartition risk by physically removing Windows disk or dedicated disks UEFI menu; verify actual niche compatibility, reinstall if needed; clean SSD+distro+Steam trial recommended only for gaming-only PC where experimentation won't affect job|advice|9874-9879,9921-9925,9951-9955,9984-9986,10035\nGaming successes|CachyOS6mo after years of Linux homelab/admin and delayed main-PC switch, non-online gamer Oxygen Not Included/'Dyson Sphere Project' (as written) reported working on Steam; gaming-only PC user separate SSD dualboot ~6mo then wiped Windows for Skyrim mod storage, Linux-only3+y; IT worker reports workplace M365 login failure contrasting Windows frustration; gamer Cyberpunk2077/Vampire Bloodlines unofficial patch/Skyrim hundreds mods Wabbajack Jackify, Battle.net Heroic/Lutris, Steam/GOG one old hidden-object game failed to launch and was returned, no kernel anti-cheat; learn Wine/Proton prefixes and INI troubleshooting|reports|9882-9886,9903-9920,9926\nModding|Pre-Proton migrant (prior OS/2 preference) accepted limited buggy/poorly maintained games due OS preference; Wine/Proton improved, most old Steam games reportedly more stable, some faster some janky; due diligence before hardware/game purchases, no MMO/competitive, manual mods same as Windows usually <=6; avoid day-one games/bleeding-edge hardware drivers first months; separate Jackify single installer Skyrim/Steam compatibility no anticheat, decade Windows-free|reports/advice|9938-9950,9956-9959,9963-9983\nExceptions|Rufus Windows11 customization missed, Etcher/Ventoy disliked; MediaMonkey metadata migration MusicBrainz/beets hours unsatisfactory; light gamer no issue, privacy/time tradeoff Windows updates criticized|report|9888-9902\nExceptions2|Early2025 migrant retains Windows on separate disk; Corsair iCUE headset dongle pairing Windows, They Are Billions custom maps severe performance vs campaign/survival acceptable, GTA5 Online/BF6 unavailable, camera client absent phone workaround; remote exam proctor software potential spare laptop need|reports|10017-10025\nCompatibility|League/Fortnite lost friend gaming for one, rest daily hardware/Steam works; another claims Fortnite Linux and R6S GeForce Now, NixOS native mod tools KSP/Minecraft/Satisfactory, broad Wine claims unverified; BF6/League/Adobe exceptions, ProtonDB now fixes not prechecks|reports|9960-9962,10036-10048\nAdvice|RX6600/Proton suitability claimed, http://distrochooser.de unreviewed, CachyOS first-login game tweaks/Steam, mod manager underlying copy/config tasks, anti-cheat progress speculative; bot migration wiki https://www.reddit.com/r/linux4noobs/wiki/migration and sticky https://www.reddit.com/r/linux4noobs/comments/ejsz3v/still_on_windows_7_dont_want_windows_10_consider/ unreviewed; migration search and root/repo/checksum advice|advice|9880,9992-9995,10001,10010-10016\nAdoption|Bazzite >1y no return, university workstation reboot concern unwarranted, Windows-only tools no longer valued; decision depends actual needs/time to learn; gaming-only exceptions accepted for privacy|reports/opinions|9927-9936,9978-9983,10009,10029-10030\n# Desktop suitability\nNegative experience|6y user Mint trial ~1y earlier audio/Bluetooth/WiFi failed within weeks, Windows11 reliable despite RAM/start/UI/backcompat complaints; X11/Wayland/XWayland and ALSA/PulseAudio/PipeWire complexity, Office/proprietary needs; plans Macrium clone larger NVMe NixOS declarative single-config learning; Win11 remains daily driver, documentation concern; M MacBook passive cooling appeal|OP|8522-8551\nHardware|Manufacturer Windows testing vs Linux driver/report gaps especially niche hardware; Win11→Mint minor issues fixed day; gaming laptops more hit/miss than selected tower; ARM and some x86 issues, Wayland transition, alternatives; commenter reports generally successful installations but numerical wording '9 times our of 19' ambiguous, no inferred rate|reports/opinions|8560-8566,8602,8654\nConsumer fit|Assumed user self-repair and hardware/software compatibility major migration barriers; browser workflows and novice friends mostly fine until failures; Windows update taskbar disappeared counterexample; engineer/developer ease vs general user difficulty; freedesktop standardization PipeWire/Wayland/systemd/Flatpak v2 claimed; decentralized coordination critique: independently developed components expected to interoperate without central coordination|opinions/reports|8553-8555,8557-8559,8567-8579,8599-8600\nLearning|OP warns general consumers want work not occasional mkinitcpio boot failure; counterclaim learning makes desktop ready; Windows experience may not transfer, elderly relatives stable Linux, sysadmin Linux since Debian Potato Aug2000, all owned devices/company laptop; prefers less maintenance for compatible work/relative systems; gaming improved but harder than Windows, VM/Bottles/Winboat not simple for novices|opinions/reports|8590-8598,8603-8605\nAlternatives|Mac hardware optimization/common hardware support but fewer games claimed, OP only Terraria/Minecraft; LibreOffice docx no subscription vs MS Office preference/OpenOffice, Chrome parity; separate tinkering machine, Arch gaming user BTRFS/hardware backups deliberately accepts breakage, keeps no sensitive data, avoids ads; warns unsuitable for most, Windows usually wins absent shared concerns due broader hardware/software support and company resources|advice/reports|8585-8588,8612-8635\nCounterexample|12th gen Intel DDR5 NVIDIA desktop built ~9mo earlier onboard WiFi/Bluetooth/USB all work, Steam/emulators, VirtualBox Win10 one essential incompatible app flawless, basic use only, no fancy workload tested; OP also basic use|reports|8636-8647\n# UNLINKED\nR2164|reaction, repeated generic advice or sarcasm without distinct technical finding\nR2169|reaction, repeated generic advice or sarcasm without distinct technical finding\nR2179|reaction, repeated generic advice or sarcasm without distinct technical finding\nR2181|reaction, repeated generic advice or sarcasm without distinct technical finding\nR2018|reaction, repeated generic advice or sarcasm without distinct technical finding\nR2025|reaction, repeated generic advice or sarcasm without distinct technical finding\nR2038|reaction, repeated generic advice or sarcasm without distinct technical finding\nR1759|reaction, repeated generic advice or sarcasm without distinct technical finding\nR1765|reaction, repeated generic advice or sarcasm without distinct technical finding\nR1768|reaction, repeated generic advice or sarcasm without distinct technical finding\nR1773|reaction, repeated generic advice or sarcasm without distinct technical finding\nR1780|reaction, repeated generic advice or sarcasm without distinct technical finding",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 1,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        10666,
+        10667,
+        10668
+      ]
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 5,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        10686,
+        10687,
+        10688,
+        10689,
+        10690
+      ]
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 3,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        10718,
+        10719,
+        10720
+      ]
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 4,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        10711,
+        10712,
+        10713,
+        10714
+      ]
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 6,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        10636,
+        10639,
+        10653,
+        10654
+      ]
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 7,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        9844,
+        9845,
+        9846,
+        9847,
+        9848,
+        9849
+      ]
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 8,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        9865,
+        9866,
+        9867,
+        9868,
+        9869
+      ]
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 10,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        9882,
+        9883,
+        9884,
+        9885
+      ]
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 9,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        9911,
+        9912,
+        9921,
+        9922,
+        9923,
+        9924,
+        9925
+      ]
+    },
+    {
+      "auditFinding": 10,
+      "originalRow": 10,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        9913,
+        9914,
+        9915,
+        9919,
+        9920
+      ]
+    },
+    {
+      "auditFinding": 11,
+      "originalRow": 11,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        9939,
+        9940,
+        9941,
+        9942,
+        9943,
+        9945,
+        9946
+      ]
+    },
+    {
+      "auditFinding": 12,
+      "originalRow": 8,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        9987,
+        9988,
+        9989,
+        9990,
+        9991
+      ]
+    },
+    {
+      "auditFinding": 13,
+      "originalRow": 15,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        9992,
+        9993,
+        9994,
+        10001,
+        10013
+      ]
+    },
+    {
+      "auditFinding": 14,
+      "originalRow": 13,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        10019,
+        10020,
+        10021,
+        10022,
+        10023,
+        10024,
+        10025
+      ]
+    },
+    {
+      "auditFinding": 15,
+      "originalRow": 17,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        8533,
+        8534,
+        8535,
+        8541,
+        8542,
+        8543,
+        8544
+      ]
+    },
+    {
+      "auditFinding": 16,
+      "originalRow": 19,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        8567,
+        8568,
+        8572
+      ]
+    },
+    {
+      "auditFinding": 17,
+      "originalRow": 18,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        8602
+      ]
+    },
+    {
+      "auditFinding": 18,
+      "originalRow": 20,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        8595,
+        8596,
+        8597,
+        8598,
+        8603,
+        8604,
+        8605
+      ]
+    },
+    {
+      "auditFinding": 19,
+      "originalRow": 21,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        8621,
+        8622,
+        8623,
+        8624,
+        8627,
+        8628,
+        8629,
+        8630,
+        8631,
+        8633,
+        8634,
+        8635
+      ]
+    },
+    {
+      "auditFinding": 20,
+      "originalRow": 22,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source record checked; added or clarified cited detail while retaining existing valid clauses.",
+      "pointers": [
+        8637,
+        8638,
+        8639,
+        8641,
+        8642,
+        8643,
+        8644,
+        8646
+      ]
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    },
+    {
+      "original": 21,
+      "corrected": 21
+    },
+    {
+      "original": 22,
+      "corrected": 22
+    }
+  ],
+  "contextualEvidence": [],
+  "limitations": [
+    "Targeted source records checked; original valid clauses and pointer coverage preserved. External links unreviewed; no production acceptance or full independent semantic recall claim."
+  ],
+  "elapsedMs": 45086,
+  "origin": "C02"
+}
