@@ -1,0 +1,210 @@
+{
+  "id": "P003",
+  "candidateBlobSha": "7ddd8a964e010c1cfcef983ed148b2a61a1a4132",
+  "sourceBlobSha": "a6a4610c9a4a02e881aa16f2aff20a594f1aa18e",
+  "chunkCountRead": 4,
+  "targetsReviewed": 82,
+  "contextReviewed": 0,
+  "rowsReviewed": 39,
+  "exclusionsReviewed": 10,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "pointers": [
+        11744,
+        11823,
+        11824
+      ],
+      "targetIds": [
+        "R2459",
+        "R2470"
+      ],
+      "explanation": "OP specifically quit Premiere and intends to learn a replacement; the ledger generalizes Adobe and loses the actual editor.",
+      "proposedRepair": "Video editing|quit Adobe Premiere, intends learn another editor|OP requirement|11823-11824"
+    },
+    {
+      "category": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "pointers": [
+        11779,
+        11780,
+        11781
+      ],
+      "targetIds": [
+        "R2461"
+      ],
+      "explanation": "Overnight resolution attributed to NVIDIA issue correctly qualified, but OP explicitly accepts own sequencing error; distinction from driver defect matters.",
+      "proposedRepair": "Fedora Plasma|OP says known NVIDIA procedure; omitted intermediate reboot between step1 and2/3, self-attributed error, resolved overnight|OP account|11779-11781"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 4,
+      "pointers": [
+        11873
+      ],
+      "targetIds": [
+        "R2481"
+      ],
+      "explanation": "99% distro equivalence is a rhetorical numerical estimate, not measured; ledger omits magnitude.",
+      "proposedRepair": "Distro choice|commenter claims 99% same, start Ubuntu/Mint|subjective estimate|11873"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 9,
+      "pointers": [
+        11900,
+        11901,
+        11902,
+        11908
+      ],
+      "targetIds": [
+        "R2484"
+      ],
+      "explanation": "Nonprofit motivation and commercial funding claims not explicitly retained; source lead directly retrievable by pointer but extension URL should be retained for use.",
+      "proposedRepair": "Privacy|commenter claims nonprofit/open development disincentivizes data sales, corporate funding reviewed; blanket assurances unverified; https://addons.mozilla.org/es-MX/firefox/addon/multi-account-containers/|opinion/lead|11900-11908"
+    },
+    {
+      "category": "material omission",
+      "severity": "material",
+      "rowOrdinal": 13,
+      "pointers": [
+        11846,
+        11847
+      ],
+      "targetIds": [
+        "R2475"
+      ],
+      "explanation": "Windows Defender sufficiency explicitly limited to viruses, not privacy. Ledger drops the caveat in a privacy-focused migration.",
+      "proposedRepair": "Windows Defender|adequate antivirus for most per commenter, does not address privacy|opinion|11845-11847"
+    },
+    {
+      "category": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 15,
+      "pointers": [
+        22779,
+        22780,
+        22784,
+        22785
+      ],
+      "targetIds": [
+        "R5213",
+        "R5215"
+      ],
+      "explanation": "Source claims chip tools exclusively server-run, not merely server-capable. The exact alternative's feature gap remains ambiguous and should stay so.",
+      "proposedRepair": "Chip simulation|Cadence/Virtuso/xschem native Linux, OP claims exclusively server-run; unrelated reply reports missing features, referent uncertain|claims|22779-22785"
+    },
+    {
+      "category": "material omission",
+      "severity": "material",
+      "rowOrdinal": 16,
+      "pointers": [
+        22798,
+        24103,
+        24104,
+        24105,
+        24106,
+        24107,
+        24108,
+        24112,
+        24113
+      ],
+      "targetIds": [
+        "R5218",
+        "R5541"
+      ],
+      "explanation": "Drops explicit Windows/macOS poor fit for server/cloud/IoT and near-100% supercomputer/large scientific computation assertion; Polish reply says choose software first, OS secondary vendor offering, not only generic distinction.",
+      "proposedRepair": "Workload fit|one commenter rejects Windows/macOS for server/cloud/IoT; other argues software selected first, OS vendor-dependent, alleges near-total Linux HPC share and no technical basis for Autodesk exclusion|disputed opinions, not verified market share|22798,24103-24113"
+    },
+    {
+      "category": "misattribution",
+      "severity": "minor",
+      "rowOrdinal": 20,
+      "pointers": [
+        24092,
+        24093,
+        24094,
+        24095
+      ],
+      "targetIds": [
+        "R5538"
+      ],
+      "explanation": "Porting overhead explanation is from someone with partial experience only, not a completed full port.",
+      "proposedRepair": "Port economics|Windows built-ins may need separate POSIX libraries; commenter has partial porting experience, never full port|experience-limited hypothesis|24092-24095"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 21,
+      "pointers": [
+        22853
+      ],
+      "targetIds": [
+        "R5232"
+      ],
+      "explanation": "The recalled claim AutoCAD v14 first Windows release is left as vague version chronology; should preserve as uncertain recollection rather than assert fact.",
+      "proposedRepair": "AutoCAD history|mid-1990s Sun SPARCstations, possibly Solaris; commenter recalls v14 as first Windows release not yet out|unverified recollection|22850-22855"
+    },
+    {
+      "category": "unsupported claim",
+      "severity": "material",
+      "rowOrdinal": 31,
+      "pointers": [
+        24074,
+        24076,
+        24077,
+        24078,
+        24079,
+        24080,
+        24081
+      ],
+      "targetIds": [
+        "R5531",
+        "R5532",
+        "R5533",
+        "R5534"
+      ],
+      "explanation": "Phrase 'large plans/complex building lag' can read as observed lag. Source only asks whether zero lag on such workloads was achieved; no answer. Two separate reporters, VDI and KVM, must not be conflated.",
+      "proposedRepair": "VDI|hundreds Autodesk users per builder; power-user production latency questioned, unanswered|report/question|24073-24078; KVM/VFIO|sufficient cores/RAM + GPU/USB, no difference from bare metal per separate user; file size unanswered|report|24079-24081"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 35,
+      "pointers": [
+        13614
+      ],
+      "targetIds": [
+        "R2865"
+      ],
+      "explanation": "Fedora offline upgrade documentation named but URL omitted; canonical pointer resolves it. Preserve direct lead if consolidating.",
+      "proposedRepair": "Fedora|skip one release claimed, https://docs.fedoraproject.org/en-US/quick-docs/upgrading-fedora-offline/#sect-how-many-releases-can-i-upgrade-across-at-once|linked documentation uninspected|13613-13614"
+    },
+    {
+      "category": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 37,
+      "pointers": [
+        12946
+      ],
+      "targetIds": [
+        "R2712"
+      ],
+      "explanation": "RPM Fusion omission is alleged by commenter, not confirmed; ledger only states suggestion, losing the initial suspicion.",
+      "proposedRepair": "HTPC|commenter suspects RPM Fusion not configured; another asks about RPM Fusion/full ffmpeg/drivers|unconfirmed|12946,12959"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "No material false exclusion established across 10 exclusions. Media index has no P003 entries; external resources not inspected.",
+    "No adjudicated atomic gold set; no precision/recall estimate or production acceptance."
+  ],
+  "elapsedMs": 109383,
+  "origin": "A06; full frozen source/ledger comparison; global part-01 SHA verified"
+}
