@@ -1,0 +1,222 @@
+{
+  "schema": "semantic-audit-v1",
+  "id": "P044",
+  "origin": "A03",
+  "candidateBlobSha": "173a66d8644a44cce7cbcf3800b6342f5df6c1ed",
+  "sourceBlobSha": "aaefd07c178ca53e142c2867d7df1fb189fd8158",
+  "chunkCountRead": 4,
+  "targetsReviewed": 130,
+  "contextReviewed": 0,
+  "rowsReviewed": 42,
+  "exclusionsReviewed": 13,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "kind": "misattribution",
+      "severity": "material",
+      "row": 4,
+      "pointers": [
+        18712,
+        18713,
+        18723
+      ],
+      "targetIds": [
+        "R4098",
+        "R4101"
+      ],
+      "detail": "R4098 and R4101 have the same speaker index 5 within the thread. Ledger's 'one reports ... another' splits the same speaker into two apparent independent reports. The question about robustness and 'practically in the tree' assumption was followed by an explicit Fedora45 failure report from that speaker.",
+      "repair": "Project Resistor|Same speaker reports prior intermittent RPM Fusion/akmods boot failures now absent, asks if alternative more robust/in-tree, reports alternative not working Fedora45|No demonstrated robustness or in-tree status|18712-18713,18723"
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "row": 7,
+      "pointers": [
+        18782,
+        18783
+      ],
+      "targetIds": [
+        "R4112",
+        "R4113"
+      ],
+      "detail": "Question mentions Fedora setup steps on 'their website'; exact publisher/site not identified in source. Ledger wording can imply official Fedora documentation.",
+      "repair": "EAC Fedora|Commenter asks if Fedora setup steps already exist on unspecified website; reply says self-signed modules rejected by default|Unverified, no site identified|18782-18783"
+    },
+    {
+      "kind": "material omission",
+      "severity": "material",
+      "row": 19,
+      "pointers": [
+        12444,
+        12445,
+        12446,
+        12454,
+        12455
+      ],
+      "targetIds": [
+        "R2602",
+        "R2605"
+      ],
+      "detail": "Row retains willingness to enter full password for serious tasks but omits the exact supporting pointer 12446, which distinguishes short login PIN from sensitive operations. Existing pointer set therefore does not fully support the claim.",
+      "repair": "Authentication|OP wants convenient 4-digit login PIN, accepts full password for serious operations, rejects extra hardware and security reduction|12444-12446,12454-12455"
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "row": 23,
+      "pointers": [
+        12438,
+        12439,
+        12450,
+        12451,
+        12452,
+        12453,
+        12474,
+        12475
+      ],
+      "targetIds": [
+        "R2600",
+        "R2604",
+        "R2610"
+      ],
+      "detail": "Source notes blank password is possible but explicitly calls it a bad idea; 'blank/simple password suggested' conflates feasibility with recommendation, omits direct warning pointer and uncertain limits of alternate PIN guides.",
+      "repair": "Password alternatives|Blank password technically possible but discouraged; alternate PIN guides recalled, limits untested; separate simple-password suggestion and sudoers warnings|12438-12439,12450-12453,12474-12475"
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "row": 38,
+      "pointers": [
+        32403,
+        32404,
+        32405,
+        32406,
+        32407
+      ],
+      "targetIds": [
+        "R7450",
+        "R7451"
+      ],
+      "detail": "Vostro support report challenges the broad claim about model support, but source doesn't explicitly say whether that Vostro was originally sold with Windows. Do not frame it as proven counterexample to Windows-sold laptop claim.",
+      "repair": "Dell biometric support|One advises Linux-sold machines/LVFS and alleges Windows hardware unsupported; another reports supported ~3y Vostro sensor vs apparently unsupported same-era XPS13; original sales OS unspecified|Model variation, broad claim unverified|32403-32407"
+    },
+    {
+      "kind": "contradiction loss",
+      "severity": "material",
+      "row": 42,
+      "pointers": [
+        32396,
+        32397,
+        32398,
+        32167,
+        32168,
+        32169,
+        32170
+      ],
+      "targetIds": [
+        "R7446",
+        "R7391"
+      ],
+      "detail": "April reply asserts distros are all equivalent for fingerprints, whereas July reply explicitly says support depends on hardware AND distro and illustrates broader ASUS compatibility after moving to Arch. Ledger preserves ASUS experience but omits the opposing explicit assertion, and example does not specifically test fingerprints.",
+      "repair": "Fingerprint compatibility|Apr2025 commenter claims distro largely immaterial, hardware/DE determine support; Jul2025 commenter says hardware and distro matter, reports ASUS full-feature Arch setup but audio problem on Ubuntu|Conflicting opinions, ASUS biometric-specific result unknown|32396-32398,32167-32170"
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "row": 14,
+      "pointers": [
+        19483,
+        19484,
+        19485,
+        19486,
+        19487
+      ],
+      "targetIds": [
+        "R4323"
+      ],
+      "detail": "Claim about QEMU being excluded from EAC kernel is an uncertain recollection, already qualified, but userspace QEMU and kernel virtualization modules should remain separate concepts; source does not establish either actual omission or incompatibility.",
+      "repair": "Virtualization|Commenter uncertain about QEMU availability with EAC kernel; predicts in-tree modules work and out-of-tree modules may not; alternative kernel possible|No specific VM test, do not infer QEMU binary absent|19483-19487"
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "row": 24,
+      "pointers": [
+        31324,
+        31325,
+        31326,
+        31327,
+        31384,
+        31385,
+        31386
+      ],
+      "targetIds": [
+        "R7180",
+        "R7201"
+      ],
+      "detail": "OP explicitly claims the FIDO2 solution is substantially more secure than conventional alternatives; row preserves implementation and benefit but comparison is only partially represented elsewhere. Preserve as attributed claim, not established security measurement.",
+      "repair": "Biometric FIDO2|OP considers device-local scan/storage plus U2F more secure and useful for online accounts|Self-reported security judgment, no independent audit|31324-31327,31384-31386"
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "row": 9,
+      "pointers": [
+        18743,
+        18751,
+        18752,
+        18754,
+        18755,
+        18756,
+        18757,
+        18758,
+        18759,
+        18760,
+        18761,
+        18762,
+        18763,
+        18764,
+        18765,
+        18774,
+        18778
+      ],
+      "targetIds": [
+        "R4110"
+      ],
+      "detail": "Source describes a legitimate signed-driver compatibility path with Secure Boot retained; no evasion demonstrated. Exact key-removal command and enrollment sequence are unnecessary for high-level audit and should be scoped as a single user's configuration-specific report, not generally applicable anti-cheat instructions. This is a risk annotation, not a false result.",
+      "repair": "Fedora45 Fortnite|User reports recognized signed NVIDIA/v4l2loopback modules plus removal of previously rejected local MOK resolved launcher issue while Secure Boot remained enabled; matching kernel and verified provenance matter|Single configuration, no broad guarantee; retain canonical evidence, no procedural bypass guidance|18743-18778"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "exclusionReview": {
+    "confirmed": [
+      "R4111",
+      "R4446",
+      "R4326",
+      "R4327",
+      "R4328",
+      "R8141",
+      "R2613",
+      "R7187",
+      "R7197",
+      "R7198",
+      "R7199",
+      "R7200",
+      "R7394"
+    ],
+    "assessment": "All 13 reviewed. Gratitude and hoped-for game access without test, acknowledgments, AI-answer methodology/preferences, NVIDIA dismissals, anatomical jokes and historical nonspecific PAM usage do not add independent decision-relevant compatibility evidence."
+  },
+  "positiveChecks": [
+    "Rows1–10 retain unofficial maintainer scope, GSP limits and timeline uncertainty, signing trust debate, proprietary userspace distinction, exact tested Fedora/driver/kernel conditions and older-kernel caveat.",
+    "Rows11–18 distinguish dual boot and DKMS/headset/VM uncertainty, no confirmed CachyOS migration; Fedora KDE symptoms, exact package list and untested diagnostics preserved.",
+    "Rows19–23 preserve specific Ubuntu hardware, per-app GPU versus always-dGPU workaround, Wayland screensaver limitations and password convenience/security debate.",
+    "Rows24–33 retain biometric device-local storage, disputed security claims, proposed TPM scheme, first-login keyring limitation, exact reader IDs, PAM and NOPASSWD tradeoffs.",
+    "Rows34–42 preserve actual device-specific and DE-specific reports, KDE lock vs SDDM, ThinkPad encrypted-home condition, Framework support and unsupported Dell model uncertainty."
+  ],
+  "limitations": [
+    "Complete frozen source text and candidate compared; external links not inspected; no indexed media for P044.",
+    "The current conversation contains earlier P044 extraction under another worker role, so this is a fresh source comparison but not a blinded independent-model evaluation.",
+    "Row9 is a scope/risk annotation, not a demonstrated semantic defect; no atomic gold set, precision/recall or production acceptance."
+  ],
+  "elapsedMs": 98566
+}
