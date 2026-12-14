@@ -1,0 +1,389 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P005",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "02118fba71528acaf129dc00217c80bb5f15dc87",
+  "sourceBlobSha": "823718fdfa556baf13f5e4a549d9262e80d2033c",
+  "auditBlobSha": "e8f3fe24626b006aee4acd182578d7a498cb9ac7",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R4868",
+    "R4869",
+    "R4870",
+    "R4871",
+    "R4872",
+    "R4873",
+    "R4874",
+    "R4875",
+    "R4876",
+    "R4877",
+    "R4878",
+    "R4879",
+    "R4880",
+    "R4881",
+    "R4882",
+    "R4883",
+    "R4884",
+    "R4885",
+    "R4886",
+    "R4887",
+    "R4888",
+    "R4889",
+    "R4890",
+    "R4891",
+    "R4892",
+    "R4804",
+    "R4805",
+    "R4806",
+    "R4807",
+    "R4808",
+    "R4809",
+    "R4810",
+    "R4811",
+    "R4812",
+    "R4813",
+    "R4814",
+    "R4815",
+    "R4816",
+    "R4817",
+    "R4818",
+    "R4819",
+    "R4820",
+    "R4821",
+    "R4822",
+    "R4823",
+    "R4824",
+    "R4825",
+    "R4826",
+    "R4827",
+    "R4828",
+    "R4829",
+    "R4830",
+    "R4831",
+    "R4832",
+    "R4833",
+    "R4834",
+    "R4835",
+    "R4836",
+    "R4837",
+    "R4838",
+    "R4839",
+    "R4840",
+    "R4841",
+    "R4842",
+    "R4843",
+    "R4844",
+    "R4845",
+    "R4846",
+    "R4847",
+    "R4848",
+    "R4849",
+    "R4850",
+    "R4851",
+    "R4852",
+    "R4853",
+    "R4854",
+    "R5151",
+    "R5152",
+    "R5153",
+    "R5154",
+    "R5155",
+    "R5156",
+    "R5157",
+    "R5158",
+    "R5159",
+    "R5160",
+    "R5161",
+    "R5162",
+    "R5163",
+    "R5164",
+    "R5165",
+    "R5166",
+    "R5167",
+    "R5168",
+    "R5169",
+    "R5170",
+    "R5171",
+    "R5172"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 20,
+    "uniqueEvidence": 450,
+    "coveredTargets": 94,
+    "excludedTargets": 4,
+    "totalTargets": 98,
+    "contextCount": 0
+  },
+  "ledger": "# CAD market and porting\nProfessional workflow|Rhino/Fusion dualboot disrupts file/project organization, FreeCAD maturity insufficient and Wine reliability concern; AutoCAD/Revit work requirement; separate CAD/PowerPoint Windows vs FEM Linux; Autodesk-only KVM switch laptop, FreeCAD wire not closed|reports|21018-21029,21080-21086,21092-21093,22553-22559\nEconomics|99% Windows commercial engineering software estimate excludes frontier custom software, unverified, feedback loop availability/demand Valve analogy, decades workflows muscle memory months-years iteration, enterprises hundreds/thousands apps single desktop/AD policy, employees use employer OS; Rhino/Fusion market share no incentive; contractual/DRM conjecture; OP cites <10% Linux userbase premise and ~45% Microsoft cloud revenue estimate; hypothesizes preferential Windows-only engineering assistance and forgone Linux revenue, all unverified|opinions|21030-21039,21050-21056,21087-21090,21095,21125-21129,21255-21266,21331-21335,21340-21342\nPorting|Windows DLL/API/upstream dependencies may need rewrite, file/memory handling, testing supported1–2 distros hardware every significant update; OP summarizes respondents on support staffing/training and customer bugs/premium cost, small market and linked manufacturing/cost/materials software, conjectures porting could exceed cost of building anew; OP suggests smaller extensible CAD on stable distro container/VM; OP separately proposes client-side WASM cloud CAD execution; alleges Windows-dependent API/file/memory barriers and lack of vendor interest, feasibility not demonstrated|opinions; OP synthesis not independent corroboration|21267-21268,21274-21300,21323-21330,21332-21335,21436-21440\nPlatform|Distro dependency/ABI/display changes, wrapped Windows executable translation layer or single package format suggested; Qt already Maya Linux and commercial3D, KiCad wxWidgets Wayland limitation alleged, support configuration costs vs customers; Mac AutoCAD exists, Linux home vs business willingness to pay disputed, FOSS community motivation; commenter alleges Autodesk lobbying for creative-industry Linux hardware standard; other denies Microsoft control, predicts AutoCAD on Android Google-books if popular; businesses reluctant to fund Autodesk support per firsthand experience|claims/opinions|21343-21385\nHistory|MCAD Unix AIX/IRIX/HPUX/Solaris/Tru64/OpenVMS proprietary workstations, Windows port after late1990s PC performance, Unix EOL/high POWER cost, multipurpose PCs; historical fractured ABI/audio/X11/Mesa/pro GPU barriers vs current RHEL clones and mature drivers/Wayland claims; BRL-CAD at RHEL/Alma workplace, integrated subscriptions likely cloud before Linux; separate university user adopted Linux because Windows X-terminal rendered color-coded Unix CAD/layout designs incorrectly; 386 Unix CAD workstation ad recollection; timing/market focus/inertia, standalone→integrated MCAD, decision-makers favor familiar market leader; RHEL/clones near enterprise standard allegedly most ISV-supported; ECAD major vendor Linux packages contrast|account|21098-21122,21077-21079,21318-21320\nIC design|Counterexample serious EDA Linux Synopsys/Cadence/Mentor Siemens, Unix since late80s VAX/Daisy/Apollo→Sun→Linux, C shell four decades legacy, X11 remote display dependence and Wayland concern; CERN/research varied; one claims 100% serious IC design tools Linux (unverified); chip designer reports >40y experience|reports|21057-21067,21091,21129\nOther platforms|Mechanical engineer uncertain Inventor Linux/Mac and SolidWorks Mac product, CATIA Unix origin/current build uncertain; NX RedHat/SuSE claimed; Maya Linux/Mac, AutoCAD2018 browser Emscripten/WASM Google demo recalled; no verified current availability|claims|21040-21049,21093,21349-21355,21417\nAutoCAD limitations|Workplace primarily AutoCAD single-threaded/limited GPU rendering alleged, 2D cultural inertia and declining relevance; mature specialized industry ecosystem, historical DOS command-only architecture classes1999–2003|reports/opinions|21068-21076,21315-21316,21436-21440\n# Alternatives\nCommercial|BricsCAD/GStarCAD Linux reported good, BricsCAD Civil3D-like functions but less sophisticated than Civil3D/OpenRoads, plain AutoCAD mostly covered; ARES Commander/VariCAD; Bricsys user 2D/3D parity for own work perpetual license, BIM below Revit; Debian/Fedora packages AUR manually edited build installed trial, 3y vs lifetime pricing question|reports/leads|21094,21121,21135-21146,21214-21215,21336,21418-21425,22615-22617\nOpenCADStudio|Decades AutoCAD/MicroStation user FreeCAD alien despite years trying, OpenCADStudio Hakan easier usable after months, financially supports; future superiority conjecture; IngeCAD https://ingecad.org/ claims native Linux AutoCAD-like, untested|reports/leads|21301-21314,21337-21339,21421-21423,21433-21435\nFreeCAD|OP 2D okay 3D difficult, SolveSpace workflow/guide failure; 20y AutoCAD professional rejects FOSS for serious work; commenter regards pre1.0 unusable developer-test builds, 1.0/1.1 competent if intended workflow learned via video, personally retains Fusion to avoid relearning, Celeron friend satisfied secondhand; OP completed small project ~2y earlier and intends1.1 trial, novice tweaks easy; Inventor easier but froze losing tens minutes, FreeCAD backups no crash since1.1 for modest work; OP considers offline Win10/11; 20y AutoCAD professional uses Linux personal PCs and Windows work PC for Adobe/CAD|reports|21130-21134,21171-21174,21200-21205,21213,21426-21432\nCloud|Onshape browser OS independence, version control better than PDM and stability better than SolidWorks claimed; online vendor lock-in/cloud file control and sensitive industrial designs concern, hobby 3D printing fine public files believed paid privacy, insufficient architecture complexity; FreeCAD local ownership and future source compilation preferred|reports/opinions|21047-21048,21123,21147-21148,21165-21170,21269-21273,21321-21322,22560-22564\nFormats|DWG proprietary evolving de facto standard, ODA nonprofit Linux SDK paid strict membership/no source redistribution, FreeCAD DWG import/export external proprietary DWG↔DXF converter last checked; OP avoids DWG/vendor lock-in|claims|21175-21185\nDomain tools|Architecture BricsCAD BIM/FreeCAD/Bonsai OpenBIM; structural FreeCAD/Bonsai/OpenSees/Code_Aster/SALOME analysis IFC; MEP same BIM trio less mature Windows; coordination IFC same trio; 2D LibreCAD/QCAD simple vs BricsCAD professional; surveying FreeCAD/QGIS/GRASS/Blender complementary; industrial NX/FreeCAD/BricsCAD NX not construction focused|unverified recommendations|21387-21416\nOther tools|LibreCAD nonprofessional, Blender 2D/3D personal, OpenSCAD 3D printing poor part relationships; FluidCAD, IFC open standards, BricsCAD Shape free/DraftSight2019 2D lead, Creo Linux rumor repeated5y, Maya forum lead https://forums.autodesk.com/t5/maya-forum/maya-2025-2026-on-linux/td-p/13617041, Blender design plugins/FreeCAD tutorials; FreeCAD/LibreCAD/OpenSCAD explicitly recommended|reports/leads|21196-21199,21206-21211,21214-21215,21338-21339,22622-22624\nWorkflow|Application maturity determines productivity, vendor support issue, use Windows if required; NixOS daily reliable non-Office job counterexample; AutoCAD 2.5D question; change workflow on Windows before OS switch; R4841 recommends AutoCAD for serious work via dualboot or WinBoat; later WinBoat no-GPU-acceleration claim in VM GPU row|opinions|21149-21164,21186-21195,22583-22584\n# Compatibility and virtualization\nWindows options|Dec2025 commenter claims neither AutoCAD nor SolidWorks has native Linux support or acceptable compatibility-layer execution; VM requires resources, dualboot or separate work/personal computers (20y experience); employer/vendor unsupported even VM and colleague interoperability concern; alleged deliberate Autodesk anti-Linux checks including Revit unverified; paid and open-source alternatives vary widely in quality/features|advice/claims|22598-22613,22618-22620\nDualboot|Windows after Linux may overwrite boot record, separate SSD advised; OP75GB free500GB disk insufficient per replies; infrequent Windows boot updates resource lag up to hour past Win10 up to hour, Win11 reportedly more pronounced, Linux update timing controllable; commenter claims existing Windows-first installation easier, separate SSD still preferred, no guarantee|reports/advice|22566-22578,22582,22585-22593\nVM GPU|Winboat/WinApps lack GPU acceleration claim, KVM GPU advanced; counterexample VMware free noncommercial GPU virtualization subjectively seamless/zero-effort, benchmark programs ~80% bare metal, not a CAD benchmark, VirtualBox buggy for speaker|reports|22579-22581,22594-22597\nCompatibility leads|Bottles Fusion360 installer; SketchUp Wine, Open IFC Viewer; BricsCAD25 Wine reportedly better than native, Twinmotion Lutris Mint video lead, no Revit/Archicad equivalent, BricsCAD BIM limited vs Revit, KVM Tiny10 Revit resource-heavy attempt unresolved|reports/leads|22560,22614-22617,22621,22625\n# UNLINKED\nR4885|unspecific future European policy speculation\nR4825|unanswered VM feasibility question\nR4852|terminology clarification only\nR5154|emoji reaction",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 2,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Distinct numerical premises and commercial hypotheses",
+      "pointers": [
+        21256,
+        21259,
+        21260,
+        21261,
+        21262,
+        21264,
+        21265
+      ]
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 2,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Explicit scope",
+      "pointers": [
+        21128,
+        21129
+      ]
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 3,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Distinguish WASM from native compilation",
+      "pointers": [
+        21274,
+        21275,
+        21276,
+        21277
+      ]
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 4,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Separate platform and support assertions",
+      "pointers": [
+        21350,
+        21355,
+        21366,
+        21374,
+        21375
+      ]
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 5,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Preserve historical and market rationale",
+      "pointers": [
+        21078,
+        21098,
+        21099,
+        21100,
+        21108,
+        21114,
+        21122
+      ]
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 6,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Attribution and experience",
+      "pointers": [
+        21058,
+        21062
+      ]
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 11,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Version distinction and migration costs",
+      "pointers": [
+        21200,
+        21201,
+        21202,
+        21203,
+        21204,
+        21205
+      ]
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 11,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Concrete fallback practices",
+      "pointers": [
+        21134,
+        21426,
+        21427
+      ]
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 10,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Exact lead",
+      "pointers": [
+        21433,
+        21434
+      ]
+    },
+    {
+      "auditFinding": 10,
+      "originalRow": 15,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Restore identifiable lead and recommendation",
+      "pointers": [
+        21210,
+        21211,
+        22622
+      ]
+    },
+    {
+      "auditFinding": 11,
+      "originalRow": 18,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Correct reversed comparison",
+      "pointers": [
+        22586,
+        22587,
+        22588,
+        22589
+      ]
+    },
+    {
+      "auditFinding": 12,
+      "originalRow": 18,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Install order condition",
+      "pointers": [
+        22569,
+        22570
+      ]
+    },
+    {
+      "auditFinding": 13,
+      "originalRow": 19,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Benchmark scope",
+      "pointers": [
+        22594,
+        22595,
+        22596,
+        22597
+      ]
+    },
+    {
+      "auditFinding": 14,
+      "originalRow": 16,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Distinct workflow advice",
+      "pointers": [
+        21186,
+        21187
+      ]
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    }
+  ],
+  "limitations": [
+    "All 14 audit findings checked against relevant source passages; unchanged clauses preserved. External links not inspected; no production acceptance. Exact validator logic reproduced in JS."
+  ],
+  "elapsedMs": 28383,
+  "origin": "C05"
+}
