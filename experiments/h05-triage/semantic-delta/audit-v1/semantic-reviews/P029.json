@@ -1,0 +1,271 @@
+{
+  "schema": "semantic-audit-v1-pack",
+  "pack": "P029",
+  "candidateBlobSha": "dfd1370139f6923d7a7d276222f938e41dc7f96c",
+  "sourceBlobSha": "f4d97677fff39818d4fadf0ba51710cdc57d90c3",
+  "chunkCountRead": 4,
+  "targetsReviewed": 108,
+  "contextReviewed": 0,
+  "rowsReviewed": 26,
+  "exclusionsReviewed": 10,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "pointers": [
+        12494,
+        12501,
+        12502,
+        12506
+      ],
+      "targetIds": [
+        "R2614"
+      ],
+      "detail": "No reported attacks and KEV absence are dated claims, not proof of no attacks; ledger already qualifies but 'no observed exploitation' slightly exceeds absence of reports.",
+      "proposedRepair": "As of Dec11 OP says no reported real-world use or KEV entry; no independent confirmation."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 4,
+      "pointers": [
+        12535
+      ],
+      "targetIds": [
+        "R2621"
+      ],
+      "detail": "Comparison to ability to install OS on decade-old PCs omitted, a reason for OEM bootloader policy objection.",
+      "proposedRepair": "PC decade-old hardware OS choice contrasted with Android abandonment; proprietary UI duplication reportedly increases port effort."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 5,
+      "pointers": [
+        12605
+      ],
+      "targetIds": [
+        "R2636"
+      ],
+      "detail": "Recent multiple high-profile CVEs with Debian fix but neither Ubuntu nor RHEL fix not clearly stated, beyond generalized speed claim.",
+      "proposedRepair": "Separate commenter cites several recent high-profile CVEs patched Debian but not Ubuntu/RHEL; no enumerated set."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 7,
+      "pointers": [
+        12565,
+        12567,
+        12580,
+        12582,
+        12594,
+        12602
+      ],
+      "targetIds": [
+        "R2634",
+        "R2635"
+      ],
+      "detail": "Opposing ~98% estimate explicitly refers to current security-support scope; omission of temporal/support boundary may imply universal vulnerable packages.",
+      "proposedRepair": "Blog estimates ~98% all packages never updated and >75% known-vulnerable packages lack updates; critic claims ~98% vulnerable packages patched in current security-support scope, methodology disputed."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 9,
+      "pointers": [
+        34719,
+        34720,
+        34721,
+        34735,
+        34736,
+        34741,
+        34748,
+        34749,
+        34800
+      ],
+      "targetIds": [
+        "R8051",
+        "R8055",
+        "R8057",
+        "R8060",
+        "R8071"
+      ],
+      "detail": "Different commenters' policies flattened: one would not use EOL kernel anywhere except airgapped, another internal maybe, another retain if no CVEs and stakeholder agreement; no consensus that internal is safe.",
+      "proposedRepair": "Internet-facing upgrade; internal maybe per one; another refuses EOL except airgapped; retain only if backported or no known CVEs/stakeholders agree per other comments."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 9,
+      "pointers": [
+        34801,
+        34802
+      ],
+      "targetIds": [
+        "R8072"
+      ],
+      "detail": "Commenter connects maintenance concerns to low corporate desktop adoption, explicitly distinguishes desktops from servers; omitted opinion.",
+      "proposedRepair": "Commenter speculates corporate Linux desktop scarcity due maintenance, explicitly not server adoption; no measured prevalence."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 10,
+      "pointers": [
+        34778,
+        36020,
+        36023
+      ],
+      "targetIds": [
+        "R8064",
+        "R8369"
+      ],
+      "detail": "Explicit enterprise avoidance of EOL and support-contract-required configuration compressed; upstream and vendor EOL differ.",
+      "proposedRepair": "Enterprise avoid vendor EOL; upstream EOL not necessarily vendor EOL; choose officially supported configuration under contract."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 11,
+      "pointers": [
+        36032
+      ],
+      "targetIds": [
+        "R8371"
+      ],
+      "detail": "Ledger normalizes original HTTP URL to HTTPS without verifying endpoint; canonical pointer preserved.",
+      "proposedRepair": "Preserve exact source http://www.kroah.com/log/blog/2026/02/16/linux-cve-assignment-process/ as unreviewed lead."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 15,
+      "pointers": [
+        36041,
+        36042,
+        36043,
+        36044
+      ],
+      "targetIds": [
+        "R8374"
+      ],
+      "detail": "Kernel nonbreakage is qualified by 'if at all possible', usually achieved; no absolute compatibility guarantee.",
+      "proposedRepair": "Kernel aims not to break userspace where possible; third-party modules often break; containers isolate userspace/library mismatch only."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 16,
+      "pointers": [
+        35628
+      ],
+      "targetIds": [
+        "R8270"
+      ],
+      "detail": "Specific rationale for late security discovery in GNU C applications omitted.",
+      "proposedRepair": "Commenter says C applications may have unusual vulnerabilities undiscovered years/decades; security updates recommended."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 17,
+      "pointers": [
+        35631,
+        35632
+      ],
+      "targetIds": [
+        "R8270"
+      ],
+      "detail": "Hardware replacement risk includes inability to transplant existing disk to new hardware with old kernel.",
+      "proposedRepair": "Old kernel may prevent disk transplant to replacement hardware; newer applications need newer libraries."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 18,
+      "pointers": [
+        33124,
+        33135,
+        33207,
+        33208,
+        33209
+      ],
+      "targetIds": [
+        "R7640",
+        "R7642",
+        "R7659"
+      ],
+      "detail": "Distro/DE hopping suggestion and comparative opinion that updates break Linux less than Windows missing.",
+      "proposedRepair": "Try distro/desktop hopping per longtime user; another claims updates break Linux less than Windows, suspects deeper config issue."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 20,
+      "pointers": [
+        33132,
+        33133,
+        33134
+      ],
+      "targetIds": [
+        "R7642"
+      ],
+      "detail": "Maintained host is sensible but not explicitly stated in suggestion, distinguish as added condition rather than sourced claim.",
+      "proposedRepair": "Frozen disposable VM without browser; recreate on compromise per commenter; maintaining host is separate safety qualification."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 20,
+      "pointers": [
+        33139,
+        33140
+      ],
+      "targetIds": [
+        "R7645"
+      ],
+      "detail": "Backup advice explicitly accepts loss of latest few hours when wiping compromised system.",
+      "proposedRepair": "External/cloud backups and willingness to lose recent work if restore needed; VM hardware availability conjecture."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 26,
+      "pointers": [
+        35016,
+        35017,
+        35018
+      ],
+      "targetIds": [
+        "R8101"
+      ],
+      "detail": "Claim links increasing use to improvement; attribution to hard work omitted.",
+      "proposedRepair": "Commenter claims exponential usage/improvement, Linux stability/drivers ahead of Windows, credits hard work; unmeasured."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 1,
+      "pointers": [
+        12514,
+        12515
+      ],
+      "targetIds": [
+        "R2614"
+      ],
+      "detail": "Linked publisher writeup not inspected; security and version claims depend on dated OP report.",
+      "proposedRepair": "Retain HOL writeup and publisher disclosure; independent verification outstanding."
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "No inventory media entries; external security writeups and tracker links unreviewed. Audit of source fidelity, not current CVE verification. No operational exploitation details added.",
+    "All ten exclusions checked; no distinct actionable finding identified. No adjudicated gold set/exact recall. Ordinals 1-based."
+  ],
+  "elapsedMs": 66835,
+  "origin": "A05",
+  "originalUnchanged": true
+}
