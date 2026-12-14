@@ -1,0 +1,268 @@
+{
+  "id": "P007",
+  "candidateBlobSha": "9b95e9ee12d7f7637b55aac8086a0f7046d7219b",
+  "sourceBlobSha": "341bc282978587ef208b0afc92c6ecf13b0dc764",
+  "chunkCountRead": 4,
+  "targetsReviewed": 70,
+  "rowsReviewed": 25,
+  "exclusionsReviewed": 5,
+  "fullSourceRead": true,
+  "contextRecordsReviewed": 0,
+  "findings": [
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "targetIds": [
+        "R3085"
+      ],
+      "pointers": [
+        14769,
+        14797,
+        14798,
+        14801,
+        14802
+      ],
+      "explanation": "Prior Ubuntu use lasted one year; OP intended to stay despite issues and explicitly considered DE change as alternative to distro change.",
+      "proposedRepair": "Kubuntu web dev|prior Ubuntu1y then Windows Adobe; no current app blocker, intends Linux despite annoyances; DE/distro change considered, newer hardware vs drivers suspected|14769-14805"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 2,
+      "targetIds": [
+        "R3087",
+        "R3088",
+        "R3089"
+      ],
+      "pointers": [
+        14811,
+        14812,
+        14813,
+        14814,
+        14819,
+        14820,
+        14824
+      ],
+      "explanation": "Initial desire not to switch immediately and subsequent willingness to test newer distros omitted; >=5.10 is a suggestion, not verified cause/fix.",
+      "proposedRepair": "Kubuntu20.04.3|initially reluctant switch, Manjaro/Pop shortlist; advice >=5.10 based on assumed5.4, actual5.11.0-43 already meets; later willing to try newer distro|reports/advice"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 4,
+      "targetIds": [
+        "R3090",
+        "R3092"
+      ],
+      "pointers": [
+        14828,
+        14832,
+        14833
+      ],
+      "explanation": "Windows counterreport is in reply to hibernate, not specifically general resume or standby. Estimate retains 10–20% but mode needs precision.",
+      "proposedRepair": "Hibernate|never worked for R3090, R3092 estimates Windows hibernate failure10–20%; distinguish OP standby/login failure|14828,14832-14833"
+    },
+    {
+      "type": "material omission",
+      "severity": "material",
+      "rowOrdinal": 8,
+      "targetIds": [
+        "R2041"
+      ],
+      "pointers": [
+        10050,
+        10051,
+        10052,
+        10053,
+        10054,
+        10055,
+        10056,
+        10057
+      ],
+      "explanation": "Student's actual workload constraint (schoolwork and gaming with father-purchased PC) omitted, despite relevance to recommendation and upgrade budget.",
+      "proposedRepair": "Mint Cinnamon novice|student using father-purchased PC, wants speed for schoolwork/gaming; slow Firefox, driver installation fails, wired audio pops, Win11 Ventoy return; driver diagnosis unconfirmed|10049-10057"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 9,
+      "targetIds": [
+        "R2043"
+      ],
+      "pointers": [
+        10062,
+        10063
+      ],
+      "explanation": "Raw diagnostic omits temperature53°C, bus01:00.0, EGL1.5 and renderer platforms; temperature and active graphics stack aid reproducibility; no interpretation of conflicting GPU arch label.",
+      "proposedRepair": "GT710 GK208B|inxi source reports Fermi2, nouveau kernel,53°C PCI01:00.0, X11/modesetting, EGL1.5 nouveau/swrast gbm/x11/surfaceless/device, Wayland inactive; preserve raw contradictory arch label|10063"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 10,
+      "targetIds": [
+        "R2046"
+      ],
+      "pointers": [
+        10085,
+        10086,
+        10087
+      ],
+      "explanation": "Kubuntu22.04 advice explicitly links fractional scaling to driver470 support, whereas ledger makes scaling and compatibility less clear.",
+      "proposedRepair": "Legacy GPU + fractional scaling|Kubuntu22.04 KDE proposed for scaling and claimed driver470 support; Cinnamon/XFCE criticized for scaling, KDE graphics demands caveat|10085-10087"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 11,
+      "targetIds": [
+        "R2050"
+      ],
+      "pointers": [
+        10096,
+        10097,
+        10098,
+        10099,
+        10100
+      ],
+      "explanation": "Offer of setup tips includes ~2h estimate, not demonstrated; multiple OS bricks and restoration purpose retained.",
+      "proposedRepair": "Recovery|DOS-era user bricked OS multiple times during NVIDIA/HDR setup; clone for next failure; offers ~2h setup tips not supplied or measured|10096-10100"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 15,
+      "targetIds": [
+        "R2066"
+      ],
+      "pointers": [
+        10137,
+        10138,
+        10139
+      ],
+      "explanation": "WSL terminal-only assertion is an attributed simplification, not a feature limit established by source. Qualifier correctly says incomplete but repair should explicitly avoid carrying it as current fact.",
+      "proposedRepair": "WSL|daily user recommends for hit-or-miss driver situation, describes VM-like terminal experience; terminal-only characterization not validated|10137-10139"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 16,
+      "targetIds": [
+        "R3110"
+      ],
+      "pointers": [
+        14905,
+        14906,
+        14907,
+        14908,
+        14917,
+        14918,
+        15010,
+        15011,
+        15012,
+        15033,
+        15034,
+        15035,
+        15036,
+        15037
+      ],
+      "explanation": "Librem Mini acquired to address suspected kernel driver lack on store hardware; almost year on current machine, browser adblock/NoScript precautions and considering Windows return after persistent failures omitted.",
+      "proposedRepair": "Librem Mini|bought2021 to address suspected retail hardware/kernel support; ~year on current PC, decade migration effort; adblock/NoScript used, no admitted system file deletion; considering Windows return, wants stable desktop for months|14917-14918,15009-15016,15033-15040"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 17,
+      "targetIds": [
+        "R3110"
+      ],
+      "pointers": [
+        14925,
+        14927,
+        14928,
+        14929,
+        14934,
+        14935,
+        14936,
+        14938,
+        14940,
+        14941,
+        14942,
+        14943,
+        14944
+      ],
+      "explanation": "Fedora35/36 each broke after approximately one month; Neon accumulating minor issues; no updates for Fedora36 motivated by previous failure; Timeshift avoidance was due prior experience.",
+      "proposedRepair": "Neon4mo|update path broken, wifi and smaller issues accumulate, reinstall froze boot; Fedora35/36 total2mo (~1mo each), Timeshift rollback login input failure; Fedora36 no updates/Timeshift after prior failure, suspected VirtualBox corruption|14924-14945"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 18,
+      "targetIds": [
+        "R3110"
+      ],
+      "pointers": [
+        14955,
+        14958,
+        14959,
+        14960,
+        14961
+      ],
+      "explanation": "Mint installer could not find or connect WiFi, OS similarly; '~10 minutes' is duration of trial, not installer run time.",
+      "proposedRepair": "Mint20.3 Cinnamon|trial ~10min, installer and installed OS couldn't find/connect WiFi, no updates possible|14955-14961"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 19,
+      "targetIds": [
+        "R3110"
+      ],
+      "pointers": [
+        14973,
+        14974,
+        14975,
+        14976,
+        14977,
+        14978,
+        14979,
+        14980,
+        14981,
+        14982,
+        14983,
+        14984,
+        14985
+      ],
+      "explanation": "Leap trial ~10min never reached installation, Tumbleweed prior installation succeeded but package dependency error arose on first terminal package attempt.",
+      "proposedRepair": "openSUSE|Tumbleweed installed months earlier, first terminal package attempt dependent packages missing; Leap15.4 KDE ~10min aborted pre-install summary to protect data drive|14973-14985"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 23,
+      "targetIds": [
+        "R3120",
+        "R3121"
+      ],
+      "pointers": [
+        15103,
+        15104,
+        15105,
+        15106,
+        15107
+      ],
+      "explanation": " 'partial negative' ambiguously suggests a failed test; source says nothing came back negative and not all tests were run. Does not establish RAM/CPU healthy.",
+      "proposedRepair": "Memtest86|>1h incomplete suite, no reported errors in tests run; full suite planned, hardware fault not ruled out|15103-15107"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Independent single-model comparison of complete text; no adjudicated atomic gold set or exact recall/precision.",
+    "All five exclusions inspected: R3102 question CPU identity answered by R3103; R2052 generic polemic, R2053/R2054 insults, R3118 rhetorical repetition without distinct actionable claim.",
+    "No indexed media dependency for this pack; external links not inspected; no production acceptance.",
+    "Row ordinals 1-based excluding headings/UNLINKED."
+  ],
+  "elapsedMs": 74039,
+  "origin": "A01"
+}
