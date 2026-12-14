@@ -1,0 +1,26 @@
+{
+  "A": {
+    "records": 379,
+    "elapsedMs": 117616,
+    "rows": 104,
+    "references": 1140,
+    "invalid": []
+  },
+  "B": {
+    "records": 379,
+    "elapsedMs": 115466,
+    "rows": 88,
+    "references": 1138,
+    "invalid": []
+  },
+  "throughputA": 193.34104203509727,
+  "throughputB": 196.94109088389655,
+  "relativeGain": 0.018620199885680533,
+  "limitations": [
+    "Same-chat carryover",
+    "Elapsed includes retrieval and validation, excludes commits",
+    "No independent semantic audit",
+    "Reference count not semantic recall"
+  ],
+  "decision": "Await High semantic audit before selecting batch size; no production changes."
+}
