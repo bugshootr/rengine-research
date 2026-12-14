@@ -1,0 +1,238 @@
+{
+  "id": "P009",
+  "candidateBlobSha": "9d1550cacf29db159654137bf2e6e785f63abbed",
+  "sourceBlobSha": "43b2d5d03650877ca53d73cdd3eee18337be4886",
+  "chunkCountRead": 4,
+  "targetsReviewed": 73,
+  "contextReviewed": 16,
+  "rowsReviewed": 49,
+  "exclusionsReviewed": 6,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "rowOrdinal": 1,
+      "type": "context contamination",
+      "severity": "minor",
+      "pointers": [
+        12103,
+        12104,
+        12105,
+        12106,
+        12108
+      ],
+      "targetIds": [
+        "R2517"
+      ],
+      "contextIds": [
+        "R2518",
+        "R2519"
+      ],
+      "explanation": "Target R2517 merely asks whether a USB trial preceded deletion; confirmation and recommendation originate from context R2518/R2519. Attribution is present but no explicit context boundary in row.",
+      "proposedRepair": "Migration|target asks whether live USB trial preceded Windows deletion|question; context separately: OP confirms deletion, other commenter recommends Mint/Debian live USB or VM|12103-12108"
+    },
+    {
+      "rowOrdinal": 2,
+      "type": "scope distortion",
+      "severity": "minor",
+      "pointers": [
+        12165,
+        12167,
+        12168,
+        12170,
+        12171,
+        12173,
+        12174,
+        12175
+      ],
+      "targetIds": [
+        "R2527"
+      ],
+      "contextIds": [
+        "R2526"
+      ],
+      "explanation": "Target's advice to pursue goals rather than open EXE is correct; OP's three-hour failure and USB problem derive from context and should not count as independent target findings.",
+      "proposedRepair": "Migration learning|allow more time, focus goals rather than opening Windows EXE; three hours considered insufficient|target advice R2527; contextual OP reports multiple media tools failed USB recognition|12165-12175"
+    },
+    {
+      "rowOrdinal": 7,
+      "type": "context contamination",
+      "severity": "material",
+      "pointers": [
+        12193,
+        12194,
+        12197,
+        12203,
+        12205,
+        12206,
+        12207,
+        12208,
+        12209,
+        12213,
+        12214,
+        12216,
+        12219,
+        12220,
+        12221,
+        12222,
+        12224,
+        12225,
+        12227,
+        12237,
+        12238,
+        12239,
+        12240,
+        12241,
+        12243,
+        12255,
+        12256,
+        12257
+      ],
+      "targetIds": [
+        "R2538"
+      ],
+      "contextIds": [
+        "R2531",
+        "R2534"
+      ],
+      "explanation": "R2538 target supports only generic Windows USB/BIOS/reinstall advice. Detailed borrowed-PC Media Creation Tool procedure, repeated success, deletion of partitions, screenshot, Ventoy/exFAT and tutorial originate in context R2531/R2534; row labels context but combines independent context propositions into target ledger. Destructive disk deletion also needs explicit backup caveat.",
+      "proposedRepair": "Windows reinstall|Windows installation USB, boot via BIOS, reinstall|target R2538|12255-12257; route detailed context R2531/R2534 separately, retain URLs/screenshot unresolved, backup before destructive disk changes."
+    },
+    {
+      "rowOrdinal": null,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        12059,
+        12060,
+        12064,
+        12067,
+        12068,
+        12070,
+        12073,
+        12074,
+        12075,
+        12082,
+        12093,
+        12094,
+        12099,
+        12100,
+        12101,
+        12102,
+        12258,
+        12259,
+        12260
+      ],
+      "targetIds": [],
+      "contextIds": [
+        "R2516",
+        "R2539",
+        "R2540"
+      ],
+      "explanation": "Context OP explicitly solved return to Windows via Ventoy, including backup, USB capacity and two setup errors (policy/Secure Boot, missing disk/VMD). Context Etcher launch failed and executable permission suggestion not tested. No target-level omission; missing contextual evidence limits interpretation of reinstalls; route separately, do not advance target coverage.",
+      "proposedRepair": "Context R2516/R2539/R2540|OP reports successful Windows reinstall using Ventoy/ISO, backed up files; policy/Secure Boot error and VMD/AHCI disk visibility discussed; Etcher failed to launch, executable permission suggested without confirmed fix|context only, avoid treating as universal procedure|12059-12102,12258-12260"
+    },
+    {
+      "rowOrdinal": 6,
+      "type": "scope distortion",
+      "severity": "minor",
+      "pointers": [
+        12059,
+        12060,
+        12247,
+        12248,
+        12249,
+        12250,
+        12252,
+        12253,
+        12254
+      ],
+      "targetIds": [
+        "R2536"
+      ],
+      "contextIds": [
+        "R2516",
+        "R2537"
+      ],
+      "explanation": "Row records earlier OP difficulty without indicating subsequently solved, despite frozen context root update.",
+      "proposedRepair": "OS choice|target R2536 says return Windows if unsuitable; context OP earlier struggled after wiping Windows, subsequently reports reinstall solved|12247-12254,12059-12060"
+    },
+    {
+      "rowOrdinal": 13,
+      "type": "unsupported claim",
+      "severity": "material",
+      "pointers": [
+        24137,
+        24138
+      ],
+      "targetIds": [
+        "R5553"
+      ],
+      "contextIds": [],
+      "explanation": "Firsthand evidence establishes Kubuntu installation motivated by Neutron, not a successful Adobe app installation. 'Firsthand' label and 'described positively' could be read as project verified.",
+      "proposedRepair": "Neutron Nov2026|commenter installed Kubuntu on SSD because project claims Adobe installation support and praises it; actual Adobe installation/run not reported|firsthand OS install, unverified project compatibility|24137-24138"
+    },
+    {
+      "rowOrdinal": 25,
+      "type": "contradiction loss",
+      "severity": "minor",
+      "pointers": [
+        24128,
+        24230,
+        24231
+      ],
+      "targetIds": [
+        "R5548",
+        "R5565"
+      ],
+      "contextIds": [],
+      "explanation": "Affinity AppImage claim is retained, but connection with conflicting no-Linux-build report in row12 is implicit; distinguish packaged workaround claim from native build.",
+      "proposedRepair": "Affinity Aug2026|one Mac Mini/Bazzite user reports no Linux build, another claims free AppImage works; native support vs packaging compatibility unresolved|conflicting community reports|24128,24230-24231"
+    },
+    {
+      "rowOrdinal": 46,
+      "type": "scope distortion",
+      "severity": "material",
+      "pointers": [
+        8849,
+        8850,
+        8851,
+        8852
+      ],
+      "targetIds": [
+        "R1809"
+      ],
+      "contextIds": [],
+      "explanation": "Source says installing SOFTWARE has been easier on Linux for decades, not installing Linux. Changes the comparison's object.",
+      "proposedRepair": "App installation|commenter says software installation easier on Linux for decades, apt impressed compared to per-app Windows installers/updaters; compatibility with required apps/games remains decisive|opinion and anecdote|8849-8852"
+    },
+    {
+      "rowOrdinal": 44,
+      "type": "unresolved media dependency",
+      "severity": "minor",
+      "pointers": [
+        8847,
+        8848,
+        8856,
+        8857
+      ],
+      "targetIds": [
+        "R1808",
+        "R1811"
+      ],
+      "contextIds": [],
+      "explanation": "WAN Show claims are already correctly attributed, no video opened or exact episode link available; unresolved evidence rather than semantic error.",
+      "proposedRepair": "WAN Show|reported Luke Mint switch discussion, proposed Steam Machine videos and claimed insufficient content for another challenge; episode unspecified/unreviewed|attributed reports, verify before reliance|8847-8848,8856-8857",
+      "status": "unresolved_requirement_not_semantic_error"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Reviewed all target/context records and all rows against frozen source; no independent atomic gold set.",
+    "Both indexed media URLs (R2529 beginner Cinnamon course and R5560 RawTherapee/ART tutorial) retained exactly and explicitly unreviewed. Context reinstall screenshot and Ventoy video also retained/unreviewed. No media acceptance.",
+    "Exclusions individually reviewed: R2525 sarcastic reaction, R2535 mockery, R5554 automated generic query advice, R5469 agreement with missing parent, R5481 unspecific criticism, R1802 HL3 joke; no material false exclusion found.",
+    "Context-only omission annotation is a routing requirement, not an additional target claim. Neutron distinction is a risk of misleading firsthand framing rather than proof that the author did not test it.",
+    "No production acceptance."
+  ],
+  "elapsedMs": 87145,
+  "origin": "A01; independent source/ledger comparison"
+}
