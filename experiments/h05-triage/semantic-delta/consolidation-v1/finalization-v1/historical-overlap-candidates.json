@@ -1,0 +1,1 @@
+{"schema":"historical-overlap-candidates-v1","method":"Shared source record plus normalized lexical cosine >=.55 or token containment >=.85 and >=3 shared words; candidate only.","summary":{"historical":2594,"allSharedRecordPairs":4754,"candidates":1},"pairs":[{"a":"H-L01:030","b":"H-L01:031","shared":["R0015"],"score":0.617,"contain":0.667}]}
