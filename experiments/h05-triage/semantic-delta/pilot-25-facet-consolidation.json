@@ -1,0 +1,2156 @@
+{
+  "method": "partial-proposition consolidation using selected strong overlaps, split compound rows into facets, keep source rows immutable; unselected rows retained verbatim; source provenance per facet",
+  "sources": [
+    "pilot-20-instant-tuples.json",
+    "pilot-14-high-replay.json",
+    "pilot-21-instant-tuples-pending.json",
+    "pilot-23-hybrid-final-ledger.json"
+  ],
+  "sourceBlobs": [
+    "9bd750e81ac38f8ff1864969374783c83226d220",
+    "cf49eff879076ececcaf99910a841900d06b381a",
+    "7ee5c0bd72e9fca37f1199cad65fbb7c15a5de76",
+    "b784a7770dadbc79ab36e62f6e1bcef5097620ea"
+  ],
+  "sourceRows": [
+    {
+      "id": "A18",
+      "fields": [
+        "FreeCAD",
+        "parametric",
+        "moderate work sufficient; rough UI; timeline/early-edit regeneration concerns",
+        "opinions; technical verification needed"
+      ],
+      "e": [
+        23046,
+        23047,
+        23056,
+        23057,
+        23058,
+        23067,
+        23068,
+        23069,
+        23070,
+        23081
+      ]
+    },
+    {
+      "id": "A19",
+      "fields": [
+        "CAD alternatives",
+        "SolveSpace/LibreCAD/OpenSCAD/Blender",
+        "short extrusion test SolveSpace; other user untested; LibreCAD 2D; OpenSCAD constraints/parameterization concerns; Blender wrong workflow",
+        "technical claims unverified"
+      ],
+      "e": [
+        23048,
+        23049,
+        23050,
+        23059,
+        23060,
+        23080
+      ]
+    },
+    {
+      "id": "A20",
+      "fields": [
+        "Onshape",
+        "web",
+        "3D print models; most Fusion features + plugins per user",
+        "subscription compromise"
+      ],
+      "e": [
+        23040,
+        23083,
+        23084,
+        23085,
+        23086
+      ]
+    },
+    {
+      "id": "D4",
+      "fields": [
+        "NX12 suport Linux istoric declarat, netestat; respondent folosește PC Windows bare metal separat, acces remote din Debian, pentru software inginerie și echipamente audio vechi Windows-only."
+      ],
+      "e": [
+        22040,
+        22041,
+        22042,
+        22043,
+        22044,
+        22045
+      ]
+    },
+    {
+      "id": "D22",
+      "fields": [
+        "Photopea înlocuitor Photoshop satisfăcător pentru utilizator; Vectorpea insuficient Illustrator. Inkscape/Graphite node editor sugerate; designer contestă echivalența directă, speră Affinity, ghid Affinity v3/Curves pistă. Adobe Wine experimental incomplet."
+      ],
+      "e": [
+        21939,
+        21942,
+        21943,
+        21944,
+        21945,
+        21946,
+        21947,
+        21948,
+        21949,
+        21950,
+        21951
+      ]
+    },
+    {
+      "id": "B7",
+      "fields": [
+        "AutoCAD",
+        "Linux",
+        "VM claimed only reliable route; BricsCAD trial Manjaro solid for tested 2D DWG",
+        "not full feature equivalence; Revit dependency matters; paid Ares/GstarCAD, free LibreCAD/QCAD, ODA viewer, SketchUp Wine versions suggested; historical DraftSight2019 workaround unverified"
+      ],
+      "e": [
+        21794,
+        21795,
+        21809,
+        21819,
+        21820,
+        21821,
+        21822
+      ]
+    },
+    {
+      "id": "B12",
+      "fields": [
+        "FreeCAD",
+        "former Fusion/Creo users",
+        "happy switch; clunky but sufficient solids; learning curve; missing pull tool for extrusion-like functions",
+        "Onshape familiar paid alternative; other respondent claims licensing independence, lacks direct CAD experience; SolidWorks feature gaps reported"
+      ],
+      "e": [
+        22153,
+        22154,
+        22155,
+        22156,
+        22157,
+        22158,
+        22159,
+        22172,
+        22173,
+        22176,
+        22177,
+        22178,
+        22179,
+        22180,
+        22181,
+        22187,
+        22188,
+        22189,
+        22190,
+        22191,
+        22192
+      ]
+    },
+    {
+      "id": "B14",
+      "fields": [
+        "OS separation",
+        "two physical PCs KVM-like",
+        "avoids VM complexity; physical separation",
+        "Microsoft avoidance motivation; other user considers; parent concerned about engineering CAD learning"
+      ],
+      "e": [
+        22165,
+        22166,
+        22167,
+        22168,
+        22169,
+        22170
+      ]
+    },
+    {
+      "id": "C2",
+      "fields": [
+        "SketchUp / Wine",
+        "reported",
+        "quick 3D sketches useful, not perfectly stable, limited detailed modeling"
+      ],
+      "e": [
+        22081,
+        22088,
+        22089
+      ]
+    },
+    {
+      "id": "C3",
+      "fields": [
+        "CAD alternatives",
+        "recommendations; not tested here",
+        "LibreCAD traditional 2D; BRL-CAD 3D/FEM lead; FreeCAD full CAD; Blender dimension-change limitation claimed; OpenSCAD programmer-oriented parametric parts; SolveSpace sketch/constrain/extrude workflow"
+      ],
+      "e": [
+        22078,
+        22079,
+        22080,
+        22082,
+        22083,
+        22085,
+        22086,
+        22090,
+        22091,
+        22092,
+        22093
+      ]
+    },
+    {
+      "id": "C21",
+      "fields": [
+        "Adobe Wine barriers",
+        "unverified claims/leads",
+        "DRM/login issues, claims unauthorized builds work; CrossOver DRM support rumor, no proof; CodeWeavers targeted app support opinion; older versions may work; showstoppers across Adobe/DAWs/editors; community repo lead unverified, not licensing advice"
+      ],
+      "e": [
+        22647,
+        22648,
+        22649,
+        22650,
+        22664,
+        22665,
+        22666,
+        22675,
+        22676,
+        22678,
+        22679,
+        22680,
+        22681,
+        22694,
+        24457
+      ]
+    }
+  ],
+  "merged": [
+    {
+      "topic": "FreeCAD",
+      "finding": "Parametric solids/moderate workloads sufficient for several former Fusion/Creo users, including satisfied migration; rough UI/learning curve, missing pull-style extrusion tool, reported timeline/early-edit regeneration concerns, SolidWorks feature gaps. Licensing independence asserted by commenter without direct comparable CAD experience; technical parity claims require verification.",
+      "from": [
+        "A18",
+        "B12"
+      ],
+      "e": [
+        23046,
+        23047,
+        23056,
+        23057,
+        23058,
+        23067,
+        23068,
+        23069,
+        23070,
+        23081,
+        22153,
+        22156,
+        22157,
+        22158,
+        22159,
+        22172,
+        22173,
+        22176,
+        22177,
+        22178,
+        22179,
+        22187,
+        22188,
+        22189,
+        22190,
+        22191,
+        22192
+      ]
+    },
+    {
+      "topic": "Onshape",
+      "finding": "Paid/web subscription compromise; familiar Fusion-like workflow, one user models 3D prints and reports most Fusion features plus plugins; no universal equivalence.",
+      "from": [
+        "A20",
+        "B12"
+      ],
+      "e": [
+        23040,
+        23083,
+        23084,
+        23085,
+        23086,
+        22154,
+        22155
+      ]
+    },
+    {
+      "topic": "CAD / VM risk",
+      "finding": "CAD VM licensing failures can interrupt work until resolved; commenter preference against VM, not a measured rate.",
+      "from": [
+        "B12"
+      ],
+      "e": [
+        22180,
+        22181
+      ]
+    },
+    {
+      "topic": "Physical OS separation",
+      "finding": "Separate Windows and Linux PCs connected by KVM-like setup or remote access from Debian avoid VM complexity and maintain separation. One retains Windows for engineering apps and legacy audio hardware; NX12 historical Linux support asserted but untested. Another motivated by Microsoft avoidance, second person considers same setup; parent worries engineering CAD education options.",
+      "from": [
+        "D4",
+        "B14"
+      ],
+      "e": [
+        22040,
+        22041,
+        22042,
+        22043,
+        22044,
+        22045,
+        22165,
+        22166,
+        22167,
+        22168,
+        22169,
+        22170
+      ]
+    },
+    {
+      "topic": "CAD alternatives",
+      "finding": "LibreCAD traditional AutoCAD-like 2D; BRL-CAD 3D/FEM lead; FreeCAD full CAD suggestion. SolveSpace short extrusion test from one user, another untested recommendation, sketch/constrain/extrude workflow. OpenSCAD programmer-oriented parametric parts but constraints/parameterization limitations alleged; Blender modeling not equivalent to parametric workflow, dimension-change concern. Technical claims unverified.",
+      "from": [
+        "A19",
+        "C3",
+        "B7"
+      ],
+      "e": [
+        23048,
+        23049,
+        23050,
+        23059,
+        23060,
+        23080,
+        22078,
+        22079,
+        22080,
+        22082,
+        22083,
+        22085,
+        22086,
+        22090,
+        22091,
+        22092,
+        22093,
+        21820
+      ]
+    },
+    {
+      "topic": "AutoCAD compatibility",
+      "finding": "VM claimed only reliable Linux route, feature equivalence disputed; BricsCAD Manjaro trial solid for tested 2D DWG, not full parity; Revit dependency matters; paid Ares/GstarCAD, free QCAD, ODA DWG viewer, historical DraftSight2019 workaround unverified. BricsCAD architecture condition speculative.",
+      "from": [
+        "B7"
+      ],
+      "e": [
+        21794,
+        21795,
+        21809,
+        21819,
+        21820,
+        21821,
+        21822
+      ]
+    },
+    {
+      "topic": "SketchUp / Wine",
+      "finding": "Some versions suggested compatible; first-hand quick 3D sketch workflow useful, not perfectly stable, limited detailed modeling.",
+      "from": [
+        "B7",
+        "C2"
+      ],
+      "e": [
+        21820,
+        22081,
+        22088,
+        22089
+      ]
+    },
+    {
+      "topic": "Graphics application alternatives",
+      "finding": "Photopea satisfactory Photoshop substitute for one user; Vectorpea insufficient Illustrator; Inkscape/Graphite node editor leads; designer disputes direct equivalence, hopes for Affinity; Affinity v3/Curves guide lead unverified.",
+      "from": [
+        "D22"
+      ],
+      "e": [
+        21939,
+        21942,
+        21943,
+        21944,
+        21945,
+        21946,
+        21947,
+        21948,
+        21949
+      ]
+    },
+    {
+      "topic": "Adobe / Wine",
+      "finding": "Experimental/incomplete compatibility; DRM/login barriers and claims about unauthorized builds, no endorsement or circumvention guidance. CrossOver DRM support rumor unproven; CodeWeavers targeted app support opinion; older versions may work; showstoppers across Adobe/DAWs/editors; community repository lead unverified.",
+      "from": [
+        "D22",
+        "C21"
+      ],
+      "e": [
+        21950,
+        21951,
+        22647,
+        22648,
+        22649,
+        22650,
+        22664,
+        22665,
+        22666,
+        22675,
+        22676,
+        22678,
+        22679,
+        22680,
+        22681,
+        22694,
+        24457
+      ]
+    }
+  ],
+  "unmodified": [
+    {
+      "id": "A1",
+      "fields": [
+        "FIDO2 bio key",
+        "pam_u2f",
+        "compact alternative; on-device fingerprint; U2F PAM; online accounts; optional PIN",
+        "Ubuntu uncertain, Debian inferred; security guarantees unverified"
+      ],
+      "e": [
+        31322,
+        31323,
+        31324,
+        31325,
+        31326,
+        31327,
+        31329,
+        31330,
+        31336,
+        31337,
+        31369,
+        31370,
+        31371,
+        31385,
+        31386
+      ]
+    },
+    {
+      "id": "A2",
+      "fields": [
+        "Biometrics",
+        "auth",
+        "non-revocable, exposed physically; combine possession/knowledge",
+        "security/convenience tradeoff"
+      ],
+      "e": [
+        31331,
+        31332,
+        31333,
+        31335,
+        31343,
+        31344,
+        31345,
+        31346,
+        31348,
+        31349
+      ]
+    },
+    {
+      "id": "A3",
+      "fields": [
+        "Biometrics",
+        "TPM",
+        "secondary secret, strict 1–2 retry lockout, full password fallback",
+        "proposal; no known FOSS implementation; physical threat model"
+      ],
+      "e": [
+        31351,
+        31352,
+        31354,
+        31355,
+        31357,
+        31358,
+        31359
+      ]
+    },
+    {
+      "id": "A4",
+      "fields": [
+        "Fingerprint",
+        "Fedora GNOME",
+        "login/sudo/pkexec work; keyring still asks password",
+        "Ubuntu later prompts possibly misconfigured; passwordless keyring less secure; Bitwarden/browser keyring alternative"
+      ],
+      "e": [
+        31360,
+        31361,
+        31362,
+        31363,
+        31364,
+        31365,
+        31366,
+        31367,
+        31368
+      ]
+    },
+    {
+      "id": "A5",
+      "fields": [
+        "Synaptics 06cb:00dc",
+        "REA-FS",
+        "unsupported sensor reverse engineered with Gemini/GPT + manual fixes <1 day",
+        "reported; code/security unverified"
+      ],
+      "e": [
+        31372,
+        31374,
+        31375,
+        31376,
+        31377,
+        31378
+      ]
+    },
+    {
+      "id": "A6",
+      "fields": [
+        "DigitalPersona 05ba:000a",
+        "Linux/Windows",
+        "login/sudo work; Windows manual driver",
+        "shared with family/friends"
+      ],
+      "e": [
+        31387,
+        31388,
+        31389,
+        31390
+      ]
+    },
+    {
+      "id": "A7",
+      "fields": [
+        "ThinkPad T14",
+        "Gen unspecified/Gen7",
+        "OOTB vs intermittent recognition/password fallback",
+        "different users"
+      ],
+      "e": [
+        31391,
+        31392,
+        31393,
+        31394
+      ]
+    },
+    {
+      "id": "A8",
+      "fields": [
+        "fprintd",
+        "Void/i3wm/X11/PAM",
+        "sudo/su success; i3lock password prompt then fingerprint",
+        "UI limitation suggested; Ubuntu/GNOME guide unsuitable; dotfiles/config evidence"
+      ],
+      "e": [
+        32580,
+        32581,
+        32589,
+        32590,
+        32591,
+        32592,
+        32593,
+        32594,
+        32595,
+        32597,
+        32600,
+        32601,
+        32602,
+        32603,
+        32815,
+        32816,
+        32818
+      ]
+    },
+    {
+      "id": "A9",
+      "fields": [
+        "sudo",
+        "NOPASSWD",
+        "convenience vs escalation/persistence/lateral movement/mistakes",
+        "author rejects; dissent prioritizes documents; incremental backups"
+      ],
+      "e": [
+        32583,
+        32584,
+        32585,
+        32586,
+        32587,
+        32588,
+        32811,
+        32812,
+        32814,
+        32589
+      ]
+    },
+    {
+      "id": "A10",
+      "fields": [
+        "LG Gram Elan",
+        "Fedora45/Omarchy",
+        "unsupported; Python libfprint ID patch lib→lib64; works separate NVMe",
+        "driver equivalence inferred"
+      ],
+      "e": [
+        32754,
+        32755,
+        32756,
+        32757,
+        32758,
+        32759
+      ]
+    },
+    {
+      "id": "A11",
+      "fields": [
+        "LG Gram Elan",
+        "Bazzite→Ultramarine",
+        "Bazzite script fails; update persistence unresolved; Ultramarine works; retains Flathub",
+        "gaming RPM/Flatpak undecided"
+      ],
+      "e": [
+        32753,
+        32760,
+        32761,
+        32762,
+        32763,
+        32764,
+        32765,
+        32766
+      ]
+    },
+    {
+      "id": "A12",
+      "fields": [
+        "Elan",
+        "elanmoc2 community script",
+        "sensor ID injection; Bazzite failure vs Fedora45 KDE success",
+        "repo age insufficient explanation; upstream bug/PR suggested"
+      ],
+      "e": [
+        32768,
+        32769,
+        32770,
+        32771,
+        32773,
+        32774,
+        32827,
+        32775
+      ]
+    },
+    {
+      "id": "A13",
+      "fields": [
+        "Fingerprint",
+        "Dell/Fedora KDE",
+        "Vostro14 age4 supported; some XPS reportedly unsupported; Fedora KDE works",
+        "Inspiron14 unresolved; driver/model/DE matter"
+      ],
+      "e": [
+        32163,
+        32164,
+        32165,
+        32167,
+        32171,
+        32172,
+        32173,
+        32174,
+        32175,
+        31065,
+        31074,
+        31075
+      ]
+    },
+    {
+      "id": "A14",
+      "fields": [
+        "Asus laptop",
+        "Ubuntu→Arch + Asus Linux",
+        "all features working; Ubuntu bass through tweeters",
+        "damage risk alleged"
+      ],
+      "e": [
+        32168,
+        32169,
+        32170
+      ]
+    },
+    {
+      "id": "A15",
+      "fields": [
+        "ThinkPenguin TPE-F4500",
+        "Fedora44/Ubuntu26.04",
+        "OOTB after cheap readers failed",
+        "reported"
+      ],
+      "e": [
+        31076,
+        31077,
+        31078
+      ]
+    },
+    {
+      "id": "A16",
+      "fields": [
+        "USB readers",
+        "HID/unknown",
+        "capacitive perceived more consistent; other reader works no faster than password",
+        "subjective; dated-looking documentation uncertainty"
+      ],
+      "e": [
+        31079,
+        31080,
+        31081,
+        31085,
+        31266
+      ]
+    },
+    {
+      "id": "A17",
+      "fields": [
+        "Fusion",
+        "hobby parametric CAD",
+        "migration blocker; sketch/model/dimensions; single-app dual boot unwanted; Wine unstable hearsay",
+        "web subscription compromise; another user dual boots"
+      ],
+      "e": [
+        23036,
+        23037,
+        23038,
+        23039,
+        23040,
+        23041,
+        23042,
+        23043,
+        23044,
+        23045,
+        23050
+      ]
+    },
+    {
+      "id": "A21",
+      "fields": [
+        "CAD",
+        "WinBoat/VM/Wine",
+        "suggested; Fusion native Linux history uncertain; Varicad/Plasticity/BricsCADShape leads",
+        "untested; ItsFOSS list"
+      ],
+      "e": [
+        23053,
+        23062,
+        23063,
+        23064,
+        23065,
+        23066,
+        23078,
+        23079,
+        23087,
+        23088
+      ]
+    },
+    {
+      "id": "D1",
+      "fields": [
+        "Distro CAD dedicată: prioritatea este suportul aplicației, apoi pachetele/DE; SolidWorks fără suport nativ raportat, Wine AppDB evaluări favorabile sugerate fără test propriu; VM, FreeCAD, SolveSpace ca piste."
+      ],
+      "e": [
+        22010,
+        22011,
+        22013,
+        22014,
+        22015,
+        22016,
+        22018,
+        22019,
+        22020,
+        22021,
+        22024,
+        22025,
+        22027,
+        22057,
+        22058,
+        22060,
+        22061,
+        22070
+      ]
+    },
+    {
+      "id": "D2",
+      "fields": [
+        "SolidWorks VM: experiențe indirecte pe Mac, uneori necesară dezactivarea OpenGL/configuration storage. Activare în general funcțională, transfer între VM a necesitat suport; licențiere simultană/floating de verificat."
+      ],
+      "e": [
+        22033,
+        22034,
+        22035,
+        22036,
+        22037,
+        22038,
+        22039
+      ]
+    },
+    {
+      "id": "D3",
+      "fields": [
+        "SolidWorks fără GPU perceput foarte lent; Wine incapabil de accelerarea necesară conform opiniei incerte a respondentului. Passthrough VM, Windows LTSC/headless app/dual boot sugerate, fără test aici; recomandarea X11 vs Wayland pentru CAD nejustificată prin rezultate."
+      ],
+      "e": [
+        22050,
+        22051,
+        22052,
+        22053,
+        22054,
+        22055,
+        22056,
+        22062,
+        22063,
+        22064
+      ]
+    },
+    {
+      "id": "D5",
+      "fields": [
+        "MX remaster pentru distro single-app posibil conform comentatorului, dar excesiv; CAELinux neactualizat declarativ; Onshape adoptat cu satisfacție de altul. Debloat Windows alternativă, însă utilizator reclamă reinstalarea automată a componentelor."
+      ],
+      "e": [
+        22022,
+        22023,
+        22028,
+        22030,
+        22046,
+        22047,
+        22048,
+        22049,
+        22065,
+        22066,
+        22069
+      ]
+    },
+    {
+      "id": "D6",
+      "fields": [
+        "Cubase: bani și timp investiți în DAW/pluginuri blochează migrarea; alternative native multiplatformă testabile înainte de schimbarea OS. Evaluează echivalența sarcinilor și reînvățarea interfeței, nu presupune paritate cu Cubase; Ardour/Reaper percepute apropiate de acesta."
+      ],
+      "e": [
+        25961,
+        25962,
+        25963,
+        25964,
+        25965,
+        25966,
+        26002,
+        26003,
+        26004,
+        26005,
+        26007,
+        26008,
+        26009,
+        26013,
+        26014,
+        26015,
+        26016
+      ]
+    },
+    {
+      "id": "D7",
+      "fields": [
+        "Bitwig: synth/DSP/modulation/nonlinear/UX apreciate; Renoise tracker, Redux folosit ocazional, SunVox gratuit tracker+modular. Mixbus bazat pe Ardour, UI Pro Tools și DSP apreciate. Ardour accesibil, comping/nonlinear/Lua utile, MIDI/DSP percepute limitate; Reaper UI/routing/comping/scripting relativ criticate. Preferințe de workflow, nu benchmark."
+      ],
+      "e": [
+        25969,
+        25970,
+        25971,
+        25972,
+        25973,
+        25974,
+        25975,
+        25983,
+        26448,
+        26455,
+        26456,
+        26457,
+        27110,
+        27111
+      ]
+    },
+    {
+      "id": "D8",
+      "fields": [
+        "Reaper/Ardour liniare și multiplatformă; combinație cu Renoise, HackeyTrackey, Playtime și extensie retroactive recording. Reaper preferat pentru film/VGM de un respondent; Ardour recording/mastering vs writing opinie contestată. LMMS/Qtractor/Zrhythm percepute insuficiente de unii, dar altul folosește LMMS+VST ani fără probleme; apropiere UI LMMS/FL sugerată, fără paritate."
+      ],
+      "e": [
+        25976,
+        25977,
+        26025,
+        26436,
+        26437,
+        26438,
+        26439,
+        26440,
+        26441,
+        26442,
+        26443,
+        26449,
+        26450,
+        26451,
+        26452,
+        26453,
+        26454,
+        26466,
+        26467,
+        26468,
+        26469,
+        26480,
+        26481,
+        26482,
+        26483,
+        26484,
+        25951
+      ]
+    },
+    {
+      "id": "D9",
+      "fields": [
+        "FL Studio CachyOS prin Wine pornește, pluginuri interne crash ~70% conform estimării personale, terțe prin Yabridge/Carla variabile; migrare Bitwig. Alt respondent: Lutris a eșuat la instalare, Wine manual + winedbg --command cont FL64.exe evită freeze startup; versiuni necunoscute."
+      ],
+      "e": [
+        25986,
+        25987,
+        25988,
+        25989,
+        25990,
+        26474,
+        26475,
+        26476
+      ]
+    },
+    {
+      "id": "D10",
+      "fields": [
+        "Windows VST prin Wine/Yabridge/Carla; DRM iLok/dongle blocaje declarate, iZotope suspectat incert. Native LV2/LADSPA/CLAP/VST2/3. WineASIO menționat distinct de bridging pluginuri; Reaper Windows sub Wine pretins config suportat. Un comentator include Mac VST/AU și Ardour experimental, dar relatarea nu dovedește compatibilitatea acestora și necesită verificare separată."
+      ],
+      "e": [
+        25978,
+        25979,
+        25980,
+        26010,
+        26011,
+        26019,
+        26020,
+        25873,
+        25874,
+        25875,
+        27076,
+        27077,
+        26461,
+        26462,
+        26463,
+        26464
+      ]
+    },
+    {
+      "id": "D11",
+      "fields": [
+        "Native LSP/x42/Calf (opinii divergente Calf), CHOWDSP suport incert, Dexed apreciat, Airwindows ClipOnly2 master, DecentSampler, u-he Repro; Reaper standalone effects pentru alte DAW declarate, fără confirmare universală. Hydrogen/Audacity/Guitarix/Qjackctl/Helm/Qtractor enumerate."
+      ],
+      "e": [
+        25981,
+        25982,
+        25983,
+        25924,
+        25925,
+        25926,
+        25927,
+        25928,
+        27075,
+        25953,
+        25957
+      ]
+    },
+    {
+      "id": "D12",
+      "fields": [
+        "Manjaro Bitwig/Tidal/SuperCollider, Wine Max/MSP și VST; Yabridge recent și puține pluginuri testate, rezultate bune până atunci. Installer Wine, bridge DLL și scan path; overhead estimat mic, potențial relevant la CPU deja încărcat, netestat cantitativ. Seară/weekend propuse pentru test, nu durată măsurată."
+      ],
+      "e": [
+        27039,
+        27040,
+        27042,
+        27043,
+        27044,
+        27045,
+        27046,
+        27047,
+        27048,
+        27049,
+        27050
+      ]
+    },
+    {
+      "id": "D13",
+      "fields": [
+        "JACK routing inter-aplicații puternic dar de învățat; VCV/Cardinal/SuperCollider. PipeWire pulse/alsa/jack pentru Firefox→DAW, mix cu alte aplicații și EQ global. Debian12/GNOME Reaper ALSA default prin PipeWire; dacă device lipsește, introducere manuală sugerată. Grup pipewire low latency sugerat, de verificat per configurație."
+      ],
+      "e": [
+        27021,
+        27022,
+        27023,
+        27024,
+        27025,
+        27051,
+        27052,
+        25907,
+        25908,
+        25909,
+        25910,
+        25911,
+        25912,
+        25913,
+        25914,
+        25915,
+        25916,
+        25917,
+        25919
+      ]
+    },
+    {
+      "id": "D14",
+      "fields": [
+        "Interfețe: class compliant recomandate, 90% nesusținut; MOTU model necunoscut refuză să funcționeze adecvat/control web inaccesibil Linux conform respondentului; PreSonus1824c funcțional după kernel update, Focusrite controale/routing kernel raportate, Behringer menționat fără test specific."
+      ],
+      "e": [
+        25984,
+        27056,
+        27057,
+        27058,
+        27059,
+        25930
+      ]
+    },
+    {
+      "id": "D15",
+      "fields": [
+        "Arch Reaper+Carla a rulat toate pluginurile încercate dar funcții sever limitate, native latency/slowness, Ardour similar; timpul depinde de experiența Linux și nu merită pentru autor. Developer Linux audio 15 ani trecut la Windows fără detalii concrete despre motiv."
+      ],
+      "e": [
+        25892,
+        25893,
+        25894,
+        25895,
+        25896,
+        25897,
+        25898,
+        25899,
+        26026,
+        26027,
+        26028
+      ]
+    },
+    {
+      "id": "D16",
+      "fields": [
+        "Realtime tuning: JACK analog ASIO conform respondentului semi-pro cu pluginuri native, kernel low-latency/performance mode în funcție de sistem; tuning perceput comparabil ca dificultate Windows, latența/stabilitatea pot crește sau scădea, diferențe mici estimate. Ubuntu Studio preconfigurat declarat istoric."
+      ],
+      "e": [
+        25877,
+        25878,
+        25879,
+        25880,
+        25881,
+        25882,
+        25883,
+        25884,
+        25885,
+        25886,
+        25888
+      ]
+    },
+    {
+      "id": "D17",
+      "fields": [
+        "Yabridge: Valhalla/Voxengo/Tokyo Dawn satisfăcătoare pentru un utilizator, uneori extragere installer; NI Komplete/Shaperbox altul, nu toate DRM. Live→Bitwig 2017, macOS→Linux ulterior, JACK multe I/O și toate pluginurile proprii funcționale; altul revine Windows pentru Ableton/DAW din lipsa pluginurilor. Alt respondent puține pluginuri configurate ușor."
+      ],
+      "e": [
+        25929,
+        26459,
+        26460,
+        26462,
+        26463,
+        26464,
+        26491,
+        26492,
+        26493,
+        25950,
+        25952
+      ]
+    },
+    {
+      "id": "D18",
+      "fields": [
+        "Vitruvian Devenir declarat integral recorded/mixed/mastered Mint/Arch Reaper Wine Yabridge; ALSA pentru începători, evită inițial complexitatea JACK/PipeWire; efecte chitară/synth/soundfonts FOSS și CLI synths enumerate. Albumul este pistă pentru validare, nu verificat aici."
+      ],
+      "e": [
+        25938,
+        25939,
+        25940,
+        25941,
+        25942,
+        25943,
+        25944,
+        25945,
+        25946,
+        25948
+      ]
+    },
+    {
+      "id": "D19",
+      "fields": [
+        "Distro/pachete: Ubuntu Studio, QStudio64 Mint Vera/MATE (licență 8-track declarată, produs exact neprecizat), AV Linux MX fără experiență gaming, Manjaro, Gentoo Studio pentru idei nu începători; Arch pro-audio/Fedora @audio (nume incert)/ubuntu-studio-installer, GeekosDAW. Verifică actualitatea și pachetele."
+      ],
+      "e": [
+        26021,
+        26022,
+        27070,
+        27071,
+        27100,
+        27101,
+        27102,
+        27103,
+        27104,
+        27108,
+        27112,
+        27113,
+        27114,
+        25958,
+        25959,
+        26478,
+        26479,
+        26485,
+        26486,
+        26487
+      ]
+    },
+    {
+      "id": "D20",
+      "fields": [
+        "Resurse awesome-linuxaudio, Unfa (autorul îl urmărea deja), linuxmusicians/forum Reaper, r/linuxaudio, Ardour docs, ghid media workstation și Wine AppDB Cubase; testare pe PC secundar și AI pentru troubleshooting sugerate, fără măsurarea utilității."
+      ],
+      "e": [
+        27027,
+        27030,
+        27031,
+        27032,
+        27036,
+        25887,
+        25931,
+        25914,
+        26471,
+        25997,
+        26018,
+        27053,
+        27054,
+        27080
+      ]
+    },
+    {
+      "id": "D21",
+      "fields": [
+        "Producție profesională posibilă declarativ, niciun gen problematic cunoscut de respondent; Reaper native+stock mai simplu decât Windows-only VST, nu garanție. Autor profesional film/VGM/beatmaking/electro, Ryzen2200G/16GB/Behringer, ezită Linux/macOS/Win10 din ideologie vs fiabilitate. Dual boot Windows muncă/Linux personal sugerat. R5930/R6183 au cerințe și hardware aproape identice, posibil crosspost; nu două cazuri independente confirmate."
+      ],
+      "e": [
+        27015,
+        27016,
+        27017,
+        27069,
+        27074,
+        27087,
+        27088,
+        27089,
+        27090,
+        27091,
+        27095,
+        27096,
+        27097,
+        27098,
+        25857,
+        25858,
+        25864,
+        25866,
+        25867,
+        25868,
+        25869,
+        25870,
+        25933,
+        25934,
+        27117,
+        27118,
+        27119
+      ]
+    },
+    {
+      "id": "D23",
+      "fields": [
+        "Tenacity fork Audacity sugerat; Logic rental model perceput dezavantaj, afirmație comercială incertă; ASIO/driver Windows criticate și suport Steinberg Windows perceput inferior, opinie; hobbyist fără Apple nu resimte lipsa."
+      ],
+      "e": [
+        26489,
+        25993,
+        25994,
+        25998,
+        25999,
+        26000,
+        26001
+      ]
+    },
+    {
+      "id": "B1",
+      "fields": [
+        "Civil engineer",
+        "Win11 MX110/i7 10th/8GB/500GB HDD",
+        "slow/background processes/inconvenient updates despite disabling/privacy; personal work review requires PowerBI/MS Project/Excel/AutoCAD/QGIS; DWG/MPP/PBIX",
+        "novice; QGIS native known; no migration outcome"
+      ],
+      "e": [
+        21735,
+        21736,
+        21737,
+        21738,
+        21739,
+        21740,
+        21741,
+        21751,
+        21752,
+        21753
+      ]
+    },
+    {
+      "id": "B2",
+      "fields": [
+        "Same user",
+        "GeoJSON/Python; MTGO/Warcraft3/AOE3/Brood War/TF2/Battle.net",
+        "VS alternative, gaming/launcher, antivirus, MTR requirements",
+        "questions unresolved specifically; Mint/Pop candidates"
+      ],
+      "e": [
+        21742,
+        21743,
+        21744,
+        21745,
+        21746,
+        21747,
+        21748,
+        21749,
+        21750,
+        21754
+      ]
+    },
+    {
+      "id": "B3",
+      "fields": [
+        "CAD professional",
+        "15y drafter; Debian Minecraft/Ubuntu Jellyfin Audiobookshelf/Cachy gaming",
+        "keeps Win11 production; test Wine/AutoCAD and learn terminal on spare retired employer hardware before deadline-critical migration",
+        "dual boot possible but disliked; employer permission/wipe required"
+      ],
+      "e": [
+        21755,
+        21756,
+        21757,
+        21758,
+        21759,
+        21760,
+        21761,
+        21762,
+        21763,
+        21764
+      ]
+    },
+    {
+      "id": "B4",
+      "fields": [
+        "Old PC",
+        "10th-gen i7/8GB/HDD",
+        "SSD + RAM upgrade suggested; CPU suitability depends exact U/P/H model; GPU uncertain",
+        "other Dell i5 7700/8GB Win11 smooth vs similar HDD slow boot; shop migration assistance suggested"
+      ],
+      "e": [
+        21765,
+        21766,
+        21767,
+        21768,
+        21769,
+        21772,
+        21773,
+        21774,
+        21775,
+        21776,
+        21777,
+        21796,
+        21797,
+        21810,
+        21811,
+        21812,
+        21813
+      ]
+    },
+    {
+      "id": "B5",
+      "fields": [
+        "PowerBI/AutoCAD",
+        "corporate",
+        "mechanical engineer considers alternatives inadequate; ordinary Excel via LibreOffice/OnlyOffice; Python/Matlab/PSPP/SPSS possible analytics substitutes with expertise",
+        "employer/client compatibility mandatory; no PBIX/MPP solution tested"
+      ],
+      "e": [
+        21778,
+        21779,
+        21780,
+        21781,
+        21782,
+        21783,
+        21784,
+        21785,
+        21786,
+        21787,
+        21788
+      ]
+    },
+    {
+      "id": "B6",
+      "fields": [
+        "Corporate migration",
+        "Office Ribbon update/CAD interchange",
+        "2-week staff disruption led IT rollback; AutoCAD→SolidWorks visual fidelity not guaranteed per respondent",
+        "licensing arrangement claim unverified; employer should supply required machine per dissent"
+      ],
+      "e": [
+        21789,
+        21790,
+        21791,
+        21792,
+        21793,
+        22698,
+        22699
+      ]
+    },
+    {
+      "id": "B8",
+      "fields": [
+        "Migration planning",
+        "app inventory",
+        "spreadsheet Windows apps/utilities vs equivalents; mixed findings; keep Windows for AutoCAD-specific work",
+        "author not yet migrated; AlternativeTo links"
+      ],
+      "e": [
+        21770,
+        21771,
+        21798,
+        21799,
+        21800
+      ]
+    },
+    {
+      "id": "B9",
+      "fields": [
+        "General migration",
+        "Mint/PopOS",
+        "QGIS/Python native; Proton/Lutris gaming suggested; Battle.net tricky; antivirus usually unnecessary per commenter",
+        "generic advice not specific tests or security guarantee; work/personal OS separation via dual boot suggested"
+      ],
+      "e": [
+        21801,
+        21802,
+        21803,
+        21804,
+        21805,
+        21806,
+        21807,
+        21814,
+        21815,
+        21816,
+        21817,
+        21818
+      ]
+    },
+    {
+      "id": "B10",
+      "fields": [
+        "Fusion360",
+        "migration",
+        "export existing files STEP; FreeCAD download; rejects Windows VM on policy grounds",
+        "export planned not confirmed; privacy/ads/AI CPU concerns"
+      ],
+      "e": [
+        22136,
+        22137,
+        22138,
+        22139,
+        22140,
+        22149,
+        22874
+      ]
+    },
+    {
+      "id": "B11",
+      "fields": [
+        "Windows VM",
+        "Mint Dell/KVM QEMU Win11 guest tools SPICE virtual viewer",
+        "Wine-incompatible apps; multiple monitors; near-native feel; VM movable/remote access; BIOS key used",
+        "reported activation not universal; other licensing/telemetry/update advice unverified, sandbox not guarantee"
+      ],
+      "e": [
+        22141,
+        22142,
+        22143,
+        22144,
+        22145,
+        22146,
+        22147,
+        22148,
+        22150,
+        22151,
+        22152
+      ]
+    },
+    {
+      "id": "B13",
+      "fields": [
+        "SolidWorks",
+        "Win10 IoT extended dual boot debloated",
+        "reported workaround; support until2032 claimed",
+        "future Linux/cloud/passthrough expectations speculative; Win10 laptop install question unresolved"
+      ],
+      "e": [
+        22160,
+        22161,
+        22162,
+        22163,
+        22174,
+        22175
+      ]
+    },
+    {
+      "id": "B15",
+      "fields": [
+        "Ares Commander",
+        "Graebert",
+        "Linux installer; AutoCAD-like 3D/BIM; ~$400/year reported",
+        "price/features current verification needed; hypothetical AutoCAD Linux surcharge speculation"
+      ],
+      "e": [
+        22171,
+        22182,
+        22183,
+        22184,
+        22185,
+        22186
+      ]
+    },
+    {
+      "id": "B16",
+      "fields": [
+        "CATIA V5",
+        "ThinkPad T530/Wine",
+        "school Windows CAD reportedly runs; rotary tool model; FreeCAD transition too time-consuming despite FOSS preference",
+        "image not inspected; no Wine config; T530 continues useful"
+      ],
+      "e": [
+        23690,
+        23691,
+        23696,
+        23697,
+        23706,
+        23707,
+        23708,
+        23709,
+        23727,
+        23731
+      ]
+    },
+    {
+      "id": "B17",
+      "fields": [
+        "FreeCAD",
+        "CATIA comparison",
+        "slow Boolean operations/instability including complex Python macros; improved since0.18; learning difficulty",
+        "other user positive; core C++/OCCT and Python API correction to Python-only claim"
+      ],
+      "e": [
+        23702,
+        23703,
+        23704,
+        23705,
+        23710,
+        23711,
+        23712,
+        23713,
+        23714,
+        23715,
+        23716
+      ]
+    },
+    {
+      "id": "B18",
+      "fields": [
+        "Education/hardware",
+        "Octave vs Matlab; ThinkPad",
+        "university uses Octave; Python preferred by dissent; used T480s i5-8350U/16GB/500GB SSD $200 Fedora zero issues",
+        "individual reports; T530 modification/longevity preference"
+      ],
+      "e": [
+        23692,
+        23698,
+        23699,
+        23700,
+        23701,
+        23719,
+        23720,
+        23721,
+        23722,
+        23723,
+        23724
+      ]
+    },
+    {
+      "id": "B19",
+      "fields": [
+        "CAD career",
+        "CATIA vs SolidWorks",
+        "CATIA recommended for complex assembly/PLM in large firms; learning CATIA may ease SolidWorks transition",
+        "opinion; Brics native paid suggested; Fusion Linux attempt failed years ago; Onshape browser alternative; CATIA AIX/new Linux versions claimed, verify"
+      ],
+      "e": [
+        23732,
+        23734,
+        23735,
+        23736,
+        23737,
+        23738,
+        23739,
+        23740,
+        23741,
+        23742
+      ]
+    },
+    {
+      "id": "B20",
+      "fields": [
+        "Linux CAD/CAM",
+        "Wayland/X11",
+        "one reports intermittent issues/dependencies; another year each no difference",
+        "applications unspecified; full migrant mostly OK except 1–2 programs"
+      ],
+      "e": [
+        23450,
+        23451,
+        23452,
+        23453,
+        23454,
+        23474,
+        23475,
+        23476
+      ]
+    },
+    {
+      "id": "B21",
+      "fields": [
+        "Proprietary software",
+        "Creo/ENVI Classic",
+        "Windows port via virtual UNIX session claimed",
+        "unverified architecture"
+      ],
+      "e": [
+        23455,
+        23456,
+        23458,
+        23460,
+        23461
+      ]
+    },
+    {
+      "id": "B22",
+      "fields": [
+        "Animation",
+        "Linux HPC",
+        "RenderMan native server, Maya/Substance Painter native reported; AutoCAD .NET dependency explanation/Maya kernel DRM claimed",
+        "technical/vendor claims verify; industry dominance opinion"
+      ],
+      "e": [
+        23463,
+        23464,
+        23466,
+        23467,
+        23468,
+        23469,
+        23470,
+        23471
+      ]
+    },
+    {
+      "id": "B23",
+      "fields": [
+        "FreeCAD",
+        "pre1.0→1.0",
+        "previous stable unusable for respondent; now usable",
+        "version-specific subjective improvement"
+      ],
+      "e": [
+        23478,
+        23479
+      ]
+    },
+    {
+      "id": "B24",
+      "fields": [
+        "Industry",
+        "LinuxCNC/Terco CNC",
+        "user made aluminium scooter parts successfully; industrial Linux use claimed",
+        "dentistry/medicine Windows dependence including old versions reported by another"
+      ],
+      "e": [
+        23485,
+        23486,
+        23487,
+        23488,
+        23489,
+        23490
+      ]
+    },
+    {
+      "id": "B25",
+      "fields": [
+        "Onshape",
+        "student license",
+        "browser professional CAD suggested; free student lacks CAM/simulation per source",
+        "verify license; SolidWorks/3DExperience PLM Linux success question unresolved"
+      ],
+      "e": [
+        23492,
+        23493,
+        23494,
+        23495
+      ]
+    },
+    {
+      "id": "B26",
+      "fields": [
+        "CAD skills",
+        "10+y Creo/ProE→SolidWorks/AutoCAD",
+        "transferable design/GA drawings/BOM/PLM ERP; Teamcenter/JD Edwards/SAP background; disclose exact app experience if explanation possible",
+        "nontechnical recruiters may filter; design skill valued over app familiarity per opinion"
+      ],
+      "e": [
+        23106,
+        23107,
+        23108,
+        23109,
+        23110,
+        23113,
+        23114,
+        23116,
+        23117,
+        23118,
+        23119,
+        23120,
+        23121,
+        23125,
+        23126,
+        23127,
+        23128,
+        23129,
+        23138,
+        23139
+      ]
+    },
+    {
+      "id": "B27",
+      "fields": [
+        "Creo→SolidWorks",
+        "10y experienced user",
+        "easy transition; SolidWorks shortcuts sometimes frustrating; ProE model-tree discipline due failures; similar capabilities, SolidWorks UI emphasis",
+        "personal experience; another long gap in 2D drafting"
+      ],
+      "e": [
+        23131,
+        23132,
+        23133,
+        23134,
+        23135,
+        23136,
+        23137,
+        23141,
+        23142
+      ]
+    },
+    {
+      "id": "C1",
+      "fields": [
+        "LO Draw / architecture",
+        "reported project",
+        "~15 architectural drawings including layouts, technical construction details/landscaping; accurate 2D scales/layers/snapping, multiple large complex files responsive; no model intelligence; DXF likely, line widths zero required for awkward AutoCAD export, version unknown; image lead"
+      ],
+      "e": [
+        22074,
+        22075,
+        22077,
+        22087,
+        22103,
+        22104,
+        22105,
+        22106,
+        22114
+      ]
+    },
+    {
+      "id": "C4",
+      "fields": [
+        "Inkscape / drafting",
+        "conflicting experiences",
+        "one could not handle scale 1:50 and found CAD cumbersome; other obtained construction permit approval for Inkscape floorplans, knows it better than AutoCAD"
+      ],
+      "e": [
+        22096,
+        22097,
+        22098,
+        22127,
+        22128
+      ]
+    },
+    {
+      "id": "C5",
+      "fields": [
+        "LO Draw / PDF",
+        "reported",
+        "I use it all the time to make corrections on PDF electrical schematics."
+      ],
+      "e": [
+        22110
+      ]
+    },
+    {
+      "id": "C6",
+      "fields": [
+        "Office suite adoption",
+        "reported",
+        "My office has been using OO and now LO exclusively for years now."
+      ],
+      "e": [
+        22112
+      ]
+    },
+    {
+      "id": "C7",
+      "fields": [
+        "LO Draw / academic publishing",
+        "reported",
+        "I use it to draw technical diagrams for publication in academic journals."
+      ],
+      "e": [
+        22117
+      ]
+    },
+    {
+      "id": "C8",
+      "fields": [
+        "LO Draw / general use",
+        "reported",
+        "Linux-only >15y; flyers/letterheads; prefers LaTeX over Writer for documents >a few pages"
+      ],
+      "e": [
+        22118,
+        22119,
+        22120
+      ]
+    },
+    {
+      "id": "C9",
+      "fields": [
+        "LO shapes",
+        "development lead",
+        "I start working on improve the LibreOffice shapes to have more templates for different workflows (electrical schematics, flowcharts, UML, ...) it would be awesome if you link some documents you draw with LibreOffice draw to get a feeling what user made with it."
+      ],
+      "e": [
+        22124
+      ]
+    },
+    {
+      "id": "C10",
+      "fields": [
+        "LO Draw / UI",
+        "reported unresolved",
+        "long mouse-down before drag prevents object following cursor until release; immediate drag works; tutorials/explanation requested"
+      ],
+      "e": [
+        22129,
+        22131,
+        22132,
+        22133,
+        22134
+      ]
+    },
+    {
+      "id": "C11",
+      "fields": [
+        "Dual NVMe / Ubuntu",
+        "migration plan",
+        "server Linux experience; AI features motivate move; clean separate NVMe, Windows in second slot, BIOS Linux default; Synology NAS, TrueNAS planned; FreeCAD/Fusion and darktable/Lightroom hopes, Proton hearsay"
+      ],
+      "e": [
+        14654,
+        14655,
+        14656,
+        14657,
+        14658,
+        14669,
+        14670,
+        14686
+      ]
+    },
+    {
+      "id": "C12",
+      "fields": [
+        "Dual-drive dual boot",
+        "reported workflow",
+        "disconnect Windows disk for install, reconnect, BIOS boot selection; retain existing OS for gradual replacement; months without Windows for one respondent; GRUB second-SSD detection/Windows menu claimed, not guaranteed; Linux boot priority"
+      ],
+      "e": [
+        14659,
+        14660,
+        14661,
+        14662,
+        14663,
+        14664,
+        14665,
+        14702,
+        14703,
+        14704,
+        14705,
+        14707,
+        14708,
+        14709
+      ]
+    },
+    {
+      "id": "C13",
+      "fields": [
+        "Dual boot / shared NTFS",
+        "advice unverified",
+        "Windows fast startup/shutdown can affect NTFS access; Windows repair preferred; protect data disk during install; backup wanted data; bootloader overwrite and Secure Boot difficulties reported/generalized, not inevitable; avoid blanket security disabling"
+      ],
+      "e": [
+        14678,
+        14679,
+        14680,
+        14681,
+        14682,
+        14683,
+        14684,
+        14685,
+        14688,
+        14689,
+        14690,
+        14691,
+        14693,
+        14694,
+        14695,
+        14696
+      ]
+    },
+    {
+      "id": "C14",
+      "fields": [
+        "Dual boot / long-term",
+        "reported",
+        "old XP/LXLE14.04 plus third MX drive then separate PCs; user uses both since1996; another unused Windows NVMe for months, poor experience on return, repurposing suggested; historical MBR/jumper/driver difficulty improved per respondents"
+      ],
+      "e": [
+        14674,
+        14675,
+        14676,
+        14677,
+        14698,
+        14699,
+        14700,
+        14701,
+        14710,
+        14711
+      ]
+    },
+    {
+      "id": "C15",
+      "fields": [
+        "Bazzite workstation",
+        "proposal and dissent",
+        "Windows VM proposed; ROG Ally user notes immutable software-install friction/general workstation suitability and conflict with avoiding Windows AI; gaming focus opinion, not measured"
+      ],
+      "e": [
+        14712,
+        14713,
+        14714,
+        14715,
+        14716,
+        14717,
+        14718,
+        14719,
+        14720,
+        14721,
+        14724,
+        14725
+      ]
+    },
+    {
+      "id": "C16",
+      "fields": [
+        "Disney Photoshop icon",
+        "unresolved",
+        "Fedora GNOME animator considers MATE after studio footage; icon on MATE panel not evidence native execution; alternative identification Maya, VM/container/RDP/Citrix/remote Mac or Windows, webpage; server rendering conjecture; no verified Disney setup"
+      ],
+      "e": [
+        22628,
+        22631,
+        22632,
+        22633,
+        22634,
+        22635,
+        22636,
+        22637,
+        22638,
+        22639,
+        22640,
+        22643,
+        22660,
+        22661,
+        22662,
+        22663,
+        22667,
+        22669,
+        22670,
+        22671,
+        22689,
+        22690,
+        22691,
+        22692,
+        22695,
+        24476,
+        24477
+      ]
+    },
+    {
+      "id": "C17",
+      "fields": [
+        "Media industry VDI",
+        "first-hand infrastructure report",
+        "We use VmWare Horizon for VDI, and they do video editing in those machines."
+      ],
+      "e": [
+        22685
+      ]
+    },
+    {
+      "id": "C18",
+      "fields": [
+        "Photoshop / Linux",
+        "reported limited compatibility",
+        "2021 believed last workable version, popup menus fail, setting workaround per script; CS6 Bottles reportedly easy; CS2 user still satisfied; no native Linux client reported; licensing status unconfirmed, no circumvention instructions"
+      ],
+      "e": [
+        24459,
+        24460,
+        24461,
+        24462,
+        24475,
+        22657,
+        22658,
+        22674
+      ]
+    },
+    {
+      "id": "C19",
+      "fields": [
+        "Affinity Photo",
+        "reported bugs",
+        "Ive also manager to get Affinity Photo working but that is much buggier."
+      ],
+      "e": [
+        24463
+      ]
+    },
+    {
+      "id": "C20",
+      "fields": [
+        "Affinity 1",
+        "reported",
+        "Affinity 1 is fine though."
+      ],
+      "e": [
+        24464
+      ]
+    },
+    {
+      "id": "C22",
+      "fields": [
+        "Studio legacy compatibility",
+        "historical claim",
+        "2000s Disney Wine, DreamWorks VMware reported retrospectively; not evidence current practice; other user reports seamless Win VM years ago requiring substantial RAM"
+      ],
+      "e": [
+        22672,
+        22673,
+        22696,
+        22697
+      ]
+    },
+    {
+      "id": "C23",
+      "fields": [
+        "Adobe licensing / legacy software",
+        "user views",
+        "terms controversy motivates alternatives; old versions CS2/CS5 and Maya6.5/7 interest; abandonware informal term, not permission; unsupported claims about HDMI forum separate from compatibility"
+      ],
+      "e": [
+        22646,
+        22651,
+        22653,
+        22654,
+        22655,
+        22656,
+        24469,
+        24470
+      ]
+    },
+    {
+      "id": "C24",
+      "fields": [
+        "Managed work PC / VM privacy",
+        "context-bound reports; no evasion advice",
+        "Win10 AD, no admin; VM monitoring depends on tools/policies; host screen, network traffic, approved-app enforcement/logs, VM disk access possible; respondent nearly fired for unauthorized network workaround; advise permitted use/personal device"
+      ],
+      "e": [
+        30187,
+        30188,
+        30189,
+        30190,
+        30192,
+        30193,
+        30197,
+        30199,
+        30200,
+        30201,
+        30203,
+        30205,
+        30206,
+        30210,
+        30211,
+        30212,
+        30213,
+        30214,
+        30215,
+        30251,
+        30252,
+        30253,
+        30255,
+        30257,
+        30258,
+        30259,
+        30260,
+        30268,
+        30269,
+        30273
+      ]
+    },
+    {
+      "id": "C25",
+      "fields": [
+        "Managed endpoint / personal separation",
+        "first-hand",
+        "IT mistakenly reset password, device surrendered with no cleanup time; WFH personal laptop plus keyboard USB switch; portable registry tool execution detected by next day despite no install; now work only even personal browsing allowed"
+      ],
+      "e": [
+        30207,
+        30208,
+        30209,
+        30240,
+        30241,
+        30242,
+        30243,
+        30244,
+        30245,
+        30246,
+        30247
+      ]
+    },
+    {
+      "id": "C26",
+      "fields": [
+        "Work OS virtualization",
+        "approved exception vs speculative",
+        "company approved Linux host + locked-down AD Windows VM; absolute invisibility claim unsupported; external boot/VM/network privacy suggestions not evidence of permission or isolation"
+      ],
+      "e": [
+        30216,
+        30217,
+        30218,
+        30219,
+        30220,
+        30221,
+        30222,
+        30262,
+        30263,
+        30264,
+        30265,
+        30266
+      ]
+    },
+    {
+      "id": "C27",
+      "fields": [
+        "Work device dependence",
+        "case context",
+        "employee wants Heroes3 while waiting two weeks for access; work laptop more powerful than own; personal device possible subject to employer policy"
+      ],
+      "e": [
+        30224,
+        30228,
+        30229,
+        30230,
+        30231,
+        30234,
+        30235,
+        30238
+      ]
+    }
+  ],
+  "metrics": {
+    "inputRows": 98,
+    "selectedRows": 11,
+    "mergedRows": 9,
+    "outputRows": 96,
+    "inputWords": 271,
+    "outputWords": 312,
+    "elapsedMs": 31254
+  },
+  "validation": {
+    "missing": [],
+    "invalid": []
+  },
+  "limitations": "Selected six strong overlaps from retrospective same-reviewer annotations, not exhaustive consolidation. Coverage of original evidence pointers and IDs is structural only; no independent entailment audit; no measured full comparison baseline; source rows preserved. Timing covers selected row fetch through validation, excludes candidate index and final commit; no full corpus ETA."
+}
