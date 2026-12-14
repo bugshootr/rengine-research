@@ -1,0 +1,889 @@
+{
+  "schema": "thematic-consolidation-pilot-v1",
+  "theme": "coexistence",
+  "routingBlobSha": "2866519129667bb1a13b46a8282d514f346934e5",
+  "status": "candidate",
+  "input": {
+    "primary": 29,
+    "crosslinked": 13,
+    "rows": 42,
+    "parts": [
+      {
+        "path": "corrected-index-v1/part-01.json",
+        "blobSha": "8be789ce5128ec8de21e6ad8914ade6b0c2522ce"
+      },
+      {
+        "path": "corrected-index-v1/part-02.json",
+        "blobSha": "35cf37e3846dccc7d8521bbec72678e9c1fdb277"
+      },
+      {
+        "path": "corrected-index-v1/part-03.json",
+        "blobSha": "149143d200751ea8bd4e36fca526f4207044023b"
+      },
+      {
+        "path": "corrected-index-v1/part-04.json",
+        "blobSha": "93a8fc125e23b06f169d3164081ed6516eb554c2"
+      },
+      {
+        "path": "corrected-index-v1/part-05.json",
+        "blobSha": "81df68258422add6e2eca7f65237a0d98e1a4880"
+      },
+      {
+        "path": "corrected-index-v1/part-06.json",
+        "blobSha": "f2fa8c6330110461fd7db34fc619b62650624231"
+      },
+      {
+        "path": "corrected-index-v1/part-07.json",
+        "blobSha": "5ade006bab80ac49be50bb6185cbf4800fe235aa"
+      },
+      {
+        "path": "corrected-index-v1/part-08.json",
+        "blobSha": "05eed1f84d8ccd3eb85da4c59a62f8628d47381e"
+      }
+    ]
+  },
+  "summary": {
+    "atoms": 43,
+    "coveredRows": 42,
+    "unaccountedRows": [],
+    "sourceLinks": 50,
+    "multirowAtoms": 3,
+    "inputCharsWithRepeatedTopics": 15637,
+    "inputCharsWithoutRepeatedTopics": 14232,
+    "outputCharsWithoutTopics": 11794,
+    "outputCharsWithGroupedTopics": 11804,
+    "comparison": "Character counts exclude source lookup tables on both sides; no token or recall measurement."
+  },
+  "atoms": [
+    {
+      "id": "CO001",
+      "topic": "Choice of host, guest and application workflow",
+      "claim": "VM/dualboot/separate machines are alternatives when required Windows software has no satisfactory native or compatibility-layer path; VM needs resources; one work/personal separate-computer user has 20y experience. Vendor/employer support and coworker interoperability may rule out even a VM. Dec2025 commenter claims AutoCAD/SolidWorks lack acceptable Linux-native/layer options; alleged deliberate Autodesk/Revit anti-Linux checks unverified; alternatives vary in feature/quality.",
+      "rows": [
+        "P003:25",
+        "P005:17",
+        "P009:33"
+      ]
+    },
+    {
+      "id": "CO002",
+      "topic": "Choice of host, guest and application workflow",
+      "claim": "Hybrid VM cases: one configured GPU passthrough for partner's multiplayer gaming, Windows development and music tools judged below AmpliTube level on Linux; another uses 2 GPUs and multi-input monitors for CAD/Photoshop switching, dislikes GIMP.",
+      "rows": [
+        "P003:25"
+      ]
+    },
+    {
+      "id": "CO003",
+      "topic": "Choice of host, guest and application workflow",
+      "claim": "KVM/QEMU VFIO AutoCAD feels bare-metal to a user with sufficient CPU/RAM, dedicated GPU and USB controller; project scale unanswered. Separate VDI builder served hundreds of Autodesk users; zero-lag large-plan/complex-building production question unanswered.",
+      "rows": [
+        "P003:31"
+      ]
+    },
+    {
+      "id": "CO004",
+      "topic": "Choice of host, guest and application workflow",
+      "claim": "VM GPU: Winboat/WinApps said to lack acceleration; KVM GPU considered advanced. VMware free noncommercial GPU virtualization felt seamless/zero effort to another, benchmark programs ~80% bare metal (not CAD); VirtualBox buggy for that speaker.",
+      "rows": [
+        "P005:19"
+      ]
+    },
+    {
+      "id": "CO005",
+      "topic": "Choice of host, guest and application workflow",
+      "claim": "CAD leads: Bottles Fusion360 installer, SketchUp Wine, Open IFC Viewer, BricsCAD25 Wine reportedly faster/better than native, Twinmotion Lutris Mint video uninspected; no Revit/Archicad equivalent per commenter, BricsCAD BIM limited vs Revit; resource-heavy KVM Tiny10 Revit attempt unresolved.",
+      "rows": [
+        "P005:20"
+      ]
+    },
+    {
+      "id": "CO006",
+      "topic": "Choice of host, guest and application workflow",
+      "claim": "Windows VM suggested for Adobe/other required software, KVM for performance; one QEMU/KVM Office work user seamless after tinkering, another uses VM for photography/Photoshop/Lightroom. Robust hardware/RAM advised; Animate light enough for VM is uncertain suggestion.",
+      "rows": [
+        "P009:32"
+      ]
+    },
+    {
+      "id": "CO007",
+      "topic": "Choice of host, guest and application workflow",
+      "claim": "Windows primary/dual boot, separate computer/second drive, VFIO investigation offered for Adobe; some commenters consider Windows or dual boot necessary.",
+      "rows": [
+        "P009:33"
+      ]
+    },
+    {
+      "id": "CO008",
+      "topic": "Choice of host, guest and application workflow",
+      "claim": "WinApps exposes VM software over RDP, untried by commenter who doubts elegance; https://github.com/Fmstrat/winapps .",
+      "rows": [
+        "P009:35"
+      ]
+    },
+    {
+      "id": "CO009",
+      "topic": "Choice of host, guest and application workflow",
+      "claim": "macOS suggested for creative work, one advises AMDGPU + configurable macOS VM and rejects native Adobe on Linux; Mac owner reports Adobe works, Unix shell, reasonable reliability, prefers Linux but Mac over Windows.",
+      "rows": [
+        "P009:34"
+      ]
+    },
+    {
+      "id": "CO010",
+      "topic": "VFIO capabilities and limitations",
+      "claim": "ArchWiki VFIO attempt complicated; author explains PCIe assignment to vfio-pci, libvirt/virt-manager selection (may bind automatically), QEMU guest sees host PCIe device; enterprise SR-IOV can expose virtual replicas (2/4/6/8/10/12/16 cited), e.g. NIC/storage/enterprise GPU for VPS.",
+      "rows": [
+        "P003:26"
+      ]
+    },
+    {
+      "id": "CO011",
+      "topic": "VFIO capabilities and limitations",
+      "claim": "IOMMU grouping: enterprise often finer than desktops/laptops; sharing group can require assigning extra devices and losing host access. ACS patch apparent isolation risks shared-group security/VM escape; author says unsuitable for enterprise, home acceptability opinion only.",
+      "rows": [
+        "P003:27"
+      ]
+    },
+    {
+      "id": "CO012",
+      "topic": "VFIO capabilities and limitations",
+      "claim": "Device reset: many PCIe devices rebind to host without reboot; cheap USB controllers/specific devices may fail, AMD GPU reset/reinit limitations and vendor-reset partial coverage; author says NVIDIA consumer GPU ROM may be truncated/scrambled after host boot, matching VBIOS may be needed.",
+      "rows": [
+        "P003:28"
+      ]
+    },
+    {
+      "id": "CO013",
+      "topic": "VFIO capabilities and limitations",
+      "claim": "Display: rebind may require display-server restart/reconfiguration, single GPU requires releasing host display/EFI framebuffer; EFI text console may not recover, SSH debugging/reboot; ipaqmaster/vfio automation project, maintenance reduced due gaming limits.",
+      "rows": [
+        "P003:29"
+      ]
+    },
+    {
+      "id": "CO014",
+      "topic": "VFIO capabilities and limitations",
+      "claim": "Gaming: kernel AC can block VMs, bypass attempts risk permanent bans; blanket other-games-work claim disputed by noncompetitive Linux failures. VFIO still useful for Windows-only software failing Wine, e.g. AutoCAD.",
+      "rows": [
+        "P003:30"
+      ]
+    },
+    {
+      "id": "CO015",
+      "topic": "Dual boot and migration fallback",
+      "claim": "Separate drives preferred by several commenters to avoid Windows-after-Linux boot-record overwrite; Windows-first easier claim not guarantee. Same-drive risk reported, not universal.",
+      "rows": [
+        "P005:18",
+        "P045:28",
+        "P045:30"
+      ]
+    },
+    {
+      "id": "CO016",
+      "topic": "Dual boot and migration fallback",
+      "claim": "Ubuntu workstation Jan2026: veteran Linux server user wants fresh Ubuntu NVMe and existing Windows NVMe in second slot, BIOS Ubuntu default due forced AI; advice disconnect Windows during install/reconnect then BIOS/GRUB selection; gradual replacement FreeCAD/Fusion360, darktable/Lightroom, Steam Proton; old MBR/jumper/driver issues said easier now.",
+      "rows": [
+        "P045:28"
+      ]
+    },
+    {
+      "id": "CO017",
+      "topic": "Dual boot and migration fallback",
+      "claim": "Dual boot caveats: 75GB free of 500GB considered insufficient by replies; infrequent Windows boots can cause update/resource lag up to hour in Win10 recollection, worse Win11 report; Linux update timing controllable.",
+      "rows": [
+        "P005:18"
+      ]
+    },
+    {
+      "id": "CO018",
+      "topic": "Dual boot and migration fallback",
+      "claim": "Secure Boot may need disabling/re-enabling per guide, Fast Startup disable; GRUB can detect/add Windows SSD with Linux boot priority and visible menu; setup-specific advice.",
+      "rows": [
+        "P045:30"
+      ]
+    },
+    {
+      "id": "CO019",
+      "topic": "Dual boot and migration fallback",
+      "claim": "Dualboot outcomes: legacy XP+LXLE14.04 dualdrive once MX third, later Linux moved to separate PCs; another used Windows/Linux at work since1996; another unused Windows NVMe months, poor Windows after offline months, reclaimed for Linux.",
+      "rows": [
+        "P045:31"
+      ]
+    },
+    {
+      "id": "CO020",
+      "topic": "Dual boot and migration fallback",
+      "claim": "Bazzite ujust enable-virtualization suggested; ROG Ally user objects console focus/immutable FS for workstation, critic claims OP didn't mention gaming though reply mentioned Steam/Proton; Big Picture not necessary; Windows VM retains AI concern.",
+      "rows": [
+        "P045:32"
+      ]
+    },
+    {
+      "id": "CO021",
+      "topic": "Dual boot and migration fallback",
+      "claim": "Cinnamon NVIDIA driver criticism, KDE/classic GNOME and same-drive dualboot suggestion; missing parent, unverified.",
+      "rows": [
+        "P024:24"
+      ]
+    },
+    {
+      "id": "CO022",
+      "topic": "Dual boot and migration fallback",
+      "claim": "Windows reinstall May2026: missing root context, quoted inability to return due USB install issue; suspected bad USB, reflash ISO on different USB/Windows PC/library, Linux reflashing unspecified, VirtualBox Windows Media Creation Tool reportedly works; alleged Windows reading newly written USB corrupts it, earlier drive detection failure, need errors; no diagnosis.",
+      "rows": [
+        "P049:22"
+      ]
+    },
+    {
+      "id": "CO023",
+      "topic": "Dual boot and migration fallback",
+      "claim": "Fallback: Mint old laptop liked not main OS, accidental Windows deletion on first install followed by 2y Fedora daily, compare fix complexity/preserve return path; Bazzite confusion unspecified, CachyOS alternative 80d trouble-free report.",
+      "rows": [
+        "P049:23"
+      ]
+    },
+    {
+      "id": "CO024",
+      "topic": "Shared disks and filesystems",
+      "claim": "NTFS shared storage: fully shut down Windows, disable Fast Startup/hibernating shutdown, Windows NTFS repair suggested; disconnect data drives for install where possible and back up valued files. Jan2026 OP uses Synology NAS, plans TrueNAS.",
+      "rows": [
+        "P026:44",
+        "P026:45",
+        "P045:29",
+        "P045:30"
+      ]
+    },
+    {
+      "id": "CO025",
+      "topic": "Shared disks and filesystems",
+      "claim": "Mint22.3 case: Kingston SA400S37480G SBFKKB.3 SSD formatted for Mint; WDC WD5000LPCX-24C6HT0 02.01A02 backup HDD NTFS preserved. Initially root-owned RO, ownership change insufficient; rw mount reported unclean fs/Windows cached metadata, unsafe state RO fallback; OP says ntfsprogs + ntfsfix -b -d /dev/sdb1 fixed it (sudo apt install ntfsprogs cited, case-specific not general instruction).",
+      "rows": [
+        "P026:44"
+      ]
+    },
+    {
+      "id": "CO026",
+      "topic": "Shared disks and filesystems",
+      "claim": "Other NTFS opinions/advice: migrate to ext4/btrfs, exFAT for shared data, Mint slow to receive kernel NTFS improvements, NTFS painful.",
+      "rows": [
+        "P026:45"
+      ]
+    },
+    {
+      "id": "CO027",
+      "topic": "Hybrid-use cases and reversals",
+      "claim": "Jun2026 reports: Windows since95 repeated Win11 fresh-install problems gone Linux, dualboot gaming only; another gaming issues persist but avoids reverting. Separate Linux+Windows26y since1996/DOS user appreciates terminal, Windows driver interference/late work updates, Linux primary; Win10 announcement2015 triggered prior return to Windows as stated, reinstalled Linux at Win11 announcement and preference improved.",
+      "rows": [
+        "P024:25"
+      ]
+    },
+    {
+      "id": "CO028",
+      "topic": "Hybrid-use cases and reversals",
+      "claim": "Fedora KDE: user dislikes two work Win11 laptops, main Fedora for most work, Windows still better some tasks; Copilot hardware key, Edge pressure, fixed taskbar/external customization, scattered settings, OS-breaking updates and telemetry freezes alleged; corporate Teams/Outlook/Office/Azure convenience, competitive games/specialized apps exceptions; Mint Cinnamon dated entry, Fedora/Arch/CachyOS suggested.",
+      "rows": [
+        "P024:26"
+      ]
+    },
+    {
+      "id": "CO029",
+      "topic": "Hybrid-use cases and reversals",
+      "claim": "Dev vs leisure: one Linux for dev (Windows/WSL not equivalent), Windows home avoids troubleshooting; wired MMO more stable on Windows per report; separate LoL keeps Windows; Fedora user boots spare Win11 when frustrated to remember why left.",
+      "rows": [
+        "P024:27"
+      ]
+    },
+    {
+      "id": "CO030",
+      "topic": "Hybrid-use cases and reversals",
+      "claim": "Hybrid devices: Linux daily since Dec less annoying despite limits; laptop Win10 LTSC dualboot for car diagnostics, PC debloated Win11 for VR and possible Fusion.",
+      "rows": [
+        "P024:28"
+      ]
+    },
+    {
+      "id": "CO031",
+      "topic": "Hybrid-use cases and reversals",
+      "claim": "Dell5290 2-in-1 Debian: wrong IR camera, headset configured then hiss, random corner touch failure, poor touch keyboard/thermal management, Dell Power Manager Windows-only; random wake in bag overheated and allegedly killed SSD (causal attribution only); distrohopping incl Arch failed, Win10 LTSC return works, Debian home server fine without daily interaction.",
+      "rows": [
+        "P024:29"
+      ]
+    },
+    {
+      "id": "CO032",
+      "topic": "Hybrid-use cases and reversals",
+      "claim": "Kubuntu Sep2025: repeated temptation to revert but found alternatives, accustomed, helps Steam Deck/handheld friends; separate report optimized distro for hardware unspecified.",
+      "rows": [
+        "P024:30"
+      ]
+    },
+    {
+      "id": "CO033",
+      "topic": "Hybrid-use cases and reversals",
+      "claim": "After20y Linux desktop one switched main desktop Windows ~2y ago and likes it, continues daily Linux laptop/WSL/server administration.",
+      "rows": [
+        "P024:31"
+      ]
+    },
+    {
+      "id": "CO034",
+      "topic": "Hybrid-use cases and reversals",
+      "claim": "CachyOS Wayland 2K/4K laptops: fractional scaling makes dev app/game UI too small, Arctis Pro Wireless/Audeze Maxwell mics fail, no fix found, Win11 until fixed.",
+      "rows": [
+        "P024:32"
+      ]
+    },
+    {
+      "id": "CO035",
+      "topic": "Hybrid-use cases and reversals",
+      "claim": "One commenter accepts sacrifices to break monopoly; unclear antecedent of built for Windows, value judgment not benchmark.",
+      "rows": [
+        "P024:33"
+      ]
+    },
+    {
+      "id": "CO036",
+      "topic": "Adobe and Flash compatibility, historical advice",
+      "claim": "Wine handles many Windows programs; Adobe poorly behaved per commenter. Covert Adobe/Microsoft dealings allegation and reply's macOS/custom antipiracy malfunction hypothesis unsupported; neither causal explanation established.",
+      "rows": [
+        "P009:28"
+      ]
+    },
+    {
+      "id": "CO037",
+      "topic": "Adobe and Flash compatibility, historical advice",
+      "claim": "Adobe claimed Windows-only except Linux Adobe Reader documents; correction macOS support, Reader availability/version unverified.",
+      "rows": [
+        "P009:29"
+      ]
+    },
+    {
+      "id": "CO038",
+      "topic": "Adobe and Flash compatibility, historical advice",
+      "claim": "Nov5 2022 animator new PC Linux due Microsoft dissatisfaction, no native Adobe suite reported, asks Flash Animate/Wine nongame support, hypothetical unofficial frozen Flash and desire to leave Windows; no tested result.",
+      "rows": [
+        "P009:30"
+      ]
+    },
+    {
+      "id": "CO039",
+      "topic": "Adobe and Flash compatibility, historical advice",
+      "claim": "Adobe finicky, Wine may work but updates break it, licensed workflow concern; another believes Wine/Crossover Office failures beyond DRM, VM retains Windows inconveniences. Test exact version, VM for ease and official release professional work suggested. WineHQ Flash Animate entry https://appdb.winehq.org/objectManager.php?sClass=version&iId=26404 uninspected, no version/result/general proof.",
+      "rows": [
+        "P009:31"
+      ]
+    },
+    {
+      "id": "CO040",
+      "topic": "Adobe and Flash compatibility, historical advice",
+      "claim": "Flash security abandonment claim does not distinguish Flash Player vs Animate.",
+      "rows": [
+        "P009:36"
+      ]
+    },
+    {
+      "id": "CO041",
+      "topic": "Linux guest on Windows Hyper-V",
+      "claim": "Dec2026 Ubuntu24.04 LTS fresh Win11 Hyper-V guest, installer updated, apt-get install xosview during install worked; crash at finished/reboot prompt, image https://i.redd.it/qypd9v29ao6i1.png unread; OP chose LTS business cycle over Arch/PopOS, left Linux2011 after10y waiting. Suspects incomplete installer update, plans retry without latest installer and report to Canonical if retry reboots (as stated); host SFC/DISM suggested, outcome unknown.",
+      "rows": [
+        "E006:5"
+      ]
+    },
+    {
+      "id": "CO042",
+      "topic": "Linux guest on Windows Hyper-V",
+      "claim": "Azure labs require real VM/child VMs/differencing disks/upload Azure; WSL2 nonGUI suggestion, QEMU nested virtualization possible claim, VirtualBox GPL core commercial-use suggestion. OP says Ubuntu26.04 CLI fine but Wayland Hyper-V guest tools incompatible: tiny window, missing clipboard/audio/fullscreen. Requests Microsoft Wayland support; X11 tools tuned by Microsoft/Canonical for Ubuntu previously worked Mint; forthcoming Mint Cinnamon27 Ubuntu26.04 base X11 suggestion expected within weeks (dated, untested).",
+      "rows": [
+        "E006:6"
+      ]
+    },
+    {
+      "id": "CO043",
+      "topic": "Linux guest on Windows Hyper-V",
+      "claim": "Counterexamples: Arch user never panic, Ubuntu LTS ~100 field computers no panic, 24LTS production countless servers/personal miniPC24/7 no panic; VM/user/graphics drivers suspected; hardware99% nonreproducible-panic claim unestablished, reproducible trigger should affect many users opinion; QEMU/KVM Windows BSOD setup counterexample, remote GUI VM complexity; even1000 no failures no universal stability proof.",
+      "rows": [
+        "E006:7"
+      ]
+    }
+  ],
+  "sourceMap": {
+    "P003:25": {
+      "scope": "primary",
+      "evidence": "22816-22819,24096-24099",
+      "targetIds": [
+        "R5222",
+        "R5539"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P003:26": {
+      "scope": "primary",
+      "evidence": "24027-24034",
+      "targetIds": [
+        "R5527",
+        "R5528"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P003:27": {
+      "scope": "primary",
+      "evidence": "24035-24046",
+      "targetIds": [
+        "R5528"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P003:28": {
+      "scope": "primary",
+      "evidence": "24047-24058,24070",
+      "targetIds": [
+        "R5528"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P003:29": {
+      "scope": "primary",
+      "evidence": "24059-24066,24070",
+      "targetIds": [
+        "R5528"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P003:30": {
+      "scope": "primary",
+      "evidence": "24066-24069,24072",
+      "targetIds": [
+        "R5528",
+        "R5530"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P003:31": {
+      "scope": "primary",
+      "evidence": "24073-24081",
+      "targetIds": [
+        "R5531",
+        "R5532",
+        "R5533",
+        "R5534"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P005:17": {
+      "scope": "crosslink",
+      "evidence": "22598-22613,22618-22620",
+      "targetIds": [
+        "R5164",
+        "R5165",
+        "R5166",
+        "R5169"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P005:18": {
+      "scope": "crosslink",
+      "evidence": "22566-22578,22582,22585-22593",
+      "targetIds": [
+        "R5155",
+        "R5156",
+        "R5157",
+        "R5158",
+        "R5159",
+        "R5160",
+        "R5161",
+        "R5162"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P005:19": {
+      "scope": "crosslink",
+      "evidence": "22579-22581,22594-22597",
+      "targetIds": [
+        "R5159",
+        "R5163"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P005:20": {
+      "scope": "crosslink",
+      "evidence": "22560,22614-22617,22621,22625",
+      "targetIds": [
+        "R5152",
+        "R5167",
+        "R5168",
+        "R5170",
+        "R5172"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P009:28": {
+      "scope": "crosslink",
+      "evidence": "24218-24225",
+      "targetIds": [
+        "R5561",
+        "R5562"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P009:29": {
+      "scope": "crosslink",
+      "evidence": "24226-24229",
+      "targetIds": [
+        "R5563",
+        "R5564"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P009:30": {
+      "scope": "crosslink",
+      "evidence": "23743-23747,23759-23761",
+      "targetIds": [
+        "R5463",
+        "R5466"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P009:31": {
+      "scope": "crosslink",
+      "evidence": "23750,23762-23769,23778-23779",
+      "targetIds": [
+        "R5464",
+        "R5467",
+        "R5468",
+        "R5474"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P009:32": {
+      "scope": "crosslink",
+      "evidence": "23752-23758,23777,23783,23791-23792,23797-23798,23806",
+      "targetIds": [
+        "R5464",
+        "R5465",
+        "R5473",
+        "R5476",
+        "R5477",
+        "R5478",
+        "R5483"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P009:33": {
+      "scope": "crosslink",
+      "evidence": "23771-23772,23776,23793-23796,23805,23807",
+      "targetIds": [
+        "R5470",
+        "R5472",
+        "R5478",
+        "R5482",
+        "R5484"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P009:34": {
+      "scope": "crosslink",
+      "evidence": "23751,23773-23775,23801-23803",
+      "targetIds": [
+        "R5464",
+        "R5471",
+        "R5480"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P009:35": {
+      "scope": "crosslink",
+      "evidence": "23780-23782",
+      "targetIds": [
+        "R5475"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P009:36": {
+      "scope": "crosslink",
+      "evidence": "23799-23800",
+      "targetIds": [
+        "R5479"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P024:24": {
+      "scope": "primary",
+      "evidence": "9281-9285",
+      "targetIds": [
+        "R1892"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P024:25": {
+      "scope": "primary",
+      "evidence": "9286-9292,9311-9318,9331-9333",
+      "targetIds": [
+        "R1893",
+        "R1894",
+        "R1898",
+        "R1903"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P024:26": {
+      "scope": "primary",
+      "evidence": "9297-9309",
+      "targetIds": [
+        "R1896"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P024:27": {
+      "scope": "primary",
+      "evidence": "9321-9329,9335-9339",
+      "targetIds": [
+        "R1901",
+        "R1905",
+        "R1906"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P024:28": {
+      "scope": "primary",
+      "evidence": "9340-9344",
+      "targetIds": [
+        "R1907"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P024:29": {
+      "scope": "primary",
+      "evidence": "9345-9351",
+      "targetIds": [
+        "R1908"
+      ],
+      "contextIds": [],
+      "baseline": [
+        "C064"
+      ]
+    },
+    "P024:30": {
+      "scope": "primary",
+      "evidence": "9352-9355",
+      "targetIds": [
+        "R1909",
+        "R1910"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P024:31": {
+      "scope": "primary",
+      "evidence": "9356-9361",
+      "targetIds": [
+        "R1911"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P024:32": {
+      "scope": "primary",
+      "evidence": "9364-9369",
+      "targetIds": [
+        "R1913"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P024:33": {
+      "scope": "primary",
+      "evidence": "9362-9363",
+      "targetIds": [
+        "R1912"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P026:44": {
+      "scope": "primary",
+      "evidence": "13440-13468,14013-14014",
+      "targetIds": [
+        "R2834",
+        "R2835",
+        "R2836",
+        "R2837",
+        "R2838",
+        "R2839",
+        "R2840",
+        "R2951"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P026:45": {
+      "scope": "primary",
+      "evidence": "13461,13469-13474,13482-13488",
+      "targetIds": [
+        "R2837",
+        "R2841",
+        "R2843",
+        "R2844"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P045:28": {
+      "scope": "primary",
+      "evidence": "14652-14677",
+      "targetIds": [
+        "R3055",
+        "R3056",
+        "R3057",
+        "R3058",
+        "R3059",
+        "R3060"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P045:29": {
+      "scope": "primary",
+      "evidence": "14678-14686",
+      "targetIds": [
+        "R3061",
+        "R3062"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P045:30": {
+      "scope": "primary",
+      "evidence": "14687-14696,14702-14709",
+      "targetIds": [
+        "R3063",
+        "R3065",
+        "R3066"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P045:31": {
+      "scope": "primary",
+      "evidence": "14697-14701,14710-14711",
+      "targetIds": [
+        "R3064",
+        "R3067"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P045:32": {
+      "scope": "primary",
+      "evidence": "14670,14712-14725",
+      "targetIds": [
+        "R3057",
+        "R3068",
+        "R3069"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P049:22": {
+      "scope": "primary",
+      "evidence": "11343-11349,11351-11352,11357,11372-11374,11381-11382,11369",
+      "targetIds": [
+        "R2349",
+        "R2350",
+        "R2351",
+        "R2353",
+        "R2355",
+        "R2359",
+        "R2362",
+        "R2358"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "P049:23": {
+      "scope": "primary",
+      "evidence": "11353-11356,11358-11368,11376-11380",
+      "targetIds": [
+        "R2354",
+        "R2356",
+        "R2357",
+        "R2361"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "E006:5": {
+      "scope": "primary",
+      "evidence": "32828-32837,32839-32842,33228-33231",
+      "targetIds": [
+        "R7596",
+        "R7597",
+        "R7599",
+        "R7600",
+        "R7666"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "E006:6": {
+      "scope": "primary",
+      "evidence": "32843-32856",
+      "targetIds": [
+        "R7601",
+        "R7602",
+        "R7603",
+        "R7604",
+        "R7605",
+        "R7606"
+      ],
+      "contextIds": [],
+      "baseline": []
+    },
+    "E006:7": {
+      "scope": "primary",
+      "evidence": "32837,32860-32863,32866-32870",
+      "targetIds": [
+        "R7597",
+        "R7607",
+        "R7608",
+        "R7609",
+        "R7611",
+        "R7612",
+        "R7613"
+      ],
+      "contextIds": [],
+      "baseline": []
+    }
+  },
+  "limitations": [
+    "Manual semantic consolidation of corrected ledger, not fresh audit of raw source. Atom links are to original corrected row scope, not necessarily every individual pointer in a multi-claim row. Grouped entries may retain several inseparable case details; not a fully atomic gold set.",
+    "Crosslinks retained as references, not authority to delete rows in other categories. All corrected source rows remain unchanged.",
+    "No independent validation of claim-level preservation. Some new shared statements are recommendations spanning separate reports, not a measured frequency.",
+    "No media opened. Unreviewed links remain unreviewed. Preserve the underlying corrected candidate if interpretation conflicts."
+  ]
+}
