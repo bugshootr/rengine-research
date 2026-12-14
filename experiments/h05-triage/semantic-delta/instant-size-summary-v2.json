@@ -1,0 +1,39 @@
+{
+  "small": {
+    "records": 260,
+    "ms": 131384,
+    "rate": 118.73591913779455,
+    "rows": 87,
+    "words": 14113,
+    "invalid": 0
+  },
+  "large": {
+    "records": 265,
+    "ms": 93395,
+    "rate": 170.24465977836073,
+    "rows": 56,
+    "words": 13634,
+    "invalid": 0
+  },
+  "strictSmall": {
+    "records": 199,
+    "ms": 104058,
+    "rate": 114.74370062849565,
+    "rows": 69,
+    "words": 10687,
+    "invalid": 0
+  },
+  "speedGain": 0.43380925514872737,
+  "timeReduction": 0.30255715925318727,
+  "extrapolatedMinutes": {
+    "small": 70.72838666666667,
+    "large": 49.329006918238996
+  },
+  "limitations": [
+    "S7 uncompressed input",
+    "S5+S6 source display recovery included",
+    "Different source cohorts, no semantic equivalence established",
+    "Timing includes tool overhead; no token counts"
+  ],
+  "next": "High semantic audit before selecting batch size"
+}
