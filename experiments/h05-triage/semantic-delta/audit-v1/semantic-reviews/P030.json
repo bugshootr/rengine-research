@@ -1,0 +1,282 @@
+{
+  "schema": "semantic-audit-v1-pack",
+  "pack": "P030",
+  "candidateBlobSha": "80d7e9266c057404e4d6ecaf25f53cf48d8dc439",
+  "sourceBlobSha": "d8184eebaa23d7d4271b3f56554d42cc769900f6",
+  "chunkCountRead": 4,
+  "targetsReviewed": 65,
+  "contextReviewed": 0,
+  "rowsReviewed": 37,
+  "exclusionsReviewed": 15,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 2,
+      "pointers": [
+        35279,
+        35280
+      ],
+      "targetIds": [
+        "R8183"
+      ],
+      "detail": "High-traffic owner still considers project promising and useful in several areas, despite criticisms; sentiment omitted.",
+      "proposedRepair": "Owner positive overall despite form/migration gaps; many forms currently remain on weak form management."
+    },
+    {
+      "kind": "material omission",
+      "severity": "material",
+      "rowOrdinal": 8,
+      "pointers": [
+        35323
+      ],
+      "targetIds": [
+        "R8188"
+      ],
+      "detail": "Agency explicitly reports no major maintenance problems so far; ledger retains dual-project maintenance but omits observed outcome.",
+      "proposedRepair": "No major maintenance problems so far; frontend and CMS both require updates."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 8,
+      "pointers": [
+        35318,
+        35319,
+        35327
+      ],
+      "targetIds": [
+        "R8188"
+      ],
+      "detail": "Comparative contrast with closed-source integration difficulty and WordPress workaround burden omitted.",
+      "proposedRepair": "MCP/plugin customization avoids closed-source barriers per agency; useful for users tired of WP hacks."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 9,
+      "pointers": [
+        35334
+      ],
+      "targetIds": [
+        "R8190"
+      ],
+      "detail": "Existing Next.js integration occurred a few months before Jan25 report, missing duration.",
+      "proposedRepair": "Existing Next.js integrated a few months before Jan25; duration of operation not otherwise quantified."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 13,
+      "pointers": [
+        35363,
+        35364,
+        35365,
+        35366
+      ],
+      "targetIds": [
+        "R8192"
+      ],
+      "detail": "‘Break dependencies’ is narrower than source, which refers to features or behavior relied upon changing or briefly breaking.",
+      "proposedRepair": "Fast shipping sometimes changes/breaks relied-on behavior; responsive team same-day/week fixes common."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 17,
+      "pointers": [
+        35392,
+        35393,
+        35395,
+        35396,
+        35397,
+        35398,
+        35401,
+        35402,
+        35403
+      ],
+      "targetIds": [
+        "R8193",
+        "R8194"
+      ],
+      "detail": "Missing-parent details correctly marked indirect, but reply is a stated thought about asking supporters to chime in, not a suggestion or evidence of actual solicitation. OP's motivation to find limits among overwhelmingly positive reviews is omitted.",
+      "proposedRepair": "OP seeks limits because existing reviews overwhelmingly positive; missing-parent details indirect; commenter admits considering asking production users for positive replies, no evidence this occurred."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 19,
+      "pointers": [
+        26361,
+        26362,
+        26363,
+        26364
+      ],
+      "targetIds": [
+        "R6053"
+      ],
+      "detail": "The author explicitly judges quality by personal fit and does not care about conventional software quality; 'code not inspected' captures only part.",
+      "proposedRepair": "Code uninspected; author explicitly values personal function over conventional quality."
+    },
+    {
+      "kind": "misattribution",
+      "severity": "minor",
+      "rowOrdinal": 22,
+      "pointers": [
+        26412,
+        26414,
+        26415,
+        26416,
+        27552
+      ],
+      "targetIds": [
+        "R6057",
+        "R6059",
+        "R6272"
+      ],
+      "detail": "One commenter questions whether author is a real person; another alleges LLM writing style. Collective 'commenters allege LLM-written post' conflates these.",
+      "proposedRepair": "Separate identity skepticism and LLM-style accusation; OP denies LLM writing."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 24,
+      "pointers": [
+        24268,
+        24269,
+        24270,
+        24275
+      ],
+      "targetIds": [
+        "R5568"
+      ],
+      "detail": "Historical examples specify within a generation, newspapers allegedly most profitable decades, and repeated transformation across thousands of firms; lost temporal and scale conditions.",
+      "proposedRepair": "OP analogies: linotype trade disappears within generation; newspapers allegedly most profitable thereafter; hypothetical 200→20 repeated across thousands firms."
+    },
+    {
+      "kind": "material omission",
+      "severity": "material",
+      "rowOrdinal": 29,
+      "pointers": [
+        24351,
+        24352,
+        24353
+      ],
+      "targetIds": [
+        "R5582"
+      ],
+      "detail": "Non-hardcore user's poor clone assessment explicitly cites Photoshop industry-standard status; ledger leaves out that rationale.",
+      "proposedRepair": "Non-hardcore user unimpressed with clone; cites Photoshop's industry-standard status."
+    },
+    {
+      "kind": "material omission",
+      "severity": "material",
+      "rowOrdinal": 32,
+      "pointers": [
+        22915,
+        22916,
+        22917,
+        22918,
+        22919
+      ],
+      "targetIds": [
+        "R5246",
+        "R5247"
+      ],
+      "detail": "Omitted explicit relative Mac cost barrier and stronger counterfactual that full software compatibility would remove reason to use Windows/Mac.",
+      "proposedRepair": "Commenters argue Macs too costly as Windows substitute; free Linux runs low-spec hardware; full app parity would remove their perceived reason for Windows/Mac."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 36,
+      "pointers": [
+        22967,
+        22968
+      ],
+      "targetIds": [
+        "R5265"
+      ],
+      "detail": "Mac's office suite is not named explicitly; ledger calls it Mac Office, potentially read as confirmed Microsoft Office identity.",
+      "proposedRepair": "Commenter claims office suite on Mac lacks Windows features; exact product/feature set unspecified."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": null,
+      "pointers": [
+        24326
+      ],
+      "targetIds": [
+        "R5569"
+      ],
+      "detail": "R5569 laughter-only text and image excluded with URL; visual evidence not inspected.",
+      "proposedRepair": "Retain R5569 image reference unreviewed; no inference."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 28,
+      "pointers": [
+        24338
+      ],
+      "targetIds": [
+        "R5572"
+      ],
+      "detail": "R5572 GIF retained; no visual verification.",
+      "proposedRepair": "Retain GIF as unresolved, text claim separately."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": null,
+      "pointers": [
+        24339,
+        24340
+      ],
+      "targetIds": [
+        "R5573"
+      ],
+      "detail": "R5573 GIF outside inventory retained; sarcastic text insufficient to resolve visual claim.",
+      "proposedRepair": "Retain canonical R5573 and GIF URL; media review separately."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 37,
+      "pointers": [
+        22948
+      ],
+      "targetIds": [
+        "R5258"
+      ],
+      "detail": "Linked video not read; money explanation is commenter text only.",
+      "proposedRepair": "Retain video lead unreviewed."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": null,
+      "pointers": [
+        26357,
+        26358,
+        26359
+      ],
+      "targetIds": [
+        "R6053"
+      ],
+      "detail": "Source mentions an opened player window and apparent missing embedded visual, but no URL/marker provided for that visual in frozen pack. No screenshot evidence available.",
+      "proposedRepair": "Retain source reference R6053; actual visual inaccessible in pack, textual appearance claim only."
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Text-only review. All three inventory media URLs retained; additional R5573 GIF retained. No media inspected. No exact precision/recall or independent gold set.",
+    "All 15 exclusions reviewed; no distinct actionable text proposition found beyond preserved unresolved media references. Ordinals 1-based.",
+    "Same assistant previously produced P030 in a separate task; fresh reread, not independent human/model adjudication."
+  ],
+  "elapsedMs": 67327,
+  "origin": "A02",
+  "originalUnchanged": true
+}
