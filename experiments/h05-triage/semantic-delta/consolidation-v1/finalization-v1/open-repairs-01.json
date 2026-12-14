@@ -1,0 +1,174 @@
+{
+  "schema": "open-repair-register-part-v1",
+  "sources": [
+    {
+      "pack": "P002",
+      "sha": "cddb2b058671c89f98ad00dbe7b7ed297500ff05"
+    },
+    {
+      "pack": "P008",
+      "sha": "35648d4e7061e1c55d6e41ed3c6237061414863e"
+    },
+    {
+      "pack": "P009",
+      "sha": "91c4f749810a7848e6e7d94b910800600f6b16fc"
+    },
+    {
+      "pack": "P012",
+      "sha": "1aa026a4e72231fb42380ab113b3abb636191406"
+    },
+    {
+      "pack": "P013",
+      "sha": "7b5a354846613f9e792e8cfe3d3764c92b6895ae"
+    },
+    {
+      "pack": "P014",
+      "sha": "62917ee7b72d3715838b638685d9014d96a02074"
+    },
+    {
+      "pack": "P017",
+      "sha": "bd89a8ee559b68d4cd2f7cf8145373de5aad7ee4"
+    },
+    {
+      "pack": "P019",
+      "sha": "53dee4abedb821742d90ef5c4d06fcdb3d9641ec"
+    }
+  ],
+  "rows": [
+    {
+      "pack": "P002",
+      "auditFinding": 9,
+      "originalRow": 5,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "Exact leads recovered; media contents unresolved.",
+      "pointers": [
+        14469,
+        14470,
+        14478,
+        14479,
+        14480
+      ]
+    },
+    {
+      "pack": "P002",
+      "auditFinding": 10,
+      "originalRow": null,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "Preserved exact image-only dependency without text inference.",
+      "pointers": [
+        15358
+      ]
+    },
+    {
+      "pack": "P008",
+      "auditFinding": 8,
+      "originalRow": null,
+      "operation": "retain_pending_media",
+      "decision": "unresolved",
+      "justification": "Both exact indexed URLs retained with explicit uninspected status; release timing now dated and unverified. Underlying video/screenshot not reviewed.",
+      "pointers": [
+        10594,
+        10595,
+        10596,
+        10597,
+        10598,
+        10599,
+        11953
+      ]
+    },
+    {
+      "pack": "P009",
+      "auditFinding": 9,
+      "originalRow": 44,
+      "operation": "retain_unreviewed_media_lead",
+      "decision": "unresolved",
+      "pointers": [
+        8847,
+        8848,
+        8856,
+        8857
+      ],
+      "justification": "Attributed reports retained; no exact episode or media review."
+    },
+    {
+      "pack": "P012",
+      "auditFinding": 8,
+      "originalRow": 23,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "Recommendation and OP report retained; video itself uninspected.",
+      "pointers": [
+        27030,
+        27031,
+        27032,
+        27034,
+        27036
+      ]
+    },
+    {
+      "pack": "P012",
+      "auditFinding": 9,
+      "originalRow": 34,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "Canonical album URL retained verbatim; recording not independently reviewed.",
+      "pointers": [
+        25938,
+        25939,
+        25940,
+        25941,
+        25948
+      ]
+    },
+    {
+      "pack": "P013",
+      "auditFinding": 10,
+      "originalRow": 7,
+      "operation": "retain_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        14568,
+        14570
+      ],
+      "justification": "Exact screenshot URL already retained, explicitly uninspected; no inference."
+    },
+    {
+      "pack": "P014",
+      "auditFinding": 17,
+      "originalRow": 20,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "Official documentation URL retained; external scope not independently verified.",
+      "pointers": [
+        28743
+      ]
+    },
+    {
+      "pack": "P017",
+      "auditFinding": 4,
+      "originalRow": null,
+      "operation": "update_exclusion",
+      "decision": "partially_applied",
+      "justification": "Exact URL and canonical reference restored in exclusion; actual media and relevance unreviewed.",
+      "pointers": [
+        31282,
+        31283,
+        31284,
+        31287
+      ]
+    },
+    {
+      "pack": "P019",
+      "auditFinding": 9,
+      "originalRow": 6,
+      "operation": "retain_unreviewed_reference",
+      "decision": "unresolved",
+      "justification": "Exact screenshot link retained, text estimate distinguished from measurement; screenshot not inspected.",
+      "pointers": [
+        17968
+      ]
+    }
+  ]
+}
