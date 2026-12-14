@@ -1,0 +1,455 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P006",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "79edcb9e6b2e2a849256645297f5166959baa872",
+  "sourceBlobSha": "8db7c5e3008b5208739137f17214f0ae9adf5327",
+  "auditBlobSha": "bb7597200936cfee4365d053d65a217086d9cee4",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R4448",
+    "R4449",
+    "R4450",
+    "R4451",
+    "R4452",
+    "R4453",
+    "R4454",
+    "R4455",
+    "R4456",
+    "R4457",
+    "R4458",
+    "R4459",
+    "R4460",
+    "R4461",
+    "R4462",
+    "R4463",
+    "R4464",
+    "R4465",
+    "R4466",
+    "R4467",
+    "R4468",
+    "R4469",
+    "R4470",
+    "R4471",
+    "R4472",
+    "R4473",
+    "R2784",
+    "R2785",
+    "R2786",
+    "R2787",
+    "R2788",
+    "R2789",
+    "R2790",
+    "R2791",
+    "R2792",
+    "R2793",
+    "R2794",
+    "R2795",
+    "R3207",
+    "R2796",
+    "R2797",
+    "R2798",
+    "R2799",
+    "R2800",
+    "R3205",
+    "R2801",
+    "R2802",
+    "R2803",
+    "R2804",
+    "R3203",
+    "R3204",
+    "R2805",
+    "R2806",
+    "R2807",
+    "R1937",
+    "R1938",
+    "R1939",
+    "R1940",
+    "R1941",
+    "R1942",
+    "R1943",
+    "R1944",
+    "R1945",
+    "R1946",
+    "R1947",
+    "R1948",
+    "R1949",
+    "R1950",
+    "R1951",
+    "R1952",
+    "R1953",
+    "R1954",
+    "R1955",
+    "R1956",
+    "R1957",
+    "R1958",
+    "R1959",
+    "R1960",
+    "R1961",
+    "R1962"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 33,
+    "uniqueEvidence": 436,
+    "coveredTargets": 70,
+    "excludedTargets": 10,
+    "totalTargets": 80,
+    "contextCount": 0
+  },
+  "ledger": "# High-end NVIDIA gaming Oct-Nov2026\nRyzen7 7800X3D RTX4080 Super 64GB DDR5|OP Win11 inconsistent UI/hiccups/ads/bloat, ~18GB RAM with5 Firefox tabs+Spotify; Fedora KDE older laptop smooth/customizable; core productivity/job apps compatible, asks DLSS/FG/RR, DX12/Vulkan performance, distro/tweaks, fan/power/overlays, non-AC blockers|requirements/report, RAM accounting unspecified|19836-19866\nCachyOS high-end|Recommended by high-spec user less technically involved than OP and exact OP-spec owner; tolerates game performance compromises to avoid claimed Windows $150 MSRP/ads/subscription prompts/internet restrictions/security deletion/privacy changes; AI performance tax30% alleged by reply|preferences, unmeasured claim|19867-19875\nNVIDIA gaming performance|Reports range slight loss/latest Proton improving, ~10% tolerable4080,DX12 5–20% larger gap on stronger GPUs, rapid narrowing attributed partly to AI development per commenter; NVIDIA gaming generally10–20% game dependent, separate claim25% DX titles (API unspecified), some updated titles23–20% with new features enabled (not universal, fix pending8y), RT highest penalty ~20% not unusual; distinguish driver issues from Proton translation (near parity many cases); CUDA parity claimed|conflicting unsourced estimates, no common benchmark|19876-19884,19897-19903,19937-19945,20036-20038\nFrame rate compromise|Switch DLAA→DLSS Quality reportedly covers ~20% FPS gap|user experience, quality tradeoff|19884-19885\nDLSS features|Upscaling great, FG generally works niche troubleshooting, RT mixed performance vs Windows, typically no manual setup; RTX3090 owner DLSS OOTB, FG untested, most games4K120fps no Windows baseline; other user all features work but long history of tweaks/mods prevents clean OOTB assessment|reports/uncertainty|19886-19896,19911-19914,20019-20020,20032-20035\nNVIDIA driver/VRAM|Proprietary driver blobs vs AMD openness blamed; alleged improper VRAM overflow support vs Windows (used even below capacity), leading higher VRAM use/crash near capacity, pattern not seen on other brands per commenter; open driver less open than AMD/Intel, project4y/2 GPU generations old, readiness estimate another year explicitly unreliable (same estimate4y earlier)|commenter explanation, unverified|19899-19903,19941-19945\nCachyOS vs Bazzite|Cachy performance/control with hands-on maintenance, Bazzite heavier but hard to break/prepackaged gaming apps, both gaming tweaks easy, Cachy gaming packages monitoring/tuning; RTX3080 daily Cachy no specific issues; LACT GPU tweaks, Btop+ overlay suggestion, motherboard-dependent fan control|reports/recommendations|19905-19923,19931-19933\nNixOS RTX4070 Super i7 14th gen|144Hz screen regularly maxed DLSS and max RT Cyberpunk2077/Hogwarts Legacy/Witcher3 Remaster|report, resolution/settings details absent|19925-19926\nDual GPU AMD iGPU+NVIDIA dGPU|High-spec hardware likely adequate for supported games, game-dependent dips/gains possibly less bloat per commenter; games especially DX12 may choose wrong GPU despite reporting dGPU, unexpected low FPS clue; launch options needed; CachyOS gaming wiki and ProtonDB per-title tweaks recommended|report/advice|19927-19936\nSimilar spec demo|User offers Discord screen share 300+ Steam/100+ Epic games and tuning help, no demonstrated results in thread|offer only|19946-19953\nArch KDE Plasma|https://www.protondb.com/ compatibility check; KDE more flexible than GNOME but sparse docs/complexity; Meta+T tile layout (third screen/rest/floating tile), Shift+drag assign; Arch updates ~every other week as perceived, tinkerer broke system >=3 times in month; https://bazzite.gg/# easier novice gaming, Windows dualboot possible, Secure Boot caveat unclear in source; https://protontweaks.com/ https://davidotek.github.io/protonup-qt/ https://heroicgameslauncher.com/ (Epic/GOG/Amazon)|report/advice|19954-19970\nCachyOS RTX4070S|DLSS+FG+RR+RT+PT Cyberpunk/newer games work with proton_dlss_upgrade=1 and two unspecified DLSS preset override variables; DX12 varies no loss/5% loss/some gains, Cyberpunk PT same FPS as own Windows config; recent DX12/UE5 fine; LACT undervolt/fan curves, MangoHud temps|report, exact benchmark not supplied|19971-19978\nCachyOS i7-12700KF RTX4080 4K|>1y use Steam/Faugus launcher non-Steam and Battle.net, no noticed NVIDIA issues/slowdown|report|19979-19982\nMint RTX5090|Smooth games, rarely change Proton versions to make titles work|report|19983-19986\nCachyOS 7800X3D RTX4070Ti Super|Few years no major problems, minimal tinkering e.g. audio interface, software compatibility caveat|report|19987-19989\nFedora dualboot gaming|Control Resonant launch RT failed but non-RT fine, 2–3wk until most RT settings worked; Cyberpunk max1440p Fedora20fps below Windows; NVIDIA Fedora setup few steps then system updates drivers, Bazzite image preinstalled; Steam Properties Compatibility choose Proton/GE via ProtonUp-Qt; Claude setup aid proposed if already subscribed; check ProtonDB, day-one delays/Valorant LoL CoD Fortnite kernel AC cited|report/advice as of Oct2026, title claims time-specific|19990-20010\nNVIDIA missing features|VSR/DLDSR absent and specifically Wayland lacks unified control panel settings per commenter; still prefers Linux|report|20011-20012\nCachyOS OP-like rig32GB|~1mo daily, RGB/Corsair Commander Core setup issues AI-assisted, 4K Cyberpunk/Hogwarts Legacy/other demanding games no noticeable issues; older Cossacks3 works unlike Win11|report|20013-20018\nDistro transition|2020 migrant reports improvement, Nobara for Fedora fans, Mint conservative, Garuda Mokka Arch alternative; distro with OOTB setup/ProtonDB variables; BIOS fan curve/stock initially, defer advanced tuning; preserve existing OS on separate SSD disabled in BIOS, switch drives to revert, format old later only if satisfied|advice/report, data-loss risk|20021-20031\nWindows update disruption|500GB overnight download interrupted by unsolicited reboot despite claimed disabled auto updates, 300GB left next morning|report|19879-19880\n# RTX3060 gaming migration Feb2026\nRyzen5 9600X ASUS ROG Strix B850-I RTX3060 12GB 32GB (2x16GB TEAMFORCE Vulcan) DDR5-6000 CL38|OP Ubuntu2005–09/macOS Snow Leopard→Mojave2009–18/Windows PC building XP→11, dislikes AI/telemetry/bugs, iPhone/iPad integration desired but Mac gaming/cost limits, possible Mac+gaming PC, household PS5/2 OG Switches/Switch2; PopOS20.04 failed native4K gaming even reduced settings/refresh; Steam Firefox Apple Music streaming/MusicBee local/Picard tagging requirements; familiar app installation, open to any distro/DE, chose Bazzite|OP report/decision|13189-13208\nNVIDIA mature cards|RTX3060 supported with drivers, well-supported not newest/oldest cards fine per user; historical Ubuntu NVIDIA issues2005–09 vs now easier, old Steam games work latest GE-Proton; NVIDIA older driver support discontinued early alleged; Fedora install hassle then no issues ~1y|reports/claims|13209-13220,13227-13230,13265-13266\nDistro/DE options|GNOME dock extensions macOS-like, Kubuntu LTS/Ubuntu, Ubuntu or Kubuntu25.10 newer base than Pop LTS and NVIDIA drivers during setup claimed; OP considered Cachy/Bazzite; Bazzite Steam Deck image KDE/GameMode desktop AMD and ~4y-old NVIDIA gaming desktop (card unknown, explicitly not recent high-end), minor NVIDIA GameMode issues not lately|recommendations/reports|13213-13214,13221-13222,13231-13242,13271-13273\nHardware preflight|Check WiFi driver or use wired; OP supported WiFi and Ethernet available; live boot USB test drivers/document issues before install, compare flavors|advice|13224-13226,15445-15446\nDistribution tradeoffs|Debian/Fedora/Arch branches emphasized; ex-Arch user finds fiddly hobbyist maintenance, DE more important, Debian minimal apt then Flatpak; PopOS/Fedora reduce learning friction, mainstream distro generally fine; FAQ https://www.reddit.com/r/linuxquestions/wiki/faq/|opinion/recommendations|13247-13264,13267-13268,13270\n# Gaming migration reversal Apr2026\nWindows gaming PC + MacBook Air M5 15in|OP Mac daily tasks, PC exclusively gaming; Win11 legacy menus extra clicks vs Win7 (1–2 clicks)/10; ultimately rejects Linux for own gaming workflow, Windows gaming/Mac daily preferred; external SSD backup, reformatted ext4, tested Fedora KDE/Ubuntu/Mint/Bazzite/Cachy; Bazzite easiest preinstalled Steam/MangoHud FPS monitoring/locking|OP report|9468-9484,9525-9527,9529-9531\nLinux advantages|No forced OS updates, fewer popups, lower idle resources, no antivirus perceived need, password for changes/install, sometimes snappier with app bugs; easy free external drive encryption vs Windows Pro BitLocker/VeraCrypt less easy; free store apps judged lower quality than paid alternatives|OP opinion, security/licensing claims not universal|9485-9496\nLinux graphics/fonts/apps|Thin pixelated hard-read fonts despite full hint settings; GIMP inferior to Pixelmator Pro, Adobe subscription disliked, Mac one-off alternatives; other says GIMP inferior Photoshop/Photopea, Affinity suite free now and Photo good; font selection counterproposal OP says rendering not font choice; GIMP staffing/management explanation speculative|reports/opinions|9497-9504,9579-9586,9595-9600,9604-9605\nApp packaging|Flatpak/deb/AppImage/snap multiple choices/docs unclear, package-dependent bugs, Ubuntu Steam deb right-click menus nonresponsive; Windows exe/macOS dmg simpler per OP; KDE Discover abstracts package format per commenter; critic considers immutable gaming-oriented setup especially confusing/pointless for general learning; regular distro/basic package manager and adapting workflow preferred to expecting Windows mimicry, blame third-party support vs OS debated|report/advice/opinions|9507-9512,9572-9573,9587-9594,9602\nGaming and controls|AC blocks some titles; OP NVIDIA new DX12 20–30% drop best case worse possible, work underway per OP, GPU/benchmark unspecified, no NVIDIA panel global/background FPS cap; MangoHud launch option FPS cap cumbersome; OpenRGB reverse-engineering risk of bricking RGB RAM alleged; Windows RGB also poor per reply, AMD Linux gaming preferred (Steam Deck/Machine examples)|OP claims/opinions, no specific measurements|9505-9506,9513-9527,9557-9563,9578\nMigration suitability|Linux daily driver agrees limitations, progress slow; all3 OS usage possible but average user feasibility questioned; customization requires tinkering, Android analogy disputed for mainstream phones; Linux average user migration/reversal anecdotes, Windows easier broad compatibility, Mac similar except gaming; 99.9% unfamiliar with Fortnite/AC games claim unsupported|opinions, no population data|9532-9543,9601,9603,9606-9613\nProfessional IT+music|Windows-only Win95B/AD background rapidly upskilled Linux due cloud adoption, claims most not all servers/services Linux,15+y use, still Win10 spare for VST plugins failing Linux even knowledgeable tweaks; corporate/government control/age verification proposals motivate independent system skills|report/opinion|9544-9555\nMixed OS workflows|decades mixed OS business/home use; Ubuntu PVR/file server stable years, Mint LibreOffice possible replacement at next Win11 subscriptions, not heavy gaming; another Windows gaming/Mint server/macOS work; work Windows obscure apps Wine too troublesome, Ubuntu server web apps/containers behind scenes, commercial vendors target larger OS markets; LoL and Capture One only Windows dependency for one, all other work Linux; former Linux admin/gamer favors Linux servers/Windows desktop due gaming, would lean Linux daily if not gamer; Mac daily GUI+Unix, Win11 gaming incl multiple desktops/SSH, Ubuntu headless stable long uptime|reports/opinions|9564-9571,9574-9577,9614-9623\n# UNLINKED\nR2789|agreement/encouragement only\nR3207|thanks only\nR2797|gatekeeping insult\nR2798|rebuke only\nR2799|rebuke, prior Linux background already cited\nR2800|personal attack\nR3205|personal attack\nR2804|bare negative recommendation, rationale in reply\nR3203|asks reason, reply cited\nR1938|asks MacBook model, answer cited",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 2,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        19869,
+        19870,
+        19873,
+        19874,
+        19875
+      ]
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 3,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        19877,
+        19882,
+        19901,
+        19902,
+        19903,
+        19938,
+        19939,
+        19940
+      ]
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 3,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        19882,
+        19883
+      ]
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 6,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        19941,
+        19942,
+        19943,
+        19944,
+        19945
+      ]
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 9,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        19927,
+        19928,
+        19929,
+        19930
+      ]
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 11,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        19955,
+        19965,
+        19966
+      ]
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 16,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        20002
+      ]
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 17,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        20011,
+        20012
+      ]
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 21,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        13192,
+        13193,
+        13195,
+        13196,
+        13197,
+        13198,
+        13205,
+        13208
+      ]
+    },
+    {
+      "auditFinding": 10,
+      "originalRow": 23,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        13238,
+        13239,
+        13240,
+        13241,
+        13242
+      ]
+    },
+    {
+      "auditFinding": 11,
+      "originalRow": 26,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Rechecked adjacent 9471–9472 and final preference; 1–2 clicks explicitly confirmed.",
+      "pointers": [
+        9468,
+        9470,
+        9525,
+        9526,
+        9527
+      ]
+    },
+    {
+      "auditFinding": 12,
+      "originalRow": 29,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        9587,
+        9588,
+        9589,
+        9590,
+        9591,
+        9592,
+        9593,
+        9594
+      ]
+    },
+    {
+      "auditFinding": 13,
+      "originalRow": 30,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        9513,
+        9514,
+        9515,
+        9516
+      ]
+    },
+    {
+      "auditFinding": 14,
+      "originalRow": 32,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        9545,
+        9546,
+        9548,
+        9549,
+        9550,
+        9551
+      ]
+    },
+    {
+      "auditFinding": 15,
+      "originalRow": 33,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Cited text supports added qualifier/details; existing valid clauses retained.",
+      "pointers": [
+        9564,
+        9565,
+        9566,
+        9567,
+        9614,
+        9615,
+        9616,
+        9617,
+        9618
+      ]
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    },
+    {
+      "original": 21,
+      "corrected": 21
+    },
+    {
+      "original": 22,
+      "corrected": 22
+    },
+    {
+      "original": 23,
+      "corrected": 23
+    },
+    {
+      "original": 24,
+      "corrected": 24
+    },
+    {
+      "original": 25,
+      "corrected": 25
+    },
+    {
+      "original": 26,
+      "corrected": 26
+    },
+    {
+      "original": 27,
+      "corrected": 27
+    },
+    {
+      "original": 28,
+      "corrected": 28
+    },
+    {
+      "original": 29,
+      "corrected": 29
+    },
+    {
+      "original": 30,
+      "corrected": 30
+    },
+    {
+      "original": 31,
+      "corrected": 31
+    },
+    {
+      "original": 32,
+      "corrected": 32
+    },
+    {
+      "original": 33,
+      "corrected": 33
+    }
+  ],
+  "contextualEvidence": [],
+  "limitations": [
+    "Targeted source pointers checked; existing clauses preserved. External links unreviewed; no production acceptance. Initial 409 conflict; checked destination absent and retried without overwrite."
+  ],
+  "elapsedMs": 81099,
+  "origin": "C02"
+}
