@@ -1,0 +1,132 @@
+{
+  "schema": "pointer-retention-check-v1",
+  "part": 1,
+  "scope": "Reduced-pointer ledgers only; exact pointer survival, not semantic verdict. Missing pointer may be deliberate, not necessarily lost finding.",
+  "results": [
+    {
+      "id": "P008",
+      "originalSha": "1c6ef2242470fc6fd7b31689d9a9acd1a8f8ca7a",
+      "correctedSha": "35648d4e7061e1c55d6e41ed3c6237061414863e",
+      "removedFromLedger": 3,
+      "retainedInContext": 3,
+      "retainedInMedia": 0,
+      "newPointers": 0,
+      "unresolvedPointerRetention": [],
+      "contextShape": [
+        [
+          "originalRow",
+          "correctedRow",
+          "contextIds",
+          "pointers",
+          "scope",
+          "configuration",
+          "finding",
+          "qualifier"
+        ]
+      ],
+      "mediaShape": []
+    },
+    {
+      "id": "P009",
+      "originalSha": "9d1550cacf29db159654137bf2e6e785f63abbed",
+      "correctedSha": "91c4f749810a7848e6e7d94b910800600f6b16fc",
+      "removedFromLedger": 59,
+      "retainedInContext": 59,
+      "retainedInMedia": 0,
+      "newPointers": 0,
+      "unresolvedPointerRetention": [],
+      "contextShape": [
+        [
+          "originalRow",
+          "configuration",
+          "finding",
+          "qualifier",
+          "pointers",
+          "contextIds"
+        ]
+      ],
+      "mediaShape": []
+    },
+    {
+      "id": "P032",
+      "originalSha": "c7b6d1f5921bdcd4c669264fa8dde905507ce3ba",
+      "correctedSha": "524ec1ee6c3bd4c90d9e1134faf6bc65886ed387",
+      "removedFromLedger": 1,
+      "retainedInContext": 0,
+      "retainedInMedia": 0,
+      "newPointers": 0,
+      "unresolvedPointerRetention": [
+        {
+          "pointer": 9720,
+          "record": "R1976",
+          "rows": [
+            6
+          ]
+        }
+      ],
+      "contextShape": [],
+      "mediaShape": [
+        [
+          "pack",
+          "candidateBlobSha",
+          "record",
+          "kind",
+          "url",
+          "exactPresent",
+          "mediaReview"
+        ]
+      ]
+    },
+    {
+      "id": "P041",
+      "originalSha": "923c7e8406a29d330bfa50b3384fd1bf507b6e49",
+      "correctedSha": "b34ce1e96d240582a3192804857c4d7fd0611c1d",
+      "removedFromLedger": 1,
+      "retainedInContext": 0,
+      "retainedInMedia": 0,
+      "newPointers": 0,
+      "unresolvedPointerRetention": [
+        {
+          "pointer": 30165,
+          "record": "R6868",
+          "rows": [
+            16
+          ]
+        }
+      ],
+      "contextShape": [],
+      "mediaShape": []
+    },
+    {
+      "id": "E001",
+      "originalSha": "3a08a994c6f9f24227b96f309a4d950e0489af52",
+      "correctedSha": "f59d218fc1599d22d2cf172e13ec6959c6f1ddd7",
+      "removedFromLedger": 32,
+      "retainedInContext": 32,
+      "retainedInMedia": 0,
+      "newPointers": 1,
+      "unresolvedPointerRetention": [],
+      "contextShape": [
+        [
+          "originalRow",
+          "correctedRow",
+          "finding",
+          "qualifier",
+          "pointers",
+          "contextIds"
+        ]
+      ],
+      "mediaShape": [
+        [
+          "pack",
+          "candidateBlobSha",
+          "record",
+          "kind",
+          "url",
+          "exactPresent",
+          "mediaReview"
+        ]
+      ]
+    }
+  ]
+}
