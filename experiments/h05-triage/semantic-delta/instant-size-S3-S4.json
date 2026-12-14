@@ -1,0 +1,55 @@
+{
+  "cohort": "S3+S4",
+  "size": "large",
+  "mode": "user-reported Instant",
+  "start": 1797253771280,
+  "end": 1797253817607,
+  "elapsedMs": 46327,
+  "records": 138,
+  "rows": 29,
+  "uniqueEvidence": 345,
+  "invalid": [],
+  "unlinked": [
+    [
+      "R3329",
+      "reaction, repeated anti-cheat opinion, ideological tangent or uninspected image"
+    ],
+    [
+      "R3335",
+      "reaction, repeated anti-cheat opinion, ideological tangent or uninspected image"
+    ],
+    [
+      "R3336",
+      "reaction, repeated anti-cheat opinion, ideological tangent or uninspected image"
+    ],
+    [
+      "R3342",
+      "reaction, repeated anti-cheat opinion, ideological tangent or uninspected image"
+    ],
+    [
+      "R4668",
+      "reaction, repeated anti-cheat opinion, ideological tangent or uninspected image"
+    ],
+    [
+      "R4675",
+      "reaction, repeated anti-cheat opinion, ideological tangent or uninspected image"
+    ],
+    [
+      "R4676",
+      "reaction, repeated anti-cheat opinion, ideological tangent or uninspected image"
+    ],
+    [
+      "R4677",
+      "reaction, repeated anti-cheat opinion, ideological tangent or uninspected image"
+    ],
+    [
+      "R4678",
+      "reaction, repeated anti-cheat opinion, ideological tangent or uninspected image"
+    ]
+  ],
+  "sourceWords": 6779,
+  "outputBytes": 8042,
+  "tokens": null,
+  "ledger": "# Gaming anti-cheat\nCompatibility|Overwatch and Marvel Rivals work per March2026 users; EAC Linux libraries require developer enablement; kernel anti-cheat incompatible per commenters; Bungie/EA policies criticized|dated reports|19003-19011,19024,19029-19031,19042-19045,19056-19058\nDual boot|iRacing user retains Windows; reboot interrupts work and Windows frustration causes abandonment; Win11 unused weeks for one, years of dual boot abandoned by another; GPU passthrough VM maintenance more hassle and anti-cheat may block VMs; one reports only2–3 games remain after Proton improvements, cites Apex historically|distinct reports|19012-19023,19032-19034,19039-19041,19049-19051,19069-19073,19078-19079\nAlternatives|Console/PlayStation for unsupported games; ProtonDB gold threshold for purchasing; others choose supported titles, Windows only for paid work|preferences|19025,19035-19038,19046-19048,19054-19055,19059-19068\nPrivacy|Closed-source privileged anti-cheat security concerns, Siege X/Ubisoft example; some explicitly welcome exclusion and consider software spyware; others favor wider compatibility|opinions, allegations unverified|19026-19028,19052-19053,19072-19077\n# Anti-cheat architecture\neBPF|Proposed safer kernel access; process isolation suggested fast/easy/secure but actual vendor use unknown; Wine eBPF access questioned; EAC/BattlEye clients reportedly under Wine|discussion, unverified|19760-19771\nKernel trust|Custom kernels undermine trust; checksum whitelist difficult due patches/build flags, Arch standard/LTS/Zen, modules; restricted distro kernels/no external drivers proposed conditional possibility; Secure Boot/custom keys issue, Vanguard claim|technical hypotheses|19772-19784,19796-19797\nImplementation|Windows-origin code requires separate Linux development/testing; IMA/EVM suggested alternative; technical debt and CrowdStrike cited; eBPF native work greater than Proton compatibility|opinions|19785-19795,19809-19813,19822-19823\nEconomics|Small Linux market and development/maintenance costs cited; Steam Deck support possibly calculated risk with weak checks, limited cheat ecosystem alleged; single distro restriction could provoke negative reviews|speculation|19783-19784,19788-19789,19798-19802,19806-19807\nPrivilege|eBPF anti-cheat considered intrusive by commenter who refunds games requiring root; malware characterization opinion|preferences|19803-19805,19808\nMicrosoft|Windows eBPF and Azure Linux repositories cited; predicted kernel driver restrictions and cross-platform standardization|prediction, leads|19814-19821\n# Laptop reliability\nSuspend|OP alleges longstanding Linux wake failures, hard resets risk losing work; document-heavy traveler requires reliable sleep/hibernate to preserve tabs/apps; Windows also imperfect but more usable per another|opinions, no prevalence evidence|15986-15995,15997-15999,16010-16019\nHardware|ThinkPad only decent laptop tested by one, trackpad disliked; hybrid GPU switching failure alleged; OpenOffice more fluid per commenter|unverified individual claims|16000-16005,16530-16531,16023\n# Audio interfaces\nScarlett|Solo gen2 works, PipeWire/qjackctl routing learning curve, both inputs and DAC reliable; Linux controls driver claimed; gen2 2i2 works; output delay hearsay|2021 reports|27834-27844,27894,27898-27899\nBehringer/Roland|UMC1820+AD8200, UMC1820, UM2 reported working; UMC22 ~$30 one normal/one phantom input; Roland Quad Capture Windows-only software for two effects reported|distinct reports|27845-27849,27854,27893-27894\nPCI/RME|RME9652+ADA8000 and M-Audio1010lt reliable years, RME used band sound; old Madiface PCIe adapter/external converters, HDSPe AES32 Ubuntu and Babyface Pro Manjaro professional setup working|reports|27850-27853,27888-27892\nTested devices|Apogee Duet2007/ONE2009, FCA202/FCA1616, Mbox2 Mini, Douk U2, Saffire Pro40, Scarlett Solo gen3, M-Audio2626, MOTU Traveler MKI/828MKII/828MKIII, Phonic Firefly202, Firestudio26x26, RME HDSP9632; mostly FireWire, some USB; linuxgamecast list|one tester; MiniFuse question unresolved|27855-27873\nOther interfaces|Mackie Onyx Artist1-2 Ubuntu >1y; NI Komplete Audio6 plug-and-go, Windows app required for internal/external SPDIF/ADAT clock per separate user|reports|27874-27878,27895-27897\nZoom|H6 recorder/interface four XLR plus stereo mic or3.5mm, stereo/multitrack output, tested only1–2 microphones; R24 standalone/interface all8 preamps work JACK|reports|27879-27887\n# Gaming library impact\nSelection bias|Linux users may already lack blockers; non-Linux gamers better population to assess adoption; checking ProtonDB parameters and Are We Anti-Cheat Yet adds friction; friends lost migration interest|observations/opinions|19189-19191,19195-19202,19217-19220,19234-19240,19246-19248\nLow impact|One >1000 Steam games initially identifies Destiny2 then second unused since2017; Destiny2 abandoned for other reasons; single-player/co-op users unaffected; Helldivers2/Dune Awakening only anti-cheat titles for one with no desired blockers; CS:GO/Overwatch work for another|individual reports|19203-19209,19223,19232-19233,19244-19245,19249,19260-19261\nAbandonment|Apex/Valorant/Fortnite abandoned for casual play; Rust abandoned3y by one with failed dual boot and perceived mental health benefit, another after5k hours; kernel anti-cheat refusal|individual reports|19192-19194,19210-19216,19241-19243\nDesired games|BF1 regretted, one purchase avoided; R6/GTA Online/For Honor/Battlefield desired, user willing locked-down second kernel but not dual boot; Marathon/Wardogs/LoL interest; BF6/Wardogs Windows partition for another|reports/preferences|19221-19228,19250-19251\nSocial gaming|Friends choose Warzone/Battlefield/Fortnite/COD/Wardogs/Arc Raiders/Tarkov/Rocket League/Roblox before Sober/Apex; top10 Steam 8 blocked question unverified; dual boot for friends and desire optional Linux anti-cheat|reports, historical list not current compatibility|19252-19259\nNoncompetitive|Anime gacha single-player/co-op also anti-cheat; unofficial DW Proton reported helpful; future multiplayer elements in Elden Ring/Nightreign/Lords of Fallen-like games could create blockers|report and prediction|19229-19231,19237-19240\n# Non-anticheat compatibility\nForza|Motorsport reported incompatible July2025; Horizon4/5 work but friends list/cross-platform interaction unavailable per Feb2026 reply|dated reports|20565-20570\nOther blockers|MIR4/Halo Infinite past issues; ProtonDB fixWanted lead; older Japanese .NET games problematic, Mono missing older Microsoft libraries, .NET Core relatively recent; UWP Minecraft Bedrock Android launcher alternative|claims|20571-20582\nTweaks|Lutris/Heroic/Steam Proton version, fan patches for20+y games, launch options; new game issues may resolve months later; Max Payne/Fallout3/New Vegas 60FPS cap via MangoHud/DXVK, Windows wrappers/RivaTuner too|advice/report|20584-20586\nLaunchers|EA/Battle.net/Ubisoft launcher breakage reportedly resolves quickly; Microsoft service integration suspected blocker|reports|20587-20590\nGOG New Vegas|Bazzite/CachyOS New Vegas and Witcher II unresolved6mo for user; GOG not Steam edition, guide with20min Proton/CLI setup too difficult; another reports New Vegas works across distros|contrasting reports|20591-20598\n# UNLINKED\nR3329|reaction, repeated anti-cheat opinion, ideological tangent or uninspected image\nR3335|reaction, repeated anti-cheat opinion, ideological tangent or uninspected image\nR3336|reaction, repeated anti-cheat opinion, ideological tangent or uninspected image\nR3342|reaction, repeated anti-cheat opinion, ideological tangent or uninspected image\nR4668|reaction, repeated anti-cheat opinion, ideological tangent or uninspected image\nR4675|reaction, repeated anti-cheat opinion, ideological tangent or uninspected image\nR4676|reaction, repeated anti-cheat opinion, ideological tangent or uninspected image\nR4677|reaction, repeated anti-cheat opinion, ideological tangent or uninspected image\nR4678|reaction, repeated anti-cheat opinion, ideological tangent or uninspected image",
+  "limitations": "No independent semantic audit; source byte measurement omitted in timed run."
+}
