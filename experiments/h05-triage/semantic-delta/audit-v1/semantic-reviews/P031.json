@@ -1,0 +1,268 @@
+{
+  "id": "P031",
+  "candidateBlobSha": "49cdfc959b25a0a0ab531c49313d6c11d776deea",
+  "sourceBlobSha": "3a10d2435b7ae0d7206ec223392b4a1dc9be8f48",
+  "chunkCountRead": 4,
+  "targetsReviewed": 83,
+  "rowsReviewed": 36,
+  "exclusionsReviewed": 9,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "rowOrdinal": 1,
+      "type": "unsupported claim",
+      "severity": "minor",
+      "pointers": [
+        23603,
+        23604,
+        23605,
+        23606,
+        23607,
+        23614
+      ],
+      "targetIds": [
+        "R5416",
+        "R5418"
+      ],
+      "explanation": "Source describes clean SolidWorks part with named organized features rather than mesh, but does not explicitly test editability; do not imply verified parametric editing.",
+      "proposedRepair": "Adam new/SolidWorks|OP reports single PDF generated fairly complex clean part, named features organized in folders rather than mesh/garbage geometry; editability not independently tested|firsthand report|23603-23607,23614"
+    },
+    {
+      "rowOrdinal": 7,
+      "type": "misattribution",
+      "severity": "material",
+      "pointers": [
+        23654,
+        23655,
+        23656,
+        23657,
+        23658
+      ],
+      "targetIds": [
+        "R5432"
+      ],
+      "explanation": "Commenter personally attended SolidWorks chatbot demonstration; ledger calls it secondhand. This is eyewitness reporting of a demo, not independent engineering validation or a secondhand retelling.",
+      "proposedRepair": "SolidWorks chatbot demo|attendee reports generated 60ft/30k-gallon Iowa water tower model referencing codes/drawings; attendee calls it dangerous, no engineering validation|firsthand observation of demonstration, not verified safety|23654-23658"
+    },
+    {
+      "rowOrdinal": 8,
+      "type": "scope distortion",
+      "severity": "minor",
+      "pointers": [
+        23664,
+        23665,
+        23666,
+        23667,
+        23668
+      ],
+      "targetIds": [
+        "R5434"
+      ],
+      "explanation": "Claim companies stopped hiring entry-level programmers because AI can replace them is a broad causal assertion, not documented hiring trend. Commenter explicitly sets ethical questions aside while advocating skill acquisition.",
+      "proposedRepair": "Employment exposure|commenter alleges companies stopped hiring entry-level programmers because AI can replace them, predicts reduced senior pipeline and analogous ME impact; advises safe/efficient AI use and upskilling, sets ethics aside|unverified broad claim and prediction|23664-23668"
+    },
+    {
+      "rowOrdinal": 10,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        23683,
+        23684,
+        23685,
+        23686,
+        23687,
+        23688,
+        23689
+      ],
+      "targetIds": [
+        "R5438"
+      ],
+      "explanation": "Counterargument concludes jobs are safe only so long as engineers retain an advantage in extracting useful AI outputs; conditional confidence lost when condensed to 'drafting automation does not imply engineering replacement'.",
+      "proposedRepair": "Engineering AI|commenter says engineers want routine work automated, distinguish drafting from engineering; domain knowledge improves prompting, required constraints/questions, and output value; considers jobs safe only while that advantage holds|conditional opinion|23683-23689"
+    },
+    {
+      "rowOrdinal": 20,
+      "type": "scope distortion",
+      "severity": "minor",
+      "pointers": [
+        21509,
+        21510,
+        21511,
+        21512,
+        21513,
+        21514,
+        21516,
+        21517,
+        21518,
+        21519,
+        21536,
+        21537,
+        21542,
+        21543,
+        21544,
+        21545,
+        21546,
+        21547,
+        21548
+      ],
+      "targetIds": [
+        "R4904",
+        "R4905",
+        "R4906",
+        "R4907",
+        "R4908",
+        "R4913",
+        "R4915",
+        "R4916"
+      ],
+      "explanation": "ArtCraft cheaper/free and more buggy are separate commenter judgments, not demonstrated pricing or reliability comparison; Adobe workflow dependencies are developer-specific, not established for all heavy users. 'Native/easier install' also an attributed claim.",
+      "proposedRepair": "ArtCraft vs AdobeWine|commenters describe ArtCraft free/cheaper, possibly buggier, easier/more native install; AdobeWine developer relies on integrated AE/Premiere/editable PSD and subscription generative features, fears alternatives may not support workflow; another predicts breakage next Adobe release|opinions, no comparative tests|21509-21519,21536-21548"
+    },
+    {
+      "rowOrdinal": 23,
+      "type": "scope distortion",
+      "severity": "minor",
+      "pointers": [
+        14127,
+        14128,
+        14129,
+        14130,
+        14136,
+        14137,
+        14138,
+        14139,
+        14140
+      ],
+      "targetIds": [
+        "R2969"
+      ],
+      "explanation": "Migration UX as biggest blocker is proposal thesis, not comparative adoption study. Ledger marks proposal but first phrase could be read as established root cause.",
+      "proposedRepair": "Windows-side migration installer|OP argues installation/migration friction is biggest adoption blocker rather than capability/performance/security; proposes near-zero-effort Windows .exe migration with ready first login; no implemented tool or adoption measurements|ChatGPT-assisted proposal|14127-14140"
+    },
+    {
+      "rowOrdinal": 26,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        15136,
+        15137,
+        15138,
+        15139
+      ],
+      "targetIds": [
+        "R3127"
+      ],
+      "explanation": "Try-Linux option described by OP as risk-free evaluation, but alongside installation is only a proposal and no risk assessment supports that assurance. Preserve intent without promising safety.",
+      "proposedRepair": "Migration audit|recommend staying Windows for incompatible workflow, optional alongside trial intended to reduce risk (not established risk-free), anonymized blocked-app feedback proposed|OP proposal|15136-15139"
+    },
+    {
+      "rowOrdinal": 28,
+      "type": "scope distortion",
+      "severity": "material",
+      "pointers": [
+        14195,
+        14196,
+        14197,
+        14198,
+        14199,
+        14200,
+        14201,
+        14202,
+        14203,
+        14204,
+        14205,
+        14206,
+        14207,
+        14208,
+        14209,
+        14210
+      ],
+      "targetIds": [
+        "R2977"
+      ],
+      "explanation": "Wording 'MS365+LibreOffice+SolidWorks+Photoshop/OneDrive backup/assistive apps unavailable on Linux' can incorrectly apply unavailability to all listed software. Source explicitly says only assistive applications are all unavailable or nonfunctional; other apps are installed and motivate audit, not all claimed unavailable in this report.",
+      "proposedRepair": "Dell Precision Mobile Workstation|longtime three-OS user nearing80 seeks one computer; clearance <$5k, Ubuntu24.04 option, claims full Linux hardware compatibility; installed MS365/LibreOffice/SolidWorks/Photoshop, OneDrive backup, assistive apps explicitly unavailable/nonfunctional on Linux; mixed Proton game support, Ubuntu WSL for network tools/games; recommends installer stop and advise Windows|individual workflow; distinguish installed apps from explicit incompatibilities|14195-14210"
+    },
+    {
+      "rowOrdinal": 29,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        14215,
+        14216,
+        14217,
+        14218
+      ],
+      "targetIds": [
+        "R2980"
+      ],
+      "explanation": "OP adds prediction Windows will drive users toward Mac/Linux; not verified causal trend, but relevant adoption motivation and distinct from Wubi history.",
+      "proposedRepair": "Migration support gap|OP seeks modern supported Win10/11 path comparable to SteamOS/Proton, predicts Windows will drive users toward Mac/Linux|attributed opinion|14215-14218"
+    },
+    {
+      "rowOrdinal": 31,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        23816,
+        23817,
+        23818,
+        23819,
+        23820
+      ],
+      "targetIds": [
+        "R5486",
+        "R5487"
+      ],
+      "explanation": "The frozen-version suggestion is based on emphatic 99.9% claim older versions suffice, countered by long-term reliability and professional-use warning. Retain number as rhetorical estimate, not measured reliability.",
+      "proposedRepair": "Adobe Wine version freeze|commenter claims older version sufficient 99.9% of time (rhetorical estimate), suggests withholding updates; reply says no long-term guarantee, private experimentation only, not professional income-dependent work|conflicting opinions|23816-23820"
+    },
+    {
+      "rowOrdinal": 32,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        23838,
+        23839,
+        23840,
+        23841,
+        23842,
+        23843,
+        23844,
+        23845,
+        23846
+      ],
+      "targetIds": [
+        "R5491"
+      ],
+      "explanation": "Second GPU/passthrough proposal specifically aims at graphics performance AND color management; commenter conditions complexity on a real incentive for Linux alongside Adobe. Preserve these decision/reproduction constraints rather than generic VM recommendation.",
+      "proposedRepair": "Adobe VM roadmap|only if genuine need for concurrent Linux/Adobe: sufficient RAM/SSD for two OSes, second carefully selected compatible GPU, KVM/QEMU Windows guest and passthrough for graphics performance/color management; dual displays or Looking Glass|proposal, not validated|23838-23846"
+    },
+    {
+      "rowOrdinal": null,
+      "type": "false exclusion",
+      "severity": "minor",
+      "pointers": [
+        14154,
+        15140,
+        15141,
+        15142
+      ],
+      "targetIds": [
+        "R2974",
+        "R3128"
+      ],
+      "explanation": "R3128 explicitly acknowledges some comments, not only initial post, were AI-assisted with own additions/condensation; useful provenance qualifier for migration proposal. R2974 is accusation alone, not independent technical evidence.",
+      "proposedRepair": "Migration proposal provenance|OP acknowledges some replies AI-assisted with own additions to condense ideas; reports AI helped coding, no implemented migration tool|author disclosure|15140-15142"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Full frozen text and all ledger rows reviewed; no independent atomic gold set or exact recall estimate.",
+    "Indexed R4893 AdobeWine showreel URL retained exactly, explicitly simulated tablet/scripted steps and unreviewed video. No external pages/video opened or media acceptance. Developer-reported compatibility results not independently benchmarked.",
+    "Exclusions individually checked: R4894 praise/intent; R4895 thanks/invitation; R4914 general endorsement; R4917 intent to obtain unauthorized copy, no compatibility result; R2974 accusation of AI-written comments; R3128 author confirms some AI-assisted replies, minor false exclusion for provenance; R2978 generic criticism; R5489 sympathy; R5500 general vendor referral. No material false exclusion identified.",
+    "Several findings qualify interpretation risks of already-present claims rather than establish omissions; no production acceptance."
+  ],
+  "elapsedMs": 126613,
+  "origin": "A04; independent source/ledger comparison"
+}
