@@ -1,0 +1,510 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P021",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "cf409a9830d45549a658f575195929d5512afefb",
+  "sourceBlobSha": "e5d0e6e8ea9628b830b22a0e6549516a390fc54e",
+  "auditBlobSha": "63e568b36ae67d7951639e17661163d62bdc6edd",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R6111",
+    "R6112",
+    "R6113",
+    "R6114",
+    "R6115",
+    "R6116",
+    "R6117",
+    "R6118",
+    "R6119",
+    "R6120",
+    "R6121",
+    "R6122",
+    "R6123",
+    "R6124",
+    "R6125",
+    "R6126",
+    "R6127",
+    "R6128",
+    "R6129",
+    "R6273",
+    "R6274",
+    "R6275",
+    "R6276",
+    "R6277",
+    "R6278",
+    "R6279",
+    "R6280",
+    "R6281",
+    "R6282",
+    "R6283",
+    "R6284",
+    "R6285",
+    "R6286",
+    "R6287",
+    "R6288",
+    "R6289",
+    "R6290",
+    "R6291",
+    "R6292",
+    "R6293",
+    "R6294",
+    "R6295",
+    "R6296",
+    "R6130",
+    "R6131",
+    "R6132",
+    "R6133",
+    "R6134",
+    "R6135",
+    "R6136",
+    "R6137",
+    "R6138",
+    "R6139",
+    "R6140",
+    "R6141",
+    "R6142",
+    "R6143",
+    "R6144",
+    "R6145",
+    "R6146",
+    "R6147",
+    "R6148",
+    "R6149",
+    "R6150",
+    "R6151",
+    "R6152",
+    "R6153",
+    "R5994",
+    "R5995",
+    "R5996",
+    "R5997",
+    "R5998",
+    "R5999",
+    "R6000",
+    "R6001",
+    "R6002",
+    "R6003",
+    "R6004",
+    "R6005",
+    "R6006",
+    "R6007",
+    "R6008",
+    "R6009",
+    "R6010",
+    "R6011",
+    "R6012",
+    "R6013",
+    "R6014",
+    "R6015",
+    "R6016",
+    "R6017",
+    "R6018",
+    "R6019",
+    "R7286",
+    "R7287",
+    "R7288",
+    "R7289"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 25,
+    "uniqueEvidence": 413,
+    "coveredTargets": 93,
+    "excludedTargets": 4,
+    "totalTargets": 97,
+    "contextCount": 0
+  },
+  "ledger": "# Music production 2021\nLearning|Linux daily3+y, FL Studio Wine runs but plugins uncertain; LMMS less community/plugins, Audacity; DAW-independent concepts beatgrid transferable; less popular tools fewer tutorials/community; recording vs electronic workflow distinction; R6119 suggests live recording LMMS/Audacity (LMMS claim untested, edit unspecified), Ardour/Reaper; troubleshooting on any OS|OP/advice|26564-26575,26579-26590\nNative DAWs|Reaper conventional recording/Pro Tools migrations, Ardour, Bitwig ~$400 professional price; R6120 owns Reaper only; favorable ProTools→Reaper accounts secondhand, Bitwig FL/Ableton/tracker resemblance impression (never used), Renoise tracker modern production/Tracktion Waveform promising impressions, commercial alternatives comparable features lower cost opinion untested; https://reaper.fm/ https://www.bitwig.com/ https://www.renoise.com/ https://www.tracktion.com/products/waveform-free ; Reaper Linux available but Windows fan not fully tested|recommendations/reports|26570-26575,26583-26589,26591-26597,26606\nPlugins|Windows VST wrappers free plugins often work, commercial copy protection problematic; Vital native Serum alternative fewer tutorials https://vital.audio/ ; Kontakt Wine works firsthand, version/library unspecified; SheepShaver OS9 PlayerPro ancient tracker learning experiment, not practical replacement lacks modern techniques; Linux 1:1 mainstream workflow harder|report/opinions|26598-26606\nIndustry|Digital Performer/Cubase/Pro Tools job skills years to master; hardware support and session reliability/system maintenance concerns; user3 Linux PCs + offline Win LTSC DAW predictable boots/no glitches; hobby/artist okay, professional studio discouraged|individual advice/report|26607-26621\nSystem|commenter claims default kernel prioritizes stability over low latency (no measured tradeoff), suggests low latency kernel for real-time recording; Ubuntu Studio curated routing/tools/optional low-latency kernel, Fedora Jam, Fedora PipeWire recommended; Windows-only dedicated effects/control drivers, mic/MIDI/software synth easier, Wine external USB limitations, Ardour native/free claim; ArchWiki audio configuration https://wiki.archlinux.org/title/Professional_audio#System_configuration page quality disputed; qjackctl/livecoding, r/linuxaudio; Unfa https://share.tube/c/unfa_channel/videos?s=1 subscribe Mastodon/Pleroma search; Renoise/Reaper user cross-platform compatibility/Linux experiment newsletter http://jamesevanwilson.net|recommendations/dated reports|26576-26578,26622-26650\nHome studio|recording few plugins Reaper/Fedora good; electronic/many VST Windows favored due setup/maintenance, native selection limited, realtime Wine discouraged dual boot; separate PulseAudio JACK config painful, Win10 Pro Tools smoother|reports/opinions|26651-26665\n# Audio pain points Dec2023\nArturia|noncompliant gear, web config like Novation suggested; developer MiniLab3 custom software worked in hours, proposes MIDI compatibility file format supported by DAW for plug/play, not completed|reports/proposal|27556-27569\nAudio management|switcher ALSA/JACK/Pulse/PipeWire confusing, sample rate outside Bitwig unknown, soundcard occupation unclear, restart services CLI disliked; after Windows VM USB passthrough force ALSA/PipeWire reload inconsistent; VST/CLAP management GUI beyond file manager desired, feature set/Windows reference unanswered; other user wants OOTB/CLI-free, developer aims command-line-free audio; Ubuntu Studio23.10 ~1wk since upgrade, preinstalled PipeWire hotplug detects hardware, Patchance routing no CLI, nonnative plugins/Ardour untested; qpwgraph audio/video|reports/questions|27570-27590,27600-27601,27622-27626\nJACK vs PipeWire|ALSA lowest level/Pulse general APIs compared to Windows general API, JACK ASIO-like plus extra functionality; commenter tentatively understands PipeWire as less stable JACK emulation but easier multiple devices e.g. USB mics; JACK user single device Cadence controls card/sample rates/routing, Pulse browser via JACK; another low-latency kernel+straight JACK best latency, distros PipeWire configuration frustrating; PulseAudio discouraged|reports/claims|27591-27599,27629-27630,27651-27652\nWindows plugins|two-PC Windows plugin GUI remote to Linux works but complex MIDI/audio routing, wants Steam-like compatibility organization; developer proposes libre GPL toolkit/plugins GPL unless independent toolkit implementing open format; native Reaper Scarlett Solo guitar low latency no dropouts, Windows essential plugin yabridge mouse pointer bug minor but persistent; toolkit asks plugin needs|reports/proposals|27602-27621\nMastering engineer|professional Linux trial good but tuned Win preferred client reliability/hypothetical wrapped session corruption concern, not observed incident; analog capable, prefers hybrid/ITB for delicate mastering, no VSTi, refuses wrapping; LoudMax LADSPA acceptable vs x42 not competitive with Elephant/Xenon/ProL, GClip/unnamed clipper/AirWindows vs Prism/Lavry ADC clipping preferred; noise removal insufficient; Prism works but +4->-10 calibration/overkillers unavailable (rare but useful)|specialist report/opinion|27631-27645\nOther gaps|iLok dongle Wine, no satisfactory Traktor equivalent, Carla patchbay buckets, Studio One-grade DAW request|unresolved wishes|27646-27650,27661\nBroadcasting|headless Ubuntu server Liquidsoap interrupting live input from Windows Voicemeeter (no Linux version), PipeWire device/node/port startup inconsistent, flaky live routing, wants reliable connection without Lua and GUI; drivers needed|report|27653-27660\n# Professional audio 2020\nMigration|Bitwig professional proprietary Ableton alternative, Resolve Hollywood video use; re-learning barrier; two Win power users switched after15y encouragement; Reaper adoption vs Bitwig question $60/$300 hypothesis linuxmusicians forum; mutual file format collaboration, audio VST dependence vs commercial video/3D support; former Mac user asks actual professional adoption of Fedora Design Suite/Ubuntu Studio, progress vs stagnation; no prevalence conclusion|opinions/reports|26666-26683\nConsulting|not pro-audio specialist, friends referrals, small business Linux server client half previous cost/no licensing (not audio workstation benchmark), helped pro-audio contact; separate studio Apple/license expense demo workstation retooled workflow, saving unquantified; Unfa YouTube, unnamed indie FOSS album hearsay|reports|26684-26695\nEcosystem limits|R6138 explicitly blames unavailable professional modular software/hardware ecosystem rather than OS itself, Native Instruments example of vendor lack Linux support, native DAW insufficient for dependent ecosystem; R6139 FL Wine reportedly flawless/better HiDPI than native LMMS yet believes professional breadth inferior/no net benefits, encourages individuals to try; hobbyist with thousands spent sample libraries refuses switch from CoreAudio to JACK/ALSA/PA, supports paid developers; general negative audio UX claims|opinions/reports|26696-26729,26757-26763\nPositive cases|Bitwig+U-He synths/effects, Ableton previous Windows blocker, Grid sound design/electronic praised; Reaper band/radio; OpenShot/Audacity nonprofessional laptop; Debian Stable radio Ardour editing/Rhythmbox playlists/ffmpeg audio extraction, station closed; Jupiter Broadcasting audio engineer (Linux Unplugged, Self-Hosted, Linux Headlines, Jupiter Extras) 100% Linux workflow with Wine apps/plugins; Noah radio hearsay AskNoah https://www.altispeed.com/asknoah/ Linux Unplugged https://linuxunplugged.com/ Chris Fisher; Velvet Acid Christ Renoise cross-platform, Linux use conjecture|reports/leads|26731-26746,26764\nHardware/plugins|JACK/Wine setup hassle, commercial plugins absent/variable Wine, free quality/maintenance issues; ToneLib/Dragonfly Reverb/Helm/ZynFusion good but limited choice; Akai EIE Pro failed drivers, Yamaha MG166CX record only no return solved, most MIDI/Focusrite Scarlett fine; hobby/local band suitable vs full-time discouraged|report/opinion|26747-26756\n# Audio Nov2026\nMigration|Ableton intuitive/Affinity preferred GIMP, VST barrier; R5995 hardware-heavy hobbyist willing abandon plugins→Bitwig, Melodyne hypothetical professional blocker, thinks Serum Linux exists (unverified), loves Ableton but refuses another Mac, Ableton support request; OP hobbyist likes intuitive Ableton but not strongly dependent; Ubuntu Studio installer packages Mint XFCE not full distro, Ardour open source/Bitwig/Reaper native, R5999 cannot spend $60–100, uses Ardour (budget objection not pricing)|reports/preferences|26127-26152\nNative tools|Aurora DSP multiband mix/master EQ/filter/compression tested smoothly Ozone-like, Tone3000/NAM guitar https://www.reddit.com/r/linuxaudio/comments/1xkxocz/comment/19s4p95mmnbc1/?context=1&screen_view_count=2 ; Reaper Windows VST mirror yabridge/yabridge-bottles success vs another constant recording troubleshooting, native Reaper/LSP/Ugritone works; Bitwig built-ins reduce plugins, native vendor growth claimed|reports|26153-26159,26165,26215-26220\nAbleton projects|Push3-derived native Live developer reports success on one laptop, AVX512 CPU restriction, wider CPU build promising but uncompleted https://github.com/velkajelka/ableton-linux ; separate Wine project https://github.com/shibco/ableton-linux performance loss asked/expected, not measured; separate native-support claims/links not official vendor desktop support https://www.reddit.com/r/linuxaudio/comments/1ximpyq/ableton_live_can_run_on_linux_natively/ ; decade Ableton user easy Bitwig clips/modulation switch, another Live session view/patterns/scenes unique, alternatives if recording/arranging|reports/claims|26166-26186,26206,26213-26214,26221-26224,26229-26230\nAlternatives|ArtCraft PhotoCraft/SoundCraft alpha beta hoped endNov, Affinity Linux development alleged; Mint22.3 uses Ardour/Mixbus/Reaper/LMMS, trying Kdenlive/Flowblade, knows GIMP/Darktable alternatives; suggested video uninspected https://youtu.be/Eeh_mOS3-cU?is=PtFB0FTzvcwaZ-nN ; Renoise tracker VST/MIDI, Mixbus proprietary Ardour console, general DAWs in repos/Flatpak; Waveform suggested for low-cost paid ecosystem; proprietary formats poor support|leads/reports|26151,26187-26192,26197-26212,26225-26228\nSteamOS|Ardour VST works,10h demo concern, AI-assisted source build https://community.ardour.org/download ; small screen Decksynth experiment https://github.com/Zerolitter/Decksynth|report|26193-26196\nWorkflow|CachyOS former hopper customization news/Home Assistant sensor/system/weather; separate audio setup failure, Adobe equivalents lacking, Windows/macOS time savings|reports/opinions|26160-26164,26198-26200\n# Pixel10 desktop Nov2026\nDock|Linux terminal on fly for work Pixel10 desktop mode HDMI monitor, Ugreen Revodok works firsthand, any Anker HDMI hub works claim not universal proof|OP/report/advice|31851-31854,31856\n# UNLINKED\nR6289|Joke about singers\nR6290|Clarification of joke\nR6140|Sarcastic reply without workflow detail\nR7288|Thanks/intention to check",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 1,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        26583,
+        26584,
+        26585,
+        26587,
+        26588,
+        26589,
+        26590
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 2,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        26591,
+        26592,
+        26593,
+        26594,
+        26595,
+        26596,
+        26597
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 3,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        26600,
+        26601,
+        26602,
+        26603,
+        26604,
+        26605
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 5,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        26623,
+        26624,
+        26625,
+        26626,
+        26630,
+        26631,
+        26632,
+        26633,
+        26634,
+        26635
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 8,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        27579,
+        27580,
+        27581,
+        27582,
+        27622,
+        27623,
+        27624,
+        27625,
+        27626
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 8,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        27583,
+        27584,
+        27585,
+        27586,
+        27587,
+        27588,
+        27589
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 9,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        27591,
+        27592,
+        27593,
+        27594,
+        27595,
+        27596,
+        27597,
+        27598,
+        27599
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 11,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        27631,
+        27632,
+        27633,
+        27634,
+        27635,
+        27636,
+        27637,
+        27638,
+        27639,
+        27640,
+        27641,
+        27642,
+        27643,
+        27644,
+        27645
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 14,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        26667,
+        26668,
+        26669,
+        26670,
+        26671
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 10,
+      "originalRow": 15,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        26685,
+        26686,
+        26687,
+        26688,
+        26689,
+        26690,
+        26691
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 11,
+      "originalRow": 16,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        26698,
+        26699,
+        26705,
+        26706,
+        26707,
+        26708,
+        26709,
+        26715,
+        26716,
+        26717,
+        26727,
+        26728,
+        26729
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 12,
+      "originalRow": 17,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        26743,
+        26744
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 13,
+      "originalRow": 19,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        26131,
+        26132,
+        26133,
+        26134,
+        26135,
+        26136,
+        26137,
+        26138,
+        26139,
+        26140,
+        26141,
+        26149,
+        26150,
+        26151,
+        26152
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 14,
+      "originalRow": 21,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        26166,
+        26167,
+        26168,
+        26169,
+        26170,
+        26171,
+        26172,
+        26173,
+        26174,
+        26175,
+        26176,
+        26177,
+        26213,
+        26214,
+        26229,
+        26230
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 15,
+      "originalRow": 22,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        26201,
+        26202,
+        26203,
+        26204,
+        26205,
+        26225,
+        26226,
+        26227
+      ],
+      "justification": "Source passage checked; valid existing clauses and pointer ranges retained, targeted detail added."
+    },
+    {
+      "auditFinding": 16,
+      "originalRow": 22,
+      "operation": "retain_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        26201,
+        26205
+      ],
+      "justification": "Exact URL retained, explicitly uninspected."
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    },
+    {
+      "original": 21,
+      "corrected": 21
+    },
+    {
+      "original": 22,
+      "corrected": 22
+    },
+    {
+      "original": 23,
+      "corrected": 23
+    },
+    {
+      "original": 24,
+      "corrected": 24
+    },
+    {
+      "original": 25,
+      "corrected": 25
+    }
+  ],
+  "limitations": [
+    "Targeted source verification only; original rows and pointers retained. Video uninspected. Candidate previously authored in this conversation, repair not blind; independent consolidation review required. No production acceptance."
+  ],
+  "elapsedMs": 34292
+}
