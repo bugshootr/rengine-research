@@ -1,0 +1,122 @@
+{
+  "rows": [
+    [
+      "lodraw.drafting",
+      "architecture",
+      "~15 drawings: layouts/construction/landscaping; accurate scales/layers/snapping; responsive multiple large files; pure 2D no model intelligence; awkward AutoCAD export likely DXF, zero line widths, version unknown",
+      [
+        22074,
+        22075,
+        22077,
+        22087,
+        22103,
+        22104,
+        22105,
+        22106
+      ]
+    ],
+    [
+      "sketchup.wine",
+      "reported",
+      "quick 3D sketches useful; imperfect stability; limited detailed models",
+      [
+        22081,
+        22088,
+        22089
+      ]
+    ],
+    [
+      "cad.alternatives",
+      "suggestions",
+      "LibreCAD traditional 2D; FreeCAD full CAD; BRL-CAD 3D/FEM; Blender dimensions difficult to change; OpenSCAD programmer-friendly parametric; SolveSpace sketch/constrain/extrude",
+      [
+        22078,
+        22079,
+        22080,
+        22082,
+        22083,
+        22085,
+        22086,
+        22090,
+        22091,
+        22092,
+        22093
+      ]
+    ],
+    [
+      "inkscape.drafting",
+      "mixed reports",
+      "scale 1:50 not found by one, CAD cumbersome; other permit-approved floorplans, familiar UI despite imperfect fit",
+      [
+        22096,
+        22097,
+        22098,
+        22127,
+        22128
+      ]
+    ],
+    [
+      "lodraw.pdf",
+      "reported",
+      "electrical schematic PDF corrections",
+      [
+        22110
+      ]
+    ],
+    [
+      "office.adoption",
+      "reported",
+      "office OO then LO exclusively for years",
+      [
+        22112
+      ]
+    ],
+    [
+      "lodraw.academic",
+      "reported",
+      "technical diagrams for academic journals",
+      [
+        22117
+      ]
+    ],
+    [
+      "lodraw.general",
+      "reported",
+      "Linux-only >15y; flyers/letterheads; LaTeX preferred over Writer beyond few pages",
+      [
+        22118,
+        22119,
+        22120
+      ]
+    ],
+    [
+      "lodraw.templates",
+      "development lead",
+      "electrical schematics/flowcharts/UML templates; requests sample documents",
+      [
+        22124
+      ]
+    ],
+    [
+      "lodraw.ui",
+      "unresolved",
+      "long mouse-down before drag prevents movement until release; immediate drag works; tutorials/explanation requested",
+      [
+        22129,
+        22131,
+        22132,
+        22133,
+        22134
+      ]
+    ]
+  ],
+  "records": 23,
+  "elapsedMs": 14160,
+  "fullMinutes": 86.17078260869566,
+  "invalid": [],
+  "missing": [
+    22114
+  ],
+  "method": "canonical topic key assigned during extraction; immutable findings indexed without second reformulation; replay of one thread, not actual global deduplication",
+  "limitations": "User-reported Instant; small familiar cohort; no matched per-thread baseline or independent audit; elapsed includes source fetch and structural check, excludes commit."
+}
