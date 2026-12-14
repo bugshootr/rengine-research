@@ -1,0 +1,1142 @@
+{
+  "schema": "thematic-consolidation-v1",
+  "theme": "stability",
+  "packetBlobSha": "24e57ede82acfde6d39730fc57cd4d915d670461",
+  "status": "candidate",
+  "primaryIds": [
+    "P001:1",
+    "P001:2",
+    "P001:3",
+    "P001:4",
+    "P001:5",
+    "P001:6",
+    "P001:7",
+    "P001:8",
+    "P001:9",
+    "P001:10",
+    "P001:11",
+    "P001:12",
+    "P001:13",
+    "P001:14",
+    "P001:15",
+    "P001:16",
+    "P001:17",
+    "P001:18",
+    "P001:19",
+    "P001:20",
+    "P003:9",
+    "P003:10",
+    "P003:11",
+    "P003:12",
+    "P003:13",
+    "P003:14",
+    "P003:32",
+    "P003:33",
+    "P003:34",
+    "P003:35",
+    "P003:36",
+    "P003:37",
+    "P003:38",
+    "P003:39",
+    "P009:4",
+    "P009:5",
+    "P010:6",
+    "P010:7",
+    "P010:8",
+    "P013:1",
+    "P013:2",
+    "P013:3",
+    "P013:4",
+    "P013:5",
+    "P018:1",
+    "P018:2",
+    "P018:3",
+    "P018:4",
+    "P018:5",
+    "P018:6",
+    "P018:7",
+    "P018:8",
+    "P018:11",
+    "P018:12",
+    "P024:1",
+    "P024:2",
+    "P024:3",
+    "P024:4",
+    "P024:5",
+    "P024:6",
+    "P024:7",
+    "P024:8",
+    "P024:9",
+    "P024:10",
+    "P024:11",
+    "P024:12",
+    "P024:13",
+    "P024:14",
+    "P029:1",
+    "P029:2",
+    "P029:3",
+    "P029:4",
+    "P029:5",
+    "P029:6",
+    "P029:7",
+    "P029:8",
+    "P029:9",
+    "P029:10",
+    "P029:11",
+    "P029:12",
+    "P029:13",
+    "P029:14",
+    "P029:15",
+    "P029:16",
+    "P029:17",
+    "P029:18",
+    "P029:19",
+    "P029:20",
+    "P029:21",
+    "P029:22",
+    "P029:23",
+    "P029:24",
+    "P037:1",
+    "P037:2",
+    "P037:3",
+    "P037:4",
+    "P037:5",
+    "P037:6",
+    "P037:7",
+    "P037:8",
+    "P037:9",
+    "P037:10",
+    "P040:32",
+    "P040:33",
+    "P040:34",
+    "P040:35",
+    "P047:1",
+    "P047:2",
+    "P047:3",
+    "P047:4",
+    "P047:5",
+    "P047:6",
+    "P047:7",
+    "P047:8",
+    "P047:9",
+    "P047:10",
+    "P047:11",
+    "P047:12",
+    "P047:13",
+    "P047:14",
+    "P047:15",
+    "P047:16",
+    "P047:17",
+    "P047:18",
+    "P047:19",
+    "P047:26",
+    "P047:27",
+    "P047:28",
+    "P050:27",
+    "P050:28",
+    "P050:29",
+    "P050:30",
+    "P050:31",
+    "P050:32",
+    "P050:33",
+    "P050:34",
+    "P050:35",
+    "P050:36",
+    "P050:37",
+    "P050:38",
+    "P050:39",
+    "P050:40",
+    "E001:4",
+    "E001:5",
+    "E001:6",
+    "E001:7",
+    "E001:8",
+    "E001:9",
+    "E001:10",
+    "E001:11",
+    "E002:6",
+    "E002:7",
+    "E005:10",
+    "E005:11",
+    "E005:12",
+    "E005:13",
+    "E006:1",
+    "E006:2",
+    "E006:3",
+    "E006:4",
+    "E006:8",
+    "E006:9",
+    "E006:10",
+    "E006:11",
+    "E007:23",
+    "E007:24",
+    "E007:25",
+    "E008:10",
+    "E008:11",
+    "E008:12",
+    "E008:13",
+    "E008:14",
+    "E008:15"
+  ],
+  "secondaryIds": [
+    "P016:14",
+    "P016:15",
+    "P016:16",
+    "P016:17",
+    "P016:18",
+    "P016:19",
+    "P016:20",
+    "P016:21",
+    "P016:22",
+    "P016:23",
+    "P019:34",
+    "P019:35",
+    "P029:25",
+    "P029:26",
+    "P033:20",
+    "P033:21",
+    "P033:22",
+    "P033:23",
+    "P033:24",
+    "P034:33",
+    "P034:34",
+    "P040:25",
+    "P040:26",
+    "P040:27",
+    "P044:11",
+    "P044:12",
+    "P044:13",
+    "P044:14",
+    "P044:15",
+    "P046:1",
+    "P046:2",
+    "P046:3",
+    "P046:4",
+    "P046:5",
+    "P047:20",
+    "P047:21",
+    "P047:22",
+    "P047:23",
+    "P047:24",
+    "P047:25",
+    "P050:15",
+    "P050:16",
+    "P050:17",
+    "P050:18",
+    "P050:19",
+    "P050:20",
+    "P050:21",
+    "E006:22",
+    "E006:23",
+    "E007:10"
+  ],
+  "units": [
+    {
+      "id": "ST001",
+      "topic": "Release models: stability versus reliability",
+      "claim": "Stability concerns permitted interface changes (e.g. GTK3→4/OpenSSL1→3), not update frequency or operational reliability. Rolling releases may introduce breaking changes anytime yet Tumbleweed can be reliable; Debian testing changes daily yet is reported reliable. Debian stable/testing/unstable/backports/experimental separate package streams. Commenters associate fast Arch/Manjaro/Fedora updates with more regressions than Mint/Ubuntu/Debian, but OP recent sample limited; Debian recommended for BSD-like reliability through old, long-tested packages. A 25+y user sees growing complexity/package formats rather than more bugs, recalls RPM dependency hell vs Debian upgradeability, oldest Arch general-computing install8y, optional reinstalls from distro changes/boredom, no major distro failure in years; chooses slow Debian/fast Arch by workload. Separate 15y Ubuntu→Debian→Arch user reports no general unreliability. Maintainer explanation and subjective experiences, not comparative rates.",
+      "rows": [
+        "P001:2",
+        "P018:5"
+      ]
+    },
+    {
+      "id": "ST002",
+      "topic": "Release models: ordinary desktop and support cadence",
+      "claim": "Stable desktop: Browsing YouTube/gaming existing software basic use; Debian13 Ubuntu26.04 Mint22 suggested; LTS security fixes up to10y claimed without specific entitlement; Debian releases roughly2y; Fedora newer nonrolling, Arch rolling; tested older Debian packages differ from neglecting updates on rolling distro; apply within-point-release security/bugfixes, commenter says point releases may be skipped but avoid years without updating (dated advice). Maintenance: Fedora/Ubuntu six-month releases; maintainer describes RHEL/SLES minor-version stable, CentOS Stream/Debian/Fedora major-version stable with differing feature conservatism; Ubuntu interim9mo Fedora13mo Debian3y/5y LTS RHEL minor windows4–5y or6mo (2025 commenter claims, policy links).",
+      "rows": [
+        "P001:1",
+        "P001:3"
+      ]
+    },
+    {
+      "id": "ST003",
+      "topic": "Release models: old base versus fresh applications",
+      "claim": "Dependency tradeoff: New feature on old base may require third-party binaries, newer glib/kernel/GTK, patches and parallel library paths, messy upgrades/reinstall; hypothetical extreme; Snap solved one actual case for longtime Debian user, GPU drivers exception; Flatpak/Docker/Snap separate app freshness but container approach may reduce overall stability/managed integration; browsers/games often self-contained per commenter, reducing need for rolling base; frequent SaaS changes may require client updates (reports/opinions). Debian Stable workstation/servers: 2–4y stable release mostly security/serious bug fixes, older packages except backports/vendor installs; embedded developer home workstation+servers older C/C++ compilers sufficient, Firefox/LibreOffice updated from vendor sites, moves release every ~2y usually1–3mo after launch could wait another year (firsthand).",
+      "rows": [
+        "P001:4",
+        "P029:24"
+      ]
+    },
+    {
+      "id": "ST004",
+      "topic": "Release models and hardware freshness / driver compatibility",
+      "claim": "Hardware: New Ryzen 3 3600 as named by commenter ran hot and wasted idle energy until kernel development progressed; newer Mesa/kernel/drivers desired for gaming; module/kernel mismatch and third-party tweaks cited failure causes, AMD/Intel integrated kernel/Mesa drivers reduce risk per EndeavourOS user (reports and claims).",
+      "rows": [
+        "P001:5"
+      ]
+    },
+    {
+      "id": "ST005",
+      "topic": "Release models and hardware freshness / rollback and distro choice",
+      "claim": "Hardware: Tumbleweed OpenQA/Btrfs mitigation; commenter claims immutable protected core resists user tinkering unless unlocked, regards complexity overkill for personal PC; Fedora/openSUSE balance; PopOS/Zorin Free/Mint proven starters per commenter but newest kernels require tinkering (reports and claims).",
+      "rows": [
+        "P001:5"
+      ]
+    },
+    {
+      "id": "ST006",
+      "topic": "Release models: workflow and update tolerance",
+      "claim": "Workflow: LTS feature continuity vs rolling changes during project; new features/security/compatibility/performance and bug reporting to improve stability for others motivate bleeding-edge user updating at least twice weekly; new bugs/UI changes downside; Fedora pace disliked after1–2y by one user, another prefers reliability vs rolling; Kubuntu Discover background updates occasional reboot (reports). Debian vs Arch XFCE: Two Debian work systems <1200 packages on both as stated, Arch personal media system600 packages; no perceptible use difference, frequent Arch updates enjoyable (report, package count not performance benchmark).",
+      "rows": [
+        "P001:6",
+        "P024:11"
+      ]
+    },
+    {
+      "id": "ST007",
+      "topic": "Latest nonrolling KDE: April 2025 selection",
+      "claim": "Distro selection Apr2025: OP wants most frequently updated stable nonrolling distro with latest software, preferably KDE Plasma; suspects Fedora lead (question, no ranking established). Alternatives: Fedora KDE with Terra/RPMFusion or Ultramarine preconfigured, both KDE implementations praised https://fedoraproject.org/kde/ https://ultramarine-linux.org/ ; Mint user formerly Fedora Cinnamon reports more frequent Fedora app updates, rarely needs newest versions and uses Flatpak if needed; CentOS Stream9/10 EPEL Plasma6.3.4 April2025; correction EPEL mostly security/bugfix until next major, KDE exception with policy links; AerynOS automatic rolling updates claimed, Gentoo suggested despite nonrolling requirement (leads/claims).",
+      "rows": [
+        "P001:7",
+        "P001:8"
+      ]
+    },
+    {
+      "id": "ST008",
+      "topic": "Atomic update rationale and rollback",
+      "claim": "Atomic: Nonwritable base rollback and dependency isolation appeal for monthly-use laptop vs EndeavourOS large update; Flatpak freshness and guaranteed boot claimed, not established (trial/opinion). Update rollback strategy: BTRFS snapshots/Snapper suggested; Fedora Atomic/Universal Blue variants recommended to mitigate update breakage, not guarantee (advice). NixOS: Easy rollback/downgrade after updates; bugs still occur, may wait for fix instead of rollback; recent updates with recoverability; another Nix user endorses resilience (Firsthand/opinion).",
+      "rows": [
+        "P001:9",
+        "E007:25",
+        "P050:40"
+      ]
+    },
+    {
+      "id": "ST009",
+      "topic": "Fedora upgrade cadence and conservative alternatives",
+      "claim": "Release cadence: RHEL developer license or Alma recommended for stability (NVIDIA repo availability uncertain); Fedora six-month release cadence but commenter says annual upgrade can skip one release (42→44→46); reply cites Fedora offline upgrade docs https://docs.fedoraproject.org/en-US/quick-docs/upgrading-fedora-offline/#sect-how-many-releases-can-i-upgrade-across-at-once; immutable user not personally concerned (advice and linked documentation, unverified). Stable alternatives: Debian Stable repeatedly endorsed, Red Hat/CentOS/Slackware proposed; OP questions Slackware multi-year automation due past manual work; CloudReady/ChromiumOS build suggested, OP intends test (recommendations, no longitudinal proof).",
+      "rows": [
+        "P003:35",
+        "P047:18"
+      ]
+    },
+    {
+      "id": "ST010",
+      "topic": "Unattended family laptop requirements and LTS tradeoffs",
+      "claim": "Monthly auto-updates Feb2020: wife MacBook 7.5y no errors but slowed, reinstalled ~8y old macOS then upgraded successfully; interested FreeBSD roots; Ubuntu release upgrades previously required fixes/fresh install, accepts maintenance necessary but wants wife's laptop to run several years without errors/manual intervention, doubts Ubuntu unattended suitability; Gentoo devs allegedly discourage auto updates; interested Red Hat/commercial SUSE; cron if PC on (OP experience and requirements). Ubuntu LTS: stay on supported older LTS without release upgrade; OP's no-update approach broke dependencies when installing new software; Snap/Flatpak proposed as rationale; Ubuntu/Mint laptop daily user prefers fresh installs, local NAS makes painless for docs/email (advice and contrasting reports).",
+      "rows": [
+        "P047:17",
+        "P047:19"
+      ]
+    },
+    {
+      "id": "ST011",
+      "topic": "Mint release upgrades and Ubuntu comparison",
+      "claim": "Mint22.3->27 Dec2026: OP asks in-place upgrade/data retention; replies yes, blog cited without URL, software/update manager expected; Mint upgrade tool usually after stable ISO, checks system/removes external programs then upgrades, not day1, possibly January; longstanding ~decade process, prior successful in-place updates; clean install preferred by one (reports/advice, specific direct upgrade path not verified). Ubuntu comparison: release upgrades normally don't format disk per Ubuntu-familiar user, Ubuntu release-upgrade process rated above nearly all distros known by another (not general distro ranking), Mint similar Ubuntu base; Ubuntu long-term adopter keeps Ubuntu/Windows boot USB, considering Ubuntu phone replacing Android but critical device requires reliable operation (reports/uncertain inference).",
+      "rows": [
+        "P047:26",
+        "P047:28"
+      ]
+    },
+    {
+      "id": "ST012",
+      "topic": "Backup before release upgrades; snapshot vs data backup",
+      "claim": "Backup/rollback: Timeshift snapshot helped, backup separately, separate root/home or important-data partition, dedicated second drive automated script, Dropbox additional copy, 3-2-1 https://www.veeam.com/blog/321-backup-rule.html; Foxclone full-drive image in addition to Timeshift needed once due user error; backup before update despite expected retention, regular backups; Mint non-atomic failure can break system https://monospacementor.com/wiki/atomic-linux-distribution/; upgrade guide https://itsfoss.com/upgrade-linux-mint-version/ (advice and reports).",
+      "rows": [
+        "P047:27"
+      ]
+    },
+    {
+      "id": "ST013",
+      "topic": "Security patch policy: exposure and cadence",
+      "claim": "Security: Known vulnerabilities remain unpatched, browser sandbox escape and subsequent OS compromise possible; distro-specific interactions and app/library fixes matter; commenter conjectures lower risk with YouTube and <10 trusted sites, home WiFi only/no other APs/few other users/no IoT/unchanged habits; not a security assurance; old browser website compatibility may degrade over years (~10y conjecture distinct from reinstall estimate) and new game GPU/library issues; ten-year reinstall easier than upgrade conjecture (advice/claims). Schedule: Security fixes ASAP vs nonsecurity convenient; LTS automatic security only suggested; monthly to weekly advice varies, no fixed release cadence; Debian separates security, some distros do not; one suggests background security checks a couple times/day with email alerts, uses Nagios (overkill single desktop); opposing commenter rejects security-only separation and urges all updates, prefers upstream release vs backport after failed fixes; LWN analysis allegedly Debian shortest zero-day unpatched period, article missing, Sid not security target when unfrozen, Fedora critique link (claims/advice). Exposure: Internet-facing services require prompt patches, internal lateral movement risk, offline relaxed; automatic updates/reboot advocated; Fedora latest upstream vs backports preferred by commenter citing failed fixes; SSH security key2FA and IPv6 link-local/Avahi suggested (advice).",
+      "rows": [
+        "P001:10",
+        "P001:11",
+        "P001:14"
+      ]
+    },
+    {
+      "id": "ST014",
+      "topic": "Actual update schedules and notifications",
+      "claim": "Actual schedules: Debian Bullseye5mo ambiguous update type; Debian stable unattended-upgrades daily email restart monthly, unstable daily; Ubuntu allegedly forces security-critical updates; weekly GUI plus CLI apt every couple months advice, weekly point-release updates reasonable per commenter; Arco/Arch/Raspbian weekly no issues; another rolling user updates every2–3wk or new package; same respondent Arch daily/Debian stable weekly; Arch daily pacman, Gentoo decade user every few months, eix-sync daily separate, Fedora twice weekly Tue/Sat or several times daily (reports). Notifications: Desktop/store expected update notices; OP reports zero until apt update then100; Debian background update rarely reboot; monthly reviewer lists bubblewrap/libsoup/Thunderbird/SQLite/Brave/Bitwarden/LocalSend and defers noncore, security implications not established (reports).",
+      "rows": [
+        "P001:12",
+        "P001:13"
+      ]
+    },
+    {
+      "id": "ST015",
+      "topic": "Frozen headless/online systems: security risk",
+      "claim": "Headless home boxes Sep2022: OP repurposed monitoring/file storage, minimal GUI-free noncritical locked-down systems, 2 last patched ~6mo and 1 since2018, no performance problems; question security/need vs stability; known vulnerabilities can emerge without local changes; commenter says GNU C applications may have unusual vulnerabilities undiscovered years/decades; low-value boxes still botnet targets, any reachable system risk; internet-facing security updates recommended, offline/very low risk/reinstallable exceptions, feature updates optional per commenters; some dispute wanton updates improve security (OP/advice/opinions). Frozen system threat: No fixed safe lifespan online; browser attack surface even at trusted home, public networks increase exposure; CA cert expiry, browser installed apt frozen eventually unsupported sites/components especially streaming; Snap/Flatpak auto-updates can extend browser usability for a while, browser/kernel/internet-facing software priority per commenters, selective sites/no links claimed sufficient by some (not reliable guarantee); accumulating vulnerabilities and deferred updates increase breakage risk; updates recommended regularly (advice/claims incl optimistic risk assessment).",
+      "rows": [
+        "P029:16",
+        "P029:19"
+      ]
+    },
+    {
+      "id": "ST016",
+      "topic": "Legacy systems: compatibility and migration debt",
+      "claim": "Stable and aging compatibility: Stable distros keep major versions/backport security/minimize reconfiguration, LTS mostly security per commenters; Debian DAB tuner required ancient2.6 kernel, important security only; skipped updates accumulate migration difficulty, newer libs/apps and hardware incompatible; old kernel may prevent disk transplant to replacement hardware, new/removed remote node features break clients; Ubuntu8 machine run14y exhibited these issues; Docker suggested for rollback/application isolation, not kernel isolation; old FreeBSD dd lacks status=progress (reports/advice). Legacy timekeeping: Signed32-bit Unix time overflow Jan19 2038 03:14:07 UTC per commenter, clock reverts to1901/crashes, 2037 last full safe year for affected tools; Ubuntu Rust tools began addressing it allegedly, CA certificates may expire sooner (claim applies only affected legacy systems).",
+      "rows": [
+        "P029:17",
+        "P029:22"
+      ]
+    },
+    {
+      "id": "ST017",
+      "topic": "Offline/frozen workload and disposable VM options",
+      "claim": "Offline/isolated alternatives: Static software may boot/run indefinitely until hardware failure subject to use case; no internet/airgapped special installations potentially decades, old software designed for distro; separate online PC for digital typewriter, browser frequently updated; frozen disposable VM without browser and recreate on compromise proposed (maintained host is separate safety qualification); regular external/cloud backup and recovery accepting loss of latest few hours; hardware/RAM constraint conjecture; final commenter literally says would be on a network while unpatched, wording ambiguous vs others' offline advice (opinions/advice, no guaranteed lifespan). VM older hardware: 15yo ThinkPad T420 VMs slow boot usable afterward; more RAM recommended, NOS DDR2/DDR3 available; CMS eBay DDR3 16GB $28 historically now $40 per commenter, old Dell worked years, cheaper than DDR4 claimed; backups of configured VM (report/dated price claim). MX Linux locked setup: Arduino programmer netbook MX Linux used ~yearly weekends, not updated likely7+y; remaster configured setup to ISO/live USB with MX tools (report/advice).",
+      "rows": [
+        "P029:20",
+        "P029:21",
+        "P029:23"
+      ]
+    },
+    {
+      "id": "ST018",
+      "topic": "Writer's frozen Ubuntu display configuration case",
+      "claim": "Writer Ubuntu24.04.2 Nov2026: OP terrible laptop screen reading pain sensitive DPI/Pango/GTK; small Debian update forced 9th return to frozen Ubuntu24.04.2, apt disabled; prose/GitHub/Substack/ProtonMail/Phoronix workload asks how many years usable; distro/DE hopping suggested by longtime user without comparable breakage; another claims updates break Linux less than Windows, Debian since1998 few issues home servers; deeper configuration/wrong edited file suspected, Stable Debian/RHEL should not overwrite/break expected settings, font settings /etc/fonts and lcdfilter not exposed by DE suggested (OP vs reports/hypotheses/advice).",
+      "rows": [
+        "P029:18"
+      ]
+    },
+    {
+      "id": "ST019",
+      "topic": "Enterprise kernel EOL vs vendor support",
+      "claim": "Enterprise 5.10/5.15 EOL Dec2026: OP weighs hardware/legacy applications/certifications/migration cost vs security, enterprise backports; no unsupported kernel in enterprise, risk plan if unavoidable, cyber department drives large firms; internet-facing update if possible; one says internal production maybe, another refuses unsupported EOL except airgapped, another retains if security backports continue or upgrades if hardware permits/no backports; separate commenter retains if no known security issues and dev/QA/security stakeholders agree, personal often only as needed (Ubuntu2011 miniPC anecdote), exposure/apps matter; consult support vendor, plan migration months ahead; commenter speculates corporate Linux desktop scarcity due maintenance, explicitly distinguishes servers (OP/advice/reports). Vendor kernel: RHEL support/backports claimed almost all security fixes; Alma/Rocky similar binary-compatible benefits free, Fedora move to next release sooner, newer distro-provided kernel option; own build only dev not prod; latest supported distro kernel (usually RHELish) stable/secure and first step vendor support asks update; avoid vendor EOL; upstream EOL not necessarily vendor EOL; officially supported configuration under enterprise contract and long ABI/API-stable lifecycle, avoid self-built kernel unless necessary, switch distro or upgrade when vendor stops providing patches (enterprise experiences/advice; coverage disputed below). Kernel CVE coverage: RHEL completeness challenged because kernel treats many/all bugs as security, 7.3.x→5.15 full backport doubted; 10y RHEL lifecycle and probable CVE score filtering/important fixes conjecture; Greg KH user-reachable WARN_ON/DoS example and crash risk across unknown use cases cited http://www.kroah.com/log/blog/2026/02/16/linux-cve-assignment-process/ (claims, not evidence of exact backport policy).",
+      "rows": [
+        "P029:9",
+        "P029:10",
+        "P029:11"
+      ]
+    },
+    {
+      "id": "ST020",
+      "topic": "Enterprise kernel upgrade testing and workload isolation",
+      "claim": "Upgrade practice: Clone to VM for preproduction testing, complete test before prod rollout; test one desktop/laptop before fleet; routine patch/reboot, maintenance windows/small regular upgrades; plan before EOL; vendor kernel + DKMS custom extensions (no manual kernel build >decade) (advice/reports). Workload separation: Long support distro + containers for userspace compatibility, isolated full VM for different kernel; containers share host kernel and cannot fix kernel/module mismatch, Kata runtime caveat; kernel aims not to break userspace wherever possible, mostly achieved per commenter; libc changes and third-party modules often break; commenter mostly library not kernel incompatibility; keep workloads on application-supported OS and hardware on hardware-supported OS (correction/advice/report).",
+      "rows": [
+        "P029:12",
+        "P029:15"
+      ]
+    },
+    {
+      "id": "ST021",
+      "topic": "Legacy hardware/protocol continuity and failure cases",
+      "claim": "Old hardware/protocol: Maintained out-of-tree modules may cover unsupported hardware/protocols, DECnet support despite removal2022 alleged; static noninternet server ran4y until power failure with spare hardware; eventual driver/software/hardware replacement compatibility risk; dead critical print server Vesa SCSI unavailable, dev webserver frozen by custom PHP version, week downtime hunting old XP box (experience/advice).",
+      "rows": [
+        "P029:13"
+      ]
+    },
+    {
+      "id": "ST022",
+      "topic": "Personal kernel strategies and unpatched Fedora anecdote",
+      "claim": "Personal kernel strategy: Home network user latest on workstation, Debian Stable elsewhere, dislikes reboot; ex-Gentoo recommends binary kernel then custom per guide, now Manjaro multiple kernels/meta packages latest, newer kernels more stable firsthand vs LTS, app expectations/active patching/uncertain post-EOL; another Fedora21 no updates >10y (reports).",
+      "rows": [
+        "P029:14"
+      ]
+    },
+    {
+      "id": "ST023",
+      "topic": "Dec2026 kernel CVE disclosure and patch status",
+      "claim": "Use-After-Rebirth Dec2026: HOL lead reports Hyunwoo Kim oss-security Dec9 two TCP UAF CVEs 2026-143204/143466 dating >=2.6.12, stale socket references across state/IPv6-to-IPv4 transitions; each CVSS3.1 7.8 local low complexity ordinary account no user interaction/namespaces; exploits published, TuxCare root on default unhardened Ubuntu26.04 Debian13 EL10 and Ubuntu24.04 without Livepatch hardening; no reported real-world use or KEV entry per Dec11 post, independent verification outstanding (source claims as of Dec11; HOL publisher disclosure; writeup https://hol.org/blog/cve-2026-143204-linux-kernel-use-after-rebirth). Kernel patch availability: Relevant code paths removed, merged September per OP into 6.1.194/6.6.164/6.12.121/6.18.67/7.3.8/mainline7.4-rc1; Debian12 6.1.194-1, Debian13 6.12.121-1 available; no supported Ubuntu or RHEL7–10 updates at writing; upstream5.10/5.15 EOL Dec1 final releases unpatched, active or vendor kernel needed (dated OP claims not live verification).",
+      "rows": [
+        "P029:1",
+        "P029:2"
+      ]
+    },
+    {
+      "id": "ST024",
+      "topic": "Android kernel exposure and vendor lifecycle",
+      "claim": "Android/container: Kim claims class permits container escape, CVE-2026-143204 root from regular app on Galaxy S26 Ultra beta firmware; Android exploit withheld until Samsung fix; unsupported phones/Smart TVs may never receive patches; Android kernel not highest privilege, TEE/secure monitor can mitigate hardware firmware risk, extent manufacturer-dependent (reported findings vs commenter caveats). Android lifecycle: OS choice on decade-old PCs contrasted with Android abandonment; OEM restrictions even after support, custom UI duplicates upstream features/increases porting burden alleged; mandatory unlock/AOSP boot source at EOL proposed, if EOL before10y LineageOS support and consumer migration tools proposed; Zenfone7 owner asks if root/unlock possible after ASUS lock 2y after support ended, unresolved; withholding exploit criticized by rooting commenter, another doubts withholding effectiveness (opinions/question).",
+      "rows": [
+        "P029:3",
+        "P029:4"
+      ]
+    },
+    {
+      "id": "ST025",
+      "topic": "Distribution response speed and Fedora/RHEL timing",
+      "claim": "Distro response speed: Canonical slow compared to Debian historically/older LTS stable fixes days delayed per commenters, daily patch pressure and AI shortening exploit window motivate Fedora switch; Debian/Fedora allegedly track maintained upstream LTS/latest stable respectively (Fedora kernel exception to no feature updates); Ubuntu/RHEL release-pinned sometimes non-LTS need backports, Debian abandoned this approach per commenter; separate commenter cites several recent high-profile CVEs fixed by Debian but not Ubuntu/RHEL, set unspecified (reports/claims). Fedora vs RHEL: Fedora server endorsement longstanding, patched per commenters; contrary claim vulnerable and likely RHEL-synchronized explicitly disputed (recent serious CVEs hours/days ahead of RHEL); Fedora 7.3.8 update 4d earlier same day upstream and day before Debian accepted 6.12.120-1 source into stable-security per commenter; OP separately gives Debian6.12.121-1; leads https://bodhi.fedoraproject.org/updates/FEDORA-2026-7ea359b174 and https://tracker.debian.org/pkg/linux (dated claims; version/timing discrepancy retained).",
+      "rows": [
+        "P029:5",
+        "P029:6"
+      ]
+    },
+    {
+      "id": "ST026",
+      "topic": "Debian coverage, backport methodology and contested estimates",
+      "claim": "Debian Stable coverage dispute: Blog commenter estimates ~98% packages never updated and >75% known-vulnerable packages lack updates, selective backports labor-intensive/high maintainer demand; self-supported free-system user ultimately responsible for scan/patch/contribute; opposing commenter rejects methodology, distinguishes general vs security updates, claims ~98% vulnerable packages receive security patches within current security-support scope, mainstream distros supported, wants critical CVE fix rate by distro; source https://gordonmessmer.codeberg.page/dev-blog/2026/12/09/package-update-counts.html vs https://security-tracker.debian.org/tracker/ (contested estimates, neither independently verified). Debian freeze/backports: Counterclaim testing freeze ~6mo before release, security fixes/bug hunting then Stable fixed versions except critical security changes; hundreds/thousands updates alleged, LibreOffice4.25→4.26 security example and >40 updates this year per commenter; update counts poor proxy for security; tracker leads https://security-tracker.debian.org/tracker/CVE-2026-126796 and https://security-tracker.debian.org/tracker/source-package/libreoffice (commenter claims incl unusual version numbers unverified).",
+      "rows": [
+        "P029:7",
+        "P029:8"
+      ]
+    },
+    {
+      "id": "ST027",
+      "topic": "Security update headline, AI screening and maintenance costs",
+      "claim": "Headline: Linux kernel security fixes up500% for year per https://www.phoronix.com/news/Linux-500p-Security-Fixes title only (external article unread, denominator/time series/method unresolved). AI screening: distro maintainer reports rapid AI code scans open/closed source, kernel40+ million LOC, expects leveling with patches; Windows historic tens thousands bugs claim, cyber worker~20y all software many bugs; LLM skeptic favors vulnerability screening pattern finding like static analysis, needle-in-haystack scrutinized OSS, no need AI patching; legacy Windows bugs retained for compatibility with hundreds+ programs claimed (reports/hypotheses). Maintenance cost: upstream maintainers patch, distro receives many package updates compile/test, recipes mostly unchanged for routine patches; major library compatibility changes trigger dozens dependent rebuilds; increased work/security benefit, expects balance; security relevance to gaming asserted (maintainer report/opinions). Counterpoint: Greg KH presentation https://www.youtube.com/watch?v=NnV_cWeoo5Q cited re LLM-generated CVEs, commenter says fixes real but AI company claims exaggerated (video unread, no inference about presentation).",
+      "rows": [
+        "E005:10",
+        "E005:11",
+        "E005:12",
+        "E005:13"
+      ]
+    },
+    {
+      "id": "ST028",
+      "topic": "AUR incident: official repos vs user packages, cadence",
+      "claim": "CachyOS/AUR incident: OP ~3y Linux novice unsure update safety, CachyOS update handler uses pacman underneath for main packages per OP; image https://i.redd.it/ole8a9xgs28h1.jpeg unreviewed; pacman -Syu official repos only, AUR not updated, official repos believed unaffected at time; CachyOS prompt n for AUR, yay -Syu package list type aur to exclude; one user confirmed relief after pacman not yay, one user asks whether updating as often as possible is bad; reply says not, advises skip AUR (dated advice/claims, image and actual compromise scope unresolved, no absolute safety assurance). Update cadence: Arch user updates every3mo ≥14GB, others call rolling distro delay insecure internet-connected, compare weekly or2w–1mo and read distro forum/check AUR changes/upstream; breakage depends timing upstream, delayed updates not demonstrated safer; Arch security/stability skepticism (firsthand schedules and competing opinions).",
+      "rows": [
+        "E001:4",
+        "E001:10"
+      ]
+    },
+    {
+      "id": "ST029",
+      "topic": "AUR risk assessment: review, detection and alternatives",
+      "claim": "PKGBUILD review: yay -S --editmenu package opens PKGBUILD; commenter temporary smell test avoid npm and unreadable obfuscation, acknowledges legitimate npm; xxd to inspect Unicode homographs, ask mailing list/community about unclear sections, paru audit before update; users can read some scripts but cannot distinguish malicious, professional developer avoids AUR until further notice, expects months/controversial vetting (recommendations not sufficient malware detection). Affected-package checker: script https://gist.githubusercontent.com/Kidev/85756c3dcad3623ca5604a8135bafd14/raw/8672469f7f6400b11143ccad57296a85886b4226/check_aur_infected.sh claimed list installed bad packages, inspect before running, remove affected then update proposed; separate advice compare malware list or exclude previously believed clean packages, some uninstall all AUR; commenter agreement not independent verification (script unread/unexecuted, no proof safe or complete). AUR alternatives: avoid AUR if cannot audit, official vendor Flatpak/AppImage, OP plans switch; app developer-recommended AUR considered trustworthy by some, others use vendor-recommended AUR packages, OnlyOffice alleged only available via AUR by one user, manual build vs AUR question (opinions, availability/trust not verified).",
+      "rows": [
+        "E001:5",
+        "E001:6",
+        "E001:7"
+      ]
+    },
+    {
+      "id": "ST030",
+      "topic": "AUR local maintenance and governance",
+      "claim": "Local PKGBUILD maintenance: commenter proposes no helpers, retain reviewed local recipe, independently locate upstream project/source and compare URL with recipe (commenter suggests replacing lookalike URL); proposes revisit AUR and diff local vs upstream recipe only if package stops building/working, local version updates via makepkg -si, customizable CFLAGS/build flags; also proposes disabling checksum verification, which undermines integrity; claimed protection not demonstrated and integrity checks should remain enabled; another prefers timely browser updates and cannot spend unlimited time; another plans retain few packages (proposal, not endorsed as safe, no test). AUR governance: user-upload repository open to all, moderation all packages/commits impractical per commenter, official repos for reviewed packages; central hosting vs Ubuntu/Debian PPAs developer-hosted infra, Nix User Repository similar less popular (commenter explanation, not audited governance).",
+      "rows": [
+        "E001:8",
+        "E001:9"
+      ]
+    },
+    {
+      "id": "ST031",
+      "topic": "AUR advice authorship and AI attribution",
+      "claim": "AUR side discussion: reply-writing style suspected Claude, responder denies AI authorship of own comment, developer uses Claude at work for questions not code, anti-vibe coding; no evidence who wrote linked script (self-report on advice authorship, not script audit).",
+      "rows": [
+        "E001:11"
+      ]
+    },
+    {
+      "id": "ST032",
+      "topic": "OS update satire: unresolved target media",
+      "claim": "R7935 external: title Linux/Windows/Mac users react to updates; image https://i.redd.it/jfwur5lx0o6i1.jpeg (target title, source image/comic not inspected). R7950 external: questions paying for updates/calls joke strawman; GIF https://external-preview.redd.it/MXNggj7nVpPtH31olN071NouZDOV0UbJUIBo-P5Xao8.gif?auto=webp&s=d034c98642be7c6aef0862ba7beaac4f4190dc8f (target text preserved; GIF unresolved).",
+      "rows": [
+        "E002:6",
+        "E002:7"
+      ]
+    },
+    {
+      "id": "ST033",
+      "topic": "Desktop privacy boundaries and security costs",
+      "claim": "Privacy boundaries: Changing OS can reduce OS-level telemetry but existing accounts/data, logins and cookies remain; Firefox/DuckDuckGo and stricter Firefox privacy settings plus Multi-Account Containers https://addons.mozilla.org/es-MX/firefox/addon/multi-account-containers/ suggested for separating website activity; source claims nonprofit/open development disincentivizes data sales and corporate-funded contributions reviewed, argues open development enables scrutiny, cites discovered XZ backdoor attempt (absolute no-backdoor and no-company-interference assertions unsupported) (community advice and unverified claims). Security costs: Several users consider premium antivirus unnecessary for normal Linux desktop use; Windows Defender considered sufficient antivirus for most Windows users by commenter, not for privacy concerns; malware exists on Linux, caution remains necessary; claims of lower malware exposure, less permissive defaults, Linux-specific attack patterns and Windows malware incompatibility are generalizations, not guarantees; one respondent claims Fedora built-in encryption by default, unverified (opinion and technical claims). Security tools and distribution: ClamAV/ClamUI proposed; Microsoft Defender Linux endpoints/AUR mentioned, claim of free endpoint product unverified; use distro software center/package managers, curated repositories/Flathub instead of random download installers, beware untrusted commands and downloads; ProtonVPN recommended if VPN needed (advice, licensing unverified).",
+      "rows": [
+        "P003:9",
+        "P003:13",
+        "P003:14"
+      ]
+    },
+    {
+      "id": "ST034",
+      "topic": "Application alternatives: video editors, Steam, subscriptions",
+      "claim": "Video editors: Kdenlive used successfully, OpenShot/Shotcut and proprietary Linux DaVinci Resolve proposed; Fedora user reports Resolve working well, another anticipates setup difficulty; ordinary distros can install editors (firsthand/advice).",
+      "rows": [
+        "P003:10"
+      ]
+    },
+    {
+      "id": "ST035",
+      "topic": "Application alternatives: video editors, Steam, subscriptions",
+      "claim": "Steam/Proton: Reports Steam works well, Proton enables many Windows games; certain games block Proton, require adjustment or never run; ProtonDB suggested for compatibility checks (experience/advice).",
+      "rows": [
+        "P003:11"
+      ]
+    },
+    {
+      "id": "ST036",
+      "topic": "Application alternatives: video editors, Steam, subscriptions",
+      "claim": "Subscriptions: Free/open-source alternatives frequently available, but subscriptions depend on chosen software/services and developer business models, exist on Linux as well as other OSes; enterprise support and streaming subscriptions are separate from OS (community explanation).",
+      "rows": [
+        "P003:12"
+      ]
+    },
+    {
+      "id": "ST037",
+      "topic": "Unidentified service privacy reply",
+      "claim": "Privacy: Only synced PC name visible according to isolated reply, service/context missing (unresolved scope).",
+      "rows": [
+        "P001:20"
+      ]
+    },
+    {
+      "id": "ST038",
+      "topic": "Kernel anti-cheat privilege and security tradeoffs",
+      "claim": "Kernel privilege: Commenters allege invasive privileged/continuous monitoring or malware-like behavior (opinions, not established malware); privacy/security attack surface, liability and CrowdStrike analogy; blanket kernel driver prohibition would affect tablets/machinery/firmware/monitoring/virtualization/security; Steam overlay/MSI Afterburner/CPU-X examples, counterclaim Linux many equivalent functions without modules, CPU-X uncertainty, favors Defender replacement; separate reply accepts legitimate drivers but proposes selective signing/minimal justified kernel code, Vista graphics userspace claim (opinions/claims).",
+      "rows": [
+        "P010:6"
+      ]
+    },
+    {
+      "id": "ST039",
+      "topic": "Anti-cheat proposals and deterrence economics",
+      "claim": "Alternatives: Server-authoritative validation and minimizing unnecessary client data, behavioral detection asynchronous server-side chess.com example; external hardware cheating limits client-side protection, high server compute cost vs player resources, subtle behavior detection limits; proponent accepts skilled-player-indistinguishable behavior in equally matched lobbies for enjoyment, not proven fairness; human review proposed for rare ambiguity, scaling concern, even monitored LAN imperfect; more intensive surveillance proposed and criticized as almost as dystopian as kernel AC; historical PunkBuster/CS1.6 and private-server moderation claims (proposals/claims). Deterrence economics: Riot Valorant strategy allegedly raises cheating cost and scarcity via perceived difficulty relative to rivals/reputation, alleged suppression of discussion reinforces perception (unverified), premium can attract development, relative advantage displaces cheating to other games and cannot scale to all publishers simultaneously (commenter analysis).",
+      "rows": [
+        "P010:7",
+        "P010:8"
+      ]
+    },
+    {
+      "id": "ST040",
+      "topic": "General hardware troubleshooting examples",
+      "claim": "Hardware: Pop OS years issues resolved Omarchy unspecified; Windows laptop speakers worked Linux; Ubuntu22.04 keyboard backlight fixed after GPU GRUB argument/reboot despite earlier backlight argument and update-grub, Debian no GPU args needed (reports). Restart: Windows troubleshooting assumptions worsened issues; missed update/restart; Linux hundreds days uptime reported, counterexample Flatpak version mismatch and Steam/Proton issues, updates before shutdown; Alpine server fewer components; Arch weekly kernel updates require reboot vs LTS less often, nonloadable kernel changes (reports).",
+      "rows": [
+        "P001:15",
+        "P001:16"
+      ]
+    },
+    {
+      "id": "ST041",
+      "topic": "Storage mount and PipeWire bridge incident",
+      "claim": "Storage/audio: Kubuntu Dolphin found NTFS HDDs absent fstab/CLI search; creation of new KVM bridge and deletion of misconfigured old bridge coincided with frequent manual PipeWire restarts, EasyEffects reinstall factory config and preset restore fixed, causality unknown (reports).",
+      "rows": [
+        "P001:17"
+      ]
+    },
+    {
+      "id": "ST042",
+      "topic": "Virtualization hardware boot/passthrough incidents",
+      "claim": "Virtualization: Historical XCP-ng boot failed with keyboard USB3, unplugging fixed, known issue per user; Alpine hypervisor Nobara GPU passthrough limited PCIe gen1 unresolved (reports).",
+      "rows": [
+        "P001:18"
+      ]
+    },
+    {
+      "id": "ST043",
+      "topic": "Dell fingerprint identification and driver lead",
+      "claim": "Fingerprint: Dell Precision7540 Ubuntu2020 OP 2013 OMGUbuntu tutorial https://www.omgubuntu.co.uk/2013/03/how-to-get-your-fingerprint-reader-working-in-ubuntu second command unavailable repo in 2020; lsusb shows Broadcom58200 not Goodix27c6:533c; other Dell user reports Goodix driver unavailable; separate user successful linked Goodix27c6:538d Inspiron5490 guide https://itectec.com/ubuntu/ubuntu-how-to-use-27c6538d-goodix-fingerprint-dell-inspiron-5490/, applicability unknown (reports/leads).",
+      "rows": [
+        "P001:19"
+      ]
+    },
+    {
+      "id": "ST044",
+      "topic": "Fedora KDE HTPC migration: base hardware/display/storage",
+      "claim": "Fedora KDE HTPC: Apr 2026 migration from Windows10 due end of security patches; old i3-7350K/16GB HTPC, HDMI to 11-year-old Denon AV-400 receiver and Panasonic projector, Kodi local/Plex remote previously worked; installation straightforward, ongoing display flickering on moving windows/text/terminal/YouTube/VLC, persistent disk mounting and Plex boot permissions required mount tables and ChatGPT help; first Linux HTPC setup despite RHEL server use at work; sought replacement due maintenance burden (firsthand). Persistent mounting: fstab suggested for drives to auto mount at reboot, useful for home servers unless NAS used; another experienced Linux home/work developer reports not touching fstab in over a decade, contrasting need by use case (advice and firsthand). Display/codec troubleshooting: Interlacing or chroma subsampling suspected for flicker/color fringing, suggested testing refresh rate/resolution, no confirmed fix; commenter suspects RPM Fusion not configured; RPM Fusion/full ffmpeg and needed drivers suggested, actual installation not confirmed; OP plans to try display suggestions (hypotheses and advice).",
+      "rows": [
+        "P003:32",
+        "P003:36",
+        "P003:37"
+      ]
+    },
+    {
+      "id": "ST045",
+      "topic": "Fedora HTPC audio and receiver symptoms",
+      "claim": "HTPC audio: Denon auto-powered and switched to AirPlay default on boot/login, no HDMI choice initially; ChatGPT helped restore HDMI, disabling remote audio temporarily solved receiver power-on then recurred; terminal configuration enabled 7.1 tests with all channels working, but VLC DTS/DD remained stereo across track changes (firsthand).",
+      "rows": [
+        "P003:33"
+      ]
+    },
+    {
+      "id": "ST046",
+      "topic": "Fedora HTPC remote desktop failure and alternative",
+      "claim": "HTPC RDP: RDP authenticates, black screen with mouse visible; reboot sometimes works, many tweaks failed, user abandoned Fedora solution (firsthand). Remote desktop alternative: RustDesk recommended as reliable by one user, Flatpak reported broken with inconsistent display and restart requirement; GitHub RPM self-updating, autostart silent flag, 2FA, select/remember virtual display on initial connect then mirror desktop to virtual display; not tested on OP setup (firsthand recommendation).",
+      "rows": [
+        "P003:34",
+        "P003:38"
+      ]
+    },
+    {
+      "id": "ST047",
+      "topic": "HTPC alternate distributions",
+      "claim": "HTPC alternatives: TrueNAS proposed, no specific evidence; LibreELEC recommended downstream minimal Kodi OS with Plex server add-on, user reports successful NAS streaming on small Intel N100 box and good out-of-box support (advice and firsthand).",
+      "rows": [
+        "P003:39"
+      ]
+    },
+    {
+      "id": "ST048",
+      "topic": "Installation and beginner learning resources",
+      "claim": "Windows: Official reinstall guide (Microsoft reinstall-with-installation-media guide recommended: https://support.microsoft.com/en-us/windows/reinstall-windows-with-the-installation-media-d8369486-3e33-7d9c-dccc-859e2b022fc7).",
+      "rows": [
+        "P009:4"
+      ]
+    },
+    {
+      "id": "ST049",
+      "topic": "Installation and beginner learning resources",
+      "claim": "Linux Mint: Beginner course (Commenter recommends searching for Linux Mint complete beginners and identifies a 1.5-hour seven-part YouTube introduction, Complete Linux Mint Tutorial: Getting To Know The Desktop (Cinnamon); https://www.youtube.com/watch?v=kUC9RbrS0q0&list=PLrW4kXWyzgoKKLkdHTH8E5v_JboLeAITi ; video content unreviewed.).",
+      "rows": [
+        "P009:5"
+      ]
+    },
+    {
+      "id": "ST050",
+      "topic": "Feb2026 desktop migration: unresolved baseline and NIC diagnosis",
+      "claim": "Desktop RX7700XT i5-11400F: 16GB3200 B560 Gaming HD Patriot P3002TB, ~10h Linux incl7 troubleshooting over6mo; Mint installed on SSD, internet download50–100kbs vs usual35MBs (units as reported), USB WiFi same; forum reply only cable check; Cachy headphones undetected even reinstall; Zorin app store/game exits after20–30min no errors; Ubuntu25.10 max audio=Win50%, app center stuck/no response/error, MangoJuice install fails, terminal keyboard unusable after password even Enter; 400–800 ping Overwatch/Nightreign/Outlast Trials/Warframe; latest BIOS confirmed, Ubuntu one week piling issues, Linux sole drive (OP unresolved). NIC: Gigabyte B560M Gaming HD rev1x 8118/Realtek8111 default r8169 driver/sleep state suspected causing slow network/timeouts incl app center; swap r8168 manually or 6.1LTS allegedly includes it; check WiFi vs cable/link speed, BIOS, liveUSB vs installed; latest BIOS confirmed, OP did not understand link-speed/full-speed question, unverified; OP only Mint/Ubuntu network issues; https://www.gigabyte.com/Motherboard/B560M-GAMING-HD-rev-1x https://gist.github.com/cristiarg/1f623d52853aae282cbc962241db54e5 https://www.baeldung.com/linux/realtek-ethernet-persistent-connection-issue#bd-introduction https://www.geeksforgeeks.org/linux-unix/ip-command-in-linux-with-examples/ https://askubuntu.com/questions/1279644/r8168-r8169-which-one-should-i-use#1279662 https://realtechtalk.com/Ubuntu_Debian_Linux_Mint_r8169_r8168_Network_Driver_Problem_and_Solution-2253-articles ; ifconfig or ip (diagnostic hypothesis, not confirmed).",
+      "rows": [
+        "P013:1",
+        "P013:2"
+      ]
+    },
+    {
+      "id": "ST051",
+      "topic": "Feb2026 desktop migration: terminal, setup and troubleshooting",
+      "claim": "Terminal: password echo intentionally off, type Enter; OP unfamiliar, confirms Enter does not restore keyboard, closes terminal by mouse; followed GitHub/developer Discord instructions; dependency/installation check suggested (advice and counterexample). Setup: re-download ISO/different USB/back port/Rufus/Balena, attach peripherals suggested; OP tried3 sticks fresh ISO Rufus/Balena same, only mouse/keyboard connected; Ubuntu above nominal100% amplification available; commenter laptop technical max~180% claimed equivalent Windows scale, device-specific; OP distortion at excessive boost, keeps lower; Flatpak alternative app store untested; connection or compatibility translation latency suspected, not established for ping (reports/advice). Troubleshooting approach: stick one distro, shared Ubuntu-family fixes/community forums/Reddit, drivers suspected; commenter with few months Linux experience reports no Linux installation issues on Windows-designed prebuilt; suggests Mint, comparing WiFi/cable and liveUSB/installed, Fedora newer kernel/Linus rationale unverified, OP not yet tried, may test if Ubuntu remains unresolved; Lubuntu ran poor PC, OP tired; Warp terminal assistant and sole Linux drive suggested, already sole; separate Mint new PC speakers no audio troubleshooting; Fedora works claim; settings/dependencies often fixable but setup time needed (opinions/reports).",
+      "rows": [
+        "P013:3",
+        "P013:4",
+        "P013:5"
+      ]
+    },
+    {
+      "id": "ST052",
+      "topic": "Installation media: Zorin and Mint/Ubuntu unresolved",
+      "claim": "Zorin thread missing OP: ISO bad/copy or removable media formatting corruption suggested, verify readable after Windows copy before removal; install without downloading updates, redownload Zorin/Mint ISO use Ventoy multiboot, Mint alternative, Zorin beginner/Windows-like suitability criticized (proposals unresolved). Mint/Ubuntu USB Apr2026: Rufus GPT/UEFI secure+fast boot disabled USB priority returns Windows/black screen, Mint then Ubuntu, Balena error forgotten, no fix despite web/AI; BIOS lists USB but visibility not proof successful boot; commenters suspect missing/improper boot media (one asserts definitively, not verified), confirm ISO creation/distro guide, explicit boot menu F8/F9/F10/F12/Esc, verify ISO and alternate USB; new hardware kernel mismatch hypothesis, iGPU output/enabled especially NVIDIA, CachyOS ISO try, hardware details requested (OP/advice unresolved).",
+      "rows": [
+        "P018:11",
+        "P018:12"
+      ]
+    },
+    {
+      "id": "ST053",
+      "topic": "openSUSE Leap bare-metal installer failures and Ventoy support",
+      "claim": "Leap16.0 Jan2026: Arch user ~2y tired of debug/fixes, wants transparent reliable nonrolling with few backports; Medicat/Ventoy dracut-initqueue timeout missing /dev/disk/by-label/Install-Leap-16.0-x86_64; GRUB2/memdisk, online/offline ISO, Rufus baremetal all fail, mirror SHA256 verified, QEMU works; same USB Bazzite/Arch/Debian/Fedora/Endeavour work; wants multi-ISO, lost spare USB; gave up Ventoy, dd image needed but doesn't meet requirements (OP, actual baremetal resolution unconfirmed). Ventoy support: openSUSE images officially unsupported per commenters, use dd/ddrescue dedicated media; two prior failures; counterexample Tumbleweed DVD x86_64 Snapshot20250916 installed via Ventoy, listed https://www.ventoy.net/en/isolist.html; devs reportedly say unsupported, obscure binary blobs security concern (conflicting compatibility reports vs official support claim). Leap installation workaround: different USB port reportedly solved another case; patched/newer ISO solved repeat failures for commenter; broken installer images deter new users (reports).",
+      "rows": [
+        "P047:13",
+        "P047:14",
+        "P047:15"
+      ]
+    },
+    {
+      "id": "ST054",
+      "topic": "Leap lifecycle and Tumbleweed choice",
+      "claim": "Leap lifecycle: discontinuation claim retracted/longer support likely, desktop-user feedback speculated as reason, ALP platform under Leap16 not replacement; OP would stay Arch if discontinued; Tumbleweed recommendation configure network at install for updated packages, avoids reinstalling Leap every ~2y, commenter intends not to update if it works, believes it does (no long-term unattended test); source lead https://www.gnuhealth.org/ghcon/2024/presentations/GHCon2024-Doug-Demaio-Moving-forward-with-leap-16.pdf (conflicting claims Jan2026, linked PDF not inspected).",
+      "rows": [
+        "P047:16"
+      ]
+    },
+    {
+      "id": "ST055",
+      "topic": "Linux reliability: 20-year user's sequence and Fedora regression",
+      "claim": "OP ~20y Linux: OpenSUSE GNOME2 age13; Arch university5y+couple years reinstall only HDD→SSD; later basic browser/VLC/IDE/emacs/compilers no games/effects; Manjaro2y update boot failure, encrypted SSD installer unsupported manual reinstall, failed again months later (firsthand). Fedora OP: KDE Wayland ~6mo fine until heavy computation16GB RAM KDE>=5GB alleged, excessive features; XFCE freed RAM work finished, after3mo vanilla setup monitor/layout settings lost, headphones fail, DE crashes; reinstalled once, some issues returned, other spins not OOTB, later KDE changed; BSD dualboot XFCE same hardware works; feature-over-polish deterioration10y hypothesis (report/hypothesis).",
+      "rows": [
+        "P018:1",
+        "P018:2"
+      ]
+    },
+    {
+      "id": "ST056",
+      "topic": "Linux reliability: longitudinal counterexamples",
+      "claim": "Counterexamples: Mint Cinnamon since Sep2025 flawless Wine/Steam/VirtualBox/email, cloned SSD moved new CPU/GPU/mobo; Mint/Fedora similar good incl rolling; Debian testing since2009 rare issues; Mint MATE since2014 in-place upgrades no reinstall; 34y user desktop matured last decade, 20+y improved, another recent Debian/Fedora better after earlier rough period Ubuntu acceptable; stale machine opposite trend (reports).",
+      "rows": [
+        "P018:3"
+      ]
+    },
+    {
+      "id": "ST057",
+      "topic": "Desktop environment memory and cache comparisons",
+      "claim": "DE memory: Fedora KDE idle2GB, widget/background suspect for5GB; LXQt400–600MB XFCE/MATE700–800MB alleged; another XPS9350 8GB KDE700–800MB vs XFCE900MB Firefox/sites largest; cache/buffers high use fine absent slowdowns; Xfce development resources allegedly limited; commenter considers KDE/GNOME/Xfce only significant-share Fedora spins, negative Manjaro impressions hearsay (reports/claims).",
+      "rows": [
+        "P018:4"
+      ]
+    },
+    {
+      "id": "ST058",
+      "topic": "Fedora Wayland/NVIDIA/HiDPI and release strategy",
+      "claim": "Fedora/NVIDIA/HiDPI: Stable incl betas through42 per user, newer structural changes suspected; Fedora adopts new technology as Red Hat innovation base; waits weeks after release, daily issues attributed mainly to apps not fully adapted to Wayland; hybrid NVIDIA laptop power issues vs desktop easier, Wayland improved NVIDIA/HiDPI/GNOME fractional scale, Chrome NVIDIA encode/decode absent, AMD/Firefox decode only observed, GNOME Wayland screenshot limits; conservative/X11 predictable vs HiDPI/HDR features (Apr2026 report).",
+      "rows": [
+        "P018:6"
+      ]
+    },
+    {
+      "id": "ST059",
+      "topic": "CentOS VM vs Ubuntu desktop nonmatched comparison",
+      "claim": "CentOS vs Ubuntu: CentOS6 VirtualBox12y hundreds programs install/remove no slowdown/crash vs Ubuntu22/24 main machine multiple reinstall after5–10 GitHub compiled apps/dependency installs, update intermediate version incorrectly modified unspecified file preventing login, cause took long to identify; Wayland GNOME unexplained freezes, GB updates perceived rolling even fixed release; installation Debian/RHEL/Arch much easier, testing concern (Mar2026 report nonmatched environment).",
+      "rows": [
+        "P018:7"
+      ]
+    },
+    {
+      "id": "ST060",
+      "topic": "Reliability perception and kernel reversion hypotheses",
+      "claim": "Other mechanisms: Increased issue recognition/decreased tolerance with experience proposed; another reports more severe recent kernel reversions (hypothesis/report).",
+      "rows": [
+        "P018:8"
+      ]
+    },
+    {
+      "id": "ST061",
+      "topic": "Aging laptop adoption: benefits, recurring failures and autonomy",
+      "claim": "Aging laptop Linux ~1y Sep2024: OP seeks longer hardware life, digital commons/customization/autonomy; laptop snappier, battery ~2x, good workflow when working; monthly recurring Bluetooth headphone failure, ghost corner input, trackpad one-finger/gestures fail (two fingers needed); discouraged by troubleshooting/community condescension, may return Windows on next PC (report, distro/hardware unspecified). Migration motives: OP says hardware life not financial necessity but autonomy, informed choice, DIY satisfaction; hostile OS debates obscure different priorities and technical vs personal motivations; practical advice recognizing difficulty appreciated (OP qualitative followup).",
+      "rows": [
+        "P024:1",
+        "P024:2"
+      ]
+    },
+    {
+      "id": "ST062",
+      "topic": "OS as tool: daily workflow, control and consumer tradeoffs",
+      "claim": "Windows vs Linux daily use: Both have pain points, use tools fitting needs; Windows admin unable to delete/close certain files/folders, Linux preferred there but Windows familiar and supports favorite programs, Ubuntu Server liked; sysadmin notes distros vary by task (reports/advice). Corporate control vs consumer choice: Critic sees proprietary computing monopoly/captive audience/profit and corporate-government control concerns (sarcastic opinion); other users value OS as tool, oppose unnecessary experimentation or pressure; consumers may pay 3x for Mac perceived hassle-free, want work now rather than ArchWiki (opinions, price multiple anecdotal).",
+      "rows": [
+        "P024:3",
+        "P024:4"
+      ]
+    },
+    {
+      "id": "ST063",
+      "topic": "Gradual migration and hardware compatibility",
+      "claim": "Gradual learning: Learn on demand, fall back Windows when task takes too long; one took years with temporary full Windows return, motivated by Recall/Edge/startup lag/start menu clutter; recovery mode helps bootloader kernel mismatch, fixes faster with practice; dualboot or better hardware if troubleshooting not hobby, stable distro rather than hopping (experiences/advice). Hardware/distro compatibility: Old cheap laptop Linux doubled available RAM per user; less common distros lack vendor drivers, Ubuntu supported hardware no issues; light XFCE and file structure suggested; 6y Arch user asks distro/GPU/WM, Bluetooth dualboot extra steps; $80 ThinkPad Arch test >=1y then newer hardware fewer issues/fixes (reports/proposals).",
+      "rows": [
+        "P024:5",
+        "P024:6"
+      ]
+    },
+    {
+      "id": "ST064",
+      "topic": "Power-management hypotheses and scanner analogy",
+      "claim": "Power management hypothesis: BIOS energy-saving may disable wireless/touchpad; disable USB sleep/power save for audio suggested; warehouse handheld scanner repeated disconnects fixed by battery replacement (hypothesis and unrelated hardware analogy, not OP diagnosis).",
+      "rows": [
+        "P024:7"
+      ]
+    },
+    {
+      "id": "ST065",
+      "topic": "Negative desktop reliability reports and Windows comparison",
+      "claim": "Negative reliability experiences: One reports daily fixes before intended work; another 2y failed basic tasks; critic claims custom unattended Windows ISO telemetry removal ~10min, Windows boot/desktop as fast as Linux across28y, gaming superior, Linux daily use little value outside IT/dev (subjective reports, no controlled comparison).",
+      "rows": [
+        "P024:8"
+      ]
+    },
+    {
+      "id": "ST066",
+      "topic": "HP ProBook6360b distro-hopping, thermal and stability case",
+      "claim": "HP ProBook6360b Intel HD3000 Jun2026: Windows heavy; Mint XFCE lightweight OOTB almost no problems; Arch XFCE/KDE Plasma6.6/Hyprland difficult then enjoyable, updates caused terminal/game artifacts/tearing, returned Mint; Debian13 Trixie fast/stable/simple; Fedora XFCE no appreciable benefit, weeks later freezes/kernel panic and newer kernel hotter/fan harder, cleaning heatsink/fan/repaste improved stability considerably; settled Debian because distro-hopping consumed time better spent using PC; recommends Mint to Windows newcomers/immediate operation, Debian for learning/lightweight stability; XFCE chosen due hardware, would prefer KDE if smooth (OP experience, kernel causality attributed not controlled).",
+      "rows": [
+        "P024:9"
+      ]
+    },
+    {
+      "id": "ST067",
+      "topic": "Debian work/learning backgrounds and preference",
+      "claim": "Debian backgrounds: Longtime user since Jessie KDE; OP previously learned Debian12 VM school commands/IP/DHCP/SSH/mail/web servers; another Mint→Fedora→Debian; Debian servers and Fedora workstations used by different user; stability favored when latest gaming/software unnecessary (reports/preferences).",
+      "rows": [
+        "P024:10"
+      ]
+    },
+    {
+      "id": "ST068",
+      "topic": "Rolling gaming and Big Linux configuration",
+      "claim": "Rolling gaming: Big Linux preconfigured gamer-oriented Arch-based with Manjaro kernel/KDE; newer kernels/Mesa/GPU drivers sooner useful for gaming per commenter; openSUSE Tumbleweed tested updates preferred if rolling, Arch major updates research/maintenance, pacman reliable vs unofficial AUR packages caution (reports/advice). Big Linux: Everything works for speaker, rare help needed, Portuguese forum responds in English, few untranslated labels, triple locale EN/IT/PT; other distros unresolved Linux-Windows network shares, Big solves user needs and auto-mounts new drives with user ownership vs prior group permission issues, rolling without Arch manual setup (report).",
+      "rows": [
+        "P024:12",
+        "P024:13"
+      ]
+    },
+    {
+      "id": "ST069",
+      "topic": "Distro selection and hardware heuristic",
+      "claim": "Distro selection: Not every app works/faster Linux; choose DE first via DistroSea, research distro, bootable USB/spare drive test days/weeks, follow distro+parent news; Mint XFCE <=4GB RAM, Cinnamon otherwise recommended for beginners (advice, thresholds heuristic).",
+      "rows": [
+        "P024:14"
+      ]
+    },
+    {
+      "id": "ST070",
+      "topic": "Memory pressure: AI workload and OOM behavior",
+      "claim": "AI workloads: OP multiple services/AI memory exhaustion system dies, asks swap/zram; Linux HPC/ML stable under load claimed, RAM/VRAM management required, local Ollama/Gemma4 implementation/driver/settings/cooling/hardware possible causes, heavy workloads expose latent bugs; no diagnosis (OP/hypotheses). Swap/OOM: large swap suggested, one commenter warns exceeding RAM can crash PC, unspecified prior issues resolved after swap; kernel OOM killer selects processes not necessarily expected, may fail under oversized models, some models surprisingly workable in swap with performance penalty; one expects smooth handling with sufficient swap/OOM killer; another asks whether default OOM still permits full freezes and about user-space OOM killers, expected allocation error/dead process not OS failure; more RAM/swap, failing drive/RAM paging faults/default installer swap suspected; ordinary exhaustion crash disputed (reports/advice).",
+      "rows": [
+        "P037:1",
+        "P037:2"
+      ]
+    },
+    {
+      "id": "ST071",
+      "topic": "Production/HPC fail-fast vs swap latency",
+      "claim": "Production/HPC: disable swap to avoid cascading latency, worker/job OOM failure and retry more RAM preferred to slowdown, illustrative10–20 vs500–1000 CPU cycles (production reports/opinions).",
+      "rows": [
+        "P037:3"
+      ]
+    },
+    {
+      "id": "ST072",
+      "topic": "RHEL stability and mid-release feature caveat",
+      "claim": "RHEL stability: Rocky non-bleeding edge praised; rebuttal RHEL introduces features/core config behavior changes through .10, auditor saw CVEs from mid-release features, wait at least .8, still roughly one year from Debian-like stability per commenter; SAP fixed behavior x.10 or EUS/E4S security coverage only upper subset per claim (conflicting opinions/audit anecdote).",
+      "rows": [
+        "P037:4"
+      ]
+    },
+    {
+      "id": "ST073",
+      "topic": "Overcommit and failure-mode tradeoffs",
+      "claim": "Overcommit: disable overcommit proposed to return allocation errors instead of OOM; apps often terminate, unchecked NULL access SIGSEGV, rare retry smaller allocation; avoid swap thrash; https://www.kernel.org/doc/Documentation/vm/overcommit-accounting (advice, no universal guarantee).",
+      "rows": [
+        "P037:5"
+      ]
+    },
+    {
+      "id": "ST074",
+      "topic": "Runaway process: Windows vs Linux server recovery",
+      "claim": "Server comparison: runaway process memory exhaustion both Win/Linux servers slowdown, Linux easier locate/kill, Windows Task Manager unavailable reboot, remote PowerShell might have worked admin inexperienced (report).",
+      "rows": [
+        "P037:6"
+      ]
+    },
+    {
+      "id": "ST075",
+      "topic": "ZRAM/ZSwap configuration and saturation counterexamples",
+      "claim": "ZRAM/ZSwap: desktop high-pressure not tuned; Fedora16GB example8GB unbacked ZRAM device, claimed compress8–40GB pages into8GB reducing available RAM under load, oomd/systemd-oom risk; ZSwap+large disk swap proposed ~25% zswap baseline; configure earlier writing/lead time for bursty workloads, mechanism unspecified (claims/advice, compression workload-dependent). Saturation: years neglected server uptime claim; desktop report CPU/GPU100% RAM95%+ hours daily no major crash, tools RAM weeks, reporter claims system/environment prioritized over user apps, slowdown only observed with full swap, recoverable by clearing offender; claims full load tolerable if RAM and swap not both exhausted; Linux gaming/compile/VM more stable than Windows per another; counterreport stock kernel flushes buffers/swaps before killing, minutes unresponsive, swap >=RAM/ZRAM/early-oom proposed, possible crash remains (reports/advice not prevalence).",
+      "rows": [
+        "P037:7",
+        "P037:8"
+      ]
+    },
+    {
+      "id": "ST076",
+      "topic": "Desktop stability polemic: architecture vs server context",
+      "claim": "Architecture: OP alleges fragmented desktop requires maintenance, library deprecation/X11->Wayland and package updates break deps/config, security tradeoff; Windows legacy APIs/protocols/printer frameworks/backcompat XP2002 binaries vs Linux5y binaries; monolithic Linux privileged drivers vs Windows hybrid HAL isolation/graphics driver recovery, Linux hard freezes; Bluetooth/suspend scripting complaint; claims sweeping and unverified, HAL distinction oversimplified (OP arguments not established facts; separate replies characterize maintenance as enthusiasts' hobby (33680) and minimalism as immature tech (33712)). Server distinction: dedicated homogeneous known-compatible machines, paid admin, free at scale vs desktop no admin; server compromise claim, one commenter sees Linux's only server advantage over BSD as available admins; Linux stability rejected by commenters; Mint6mo point release vs2y major cycle, no custom configs may improve odds, Windows same install >decade incl build upgrades reported, Linux longevity skepticism; double standard customization Windows vs Linux allegation (opinions/report).",
+      "rows": [
+        "P037:9",
+        "P037:10"
+      ]
+    },
+    {
+      "id": "ST077",
+      "topic": "Suspend reliability and Windows comparison polemic",
+      "claim": "Suspend workflow: OP alleges 20y unresolved Linux suspend, hundreds unanswered Reddit posts, distro switching advice unreliable, hard reset/session loss unacceptable; document/deadline/travel user needs reliable sleep/hibernate to avoid reopening apps/tabs; another cannot use PC without sleep (opinions/workflow). Windows comparison: ThinkPad only decent Linux laptop tried, trackpad still poor; commenter says working suspend alone would not persuade users to switch; Windows sleep imperfect but more usable, default Linux implementation criticized; other user Windows issues but overall better; ambiguous98% Linux vs Windows no lacks referent; question whether Windows issues sleep-related/hardware-specific; battery/gaming worse alleged; OpenOffice slightly more fluid claimed (subjective/unverified).",
+      "rows": [
+        "P040:32",
+        "P040:33"
+      ]
+    },
+    {
+      "id": "ST078",
+      "topic": "Hybrid GPU polemical claims",
+      "claim": "Hybrid GPU: commenter alleges Linux cannot switch iGPU/dGPU; another alleges power-saving states cause immediate crashes (unsupported polemical claims).",
+      "rows": [
+        "P040:34"
+      ]
+    },
+    {
+      "id": "ST079",
+      "topic": "Unidentified laptop photo and unresolved model",
+      "claim": "Unidentified laptop photo: two users owned pictured device, one says very good; https://preview.redd.it/linux-on-laptops-20-years-later-suspend-is-still-broken-v0-1tk57tczy6xh1.jpeg?width=4032&format=pjpg&auto=webp&s=8e5dcafeccd6f55a3682fb76763156acead14676 (external asset uninspected, ownership/quality claims textual only, model not identifiable from frozen text, separate media review required).",
+      "rows": [
+        "P040:35"
+      ]
+    },
+    {
+      "id": "ST080",
+      "topic": "Distribution longevity: project continuity and Solus case",
+      "claim": "Apr2023 prospective Arch daily-driver fears abrupt developer abandonment after perceived Solus abandonment; Windows discontinuation expected gradual. Solus reply reports temporary infrastructure/leadership outage and recovery, not permanent end: a single lead controlled infrastructure/releases, personal circumstances interrupted maintenance. Formal volunteer/company teams, distributed release access and public disaster plans proposed to reduce risk. Large long-lived Arch/Debian/Fedora/openSUSE favored; company backing attributed to Debian/Fedora vs active Arch community; lifespan heuristic future survival proportional to past lifetime, >10y projects unlikely to disappear soon and likely outlive hardware; another expects successor distros even if current ones vanish; Debian since Aug1993. Reported explanation and opinions, not guarantees.",
+      "rows": [
+        "P047:1",
+        "P047:4"
+      ]
+    },
+    {
+      "id": "ST081",
+      "topic": "Distribution longevity: derivatives, maintenance backing and fallback",
+      "claim": "Debian derivatives: FOSS-first setup may need work, stable base for Ubuntu/flavors/Mint/Pop; MX preferred personally and team appears grounded; avoid single-developer burnout (Crunch, SolydXK) (reported preferences). Ubuntu official flavors: ~20y user selects Canonical professional maintenance, financial backing, security updates, hardware support, stability, tutorials/wiki/docs/forums; contrasts SUSE/RedHat spin-offs (long-term report). Migration fallback: unsupported distro remains bootable; copy data/config or retain /home, switch to another; Mint user >12y since Vista saw ~5 Windows versions EOL, would move to Manjaro/Pop/Ubuntu; Mint stable updates endorsed, Manjaro also suggested (reports/advice). GNU/Linux leadership: future retirement/death Stallman/Torvalds/Poettering feared to trigger FOSS splintering despite maintainable code (speculation Apr2023).",
+      "rows": [
+        "P047:2",
+        "P047:3",
+        "P047:5",
+        "P047:6"
+      ]
+    },
+    {
+      "id": "ST082",
+      "topic": "Current stable desktop: Fedora43 developer requirements and choices",
+      "claim": "Fedora43 GNOME Mar2026: student developer wants Neovim >=0.11, newer tools, stable GNOME, no crashes; likes Fedora but severe lag after resume persists despite hours troubleshooting, perceives more crashes in Linux than Windows, 1.5y Linux experience and limited time; investigate root cause before switching, potentially recurring across distros; GDM/GNOME suspected by KDE user; suspend low priority because servers don't suspend alleged (OP and replies, cause unverified). Alternatives: Mint/openSUSE/Debian/Ubuntu/Fedora suggested; OP interested openSUSE/Ubuntu/NixOS, Ubuntu+Flatpak or Ubuntu Server with snapd removed/blocked; Ubuntu26.04 LTS Apr23 or26 kernel7 GNOME50, beta available per reply (recommendations/release claim).",
+      "rows": [
+        "P047:7",
+        "P047:8"
+      ]
+    },
+    {
+      "id": "ST083",
+      "topic": "NixOS long-lived hardware and editor workload",
+      "claim": "NixOS: no suspend issues desktop/laptop; Lenovo W530 ~15y use, battery life fantastic despite model reputation, mangowc+Helix for nw.js/text/config; prior KDE Arch20y; JetBrains untested, incompatibility not heard of (individual report, IDE compatibility unresolved).",
+      "rows": [
+        "P047:9"
+      ]
+    },
+    {
+      "id": "ST084",
+      "topic": "Arch/Gentoo tradeoffs and Oracle/Debian preferences",
+      "claim": "Arch LTS: archinstall minimal/fast, rolling newer fixes; commenter claims LTS kernel delays packages1–2wk and makes Arch as stable as other distros (unverified); GNOME50 beta lacks X11, few major issues predicted; T450s six months no issues (not established GNOME50 test); another Arch GNOME daily drivers8y, Debian GNOME on other machines fewer updates/older packages (reports and rationale). Arch vs Gentoo: avoid Arch/use Fedora advised; GNOME bugs attributed to upstream; Arch2020–23 frequent random package-manager auto-config breakage, Gentoo compiling/upgrades less stressful; usage-dependent counterclaim, Gentoo can break via flags/kernel rebuild (contrasting experiences). Oracle Linux / Debian: Oracle everywhere, self-package newer non-distro software, prefers old stable; Debian acceptable if couple months lag tolerable (preferences).",
+      "rows": [
+        "P047:10",
+        "P047:11",
+        "P047:12"
+      ]
+    },
+    {
+      "id": "ST085",
+      "topic": "Kernel scheduling: migration mechanism and tracing demo",
+      "claim": "Linux migration/N: Per-vCPU kernel thread balances runnable queues; unrestricted threads migrate at schedule(), source calls main function __scheduler(); move_queued_task moves task to less loaded queue; sched_setaffinity controls placement with cache/performance implications (2022 explanation; https://elixir.bootlin.com/linux/latest/source/kernel/sched/core.c#L6544 ; https://elixir.bootlin.com/linux/latest/source/kernel/sched/core.c#L2325). Ubuntu 22.04 VM 3 vCPU: bpftrace kfunc:move_queued_task prints caller curtask->comm, moved args->p->comm, destination args->new_cpu (Author-described demo; output image referenced but no URL/content in frozen text, not inspected; retrieval pending, no inferred trace results).",
+      "rows": [
+        "P050:27",
+        "P050:28"
+      ]
+    },
+    {
+      "id": "ST086",
+      "topic": "Kernel scheduling: documentation plans and OS concept overlap",
+      "claim": "Linux Process Journey: Blog requested for easier tracking/rereading; author proposes free GitBook, multiple endorsements; Linux insides contribution suggested (Plan, not confirmed published).",
+      "rows": [
+        "P050:29"
+      ]
+    },
+    {
+      "id": "ST087",
+      "topic": "Kernel scheduling: documentation plans and OS concept overlap",
+      "claim": "NT/Linux: Similar fundamental OS concepts incl virtual memory/x86 MMU; Windows migration similarity queried/affirmed; author plans Windows articles and asks where to post (Community explanation).",
+      "rows": [
+        "P050:30"
+      ]
+    },
+    {
+      "id": "ST088",
+      "topic": "Realtime scheduling deadlock warning",
+      "claim": "Realtime scheduling: Overloaded core's own migration thread decides movement; deadlocked core with RT max time -1 disabling preemption can prevent other tasks migrating to idle cores; soft RT latency tuning requires understanding scheduler (Community warning endorsed by author).",
+      "rows": [
+        "P050:31"
+      ]
+    },
+    {
+      "id": "ST089",
+      "topic": "ButterUp update tool: features, audience, AI and Snap rationale",
+      "claim": "ButterUp Rust/Tauri: Open source one-click updates, common issue auto-fixes, junk cleanup, history; https://lnkd.in/dVxGKceP ; https://www.linkedin.com/posts/abdulfarhath_linux-opensource-buildinpublic-activity-7478485753719709697-pY5s (Developer claims 2026-07; links unreviewed). Mint vs ButterUp: Developer concedes Mint manager better, targets other Debian OS/Ubuntu; criticism of marketing in Mint subreddit given Snap restrictions; critic alleges Claude use after checking GitHub (repo unread); developer confirms AI assistance without naming model, seeking usefulness (Community exchange). Snap updates: Background auto-upgrades questioned as reason for tab; developer reports refresh interrupting browser tabs and wants queue visibility (Attributed rationale). Product need/AI: Audience and need challenged, GitHub link disputed (developer says in post); criticism of AI-generated code; developer solicits improvements, intends solve real problem regardless of coding method (Community feedback).",
+      "rows": [
+        "P050:32",
+        "P050:33",
+        "P050:34",
+        "P050:35"
+      ]
+    },
+    {
+      "id": "ST090",
+      "topic": "Existing GUI package managers and learning",
+      "claim": "Existing managers: Mint and KDE Plasma Discover considered approachable; user progressed from software manager first 6 months to deb downloads and terminal, updates easy despite little expertise; 1998 COBOL patch worked unexpectedly (Opinion/firsthand).",
+      "rows": [
+        "P050:36"
+      ]
+    },
+    {
+      "id": "ST091",
+      "topic": "Stock configuration, rolling and stability definition",
+      "claim": "Stock vs tweaks: Stock stable, changes can break; stable not foolproof; distro protection tools cannot protect installer/configurer; user error blamed, 99%/100% rhetorical; no mid-use crashes except own fault; Windows directory deletion analogy (Community opinions). Arch rolling: Breakage joked about; pacman -Syu cited; avoid bleeding edge rolling, Debian/Fedora never failed commenter (Community opinion). Stability definition: Spanish commenter reports either works perfectly or not at all, tweaks until works; reply identifies nonworking as instability (Firsthand/opinion).",
+      "rows": [
+        "P050:37",
+        "P050:38",
+        "P050:39"
+      ]
+    },
+    {
+      "id": "ST092",
+      "topic": "Arch panic: symptom, emergency stop and diagnosis",
+      "claim": "Arch daily: first panic after >2y, no recurrence yet, OP suspects one-off and hopes upgrade fixes it, months without updates then ~5GB full upgrade incl kernel; cause unknown, Claude-assisted troubleshooting suggests bug/background process, watch recurrence; image https://i.redd.it/exqgi2qa7s6i1.jpeg (OP report, image unresolved, no confirmed fix). Panic semantics: kernel detects unsafe/impossible continuation, app crash cleanup normally by kernel but kernel must handle itself; emergency stop limits cascading errors/data damage and preserves investigation opportunity vs hard freeze; one-off panics on still-working systems reported (explanations/anecdote). QR crash evidence: commenters report QR log/decode page, scanned by OP and another without obvious diagnosis, post decoded text for kernel experts suggested; QR safety disputed scanning vs following URL; qrencode capacity ~7000 digits/~4000 chars, suspected version40 maximum, https://en.wikipedia.org/wiki/QR_code ; one prior panic numlock/caps blink without QR; DRM panic screen >=6.10 and compressed log claim; commenter transcribes Attempted to kill init exitcode=0x00000009, PID1 systemd SIGKILL9 interpretation, journalctl -b -1 -p err suggested; commenter suggests AI-assisted log reading but explicitly cautions against complete trust; another calls answer AI-generated (textual reports of image, not independently read/decoded, diagnosis unresolved). Panic hypotheses/history: otherwise stable single event RAM bit flip/ECC server rationale; NVIDIA driver issues only in another user's experience; first dualboot panic months ago, another ~2y no panic; commenter claims ASUS motherboard from image; competing historical accounts Multics panic routine vs Bell Labs Unix early1970s response to Multics error handling complexity, Ritchie anecdote reboot request, origin/name unverified (reports/hypotheses; motherboard image unverified).",
+      "rows": [
+        "E006:1",
+        "E006:2",
+        "E006:3",
+        "E006:4"
+      ]
+    },
+    {
+      "id": "ST093",
+      "topic": "Fedora KDE application crashes and Discord update workaround",
+      "claim": "Fedora KDE: OP ordinary update considered stable distro, screenshot https://i.redd.it/9f9i5ju10heg1.png ; replies identify KDE crash reporter, OP confirms; two crashes in hour requiring full restart, rejects ~8h distro reinstall/config/accounts cost, expects advertised Fedora reliability, cites Linus usage; specific update steps unknown; atomic rollback suggested vs non-atomic (OP report, image not inspected). Discord: manual tar.gz update/delete every other day drove user Vesktop; resources/build_info.json stable version0.0.119->0.0.120 claimed only changed tarball file, manual version bump then restart auto updates itself per user; Flatpak suggested; Electron blamed (reports/advice, not verified generally).",
+      "rows": [
+        "E006:8",
+        "E006:9"
+      ]
+    },
+    {
+      "id": "ST094",
+      "topic": "Application crash vs OS stability and desktop fragmentation",
+      "claim": "Stability distinctions: stable OS should survive app crash vs old Windows BSOD/graphics freeze; Discord app not kernel; another Windows apps also crashed, Linux idle RAM3% vs40% Windows and no Copilot, app tinkering/low market incentive; Arch KDE2y no problems; others criticize unusable apps/Windows equally problematic; no population inference (reports/opinions). Fragmentation: claim Linux kernel on MacBook/Android corrected macOS XNU Mach/BSD/Unix not Linux; traditional desktop fragile claim vs kernel stable servers/embedded; DE/package manager/compositor diversity harms cross-distro consistency; Android/ChromeOS cohesive examples; Ubuntu/Mint/Fedora mainstream CLI-free for most claimed (discussion, broad claims unverified).",
+      "rows": [
+        "E006:10",
+        "E006:11"
+      ]
+    },
+    {
+      "id": "ST095",
+      "topic": "Fedora KDE updates: positive and negative reports",
+      "claim": "Fedora KDE Dec2026: OP newbie concerned update breakage and GNOME label; image unread; respondents say GNOME application platform supports GNOME apps on KDE not desktop; one update fine, another updates2–3wk/month 2–3GB without issue, NVIDIA occasional issue/Arch more breakage claimed; Fedora44→45 major upgrade may break but usually fixed within week per commenter (reports/advice, screenshot interpretation attributed only). Fedora robustness: Server10y now F44, PC since34, laptop broken update3y ago due battery depletion/unplugged; Kinoite PC/laptop upgrades easy; Discover may crash app removal, update failures frequent for another; offline update during reboot recommended, sudo dnf update successful or diagnostic; GNOME updates may break third-party extensions (reports/proposals).",
+      "rows": [
+        "E007:23",
+        "E007:24"
+      ]
+    },
+    {
+      "id": "ST096",
+      "topic": "Distro matrix: unread map, Void difficulty and release speed",
+      "claim": "R7798 matrix Mar2026: image https://i.redd.it/yznfx79xvprg1.png ; OP maps real usage/expected UX vs update speed, intentional higher=harder axis, other suggests easy on top; revised matrix https://www.reddit.com/r/linuxmemes/comments/1s60kmh/revised_linux_distros_map_by_user_experience_vs/  (both matrices unread; placements only from textual discussion). Void difficulty: question Void grouped with Gentoo/Slackware vs Arch/Alpine; author found less guidance/manual setup, Alpine setup scripts, Void easier than Gentoo after familiarity; counterpoints Void installer/guide covers steps, another finds Void easier than Arch/Gentoo (subjective comparisons, no image verification). Update frequency: Alpine edge less bleeding-edge than Arch maybe but packages generally up-to-date comparable Void/NixOS; OP mapped NixOS unstable, Alpine placement conservative; Gentoo faster than Arch in one experience, experimental/git builds enable faster updates, another disputes equal placement Gentoo/Nix unstable vs Fedora/openSUSE (opinions, no release metrics, matrix unread).",
+      "rows": [
+        "E008:10",
+        "E008:11",
+        "E008:12"
+      ]
+    },
+    {
+      "id": "ST097",
+      "topic": "KDE Linux vs Neon and intended use",
+      "claim": "KDE Linux vs Neon: Ubuntu LTS+bleeding Plasma claim corrected to KDE Linux Arch-based https://kde.org/linux/ vs KDE Neon Ubuntu LTS, original commenter agrees; experienced NixOS/manual Arch user seeks working stable KDE Linux, calls it best KDE/immutable implementation (dated statements/preferences). KDE Linux intended use: question test/dev distro like GNOME Linux; response GNOME Linux standardized dev implementation not intended daily use, KDE Linux intended usable daily KDE, maintenance tools/new Distrobox-like alternative rumored, planned real hardware sales and distribution expansion (commenter claims/roadmap, not independently verified).",
+      "rows": [
+        "E008:13",
+        "E008:14"
+      ]
+    },
+    {
+      "id": "ST098",
+      "topic": "EndeavourOS recoverability and Yocto placement",
+      "claim": "EndeavourOS: years user sees preconfigured Arch GUI installer, similar breakage risk but never beyond repair with chroot, dracut instead of mkinitcpio; Yocto placement near Slackware proposed (firsthand Endeavour, Yocto placement speculative).",
+      "rows": [
+        "E008:15"
+      ]
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "primaryCovered": 173,
+    "secondaryReferenced": 0,
+    "unitCount": 98,
+    "missingPrimary": [],
+    "crossOnly": [],
+    "foreignRows": []
+  },
+  "limitations": [
+    "All nine bounded packet chunks read; primary rows compared with resulting units. Complementary case facets grouped under a common topic, preserving original case text and qualifiers; two manually synthesized equivalence groups checked against their complete original rows, one compound row split with exact substring coverage. Distinct cases not pooled as population evidence.",
+    "No independent claim-level acceptance or raw corpus re-audit. Source row IDs resolve original canonical pointers and corrected snapshots. Media uninspected, context-only evidence remains separate in corrected results.",
+    "Cross-theme links read but deferred for global reconciliation rather than double-counted. No forced compression ratio."
+  ],
+  "crossThemeLeads": [
+    {
+      "topic": "Hardware longevity and thermal claims",
+      "rows": [
+        "P046:1",
+        "P046:2",
+        "P046:3",
+        "P046:4",
+        "P046:5"
+      ]
+    },
+    {
+      "topic": "Kernel regressions and version-dependent gaming",
+      "rows": [
+        "P047:20",
+        "P047:21",
+        "P047:22",
+        "P047:23",
+        "P047:24",
+        "P047:25"
+      ]
+    },
+    {
+      "topic": "Suspend diagnosis and hybrid GPU conditions",
+      "rows": [
+        "P040:25",
+        "P040:26",
+        "P040:27"
+      ]
+    }
+  ],
+  "elapsedMs": 140092
+}
