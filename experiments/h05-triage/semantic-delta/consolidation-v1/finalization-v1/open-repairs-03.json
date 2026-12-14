@@ -1,0 +1,247 @@
+{
+  "schema": "open-repair-register-part-v1",
+  "sources": [
+    {
+      "pack": "P031",
+      "sha": "121bcff5793dd0d5b6f19cdfc390535f3d9c8b8b"
+    },
+    {
+      "pack": "P034",
+      "sha": "3c0cefb45772b93df3c139fce05db5ef383404ae"
+    },
+    {
+      "pack": "P037",
+      "sha": "01a7748c279fc010e364cde9eec07f6da9d11006"
+    },
+    {
+      "pack": "P038",
+      "sha": "bf90d90c4c452759247bbfe7d3edf4026acccba2"
+    },
+    {
+      "pack": "P039",
+      "sha": "69684f26524ce180972da8a2ae429971c2888d82"
+    },
+    {
+      "pack": "P040",
+      "sha": "02ad736d3ba53aaaa31d8ab5258ba1048d9b57ba"
+    },
+    {
+      "pack": "P041",
+      "sha": "b34ce1e96d240582a3192804857c4d7fd0611c1d"
+    },
+    {
+      "pack": "P045",
+      "sha": "6dc75eee94f663a5cd41a062bc916ce9da270f28"
+    }
+  ],
+  "rows": [
+    {
+      "pack": "P031",
+      "originalRow": 1,
+      "operation": "targeted_replace",
+      "auditFinding": 1
+    },
+    {
+      "pack": "P031",
+      "originalRow": 7,
+      "operation": "targeted_replace",
+      "auditFinding": 2
+    },
+    {
+      "pack": "P031",
+      "originalRow": 8,
+      "operation": "targeted_replace",
+      "auditFinding": 3
+    },
+    {
+      "pack": "P031",
+      "originalRow": 10,
+      "operation": "targeted_replace",
+      "auditFinding": 4
+    },
+    {
+      "pack": "P031",
+      "originalRow": 20,
+      "operation": "targeted_replace",
+      "auditFinding": 5
+    },
+    {
+      "pack": "P031",
+      "originalRow": 23,
+      "operation": "targeted_replace",
+      "auditFinding": 6
+    },
+    {
+      "pack": "P031",
+      "originalRow": 26,
+      "operation": "targeted_replace",
+      "auditFinding": 7
+    },
+    {
+      "pack": "P031",
+      "originalRow": 28,
+      "operation": "targeted_replace",
+      "auditFinding": 8
+    },
+    {
+      "pack": "P031",
+      "originalRow": 29,
+      "operation": "targeted_replace",
+      "auditFinding": 9
+    },
+    {
+      "pack": "P031",
+      "originalRow": 31,
+      "operation": "targeted_replace",
+      "auditFinding": 10
+    },
+    {
+      "pack": "P031",
+      "originalRow": 32,
+      "operation": "targeted_replace",
+      "auditFinding": 11
+    },
+    {
+      "pack": "P031",
+      "originalRow": null,
+      "operation": "add_row_after_29_and_remove_exclusion_R3128",
+      "auditFinding": 12
+    },
+    {
+      "pack": "P034",
+      "auditFinding": 1,
+      "originalRow": 14,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "Exact missing reference restored, image remains uninspected.",
+      "pointers": [
+        26260,
+        26261,
+        26262,
+        26263,
+        26264,
+        26265
+      ]
+    },
+    {
+      "pack": "P037",
+      "auditFinding": 12,
+      "originalRow": null,
+      "operation": "retain_exclusion_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        33686,
+        33687
+      ],
+      "justification": "Text exclusion justified; exact URL preserved, no image inspection or relevance conclusion."
+    },
+    {
+      "pack": "P038",
+      "auditFinding": 10,
+      "originalRow": 11,
+      "operation": "retain_external_reference",
+      "decision": "unresolved",
+      "justification": "Repository link retained and marked unreviewed; compatibility assessment remains source user's claim.",
+      "pointers": [
+        21890,
+        21893
+      ]
+    },
+    {
+      "pack": "P039",
+      "auditFinding": 17,
+      "originalRow": null,
+      "operation": "retain_exclusion_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        13511
+      ],
+      "justification": "Reference retained; asset not inspected; no substantive media inference."
+    },
+    {
+      "pack": "P039",
+      "auditFinding": 18,
+      "originalRow": null,
+      "operation": "retain_exclusion_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        16091
+      ],
+      "justification": "Reference retained; asset not inspected; no substantive media inference."
+    },
+    {
+      "pack": "P039",
+      "auditFinding": 19,
+      "originalRow": 25,
+      "operation": "retain_existing_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        16406
+      ],
+      "justification": "Reference retained; asset not inspected; no substantive media inference."
+    },
+    {
+      "pack": "P040",
+      "auditFinding": 7,
+      "originalRow": 35,
+      "operation": "retain_unresolved_media",
+      "decision": "unresolved",
+      "justification": "Media still uninspected; retained exact indexed image URL and both additional screenshot URLs; model unresolved, no content inferred.",
+      "pointers": [
+        16003,
+        16004,
+        16530,
+        16531
+      ]
+    },
+    {
+      "pack": "P041",
+      "auditFinding": 17,
+      "originalRow": 3,
+      "operation": "retain_pending_media",
+      "decision": "unresolved",
+      "justification": "URL and explicit unreviewed status already retained; no video inspection.",
+      "pointers": [
+        15245
+      ]
+    },
+    {
+      "pack": "P041",
+      "auditFinding": 18,
+      "originalRow": 6,
+      "operation": "retain_pending_media",
+      "decision": "unresolved",
+      "justification": "URL and explicit unreviewed status already retained; no video inspection.",
+      "pointers": [
+        15261
+      ]
+    },
+    {
+      "pack": "P045",
+      "auditFinding": 13,
+      "originalRow": 22,
+      "operation": "retain_unreviewed_reference",
+      "decision": "unresolved",
+      "justification": "Reference retained with explicit pending review; actual media/code not inspected.",
+      "pointers": [
+        22077,
+        22114,
+        22122
+      ]
+    },
+    {
+      "pack": "P045",
+      "auditFinding": 14,
+      "originalRow": 38,
+      "operation": "retain_unreviewed_reference",
+      "decision": "unresolved",
+      "justification": "Reference retained with explicit pending review; actual media/code not inspected.",
+      "pointers": [
+        22678,
+        22679,
+        22680,
+        22681
+      ]
+    }
+  ]
+}
