@@ -1,0 +1,247 @@
+{
+  "id": "P047",
+  "candidateBlobSha": "e6a9242ed4e310370fc6c3987eaa157a714deeaa",
+  "sourceBlobSha": "21c11b85ffe8da354200b1c99adcb54f4cd455fb",
+  "chunkCountRead": 3,
+  "targetsReviewed": 128,
+  "contextReviewed": 0,
+  "rowsReviewed": 32,
+  "exclusionsReviewed": 3,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "category": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "pointers": [
+        35462,
+        35463,
+        35490,
+        35491,
+        35492,
+        35493
+      ],
+      "targetIds": [
+        "R8226",
+        "R8231"
+      ],
+      "explanation": "OP says Solus died, but later reply describes temporary outage and recovery. Ledger correctly calls it outage; preserve distinction explicitly to prevent interpreting OP premise as project cessation.",
+      "proposedRepair": "Solus|OP fears sudden abandonment, reply reports temporary infrastructure/leadership outage and subsequent recovery|different accounts, not permanent end|35462-35463,35490-35493"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "pointers": [
+        35480,
+        35481,
+        35482,
+        35500,
+        35501
+      ],
+      "targetIds": [
+        "R8229",
+        "R8231"
+      ],
+      "explanation": "Longevity heuristic is proportional survival time, not just 10-year threshold; separate ecosystem-level resilience claim omitted.",
+      "proposedRepair": "Distro longevity|commenter proposes survival proportional to past lifetime; another expects successor distros even if current projects vanish|heuristic/speculation|35480-35482,35500-35501"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 7,
+      "pointers": [
+        33764,
+        33765,
+        33766,
+        33767,
+        33777,
+        33778,
+        33779
+      ],
+      "targetIds": [
+        "R7824",
+        "R7828"
+      ],
+      "explanation": "OP explicitly contrasts Linux crashes with Windows experience and says hours spent on resume lag unsuccessful despite liking Fedora. Retain preference and comparative scope.",
+      "proposedRepair": "Fedora43 GNOME|OP likes Fedora but unsolved severe resume lag after hours; perceives Windows crashes less often; 1.5y Linux, limited time|individual experience|33764-33779"
+    },
+    {
+      "category": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 10,
+      "pointers": [
+        33802,
+        33803,
+        33804
+      ],
+      "targetIds": [
+        "R7839"
+      ],
+      "explanation": "Claims LTS kernel delays packages are unverified, as ledger notes, but source also extrapolates this to distro-wide stability and anticipates no major GNOME50 issues despite absent X11. These are predictions, not six-month GNOME50 test.",
+      "proposedRepair": "Arch LTS|commenter believes package lag1–2wk makes rolling distro as stable as others; GNOME50 beta X11 absent, predicts few issues; T450s six-month experience not proof of GNOME50|claim/report|33801-33804"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 16,
+      "pointers": [
+        13022,
+        13023,
+        13024,
+        13025,
+        13026
+      ],
+      "targetIds": [
+        "R2732"
+      ],
+      "explanation": "Speculation that changed Leap strategy resulted from desktop feedback omitted. Tumbleweed commenter intends not to update if it works, rather than demonstrating long-term stability without updates.",
+      "proposedRepair": "Leap/Tumbleweed|commenter retracts discontinuation, speculates desktop feedback; chose Tumbleweed to avoid repeated installations, intends to avoid updates when possible|opinion, no longevity benchmark|13021-13026"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 17,
+      "pointers": [
+        35665,
+        35666,
+        35672,
+        35693,
+        36010,
+        36011,
+        36012
+      ],
+      "targetIds": [
+        "R8281",
+        "R8290",
+        "R8367"
+      ],
+      "explanation": "OP explicitly accepts maintenance necessary but wants unattended monthly updates on wife's laptop for multiple years, not release upgrades with manual fixes. Scope important for automatic-maintenance advice.",
+      "proposedRepair": "Unattended laptop|monthly automatic updates if powered on, multi-year no errors for spouse; Ubuntu whole-release upgrades historically required fixes/fresh install, OP doubts unattended suitability|requirements and past report|35665-35672,35692-35693,36010-36012"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 21,
+      "pointers": [
+        34660,
+        34661
+      ],
+      "targetIds": [
+        "R8028"
+      ],
+      "explanation": "Source is conditional on containing OR reverting discussed patch; ledger retains link but loses condition, and does not establish exact patch identity.",
+      "proposedRepair": "Kernel7 stability|commenter accepts update only if includes or reverts patch discussed at https://old.reddit.com/r/linux_gaming/comments/1ss54b8/stuttering_with_kernel_700/|linked thread unread|34660-34661"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 22,
+      "pointers": [
+        34690
+      ],
+      "targetIds": [
+        "R8041"
+      ],
+      "explanation": "Distinct 7.0.0 user almost one week issue-free is not recorded as report in positive row, only their prediction of 7.1 magnitude appears in policy row.",
+      "proposedRepair": "Kernel7.0.0|separate user reports almost one week fine; predicts 7.1 larger change|individual report/forecast|34690"
+    },
+    {
+      "category": "material omission",
+      "severity": "material",
+      "rowOrdinal": 23,
+      "pointers": [
+        34672,
+        34673,
+        34674,
+        34675
+      ],
+      "targetIds": [
+        "R8033"
+      ],
+      "explanation": "Possible resume fix is scoped to KDE Plasma with Plasma Login Manager. Ledger preserves distro/DE but omits login manager and the precise lock/screen-sleep condition. Relevant to reproducing the reported regression.",
+      "proposedRepair": "CachyOS KDE/Plasma Login Manager AMD7900XTX Sony A95L|possible fix screen fails to wake after auto-lock/screen sleep ~1h; VRR PCON DP→HDMI flicker persists, minor improvement at stable FPS/above refresh|uncertain firsthand|34672-34675"
+    },
+    {
+      "category": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 28,
+      "pointers": [
+        33447,
+        33448,
+        33449
+      ],
+      "targetIds": [
+        "R7719"
+      ],
+      "explanation": "Ledger says Ubuntu rated best, which can read as general distribution recommendation. Source specifically praises Ubuntu release-upgrade process relative to others, Mint similar/okay.",
+      "proposedRepair": "Release upgrade process|commenter rates Ubuntu ahead of nearly all known distros specifically for upgrades; Mint similar/okay|opinion, not general distro ranking|33447-33449"
+    },
+    {
+      "category": "material omission",
+      "severity": "material",
+      "rowOrdinal": 29,
+      "pointers": [
+        29816,
+        29817,
+        29818,
+        29819,
+        29820,
+        29821
+      ],
+      "targetIds": [
+        "R6801"
+      ],
+      "explanation": "The reporter explicitly accepts firewall as possible mitigation but personally refuses risk and recommends VM or separate work network. Ledger mentions firewall in opposing row only; that can blur differing risk thresholds.",
+      "proposedRepair": "Corporate VPN|unmanaged peers raise malware risk per commenter; firewall may mitigate but reporter would not rely on it; VM if sufficient specs, work-only machine network-segregated; partition ransomware access uncertain|advice/risk opinion|29816-29822"
+    },
+    {
+      "category": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 30,
+      "pointers": [
+        29826,
+        29827,
+        29828,
+        29829,
+        29831,
+        29832,
+        29833
+      ],
+      "targetIds": [
+        "R6804",
+        "R6805"
+      ],
+      "explanation": "Two different commenters' claims about standard practice, visibility, all-traffic routing and privacy are combined; no assurance that visibility is limited to exposed services. Keep assertions separately attributed.",
+      "proposedRepair": "VPN|one commenter considers remote access normal absent logging/unrelated software and asserts visibility limited to listening services; other says uncompromised VPN routes all traffic, no issue if no exposed services and disconnect before private tasks|unverified claims, routing depends configuration|29826-29833"
+    },
+    {
+      "category": "unsupported claim",
+      "severity": "minor",
+      "rowOrdinal": 32,
+      "pointers": [
+        29859,
+        29860,
+        29861,
+        29862,
+        29863,
+        29869,
+        29870,
+        29871
+      ],
+      "targetIds": [
+        "R6807"
+      ],
+      "explanation": "The source's Ventoy virus and old-version safety claims are unsupported allegations; ledger qualifies them but 'clean copy' should be explicitly attributed and not used as a safe version recommendation. ClamAV PUA settings are historical.",
+      "proposedRepair": "Ventoy1.0.30|commenter alleges malicious behavior and calls1.0.22 clean; no verification, do not recommend older version on that basis; ClamAV PUA opt-in claimed|dated allegations/advice|29859-29871"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Three exclusions reviewed, no material false exclusion established. Media index has no P047 entries; linked PDF, repositories and webpages not inspected.",
+    "Prior conversation context records earlier retrieval/revalidation of P047 by this assistant, with candidate created concurrently by another worker; this fresh full-source review is not blind to prior exposure. No claim of independent authorship of original candidate.",
+    "No adjudicated atomic gold set; no precision/recall estimate or production acceptance."
+  ],
+  "elapsedMs": 72632,
+  "origin": "A06; full frozen source/ledger comparison; global part-06 SHA verified; prior exposure disclosed"
+}
