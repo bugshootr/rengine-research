@@ -1,0 +1,477 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P033",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "e711a167599aeb2a49d33384691851abfa4bfd05",
+  "sourceBlobSha": "e3043b7affc05ee0379c68e355a8c6cbb6b56b96",
+  "auditBlobSha": "679ab62ec107e5520545eb5262014b67fc755e65",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R7225",
+    "R7226",
+    "R7227",
+    "R7228",
+    "R7229",
+    "R7230",
+    "R7231",
+    "R7232",
+    "R7233",
+    "R7234",
+    "R7235",
+    "R7236",
+    "R7237",
+    "R7238",
+    "R7239",
+    "R7240",
+    "R7241",
+    "R7242",
+    "R7243",
+    "R7244",
+    "R7245",
+    "R7246",
+    "R7247",
+    "R7248",
+    "R7249",
+    "R7269",
+    "R7270",
+    "R7271",
+    "R7272",
+    "R7273",
+    "R7274",
+    "R7385",
+    "R7386",
+    "R7387",
+    "R7388",
+    "R7475",
+    "R7422",
+    "R7423",
+    "R7424",
+    "R7425",
+    "R7497",
+    "R7498",
+    "R7499",
+    "R7470",
+    "R7471",
+    "R7518",
+    "R7519",
+    "R7520",
+    "R7521",
+    "R7522",
+    "R7523",
+    "R7524",
+    "R7525",
+    "R7526",
+    "R7527",
+    "R7528",
+    "R7529",
+    "R7530",
+    "R7531",
+    "R7532",
+    "R7533",
+    "R7534",
+    "R7535",
+    "R7536",
+    "R7537",
+    "R7476",
+    "R7477",
+    "R7478",
+    "R7479",
+    "R7548",
+    "R7480",
+    "R7481",
+    "R7554",
+    "R7482",
+    "R7483",
+    "R7484",
+    "R7296",
+    "R7297",
+    "R7298",
+    "R7299",
+    "R7300",
+    "R7301",
+    "R7302",
+    "R7303",
+    "R7304",
+    "R7305",
+    "R7306",
+    "R7307",
+    "R7308",
+    "R7309",
+    "R7310",
+    "R7311",
+    "R7312",
+    "R7313",
+    "R7314",
+    "R7315",
+    "R7316",
+    "R7317",
+    "R7318",
+    "R7319",
+    "R7320",
+    "R7426",
+    "R7427",
+    "R7428",
+    "R7429",
+    "R7430",
+    "R7431",
+    "R7488"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 35,
+    "uniqueEvidence": 416,
+    "coveredTargets": 100,
+    "excludedTargets": 8,
+    "totalTargets": 108,
+    "contextCount": 0
+  },
+  "ledger": "# Dock compatibility July2025\nLenovo selection|Win11 laptop replacing aging Linux/Win10 dualboot desktop, Lenovo shortlist all Windows/macOS compatible but only weakest Linux-labelled; TB3/4 supported, travel/budget limits, existing Dell26in monitor, light graphics, Intel chosen over AMD on perceived Linux support|OP requirements, exact laptop/dock models unspecified|31516-31529,31556-31567\nDisplayLink vs DP|USB graphics adapter needs kernel/out-of-tree driver not OOTB per replies; commenter hypothesizes DisplayLink explains absent Linux label and greater monitor count/resolution vs DP passthrough, shortlisted chipset unknown; DisplayLink distinct from DisplayPort; poor Linux/macOS experiences, vendor testing/support labels may not imply actual incompatibility if common hardware; no compatibility certification body and fast distro changes alleged, return policy advised|community claims, driver status disputed elsewhere|31530-31537,31539-31540,31551,31580-31586,31587,31592-31596,31632-31635\nLenovo40AS0090UK|Used dock HDMI failed OOTB Ubuntu AND Windows; support advised apt DisplayLink driver, no issues since; https://www.synaptics.com/products/displaylink-graphics/downloads/ubuntu |firsthand|31541-31545\nT14sG4/Pop|Dock dual monitors/lid closed not behaving like MacBook Pro, troubleshooting not worth time|firsthand unresolved|31546-31548\nDisplayLink AUR|evdi-git + displaylink packages successful older USB2/3 HDMI docks, workplace3 graphing displays; DisplayLink reportedly only USB display vendor with out-of-tree driver|report/claim|31549-31551\nCaldigit TS4|recommended if host USB4/TB3/4; MacBook work, USB4 ASUS personal and Pixel9 Pro; CachyOS works perfectly GNOME180Hz DP Alt Mode; OP too expensive for travel; separate tested TB docks and USB-C Gen4 dock successful|reports|31552-31559,31584-31585\nHP G5 vs alternatives|Tobenone Amazon dock multimonitor (count unspecified) take10+min cycling before connection; weeks distro (Debian/Ubuntu/Arch/independent/ChromeOS), DE (GNOME/KDE/Budgie/XFCE), BIOS/drivers Tiny11 Windows Update, DisplayLink GitHub attempts unsuccessful; Anker364 USB-C HDMI hub same behavior; HP G5 OOTB multimonitor, Fedora software center found drivers; Dell/Kensington/HP/Lenovo more likely compatible per threads|firsthand comparison and hearsay|31568-31577\nDP Alt Mode|Modern laptop USB-C DP Alt supports extra4K display claimed, commenter claims 30Hz with USB3 vs60Hz USB2-only frees lanes; actual result depends on link rate/version/lane allocation; monitor integrated USB hub/GbE/audio/up to100W PD; generic USB-C PD+DP Alt docks no special drivers, HDMI conversion passive/active unknown but all bought worked, direct USB-C monitor or DP output; MST daisy chain theoretically possible untested, monitor count/resolution depends GPU DP version; different USB-C ports/sides may have different performance/wiring, TB untested by commenter|advice, bandwidth/version dependent|31588-31591,31604-31605,31612-31628\nEthernet|Avoid common problematic USB1GbE chipset per user (especially macOS sometimes below WiFi after initial good speed); 2.5GbE even on1Gb network recommended, Linux line speed achieved|individual report, chipset unidentified|31606-31611\nWork dock|Approved DisplayLink4-output standard returned, cheaper Dell non-DisplayLink works Linux plug-and-play; IT knew issues but legacy approved list|report|31597-31603\nThinkPad docks|40AH0135 with49in 1440x5120 (as written) DP Fedora, previously SUSE Leap all working; Lenovo Gen2 tested PopOS/Arch/NixOS; separate underside mechanical connector ThinkPads also at least one supports USB3; USB-C Dock Gen2 works Win/macOS/Linux https://support.lenovo.com/us/en/solutions/acc500106-thinkpad-usb-c-dock-gen-2-overview-and-service-parts ; TB/DisplayLink variable per dock|separate reports|31631-31642\nLenovo40AY0090UK|DisplayLink on Slackware/Debian works after setup; frequent kernel upgrades require uninstall/reinstall, install with dock unplugged; https://www.lenovo.com/gb/en/p/accessories-and-software/docking/docking-usb-docks/40ay0090uk |individual report|31643-31645\n# DisplayLink September2025\nTargus DOCK570USZ|OP new PC Linux Mint/x64 desired, manual only Ubuntu14.04.x/16.04 LTS x86, DisplayLink; old tested platform not necessarily limit, 2016 Linux drivers built in-house per replies; newer distro likely works but install drivers, Ubuntu easy vs others more hassle|OP question, untested for exact Targus https://www.amazon.com/Targus-Universal-Docking-Delivery-DOCK570USZ/dp/B07YHYWN1X/ |31758-31769,31781\nPlugable UD-3900|Ubuntu-based incl Mint works following Synaptics Ubuntu driver instructions https://www.synaptics.com/products/displaylink-graphics/downloads/ubuntu; Fedora/Arch methods reported but Arch dock untested; second HDMI with Huion tablet behaves oddly Linux vs Windows fine, standard monitor expected okay; https://plugable.com/products/ud-3900/ |individual report|31770-31775\nDL6000 firmware|Self-described firmware developer perceives ecosystem barely surviving; says drivers all upstreamed AFAIK (contradicts out-of-tree reports), firmware no longer updated, Linux less attention than Windows host software, test problems mainly borderline out-of-spec monitors|attributed uncertain claim|31776-31780\n# Universal docks 2019–2025\nLenovo40AA0045US|2019 OP wants RTX20-series dual laptop setup; other user no dock issues unspecified; Lenovo ThinkPad USB3 Basic DisplayLink dock lasted~6y, driver problems, alleges vendor reluctance to disclose proprietary details, community-driven reverse-engineered firmware effort https://github.com/displaylink-rpm/displaylink-rpm only solution that worked for reporter, kept working Ubuntu16.04 onward then Fedora27→30 kernel5.1.9; no IOMMU/PCI passthrough alongside DisplayLink claimed, desired >2 external monitors, $130 experiment too costly, Plugable untested personally, UD-3900 also DisplayLink; another asks alternative due poor drivers|dated individual reports, missing parent scope|32142-32147,32149-32161,32484-32487\nThinkPad T480 DK1523|2022 Lenovo ThinkPad USB3 Ultra dock classic USB3 needs DisplayLink chipset driver, commenter unsure Linux compatibility, says Lenovo driver absent, recommends DisplayLink website; USB-C native video alternative sought; Debian/Ubuntu https://github.com/AdnanHodzic/displaylink-debian ; separate NixOS X11 works, Arch Wayland fails evdi/displaylink incompatible update despite pinning good versions, high CPU overhead, prefers Alt Mode|reports/advice, no T480 exact alternative specified|32279-32294\nMint j5 Create|Nov2025 triple-monitor dock firmware/driver troubles, wants≥2 monitors+speaker line; USB-C Alt Mode no driver but host support mandatory, multi-output may cost more; DisplayLink USB-A/C driver-dependent, kernel/driver matching, CPU/compression overhead|OP and reply|32542-32549\nHP ProBook6570b|2015 i3-3120M2.50GHz×4 Ivybridge Mobile wants HP90W dock dual24in 1980x1200 (as written), GPU load/driver concerns|OP question; answer missing, no verified compatibility|32464-32468\n# Enterprise dock reliability October2024\nDaisy-chain/hub displays|USB-C daisy-chain monitors suggested, one cable works in observed orgs; USB-C hub monitors (Dell decent4K) not much more expensive than docks; Dell U27xxDE dock monitors trouble-free|reports, OS unspecified|32608-32611,32632-32633,32649-32650\nReliability/cost|Team~120 docks barely issues; USB-C era criticized, budget docks worse; enterprise ~$300 units years no issues vs ~$100 generic experiment ended quickly (failure details unspecified); another generic Amazon ports-needed docks no problems WITHOUT charging via dock; Lenovo$349.99 near-zero issues|distinct reports, OS unspecified, no pooled rate|32612-32621,32635-32636,32641\nDell|All Dell WD19/WD22 no dock problems except3 USB ports/no audio jack; many USB-C laptop port faults, wear from repeated plugging/pull suspected, xx40+ two USB-C failover; WD19TBS/TB newer and remaining D6000 work; separate~200 WD19 one problem every2w|individual fleet reports, OS unspecified|32622-32625,32629-32631,32648\nMechanical vs USB|Old Latitude D mechanical underside docks stable, some lasted12+y before WD; ~10k ThinkPads underside docks nearly no issue; USB display/NIC drivers, chipset/root hub/connection/firmware additional failure points, network drops; old cross-brand mechanical docks zero issues for another, HP G5 new ProBook often needs drivers/updates to recognize; USB-C convenience vs reliability criticized|reports/opinions, OS unspecified|32637-32640,32642-32647,32651-32656\nLenovo fleet|4–5 dock types since2016,95% dock issues dual monitors lose1/both and fail reconnect, unplug/replug monitor cables individually usually fixes; remaining5% broken USB-C cable or outdated firmware|one fleet distribution, not population rate|32657-32660\n# USB-C/TB docks 2016\nTesting|OP USB-C/TB3 dual1920x1200 question; request lspci -nn/-v, lsusb -t/-v, xrandr/--verbose via terminal/live Ubuntu USB https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows and paste site http://paste.openstack.org/ ; TB dock expected delivery, Dell non-TB unboxed pending Ubuntu test, no results from either; multi-DP TB possible vs USB graphics adapter needing drivers|dated questions/proposals|32488-32506,32680\nDell DA100/DA200|if DA100, commenter claims DisplayLink works with quirks, network/USB fine; DA200 USB-C works on Fedora23 mainline4.5.0-0.rc2.git2.2.fc24.x86_64 if plugged at boot or during sleep, otherwise network interface absent/USB flaky; logs http://pastebin.com/yUd14HFb ; TB15 desired not tested|conditional DA100 claim vs firsthand DA200 report|32507-32511,32697-32700\nTrackpad|X detects two trackpads, synaptics drivers neither, tap-to-click wanted; other initially only lower L/R physical click Linux vs Windows tap, enabled GNOME3.20 Fedora24 tap-to-click works|separate reports, no model stated|32512-32516\n# Printer assignment via dock February2024\nWindows GPO goal|OP network printer auto-add when laptop docks without USB printer cable, tried dock MAC→IP reservation/preferences, dock MAC and attached Ethernet MAC; topology unclear; hotdesk/local printer inferred, direct Ethernet may same purpose; group policy device/VM with filtering rather than assign IP/MAC directly|OP + clarification/discussion, no tested resolution|31870-31878,31881-31882,31886-31895,31907-31909,31957-31959,31962-31964\nTargeting|Group Policy Preferences item-level targeting/WMI Device Manager hardware query specific dock https://learn.microsoft.com/en-us/windows/win32/wmisdk/wmi-tasks--computer-hardware ; dedicated switch port VLAN tiny DHCP scope/IP range targeting, office IP location or MAC range (avoid reservation), group membership; subnet/AD site per dock suggested sarcastically; Dell service tag retrievable, MAC passthrough may prevent WMI dock identification by MAC, PowerShell suggested|proposals, no validated implementation|31883-31885,31896-31906,31909,31920-31923\nPrinter driver preload|Null printer share hidden GPO push preloads target driver, Windows detects USB device on docking; simultaneous network+USB support questioned; commenter assumes USB-only printer but OP says network printer, GPO/script reliability disputed; USB install script proposed untested|conditional suggestions, topology mismatch|31910-31919,31956\nIntune/location workflow|CSV printer names/ports/IP ranges/SNMP settings (source says SMNP) in BLOB; Win32 app packages preinstall drivers via PNPUTIL (name uncertain); logon scheduled task fetch fresh CSV, match device LAN/IP install named printer; user-context task set default at logon/network up-down changes after suspend/site travel; early rollout works, PowerShell window not hidden via wscript, remediation considered; Universal Print per-page cost objection; lead https://www.reddit.com/r/Intune/comments/uz1qac/deploy_printer_network_location_based/iab8ycs/ |individual early deployment, scripts not supplied|31924-31943\nAlternatives|Print server access control/hold job until physical printer login; dock-as-print-server interpretation deemed impossible; USB print server https://www.monoprice.com/product?p_id=5342 or WiFi/Ethernet printer preferred; existing network printer GPO independent of dock, static printer IP/shared Windows queue and domain logon script for OU|advice, no OP resolution|31944-31946,31949-31955,31957-31961\n# HP ZBook G4 Thunderbolt G2 October2023\nArch setup|Intel iGPU+NVIDIA, Arch6.5.5 NVIDIA535.113 KDE5 X.Org1.21.1.8; hybrid lid open internal only, lid closed no image; discrete-only lid open mirrors all3, closed mirrors both external, xrandr only None-1 1920x1080@60 current, min320x200 max4096x4096; formerly external visible xrandr, POST/GRUB visible; enabled NVIDIA later eDP-1 1920x1080+0+0 381x214mm and DP-1-0.1 1920x1080+1920+0 509x286mm detected but monitor no signal|OP troubleshooting report|32295-32315\nFirmware diagnosis|Dock firmware updated, DP Hub driver absent or version0.0.0.0; Windows no positive result, second display connect freezes image until disconnected in Windows/Arch comparison (exact OS assignment unclear), hybrid/discrete neither fixes, Linux updated firmware test pending, Windows installer bootloader overwrite concern; EDID/dock video split suspected, update dock firmware/laptop BIOS/EFI usually Windows images, sleep/xrandr settings suggested; no spare Windows disk, combined power+USB-C cable; OP asks dock firmware update via VM; reply addresses host BIOS access only, dock updater feasibility unresolved, OP routinely updates BIOS|OP and advice, no confirmed fix|32316-32331,32522-32523\nDock resources|r/linuxhardware suggested in 2019 and 2025 threads|unread community lead, no compatibility result|32148,32550\n# UNLINKED\nR7227|Thanks only.\nR7237|Thanks only.\nR7243|Thanks only.\nR7471|Thanks for missing parent, no recoverable result.\nR7525|Printer comparison and warehouse label jam anecdote unrelated to dock compatibility.\nR7528|Label printer joke, no dock information.\nR7297|ChatGPT print-server joke, no technical finding.\nR7314|Request for additional context without specific information.",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 2,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        31530,
+        31531,
+        31532,
+        31533,
+        31534,
+        31535,
+        31536,
+        31537
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 6,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        31552,
+        31553,
+        31554,
+        31555
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 7,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        31568,
+        31569,
+        31570,
+        31571,
+        31572,
+        31573,
+        31574,
+        31575
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 8,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        31588,
+        31589,
+        31619,
+        31620,
+        31623,
+        31624,
+        31625,
+        31626
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 14,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        31770,
+        31771,
+        31772,
+        31773,
+        31774,
+        31775
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 15,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        31776,
+        31777,
+        31778,
+        31779,
+        31780
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 16,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        32149,
+        32150,
+        32151,
+        32152,
+        32153,
+        32154,
+        32155,
+        32156,
+        32157,
+        32158,
+        32159,
+        32160,
+        32161
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 17,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        32286,
+        32287,
+        32288,
+        32289
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 21,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        32619,
+        32620,
+        32621
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 10,
+      "originalRow": 26,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        32697,
+        32698,
+        32699,
+        32700,
+        32507,
+        32508,
+        32509,
+        32510,
+        32511
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 11,
+      "originalRow": 34,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        32316,
+        32317,
+        32318,
+        32319,
+        32320,
+        32321,
+        32322
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 12,
+      "originalRow": 34,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        32324,
+        32325,
+        32326,
+        32327,
+        32328,
+        32329,
+        32330,
+        32331
+      ],
+      "justification": "Verified cited source and retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 13,
+      "originalRow": null,
+      "operation": "restore_exclusions_R7387_R7499",
+      "decision": "applied",
+      "pointers": [
+        32148,
+        32550
+      ],
+      "justification": "Both referrals verified and grouped as source leads, not technical evidence."
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    },
+    {
+      "original": 21,
+      "corrected": 21
+    },
+    {
+      "original": 22,
+      "corrected": 22
+    },
+    {
+      "original": 23,
+      "corrected": 23
+    },
+    {
+      "original": 24,
+      "corrected": 24
+    },
+    {
+      "original": 25,
+      "corrected": 25
+    },
+    {
+      "original": 26,
+      "corrected": 26
+    },
+    {
+      "original": 27,
+      "corrected": 27
+    },
+    {
+      "original": 28,
+      "corrected": 28
+    },
+    {
+      "original": 29,
+      "corrected": 29
+    },
+    {
+      "original": 30,
+      "corrected": 30
+    },
+    {
+      "original": 31,
+      "corrected": 31
+    },
+    {
+      "original": 32,
+      "corrected": 32
+    },
+    {
+      "original": 33,
+      "corrected": 33
+    },
+    {
+      "original": 34,
+      "corrected": 34
+    }
+  ],
+  "limitations": [
+    "Targeted source verification only. Original rows and pointers retained; two generic source leads restored. External resources not inspected; no production acceptance."
+  ],
+  "elapsedMs": 24263
+}
