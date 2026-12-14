@@ -1,0 +1,1507 @@
+{
+  "schema": "h03-recall-gold-v2",
+  "status": "frozen_first_pass_evaluator_only",
+  "rawExport": "exp/h03-raw-export-v1",
+  "optimizedExport": "exp/h03-optimized-export-v1",
+  "summary": {
+    "questions": 15,
+    "scoringUnits": 142,
+    "distinctRecordsReviewed": 209,
+    "sourceBlocks": 15,
+    "invalidReferenceIds": 0
+  },
+  "selection": "Five prior deterministic draft groups (73 records, 44 criteria) plus ten purposively selected raw source blocks for thematic diversity, technical detail, negative and contradictory outcomes. Some threads are split; only explicitly read blocks are scored.",
+  "scoring": "For each criterion: 1 if all material components and qualifiers are recovered accurately; 0.5 if materially partial without contradiction; 0 if absent, incorrect or contradicted. Score citation validity separately; allow alternative supporting R IDs after verifying source. Score unsupported extra assertions separately, do not penalize legitimate extra supported evidence. Report pooled micro recall, mean question macro recall, exact-only recall, and citation precision. These are sample-based targeted recall estimates, not exhaustive corpus recall. No report used.",
+  "limitations": [
+    "Not a statistically representative sample; purposive extension.",
+    "Author has seen earlier optimization artifacts; not independent second review; first-pass gold frozen before running A/B.",
+    "Raw references mechanically checked; no independent expert adjudication or verification of external facts.",
+    "Content of external assets excluded; claim status is what speakers reported.",
+    "Some criteria combine closely related factual components; partial score allowed."
+  ],
+  "groups": [
+    {
+      "questionId": "Q01",
+      "question": "În discuția din noiembrie 2024 despre jocurile preferate devenite incompatibile după migrarea la Linux, ce experiențe, mecanisme invocate, diferențe între utilizatori și soluții propuse apar? Distinge observațiile de ipoteze.",
+      "source": {
+        "root": "R4741",
+        "file": "topic-012.txt",
+        "lines": [
+          1206,
+          1337
+        ],
+        "sha": "259d61cb503d4b6ce142ab083e2c1f1bce3305f7",
+        "recordsReviewed": 21
+      },
+      "facts": [
+        {
+          "id": "G001",
+          "claim": "OP's favorite games worked initially after Linux migration but later became inaccessible after anti-cheat changes; considering a new Windows gaming PC reluctantly.",
+          "records": [
+            "R4741"
+          ],
+          "pointerExpression": "20823-20825",
+          "tags": [
+            "experience",
+            "temporal"
+          ]
+        },
+        {
+          "id": "G002",
+          "claim": "OP avoids unsupported games but misses playing with old gaming friends.",
+          "records": [
+            "R4743"
+          ],
+          "pointerExpression": "20829",
+          "tags": [
+            "experience",
+            "social"
+          ]
+        },
+        {
+          "id": "G003",
+          "claim": "Commenter attributes limitation to kernel-level anti-cheat and publisher/developer support decisions, proposes communicating demand and withholding purchases; claim/opinion rather than verified universal mechanism.",
+          "records": [
+            "R4747"
+          ],
+          "pointerExpression": "20835-20839",
+          "tags": [
+            "mechanism",
+            "opinion"
+          ]
+        },
+        {
+          "id": "G004",
+          "claim": "Another commenter says Valve already offers a solution and mandatory Proton support could cause publishers to leave Steam; hypothetical consequence.",
+          "records": [
+            "R4748"
+          ],
+          "pointerExpression": "20840-20842",
+          "tags": [
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G005",
+          "claim": "Helldivers reportedly works on Proton despite a commenter describing its anti-cheat as kernel-level; OP disputes Linux kernel-mode compatibility. Do not equate game working with Windows kernel driver running.",
+          "records": [
+            "R4752",
+            "R4753"
+          ],
+          "pointerExpression": "20847-20849",
+          "tags": [
+            "contradiction",
+            "experience"
+          ]
+        },
+        {
+          "id": "G006",
+          "claim": "One commenter distinguishes publisher-disabled compatibility from anti-cheat with no Proton path and reports only 2–5 of 200 games incompatible in their library; no population inference.",
+          "records": [
+            "R4754"
+          ],
+          "pointerExpression": "20850-20854",
+          "tags": [
+            "quantitative",
+            "scope"
+          ]
+        },
+        {
+          "id": "G007",
+          "claim": "A single-player-only user reports never being affected; another says impact depends on games played.",
+          "records": [
+            "R4759",
+            "R4760"
+          ],
+          "pointerExpression": "20864-20867",
+          "tags": [
+            "experience",
+            "scope"
+          ]
+        },
+        {
+          "id": "G008",
+          "claim": "A commenter says Valve's leverage is convincing publishers to enable Linux userspace anti-cheat and believes that support is losing ground; unverified assessment as of Nov 2024.",
+          "records": [
+            "R4761"
+          ],
+          "pointerExpression": "20868",
+          "tags": [
+            "opinion",
+            "temporal"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "Q02",
+      "question": "Ce rezultate și limitări privind autonomia laptopurilor sunt relatate în discuția cu comparațiile ThinkPad X280/X390? Recuperează cazurile concrete, configurațiile, cifrele, tipul utilizării și dezacordurile.",
+      "source": {
+        "root": "R3344",
+        "file": "topic-017.txt",
+        "lines": [
+          1613,
+          1724
+        ],
+        "sha": "cda9bd36e1736f3b8342fce18d4efdf89b3d2c25",
+        "recordsReviewed": 16
+      },
+      "facts": [
+        {
+          "id": "G009",
+          "claim": "ThinkPad X280/X390, both 8th-gen i7, respectively 16/32 GB RAM, dual-boot Fedora and Windows 11: Windows ThrottleStop balanced/power saver estimates 4–6 h; Fedora TLP balanced/power saver estimates 8–10 h.",
+          "records": [
+            "R3345"
+          ],
+          "pointerExpression": "16030-16034",
+          "tags": [
+            "quantitative",
+            "configuration"
+          ]
+        },
+        {
+          "id": "G010",
+          "claim": "Same user says estimates are fairly accurate for light browsing/email/docs, but actual runtime varies with usage.",
+          "records": [
+            "R3345"
+          ],
+          "pointerExpression": "16035-16038",
+          "tags": [
+            "qualifier"
+          ]
+        },
+        {
+          "id": "G011",
+          "claim": "Another commenter believes Windows power management is better but declines to quantify and suggests testing with powertop.",
+          "records": [
+            "R3347"
+          ],
+          "pointerExpression": "16040-16041",
+          "tags": [
+            "opinion"
+          ]
+        },
+        {
+          "id": "G012",
+          "claim": "A separate ThinkPad user noticed no meaningful difference across Windows, Mint and Fedora.",
+          "records": [
+            "R3348"
+          ],
+          "pointerExpression": "16042",
+          "tags": [
+            "counterexample",
+            "experience"
+          ]
+        },
+        {
+          "id": "G013",
+          "claim": "Modern-hardware hibernation issues reported as a concern; commenter uses automatic shutdown instead because cold boots seem faster; lower background activity proposed as efficiency explanation.",
+          "records": [
+            "R3350"
+          ],
+          "pointerExpression": "16053-16055",
+          "tags": [
+            "workaround",
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G014",
+          "claim": "Another user reports battery improvement with Linux but says power-saving configuration is needed.",
+          "records": [
+            "R3351"
+          ],
+          "pointerExpression": "16056-16058",
+          "tags": [
+            "experience",
+            "qualifier"
+          ]
+        },
+        {
+          "id": "G015",
+          "claim": "Acer user reports no noticeable difference moving from Windows to Mint.",
+          "records": [
+            "R3352"
+          ],
+          "pointerExpression": "16059",
+          "tags": [
+            "counterexample",
+            "experience"
+          ]
+        },
+        {
+          "id": "G016",
+          "claim": "Another user reports better battery life with Mint and Zorin than Windows 11.",
+          "records": [
+            "R3353"
+          ],
+          "pointerExpression": "16060",
+          "tags": [
+            "experience"
+          ]
+        },
+        {
+          "id": "G017",
+          "claim": "4050 GPU/32 GB laptop: Windows max around 1.5 h, Pop!_OS normal use up to 3 h.",
+          "records": [
+            "R3354"
+          ],
+          "pointerExpression": "16061-16064",
+          "tags": [
+            "quantitative",
+            "configuration"
+          ]
+        },
+        {
+          "id": "G018",
+          "claim": "Same Pop!_OS user has hibernation problem with fans continuing to spin.",
+          "records": [
+            "R3354"
+          ],
+          "pointerExpression": "16065",
+          "tags": [
+            "failure",
+            "qualifier"
+          ]
+        },
+        {
+          "id": "G019",
+          "claim": "Another X280 user reports significant battery improvement, depends on software used.",
+          "records": [
+            "R3355"
+          ],
+          "pointerExpression": "16066-16067",
+          "tags": [
+            "experience"
+          ]
+        },
+        {
+          "id": "G020",
+          "claim": "X1 Carbon Gen 6 at 61% battery health: Windows ~3 h versus Void 7–10 h idle/light browsing/terminal.",
+          "records": [
+            "R3356"
+          ],
+          "pointerExpression": "16069-16072",
+          "tags": [
+            "quantitative",
+            "configuration"
+          ]
+        },
+        {
+          "id": "G021",
+          "claim": "That Void setup required compiling software from source and TTY login instead of a login manager; user cautions that a normal desktop result depends on distro weight; Windows power management advantage is their opinion.",
+          "records": [
+            "R3356"
+          ],
+          "pointerExpression": "16068,16073-16075",
+          "tags": [
+            "qualifier",
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G022",
+          "claim": "Another commenter noticed no difference across laptops with initially poor battery life, suggests tuning may help but untested.",
+          "records": [
+            "R3357"
+          ],
+          "pointerExpression": "16076",
+          "tags": [
+            "counterexample",
+            "qualifier"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "Q03",
+      "question": "În discuția din noiembrie 2025 despre suportul Linux pentru jocuri multiplayer, ce explicații, exemple de jocuri, mecanisme și alternative sunt menționate? Precizează statutul dovezilor.",
+      "source": {
+        "root": "R4729",
+        "file": "topic-021.txt",
+        "lines": [
+          1241,
+          1323
+        ],
+        "sha": "9f500dca0ea70d4089837cec6f89559402f0113c",
+        "recordsReviewed": 12
+      },
+      "facts": [
+        {
+          "id": "G023",
+          "claim": "Publishers described as decision-makers; Valve can seek support and grow market share; consumer pressure proposed, not guaranteed.",
+          "records": [
+            "R4730",
+            "R4731",
+            "R4732",
+            "R4733"
+          ],
+          "pointerExpression": "20771-20775,20785-20791",
+          "tags": [
+            "opinion",
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G024",
+          "claim": "Apex Legends reported to have previously worked on SteamOS/Linux before a publisher decision removed support; dated Nov 2025 account, not present-day verified status.",
+          "records": [
+            "R4734"
+          ],
+          "pointerExpression": "20792-20799",
+          "tags": [
+            "temporal",
+            "experience"
+          ]
+        },
+        {
+          "id": "G025",
+          "claim": "Commenter cites 2% Steam users on Linux and proposes increased market share as pressure; figure unverified and dated.",
+          "records": [
+            "R4735"
+          ],
+          "pointerExpression": "20800-20804",
+          "tags": [
+            "quantitative",
+            "opinion"
+          ]
+        },
+        {
+          "id": "G026",
+          "claim": "Commenter describes Valve compatibility and publisher opt-in depending on anti-cheat version, points to Are We Anti-Cheat Yet list; characterization of denied games is their claim, link not inspected.",
+          "records": [
+            "R4736"
+          ],
+          "pointerExpression": "20805-20811",
+          "tags": [
+            "mechanism",
+            "unverified"
+          ]
+        },
+        {
+          "id": "G027",
+          "claim": "Server-side anti-cheat, Linux-only matchmaking and Valve server anti-cheat are proposed alternatives, not demonstrated fixes.",
+          "records": [
+            "R4736"
+          ],
+          "pointerExpression": "20812-20816",
+          "tags": [
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G028",
+          "claim": "Ubuntu user reports ARC Raiders and Helldivers launched without trouble, Battlefield would not open; most of their games worked.",
+          "records": [
+            "R4738"
+          ],
+          "pointerExpression": "20819",
+          "tags": [
+            "experience",
+            "configuration"
+          ]
+        },
+        {
+          "id": "G029",
+          "claim": "One commenter claims closed code prevents kernel hooks; reply notes proprietary Linux kernel modules exist but may require manual installation or distro packaging; competing technical assertions, not a confirmed anti-cheat solution.",
+          "records": [
+            "R4739",
+            "R4740"
+          ],
+          "pointerExpression": "20820-20821",
+          "tags": [
+            "contradiction",
+            "qualifier"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "Q04",
+      "question": "Ce dificultăți și opțiuni sunt descrise în discuția editorului video freelance care depinde de Premiere Pro și After Effects? Include experiențele hardware și incertitudinile tehnice.",
+      "source": {
+        "root": "R4963",
+        "file": "topic-031.txt",
+        "lines": [
+          1822,
+          1886
+        ],
+        "sha": "0090ed5501e254f48ed30d9ce51adc88aa5747fb",
+        "recordsReviewed": 9
+      },
+      "facts": [
+        {
+          "id": "G030",
+          "claim": "Freelance video/motion graphics editor requires Premiere Pro and After Effects often daily; 5060 Ti 16 GB compatibility concern is hearsay; wants migration partly due to Windows AI features.",
+          "records": [
+            "R4963",
+            "R4968",
+            "R4971"
+          ],
+          "pointerExpression": "21707-21709,21720,21732",
+          "tags": [
+            "configuration",
+            "scope"
+          ]
+        },
+        {
+          "id": "G031",
+          "claim": "Dual boot work/personal OS suggested, but OP objects that work would keep them on Windows most of the time and wants uncompromised Linux workflow.",
+          "records": [
+            "R4964",
+            "R4965"
+          ],
+          "pointerExpression": "21710,21712-21713",
+          "tags": [
+            "tradeoff"
+          ]
+        },
+        {
+          "id": "G032",
+          "claim": "5060 Ti said to work with performance regression and predicted improvement, without a test presented.",
+          "records": [
+            "R4964"
+          ],
+          "pointerExpression": "21711",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "id": "G033",
+          "claim": "DaVinci Resolve, Blender, Natron suggested; changing workflow/learning tools is a burden for freelancers; no equivalence established.",
+          "records": [
+            "R4967"
+          ],
+          "pointerExpression": "21716-21719",
+          "tags": [
+            "advice",
+            "qualifier"
+          ]
+        },
+        {
+          "id": "G034",
+          "claim": "A remembered Adobe-on-Linux video is secondhand and vague; substantial effort reported, exact software/date unconfirmed.",
+          "records": [
+            "R4969"
+          ],
+          "pointerExpression": "21722-21723",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "id": "G035",
+          "claim": "Wine Staging 11.1 news linked but After Effects functionality explicitly uncertain; link not inspected.",
+          "records": [
+            "R4970"
+          ],
+          "pointerExpression": "21724-21725",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "id": "G036",
+          "claim": "Another user reports 4090 on Fedora KDE for over two years, conditional on correct setup; not evidence about the 5060 Ti.",
+          "records": [
+            "R4970"
+          ],
+          "pointerExpression": "21726-21728",
+          "tags": [
+            "experience",
+            "scope"
+          ]
+        },
+        {
+          "id": "G037",
+          "claim": "Vulkan descriptor extension/NVIDIA beta driver expected to address DX12 performance gap once VKD3D/Wine/Proton updates land, a prediction not a measured result.",
+          "records": [
+            "R4970"
+          ],
+          "pointerExpression": "21729-21731",
+          "tags": [
+            "hypothesis",
+            "temporal"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "Q05",
+      "question": "În discuția despre longevitatea hardware-ului după migrarea la Linux, ce argumente, experiențe și contraexemple sunt relatate? Distinge durata de viață fizică, utilitatea dispozitivului și cauzalitatea nedemonstrată.",
+      "source": {
+        "root": "R7741",
+        "file": "topic-034.txt",
+        "lines": [
+          220,
+          314
+        ],
+        "sha": "745fab2025f14c0c335a21072ebb6fb4eea4fe80",
+        "recordsReviewed": 15
+      },
+      "facts": [
+        {
+          "id": "G038",
+          "claim": "OP claims same game on NVIDIA may run around 5°C hotter on Linux and suspects less optimized drivers; has no AMD experience, no controlled measurement supplied.",
+          "records": [
+            "R7741"
+          ],
+          "pointerExpression": "33505-33508",
+          "tags": [
+            "quantitative",
+            "unverified"
+          ]
+        },
+        {
+          "id": "G039",
+          "claim": "OP questions SSD wear from frequent updates and potential hardware stress, explicitly has not deeply investigated SSD management; no causal evidence.",
+          "records": [
+            "R7741"
+          ],
+          "pointerExpression": "33509-33513",
+          "tags": [
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "G040",
+          "claim": "Reply distinguishes extending useful life of hardware unable to run modern Windows from extending its physical lifespan.",
+          "records": [
+            "R7742"
+          ],
+          "pointerExpression": "33514-33515",
+          "tags": [
+            "distinction"
+          ]
+        },
+        {
+          "id": "G041",
+          "claim": "One commenter claims benefit limited to old Win7-era 2 GB devices and suggests Win10 LTSC at 4 GB; another reports poor Q4OS performance and Arch installation problem attributed to Ethernet requirement even on 2 GB device; anecdotes/opinions, not universal requirements.",
+          "records": [
+            "R7743",
+            "R7745"
+          ],
+          "pointerExpression": "33516-33518,33522",
+          "tags": [
+            "counterexample",
+            "configuration"
+          ]
+        },
+        {
+          "id": "G042",
+          "claim": "Separate ThinkPad owner reports Arch Wiki power solutions failed, attributes to proprietary EC; fans minimum 3700 RPM regardless; Windows did not exhibit problem.",
+          "records": [
+            "R7746"
+          ],
+          "pointerExpression": "33523-33526",
+          "tags": [
+            "quantitative",
+            "failure"
+          ]
+        },
+        {
+          "id": "G043",
+          "claim": "Ubuntu user reports sudden battery drain after one week while watching online video, firmware/manufacturer end-of-life warning after reboot; following reinstall of Win11 and a couple charge/discharge cycles returned to normal, two-hour unplugged Zoom call. Causation/physical battery damage not established.",
+          "records": [
+            "R7751"
+          ],
+          "pointerExpression": "33533-33541",
+          "tags": [
+            "experience",
+            "temporal",
+            "causal-limit"
+          ]
+        },
+        {
+          "id": "G044",
+          "claim": "Claim that Linux requires 6 GB while Windows 11 requires 4 GB is unsupported/generalized, not a demonstrated Linux-wide requirement; reply raises software dependency bloat concern and links unread image.",
+          "records": [
+            "R7752",
+            "R7753"
+          ],
+          "pointerExpression": "33542-33545",
+          "tags": [
+            "unverified",
+            "scope"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "Q06",
+      "question": "Ce informații despre DAW-uri, pluginuri și hardware apar în discuția din aprilie 2026 a producătorului care folosește Cubase? Include evaluările alternative și experiența concretă de migrare.",
+      "source": {
+        "root": "R5952",
+        "file": "topic-013.txt",
+        "lines": [
+          867,
+          947
+        ],
+        "sha": "a02ae44aee3948cbfb413fba917443c2160476e0",
+        "recordsReviewed": 8
+      },
+      "facts": [
+        {
+          "id": "G045",
+          "records": [
+            "R5952"
+          ],
+          "claim": "OP, novice Linux, wants to leave Windows but has invested money/time in Cubase; asks about purchased plugins/synths and alternatives."
+        },
+        {
+          "id": "G046",
+          "records": [
+            "R5953"
+          ],
+          "claim": "Bitwig praised for flexible synths, built-in DSP, non-linear workflow comparable to Ableton and modulation considered better; subjective."
+        },
+        {
+          "id": "G047",
+          "records": [
+            "R5953"
+          ],
+          "claim": "Renoise recommended as tracker; Mixbus for Pro Tools-style UI and built-in DSP."
+        },
+        {
+          "id": "G048",
+          "records": [
+            "R5953"
+          ],
+          "claim": "Ardour affordable/FOSS, MIDI somewhat awkward, usable non-linear/comping tools, basic DSP, Lua macros."
+        },
+        {
+          "id": "G049",
+          "records": [
+            "R5953"
+          ],
+          "claim": "Reaper criticized for UI/routing, non-linear and comping limitations; scripting available. SunVox praised as free tracker/modular synth; LMMS/Qtractor considered hobby-level by this speaker."
+        },
+        {
+          "id": "G050",
+          "records": [
+            "R5953"
+          ],
+          "claim": "Plugin compatibility hit or miss; iLok DRM called no-go; yabridge/Carla may enable other plugins."
+        },
+        {
+          "id": "G051",
+          "records": [
+            "R5953"
+          ],
+          "claim": "LV2 and somewhat CLAP preferred in native ecosystem in speaker's view; VST/VST3 work in mature DAWs; LSP/x42 praised, Calf criticized."
+        },
+        {
+          "id": "G052",
+          "records": [
+            "R5953"
+          ],
+          "claim": "Speaker mainly uses built-in Bitwig devices, hardware synths and occasionally Renoise/Redux; limited basis for soft synth advice."
+        },
+        {
+          "id": "G053",
+          "records": [
+            "R5953"
+          ],
+          "claim": "Class-compliant hardware said to generally work, approximate 90% claim unverified."
+        },
+        {
+          "id": "G054",
+          "records": [
+            "R5955"
+          ],
+          "claim": "CachyOS migrant reports FL Studio launches under Wine but built-in plugins crash on loading around 70% of the time; third-party yabridge/Carla case-by-case; switched to Bitwig."
+        },
+        {
+          "id": "G055",
+          "records": [
+            "R5957"
+          ],
+          "claim": "OP objects to perceived Logic rental model due to money/time invested in software not owned; claim about model unverified."
+        }
+      ]
+    },
+    {
+      "questionId": "Q07",
+      "question": "Ce experiențe și rezerve apar în discuția din noiembrie 2026 despre suita Craft ca alternativă pentru MS Office și Adobe? Include exemplele de compatibilitate și stadiul proiectului.",
+      "source": {
+        "root": "R4855",
+        "file": "topic-038.txt",
+        "lines": [
+          287,
+          360
+        ],
+        "sha": "d591b2b69e8bb674785a8c1afa7a71cf543b2106",
+        "recordsReviewed": 13
+      },
+      "facts": [
+        {
+          "id": "G056",
+          "records": [
+            "R4855"
+          ],
+          "claim": "OP reports ArtCraft suite as no-cost OSS replacement for Adobe and Office, better cross-compatibility than LibreOffice in own experience, not affiliated."
+        },
+        {
+          "id": "G057",
+          "records": [
+            "R4856"
+          ],
+          "claim": "Hobbyist/basic user says free Linux-compatible alternative meets own needs but imperfect; no professional equivalence."
+        },
+        {
+          "id": "G058",
+          "records": [
+            "R4859",
+            "R4862"
+          ],
+          "claim": "Commenters caution WordCraft is alpha, early bugs from reviews and not ready for serious work; no external review independently checked."
+        },
+        {
+          "id": "G059",
+          "records": [
+            "R4864"
+          ],
+          "claim": "OP finds LibreOffice cumbersome for filtering, duplicate cells, highlighting and data transformations compared with Excel; admits UI preference may explain rather than missing features."
+        },
+        {
+          "id": "G060",
+          "records": [
+            "R4864"
+          ],
+          "claim": "DeckCraft judged close to PowerPoint and works well with PPTX in OP experience; LibreOffice presentation UI judged clunky."
+        },
+        {
+          "id": "G061",
+          "records": [
+            "R4865"
+          ],
+          "claim": "Customer files shown as corrupt in LibreOffice opened in GridCraft like Excel according to commenter."
+        },
+        {
+          "id": "G062",
+          "records": [
+            "R4866",
+            "R4867"
+          ],
+          "claim": "One commenter favors Craft compatibility despite early development; another recommends OnlyOffice + Stirling PDF until stable."
+        }
+      ]
+    },
+    {
+      "questionId": "Q08",
+      "question": "Ce opțiuni și compromisuri sunt prezentate în discuția arhitectului care are nevoie de AutoCAD și Revit? Include limitările profesionale, stocarea, virtualizarea și alternativele.",
+      "source": {
+        "root": "R5151",
+        "file": "topic-009.txt",
+        "lines": [
+          1382,
+          1517
+        ],
+        "sha": "66541ab3094f37cace51cc622046060d82421ea9",
+        "recordsReviewed": 22
+      },
+      "facts": [
+        {
+          "id": "G063",
+          "records": [
+            "R5151"
+          ],
+          "claim": "OP on Windows 10 Pro needs AutoCAD and Revit for architecture; Wine reliability concern from reading, not own test."
+        },
+        {
+          "id": "G064",
+          "records": [
+            "R5152",
+            "R5153"
+          ],
+          "claim": "Bottles Fusion360 installer and browser Onshape suggested; Onshape used for hobby 3D printing, possible public-file constraint/pay subscription; OP says insufficient for architecture."
+        },
+        {
+          "id": "G065",
+          "records": [
+            "R5155",
+            "R5156",
+            "R5157",
+            "R5158"
+          ],
+          "claim": "Dual boot proposed, separate SSD advised; OP has 75 GB free of 500 GB, commenters say insufficient for actual use; boot-record warning as advice."
+        },
+        {
+          "id": "G066",
+          "records": [
+            "R5159"
+          ],
+          "claim": "WinBoat/WinApps described as lacking GPU acceleration; KVM GPU acceleration considered possible but advanced; alternatives require relearning, suggested change workflow on Windows first."
+        },
+        {
+          "id": "G067",
+          "records": [
+            "R5161",
+            "R5162"
+          ],
+          "claim": "Infrequent Windows boots reported to trigger update lag, up to hour in past experience; Linux permits postponement, not universal measured result."
+        },
+        {
+          "id": "G068",
+          "records": [
+            "R5163"
+          ],
+          "claim": "Counterexample: commenter reports VMware VM graphics benchmarks ~80% bare metal, VirtualBox GPU virtualization buggy in own use; not a CAD-specific benchmark."
+        },
+        {
+          "id": "G069",
+          "records": [
+            "R5164",
+            "R5165"
+          ],
+          "claim": "Professional AutoCAD/SolidWorks claimed no acceptable native/compatibility path; VM, dual boot or separate computers proposed; speaker uses separate computers for two decades."
+        },
+        {
+          "id": "G070",
+          "records": [
+            "R5166"
+          ],
+          "claim": "Commenter attributes AutoCAD/Revit incompatibility to deliberate developer checks; allegation, not established technical fact."
+        },
+        {
+          "id": "G071",
+          "records": [
+            "R5167",
+            "R5168"
+          ],
+          "claim": "BricsCAD, Ares Commander, GstarCAD proposed for AutoCAD; Revit dual boot, SketchUp Wine, Open IFC Viewer for opening IFC; one prefers GstarCAD."
+        },
+        {
+          "id": "G072",
+          "records": [
+            "R5169"
+          ],
+          "claim": "Supported-platform and colleague interoperability concern; employer/developer support risks even in VM."
+        },
+        {
+          "id": "G073",
+          "records": [
+            "R5170",
+            "R5172"
+          ],
+          "claim": "Spanish commenter reports BricsCAD v25 better under Wine, Twinmotion/Lutris video lead, SketchUp Wine; no equivalent found for Revit/Archicad, BricsCAD BIM limited vs Revit; trying resource-heavy Revit KVM/tiny10, no success claimed."
+        },
+        {
+          "id": "G074",
+          "records": [
+            "R5171"
+          ],
+          "claim": "FreeCAD, LibreCAD, OpenSCAD and Blender design plugins suggested, not demonstrated professional substitutes."
+        }
+      ]
+    },
+    {
+      "questionId": "Q09",
+      "question": "Ce a întâmpinat utilizatorul care a migrat un HTPC la Fedora KDE în aprilie 2026? Recuperează configurația, problemele, soluțiile parțiale și observațiile despre distribuții.",
+      "source": {
+        "root": "R2705",
+        "file": "topic-023.txt",
+        "lines": [
+          1480,
+          1536
+        ],
+        "sha": "5cbaf75748889074564f55c54e39b4f3dfba01c7",
+        "recordsReviewed": 6
+      },
+      "facts": [
+        {
+          "id": "G075",
+          "records": [
+            "R2705"
+          ],
+          "claim": "HTPC i3-7350K 16GB, old Denon AV-400 via HDMI to Panasonic projector, ~11-year-old equipment; Windows 10 Kodi local/Plex remote worked; EOL security motivated switch."
+        },
+        {
+          "id": "G076",
+          "records": [
+            "R2705"
+          ],
+          "claim": "Installation straightforward; flickering text on moving windows, poor terminal text and flickering video objects in YouTube/VLC."
+        },
+        {
+          "id": "G077",
+          "records": [
+            "R2705"
+          ],
+          "claim": "Plex drive persistence and boot permissions required mount tables/fstab-like configuration with AI help."
+        },
+        {
+          "id": "G078",
+          "records": [
+            "R2705"
+          ],
+          "claim": "Receiver powered on and switched to AirPlay default, HDMI absent initially; AI help restored HDMI, disabling remote audio initially worked but power-on returned."
+        },
+        {
+          "id": "G079",
+          "records": [
+            "R2705"
+          ],
+          "claim": "7.1 option enabled and individual channel tests worked; DTS/DD via VLC still stereo despite switching tracks."
+        },
+        {
+          "id": "G080",
+          "records": [
+            "R2705"
+          ],
+          "claim": "RDP login succeeds but black screen/cursor visible, reboot sometimes helps; gave up on feature/plans alternative; uses RHEL at work but disappointed by desktop Fedora."
+        },
+        {
+          "id": "G081",
+          "records": [
+            "R2706",
+            "R2708",
+            "R2709",
+            "R2865"
+          ],
+          "claim": "RHEL developer licence/Alma suggested; release-cycle disagreement: six months vs skip one version annually, e.g. 42→44→46; docs linked but not independently read."
+        }
+      ]
+    },
+    {
+      "questionId": "Q10",
+      "question": "Ce rezultate pe termen lung, probleme tehnice și soluții sunt relatate în experiența de un an cu Arch și KDE din ianuarie 2026? Include cifrele, configurațiile și cauzele rămase neconfirmate.",
+      "source": {
+        "root": "R1055",
+        "file": "topic-001.txt",
+        "lines": [
+          475,
+          657
+        ],
+        "sha": "91ac58482a52064230b98af14b201e55c36f29f3",
+        "recordsReviewed": 18
+      },
+      "facts": [
+        {
+          "id": "G082",
+          "records": [
+            "R1055"
+          ],
+          "claim": "Switched from Windows 10 EOL after Steam Deck/SteamOS experience; Arch KDE AMD GPU; after one year mostly gaming, OS faded into background, no insurmountable issue or wish to return."
+        },
+        {
+          "id": "G083",
+          "records": [
+            "R1055"
+          ],
+          "claim": "Steam largely painless for own library because anti-cheat-blocked games not of interest."
+        },
+        {
+          "id": "G084",
+          "records": [
+            "R1055",
+            "R1058"
+          ],
+          "claim": "Battle.net/Ubisoft via Lutris; updates broke launchers, runner changes Proton-GE/Wine fixed, defaults later worked; non-Steam install via Steam worked except in-game shop."
+        },
+        {
+          "id": "G085",
+          "records": [
+            "R1059"
+          ],
+          "claim": "Other user mounted Blizzard folder as drive W: in prefix for in-game shop, may no longer be necessary."
+        },
+        {
+          "id": "G086",
+          "records": [
+            "R1055"
+          ],
+          "claim": "Logitech G502 HERO DPI unexpectedly reverted low; libratbag/ratbagctl changes sometimes shown but not applied; deleting profiles/default DPI tweaks helped; issue stopped after WoW, cause unknown."
+        },
+        {
+          "id": "G087",
+          "records": [
+            "R1055",
+            "R1255"
+          ],
+          "claim": "WoW GPU crash froze screens, restarted KDE closing apps; restart of game had graphical glitches/low FPS; full system reboot fixed, roughly every 1–2 weeks; occurred in raids/M+ too; ceased after quitting WoW."
+        },
+        {
+          "id": "G088",
+          "records": [
+            "R1057",
+            "R1059"
+          ],
+          "claim": "Different user reports underclock/voltage seemed to help temporarily; crashes high FPS solo/open world, not raids/M+; umu-launcher newer Mesa than Faugus Flatpak."
+        },
+        {
+          "id": "G089",
+          "records": [
+            "R1055"
+          ],
+          "claim": "KDE plasmashell crash loop eventually survived reboots; deleting config/cache resolved, desktop reconfiguration re-triggered; kept floating taskbar, no crashes for months; precise cause unknown."
+        },
+        {
+          "id": "G090",
+          "records": [
+            "R1055"
+          ],
+          "claim": "USB descriptor read/64 error -110 about five times; boot <20s to ~2min, normal afterwards; suspected motherboard USB2 hub, not diagnosed; stopped for months but could recur."
+        },
+        {
+          "id": "G091",
+          "records": [
+            "R1060",
+            "R1061",
+            "R1067"
+          ],
+          "claim": "Another user reports unplug PC/drain capacitors a few minutes helps internal hub; OP uncertain it worked; third user's issue after extension hubs, unplug mic before boot resolves."
+        },
+        {
+          "id": "G092",
+          "records": [
+            "R1055"
+          ],
+          "claim": "Initial RGB GPU driver added in kernel 6.15 or 6.16 (uncertain); motherboard I/O chip supported fans; found Wayland global-shortcut workaround but did not fully fix."
+        },
+        {
+          "id": "G093",
+          "records": [
+            "R1062"
+          ],
+          "claim": "Solaar suggested for G502, not tried in thread."
+        },
+        {
+          "id": "G094",
+          "records": [
+            "R1055"
+          ],
+          "claim": "Positive overall with willingness to troubleshoot; Valve gaming investment important to speaker; no universal guarantee."
+        }
+      ]
+    },
+    {
+      "questionId": "Q11",
+      "question": "Ce argumente și contraargumente apar în discuția din aprilie 2023 despre riscul ca o distribuție Linux să fie abandonată? Include exemplele de guvernanță și consecințele pentru utilizatori.",
+      "source": {
+        "root": "R8226",
+        "file": "topic-035.txt",
+        "lines": [
+          302,
+          398
+        ],
+        "sha": "55b524f65657512159484ec1281948ec5cbcb928",
+        "recordsReviewed": 13
+      },
+      "facts": [
+        {
+          "id": "G095",
+          "records": [
+            "R8226"
+          ],
+          "claim": "OP on Arch worries distro could disappear abruptly unlike Windows, cites Solus; concern about continuity not crash frequency."
+        },
+        {
+          "id": "G096",
+          "records": [
+            "R8227",
+            "R8230"
+          ],
+          "claim": "Large long-lived distros preferred for company support (Debian/Fedora in commenter's description), active community (Arch), finances and support resources; two-decade Ubuntu user cites hardware/security/docs; opinions, not survival guarantees."
+        },
+        {
+          "id": "G097",
+          "records": [
+            "R8228"
+          ],
+          "claim": "Debian regarded long-term stable base of Ubuntu family, Mint/Pop; one-person distro burnout risk cited, recommends team; MX favorite subjective."
+        },
+        {
+          "id": "G098",
+          "records": [
+            "R8231"
+          ],
+          "claim": "Solus outage attributed to concentrated control and no infrastructure/release access safeguards when lead unable to maintain; commenter reports recovery."
+        },
+        {
+          "id": "G099",
+          "records": [
+            "R8229",
+            "R8231"
+          ],
+          "claim": "Age/longevity rule proposed, 10+ years cited and Debian since Aug 1993; predictive heuristic not proof."
+        },
+        {
+          "id": "G100",
+          "records": [
+            "R8232"
+          ],
+          "claim": "Mint user since Vista 12+ years, about five Windows versions EOL during that time; expects to move distros with /home intact if necessary."
+        },
+        {
+          "id": "G101",
+          "records": [
+            "R8233",
+            "R8234"
+          ],
+          "claim": "Unsupported distro does not stop opening next day; copy files/configs and migrate."
+        },
+        {
+          "id": "G102",
+          "records": [
+            "R8238"
+          ],
+          "claim": "Counterargument: fears GNU/Linux fragmentation after key leaders retire/die; speculative, not demonstrated."
+        }
+      ]
+    },
+    {
+      "questionId": "Q12",
+      "question": "Ce experiențe concrete și criterii de selecție sunt menționate pentru cititoarele USB de amprentă într-un desktop Linux, în discuția din iunie 2026?",
+      "source": {
+        "root": "R7108",
+        "file": "topic-032.txt",
+        "lines": [
+          1372,
+          1441
+        ],
+        "sha": "1845d9b70bad9b8a5dfaa42aab237d293c911d5f",
+        "recordsReviewed": 11
+      },
+      "facts": [
+        {
+          "id": "G103",
+          "records": [
+            "R7108",
+            "R7109"
+          ],
+          "claim": "OP already knows distro supports fingerprint auth; question is reader choice; drivers and authentication libraries more important than distro."
+        },
+        {
+          "id": "G104",
+          "records": [
+            "R7111"
+          ],
+          "claim": "Hardware and DE matter per commenter; cheaper readers failed; linked ThinkPenguin TPE-F4500 worked out of box on Fedora 44 and Ubuntu 26.04, based on linked product identifier and report."
+        },
+        {
+          "id": "G105",
+          "records": [
+            "R7112"
+          ],
+          "claim": "Another buyer of HID reader prefers capacitive readers for consistency/appearance; not universal."
+        },
+        {
+          "id": "G106",
+          "records": [
+            "R7113"
+          ],
+          "claim": "Unknown external reader worked but speaker found no speed advantage over typing password."
+        },
+        {
+          "id": "G107",
+          "records": [
+            "R7115",
+            "R7162"
+          ],
+          "claim": "OP notes outdated-looking Linux websites make it difficult to judge currency of information."
+        }
+      ]
+    },
+    {
+      "questionId": "Q13",
+      "question": "Ce motive și configurații concrete sunt relatate în discuția din ianuarie 2023 despre revenirea la Windows după un an și jumătate de Linux? Include experiențele diferite ale participanților și compromisurile de utilizare mixtă.",
+      "source": {
+        "root": "R2224",
+        "file": "topic-003.txt",
+        "lines": [
+          411,
+          690
+        ],
+        "sha": "290e647b3bee8ca6c3252afac1581827fb992f29",
+        "recordsReviewed": 23
+      },
+      "facts": [
+        {
+          "id": "G108",
+          "records": [
+            "R2224"
+          ],
+          "claim": "OP mainly used minimal/DIY Arch, Artix, Void and many DE/WMs; dependency and update breakage; returned after 1.5 years."
+        },
+        {
+          "id": "G109",
+          "records": [
+            "R2224"
+          ],
+          "claim": "Windows updates and software installation easier than expected despite missing unified package manager; reboot required but not forced in own experience."
+        },
+        {
+          "id": "G110",
+          "records": [
+            "R2224"
+          ],
+          "claim": "RAZER headset 7.1 restored, Logitech G Hub available; no OpenRGB or compiling libratbag/Piper for mouse SVG."
+        },
+        {
+          "id": "G111",
+          "records": [
+            "R2224"
+          ],
+          "claim": "Roblox via Wine/Grapejuice required leaving BSPWM for XFCE-like DE and closing background apps due FPS; Windows worked with browser, Spotify, Discord call; dated 2023."
+        },
+        {
+          "id": "G112",
+          "records": [
+            "R2225"
+          ],
+          "claim": "Hardware video decode required tinkering, hwacc Chromium Snap worked for commenter; hibernate swapfile offset GRUB and GNOME extension described; laptop power concern."
+        },
+        {
+          "id": "G113",
+          "records": [
+            "R2226",
+            "R2229",
+            "R2233",
+            "R2237"
+          ],
+          "claim": "Mixed systems (Mint NUC for email/browsing, Windows 11 gaming), Winget/WSL or WSL2 offered as alternatives for Linux workflows."
+        },
+        {
+          "id": "G114",
+          "records": [
+            "R2231"
+          ],
+          "claim": "Long-time Ubuntu/Fedora user returned to Win11 after unstable fractional scaling/multimonitor, gaming hacks, USB/Bluetooth failures after suspend needing full reboot."
+        },
+        {
+          "id": "G115",
+          "records": [
+            "R2231"
+          ],
+          "claim": "Lid suspend worked plugged in but not battery; manual suspend then reopen lid prevented subsequent manual suspend; scripts unreliable."
+        },
+        {
+          "id": "G116",
+          "records": [
+            "R2231"
+          ],
+          "claim": "RTX2070 laptop GPU switch required unscriptable UI four-step process with elevation and full reboot; still Ubuntu in VMs/homelab."
+        },
+        {
+          "id": "G117",
+          "records": [
+            "R2232"
+          ],
+          "claim": "Dual boot user could do ~20% of needs in Linux; headphone virtual surround DTS Sound Unbound/HeSuVi/Equalizer APO missing, returned Win11."
+        },
+        {
+          "id": "G118",
+          "records": [
+            "R2234"
+          ],
+          "claim": "Lightroom and Canon Digital Photo Professional availability would likely enable permanent switch for one user."
+        },
+        {
+          "id": "G119",
+          "records": [
+            "R2238"
+          ],
+          "claim": "PowerToys FancyZones, Color Picker, PowerRename, Keyboard Manager; Sysinternals Process Explorer; Winget/Winstall, Chocolatey and Windows Terminal offered as power-user alternatives."
+        },
+        {
+          "id": "G120",
+          "records": [
+            "R2240"
+          ],
+          "claim": "Long-time Linux user considered Gentoo compile optimization negligible; Arch/kernel updates could break boot, X crashes; Win11 Insider Beta laptop rare crashes possibly drivers."
+        },
+        {
+          "id": "G121",
+          "records": [
+            "R2241"
+          ],
+          "claim": "Manjaro two-month workstation, 4K portrait + 4K landscape + FHD landscape: windows out of bounds, portrait maximize broken, screens sometimes no signal until reconnected, cursor flicker/invisibility, DE change trouble."
+        },
+        {
+          "id": "G122",
+          "records": [
+            "R2241"
+          ],
+          "claim": "Tomb Raider sound, Borderlands 2 off-screen, Windows VM sometimes prevented host control until VM shut down; returned Win11."
+        },
+        {
+          "id": "G123",
+          "records": [
+            "R2242"
+          ],
+          "claim": "Celeron work PC 32GB drive cannot run Windows anymore per speaker; Mint work, Windows gaming/file server for SMB/security familiarity; LibreELEC/OpenWRT Pi; girlfriend exclusively Linux since Steam Deck."
+        },
+        {
+          "id": "G124",
+          "records": [
+            "R2242"
+          ],
+          "claim": "Counterexample Windows faults: forced update/local-account/Edge concerns, recent update broke Bluetooth adapter."
+        },
+        {
+          "id": "G125",
+          "records": [
+            "R2243"
+          ],
+          "claim": "User reports USB WiFi adapter fails Linux and hybrid Nvidia+Intel multimonitor Wayland not working, stuck X11; touch UI inconsistency critique."
+        },
+        {
+          "id": "G126",
+          "records": [
+            "R2244"
+          ],
+          "claim": "Ryzen 5 5600X/RX6600XT Windows gaming 1440p without hassle, usually 1080p; keeps Hyper-V Linux VMs."
+        },
+        {
+          "id": "G127",
+          "records": [
+            "R2246"
+          ],
+          "claim": "Reply argues rolling-release choices explain instability, recommends Ubuntu/Fedora, compares Windows beta; proposed interpretation not controlled comparison."
+        }
+      ]
+    },
+    {
+      "questionId": "Q14",
+      "question": "În discuția din octombrie 2026 despre suspend pe laptopuri Linux, care sunt preocupările concrete, consecințele asupra fluxului de lucru și experiențele hardware raportate?",
+      "source": {
+        "root": "R3327",
+        "file": "topic-029.txt",
+        "lines": [
+          1651,
+          1705
+        ],
+        "sha": "9b3d68406df217199e04ba5a32f71b057a81339e",
+        "recordsReviewed": 8
+      },
+      "facts": [
+        {
+          "id": "G128",
+          "records": [
+            "R3327"
+          ],
+          "claim": "OP fears failure to wake, hard reset and loss of unsaved work; claims issue persists 20 years, not quantified incidence or established universal condition."
+        },
+        {
+          "id": "G129",
+          "records": [
+            "R3330",
+            "R3331"
+          ],
+          "claim": "Document/deadline-heavy mobile workflow needs reliable sleep/hibernate to avoid reopening tabs/docs/apps; OP agrees sleep essential."
+        },
+        {
+          "id": "G130",
+          "records": [
+            "R3332"
+          ],
+          "claim": "ThinkPad only laptop speaker tried that behaved decently, trackpad still criticized; working suspend alone not enough to drive adoption."
+        },
+        {
+          "id": "G131",
+          "records": [
+            "R3328"
+          ],
+          "claim": "Power inefficiency/manufacturer blame discussed as opinion, not measured data."
+        }
+      ]
+    },
+    {
+      "questionId": "Q15",
+      "question": "Ce rol a avut AI-ul în migrarea descrisă în decembrie 2026 a calculatorului unui părinte în vârstă la Fedora? Ce rezultate, riscuri și recomandări contrastante sunt raportate?",
+      "source": {
+        "root": "R0001",
+        "file": "batch-001.txt",
+        "lines": [
+          4,
+          136
+        ],
+        "sha": "bce81ad5fff42fa5f4c874f63027595fa3d183f8",
+        "recordsReviewed": 14
+      },
+      "facts": [
+        {
+          "id": "G132",
+          "records": [
+            "R0001"
+          ],
+          "claim": "Long-time Linux user since 1990s delayed full conversion by corporate Windows requirement; now Fedora, retains Microsoft cloud; custom Fedora for father with SSH support."
+        },
+        {
+          "id": "G133",
+          "records": [
+            "R0001"
+          ],
+          "claim": "Father Windows-literate, simple non-gaming use, learned Chrome/file access in under minute."
+        },
+        {
+          "id": "G134",
+          "records": [
+            "R0001"
+          ],
+          "claim": "Cheap Acer install keyboard-only due touchpad; wireless USB mouse worked during setup then undiscoverable; F10 restored touchpad and Bash rediscovery command; ChatGPT screenshot CLI help ~5 min; Lenovo usually seamless."
+        },
+        {
+          "id": "G135",
+          "records": [
+            "R0002",
+            "R0003"
+          ],
+          "claim": "One speaker refuses to copy terminal commands from AI, uses it for understanding; OP copies after reading/understanding and expects docs citations."
+        },
+        {
+          "id": "G136",
+          "records": [
+            "R0004"
+          ],
+          "claim": "User understands ~70–80% commands, fresh install/no personal data plus separate Windows fallback limits risk; encryption/recovery-key/TPM story framed hypothetical."
+        },
+        {
+          "id": "G137",
+          "records": [
+            "R0007"
+          ],
+          "claim": "Custom Fedora/hardware details insufficient to assess, AI useful vs generic change-distro advice."
+        },
+        {
+          "id": "G138",
+          "records": [
+            "R0008"
+          ],
+          "claim": "AI helped screenshots but caused white screen; safe mode/delete last config recovered; monitor and reverse changes."
+        },
+        {
+          "id": "G139",
+          "records": [
+            "R0010"
+          ],
+          "claim": "Experienced user uses AI for speed/new info, second-guesses hallucinations; requests no code/commands/deep analysis until explicit, first clarify."
+        },
+        {
+          "id": "G140",
+          "records": [
+            "R0011",
+            "R0012"
+          ],
+          "claim": "Counter to terminal-first: normal productive GUI use gradually; alternate suggestion use familiar distro/VM for family and remote in."
+        },
+        {
+          "id": "G141",
+          "records": [
+            "R0013"
+          ],
+          "claim": "Initial install suggested wired keyboard/mouse/network, single DP/DVI/VGA monitor, 3.5mm audio; avoid smartTV, add fragile peripherals later; 90% avoided is estimate; legacy NVIDIA 1000 series or older issue claimed."
+        },
+        {
+          "id": "G142",
+          "records": [
+            "R0014"
+          ],
+          "claim": "Another user says AI enabled Linux on ARM Surface laptop, no technical details."
+        }
+      ]
+    }
+  ]
+}
