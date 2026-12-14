@@ -1,0 +1,422 @@
+{
+  "sourceCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "sourceFile": "source-pack/batches/topic-019.txt",
+  "baselineCommit": "main",
+  "baselinePath": "research/meta-research/validation/H03-hybrid-comparison-snapshot.md",
+  "baselineScope": "battery section of synthesis only, not full B/B+ inventory",
+  "selection": "one complete represented thread R3585 plus 8 explicitly selected contextual battery comments; purposive, not random",
+  "review": "same assistant, sequential and exposed; not independent arms",
+  "targetIds": [
+    "R3243",
+    "R3762",
+    "R3412",
+    "R3413",
+    "R3779",
+    "R3585",
+    "R3586",
+    "R3587",
+    "R3588",
+    "R3589",
+    "R3590",
+    "R3591",
+    "R3592",
+    "R3593",
+    "R3594",
+    "R3595",
+    "R3596",
+    "R3597",
+    "R3598",
+    "R3599",
+    "R3600",
+    "R3601",
+    "R3744",
+    "R3745",
+    "R3602",
+    "R3603",
+    "R3736",
+    "R3788",
+    "R3913",
+    "R3743"
+  ],
+  "baseline": [
+    [
+      "B01",
+      "Autonomia este dependentă de configurație. HP OMEN 16: 6,5–7 h Windows, ~2 h Linux inițial, ~10 h după optimizări."
+    ],
+    [
+      "B02",
+      "ThinkPad T14 Gen 6: 8–10 h Windows și 3 h Linux; ROG Zephyrus G16: 5–7 W Windows idle și minimum 10 W Fedora după optimizări."
+    ],
+    [
+      "B03",
+      "Dell Precision se descărca peste noapte; alte laptopuri ale aceluiași autor rezistau zile."
+    ],
+    [
+      "B04",
+      "Comparațiile de autonomie cer același workload, luminozitate, refresh, dGPU și starea bateriei; relatările nu sunt teste controlate."
+    ],
+    [
+      "B05",
+      "Evită utilitare de power management conflictuale."
+    ],
+    [
+      "B06",
+      "Testează suspendul, trezirea și descărcarea peste noapte; oprește complet laptopul înainte de transport dacă suspendul este nesigur."
+    ]
+  ],
+  "referenceExtraction": [
+    {
+      "id": "C01",
+      "claim": "Un utilizator Ubuntu a raportat 8+ h și o zi de lucru de 9 h după optimizări PowerTOP, TLP/RDW și Slimbook Battery; consumul măsurat înainte/după a scăzut 25% la idle cu terminal și 56% la utilizarea sa intensă (GIMP, containere Docker, IDE, browser). A mai raportat 3,14 W idle. Fără izolare a efectului fiecărui utilitar sau cronometrarea unei sarcini standardizate.",
+      "e": [
+        17002,
+        17006,
+        17009,
+        17010,
+        17012,
+        17013,
+        17014,
+        17015,
+        17016,
+        17017,
+        17035,
+        17036,
+        17037,
+        17038,
+        17039,
+        17052
+      ]
+    },
+    {
+      "id": "C02",
+      "claim": "Un utilizator Arch a urmat ghidul și a raportat scăderea consumului ~10→5 W, dar crash la revenirea din suspend. Dezactivarea TLP nu a remediat problema; a suspectat modificările PowerTOP, fără diagnostic confirmat.",
+      "e": [
+        17020,
+        17021,
+        17022,
+        17023
+      ]
+    },
+    {
+      "id": "C03",
+      "claim": "Pentru evaluarea economiilor sub sarcină, un comentator recomandă măsurarea duratei până la finalizarea aceleiași sarcini, deoarece limitarea CPU poate reduce puterea instantanee și prelungi execuția. Nu există măsurătoare a creșterii duratei în acest fir.",
+      "e": [
+        17032,
+        17033,
+        17034
+      ]
+    },
+    {
+      "id": "C04",
+      "claim": "Un comentator raportează 6 h în loc de 2,5 h folosind cpupower; hardware-ul, sarcina și setările nu sunt precizate.",
+      "e": [
+        17040
+      ]
+    },
+    {
+      "id": "C05",
+      "claim": "Un utilizator de Toshiba vechi de opt ani raportează aproximativ 2 h Windows 10 și 0,5 h Mint. Modelul și sarcina nu sunt precizate.",
+      "e": [
+        17048,
+        17049
+      ]
+    },
+    {
+      "id": "C06",
+      "claim": "Un utilizator cu sistem personalizat instalează explicit numai serviciile și aplicațiile de care are nevoie, inclusiv cele care rulează sau interoghează periodic; percepe sistemul mai ușor decât distribuțiile standard. Consideră luminozitatea ecranului un consumator major. Efectul autonomiei nu este izolat; cele două baterii ale laptopului vechi fuseseră înlocuite.",
+      "e": [
+        15692,
+        15693,
+        15694,
+        15695,
+        15696
+      ]
+    },
+    {
+      "id": "C07",
+      "claim": "Un utilizator Pop!_OS raportează autonomie mai bună decât Windows fără ajustări manuale; cauza și configurația nu sunt demonstrate.",
+      "e": [
+        16288
+      ]
+    },
+    {
+      "id": "C08",
+      "claim": "Același utilizator Pop!_OS raportează dispariția accelerării deranjante a ventilatorului la scurte vârfuri CPU și zgomot redus comparativ cu Windows; atribuie diferența controlului după temperatură, fără verificare.",
+      "e": [
+        16289,
+        16290,
+        16291
+      ]
+    },
+    {
+      "id": "C09",
+      "claim": "Un utilizator Dell livrat inițial cu Ubuntu raportează autonomie mai bună pe Windows decât după instalarea Pop!_OS. Preinstalarea Linux nu garantează automat autonomie satisfăcătoare în configurația ulterioară.",
+      "e": [
+        17695,
+        17697,
+        17700
+      ]
+    },
+    {
+      "id": "C10",
+      "claim": "În cazul Dell Precision 5530 deja cunoscut, autorul a relatat că folosea GPU Intel în Mint, NVIDIA fiind teoretic inactivă; stările de sleep nu păreau să schimbe rezultatul. A explorat Slimbook și CPUfreq fără remediere confirmată. BIOS raporta sănătatea bateriei Excellent, indicator care nu exclude definitiv defectul.",
+      "e": [
+        17719,
+        17720,
+        17733,
+        17734,
+        17735,
+        17736,
+        18126
+      ],
+      "context": [
+        17719,
+        17720
+      ]
+    },
+    {
+      "id": "C11",
+      "claim": "Un utilizator ASUS TUF 15a raportează treziri accidentale sub Windows la mișcarea mouse-ului wireless USB sau uneori a laptopului, inclusiv cu capac închis. Nu a observat problema în Linux live USB. După deconectarea mouse-ului înainte de sleep și menținerea capacului deschis pentru a observa treziri, nu a mai remarcat problema peste un an; oprește complet sistemul pentru pauze mai lungi. Contraexemplu la atribuirea tuturor trezirilor problematice Linux.",
+      "e": [
+        17537,
+        17538,
+        17539,
+        17540,
+        17541,
+        17542,
+        17543,
+        17544,
+        17545
+      ]
+    }
+  ],
+  "incrementalExtraction": [
+    {
+      "id": "U01",
+      "op": "ADD",
+      "from": [
+        "C01"
+      ],
+      "base": [
+        "B01",
+        "B05"
+      ],
+      "claim": "Ubuntu: 8+ h (9 h într-o zi de lucru), PowerTOP/TLP-RDW/Slimbook folosite împreună; consum -25% idle cu terminal, -56% la workload personal intens (GIMP, Docker, IDE, browser), 3,14 W idle raportat. Nu izolează contribuția utilitarelor sau timpul sarcinii.",
+      "e": [
+        17002,
+        17006,
+        17009,
+        17010,
+        17012,
+        17013,
+        17014,
+        17015,
+        17016,
+        17017,
+        17035,
+        17036,
+        17037,
+        17038,
+        17039,
+        17052
+      ]
+    },
+    {
+      "id": "U02",
+      "op": "QUALIFY",
+      "from": [
+        "C02"
+      ],
+      "base": [
+        "B05",
+        "B06"
+      ],
+      "claim": "Arch: ~10→5 W după ghid, cu regresie la trezire din suspend; dezactivarea TLP nu a reparat-o, PowerTOP doar suspectat. Măsoară și funcționarea suspendului după ajustări.",
+      "e": [
+        17020,
+        17021,
+        17022,
+        17023
+      ]
+    },
+    {
+      "id": "U03",
+      "op": "QUALIFY",
+      "from": [
+        "C03"
+      ],
+      "base": [
+        "B04"
+      ],
+      "claim": "Adaugă durata până la finalizarea aceleiași sarcini, nu numai W; limitarea CPU poate altera timpul de execuție. Ipoteză metodologică, fără rezultat măsurat în fir.",
+      "e": [
+        17032,
+        17033,
+        17034
+      ]
+    },
+    {
+      "id": "U04",
+      "op": "ADD",
+      "from": [
+        "C04"
+      ],
+      "base": [
+        "B01"
+      ],
+      "claim": "cpupower: 2,5→6 h raportate; hardware, workload și setări nespecificate.",
+      "e": [
+        17040
+      ]
+    },
+    {
+      "id": "U05",
+      "op": "ADD",
+      "from": [
+        "C06"
+      ],
+      "base": [
+        "B04"
+      ],
+      "claim": "Reducerea serviciilor/aplicațiilor care rulează sau interoghează periodic este o strategie relatată într-un sistem personalizat; efectul autonomiei nu este izolat, baterii vechi înlocuite. Luminozitatea rămâne un factor deja cunoscut.",
+      "e": [
+        15692,
+        15693,
+        15694,
+        15695,
+        15696
+      ]
+    },
+    {
+      "id": "U06",
+      "op": "COUNTEREXAMPLE",
+      "from": [
+        "C07"
+      ],
+      "base": [
+        "B01",
+        "B02"
+      ],
+      "claim": "Pop!_OS: autonomie mai bună decât Windows fără ajustări manuale, configurație și cauză neconfirmate.",
+      "e": [
+        16288
+      ]
+    },
+    {
+      "id": "U07",
+      "op": "ADD",
+      "from": [
+        "C08"
+      ],
+      "base": [],
+      "claim": "Pop!_OS: ventilator mai puțin deranjant la vârfuri scurte CPU și zgomot redus; mecanismul propus (control după temperatură) neverificat.",
+      "e": [
+        16289,
+        16290,
+        16291
+      ]
+    },
+    {
+      "id": "U08",
+      "op": "QUALIFY",
+      "from": [
+        "C09"
+      ],
+      "base": [
+        "B01",
+        "B02"
+      ],
+      "claim": "Dell livrat cu Ubuntu: autonomia Pop!_OS tot inferioară Windows, conform utilizatorului; preinstalarea nu garantează rezultat favorabil ulterior.",
+      "e": [
+        17695,
+        17697,
+        17700
+      ]
+    },
+    {
+      "id": "U09",
+      "op": "QUALIFY",
+      "from": [
+        "C10"
+      ],
+      "base": [
+        "B03"
+      ],
+      "claim": "Precision 5530: problema persistă raportat în Mint cu iGPU și dGPU teoretic inactivă; sleep states aparent fără efect, Slimbook/CPUfreq explorate, BIOS Battery Health Excellent, fără diagnostic/remediere confirmate.",
+      "e": [
+        17719,
+        17720,
+        17733,
+        17734,
+        17735,
+        17736,
+        18126
+      ],
+      "context": [
+        17719,
+        17720
+      ]
+    },
+    {
+      "id": "U10",
+      "op": "COUNTEREXAMPLE",
+      "from": [
+        "C11"
+      ],
+      "base": [
+        "B06"
+      ],
+      "claim": "ASUS TUF 15a: treziri accidentale sub Windows de la mișcarea mouse-ului USB/laptopului, neobservate în Linux live USB; după deconectarea mouse-ului înainte de suspend și capac deschis pentru monitorizare, fără recurență >1 an; shutdown la pauze lungi. Nu generaliza cauza la Linux.",
+      "e": [
+        17537,
+        17538,
+        17539,
+        17540,
+        17541,
+        17542,
+        17543,
+        17544,
+        17545
+      ]
+    }
+  ],
+  "corroborations": [
+    {
+      "from": "C05",
+      "op": "CORROBORATE",
+      "base": "B02",
+      "e": [
+        17048,
+        17049
+      ],
+      "note": "Toshiba vechi de 8 ani, Windows 10 ~2 h, Mint ~0,5 h; exemplu suplimentar, fără model exact sau sarcină. Nu se pierde detaliul, dar nu se numără ca unitate independentă după criteriul conservator."
+    }
+  ],
+  "excludedOrMerged": {
+    "R3762": "intenție de a testa, fără rezultat",
+    "R3413": "apreciere generică a compatibilității NVIDIA, fără detalii",
+    "R3587": "întrebare generică de diagnostic, fără rezultat",
+    "R3588": "confuzie de interpretare clarificată de autor; nu adaugă fapt",
+    "R3589": "clarificare confirmată de autor și inclusă în C01",
+    "R3590": "acord fără informație",
+    "R3595": "corectură de typo și generalizare",
+    "R3596": "mulțumire",
+    "R3597": "prag preferat de 5 h este opinie, autonomia drept criteriu este deja în baseline",
+    "R3598": "dezacord fără dovadă",
+    "R3601": "2 zile Fedora fără workload, configurație sau comparație; insuficient pentru concluzie",
+    "R3744": "întrebare despre capacitate, preferință de model fără comparație măsurată",
+    "R3745": "contestare și insultă; lipsa workloadului deja semnalată",
+    "R3602": "generalizare despre toate distribuțiile și excepții Arch/Gentoo fără date; nu o folosim ca fapt",
+    "R3603": "atac la autor",
+    "R3736": "explicație privind publicarea blogului"
+  },
+  "validation": {
+    "targetRecords": 30,
+    "referenceGroups": 11,
+    "deltaUpdates": 10,
+    "corroborationLinks": 1,
+    "invalidPointers": [],
+    "unaccountedTargetIds": [],
+    "unaccountedReferenceGroups": []
+  }
+}
