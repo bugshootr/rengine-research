@@ -2,13 +2,13 @@
   "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
   "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
   "candidatePacks": [
+    "P001",
     "P004",
     "P005",
     "P010"
   ],
-  "candidateTargets": 241,
+  "candidateTargets": 337,
   "remainingTextPacks": [
-    "P001",
     "P002",
     "P003",
     "P006",
@@ -56,7 +56,7 @@
     "P049",
     "P050"
   ],
-  "remainingTextTargets": 4696,
+  "remainingTextTargets": 4600,
   "externalReviewTargets": 868,
   "productionAcceptedTargets": 0
 }
