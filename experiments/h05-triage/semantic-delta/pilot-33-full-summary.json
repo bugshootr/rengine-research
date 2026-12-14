@@ -1,0 +1,53 @@
+{
+  "sourceCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "codecCommit": "ccd4baf8e99137455799f32ef99d127d242d4b0d",
+  "totals": {
+    "files": 41,
+    "records": 8398,
+    "uniqueRecords": 8398,
+    "threads": 481,
+    "refs": 36157,
+    "originalBytes": 4097252,
+    "originalWords": 639789,
+    "variants": [
+      {
+        "mode": 1,
+        "bytes": 3802262,
+        "words": 629948,
+        "urlAliases": 0,
+        "reduction": 0.0719970360622193,
+        "roundTrip": true,
+        "refsUnchanged": true
+      },
+      {
+        "mode": 2,
+        "bytes": 3749621,
+        "words": 629948,
+        "urlAliases": 0,
+        "reduction": 0.08484491556780005,
+        "roundTrip": true,
+        "refsUnchanged": true
+      },
+      {
+        "mode": 3,
+        "bytes": 3730443,
+        "words": 630336,
+        "urlAliases": 388,
+        "reduction": 0.08952561375282753,
+        "roundTrip": true,
+        "refsUnchanged": true
+      }
+    ],
+    "allEndsMatch": true,
+    "elapsedFetchAndTestMs": 8175
+  },
+  "parts": [
+    "pilot-33-full-part-1.json",
+    "pilot-33-full-part-2.json",
+    "pilot-33-full-part-3.json",
+    "pilot-33-full-part-4.json",
+    "pilot-33-full-part-5.json",
+    "pilot-33-full-part-6.json"
+  ],
+  "limitations": "Character/byte and whitespace word reduction only, no measured model token savings or inference speed. Exact round-trip via decoder does not establish model comprehension of abbreviated fields or URL aliases. No source deletion and no production checkpoint changes."
+}
