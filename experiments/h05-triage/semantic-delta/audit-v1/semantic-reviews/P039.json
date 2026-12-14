@@ -1,0 +1,325 @@
+{
+  "schema": "semantic-audit-v1-pack",
+  "pack": "P039",
+  "candidateBlobSha": "4ab0b3c7407d05236802b41b2b26b25235dd3a4b",
+  "sourceBlobSha": "131e38d7bfb88f47bc60ffd81e8a6fab54643194",
+  "chunkCountRead": 4,
+  "targetsReviewed": 118,
+  "contextReviewed": 0,
+  "rowsReviewed": 25,
+  "exclusionsReviewed": 10,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "pointers": [
+        13490,
+        13491,
+        13492,
+        13493,
+        13502,
+        13608
+      ],
+      "targetIds": [
+        "R2845",
+        "R2864"
+      ],
+      "detail": "OP usually works around rather than through Linux problems and parents compare current workarounds to single-button workflows 20y earlier.",
+      "proposedRepair": "Mint daily4y, mostly satisfied; workarounds rather than root fixes; family willing but basic tasks require days of research vs prior single-button workflow."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 4,
+      "pointers": [
+        13589,
+        13590,
+        13596,
+        13601
+      ],
+      "targetIds": [
+        "R2856",
+        "R2859",
+        "R2861"
+      ],
+      "detail": "FreeOffice affordability and high MS Office compatibility asserted; OP values cross-platform, LibreOffice broad functionality conceded.",
+      "proposedRepair": "FreeOffice compatible/affordable per commenter; cross-platform valued by OP; LibreOffice broad features but SoftMaker favored for compatibility."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 5,
+      "pointers": [
+        13516,
+        13517,
+        13536,
+        13537,
+        13538
+      ],
+      "targetIds": [
+        "R2847",
+        "R2849"
+      ],
+      "detail": "Password advice is conditional and anecdotal; package/admin operations still require authentication, not universally more prompts under autologin.",
+      "proposedRepair": "Commenter reports login password once avoids routine prompts in their setup; privileged install/update operations require authentication; autologin may cause more prompts."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 6,
+      "pointers": [
+        13572,
+        13573,
+        13574,
+        13575
+      ],
+      "targetIds": [
+        "R2852"
+      ],
+      "detail": "Second-device proposal asks parents to use Linux as main and Windows only when encountering issues; learning effort explicitly compared to decade-plus Windows familiarity.",
+      "proposedRepair": "Trial Linux as main on second device, retain Win10 fallback; allow time given 10+y Windows familiarity."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 8,
+      "pointers": [
+        16862,
+        16867,
+        16868,
+        16869,
+        16870,
+        16871,
+        16872
+      ],
+      "targetIds": [
+        "R3552",
+        "R3553"
+      ],
+      "detail": "Complete NVIDIA disable offered as last resort, not solely on battery; BIOS update asserted likely to solve black screen but no result; Arch forum advice transferable.",
+      "proposedRepair": "Disable NVIDIA entirely as last resort; BIOS update proposed for black screen; Arch forum/spec-specific research transferable to other distros."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 12,
+      "pointers": [
+        17594,
+        17595,
+        17596
+      ],
+      "targetIds": [
+        "R3754"
+      ],
+      "detail": "‘Ubuntu/Mint/Pop/Debian unofficial’ ambiguous: source specifically claims 2024 hardware needs newer unofficial kernel on those distros, Fedora expected OK.",
+      "proposedRepair": "For 2024 hardware commenter claims Ubuntu/Mint/PopOS/Debian need newer unofficial kernel; Fedora expected OK, not independently tested."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 13,
+      "pointers": [
+        16489,
+        16500,
+        16893
+      ],
+      "targetIds": [
+        "R3454",
+        "R3459",
+        "R3560"
+      ],
+      "detail": "Source uncertain kernel timeframe and two tentative successes, not necessarily independently repeated outcomes; ledger wording '5.16' and 'worked twice' can imply confirmed kernel version/repeat trial.",
+      "proposedRepair": "Started possibly during kernel5.16; two tentative success replies to deep parameter; later persistent symptoms, identities/causal link uncertain."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 14,
+      "pointers": [
+        16503,
+        16506,
+        16507,
+        16508,
+        16509
+      ],
+      "targetIds": [
+        "R3460"
+      ],
+      "detail": "Audible notification after lid close indicated failed suspend; severe heat/smell and fan cooling after reboot omitted.",
+      "proposedRepair": "UPower lid failure detected via notification; manually slept on AC overnight, burning hot/smell, powered on after minute and cooled with fans; patch seemed fix lid only."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 15,
+      "pointers": [
+        16529
+      ],
+      "targetIds": [
+        "R3463"
+      ],
+      "detail": "Wiki's existing secure-boot instructions perceived as intimidating due risk of bricking, lost motivation for sbctl.",
+      "proposedRepair": "sbctl reportedly simplifies Arch Secure Boot vs complex wiki instructions perceived as device-bricking risk."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 18,
+      "pointers": [
+        16626,
+        16627,
+        16629,
+        16630,
+        16633
+      ],
+      "targetIds": [
+        "R3494",
+        "R3495"
+      ],
+      "detail": "Brief RAID→AHCI success belongs to separate respondent; Dell Latitude owner reported little improvement, not necessarily same test hardware for first report.",
+      "proposedRepair": "Separate commenter short test seems work; Latitude owner2%/3h then5%/7h unimpressed; no durable fix confirmed."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 18,
+      "pointers": [
+        16639,
+        16640
+      ],
+      "targetIds": [
+        "R3497"
+      ],
+      "detail": "Owner's future hardware purchasing consequence omitted.",
+      "proposedRepair": "Hibernate fallback; Dell BIOS frustration so severe owner says would not buy Dell again."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 19,
+      "pointers": [
+        17359,
+        17360,
+        17361,
+        17867
+      ],
+      "targetIds": [
+        "R3696",
+        "R3832"
+      ],
+      "detail": "Claim that s0ix-only consumer laptops chosen to comply with Windows omitted; explicitly speculative attribution.",
+      "proposedRepair": "Many consumer laptops s0ix-only allegedly for Windows compliance; ThinkPad Z13 counterexample to general availability."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 23,
+      "pointers": [
+        16364
+      ],
+      "targetIds": [
+        "R3423"
+      ],
+      "detail": "HibernateDelaySec=120min is commented in original sleep.conf. Ledger labels default SuspendState as commented but leaves delay appearing active.",
+      "proposedRepair": "sleep Allow* yes; commented defaults #SuspendState=mem standby freeze and #HibernateDelaySec=120min, not explicit active delay."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 24,
+      "pointers": [
+        16381,
+        16382
+      ],
+      "targetIds": [
+        "R3431"
+      ],
+      "detail": "Journalctl advice also explicitly recommended for OP despite different failure mechanism.",
+      "proposedRepair": "IdeaPad lid wake diagnosis not OP case; journalctl still advised for OP investigation."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 25,
+      "pointers": [
+        16887,
+        16888,
+        16889,
+        16890,
+        16891,
+        16892
+      ],
+      "targetIds": [
+        "R3559"
+      ],
+      "detail": "Firmware warning references ThinkPad T lineup specifically and emphasizes checking actual S3 implementation before enabling; Matebook returned after failure.",
+      "proposedRepair": "Check proper S3 firmware implementation; hidden S3 may intentionally be broken (ThinkPad T example); Matebook16 audio failure after S3 and return."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 25,
+      "pointers": [
+        16402,
+        16403,
+        16404,
+        16405
+      ],
+      "targetIds": [
+        "R3439"
+      ],
+      "detail": "Explicit two-to-three-year-old hardware tradeoff and commenter attribution to Microsoft omitted; attribution is opinion, not proven cause.",
+      "proposedRepair": "Commenter blames Microsoft industry-wide sleep shift, claims 2–3y older hardware misses substantial efficiency/performance improvements."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": null,
+      "pointers": [
+        13511
+      ],
+      "targetIds": [
+        "R2846"
+      ],
+      "detail": "Bot flair tutorial image URL absent; exclusion justified, canonical record resolves URL, not substantive media finding.",
+      "proposedRepair": "Keep R2846 as bot exclusion and canonical link https://imgur.com/a/wH3hPrj unresolved."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": null,
+      "pointers": [
+        16091
+      ],
+      "targetIds": [
+        "R3360"
+      ],
+      "detail": "Same bot image URL absent in second thread; no technical claim inferred.",
+      "proposedRepair": "Keep R3360 bot exclusion with canonical link https://imgur.com/a/wH3hPrj."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 25,
+      "pointers": [
+        16406
+      ],
+      "targetIds": [
+        "R3439"
+      ],
+      "detail": "ThinkPad-related image retained but uninspected; do not infer specs from it.",
+      "proposedRepair": "Retain https://imgur.com/a/Al6XPHZ unreviewed."
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Three inventory media memberships; two repeated bot links absent but canonically resolvable; one retained image. No media inspected. One thread root missing from frozen source.",
+    "All ten exclusions inspected; no distinct decision-relevant omitted text identified. No adjudicated gold set/exact recall. Ordinals 1-based.",
+    "Same assistant previously produced P039; separate full reread, not independent human/model adjudication."
+  ],
+  "elapsedMs": 115345,
+  "origin": "A05",
+  "originalUnchanged": true
+}
