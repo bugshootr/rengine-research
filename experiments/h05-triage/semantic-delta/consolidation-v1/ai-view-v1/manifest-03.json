@@ -1,0 +1,1746 @@
+{
+  "schema": "ai-view-manifest-part-v1",
+  "part": 3,
+  "files": [
+    {
+      "theme": "office",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/ai-view-v1/office.md",
+      "sourceSha": "86b1512ee3f9fd5d74a304eedc084a03424f85c5",
+      "commit": "d9f9794f4291b35b0412d67efb6d07e7f5bf0f6d",
+      "units": 125,
+      "full": 125,
+      "redirects": 0,
+      "chars": 61222,
+      "topics": [
+        {
+          "topic": "Cloud / rclone and self-hosted migration preference",
+          "start": 4,
+          "end": 5,
+          "units": 1
+        },
+        {
+          "topic": "Cloud alternative / kDrive preference",
+          "start": 7,
+          "end": 8,
+          "units": 1
+        },
+        {
+          "topic": "Cloud sync / Cloud alternatives",
+          "start": 10,
+          "end": 11,
+          "units": 1
+        },
+        {
+          "topic": "Cross-platform sync / Celeste and Syncthing alternatives",
+          "start": 13,
+          "end": 14,
+          "units": 1
+        },
+        {
+          "topic": "FileCloud / historical Linux client failures and package uncertainty",
+          "start": 16,
+          "end": 17,
+          "units": 1
+        },
+        {
+          "topic": "Google Drive / alternative sync implementation and Dropbox outcome",
+          "start": 19,
+          "end": 20,
+          "units": 1
+        },
+        {
+          "topic": "Google Drive / reported rsync throughput",
+          "start": 22,
+          "end": 23,
+          "units": 1
+        },
+        {
+          "topic": "Google Drive GNOME/Fedora Dec2026 / Selfhosted/cloud mix",
+          "start": 25,
+          "end": 26,
+          "units": 1
+        },
+        {
+          "topic": "Insync / conflicting reliability and data-loss reports",
+          "start": 28,
+          "end": 29,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / abraunegg business library disagreement",
+          "start": 31,
+          "end": 32,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / abraunegg capabilities and distinct deployment reports",
+          "start": 34,
+          "end": 35,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / browser and commercial options",
+          "start": 37,
+          "end": 38,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / commercial Insync and ExpanDrive licensing and use",
+          "start": 40,
+          "end": 41,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / ExpanDrive KDE mount performance, lifecycle and exit behavior",
+          "start": 43,
+          "end": 44,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / Fedora Kinoite service",
+          "start": 46,
+          "end": 47,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / GNOME GVFS historical versions and corporate suggestion",
+          "start": 49,
+          "end": 50,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / Insync and free mount experience",
+          "start": 52,
+          "end": 53,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / Known Folder Move and personal drives",
+          "start": 55,
+          "end": 56,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / konedrive project lead",
+          "start": 58,
+          "end": 59,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / onedriver dated feature list",
+          "start": 61,
+          "end": 62,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / onedriver Mint cache",
+          "start": 64,
+          "end": 65,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / onedriver on-demand filesystem",
+          "start": 67,
+          "end": 68,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / other clients and access comparisons",
+          "start": 70,
+          "end": 71,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / rclone access versus sync",
+          "start": 73,
+          "end": 74,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / rclone one-way and SharePoint caveats",
+          "start": 76,
+          "end": 77,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / rclone remote access exploration",
+          "start": 79,
+          "end": 80,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / rclone usability and plug-and-play preference",
+          "start": 82,
+          "end": 83,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / selective sync versus files-on-demand",
+          "start": 85,
+          "end": 86,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / shared-folder shortcut failure breaks VBA workflow and Dropbox pivot",
+          "start": 88,
+          "end": 89,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / Ubuntu integration and corporate privacy constraints",
+          "start": 91,
+          "end": 92,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / Ubuntu native mount",
+          "start": 94,
+          "end": 95,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / university tenant consent restrictions and distinct cases",
+          "start": 97,
+          "end": 98,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / Windows VM sync-bridge proposal and file sharing scope",
+          "start": 100,
+          "end": 101,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive and Calc / distinct migration outcome",
+          "start": 103,
+          "end": 104,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive client selection and backups / Alpine scheduled sync",
+          "start": 106,
+          "end": 107,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive client selection and backups / Rclone/restic",
+          "start": 109,
+          "end": 110,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive client selection and backups / Speed",
+          "start": 112,
+          "end": 113,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive client selection and backups / ThinkServer TS440",
+          "start": 115,
+          "end": 116,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive clients / Distro currency",
+          "start": 118,
+          "end": 119,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive clients / Migration requirements",
+          "start": 121,
+          "end": 122,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive clients / Multiple clients",
+          "start": 124,
+          "end": 125,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive clients / rclone mount updates",
+          "start": 127,
+          "end": 128,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive clients / Transfer speed",
+          "start": 130,
+          "end": 131,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive exclusion Sep2026 / Folder exclusion",
+          "start": 133,
+          "end": 134,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive exclusion Sep2026 / VMDK block",
+          "start": 136,
+          "end": 137,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive Linux access / Dedicated Windows syncer",
+          "start": 139,
+          "end": 140,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive Linux access / MS feedback lead Jul2023",
+          "start": 142,
+          "end": 143,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive Linux access / Synology NAS",
+          "start": 145,
+          "end": 146,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive Linux access / Windows VM laptop",
+          "start": 148,
+          "end": 149,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive Linux selective sync / Failures/web",
+          "start": 151,
+          "end": 152,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive/SharePoint architecture Jul2020 / Azure File Sync",
+          "start": 154,
+          "end": 155,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive/SharePoint architecture Jul2020 / Drive mappings",
+          "start": 157,
+          "end": 158,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive/SharePoint architecture Jul2020 / Hybrid workflow",
+          "start": 160,
+          "end": 161,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive/SharePoint architecture Jul2020 / Server2019 on-prem",
+          "start": 163,
+          "end": 164,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive/SharePoint architecture Jul2020 / SharePoint migration",
+          "start": 166,
+          "end": 167,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive/SharePoint architecture Jul2020 / WebDrive",
+          "start": 169,
+          "end": 170,
+          "units": 1
+        },
+        {
+          "topic": "OneNote and OneDrive migration / Authentication",
+          "start": 172,
+          "end": 173,
+          "units": 1
+        },
+        {
+          "topic": "OneNote and OneDrive migration / Fedora packaging",
+          "start": 175,
+          "end": 176,
+          "units": 1
+        },
+        {
+          "topic": "OneNote and OneDrive migration / Win10→Fedora",
+          "start": 178,
+          "end": 179,
+          "units": 1
+        },
+        {
+          "topic": "Other sync scenarios / Privacy",
+          "start": 181,
+          "end": 182,
+          "units": 1
+        },
+        {
+          "topic": "Other sync scenarios / SharePoint",
+          "start": 184,
+          "end": 185,
+          "units": 1
+        },
+        {
+          "topic": "Other sync scenarios / Steam Deck",
+          "start": 187,
+          "end": 188,
+          "units": 1
+        },
+        {
+          "topic": "Shared folders and cross-platform sync / Fedora Silverblue Sep2026",
+          "start": 190,
+          "end": 191,
+          "units": 1
+        },
+        {
+          "topic": "Shared folders and cross-platform sync / Linux-Windows triangle Mar2024",
+          "start": 193,
+          "end": 194,
+          "units": 1
+        },
+        {
+          "topic": "SharePoint / personal OneDrive versus team data ownership",
+          "start": 196,
+          "end": 197,
+          "units": 1
+        },
+        {
+          "topic": "SharePoint / removed SaaS feature and project risk",
+          "start": 199,
+          "end": 200,
+          "units": 1
+        },
+        {
+          "topic": "University OneDrive authorization / Rclone caveat",
+          "start": 202,
+          "end": 203,
+          "units": 1
+        },
+        {
+          "topic": "University OneDrive authorization Jun-Jul2026 / Access policy/network",
+          "start": 205,
+          "end": 206,
+          "units": 1
+        },
+        {
+          "topic": "University OneDrive authorization Jun-Jul2026 / Consent route",
+          "start": 208,
+          "end": 209,
+          "units": 1
+        },
+        {
+          "topic": "University OneDrive authorization Jun-Jul2026 / Homelab bridge",
+          "start": 211,
+          "end": 212,
+          "units": 1
+        },
+        {
+          "topic": "VBA/Access / mapped drives versus cloud",
+          "start": 214,
+          "end": 215,
+          "units": 1
+        },
+        {
+          "topic": "Backup / redundancy, sync and filesystem recovery",
+          "start": 217,
+          "end": 218,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / Mac stale path error and separate cases 2026",
+          "start": 220,
+          "end": 221,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive / path constraints, Windows app support and long-path workarounds",
+          "start": 223,
+          "end": 224,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive path limit / Reset workflow",
+          "start": 226,
+          "end": 227,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive paths Sept2026 / Other failure",
+          "start": 229,
+          "end": 230,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive paths Sept2026 / Workarounds",
+          "start": 232,
+          "end": 233,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive stale sync Jul-Aug2026 / Actual outcome Aug5",
+          "start": 235,
+          "end": 236,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive stale sync Jul-Aug2026 / Commercial lead",
+          "start": 238,
+          "end": 239,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive stale sync Jul-Aug2026 / Incident",
+          "start": 241,
+          "end": 242,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive stale sync Jul-Aug2026 / Recovery tradeoffs",
+          "start": 244,
+          "end": 245,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive stale sync Jul-Aug2026 / Targeted cleanup",
+          "start": 247,
+          "end": 248,
+          "units": 1
+        },
+        {
+          "topic": "OneDrive/SharePoint architecture Jul2020 / Sync failure",
+          "start": 250,
+          "end": 251,
+          "units": 1
+        },
+        {
+          "topic": "Path limits Jul-Nov2026 / Remediation",
+          "start": 253,
+          "end": 254,
+          "units": 1
+        },
+        {
+          "topic": "Sync failures / Tuxedo OS4 Enpass Pro Nov2024",
+          "start": 256,
+          "end": 257,
+          "units": 1
+        },
+        {
+          "topic": "Sync failures / Win11 Nov2026",
+          "start": 259,
+          "end": 260,
+          "units": 1
+        },
+        {
+          "topic": "Access failure and alternative workflows",
+          "start": 262,
+          "end": 263,
+          "units": 1
+        },
+        {
+          "topic": "LibreOffice Draw and lightweight CAD / LO Draw other workflows",
+          "start": 265,
+          "end": 266,
+          "units": 1
+        },
+        {
+          "topic": "Managed work PC Jun2023 / Isolation proposals",
+          "start": 268,
+          "end": 269,
+          "units": 1
+        },
+        {
+          "topic": "Managed work PC Jun2023 / Monitoring scope",
+          "start": 271,
+          "end": 272,
+          "units": 1
+        },
+        {
+          "topic": "Managed work PC Jun2023 / Security enforcement",
+          "start": 274,
+          "end": 275,
+          "units": 1
+        },
+        {
+          "topic": "Managed work PC Jun2023 / Work context",
+          "start": 277,
+          "end": 278,
+          "units": 1
+        },
+        {
+          "topic": "Office / personal document editing alternatives",
+          "start": 280,
+          "end": 281,
+          "units": 1
+        },
+        {
+          "topic": "reMarkable / confidential work notes and proposed offline export",
+          "start": 283,
+          "end": 284,
+          "units": 1
+        },
+        {
+          "topic": "Remote KFM Aug2020 / VPN alternatives",
+          "start": 286,
+          "end": 287,
+          "units": 1
+        },
+        {
+          "topic": "Shared folders browser links Jul2024 / Workarounds",
+          "start": 289,
+          "end": 290,
+          "units": 1
+        },
+        {
+          "topic": "Small office files/VPN Oct2022 / Overlay",
+          "start": 292,
+          "end": 293,
+          "units": 1
+        },
+        {
+          "topic": "Small office files/VPN Oct2022 / Segregation",
+          "start": 295,
+          "end": 296,
+          "units": 1
+        },
+        {
+          "topic": "VPN and note access / PEN-200 Sep2026",
+          "start": 298,
+          "end": 299,
+          "units": 1
+        },
+        {
+          "topic": "Work account privacy / personal devices and school employment",
+          "start": 301,
+          "end": 302,
+          "units": 1
+        },
+        {
+          "topic": "Work accounts and personal data / Acquisition anecdote",
+          "start": 304,
+          "end": 305,
+          "units": 1
+        },
+        {
+          "topic": "Work accounts and personal data / Personal→work Nov2022",
+          "start": 307,
+          "end": 308,
+          "units": 1
+        },
+        {
+          "topic": "Work accounts and personal data / Work→personal Mar2023",
+          "start": 310,
+          "end": 311,
+          "units": 1
+        },
+        {
+          "topic": "Work policy / web-only and desktop restriction",
+          "start": 313,
+          "end": 314,
+          "units": 1
+        },
+        {
+          "topic": "Work VPN isolation Dec2020 / BYOD corporate VPN",
+          "start": 316,
+          "end": 317,
+          "units": 1
+        },
+        {
+          "topic": "Work VPN isolation Dec2020 / Endpoint security",
+          "start": 319,
+          "end": 320,
+          "units": 1
+        },
+        {
+          "topic": "Work VPN isolation Dec2020 / Ventoy security / VM",
+          "start": 322,
+          "end": 323,
+          "units": 1
+        },
+        {
+          "topic": "Work VPN isolation Dec2020 / VPN exposure",
+          "start": 325,
+          "end": 326,
+          "units": 1
+        },
+        {
+          "topic": "Work/personal privacy and on-demand files / Steam Deck/NAS May2026",
+          "start": 328,
+          "end": 329,
+          "units": 1
+        },
+        {
+          "topic": "LibreOffice Draw and lightweight CAD / Inkscape",
+          "start": 331,
+          "end": 332,
+          "units": 1
+        },
+        {
+          "topic": "LibreOffice Draw and lightweight CAD / LibreOffice Draw 2018 architectural2D",
+          "start": 334,
+          "end": 335,
+          "units": 1
+        },
+        {
+          "topic": "LibreOffice Draw and lightweight CAD / LO Draw UX",
+          "start": 337,
+          "end": 338,
+          "units": 1
+        },
+        {
+          "topic": "Lightweight CAD / tool choice by drawing and modeling requirements",
+          "start": 340,
+          "end": 341,
+          "units": 1
+        },
+        {
+          "topic": "Office/Teams migration / Office compatibility",
+          "start": 343,
+          "end": 344,
+          "units": 1
+        },
+        {
+          "topic": "Office/Teams migration / Outlook",
+          "start": 346,
+          "end": 347,
+          "units": 1
+        },
+        {
+          "topic": "Office/Teams migration / Teams",
+          "start": 349,
+          "end": 350,
+          "units": 1
+        },
+        {
+          "topic": "Small office / remote file-server requirements and reported deployment Oct2022",
+          "start": 352,
+          "end": 353,
+          "units": 1
+        },
+        {
+          "topic": "Teams / collaboration deployment",
+          "start": 355,
+          "end": 356,
+          "units": 1
+        },
+        {
+          "topic": "Google Drive / commercial and new FOSS client leads",
+          "start": 358,
+          "end": 359,
+          "units": 1
+        },
+        {
+          "topic": "Google Drive GNOME/Fedora Dec2026 / KDE/rclone",
+          "start": 361,
+          "end": 362,
+          "units": 1
+        },
+        {
+          "topic": "Google Drive GNOME/Fedora Dec2026 / Removal",
+          "start": 364,
+          "end": 365,
+          "units": 1
+        },
+        {
+          "topic": "OneNote / browser fallback and migration",
+          "start": 367,
+          "end": 368,
+          "units": 1
+        },
+        {
+          "topic": "Remote KFM Aug2020 / Deployment",
+          "start": 370,
+          "end": 371,
+          "units": 1
+        },
+        {
+          "topic": "Remote KFM Aug2020 / Local policy/reporting",
+          "start": 373,
+          "end": 374,
+          "units": 1
+        },
+        {
+          "topic": "Remote KFM Aug2020 / Other deployment",
+          "start": 376,
+          "end": 377,
+          "units": 1
+        }
+      ]
+    },
+    {
+      "theme": "energy",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/ai-view-v1/energy.md",
+      "sourceSha": "4147182623e784f250d09708fcdf4cd8156111e8",
+      "commit": "e253311cc990ce9bf45d8319c99c9c81f70832cb",
+      "units": 119,
+      "full": 119,
+      "redirects": 0,
+      "chars": 67564,
+      "topics": [
+        {
+          "topic": "Laptop purchase: light mobile workloads and comparison criteria",
+          "start": 4,
+          "end": 5,
+          "units": 1
+        },
+        {
+          "topic": "Debian developer laptop: x86, QEMU, display and longevity requirements",
+          "start": 7,
+          "end": 8,
+          "units": 1
+        },
+        {
+          "topic": "Efficient CPU family selection: Intel model and iGPU debate",
+          "start": 10,
+          "end": 11,
+          "units": 1
+        },
+        {
+          "topic": "ThinkPad model runtime reports and component dependence",
+          "start": 13,
+          "end": 14,
+          "units": 1
+        },
+        {
+          "topic": "Display and ZenBook/Yoga tradeoffs",
+          "start": 16,
+          "end": 17,
+          "units": 1
+        },
+        {
+          "topic": "Lunar Lake Dell and Galaxy Book runtime/functionality",
+          "start": 19,
+          "end": 20,
+          "units": 1
+        },
+        {
+          "topic": "Other laptop purchase leads and certification uncertainty",
+          "start": 22,
+          "end": 23,
+          "units": 1
+        },
+        {
+          "topic": "ARM laptop battery and software compatibility leads",
+          "start": 25,
+          "end": 26,
+          "units": 1
+        },
+        {
+          "topic": "Kali laptop usage, backup and untested AI purchase advice",
+          "start": 28,
+          "end": 29,
+          "units": 1
+        },
+        {
+          "topic": "ThinkPad X9 support development and X1 Carbon13 firsthand follow-up",
+          "start": 31,
+          "end": 32,
+          "units": 1
+        },
+        {
+          "topic": "Other laptop leads, ARM GUI question and PCIe power tuning",
+          "start": 34,
+          "end": 35,
+          "units": 1
+        },
+        {
+          "topic": "Tuxedo Pulse15 Gen1 quiet-profile endurance",
+          "start": 37,
+          "end": 38,
+          "units": 1
+        },
+        {
+          "topic": "Dell XPS13: different generations and display/workload effects",
+          "start": 40,
+          "end": 41,
+          "units": 1
+        },
+        {
+          "topic": "Legion7 Gen7: hybrid graphics, workload and screenshot estimate",
+          "start": 43,
+          "end": 44,
+          "units": 1
+        },
+        {
+          "topic": "Old MacBook Pro and Surface comparison",
+          "start": 46,
+          "end": 47,
+          "units": 1
+        },
+        {
+          "topic": "Zephyrus, GPD external-power and Framework endurance",
+          "start": 49,
+          "end": 50,
+          "units": 1
+        },
+        {
+          "topic": "Windows/Linux parity requests and conflicting comparison results",
+          "start": 52,
+          "end": 53,
+          "units": 1
+        },
+        {
+          "topic": "dGPU and idle background-power hypotheses",
+          "start": 55,
+          "end": 56,
+          "units": 1
+        },
+        {
+          "topic": "Ryzen9 AI TuneD reported runtime",
+          "start": 58,
+          "end": 59,
+          "units": 1
+        },
+        {
+          "topic": "T14 Gen6 Sept2026: matched workload reported major deficit",
+          "start": 61,
+          "end": 62,
+          "units": 1
+        },
+        {
+          "topic": "MateBook university purchase requirements and optimization limits",
+          "start": 64,
+          "end": 65,
+          "units": 1
+        },
+        {
+          "topic": "Lightweight WM and unverified idle-power reports",
+          "start": 67,
+          "end": 68,
+          "units": 1
+        },
+        {
+          "topic": "ThinkPad P52: VM workload halves runtime",
+          "start": 70,
+          "end": 71,
+          "units": 1
+        },
+        {
+          "topic": "Power management tuning options and diagnostic tools",
+          "start": 73,
+          "end": 74,
+          "units": 1
+        },
+        {
+          "topic": "MateBook D14 2019: device-specific kernel argument",
+          "start": 76,
+          "end": 77,
+          "units": 1
+        },
+        {
+          "topic": "CachyOS gaming laptop: external SSD comparative test",
+          "start": 79,
+          "end": 80,
+          "units": 1
+        },
+        {
+          "topic": "Active and standby comparative reports; screen-use confound",
+          "start": 82,
+          "end": 83,
+          "units": 1
+        },
+        {
+          "topic": "Vendor driver coverage and hardware suitability hypotheses",
+          "start": 85,
+          "end": 86,
+          "units": 1
+        },
+        {
+          "topic": "RTX2050/Ryzen7535: hardware and dGPU tuning suggestions",
+          "start": 88,
+          "end": 89,
+          "units": 1
+        },
+        {
+          "topic": "Battery runtime anecdotes: positive, negative and uncertain",
+          "start": 91,
+          "end": 92,
+          "units": 1
+        },
+        {
+          "topic": "MacBook ACPI/idle tuning case",
+          "start": 94,
+          "end": 95,
+          "units": 1
+        },
+        {
+          "topic": "Distro security and team-size debate, adjacent to energy",
+          "start": 97,
+          "end": 98,
+          "units": 1
+        },
+        {
+          "topic": "Latitude11-3140 and LMDE6 battery deficit",
+          "start": 100,
+          "end": 101,
+          "units": 1
+        },
+        {
+          "topic": "HP AMD runtime versus estimated Windows result",
+          "start": 103,
+          "end": 104,
+          "units": 1
+        },
+        {
+          "topic": "ThinkPad x280/x390 dualboot runtime",
+          "start": 106,
+          "end": 107,
+          "units": 1
+        },
+        {
+          "topic": "Mixed June2026 comparisons and shutdown tradeoffs",
+          "start": 109,
+          "end": 110,
+          "units": 1
+        },
+        {
+          "topic": "RTX4050: PopOS runtime and spinning hibernate fans",
+          "start": 112,
+          "end": 113,
+          "units": 1
+        },
+        {
+          "topic": "X1 Carbon G6 degraded battery: light Void workload",
+          "start": 115,
+          "end": 116,
+          "units": 1
+        },
+        {
+          "topic": "Arch KDE X11 dualboot deficit and diagnostic proposals",
+          "start": 118,
+          "end": 119,
+          "units": 1
+        },
+        {
+          "topic": "Battery health checks and sudden-shutdown diagnosis",
+          "start": 121,
+          "end": 122,
+          "units": 1
+        },
+        {
+          "topic": "HP Spectre x360 Sep2021: suspend failure and battery log",
+          "start": 124,
+          "end": 125,
+          "units": 1
+        },
+        {
+          "topic": "HP Spectre CPU and AC settings snapshot",
+          "start": 127,
+          "end": 128,
+          "units": 1
+        },
+        {
+          "topic": "HP Spectre NVMe and graphics configuration snapshot",
+          "start": 130,
+          "end": 131,
+          "units": 1
+        },
+        {
+          "topic": "HP Spectre peripheral, PCI and USB runtime configuration",
+          "start": 133,
+          "end": 134,
+          "units": 1
+        },
+        {
+          "topic": "Charge thresholds versus physical battery isolation",
+          "start": 136,
+          "end": 137,
+          "units": 1
+        },
+        {
+          "topic": "High SOC, charge cycling and contested battery degradation",
+          "start": 139,
+          "end": 140,
+          "units": 1
+        },
+        {
+          "topic": "USB-C passthrough exceptions and high-load supplementation",
+          "start": 142,
+          "end": 143,
+          "units": 1
+        },
+        {
+          "topic": "Charge threshold dispute: repair experience vs BMS claims",
+          "start": 145,
+          "end": 146,
+          "units": 1
+        },
+        {
+          "topic": "Replacement economics and repairability",
+          "start": 148,
+          "end": 149,
+          "units": 1
+        },
+        {
+          "topic": "Charging practices and mobility tradeoffs / daily versus stationary charging",
+          "start": 151,
+          "end": 152,
+          "units": 1
+        },
+        {
+          "topic": "Charging practices and mobility tradeoffs / other hardware priorities",
+          "start": 154,
+          "end": 155,
+          "units": 1
+        },
+        {
+          "topic": "E495 and M1 MacBook media workload comparison",
+          "start": 157,
+          "end": 158,
+          "units": 1
+        },
+        {
+          "topic": "Feb2023 personalized runtime tuning: strategy and implementation",
+          "start": 160,
+          "end": 161,
+          "units": 1
+        },
+        {
+          "topic": "Screen, background services, browser tabs and other runtime tweaks",
+          "start": 163,
+          "end": 164,
+          "units": 1
+        },
+        {
+          "topic": "RT kernel and font-hinting power tradeoff dispute",
+          "start": 166,
+          "end": 167,
+          "units": 1
+        },
+        {
+          "topic": "Zephyrus GU605MV Jun2024: Windows/Fedora power draw and unresolved suggestions",
+          "start": 169,
+          "end": 170,
+          "units": 1
+        },
+        {
+          "topic": "General battery comparison: optimization and compatibility limits",
+          "start": 172,
+          "end": 173,
+          "units": 1
+        },
+        {
+          "topic": "Machine-tier battery estimates, not measured population",
+          "start": 175,
+          "end": 176,
+          "units": 1
+        },
+        {
+          "topic": "Chromebook Void versus ChromeOS and NixOS versus Lubuntu",
+          "start": 178,
+          "end": 179,
+          "units": 1
+        },
+        {
+          "topic": "CPU limits, distro tuning and performance/endurance tradeoffs",
+          "start": 181,
+          "end": 182,
+          "units": 1
+        },
+        {
+          "topic": "Surface Go2 Win11 to Q4OS runtime and memory report",
+          "start": 184,
+          "end": 185,
+          "units": 1
+        },
+        {
+          "topic": "HP OMEN16 baseline and hybrid GPU intervention",
+          "start": 187,
+          "end": 188,
+          "units": 1
+        },
+        {
+          "topic": "HP OMEN16 CPU tools, Wayland/display and backup advice",
+          "start": 190,
+          "end": 191,
+          "units": 1
+        },
+        {
+          "topic": "PopOS battery and fan behavior report",
+          "start": 193,
+          "end": 194,
+          "units": 1
+        },
+        {
+          "topic": "HP Envy17 NVIDIA setup and untested EnvyControl",
+          "start": 196,
+          "end": 197,
+          "units": 1
+        },
+        {
+          "topic": "ACPI and kernel power-management documentation leads",
+          "start": 199,
+          "end": 200,
+          "units": 1
+        },
+        {
+          "topic": "TLP and auto-cpufreq: conflicting combination outcomes",
+          "start": 202,
+          "end": 203,
+          "units": 1
+        },
+        {
+          "topic": "XPS13 quoted PowerTOP/thermald alternative to TLP/LMT",
+          "start": 205,
+          "end": 206,
+          "units": 1
+        },
+        {
+          "topic": "Dell G15 classroom constraint and hybrid GPU hypotheses",
+          "start": 208,
+          "end": 209,
+          "units": 1
+        },
+        {
+          "topic": "Dell G15 NVIDIA driver and live-USB comparative advice",
+          "start": 211,
+          "end": 212,
+          "units": 1
+        },
+        {
+          "topic": "Independent Windows vs Linux thermal and fan anecdotes",
+          "start": 214,
+          "end": 215,
+          "units": 1
+        },
+        {
+          "topic": "2020 contrasting battery and fan reports",
+          "start": 217,
+          "end": 218,
+          "units": 1
+        },
+        {
+          "topic": "XPS13 PopOS PowerTOP/TLP Docker workload parity",
+          "start": 220,
+          "end": 221,
+          "units": 1
+        },
+        {
+          "topic": "ASUS TUF505DY: endurance with performance penalty",
+          "start": 223,
+          "end": 224,
+          "units": 1
+        },
+        {
+          "topic": "MacBook endurance opinion with missing comparison context",
+          "start": 226,
+          "end": 227,
+          "units": 1
+        },
+        {
+          "topic": "Ubuntu optimization guide: watts, workload and energy caveat",
+          "start": 229,
+          "end": 230,
+          "units": 1
+        },
+        {
+          "topic": "Arch tuning regression: reduced draw but suspend crashes",
+          "start": 232,
+          "end": 233,
+          "units": 1
+        },
+        {
+          "topic": "Other runtime threshold and fresh-distro claims / cpupower report",
+          "start": 235,
+          "end": 236,
+          "units": 1
+        },
+        {
+          "topic": "Other runtime threshold and fresh-distro claims / migration threshold and distro comparison",
+          "start": 238,
+          "end": 239,
+          "units": 1
+        },
+        {
+          "topic": "Toshiba/Fedora/T480 counterexamples and battery-size caveats",
+          "start": 241,
+          "end": 242,
+          "units": 1
+        },
+        {
+          "topic": "Wayland and tuned ASUS UX305 report",
+          "start": 244,
+          "end": 245,
+          "units": 1
+        },
+        {
+          "topic": "Precision5530 failed suspend and loose Latitude comparison",
+          "start": 247,
+          "end": 248,
+          "units": 1
+        },
+        {
+          "topic": "Razer Blade14 unused GPU drain and unnamed workaround",
+          "start": 250,
+          "end": 251,
+          "units": 1
+        },
+        {
+          "topic": "Precision5520 and battery health counterexamples",
+          "start": 253,
+          "end": 254,
+          "units": 1
+        },
+        {
+          "topic": "ASUS TUF F15 shutdown drain and separate Chromebook/mouse-wake cases",
+          "start": 256,
+          "end": 257,
+          "units": 1
+        },
+        {
+          "topic": "Acer Aspire A514-54G suspend and hybrid-graphics diagnosis",
+          "start": 259,
+          "end": 260,
+          "units": 1
+        },
+        {
+          "topic": "Latitude Mint lid-drain and TLP/PPD fan reports",
+          "start": 262,
+          "end": 263,
+          "units": 1
+        },
+        {
+          "topic": "Suspend/hibernate modes and runtime deep-sleep advice",
+          "start": 265,
+          "end": 266,
+          "units": 1
+        },
+        {
+          "topic": "Intel VMD-related awake and suspend drain reports",
+          "start": 268,
+          "end": 269,
+          "units": 1
+        },
+        {
+          "topic": "Warm sleep possibly kernel5.16: tentative fix and unresolved follow-up",
+          "start": 271,
+          "end": 272,
+          "units": 1
+        },
+        {
+          "topic": "UPower regression and overnight heating/drain",
+          "start": 274,
+          "end": 275,
+          "units": 1
+        },
+        {
+          "topic": "Arch Secure Boot peripheral lead",
+          "start": 277,
+          "end": 278,
+          "units": 1
+        },
+        {
+          "topic": "Dell XPS13 runtime S3 and persistent-deep mixed reports",
+          "start": 280,
+          "end": 281,
+          "units": 1
+        },
+        {
+          "topic": "Dell Latitude7420 deep sleep Invalid argument and AHCI attempts",
+          "start": 283,
+          "end": 284,
+          "units": 1
+        },
+        {
+          "topic": "ThinkPad X1 Nano BIOS S3 sleep drain improvement",
+          "start": 286,
+          "end": 287,
+          "units": 1
+        },
+        {
+          "topic": "Acer Swift3 NVMe noacpi tradeoff and kernel regression hypothesis",
+          "start": 289,
+          "end": 290,
+          "units": 1
+        },
+        {
+          "topic": "Dell XPS9350 Arch Sway suspend shutdown and configuration",
+          "start": 292,
+          "end": 293,
+          "units": 1
+        },
+        {
+          "topic": "Separate suspend failure mechanisms and diagnostic leads",
+          "start": 295,
+          "end": 296,
+          "units": 1
+        },
+        {
+          "topic": "Firmware S3 availability, broken implementations and s0ix tradeoffs",
+          "start": 298,
+          "end": 299,
+          "units": 1
+        },
+        {
+          "topic": "Suspend draw: XPS9350 Lunar Lake and Intel diagnostics",
+          "start": 301,
+          "end": 302,
+          "units": 1
+        },
+        {
+          "topic": "Suspend draw: small measured/counted reports, different hardware",
+          "start": 304,
+          "end": 305,
+          "units": 1
+        },
+        {
+          "topic": "L14G3 suspend estimate and measurement method",
+          "start": 307,
+          "end": 308,
+          "units": 1
+        },
+        {
+          "topic": "Gaming laptop DDR5 S3 and refresh-rate power comparison",
+          "start": 310,
+          "end": 311,
+          "units": 1
+        },
+        {
+          "topic": "MacBook efficiency and Linux suspend comparison",
+          "start": 313,
+          "end": 314,
+          "units": 1
+        },
+        {
+          "topic": "Long-term sleep/hibernate use and reboot tradeoffs",
+          "start": 316,
+          "end": 317,
+          "units": 1
+        },
+        {
+          "topic": "Ubuntu GNOME lid versus manual suspend and hibernate advice",
+          "start": 319,
+          "end": 320,
+          "units": 1
+        },
+        {
+          "topic": "M1 MacBook vs T14s standby duration",
+          "start": 322,
+          "end": 323,
+          "units": 1
+        },
+        {
+          "topic": "XPS15 9550 standby and hibernate preference",
+          "start": 325,
+          "end": 326,
+          "units": 1
+        },
+        {
+          "topic": "ThinkPad standby model and opposite BIOS-mode experiences",
+          "start": 328,
+          "end": 329,
+          "units": 1
+        },
+        {
+          "topic": "Kernel/firmware standby tuning suggestions and unanswered question",
+          "start": 331,
+          "end": 332,
+          "units": 1
+        },
+        {
+          "topic": "Standby purchase criteria and Asahi M1 Air lead",
+          "start": 334,
+          "end": 335,
+          "units": 1
+        },
+        {
+          "topic": "Dell Latitude2019 multi-day standby and wake",
+          "start": 337,
+          "end": 338,
+          "units": 1
+        },
+        {
+          "topic": "Yoga9i Gen9 Linux features, standby and active runtime",
+          "start": 340,
+          "end": 341,
+          "units": 1
+        },
+        {
+          "topic": "ThinkPad X13G1 sysVinit XFCE missing-locker resolved suspend",
+          "start": 343,
+          "end": 344,
+          "units": 1
+        },
+        {
+          "topic": "ASUS TUF F16 failed suspend and conflicting NVIDIA/BIOS causes",
+          "start": 346,
+          "end": 347,
+          "units": 1
+        },
+        {
+          "topic": "Critical-battery automation, DE tools and UPower dispute",
+          "start": 349,
+          "end": 350,
+          "units": 1
+        },
+        {
+          "topic": "Li-ion deep-discharge mechanism and displayed0% caveat",
+          "start": 352,
+          "end": 353,
+          "units": 1
+        },
+        {
+          "topic": "AMD pstate competing governor configurations and TLP reports",
+          "start": 355,
+          "end": 356,
+          "units": 1
+        },
+        {
+          "topic": "CPU power limits, underclocking and scheduler/governor open questions",
+          "start": 358,
+          "end": 359,
+          "units": 1
+        }
+      ]
+    },
+    {
+      "theme": "adjacent",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/ai-view-v1/adjacent.md",
+      "sourceSha": "783649b6b5ff20eb97bec51b334b6a24563142b4",
+      "commit": "5fa91a1225f4495b87347baf907b223267a194e2",
+      "units": 35,
+      "full": 35,
+      "redirects": 0,
+      "chars": 22627,
+      "topics": [
+        {
+          "topic": "Adjacent / PayloadCMS: WordPress migration, stability and editing",
+          "start": 4,
+          "end": 5,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / PayloadCMS: recurring form-builder limitations",
+          "start": 7,
+          "end": 8,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / PayloadCMS: agency performance and data scale",
+          "start": 10,
+          "end": 11,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / PayloadCMS: editor scaling",
+          "start": 13,
+          "end": 14,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / PayloadCMS: extension and auth gaps",
+          "start": 16,
+          "end": 17,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / PayloadCMS: plugin flexibility versus cost and architecture",
+          "start": 19,
+          "end": 20,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / PayloadCMS: update and maintenance experience",
+          "start": 22,
+          "end": 23,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / PayloadCMS: existing Next.js integration, positive and negative",
+          "start": 25,
+          "end": 26,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / Personal GNOME software: two distinct AI-assisted player projects",
+          "start": 28,
+          "end": 29,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / AI economics: labor scarcity and capital advantage",
+          "start": 31,
+          "end": 32,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / AI economics: FOSS reproduction and maintenance",
+          "start": 34,
+          "end": 35,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / AI clones: existing competition, consistency and practical limitations",
+          "start": 37,
+          "end": 38,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / AI CAD: drafting versus engineering, scope and domain expertise",
+          "start": 40,
+          "end": 41,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / AI CAD: labor exposure and opposing adaptation predictions",
+          "start": 43,
+          "end": 44,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / Browser fingerprinting: platform exposure and user-agent modifications",
+          "start": 46,
+          "end": 47,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / Mobile Linux: headline, taxonomy and distinction from desktop",
+          "start": 49,
+          "end": 50,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / Mobile Linux: Android openness and alternative userspace",
+          "start": 52,
+          "end": 53,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / PayloadCMS production 2026 — Evaluation",
+          "start": 55,
+          "end": 56,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / PayloadCMS production 2026 — Car listings Vercel",
+          "start": 58,
+          "end": 59,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / PayloadCMS production 2026 — Other maintenance feedback",
+          "start": 61,
+          "end": 62,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / GNOME disposable software 2026 — Music player unmet needs",
+          "start": 64,
+          "end": 65,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / GNOME disposable software 2026 — Disposable software thesis",
+          "start": 67,
+          "end": 68,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / GNOME disposable software 2026 — Authorship/open models",
+          "start": 70,
+          "end": 71,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / AI software labor economics Oct2026 — Jevons and hiring",
+          "start": 73,
+          "end": 74,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / AI CAD and engineering — Adam new/SolidWorks Dec2026",
+          "start": 76,
+          "end": 77,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / AI CAD and engineering — Existing CAD libraries",
+          "start": 79,
+          "end": 80,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / AI CAD and engineering — Model-based definition",
+          "start": 82,
+          "end": 83,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / AI CAD and engineering — SolidWorks chatbot demo",
+          "start": 85,
+          "end": 86,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / Browser fingerprinting — VPN/Tor",
+          "start": 88,
+          "end": 89,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / Browser fingerprinting — Behavioral tracking",
+          "start": 91,
+          "end": 92,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / Mobile Linux market Dec2026 — Orange Pi5 compatibility",
+          "start": 94,
+          "end": 95,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / Mobile Linux market Dec2026 — PinePhone Pro FreeBSD",
+          "start": 97,
+          "end": 98,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / Mobile Linux market Dec2026 — Mobile UX",
+          "start": 100,
+          "end": 101,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / Mobile Linux market Dec2026 — GrapheneOS",
+          "start": 103,
+          "end": 104,
+          "units": 1
+        },
+        {
+          "topic": "Adjacent / Mobile Linux market Dec2026 — Efficiency debate",
+          "start": 106,
+          "end": 107,
+          "units": 1
+        }
+      ]
+    },
+    {
+      "theme": "media",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/ai-view-v1/media.md",
+      "sourceSha": "5b641410a9b1e7fda70d5cc63068fd9487d885d8",
+      "commit": "da0277a4424e801407832cc41665a7a54ffd779a",
+      "units": 6,
+      "full": 6,
+      "redirects": 0,
+      "chars": 1625,
+      "topics": [
+        {
+          "topic": "External dependencies and migration",
+          "start": 4,
+          "end": 7,
+          "units": 3
+        },
+        {
+          "topic": "Desktop media dependencies",
+          "start": 9,
+          "end": 11,
+          "units": 2
+        },
+        {
+          "topic": "OS update satire and media-only records",
+          "start": 13,
+          "end": 14,
+          "units": 1
+        }
+      ]
+    }
+  ]
+}
