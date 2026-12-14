@@ -1,0 +1,61 @@
+{
+  "runs": [
+    {
+      "id": "P004",
+      "words": 7968,
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "rows": 22,
+        "uniqueEvidence": 389,
+        "coveredTargets": 62,
+        "excludedTargets": 13,
+        "totalTargets": 75,
+        "contextCount": 0
+      },
+      "elapsedMs": 48052,
+      "timingNote": "Start recorded after initial fetch; initial fetch excluded, repeated retrieval after truncation included."
+    },
+    {
+      "id": "P005",
+      "words": 7931,
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "rows": 20,
+        "uniqueEvidence": 445,
+        "coveredTargets": 94,
+        "excludedTargets": 4,
+        "totalTargets": 98,
+        "contextCount": 0
+      },
+      "elapsedMs": 45025
+    },
+    {
+      "id": "P010",
+      "words": 7845,
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "rows": 12,
+        "uniqueEvidence": 321,
+        "coveredTargets": 66,
+        "excludedTargets": 2,
+        "totalTargets": 68,
+        "contextCount": 0
+      },
+      "elapsedMs": 32786
+    }
+  ],
+  "elapsedMs": 125863,
+  "records": 241,
+  "words": 23744,
+  "throughput": 114.88682138515688,
+  "limitations": [
+    "P004 initial fetch excluded; retry included",
+    "Structural validation only",
+    "No independent semantic audit",
+    "P010 anti-cheat evasion details summarized at high level"
+  ],
+  "productionAccepted": false
+}
