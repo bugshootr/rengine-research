@@ -1,0 +1,283 @@
+{
+  "id": "P006",
+  "candidateBlobSha": "79edcb9e6b2e2a849256645297f5166959baa872",
+  "sourceBlobSha": "8db7c5e3008b5208739137f17214f0ae9adf5327",
+  "chunkCountRead": 4,
+  "targetsReviewed": 80,
+  "rowsReviewed": 33,
+  "exclusionsReviewed": 10,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "rowOrdinal": 2,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        19869,
+        19870,
+        19873,
+        19874,
+        19875
+      ],
+      "targetIds": [
+        "R4449",
+        "R4450",
+        "R4451"
+      ],
+      "explanation": "Windows MSRP $150 and concern about internet restrictions are compressed to generic cost/privacy; high-spec recommender expressly less technically involved than OP.",
+      "proposedRepair": "CachyOS high-spec|recommender less technically involved than OP, accepts game tradeoffs to avoid claimed Windows $150 MSRP/ads/subscriptions/internet restrictions/privacy changes; second exact-spec owner recommends Cachy|opinions, price not verified|19867-19875"
+    },
+    {
+      "rowOrdinal": 3,
+      "type": "scope distortion",
+      "severity": "material",
+      "pointers": [
+        19877,
+        19882,
+        19901,
+        19902,
+        19903,
+        19938,
+        19939,
+        19940
+      ],
+      "targetIds": [
+        "R4452",
+        "R4454",
+        "R4456",
+        "R4459"
+      ],
+      "explanation": "Compound heading NVIDIA DX12 performance places the 25% figure under DX12 although its source says DX titles without narrowing API generation. Other estimates explicitly cover DX12 or NVIDIA gaming generally. Preserve distinct scopes.",
+      "proposedRepair": "NVIDIA performance|DX12 5–20% claimed, stronger GPU larger gap; separate NVIDIA gaming estimate 10–20% game-dependent; another claims 25% in DX titles (not specified DX12), selected updated titles 20–23% with new features enabled, fix pending|conflicting unbenchmarked estimates|19877,19882,19901-19903,19938-19940"
+    },
+    {
+      "rowOrdinal": 3,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        19882,
+        19883
+      ],
+      "targetIds": [
+        "R4454"
+      ],
+      "explanation": "Commenter predicts rapid narrowing and attributes faster development/compatibility work partly to AI; ledger omits both causal attribution and forecast.",
+      "proposedRepair": "DX12 gap|commenter claims 5–20% loss, larger on stronger GPUs, narrowing rapidly; attributes development acceleration partly to AI|opinion, not measured|19882-19883"
+    },
+    {
+      "rowOrdinal": 6,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        19941,
+        19942,
+        19943,
+        19944,
+        19945
+      ],
+      "targetIds": [
+        "R4459"
+      ],
+      "explanation": "VRAM claim specifically says overflow used even when not exhausting VRAM on Windows, argues other GPU brands lack this pattern, and open driver less open than AMD/Intel. Readiness estimate explicitly disclaimed by prior failed estimate four years earlier.",
+      "proposedRepair": "NVIDIA VRAM/driver|commenter alleges Windows uses VRAM overflow even below capacity, Linux support deficient causing higher allocation or near-limit crashes; says not seen on other brands, open driver less open than AMD/Intel; 4y/2 generations, further ~1y forecast explicitly unreliable|unverified claims|19941-19945"
+    },
+    {
+      "rowOrdinal": 9,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        19927,
+        19928,
+        19929,
+        19930
+      ],
+      "targetIds": [
+        "R4458"
+      ],
+      "explanation": "General game-dependent performance observation and possible gains attributed to less bloat omitted; evidence pointers retained but proposition absent.",
+      "proposedRepair": "Linux gaming performance|high-spec hardware likely adequate for games that run; game-dependent dips or gains possibly from less bloat, ProtonDB for game-specific checks/tweaks|commenter opinion, no benchmark|19927-19930"
+    },
+    {
+      "rowOrdinal": 11,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        19955,
+        19965,
+        19966
+      ],
+      "targetIds": [
+        "R4463"
+      ],
+      "explanation": "Exact ProtonDB/Bazzite URLs and an ambiguous Secure Boot caveat to Windows coexistence omitted. Do not repair by asserting Secure Boot incompatibility; wording unclear.",
+      "proposedRepair": "Arch KDE migration leads|https://www.protondb.com/ ; https://bazzite.gg/# novice option; commenter mentions Secure Boot in dualboot advice with unclear wording, no universal incompatibility established|recommendations, links unread|19955,19965-19966"
+    },
+    {
+      "rowOrdinal": 16,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        20002
+      ],
+      "targetIds": [
+        "R4468"
+      ],
+      "explanation": "Claude setup recommendation was conditional on having a subscription, not unqualified.",
+      "proposedRepair": "Fedora setup|Claude suggested as configuration aid if already subscribed|advice, no test|20002"
+    },
+    {
+      "rowOrdinal": 17,
+      "type": "scope distortion",
+      "severity": "material",
+      "pointers": [
+        20011,
+        20012
+      ],
+      "targetIds": [
+        "R4469"
+      ],
+      "explanation": "Source says VSR and DLDSR absent 'at all', then specifically qualifies lack of homogenized control panel settings on Wayland. Heading 'Wayland NVIDIA missing features' can narrow all three claims to Wayland.",
+      "proposedRepair": "NVIDIA features|VSR/DLDSR absent per commenter; specifically Wayland lacks unified control-panel settings; still prefers Linux|dated unverified report, distinct scope|20011-20012"
+    },
+    {
+      "rowOrdinal": 21,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        13192,
+        13193,
+        13195,
+        13196,
+        13197,
+        13198,
+        13205,
+        13208
+      ],
+      "targetIds": [
+        "R2784"
+      ],
+      "explanation": "Migration decision loses iPhone/iPad integration motive, possible Mac plus gaming PC and existing PS5/2 original Switches/Switch2 alternatives; RAM kit exact 2x16 TEAMFORCE Vulcan and existing app-install familiarity/open DE choice omitted.",
+      "proposedRepair": "Bazzite migrant|Ubuntu2005–09, Mac Snow Leopard→Mojave2009–18, Windows gaming builds XP→11; iPhone/iPad integration desired, Mac cost/game limitations; possible Mac+gaming PC, household PS5/2 OG Switch/Switch2; 2x16GB TEAMFORCE Vulcan DDR5-6000 CL38, familiar app installation/open to any distro/DE|OP constraints|13192-13198,13205,13208"
+    },
+    {
+      "rowOrdinal": 23,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        13238,
+        13239,
+        13240,
+        13241,
+        13242
+      ],
+      "targetIds": [
+        "R2796"
+      ],
+      "explanation": "Bazzite NVIDIA GameMode success is specifically a ~4-year-old desktop, card unknown, explicitly not recent high-end; important limitation for extrapolation to new NVIDIA GPUs.",
+      "proposedRepair": "Bazzite Steam Deck image KDE/GameMode|used AMD system and ~4y-old NVIDIA gaming desktop, card unknown/not recent high-end; minor NVIDIA GameMode issues earlier, not noticed lately|firsthand limited hardware scope|13238-13242"
+    },
+    {
+      "rowOrdinal": 26,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        9468,
+        9470,
+        9525,
+        9526,
+        9527
+      ],
+      "targetIds": [
+        "R1937"
+      ],
+      "explanation": "Heading notes reversal but row does not explicitly retain final recommendation: Windows for gaming, Mac preferred daily, Linux not recommended even after multi-distro trial; legacy Win7 actions 1–2 clicks omitted.",
+      "proposedRepair": "Gaming-only PC migration reversal Apr2026|tested five distros, Bazzite easiest, nevertheless rejects Linux for own gaming workflow; Windows preferred for gaming, Mac daily; Win11 legacy menus extra clicks vs Win7 1–2 clicks|OP preference|9468-9472,9476-9483,9525-9527"
+    },
+    {
+      "rowOrdinal": 29,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        9587,
+        9588,
+        9589,
+        9590,
+        9591,
+        9592,
+        9593,
+        9594
+      ],
+      "targetIds": [
+        "R1953"
+      ],
+      "explanation": "Regular distro recommendation retained but critic's stated reason (immutable especially confusing despite gaming-beginner positioning, Windows mimicry expectations) is underrepresented. Critic assumes little research; that is allegation, not fact.",
+      "proposedRepair": "Immutable distro critique|commenter considers immutable gaming-oriented setup especially confusing/pointless for learning general Linux; recommends regular distro/basic package manager and adapting workflow rather than expecting Windows mimicry|opinion, research-effort allegation unverified|9587-9594"
+    },
+    {
+      "rowOrdinal": 30,
+      "type": "scope distortion",
+      "severity": "minor",
+      "pointers": [
+        9513,
+        9514,
+        9515,
+        9516
+      ],
+      "targetIds": [
+        "R1937"
+      ],
+      "explanation": "OP's 20–30% best-case loss estimate explicitly says work underway; gaming rig GPU model/measurement not supplied in this thread. Current row correctly qualifies estimate but omits ongoing-work caveat.",
+      "proposedRepair": "NVIDIA new DX12|OP alleges 20–30% FPS drop best case, more worst case; says work underway; GPU/benchmark unspecified|dated subjective estimate|9513-9516"
+    },
+    {
+      "rowOrdinal": 32,
+      "type": "material omission",
+      "severity": "minor",
+      "pointers": [
+        9545,
+        9546,
+        9548,
+        9549,
+        9550,
+        9551
+      ],
+      "targetIds": [
+        "R1945"
+      ],
+      "explanation": "Career transition from Windows-only experience to rapid Linux upskilling due cloud adoption and claim most (not all) servers/services Linux only partially preserved.",
+      "proposedRepair": "IT career|Windows-only Win95B/AD background, cloud drove rapid Linux upskilling, claims most not all servers/services Linux; 15+y use but some musician VSTs require spare Win10 laptop|firsthand plus broad unverified industry claim|9545-9554"
+    },
+    {
+      "rowOrdinal": 33,
+      "type": "material omission",
+      "severity": "material",
+      "pointers": [
+        9564,
+        9565,
+        9566,
+        9567,
+        9614,
+        9615,
+        9616,
+        9617,
+        9618
+      ],
+      "targetIds": [
+        "R1947",
+        "R1960",
+        "R1961"
+      ],
+      "explanation": "Decades of business/home dual-OS use and former admin's conditional preference absent; gaming specifically prevents Linux daily-driver choice; Capture One/LoL user runs other work on Linux.",
+      "proposedRepair": "Mixed OS|decades business/home user, not big gamers, Ubuntu PVR/file server stable and Mint LibreOffice contemplated; LoL/Capture One sole Windows uses, other work Linux; former Linux admin prefers Windows desktop due gaming, would lean Linux daily if not gamer|distinct firsthand workflows|9564-9567,9614-9618"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Full source and ledger compared; no independently adjudicated atomic gold set or exact recall estimate.",
+    "No indexed media dependency for P006; linked external pages not opened. Dated game/driver performance claims remain attributed, not independently benchmarked.",
+    "Exclusions individually checked: R2789 agreement/encouragement, R3207 thanks, R2797 gatekeeping insult, R2798 rebuke, R2799 rebuke with already-cited Linux background, R2800 personal attack, R3205 personal attack, R2804 bare negative recommendation with rationale retained at R3204, R3203 asks why (reply cited), R1938 asks model (R1939 answer cited). No material false exclusion found.",
+    "Minor omissions include source leads and qualifiers useful to interpretation. No production acceptance."
+  ],
+  "elapsedMs": 106492,
+  "origin": "A01; independent source/ledger comparison"
+}
