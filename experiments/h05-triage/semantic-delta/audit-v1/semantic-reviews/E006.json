@@ -1,0 +1,410 @@
+{
+  "schema": "semantic-audit-v1-pack",
+  "pack": "E006",
+  "candidateBlobSha": "38cc019b9fd93b15d179d88731b9b15e0014840e",
+  "sourceBlobSha": "4bf6dcc28dc471ad548ccb4f0df4f6844b99a2bb",
+  "chunkCountRead": 3,
+  "targetsReviewed": 134,
+  "contextReviewed": 0,
+  "rowsReviewed": 23,
+  "exclusionsReviewed": 16,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "pointers": [
+        17781,
+        17782,
+        17805,
+        17806
+      ],
+      "targetIds": [
+        "R3806",
+        "R3808"
+      ],
+      "detail": "Upgrade is not a demonstrated remedy; the ledger states no confirmed fix but the one-off hypothesis could be made explicit.",
+      "proposedRepair": "No recurrence at report time; OP suspects one-off and hopes full upgrade resolves; cause/fix unknown."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 3,
+      "pointers": [
+        17801,
+        17802
+      ],
+      "targetIds": [
+        "R3807"
+      ],
+      "detail": "Suggestion to post decoded text for kernel experts is omitted.",
+      "proposedRepair": "QR scan not diagnostic for commenters; seek knowledgeable kernel review of decoded logs."
+    },
+    {
+      "kind": "unsupported claim",
+      "severity": "minor",
+      "rowOrdinal": 3,
+      "pointers": [
+        17825,
+        17826
+      ],
+      "targetIds": [
+        "R3815"
+      ],
+      "detail": "Distinction between scanning and following a URL is supported by 17826, which is not cited in this row.",
+      "proposedRepair": "Cite 17825–17826 for commenter distinction; no absolute safety guarantee."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 3,
+      "pointers": [
+        17851,
+        17852
+      ],
+      "targetIds": [
+        "R3830"
+      ],
+      "detail": "Commenter recommends AI-assisted log reading with explicit trust caveat; ledger loses caveat while retaining attribution challenge.",
+      "proposedRepair": "Commenter suggests assisted crash-log interpretation, explicitly cautions against complete trust; no independent diagnosis."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 5,
+      "pointers": [
+        33228,
+        33229,
+        33230,
+        33231
+      ],
+      "targetIds": [
+        "R7666"
+      ],
+      "detail": "Ledger says Canonical report if reproduced, whereas source says retry without newest installer and if it reboots, report bug. This reverses apparent condition; wording is somewhat ambiguous but not support for reproduction criterion.",
+      "proposedRepair": "OP suspects installer update incomplete; retry without update, report to Canonical if retry reboots as stated; outcome unknown."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 6,
+      "pointers": [
+        32853,
+        32856
+      ],
+      "targetIds": [
+        "R7605",
+        "R7606"
+      ],
+      "detail": "OP says requested Microsoft Wayland support; suggested Mint Cinnamon 27 was a future release expected in weeks, not a confirmed available alternative.",
+      "proposedRepair": "Microsoft guest-tools Wayland support requested; commenter suggests forthcoming Mint Cinnamon27 X11/Ubuntu26.04 base, untested."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 7,
+      "pointers": [
+        32866,
+        32867
+      ],
+      "targetIds": [
+        "R7611"
+      ],
+      "detail": "Source adds argument that reproducible widespread trigger would affect many systems; 99% hardware estimate properly caveated but rationale omitted.",
+      "proposedRepair": "Commenter alleges 99% hardware for nonreproducible panics and expects reproducible installer trigger would affect many users; no evidence."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 8,
+      "pointers": [
+        35950,
+        35951
+      ],
+      "targetIds": [
+        "R8335"
+      ],
+      "detail": "OP also cites Fedora's advertised reliability and Linus's use as reasons for expecting reliability; ledger compresses to generic expectation.",
+      "proposedRepair": "OP expects advertised Fedora reliability, cites Linus usage; rejects eight-hour migration burden."
+    },
+    {
+      "kind": "material omission",
+      "severity": "material",
+      "rowOrdinal": 13,
+      "pointers": [
+        13131,
+        13132
+      ],
+      "targetIds": [
+        "R2764"
+      ],
+      "detail": "Hardware-dependent qualifier omitted: OP speculates CachyOS advantage may be more noticeable on newer hardware.",
+      "proposedRepair": "No perceived gaming difference on R5 3600/RX6600; newer hardware may differ per OP, not tested."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 15,
+      "pointers": [
+        13160,
+        13161
+      ],
+      "targetIds": [
+        "R2772",
+        "R2773"
+      ],
+      "detail": "FPS loss is a broad commenter assertion, not an observed measured loss; 'reported generally' risks implying benchmark or experience.",
+      "proposedRepair": "Commenter asserts some FPS loss with Proton; no measurement/configuration supplied."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 16,
+      "pointers": [
+        13173,
+        13174,
+        13175,
+        13176,
+        13179,
+        13182,
+        13184,
+        13185,
+        13186
+      ],
+      "targetIds": [
+        "R2781",
+        "R2782"
+      ],
+      "detail": "Several relevant details lost: criticism of downvotes/ignorance about gaming, Microsoft Answers generic fix advice/thread closure, Event Viewer warning despite unfixable SSD freeze, Windows ease conditional on accepting defaults, Mac comparison and paid OS $100 ad objection.",
+      "proposedRepair": "Community hostility/ignorance and downvotes discourage adoption; Win support generic advice/thread closure, SATA freeze persisted despite logged warning; ease conditional on accepting defaults, Mac comparator; paid $100 OS ads disliked."
+    },
+    {
+      "kind": "unsupported claim",
+      "severity": "minor",
+      "rowOrdinal": 17,
+      "pointers": [
+        28359,
+        28360,
+        28361
+      ],
+      "targetIds": [
+        "R6435"
+      ],
+      "detail": "Young project and MIT license are supported by later source pointers but omitted from row17's citations; row18 cites them without stating license.",
+      "proposedRepair": "Add 28359–28361 to row17 for young/MIT/author-tested claims."
+    },
+    {
+      "kind": "numerical error",
+      "severity": "material",
+      "rowOrdinal": 18,
+      "pointers": [
+        28347
+      ],
+      "targetIds": [
+        "R6435"
+      ],
+      "detail": "Compressed phrase 'EQ7 themes5 UI styles' is ambiguous and can imply seven-band EQ; source gives unspecified equalizer, seven themes and five UI styles.",
+      "proposedRepair": "Equalizer (band count unspecified); 7 themes; 5 interface styles."
+    },
+    {
+      "kind": "material omission",
+      "severity": "material",
+      "rowOrdinal": 19,
+      "pointers": [
+        28370,
+        28371,
+        28372,
+        28373
+      ],
+      "targetIds": [
+        "R6437",
+        "R6438"
+      ],
+      "detail": "Specific combined cue+TTA and cue+WAV/FLAC use cases motivating request omitted; plain-file support does not establish support for these combinations.",
+      "proposedRepair": "User requires cue+TTA, cue+WAV/FLAC and .m3u; plain formats supported per dev; CUE/.m3u planned, combined compatibility untested."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 19,
+      "pointers": [
+        28375,
+        28376,
+        28377,
+        28385
+      ],
+      "targetIds": [
+        "R6440",
+        "R6444"
+      ],
+      "detail": "Alternative opening via path in search bar and developer motivation personal interest/no suitable alternative for laptop omitted.",
+      "proposedRepair": "Open file/folder via search path or CLI; recursive tags/covers and save playlist; personal interest and no suitable laptop alternative motivated project."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 21,
+      "pointers": [
+        28408
+      ],
+      "targetIds": [
+        "R6456"
+      ],
+      "detail": "Author explicitly regards fully manual coding as slow and unproductive; ledger retains only AI-tool acknowledgment.",
+      "proposedRepair": "Developer acknowledges Claude assistance, argues manual-only coding slow/unproductive; denies inability to write code."
+    },
+    {
+      "kind": "minor redundancy/noise",
+      "severity": "minor",
+      "rowOrdinal": 21,
+      "pointers": [
+        28410
+      ],
+      "targetIds": [
+        "R6458"
+      ],
+      "detail": "Rust question has no answer beyond excluded Scratch joke; Go identity already explicit. Including it adds noise.",
+      "proposedRepair": "Retain Go identity and omit unanswered Rust question as redundant."
+    },
+    {
+      "kind": "material omission",
+      "severity": "material",
+      "rowOrdinal": 22,
+      "pointers": [
+        18328,
+        18329,
+        18330,
+        18358
+      ],
+      "targetIds": [
+        "R3968",
+        "R3979"
+      ],
+      "detail": "Game identity missing from ledger despite canonical moderation URL identifying r/Endfield. Preserve subreddit scope, not inferred exact edition or update version.",
+      "proposedRepair": "ACE compatibility reports in r/Endfield Oct2026; exact build/update unidentified; no ban assurance."
+    },
+    {
+      "kind": "misattribution",
+      "severity": "material",
+      "rowOrdinal": 23,
+      "pointers": [
+        18360,
+        18361,
+        18362,
+        18363
+      ],
+      "targetIds": [
+        "R3981"
+      ],
+      "detail": "‘Wuwa crashes’ overstates source: commenter reports ACE-associated crashes, first encountered ACE through Wuwa; does not establish crashes were in Wuwa. Windows reinstall/persistence claim is separate from OP's game/OS.",
+      "proposedRepair": "Separate Windows user reports crashes associated with ACE, encountered via Wuwa, persistence after game removal and OS reinstall; causal attribution unverified."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 1,
+      "pointers": [
+        17779
+      ],
+      "targetIds": [
+        "R3806"
+      ],
+      "detail": "R3806 panic screenshot retained; hardware identification and QR contents not independently verified.",
+      "proposedRepair": "Retain https://i.redd.it/exqgi2qa7s6i1.jpeg; only text-supported observations until media review."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 5,
+      "pointers": [
+        32828
+      ],
+      "targetIds": [
+        "R7596"
+      ],
+      "detail": "R7596 installer crash screenshot retained, not reviewed.",
+      "proposedRepair": "Retain https://i.redd.it/qypd9v29ao6i1.png; error details unresolved."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 8,
+      "pointers": [
+        35908
+      ],
+      "targetIds": [
+        "R8319"
+      ],
+      "detail": "R8319 crash reporter screenshot retained; commenter/OP identification is textual only.",
+      "proposedRepair": "Retain https://i.redd.it/9f9i5ju10heg1.png; screenshot details unverified."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 12,
+      "pointers": [
+        13124,
+        13125
+      ],
+      "targetIds": [
+        "R2760"
+      ],
+      "detail": "R2760 migration video retained; only title and comments read.",
+      "proposedRepair": "Retain https://www.youtube.com/watch?v=XlTgkkd-I9A; video content unresolved."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 17,
+      "pointers": [
+        28332,
+        28333
+      ],
+      "targetIds": [
+        "R6435"
+      ],
+      "detail": "R6435 gallery retained; UI not independently observed.",
+      "proposedRepair": "Retain https://www.reddit.com/gallery/1ygz10e; verify visual claims separately."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 21,
+      "pointers": [
+        28404,
+        28405,
+        28406,
+        28407
+      ],
+      "targetIds": [
+        "R6455"
+      ],
+      "detail": "R6455 screenshot retained; no inference from image about authorship.",
+      "proposedRepair": "Keep R6455 image URL and authorship allegation as distinct unverified text."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 22,
+      "pointers": [
+        18328,
+        18329
+      ],
+      "targetIds": [
+        "R3968"
+      ],
+      "detail": "R3968 screenshot retained, driver error reported only in text.",
+      "proposedRepair": "Retain https://i.redd.it/wuydnc9w5nvh1.jpeg; no independent error details or anti-cheat assurance."
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Text-only review. All seven inventoried media links retained; none inspected. No production acceptance or adjudicated atomic gold set.",
+    "All 16 exclusions independently checked against source; no distinct decision-relevant omitted text identified in these exclusions. R3979 moderation URL used only to establish thread scope, not as target finding.",
+    "Row ordinals 1-based; proposed repairs do not add operational anti-cheat bypass details."
+  ],
+  "elapsedMs": 87041,
+  "origin": "A02",
+  "originalUnchanged": true
+}
