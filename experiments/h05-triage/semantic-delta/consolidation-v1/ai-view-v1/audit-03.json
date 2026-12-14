@@ -1,0 +1,53 @@
+{
+  "schema": "ai-view-roundtrip-audit-v1",
+  "part": 3,
+  "sourceSha": "2328b2ed039bd2f2325a7ca0c102125567ae27a8",
+  "manifestSha": "1873d0f3b0b1d892c779ac9f0825fdd75b3a4a87",
+  "adjudicationSha": "97a1644f3231d743cc8a538d92f3bc5609eb392f",
+  "results": [
+    {
+      "theme": "office",
+      "sha": "34bd345e1171d9c72595b6aefc67ca8e6b219712",
+      "units": 125,
+      "full": 125,
+      "redirects": 0,
+      "chars": 61222,
+      "topics": 125,
+      "newlineNormalized": 0,
+      "errors": []
+    },
+    {
+      "theme": "energy",
+      "sha": "7db399452b10870d83a78da1a3bd6b3125fb5d39",
+      "units": 119,
+      "full": 119,
+      "redirects": 0,
+      "chars": 67564,
+      "topics": 119,
+      "newlineNormalized": 0,
+      "errors": []
+    },
+    {
+      "theme": "adjacent",
+      "sha": "85e484c245dbc5793d3f61c0a19e4ab3929740d2",
+      "units": 35,
+      "full": 35,
+      "redirects": 0,
+      "chars": 22627,
+      "topics": 35,
+      "newlineNormalized": 0,
+      "errors": []
+    },
+    {
+      "theme": "media",
+      "sha": "97c8f2d784e121337cc8523b4e00c86d10460af6",
+      "units": 6,
+      "full": 6,
+      "redirects": 0,
+      "chars": 1625,
+      "topics": 3,
+      "newlineNormalized": 0,
+      "errors": []
+    }
+  ]
+}
