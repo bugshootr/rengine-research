@@ -1,0 +1,2528 @@
+{
+  "schema": "thematic-consolidation-v1",
+  "theme": "audio",
+  "packetBlobSha": "ccb3d4dfd249a573b4a3dcd51d047066a60542e8",
+  "status": "candidate",
+  "primaryIds": [
+    "P011:18",
+    "P011:19",
+    "P011:20",
+    "P011:21",
+    "P011:22",
+    "P011:23",
+    "P011:24",
+    "P011:25",
+    "P011:26",
+    "P011:27",
+    "P011:28",
+    "P012:8",
+    "P012:9",
+    "P012:10",
+    "P012:11",
+    "P012:12",
+    "P012:13",
+    "P012:14",
+    "P012:15",
+    "P012:16",
+    "P012:17",
+    "P012:18",
+    "P012:19",
+    "P012:20",
+    "P012:21",
+    "P012:22",
+    "P012:23",
+    "P012:24",
+    "P012:25",
+    "P012:26",
+    "P012:27",
+    "P012:28",
+    "P012:29",
+    "P012:30",
+    "P012:31",
+    "P012:32",
+    "P012:33",
+    "P012:34",
+    "P012:35",
+    "P017:31",
+    "P017:32",
+    "P017:33",
+    "P017:34",
+    "P017:35",
+    "P017:36",
+    "P017:37",
+    "P020:1",
+    "P020:2",
+    "P020:3",
+    "P020:4",
+    "P020:5",
+    "P020:6",
+    "P020:7",
+    "P020:8",
+    "P020:9",
+    "P020:10",
+    "P020:11",
+    "P020:12",
+    "P020:13",
+    "P020:14",
+    "P020:15",
+    "P020:16",
+    "P020:17",
+    "P020:18",
+    "P020:19",
+    "P020:20",
+    "P020:21",
+    "P020:22",
+    "P020:23",
+    "P020:24",
+    "P020:25",
+    "P020:26",
+    "P020:27",
+    "P020:28",
+    "P020:29",
+    "P020:30",
+    "P020:31",
+    "P020:32",
+    "P020:33",
+    "P020:34",
+    "P020:35",
+    "P020:36",
+    "P020:37",
+    "P020:38",
+    "P020:39",
+    "P020:40",
+    "P020:41",
+    "P021:1",
+    "P021:2",
+    "P021:3",
+    "P021:4",
+    "P021:5",
+    "P021:6",
+    "P021:7",
+    "P021:8",
+    "P021:9",
+    "P021:10",
+    "P021:11",
+    "P021:12",
+    "P021:13",
+    "P021:14",
+    "P021:15",
+    "P021:16",
+    "P021:17",
+    "P021:18",
+    "P021:19",
+    "P021:20",
+    "P021:21",
+    "P021:22",
+    "P021:23",
+    "P021:24",
+    "P027:1",
+    "P027:2",
+    "P027:3",
+    "P027:4",
+    "P027:5",
+    "P027:6",
+    "P027:7",
+    "P027:8",
+    "P027:9",
+    "P027:10",
+    "P027:11",
+    "P027:12",
+    "P027:13",
+    "P027:14",
+    "P027:15",
+    "P027:16",
+    "P027:17",
+    "P027:18",
+    "P027:19",
+    "P027:20",
+    "P027:21",
+    "P027:22",
+    "P027:23",
+    "P027:24",
+    "P027:25",
+    "P027:26",
+    "P027:27",
+    "P027:28",
+    "P027:29",
+    "P027:30",
+    "P027:31",
+    "P027:32",
+    "P027:33",
+    "P027:34",
+    "P027:35",
+    "P027:36",
+    "P027:37",
+    "P028:23",
+    "P028:24",
+    "P028:25",
+    "P034:1",
+    "P034:2",
+    "P034:3",
+    "P034:4",
+    "P034:5",
+    "P034:6",
+    "P034:7",
+    "P034:8",
+    "P034:9",
+    "P034:10",
+    "P034:11",
+    "P034:12",
+    "P034:13",
+    "P034:14",
+    "P034:15",
+    "P034:16",
+    "P034:17",
+    "P034:18",
+    "P034:19",
+    "P034:20",
+    "P034:21",
+    "P034:22",
+    "P034:23",
+    "P034:24",
+    "P034:25",
+    "P034:26",
+    "P034:27",
+    "P034:31",
+    "P034:32",
+    "P048:1",
+    "P048:2",
+    "P048:3",
+    "P048:4",
+    "P048:5",
+    "P048:6",
+    "P048:7",
+    "P048:8",
+    "P048:9",
+    "P048:10",
+    "P048:11",
+    "P048:12",
+    "P048:13",
+    "P048:14",
+    "P048:15",
+    "P048:16",
+    "P048:17",
+    "P048:18",
+    "P048:21",
+    "P048:22",
+    "P048:23",
+    "P048:24",
+    "P048:25",
+    "P048:26",
+    "P048:27",
+    "P048:28",
+    "P048:29",
+    "P048:30",
+    "P048:31",
+    "P048:32",
+    "P048:33",
+    "P048:34",
+    "P048:35",
+    "P048:36",
+    "P048:37",
+    "P048:38",
+    "P048:39",
+    "P048:40",
+    "P048:41",
+    "P048:42",
+    "P048:43",
+    "P048:44",
+    "P048:45",
+    "P048:46",
+    "P048:47",
+    "P048:48",
+    "P048:49",
+    "P048:50",
+    "P048:51",
+    "P048:52",
+    "P048:53",
+    "P048:54",
+    "P048:55",
+    "P048:56",
+    "E001:20",
+    "E001:21",
+    "E001:22",
+    "E001:23",
+    "E001:24",
+    "E001:25",
+    "E004:17",
+    "E004:18",
+    "E004:19",
+    "E004:20",
+    "E006:17",
+    "E006:18",
+    "E006:19",
+    "E006:20",
+    "E006:21",
+    "E007:27",
+    "E007:28"
+  ],
+  "secondaryIds": [],
+  "units": [
+    {
+      "id": "AU001",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "May2025 Arch user reports full switch to Linux production, native tools daily, recommends modern PipeWire distro/Bitwig; co-founded Linux Audio Development interview initiative.",
+      "rows": [
+        "P011:18"
+      ]
+    },
+    {
+      "id": "AU002",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Migration decision rule repeated in 2023/2026 discussions: distinguish sunk cost from actual utility; native Reaper+builtin plugins likely fine, Windows-heavy VSTs may require tinkering and Wine has no guarantee. Trial free/functional alternatives and own workflow on existing Linux/spare setup or dual boot before migrating; retain Windows for indispensable/better paid tools or work and Linux for personal use. Linux is no automatic improvement; one says gaming progress exceeds niche audio and troubleshooting can displace creativity, another advocates native-first.",
+      "rows": [
+        "P012:9",
+        "P012:28",
+        "P027:36"
+      ]
+    },
+    {
+      "id": "AU003",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Mar2026 user postpones migration due anticipated pain, wants music rather than troubleshooting.",
+      "rows": [
+        "P012:9"
+      ]
+    },
+    {
+      "id": "AU004",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Feb2025 migration diary, same Reaper hobbyist musician25y/guitarist23y, macOS/Windows for years, serious production since2023; ASP.NET web dev/gaming/design needs. ASUS Zephyrus G14 Win11 May2024 recurrent BSOD not fixed, attributed to hardware rather than Windows; Windows good app compatibility but online account/control concerns motivate Linux.",
+      "rows": [
+        "P027:5"
+      ]
+    },
+    {
+      "id": "AU005",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Same user's renewed ThinkPad T495s Ryzen7 3700U Nobara41 Feb2025 native-first test: single-player gaming, VS Code ASP.NET support and Inkscape vector work viable in speaker's view; native Reaper practical feature parity Windows; migration conditional on producing equally good song; prior plugin expense sunk cost, no final migration result.",
+      "rows": [
+        "P027:7"
+      ]
+    },
+    {
+      "id": "AU006",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Feb2025 contemporary folk/acoustic hobbyist, decades RedHat/CentOS chip-design experience removes OS learning curve; gradual Ubuntu Studio audio-only→daily-driver migration driven by Win10 degradation/EOL (slow boot/HDD churn), ProTools subscription/Avid First changes vs Ardour user-driven funding/support; LibreOffice/GIMP alternatives. Lenovo tower2014 32GB 8-core i7 GTX750, separate Ubuntu Studio HDD+GRUB dualboot, Win10 retained for non-audio apps rather than Wine; KDE22.04 LTS→24.04 planned.",
+      "rows": [
+        "P027:12",
+        "P027:13"
+      ]
+    },
+    {
+      "id": "AU007",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Mac Mini M4 migration, first user: one user invested Arturia/NI/Scaler plugins main blocker over DAW, inconsistent Linux day-to-day, bought M4 music/Fedora43 KDE other tasks, acknowledges progress. [independent firsthand reports; Audio production and DJing 2025; Mac Mini M4 alternatives]",
+      "rows": [
+        "P020:31"
+      ]
+    },
+    {
+      "id": "AU008",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Separate M4 Ableton/FL and Focusrite report: another disliked Bitwig, FL Wine latency, dedicated M4 Ableton/FL, 1st-gen8-channel Focusrite poor Linux vs3rd-gen2-channel works great. [independent firsthand reports; Audio production and DJing 2025; Mac Mini M4 alternatives]",
+      "rows": [
+        "P020:31"
+      ]
+    },
+    {
+      "id": "AU009",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Ancient iMac user requirements: ancient iMac Reaper+Neural DSP user complains Win11 bloat/iMac cost and wants customizable system, interested in Linux. [secondhand/proposal/requirement; Windows plugins, licenses and instruments; Neural DSP/iLok]",
+      "rows": [
+        "P027:30"
+      ]
+    },
+    {
+      "id": "AU010",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "OpenSUSE Tumbleweed/Win11 Mar2026: older Linux desktop satisfactory, newer laptop blocked by ~$2k accumulated Ableton, Bitwig via Splice, Serum2/iZotope/Kilohearts VSTs; wants retain purchased tools; Splice supports Win/mac Bitwig only, Linux via Bitwig website per quoted support; contact vendor, license entitlement unresolved. [OP and dated support quote; Music migration and workflow]",
+      "rows": [
+        "P012:8"
+      ]
+    },
+    {
+      "id": "AU011",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Dedicated Mac/Windows audio: longtime Linux user moved Windows then Mac Mini2024 after DeMuDi/Planet CCRMA; purchased plugins mostly Win/mac, recommends Ubuntu Studio/AV Linux/Fedora audio spin if Linux; independent Fedora user VST troubleshooting drove M1 Mac Logic flawless after Ableton, native Bitwig/Reaper liked; 15y Linux audio developer switched Windows and prefers it. [firsthand reports; Music migration and workflow]",
+      "rows": [
+        "P012:10"
+      ]
+    },
+    {
+      "id": "AU012",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Cubase migrant Apr2026: new Linux user moving phone GrapheneOS, laptop blocked by time/money invested Cubase and purchased plugins/synths; wants comparable DAW/workarounds; Logic rental-model concern, unwilling to rent/relearn. [OP preference, licensing claim unverified; Music migration and workflow]",
+      "rows": [
+        "P012:15"
+      ]
+    },
+    {
+      "id": "AU013",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Repeated setup cost: configure/install/broken packages/updates/confusing outdated UI/crashes/debug until workflow smooth, changes restart loop; low latency/MIDI latency/JACK+ALSA+Pulse/crashing DAWs and plugins/tutorial plugin gaps; still prefers Linux except gaming. [firsthand; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:16"
+      ]
+    },
+    {
+      "id": "AU014",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Separate Win7 audio: Mint daily driver, air-gapped Win7 music PC boot-and-create, hesitant Linux config cost; failed full Linux transitions since1990s until2021, now few missing Windows tasks, considers Ubuntu Studio/AV Linux. [firsthand preference, Linux music untested; Audio production and DJing 2025]",
+      "rows": [
+        "P020:29"
+      ]
+    },
+    {
+      "id": "AU015",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Arch desktop new music PC Mar2023: music production novice, many-year Arch daily desktop user prefers Linux for general computing but flexible, chooses Linux vs Windows, accepts fewer DAWs Reaper/Ardour/Renoise/Bitwig; needs piano/orchestral cello/synth VSTi, MIDI controller/digital piano, hardware support, yabridge latency/performance and JACK2/PipeWire reliability questions. [OP requirements; Cross-platform production 2023]",
+      "rows": [
+        "P020:32"
+      ]
+    },
+    {
+      "id": "AU016",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Learning: Linux daily3+y, FL Studio Wine runs but plugins uncertain; LMMS less community/plugins, Audacity; DAW-independent concepts beatgrid transferable; less popular tools fewer tutorials/community; recording vs electronic workflow distinction; R6119 suggests live recording LMMS/Audacity (LMMS claim untested, edit unspecified), Ardour/Reaper; troubleshooting on any OS. [OP/advice; Music production 2021]",
+      "rows": [
+        "P021:1"
+      ]
+    },
+    {
+      "id": "AU017",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Ecosystem limits: R6138 explicitly blames unavailable professional modular software/hardware ecosystem rather than OS itself, Native Instruments example of vendor lack Linux support, native DAW insufficient for dependent ecosystem; R6139 FL Wine reportedly flawless/better HiDPI than native LMMS yet believes professional breadth inferior/no net benefits, encourages individuals to try; hobbyist with thousands spent sample libraries refuses switch from CoreAudio to JACK/ALSA/PA, supports paid developers; general negative audio UX claims. [opinions/reports; Professional audio 2020]",
+      "rows": [
+        "P021:16"
+      ]
+    },
+    {
+      "id": "AU018",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Migration: Ableton intuitive/Affinity preferred GIMP, VST barrier; R5995 hardware-heavy hobbyist willing abandon plugins→Bitwig, Melodyne hypothetical professional blocker, thinks Serum Linux exists (unverified), loves Ableton but refuses another Mac, Ableton support request; OP hobbyist likes intuitive Ableton but not strongly dependent; Ubuntu Studio installer packages Mint XFCE not full distro, Ardour open source/Bitwig/Reaper native, R5999 cannot spend $60–100, uses Ardour (budget objection not pricing). [reports/preferences; Audio Nov2026]",
+      "rows": [
+        "P021:19"
+      ]
+    },
+    {
+      "id": "AU019",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Workflow: CachyOS former hopper customization news/Home Assistant sensor/system/weather; separate audio setup failure, Adobe equivalents lacking, Windows/macOS time savings. [reports/opinions; Audio Nov2026]",
+      "rows": [
+        "P021:24"
+      ]
+    },
+    {
+      "id": "AU020",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "FOSS audio Feb2025: Open-source customizability/free-by-design software valued over Windows bloat/corporate priorities and paid/pirated tools; basic laptop+optional mic enough for music at no extra software cost. [speaker values/accessibility argument; Linux audio adoption and workflow]",
+      "rows": [
+        "P027:1"
+      ]
+    },
+    {
+      "id": "AU021",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Unsupported Win11 PC: Still runs most games well; Linux chosen for hardware longevity rather than audio; hobbyist accepts plugin limitations/workarounds. [report; Linux audio adoption and workflow]",
+      "rows": [
+        "P027:2"
+      ]
+    },
+    {
+      "id": "AU022",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Cubase vs Ardour: Win11 ads and Cubase hourly crashes prompted move; Ardour needs setup and also crashes but avoided ~$1000 expense. [report; Linux audio adoption and workflow]",
+      "rows": [
+        "P027:3"
+      ]
+    },
+    {
+      "id": "AU023",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Linux newcomer audio: Audio subsystem judged superior to Windows but few solid software choices, Wine tinkering needed. [opinion; Linux audio adoption and workflow]",
+      "rows": [
+        "P027:4"
+      ]
+    },
+    {
+      "id": "AU024",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Longtime Linux user: Primary desktop since late1990s; Ardour hobby workflow with libre/commercial native+bridged plugins; another 20y Linux-only user starts music on Linux naturally. [reports; Linux audio adoption and workflow]",
+      "rows": [
+        "P027:11"
+      ]
+    },
+    {
+      "id": "AU025",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Lower-end Linux audio: Low latency, modular click/drag sampling/routing appealing and Apple unaffordable; system broken weekly during experimentation, would not recommend for professional work. [hobbyist experience/opinion; Linux audio adoption and workflow]",
+      "rows": [
+        "P027:14"
+      ]
+    },
+    {
+      "id": "AU026",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "MacOS10.10 ProTools11 legacy: Hardware support ended, PT12 incompatible with 10.10, upgrade thousands of dollars; Mint Reaper/Ardour satisfactory but missing console emulations/channel strips/noise tools; old quad-core i7 16GB rig certificates expiring, SSH/cloud support gone, USB nearly only transfer method; Mint conversion planned. [report; Linux audio adoption and workflow]",
+      "rows": [
+        "P027:15"
+      ]
+    },
+    {
+      "id": "AU027",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Electronic music history: Cubasis/Cubase Windows1999→Slax/Fedora Core5→Ubuntu7.04 full-time, stopped music due software scarcity then Renoise tracker resumed, Bitwig V1 beta onward; Arch PipeWire solid in recent years. [report; Linux audio adoption and workflow]",
+      "rows": [
+        "P027:17"
+      ]
+    },
+    {
+      "id": "AU028",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Guitar cover recording Jan2026: Win10 user refuses11, prior Mint/Zorin/Ubuntu music difficult/poor docs; wants gaming/video too, wary specialist distro/Arch beginner; Reaper+Behringer UMC22+M-Vave25, chooses CachyOS test Reaper+yabridge, Ubuntu Studio second. [OP requirements/plan, no test outcome; DAW and distribution choices]",
+      "rows": [
+        "P027:18"
+      ]
+    },
+    {
+      "id": "AU029",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "May2025 migration prerequisites: Mint living-room streaming PC successful; Win10 EOL/Win11 intrusion, gaming limits accepted; Wine AppDB/ProtonDB no entries found for needed software; seeks firsthand exact software setup/issues, database absence not proven incompatibility; Guitar Pro7.6 sheet-music playback, downgrade only if7.6 fails per Arobas earlier versions; Reaper native requires Neural DSP Parallax X/Darkglass Ultra/Archetype Nolly X+iLok; playback/feedback/stem limitations queried; Roland Quad Capture old interface, Focusrite upgrade possible. [OP requirements/questions; Windows plugins, licenses and instruments]",
+      "rows": [
+        "P027:27"
+      ]
+    },
+    {
+      "id": "AU030",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Jan2026 Cubase/Kontakt migration: Focusrite Scarlett, many Kontakt libraries/VSTs, willing to replace Cubase with Reaper but Neural DSP amps and Kontakt required; asks NDSP alternatives and iLok support (license activation/deactivation DRM); no iLok substitute in existing purchased workflow asserted by OP; native alternatives urged vs Windows app emulation. [requirements/advice, no test outcome; Windows plugins, licenses and instruments]",
+      "rows": [
+        "P027:33"
+      ]
+    },
+    {
+      "id": "AU031",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Pop/Ubuntu derivatives, 2024–25: Windows11 incompatibility old desktop and disappointing laptop performance prompted gaming migration; FL sequencing user wants recording with Focusrite18i8/M-Audio FastTrack; apprehensive about technical burden after previous hiatus. [OP, FL Linux support assumed not verified; Linux migration and music production]",
+      "rows": [
+        "P048:1"
+      ]
+    },
+    {
+      "id": "AU032",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Linux audio migration: Windows user tried distributions, most plugins lack native versions and interface partly functional; Arch user retains Win11 for FL absent native support; Windows multimedia/network audio/LLM/Docker user reports transparent operation and regards Linux as suitable for fixed use rather than general UX. [independent reports/opinion; Linux migration and music production]",
+      "rows": [
+        "P048:2"
+      ]
+    },
+    {
+      "id": "AU033",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "Pop OS/Reaper Apr2026: web development/gaming on Linux, Win11 dual boot for music primarily in Reaper; free mixing/MIDI VSTs plus paid Neural DSP guitar/bass, GetGood Drums, Acustica Audio mixing/mastering; Wine license-management time concern, no compatibility confirmation for those specific paid products. [OP requirements; Linux migration and music production]",
+      "rows": [
+        "P048:8"
+      ]
+    },
+    {
+      "id": "AU034",
+      "topic": "01 Migration decisions, requirements and reliability",
+      "claim": "R6039 crosspost: https://www.reddit.com/r/linuxquestions/comments/1xntbj8/music_production_on_linux/ ; OP wants Linux but Ableton not native, VST concerns, Affinity preferred though GIMP acceptable, seeks projects. [external thread unread, textual requirements only; Music production Linux Nov2026]",
+      "rows": [
+        "E001:20"
+      ]
+    },
+    {
+      "id": "AU035",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Native Linux DAW recommendations recur: Reaper, Waveform (Debian-based recommended), Bitwig, open-source Ardour and LMMS. Ardour official binaries paid, source build and Debian/Ubuntu packages free; native Reaper works in a Nobara report. One Apr2026 recommendation says many plugins supported and Windows Reaper under Wine is a supported configuration (claim, not vendor verification). Separate LMMS user reports years with VSTs problem-free.",
+      "rows": [
+        "P027:19",
+        "P012:21",
+        "P011:18"
+      ]
+    },
+    {
+      "id": "AU036",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "May2026 music student/radio host after4 months Linux spent more time on OS than music: FL Wine disaster; Bitwig works/professional but Ableton-like workflow clunky for own genre, other DAWs meet needs without handicap/no compelling functions; switch only if Windows FL dual boot unavailable AND professional Linux production required, studio gear driver gaps reduce value. Ardour works for film soundtrack despite online negative reports; LMMS primitive, Reaper random bugs and unsuitable workflow; FL-style Reaper theme janky, not attached to FL alone.",
+      "rows": [
+        "P048:29",
+        "P048:30",
+        "P048:32"
+      ]
+    },
+    {
+      "id": "AU037",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Same student finds Bespoke Synth fun but wants more features, may pair recording app then transfer to FL Windows; Chinese AI DAW tried without verdict, OpenDAW interesting but feasibility doubts/no test, considers DAWless/Tracktion with low expectations. Harrison Mixbus perceived complex and poor fit despite strong mixing/mastering features.",
+      "rows": [
+        "P048:30",
+        "P048:32",
+        "P048:33"
+      ]
+    },
+    {
+      "id": "AU038",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Harrison Mixbus: Ardour fork full DAW, separate successful firsthand use, mixing/mastering strength vs creation focus; student's poor fit is subjective.",
+      "rows": [
+        "P048:33"
+      ]
+    },
+    {
+      "id": "AU039",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Tracker and linear DAW options: Novice FL Studio/tracker alternative; Renoise cross-platform tracker, Reaper/Ardour linear, combine Renoise+linear DAW, Reaper HackeyTrackey. [preferences and use-case distinctions; Linux audio January2022; DAW selection]",
+      "rows": [
+        "P011:25"
+      ]
+    },
+    {
+      "id": "AU040",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Recording, arrangement and feature preferences: Ardour recording/mastering vs writing criticized, contrary Reaper better for film/game audio, Playtime nonlinear and retroactive recording extension; Reaper built-ins sufficient for some semi-pros, Ardour and LMMS/Zrythm criticized vs FL, others praise Ardour/LMMS, Reaper low-cost full-feature commercial. [preferences and use-case distinctions; Linux audio January2022; DAW selection]",
+      "rows": [
+        "P011:25"
+      ]
+    },
+    {
+      "id": "AU041",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Mixbus and Ardour: Mixbus ProTools-style high-quality DSP; Ardour best affordable/FOSS, MIDI wonky, nonlinear adequate, comping decent, basic DSP needs plugins, Lua macros. [single experienced user's preferences; Music migration and workflow; DAW comparison]",
+      "rows": [
+        "P012:16"
+      ]
+    },
+    {
+      "id": "AU042",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Reaper and smaller DAWs: Reaper clunky routing/UI, commenter considers nonlinear tools effectively absent, dislikes comping, scripting less liked; SunVox free tracker/modular, LMMS/Qtractor deemed hobby-grade. [single experienced user's preferences; Music migration and workflow; DAW comparison]",
+      "rows": [
+        "P012:16"
+      ]
+    },
+    {
+      "id": "AU043",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Native cross-platform tools and migration: https://ardour.org/ VST support observed but native vs bridge unknown; native tools on Win/mac can trial before Linux move, better long-term reliability than Wine; Ardour/Reaper similar Cubase and claimed comparable functionality, LMMS/Bitwig alternatives; UI relearning; choose functional equivalents not exact products. [recommendations, no guarantee equivalent features; Music migration and workflow; Ardour/native cross-platform]",
+      "rows": [
+        "P012:19"
+      ]
+    },
+    {
+      "id": "AU044",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Native DAWs and JACK routing: Reaper/Ardour/paid Bitwig; JACK flexible inter-app routing, learning curve, capabilities difficult on Win/mac per opinion. [advice; Professional Linux production 2023; Native tools/routing]",
+      "rows": [
+        "P012:23"
+      ]
+    },
+    {
+      "id": "AU045",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "DAW alternatives and format limitations: Renoise tracker VST/MIDI, Mixbus proprietary Ardour console, general DAWs in repos/Flatpak; Waveform suggested for low-cost paid ecosystem; proprietary formats poor support. [leads/reports; Audio Nov2026; Alternatives]",
+      "rows": [
+        "P021:22"
+      ]
+    },
+    {
+      "id": "AU046",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Tracktion Waveform and Fender beta: Tracktion Waveform native, bundled instruments and complete creation workflow; Fender Studio Pro formerly Studio One public beta May2026, final uncertain; Cubase/Reaper-like workflow and bundled tools claimed. [recommendations, beta status dated; DAW selection Linux; Linux DAW alternatives]",
+      "rows": [
+        "P048:31"
+      ]
+    },
+    {
+      "id": "AU047",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Reaper, Ardour and professional shortlist: Reaper customizable sparse stock content, Ardour similar with different workflow; Bitwig native CLAP; professional shortlist Bitwig/Waveform/Fender/Reaper/Ardour/Harrison. [recommendations, beta status dated; DAW selection Linux; Linux DAW alternatives]",
+      "rows": [
+        "P048:31"
+      ]
+    },
+    {
+      "id": "AU048",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Nova and Renoise: Nova downloaded, free/open-source looks good but untested; Renoise Linux free version no direct WAV render per commenter, Wine/yabridge currently iffy. [firsthand/preferences and feature claims; Music production Linux Nov2026; Other DAWs]",
+      "rows": [
+        "E001:23"
+      ]
+    },
+    {
+      "id": "AU049",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Ardour workflow: Amateur producer/electronics engineer switched Win10 Pro Tools→Ardour after subscription model, different workflow but all needed functions achievable, developer discourse support https://discourse.ardour.org/ ; later Win10 bloat/performance/Win11 hardware incompatibility drove full migration; Ardour cross-platform, stay Win/macOS if no tech troubleshooting desired; native vendor support preferable to Wine unsupported issues; Ubuntu Studio Focusrite2i2 user Reaper→Ardour all needed OSS replacements, Guitarix neural amp+stereo IR loader LSP/Calf, VM option. [individual reports/advice; Linux audio May2025]",
+      "rows": [
+        "P011:23"
+      ]
+    },
+    {
+      "id": "AU050",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Reaper Ryzen3 2200G Vega8/16GB/Behringer: Jun/Oct2023 near-identical OP posts, livelihood music+gaming, Ubuntu/Pop OS considered, beginner migration ideology vs Win10/macOS; film score/VGM/beatmaking/electro, likes VCV Rack. [duplicate requirements consolidated; Professional Linux production 2023]",
+      "rows": [
+        "P012:22"
+      ]
+    },
+    {
+      "id": "AU051",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Music distros: QStudio64 Mint Vera/MATE musician distro includes Ardour/Bitwig optional8-track license https://qstudio64.tumblr.com/ ; Ubuntu Studio then Harrison Mixbus Ardour-based extra features; professional Manjaro suggestion; AV Linux MX fork ready OOTB, gaming unknown; Gentoo Studio https://gentoostudio.org/ resource but Gentoo not beginner friendly; Ubuntu Studio handbook https://help.ubuntu.com/community/UbuntuStudio/AudioHandbook. [recommendations, dated features; Professional Linux production 2023]",
+      "rows": [
+        "P012:29"
+      ]
+    },
+    {
+      "id": "AU052",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Additional DAWs/tools: Reaper native, Ardour, LMMS FL-style; JACK/PipeWire manages I/O; Reaper effects standalone for other DAWs like Bitwig claimed (commenter claims all; scope unverified, no corroboration in thread); Hydrogen/Audacity/Guitarix/Qjackctl/Helm/Qtractor suggestions. [limited firsthand and advice; Professional Linux production 2023]",
+      "rows": [
+        "P012:35"
+      ]
+    },
+    {
+      "id": "AU053",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Ardour/Renoise Redux: 2015 keyboard focus bug DAW captures input instead of VST; switch WM (Fluxbox suggested vs XFCE4) or Reaper (similar bug fixed summer2020); Reaper apparent PulseAudio support considered, feared Ardour relearning cost and another ~5y production hiatus; OP electronic/pop remixing, light arrangement/slicing/basic filters/EQ; 2015 JACK Renoise sampler→Ardour capture, dislikes Renoise sequencer; now Redux in Ardour works after view/button/window-focus sequence, exact reproducible steps absent; WM switch not needed; no built-in EQ but decent bundled plugin now. [OP firsthand, screenshot https://i.imgur.com/yUVarfy.png unreviewed; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:5"
+      ]
+    },
+    {
+      "id": "AU054",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Reaper cross-platform 2020: regular Win/Linux use, several released tracks entirely Linux, prefers flexible JACK over ASIO; native plugin gaps/occasional instability, genre suitability varies; tried Ardour ~5min and disliked EQ/UI, Bitwig untested. [firsthand/limited comparison; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:6"
+      ]
+    },
+    {
+      "id": "AU055",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "LMMS: game soundtrack adequate, stability improved over years, clumsy interface and potential professional limitations; new hobbyist asks missing pro features, no answer. [firsthand/opinion; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:7"
+      ]
+    },
+    {
+      "id": "AU056",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Ardour audio-only: Calf suite/multiband compressor praised, interface audio recording/mixing band excellent, no MIDI needed; one MIDI/JACK attempt poor, may return Windows if MIDI interface needed; less intuitive than Cubase/fewer possibilities than ProTools but sufficient for music-tech graduate; another user tested/liked Ardour. [firsthand scoped workflow; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:14"
+      ]
+    },
+    {
+      "id": "AU057",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Ardour Ubuntu Studio LTS: amateur trained ProTools in college, experimented Ardour good results, longtime Linux home/work experience and confidence troubleshooting motivated switch, no regret. [firsthand hobby scope; Cross-platform production 2023]",
+      "rows": [
+        "P020:37"
+      ]
+    },
+    {
+      "id": "AU058",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Native DAWs: Reaper conventional recording/Pro Tools migrations, Ardour, Bitwig ~$400 professional price; R6120 owns Reaper only; favorable ProTools→Reaper accounts secondhand, Bitwig FL/Ableton/tracker resemblance impression (never used), Renoise tracker modern production/Tracktion Waveform promising impressions, commercial alternatives comparable features lower cost opinion untested; https://reaper.fm/ https://www.bitwig.com/ https://www.renoise.com/ https://www.tracktion.com/products/waveform-free ; Reaper Linux available but Windows fan not fully tested. [recommendations/reports; Music production 2021]",
+      "rows": [
+        "P021:2"
+      ]
+    },
+    {
+      "id": "AU059",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "SteamOS: Ardour VST works,10h demo concern, AI-assisted source build https://community.ardour.org/download ; small screen Decksynth experiment https://github.com/Zerolitter/Decksynth. [report; Audio Nov2026]",
+      "rows": [
+        "P021:23"
+      ]
+    },
+    {
+      "id": "AU060",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Ubuntu Studio hobby writing/recording: Ardour+Guitarix+Hydrogen sufficient; commercial Pro Tools workflow possibly faster/smoother, no deadline pressure. [report/assumption; Linux audio adoption and workflow]",
+      "rows": [
+        "P027:8"
+      ]
+    },
+    {
+      "id": "AU061",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Guitar Pro: GP7 via Wine/Proton suggested; GP8 demo worked with Bottles and Heroic Games Launcher; GP does some things better than TuxGuitar. [report/proposal; Windows plugins, licenses and instruments]",
+      "rows": [
+        "P027:31"
+      ]
+    },
+    {
+      "id": "AU062",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "VST and hardware limits: Longtime Linux user found no acceptable VST fit despite Reaper good; try live distro for hardware, M-Audio MobilePre USB no issues, notation alternatives likely; Reaper UI disliked by another considering Studio One. [reports/proposals; Windows plugins, licenses and instruments]",
+      "rows": [
+        "P027:32"
+      ]
+    },
+    {
+      "id": "AU063",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Audacity/Ardour/iPad: Linux PC next to mixer records stems, cheap iPad mixes; Ardour capable but unused, Apple AU preferred to VST. [personal workflow/opinion; Linux migration and music production]",
+      "rows": [
+        "P048:6"
+      ]
+    },
+    {
+      "id": "AU064",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Bitwig/LMMS/Reaper: OP unsure Bitwig pricing and may need multiple programs; LMMS unsuitable as main DAW; separate top-level commenter R6244 queries Reaper Linux usability. [unresolved questions; Linux migration and music production]",
+      "rows": [
+        "P048:7"
+      ]
+    },
+    {
+      "id": "AU065",
+      "topic": "02 DAW selection, workflows and learning",
+      "claim": "Waveform/APC: easiest for reporter, launcher view, $10 promo purchased multiple items, ~$30 unused store credit, better features paywalled; Akai APC faders/clip launching/pan minimal setup, lights do not reflect tracks. [firsthand dated pricing/controller caveat; Music production Linux Nov2026]",
+      "rows": [
+        "E001:24"
+      ]
+    },
+    {
+      "id": "AU066",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "May2025 missing-parent discussion: Ableton via Wine possible but workflow biggest hurdle; native Bitwig most Live-like, former Ableton developers, praised by multiple users. Airwindows+Bitwig daily success; Push1/2/3 usable via Mossgraben per reply.",
+      "rows": [
+        "P011:18"
+      ]
+    },
+    {
+      "id": "AU067",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Native Bitwig/Reaper/open source alternatives repeatedly suggested for Ableton migration Nov–Dec2026; try Bitwig demo on Windows first, similar workflow with differences, native plugins growing per commenters. One switched because Linux Ableton effort not worthwhile, prefers Bitwig despite couple hundred dollars; valid Ableton license crossgrade discount, Push2 decent third-party project support. OP owns Bitwig but Ableton devices/presets impede migration, gradual transition; rock recording commenter basic instrumentation no blocker, another prefers Bitwig modulation. Distinct preferences, setup success varies.",
+      "rows": [
+        "P017:37",
+        "E001:21"
+      ]
+    },
+    {
+      "id": "AU068",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Bitwig workflow: Bitwig former Ableton developers, praised creative UX/worth price. [preferences and use-case distinctions; Linux audio January2022; DAW selection]",
+      "rows": [
+        "P011:25"
+      ]
+    },
+    {
+      "id": "AU069",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Bitwig and Renoise: Bitwig flexible synths/good DSP/nonlinear comparable Ableton, modulation arguably better/UI good; Renoise tracker favorite. [single experienced user's preferences; Music migration and workflow; DAW comparison]",
+      "rows": [
+        "P012:16"
+      ]
+    },
+    {
+      "id": "AU070",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Unofficial Ableton builds and compatibility projects: Push3-derived native Live developer reports success on one laptop, AVX512 CPU restriction, wider CPU build promising but uncompleted https://github.com/velkajelka/ableton-linux ; separate Wine project https://github.com/shibco/ableton-linux performance loss asked/expected, not measured; separate native-support claims/links not official vendor desktop support https://www.reddit.com/r/linuxaudio/comments/1ximpyq/ableton_live_can_run_on_linux_natively/ . [reports/claims; Audio Nov2026; Ableton projects]",
+      "rows": [
+        "P021:21"
+      ]
+    },
+    {
+      "id": "AU071",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Contrasting Live-to-Bitwig workflows: decade Ableton user easy Bitwig clips/modulation switch, another Live session view/patterns/scenes unique, alternatives if recording/arranging. [reports/claims; Audio Nov2026; Ableton projects]",
+      "rows": [
+        "P021:21"
+      ]
+    },
+    {
+      "id": "AU072",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Bitwig/USB MIDI workflow: Complete modern DAW praised; PipeWire judged better than ASIO; Typhon USB MIDI send/audio receive plug-and-play. [reports/opinions; Linux audio adoption and workflow; Bitwig native Linux]",
+      "rows": [
+        "P027:9"
+      ]
+    },
+    {
+      "id": "AU073",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Separate hobbyist and longstanding Bitwig users: separate hobbyist already Linux daily driver, dislikes reboot hassle/Windows audio backends and Apple's workflow from work use, Bitwig+Vital enough, most attempted Windows VSTs via yabridge work; longtime Linux users praise Bitwig since V1. [reports/opinions; Linux audio adoption and workflow; Bitwig native Linux]",
+      "rows": [
+        "P027:9"
+      ]
+    },
+    {
+      "id": "AU074",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Reaper, Bitwig and FL migration reports: Reaper feature-packed less simple; Bitwig native launcher/samplers; FL→Ardour satisfied, separate FL Wine works but playback drops30fps. [firsthand/preferences and feature claims; Music production Linux Nov2026; Other DAWs]",
+      "rows": [
+        "E001:23"
+      ]
+    },
+    {
+      "id": "AU075",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "CachyOS FL Studio: Wine DAW loads but stock plugins crash ~70% loading per user, third-party via yabridge/Carla case-by-case good when working; switched native Bitwig. [firsthand estimate; Music migration and workflow]",
+      "rows": [
+        "P012:18"
+      ]
+    },
+    {
+      "id": "AU076",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Framework16 QEMU: OP considers FW16 Linux+Ableton VM, latency question, video used dedicated PCI card but FW16 feasibility uncertain; Ableton Linux community Discord https://discord.gg/wJMsajRqEh , Wires modified Wine for Ableton/other proprietary https://wires.sh/ , Ableton Native project https://github.com/velkajelka/linux-native-ableton claimed native without Wine, commenter little firsthand experience; no latency measurement. [OP requirements/unverified leads; Ableton migration December2026]",
+      "rows": [
+        "P017:36"
+      ]
+    },
+    {
+      "id": "AU077",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Fedora longtime Linux user Nov2020: ~20y Linux, recurrent music attempts derailed by hours debugging, last Ardour subscription2015; JACK now OOTB, Bitwig auto-start JACK, simultaneous JACK/PulseAudio output achieved; Cadence/Catia routing preferred to QjackCtl patchbay, Cadence now Fedora package vs manual archive/config, broader native DAW selection. [OP comparison 2015→2020; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:1"
+      ]
+    },
+    {
+      "id": "AU078",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Bitwig Fedora packaging: deb→rpm three-step tutorial https://blog.lambda.cx/posts/bitwig-studio-on-fedora-32/ ; adjust patch version, buildroot absolute path; other user recalled random Java dependency in earlier version. [firsthand dated install; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:2"
+      ]
+    },
+    {
+      "id": "AU079",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Ubuntu Studio+Bitwig: ALSA→JACK→PulseAudio as JACK client stack confusing/poorly documented, but no RT/low-latency/xrun or interface I/O problems after boot; separate Bitwig Linux works well report. [firsthand 2020; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:9"
+      ]
+    },
+    {
+      "id": "AU080",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Linux Mint migration: some VSTs missed but settling into workflow; self-authored Bitwig/Linux audio notes https://www.ambientspace.com/technical-notes/bitwig-notes/linux-audio-considerations. [firsthand/resource; Audio production and DJing 2025]",
+      "rows": [
+        "P020:27"
+      ]
+    },
+    {
+      "id": "AU081",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Bitwig Connect4/12 May2025: OP impressed build, wants return Bitwig after Linux/Windows Ableton switching breaks flow; more inputs/rack version desired, ADAT absent, future model speculated. [report/preferences; Linux audio interface selection]",
+      "rows": [
+        "P034:12"
+      ]
+    },
+    {
+      "id": "AU082",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Bitwig native: TDR VST via yabridge, Eurorack recording/outboard gear working3+y. [firsthand June2025; Linux migration and music production]",
+      "rows": [
+        "P048:5"
+      ]
+    },
+    {
+      "id": "AU083",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Mint XFCE hobbyist: Arturia keyboard bundled Ableton upgraded Suite works via Wine; MIDI Control Center SysEx and unspecified reverse-engineered version of Microfreak work; UVI/Spitfire good experience; basic setup enough. [firsthand, not professional production test; Linux migration and music production]",
+      "rows": [
+        "P048:9"
+      ]
+    },
+    {
+      "id": "AU084",
+      "topic": "03 Bitwig and Ableton workflows",
+      "claim": "Bitwig packaging: deb/Flatpak only claimed, Distrobox works, Flatpak sandbox complicates yabridge so suitable when bridge not needed. [Nov2026 report; Music production Linux Nov2026]",
+      "rows": [
+        "E001:25"
+      ]
+    },
+    {
+      "id": "AU085",
+      "topic": "04 FL Studio, Reason, Cubase and other Windows DAWs",
+      "claim": "Positive FL Studio Wine reports with distinct dates: Nov2020 ~10y FL user migrated Linux years earlier, Wine basically flawless, PulseAudio sufficient; Jan2026 discussion longtime FL user on Ubuntu+Wine reports last ~5 releases working perfectly. Versions/plugins unspecified; no inference of universal success.",
+      "rows": [
+        "P020:12",
+        "P027:23"
+      ]
+    },
+    {
+      "id": "AU086",
+      "topic": "04 FL Studio, Reason, Cubase and other Windows DAWs",
+      "claim": "Reason and other Windows DAW/plugin gaps: Nov2020 serious producer dual boots Windows due no equivalent built-in synth DAW; Reason Wine nearly works but filesystem not detected so cannot open/save; Ableton equivalent plausible. Jan2026 separate speakers judge Reason/Guitar Rig/Cubase alternatives insufficient; another says partial Linux operation too latent and Reason nonfunctional, complains selective compatibility reporting; versions unspecified.",
+      "rows": [
+        "P020:15",
+        "P027:25"
+      ]
+    },
+    {
+      "id": "AU087",
+      "topic": "04 FL Studio, Reason, Cubase and other Windows DAWs",
+      "claim": "FL Studio Wine: Lutris first recommended but last install failed, manual Wine packages and winedbg --command cont FL64.exe to avoid startup freeze; another hears FL Studio Wine fine, LMMS native closest UI but less seamless. [dated firsthand workaround and hearsay; Linux audio January2022]",
+      "rows": [
+        "P011:27"
+      ]
+    },
+    {
+      "id": "AU088",
+      "topic": "04 FL Studio, Reason, Cubase and other Windows DAWs",
+      "claim": "Win compatibility: Ableton8 reportedly fully works AppDB https://appdb.winehq.org/objectManager.php?sClass=application&iId=2113 ; newer version uncertain; WinBoat suggestion untested with DAW+plugin apps, Adobe support cited; Windows software instability/niche apps worse, QEMU VM or dual boot Windows music/Linux rest recommended. [advice and untested claims; Music migration and workflow]",
+      "rows": [
+        "P012:13"
+      ]
+    },
+    {
+      "id": "AU089",
+      "topic": "04 FL Studio, Reason, Cubase and other Windows DAWs",
+      "claim": "FL Wine/Ubuntu Studio: 2020-era laptop July2025 ran game and FL passably but repeated full freezes; regular Pop untested; March2026 FL Wine slow, knob/mouse errors and many bugs; Linux music seen as time-consuming troubleshooting by separate critic. [reports/opinion; Linux migration and music production]",
+      "rows": [
+        "P048:4"
+      ]
+    },
+    {
+      "id": "AU090",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Dated yabridge GUI regression: May2025 report attributes broken GUI to Wine windowing change after9.21, advises pinning9.21 or older; Jul2026 commenter calls9.21 last fully supported and reports Wine10 mouse control issues on some VSTs. Separate May2025 hobbyist with Wine9.2x (exact version unclear) reports cursor offset since early2025; top-left/remove window bar suggested, WineCFG Graphics emulate desktop confirmed in followup, rollback tried, other fixes failed/unclear, LinVST reportedly avoids offset but not independently tested, tracked GitHub thread; no iLok tests. Jul2026 OP temporary GUI glitches resolved by DAW restart and considers downgrade; beta yabridge latest-Wine support alleged easier than pinning. Historical, not current version guidance.",
+      "rows": [
+        "P011:19",
+        "P017:32",
+        "P027:28"
+      ]
+    },
+    {
+      "id": "AU091",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "May2025 separate non-mainlined new-wine10-embedding branch with wine-staging10.7 works for Valhalla/Kilohearts in Bitwig; rendering/menu placement issues remain DAW-dependent. https://github.com/robbert-vdh/yabridge/tree/refs/heads/new-wine10-embedding https://github.com/robbert-vdh/yabridge/actions/runs/13607743835 ; user uses system Wine only for yabridge, Proton/Lutris/Heroic for other apps. yabridge wraps Windows plugins in native DAW.",
+      "rows": [
+        "P011:19"
+      ]
+    },
+    {
+      "id": "AU092",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Recurring authorization caveat: Apr2026 commenter calls iLok DRM no-go and Wine+yabridge/Carla hit/miss; Mar2023 commenter claims most plugins work but authorization commonly fails, unofficial licensing claim unverified and no legitimate solution supplied; another succeeds with free nonnative yabridge plugins but paid phoning-home/USB dongle risk. 2021 wrapper advice says free Windows VSTs often work and commercial copy protection problematic. No universal compatibility or measured prevalence.",
+      "rows": [
+        "P012:17",
+        "P020:33",
+        "P020:34",
+        "P021:3"
+      ]
+    },
+    {
+      "id": "AU093",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Nov2026 Ableton via Wine or Push3-derived Linux build seen but not recommended in one exchange; NI through Wine+yabridge firsthand, Waves Central another person's success; bridge compatibility uncertain, no exhaustive compatibility.",
+      "rows": [
+        "E001:21"
+      ]
+    },
+    {
+      "id": "AU094",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Scarlett Solo/Reaper and essential plugin GUI bug: native Reaper Scarlett Solo guitar low latency no dropouts, Windows essential plugin yabridge mouse pointer bug minor but persistent; toolkit asks plugin needs. [reports/proposals; Audio pain points Dec2023; Windows plugins]",
+      "rows": [
+        "P021:10"
+      ]
+    },
+    {
+      "id": "AU095",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "iLok secondhand claim and amp alternatives: Old iLok with wine-staging9.20 reportedly works for some (speaker untested); Audio Assault Amp Locker/NAM profiles alternative. [secondhand/proposal/requirement; Windows plugins, licenses and instruments; Neural DSP/iLok]",
+      "rows": [
+        "P027:30"
+      ]
+    },
+    {
+      "id": "AU096",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Plugin workflows: One returns Windows Ableton/other DAWs due plugin shortage; yabridge NI Komplete/Cableguys ShaperBox works for another, DRM/iZotope issues caveat; performance follow-up unanswered; Live→Bitwig2017 then OSX→Linux in prior year, JACK configured many I/O and yabridge all own third-party plugins works no issues; Oct2023 professional Ubuntu migration question unresolved. [individual reports, not universal; Linux audio January2022]",
+      "rows": [
+        "P011:26"
+      ]
+    },
+    {
+      "id": "AU097",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Windows plugins: main pain VST compatibility hit/miss, Carla virtual racks extra setup and odd behavior, bottles/yabridge painful initially but stable once working per another; hobbyist accepts constraints, older dedicated DAW laptop alternative; unspecified Windows app Bottles success ~5min learn+5min install not audio test. [reports, no assurance of all plugins; Music migration and workflow]",
+      "rows": [
+        "P012:12"
+      ]
+    },
+    {
+      "id": "AU098",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Manjaro setup (Arch-based, up-to-date packages/strong community per user): Bitwig/Tidal/SuperCollider, Wine Max/MSP+some VST; Wine compatibility environment not VM, used for nonnative games; Yabridge open-source bridge install Windows plugin via Wine installer then register .dll and give DAW bridge path; recent yabridge use with few plugins tested successfully; small estimated overhead may matter CPU-heavy projects; evening/weekend trial suggested, not measured setup time. [firsthand and estimates; Professional Linux production 2023]",
+      "rows": [
+        "P012:24"
+      ]
+    },
+    {
+      "id": "AU099",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Ubuntu Studio/Ardour: creative distro http://ubuntustudio.org , Ardour http://ardour.org , Wine https://www.winehq.org/ ; no genre problems known; LSP/Calf liked (contra 2026 Calf criticism), LV2/LADSPA/native VST, Windows/Mac VST/AU via Ardour experimental Windows plugin feature/Carla/yabridge claimed (Mac AU support unverified); learn different OS workflow, trial on spare PC. [advice/uncertain broad compatibility claim; Professional Linux production 2023]",
+      "rows": [
+        "P012:27"
+      ]
+    },
+    {
+      "id": "AU100",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Mint/Reaper: OP switched prior year, >8h setup/research, Wine10.0+yabridge works, Wine versions >10 reportedly VSTs fail; STL Emissary/Nadir, ReEQ, Gateway NAM, Dragonfly Reverb, MT Power Drum Kit all work; needs compressor. [individual report; Linux audio July2026]",
+      "rows": [
+        "P017:31"
+      ]
+    },
+    {
+      "id": "AU101",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Kubuntu Reaper LinVST: FabFilter/DMG/PSP/NI plugins work very well, migration from Mac Reaper little change. [firsthand 2020; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:13"
+      ]
+    },
+    {
+      "id": "AU102",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Ubuntu Studio class-compliant RME: 3 Linux audio attempts over10y, first2 unusable, 2025 native Reaper/u-he/AudioThing flawless, Wine/yabridge buggy abandoned; OP Wine/Bottles/yabridge none worked, willing native Mixxx/Reaper/Vital. [contrasting firsthand experiences; Audio production and DJing 2025]",
+      "rows": [
+        "P020:22"
+      ]
+    },
+    {
+      "id": "AU103",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Other gaps: iLok dongle Wine, no satisfactory Traktor equivalent, Carla patchbay buckets, Studio One-grade DAW request. [unresolved wishes; Audio pain points Dec2023]",
+      "rows": [
+        "P021:12"
+      ]
+    },
+    {
+      "id": "AU104",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "LMDE Reaper: Stable distro preferred; achieving parity requires computing skills/setup; Wine regression breaks yabridge, downgrade annoying; far lower latency/performance better than Win11 in user's experience. [report; Linux audio adoption and workflow]",
+      "rows": [
+        "P027:16"
+      ]
+    },
+    {
+      "id": "AU105",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Mint Reaper vs CachyOS: Neural DSP works without issues on Mint; audio kept on Mint for perceived stability and X11 vs CachyOS Wayland potential broken plugin window scaling. [dualboot report/prediction; DAW and distribution choices]",
+      "rows": [
+        "P027:20"
+      ]
+    },
+    {
+      "id": "AU106",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Wine VST prefixes: Install vcrun/other dependencies via winetricks; consult Yabridge/LinVST issue docs; back up populated prefix for reinstall; rename ~/.wine e.g. .vst-instruments and move to ~/.local/share/wineprefixes/; isolate from other Wine apps to avoid pollution; setup hours unanswered, no written reproduction docs, repeated setup and trial/error; ~2y Linux, self-described nonadvanced/persistent, installs familiar dependencies at prefix creation. [report/advice; Windows plugins, licenses and instruments]",
+      "rows": [
+        "P027:29"
+      ]
+    },
+    {
+      "id": "AU107",
+      "topic": "05 Wine/yabridge versions, setup and plugin authorization",
+      "claim": "Custom audio bridge: developer claims months building Rust+C++ bridge, more sophisticated audio/stability/functionality than yabridge, UI manager for install/monitor/troubleshoot/report bugs easier than Steam games, plugin beta planned then DAW layer, low verified compatibility count, claimed new compatibility usually <1day often <4h; low one-time price undecided, seeking DM/beta testers. [developer unreleased project claims, no benchmark; Music production Linux Nov2026]",
+      "rows": [
+        "E001:22"
+      ]
+    },
+    {
+      "id": "AU108",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "Jul2026 Arch user reports VST crashes especially Carla live streaming chain, pure LV2 (LADSPA predecessor) fixed major issues; automation quirks require manual 5–10s. Dec2026 RaySession/Carla live user reports both native/unbridged and yabridge VST crashes, LV2 no issues; abandoned VST in live routing, CLAP untested. Distinct workload-specific reports, not a universal format ranking.",
+      "rows": [
+        "P017:33",
+        "P048:52"
+      ]
+    },
+    {
+      "id": "AU109",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "May2025 distinct compatibility reports: NI non-Kontakt plugins, AmpliTube5 and cheap Cherry Audio work for one; Ubuntu Studio/Reaper/Focusrite AmpliTube4+Kontakt works but iZotope fails; separate75% Windows plugin success, DRM more problematic, indie alternatives.",
+      "rows": [
+        "P011:20"
+      ]
+    },
+    {
+      "id": "AU110",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "May2025 another user's Ableton/Mint+Wine/yabridge good, Ubuntu latest minor issues; >2000 mixed Win64/Win32/Linux VST/CLAP tested across Ableton/Reaper/Ardour ~90% OOTB (not Windows-only or aggregate rate); legacy Native Access Kontakt7/legacy listings work, NI3-only Kontakt8 difficult/nonworking; Ozone mixed, Imager GUI issue separate from Wine regression; explored many free guitar amp sims, Neural DSP unknown.",
+      "rows": [
+        "P011:20"
+      ]
+    },
+    {
+      "id": "AU111",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "May2025 separate Kontakt/all tried plugins flawless but no ARA Melodyne.",
+      "rows": [
+        "P011:20"
+      ]
+    },
+    {
+      "id": "AU112",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "2021 Vital native Serum alternative fewer tutorials https://vital.audio/ ; Kontakt Wine works firsthand, version/library unspecified; SheepShaver OS9 PlayerPro ancient tracker learning experiment lacks modern techniques, not practical replacement; Linux 1:1 mainstream workflow harder.",
+      "rows": [
+        "P021:3"
+      ]
+    },
+    {
+      "id": "AU113",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "Same user's Legion5i Pro RTX4060 dualboot 2024: NVIDIA compatibility spotty, regrets not AMD; Pop_OS novice issues, EndeavourOS pacman -Syu broke install, Ubuntu24.04+Studio package more successful; Native Access+Kontakt6 and Neural DSP working, GGD libraries requiring Kontakt7 unavailable. Replication-first approach neglected native alternatives; DXVK-reliant Wine prefixes tedious, abandoned Linux temporarily.",
+      "rows": [
+        "P027:6"
+      ]
+    },
+    {
+      "id": "AU114",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "Bridged plugin tests: yabridge Valhalla DSP/Voxengo/Tokyo Dawn works perfectly for reporter, some installer extraction fiddly. [firsthand/dated claims; Professional Linux production 2023; Native/bridged plugins]",
+      "rows": [
+        "P012:33"
+      ]
+    },
+    {
+      "id": "AU115",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "TDR compatibility and native alternatives: TDR Molotok/Nova works for one, OP previous Windows TDR crashed on Linux asks Wine version, reply some native TDR releases; Zam native all OS, FirComp2 versatile go-to. [distinct suggestions/reports, TDR exact native versions unclear; Linux audio July2026; Free plugins]",
+      "rows": [
+        "P017:34"
+      ]
+    },
+    {
+      "id": "AU116",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "Mirroring Windows VSTs vs native workflow: Reaper Windows VST mirror yabridge/yabridge-bottles success vs another constant recording troubleshooting, native Reaper/LSP/Ugritone works; Bitwig built-ins reduce plugins, native vendor growth claimed. [reports; Audio Nov2026; Native tools]",
+      "rows": [
+        "P021:20"
+      ]
+    },
+    {
+      "id": "AU117",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "Negative VST availability estimate and dual boot: Linux usable but estimated95% favorite VSTs unavailable, Carla/Wine inconvenience/CPU overhead, keeps Win10 partition; OP mostly freeware. [reports, 95% subjective not measured; Linux migration and music production; Wine/bridging]",
+      "rows": [
+        "P048:3"
+      ]
+    },
+    {
+      "id": "AU118",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "Contrary 1000+ plugin report: contrary user 1000+ plugins seamless, no audio/MIDI tinkering, Reaper/Ardour and Ableton via Wine work, some big-name plugins still fail and alternatives available. [reports, 95% subjective not measured; Linux migration and music production; Wine/bridging]",
+      "rows": [
+        "P048:3"
+      ]
+    },
+    {
+      "id": "AU119",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "Arch Carla experience: Reaper works, Windows plugins all launched but functionality severely limited some, native plugin latency/slowness too, Ardour similar; practical setup time depends on plugin set and Linux knowledge; effort not worthwhile for user, test own setup as results may vary. [firsthand negative; Professional Linux production 2023]",
+      "rows": [
+        "P012:31"
+      ]
+    },
+    {
+      "id": "AU120",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "EndeavourOS Ryzen9 desktop Behringer UMC1820 Apr2026: Longtime Bitwig user mostly internal devices; Windows VSTs troublesome especially iLok/copy protection, performance subjectively much better per user, comparator/metric unspecified; specialist distros eventually cause issues vs easy regular Ubuntu setup; Endeavour lean/snappy, harder for novice, quick setup and PipeWire OOTB. [report/opinion contrasts Studio recommendations; DAW and distribution choices]",
+      "rows": [
+        "P027:24"
+      ]
+    },
+    {
+      "id": "AU121",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "Kontakt/Ozone and collaboration: Kontakt fails due to master application, Ozone fails; many Windows VSTs bugged via yabridge but many work; native plugins sufficient for some, speaker asserts project sharing problematic, recipients/format/workflow unspecified; two interfaces and inter-app audio routing surprisingly good; multimedia readiness disputed. [Jan2026 report/opinion, no exact versions; contrasts Kontakt6 success; Windows plugins, licenses and instruments]",
+      "rows": [
+        "P027:34"
+      ]
+    },
+    {
+      "id": "AU122",
+      "topic": "06 Plugin and instrument compatibility by workload",
+      "claim": "Focusrite/Linux recording: Scarlett likely works (untested by commenter); native VSTs work, purchased proprietary Windows VSTs may need Wine; commenter has virtually no DAW recording experience, only simple recording Tenacity Audacity fork; no Cubase/Kontakt knowledge, Reaper/Bitwig suggestions tentative. [qualified suggestion; Windows plugins, licenses and instruments]",
+      "rows": [
+        "P027:35"
+      ]
+    },
+    {
+      "id": "AU123",
+      "topic": "07 Native plugins and tools",
+      "claim": "Native plugin directories/resources repeatedly recommended: KVR native listings, https://linuxdaw.org/ https://linuxaudio.dev/ https://linuxsynths.com/ (screenshots) and https://amadeuspaulussen.com/blog/2022/favorite-music-production-software-on-linux ; LSP https://lsp-plug.in/ broad free native LV2/CLAP utility suite/tutorials; Calf free native. May2025 other leads Guitarix/gxPlugins FOSS, ToneLib/Audio Assault native, free synth VSTs; Ubuntu Studio bundled quality varies, Mint/Ardour free piano/keys good; native Melodyne-like autotuner lacking per one.",
+      "rows": [
+        "P011:21",
+        "P017:33"
+      ]
+    },
+    {
+      "id": "AU124",
+      "topic": "07 Native plugins and tools",
+      "claim": "Dec2026 separate new Linux dual-booter mainly Reaper/Mixbus32C interested in paid native plugins.",
+      "rows": [
+        "P048:52"
+      ]
+    },
+    {
+      "id": "AU125",
+      "topic": "07 Native plugins and tools",
+      "claim": "Apr2026 native LV2/CLAP preferred, mature DAWs support VST/VST3; LSP/x42 praised, Calf disliked, CHOWDSP tentative native support; Bitwig built-ins+hardware synths/Renoise Redux, Dexed liked; class-compliant ~90% hardware claimed works (rough opinion, not prevalence).",
+      "rows": [
+        "P012:17"
+      ]
+    },
+    {
+      "id": "AU126",
+      "topic": "07 Native plugins and tools",
+      "claim": "Native instruments and processors: Airwindows free Linux, ClipOnly2 master, DecentSampler free, U-he Repro liked. [firsthand/dated claims; Professional Linux production 2023; Native/bridged plugins]",
+      "rows": [
+        "P012:33"
+      ]
+    },
+    {
+      "id": "AU127",
+      "topic": "07 Native plugins and tools",
+      "claim": "Free compressors, EQ and utility options: Reaper Tukan JSFX via ReaPack compressors, ReEQ praised Pro EQ copy conjecture; Air-G suite includes four compressors/clipper delta audition/non-convolution reverb, LSP stereo dynamics, ZL Equalizer2 eight phase modes/slopes/dynamics, GFractor spectrum analyzer, Dragonfly liked; separately avoids convolution reverbs due DSP load. [distinct suggestions/reports, TDR exact native versions unclear; Linux audio July2026; Free plugins]",
+      "rows": [
+        "P017:34"
+      ]
+    },
+    {
+      "id": "AU128",
+      "topic": "07 Native plugins and tools",
+      "claim": "Toneboosters and Goodhertz: Toneboosters MBC praised and all products Linux-compatible/affordable claimed, compressor all-purpose; Goodhertz Vulf Compressor yabridge zero issues, $150 trial/$100 sale estimate, versatile beyond lo-fi. [individual reports/preferences, historical pricing; Linux audio July2026; Paid options]",
+      "rows": [
+        "P017:35"
+      ]
+    },
+    {
+      "id": "AU129",
+      "topic": "07 Native plugins and tools",
+      "claim": "Price constraint and mastering/Audio Assault alternatives: separate price objection $150=₹14467.30~40% paycheck; Brainworks Masterdesk-like mastering desired; Audio Assault Mixlocker native Linux inexpensive simple activation, recommender amps fan but Mixlocker untested https://audioassault.mx/mixlocker. [individual reports/preferences, historical pricing; Linux audio July2026; Paid options]",
+      "rows": [
+        "P017:35"
+      ]
+    },
+    {
+      "id": "AU130",
+      "topic": "07 Native plugins and tools",
+      "claim": "Mastering plugins, analog hardware and unmet features: LoudMax LADSPA acceptable vs x42 not competitive with Elephant/Xenon/ProL, GClip/unnamed clipper/AirWindows vs Prism/Lavry ADC clipping preferred; noise removal insufficient; Prism works but +4->-10 calibration/overkillers unavailable (rare but useful). [specialist report/opinion; Audio pain points Dec2023; Mastering engineer]",
+      "rows": [
+        "P021:11"
+      ]
+    },
+    {
+      "id": "AU131",
+      "topic": "07 Native plugins and tools",
+      "claim": "Aurora DSP and guitar amp leads: Aurora DSP multiband mix/master EQ/filter/compression tested smoothly Ozone-like, Tone3000/NAM guitar https://www.reddit.com/r/linuxaudio/comments/1xkxocz/comment/19s4p95mmnbc1/?context=1&screen_view_count=2 . [reports; Audio Nov2026; Native tools]",
+      "rows": [
+        "P021:20"
+      ]
+    },
+    {
+      "id": "AU132",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "Jan2022 bundled package leads: openSUSE GeekosDAW https://geekosdaw.tuxfamily.org/en/ ; Arch pro-audio group; Fedora @audio uncertain, check dnf grouplist -v; Ubuntu/derivatives ubuntu-studio-installer for bundled tools/plugins. Tenacity fork suggested during Audacity controversy.",
+      "rows": [
+        "P011:28"
+      ]
+    },
+    {
+      "id": "AU133",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "Distro selection May2026 Reaper/VST/PreSonus AudioBox OP: choose package manager, system packages, desktop and rolling vs stable update model, not music software alone; exact interface compatibility untested. One claims no causal distro/music production performance difference nowadays, favors stable/easy major distro except Arch-based (no benchmark); contrasting advice favors dedicated multimedia distro or choosing a distro packaging yabridge https://github.com/robbert-vdh/yabridge (Fedora/SUSE/Arch/Nix, no individual plugin test). Workstation guide https://arslaan.studio/setting-up-a-linux-media-studio-workstation-audio-video-graphics-davinci-resolve-etc/ .",
+      "rows": [
+        "P028:23",
+        "P028:24",
+        "P028:25"
+      ]
+    },
+    {
+      "id": "AU134",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "Recurring Ubuntu Studio recommendation Jan/May2026 and 2024–25: low-latency kernel/audio tools, longtime user gaming+multimedia one OS; Studio flavor reportedly includes yabridge and better than adding packages to Ubuntu. Mint hobbyist instead found Studio/Fedora Jam insufficiently tailored; Pop user asks extras beyond preinstalled apps.",
+      "rows": [
+        "P027:21",
+        "P048:10"
+      ]
+    },
+    {
+      "id": "AU135",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "AV Linux Debian/MX multimedia distro suggested https://www.bandshed.net/avlinux/ and MX23.1 overview https://linuxiac.com/av-linux-mx-edition-23-1-os-for-audiophiles/ ; commenter predicts no bad surprises, untested for OP; Mint hobbyist finds low-latency kernels/tick optimizations/preconfigured sound servers/sink patches promising but has not tried; features unverified.",
+      "rows": [
+        "P027:21",
+        "P028:23",
+        "P048:10"
+      ]
+    },
+    {
+      "id": "AU136",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "Same CachyOS user found setup easier than Ubuntu, single command audio installation/GUI settings/current docs; concern new distro sustainability, hopes optimizations propagate; official docs/defaults critical, vendors like Bitwig should maintain reproducible setup guides.",
+      "rows": [
+        "P048:25"
+      ]
+    },
+    {
+      "id": "AU137",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "Distribution/kernel: Arch user, Ubuntu/Mint/Fedora/Ubuntu Studio/AV Linux same tools mostly installable; modern PipeWire low bloat advised; real-time kernel reduces latency but general sluggishness; Ubuntu derivatives easiest per user, Ubuntu Studio add-on any Ubuntu flavor, Mint Cinnamon disliked→GNOME Ubuntu; one user reports 24.10 easier real-time audio without full RT kernel vs24.04; separate 24.04 LTS KDE user recommends24.10 based on newer PipeWire version (not personal test),25.04 untested; Ubuntu Studio KDE default, Arch derivative fresh libs advised; Fedora Audinux good but releases twice yearly ~13mo support per commenter. [dated preferences/reports, no benchmark; Linux audio May2025]",
+      "rows": [
+        "P011:22"
+      ]
+    },
+    {
+      "id": "AU138",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "Native audio setup: mainline kernel RT support means no special distro needed per 2026 commenter, choose audio server/yabridge/Carla, Arch Wiki guide partly outdated; Reaper native recommended; LMMS/Ardour/PipeWire-JACK worked for simple drum machine/guitar, Bitwig hearsay; French resource https://linuxmao.org/Accueil. [advice/firsthand limited workload; Music migration and workflow]",
+      "rows": [
+        "P012:14"
+      ]
+    },
+    {
+      "id": "AU139",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "RT tuning Oct2023: native Reaper/free and commercial plugins, some commercial via Wine/WineASIO, hardware dongles usually fail; JACK as ASIO equivalent analogy, low latency kernel/performance power mode may needed; tuning difficulty comparable Windows per semi-pro native-only user, possibly slightly more stable once configured, latency may improve/worsen modestly; Ubuntu Studio low-latency kernel/defaults preconfigured claimed; linuxmusicians forum recommended. [advice and scope; Professional Linux production 2023]",
+      "rows": [
+        "P012:30"
+      ]
+    },
+    {
+      "id": "AU140",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "Stable distro strategy: Fedora bleeding edge/pretest concern, 20y Linux user prioritizes productivity over occasional tinkering, Ubuntu LTS significant changes ~2y, Ubuntu Studio/AV Linux suggested; OP considers return Ubuntu, asks actual stability; separate minimal Kubuntu LTS+Ubuntu Studio Installer chosen bundles, Bitwig stock/native Linux plugins, OS nearly transparent. [experience/advice, no causal benchmark; Audio production and DJing 2025]",
+      "rows": [
+        "P020:20"
+      ]
+    },
+    {
+      "id": "AU141",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "System: commenter claims default kernel prioritizes stability over low latency (no measured tradeoff), suggests low latency kernel for real-time recording; Ubuntu Studio curated routing/tools/optional low-latency kernel, Fedora Jam, Fedora PipeWire recommended; Windows-only dedicated effects/control drivers, mic/MIDI/software synth easier, Wine external USB limitations, Ardour native/free claim; ArchWiki audio configuration https://wiki.archlinux.org/title/Professional_audio#System_configuration page quality disputed; qjackctl/livecoding, r/linuxaudio; Unfa https://share.tube/c/unfa_channel/videos?s=1 subscribe Mastodon/Pleroma search; Renoise/Reaper user cross-platform compatibility/Linux experiment newsletter http://jamesevanwilson.net. [recommendations/dated reports; Music production 2021]",
+      "rows": [
+        "P021:5"
+      ]
+    },
+    {
+      "id": "AU142",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "Arch derivatives: CachyOS handles most setup retaining Arch access; alternative plain Arch via archinstall suggested without music advice. [opinions; DAW and distribution choices]",
+      "rows": [
+        "P027:22"
+      ]
+    },
+    {
+      "id": "AU143",
+      "topic": "08 Distribution, kernel and packaging choices",
+      "claim": "Ubuntu Studio vs Arch derivatives: low-latency setup guide https://0x0.st/8Pt6.pdf (content unreviewed), OP expected PipeWire priority OOTB; commenter many Ubuntu Studio issues vs CachyOS/EndeavourOS just work. [dated reports, external document unresolved; Low-latency Linux audio]",
+      "rows": [
+        "P048:26"
+      ]
+    },
+    {
+      "id": "AU144",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "Mar2023 JACK/PipeWire user values arbitrary standalone app↔DAW routing, latency setup fiddly then stable, prefers JACK; free/FOSS+Bitwig stock claimed99.9% of own needs (rough scoped estimate).",
+      "rows": [
+        "P020:34"
+      ]
+    },
+    {
+      "id": "AU145",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "PipeWire unifies prior fragmented backends via PulseAudio compatibility (desktop/DE controls) and JACK compatibility (pro audio) simultaneously, retaining desktop sound when JACK used; 2023 advice install pipewire-pulse/alsa/jack, qpwgraph patchbay audio+MIDI routing also recommended Feb2025. Example route Firefox→DAW effects/mix→system master EQ for room resonance; community/AI troubleshooting lead https://www.reddit.com/r/archlinux/comments/14hk8qx/comment/jpd1wps/ ; kernel question unanswered.",
+      "rows": [
+        "P012:25",
+        "P027:26"
+      ]
+    },
+    {
+      "id": "AU146",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "Nov2025 Arch user reports mostly OOTB drop-in PipeWire server replacements, Fedora similarity only speculation. Feb2025 independent Arch positive low-latency experiences since PipeWire, recommendation to use it; configurations/workloads unspecified.",
+      "rows": [
+        "P020:30",
+        "P048:27"
+      ]
+    },
+    {
+      "id": "AU147",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "Session and patchbay tools: pw-jack installed but OP had not launched Reaper with it; Helvum/Qpwgraph graphical patchbay, RaySession stores DAW/standalone synth/device routing and launches/connects on reload. [advice/firsthand, OP not yet tested; Audio production and DJing 2025; PipeWire session tools]",
+      "rows": [
+        "P020:21"
+      ]
+    },
+    {
+      "id": "AU148",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "OS audio preferences: commenter claims Steinberg Windows second-class, ASIO reflects weak OS audio routing, Windows interface drivers worse than Mac/Linux; hobby producer never used Apple/no need; opposing Windows audio preference above. [subjective explanations; Music migration and workflow]",
+      "rows": [
+        "P012:20"
+      ]
+    },
+    {
+      "id": "AU149",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "Debian12 GNOME Reaper: recent PipeWire default distro, Reaper ALSA input/output device default (type manually) routes PipeWire per https://forum.cockos.com/showthread.php?t=281588 ; Wine apt install+yabridge Windows-only VST, native U-he preferred, test all; add user to pipewire group for low latency via Ansible user module groups pipewire append true, requirement unverified. [2023 config advice; Professional Linux production 2023]",
+      "rows": [
+        "P012:32"
+      ]
+    },
+    {
+      "id": "AU150",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "Bluetooth/JACK/PulseAudio: commercial DAWs favor JACK, OP Bluetooth headphones PulseAudio only, hours trying module-jack-source/module-jack-sink unsuccessful; Ardour PulseAudio supports output; OP remix electronic/pop, no noticed latency, wants actual routing fix rather than replacement advice. [firsthand, 2020 stack; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:3"
+      ]
+    },
+    {
+      "id": "AU151",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "Cadence/PulseAudio-JACK: install Cadence+pulseaudio-jack then press Start, stable simultaneous JACK/PulseAudio without console; Pop OS KXStudio repo made apps apt-installable, another user prefers lighter QjackCtl vs giant Cadence canvas, Pulse CPU overhead when JACK running. [reports, differing GUI preferences; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:8"
+      ]
+    },
+    {
+      "id": "AU152",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "PipeWire early 2020: drop-in Pulse/JACK shims, stable daily use per user despite early development and quick issue fixes claimed; Bluetooth/JACK/Pulse apps work, QjackCtl connect/disconnect and patchbay use actual device name not system; Radium crash suspected JACK block size returns0, JACK comparison not tested; native session managers incomplete/docs lacking, not yet recommended general use. [firsthand/cause hypothesis, historical status; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:10"
+      ]
+    },
+    {
+      "id": "AU153",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "QjackCtl patchbay: automatic saved connection list activated as programs appear; Save and possibly default patchbay setting. [advice from memory, untested in current setup; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:11"
+      ]
+    },
+    {
+      "id": "AU154",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "JACK→PipeWire MIDI: earlier JACK broke ~half attempts and configuring consumed playing time; recent PipeWire plug MIDI keyboard/open Ardour project immediately playable, stable1–2y for simple use; specialized audio distro still advised. [firsthand, workload caveat; Audio production and DJing 2025]",
+      "rows": [
+        "P020:23"
+      ]
+    },
+    {
+      "id": "AU155",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "Mint Reaper: commenter considers Windows-only plugin/virtual-instrument gaps the only con for OP's experienced Arch/Linux use case; initial setup time then reliable/no crashes except certain plugins, Reaper identifies bad plugins, perceived better performance vs Windows; MIDI keyboard/audio input once, no need JACK/PipeWire despite flexible mappings. [firsthand, no benchmark; Cross-platform production 2023]",
+      "rows": [
+        "P020:38"
+      ]
+    },
+    {
+      "id": "AU156",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "PipeWire mixed reports: pw-jack apps work vs old Pulse/ALSA/JACK juggling; another exclusive PipeWire never issues with either; integrated JACK server handles hot-plug USB claimed; contrary user unresolved config issues despite seeking help; Ubuntu repo version behind, PPA newer PipeWire+pw-jack fixed separate user's recording/MIDI/secondary output/browser routing, SonoBus+OBS complex routing. [independent 2023 reports, PPA details unspecified; Cross-platform production 2023]",
+      "rows": [
+        "P020:41"
+      ]
+    },
+    {
+      "id": "AU157",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "Audio management: switcher ALSA/JACK/Pulse/PipeWire confusing, sample rate outside Bitwig unknown, soundcard occupation unclear, restart services CLI disliked; after Windows VM USB passthrough force ALSA/PipeWire reload inconsistent; VST/CLAP management GUI beyond file manager desired, feature set/Windows reference unanswered; other user wants OOTB/CLI-free, developer aims command-line-free audio; Ubuntu Studio23.10 ~1wk since upgrade, preinstalled PipeWire hotplug detects hardware, Patchance routing no CLI, nonnative plugins/Ardour untested; qpwgraph audio/video. [reports/questions; Audio pain points Dec2023]",
+      "rows": [
+        "P021:8"
+      ]
+    },
+    {
+      "id": "AU158",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "JACK vs PipeWire: ALSA lowest level/Pulse general APIs compared to Windows general API, JACK ASIO-like plus extra functionality; commenter tentatively understands PipeWire as less stable JACK emulation but easier multiple devices e.g. USB mics; JACK user single device Cadence controls card/sample rates/routing, Pulse browser via JACK; another low-latency kernel+straight JACK best latency, distros PipeWire configuration frustrating; PulseAudio discouraged. [reports/claims; Audio pain points Dec2023]",
+      "rows": [
+        "P021:9"
+      ]
+    },
+    {
+      "id": "AU159",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "Broadcasting: headless Ubuntu server Liquidsoap interrupting live input from Windows Voicemeeter (no Linux version), PipeWire device/node/port startup inconsistent, flaky live routing, wants reliable connection without Lua and GUI; drivers needed. [report; Audio pain points Dec2023]",
+      "rows": [
+        "P021:13"
+      ]
+    },
+    {
+      "id": "AU160",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "MacBook Air M3 + GPD Win4 Linux: Virtual MIDI bus between apps e.g. Sonic Pi→VCV Rack OOTB Linux/macOS, speaker claims entirely absent on Windows, alternatives not validated; Linux familiar from development. [report/claim; Linux audio adoption and workflow]",
+      "rows": [
+        "P027:10"
+      ]
+    },
+    {
+      "id": "AU161",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "PipeWire aggregate setup: JACK/PipeWire virtual patch cables route independent inputs/outputs across class-compliant devices as one big interface; fewer physical cables frees inputs; Roland TR8S/TB03/Digitakt/Digitone driverless alongside UltraLite mk5; attached image https://preview.redd.it/best-audio-interface-for-linux-v0-ebnxz0rbrkye1.jpeg?width=2048&format=pjpg&auto=webp&s=b4bfd54a1498c1d9754e0d8a5e0a3acb0ea03829 (uninspected; no graph details inferred). [report; Linux audio interface selection]",
+      "rows": [
+        "P034:14"
+      ]
+    },
+    {
+      "id": "AU162",
+      "topic": "09 Audio architecture, routing and session management",
+      "claim": "Audio stack: Hardware→ALSA→PipeWire→app; direct ALSA exclusive access conflict with PipeWire/browser/VLC, select PipeWire for shared devices, don't blindly alter WirePlumber; aplay -l/arecord -l check hardware; alternative user ALSA more stable when DAW exclusive, Bitwig PipeWire engine v4 unusable/v5 stable/v6 regression per commenter. [advice/reports, version-specific; Bitwig Ubuntu recording diagnosis]",
+      "rows": [
+        "P034:25"
+      ]
+    },
+    {
+      "id": "AU163",
+      "topic": "10 Latency, performance and real-time tests",
+      "claim": "Feb2025 same Zen4 mini PC/RME Babyface/Bitwig+NAM test, native Linux software sufficient; target MIDI instruments/amp sims buffer32–128 artifact-free, warns older audio guidance outdated/unrelated. Ubuntu24.10 official Bitwig deb, 32-bit apt repos, performance power mode, ALSA direct clean128 initially (JACK/PipeWire not evaluated); NAM lacked Bitwig-supported native format, Guitarix VST+NAM. After1–2d screeching; higher audio priority/removing USB devices/disabling network services/low-latency kernels failed; 512+ mostly fine, would have stayed if buffer met needs, debugging opaque/reliability concern.",
+      "rows": [
+        "P048:21",
+        "P048:22",
+        "P048:23"
+      ]
+    },
+    {
+      "id": "AU164",
+      "topic": "10 Latency, performance and real-time tests",
+      "claim": "Same test CachyOS selected over Ubuntu Studio for newer hardware/packages: kernel6.13 optimized Zen4 builds, selected bpfland process scheduler low-latency flags in default-starting GUI, realtime-privileges recommended, Bitwig/Guitarix AUR installation; 64 buffer ~20 virtual instrument tracks artifact-free; Guitarix+NAM ~3x lower resources vs Ubuntu, optimized packages/source compile hypothesized, causal explanation uncertain.",
+      "rows": [
+        "P048:21",
+        "P048:24"
+      ]
+    },
+    {
+      "id": "AU165",
+      "topic": "10 Latency, performance and real-time tests",
+      "claim": "Ubuntu/Liquorix experience and diagnostics: regular Ubuntu+Liquorix kernel audio rock solid per user, Millisecond Flathub assesses pro-audio setup. [advice/firsthand, OP not yet tested; Audio production and DJing 2025; PipeWire session tools]",
+      "rows": [
+        "P020:21"
+      ]
+    },
+    {
+      "id": "AU166",
+      "topic": "10 Latency, performance and real-time tests",
+      "claim": "Bluetooth latency: commenter tested, ~200ms delay/sixteenth-note-scale; drawing MIDI or mixing viable, guitar/vocal without monitoring plus compensate recording latency, live MIDI playing near unusable; PulseAudio loopback endorsed, wired recommended. [firsthand estimate/advice, codec/device unspecified; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:4"
+      ]
+    },
+    {
+      "id": "AU167",
+      "topic": "10 Latency, performance and real-time tests",
+      "claim": "Reaper latency 2025: ALSA backend with pw-alsa and device default to avoid exclusive access; adviser would avoid Reaper until native PipeWire implementation, suggests Bitwig/Waveform/Zrythm for seamless experience; OP likes Reaper/tight budget, Bitwig expensive but would pay if solves issues vs Windows. [dated advice/preferences, no comparison test; Audio production and DJing 2025]",
+      "rows": [
+        "P020:26"
+      ]
+    },
+    {
+      "id": "AU168",
+      "topic": "10 Latency, performance and real-time tests",
+      "claim": "Realtime guitar/bass: hobbyist used PC as quiet amp, PipeWire slightly worse latency or more crackles/xruns with/without JACK compatibility lib (latter better Bitwig), native Bitwig PipeWire implementation suspected; JACK tuned better for real-time in reporter's setup, years of familiarity/tuning experience influence preference; further PipeWire tuning might improve result, JACK2+DBus Pulse works without effort. [firsthand Mar2023, no numeric latency; Cross-platform production 2023]",
+      "rows": [
+        "P020:36"
+      ]
+    },
+    {
+      "id": "AU169",
+      "topic": "10 Latency, performance and real-time tests",
+      "claim": "OS audio reliability: Windows also unique hardware/software issues but larger user base/vendor testing may reduce them; Apple exact configurations more likely tested; standard Linux dropout debugger like realtime config scan with per-dropout trace desired. [opinion/proposal; Low-latency Linux audio]",
+      "rows": [
+        "P048:28"
+      ]
+    },
+    {
+      "id": "AU170",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Mar2023 MIDI controller likely works but companion configuration software likely not; Windows easier unless strongly prefer Linux; second Windows PC hosts missing plugins via AudioGridder (proposal).",
+      "rows": [
+        "P020:33"
+      ]
+    },
+    {
+      "id": "AU171",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Basic USB Audio class-compliant I/O generally expected without proprietary drivers; 2x2 without control panel especially straightforward. Sep2026 users contradict OP's pessimism: one tested many mixers/mics/dongles over10y OOTB, another >=6 interfaces/15y; iPad/iOS compatibility and UAC2 suggested proxies; unsourced99% claim not guarantee; OP current interface unspecified. One asserts detected channels/no audio is host routing, cites JACK2 misconfiguration posts (heuristic, not exhaustive diagnosis).",
+      "rows": [
+        "P034:1",
+        "P020:35"
+      ]
+    },
+    {
+      "id": "AU172",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Class compliance does not establish DSP/virtual mixer/advanced controls or companion app support. Match exact I/O sockets, loopback and model; choose standalone hardware controls or proven native reimplementation/Wine/Proton control software. PipeWire can replace some driver functions via https://github.com/knightinfected/PipeWireController ; AI product selection discouraged. Mar2023 Universal Audio issues hearsay; firmware upgrades may require Windows dual boot/KVM USB passthrough. PipeWire good enough for most use cases per separate commenter, not model-specific test.",
+      "rows": [
+        "P034:2",
+        "P020:35"
+      ]
+    },
+    {
+      "id": "AU173",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Focusrite basic I/O and controls: USB Scarlett/Clarett+ class-compliant audio I/O, official Linux support absent per May2025 claim; Scarlett4i4 OOTB, Python advanced settings app with semi-official hardware/docs assistance; ALSA kernel controls and model-dependent alsa-scarlett-gui advanced routing/matrix mixer https://github.com/geoffreybennett/alsa-scarlett-gui . May2025 Clarett+ Pre8 basic I/O and native internal router/matrix mixer, Geoffrey Bennett and Focusrite official support praised (driver-development assistance distinct from formal OS support); Gen4 driver funding https://www.gofundme.com/f/linux-driver-for-focusrite-scarlett-gen-4 .",
+      "rows": [
+        "P011:24",
+        "P034:3",
+        "P034:4"
+      ]
+    },
+    {
+      "id": "AU174",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Separate model-specific reports: Scarlett2i2 served years, transparent preamps, gain rings limited monitoring; Solo Gen2 zero issues after learning PipeWire+qjackctl, both inputs and DAC solid, backup considered after Gen3 release; Solo Gen3 and 2i2 Gen2 tested working; output delay secondhand. FireWire Scarlett Pro and USB Clarett+ both work for another; Ubuntu Studio/Reaper/Focusrite works for another, separate commenter unsure Kontakt/Archetype/Focusrite.",
+      "rows": [
+        "P011:24",
+        "P034:3"
+      ]
+    },
+    {
+      "id": "AU175",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Focusrite controls and source lead: Focusrite kernel drivers extra switches/routing beyond I/O claimed, forum https://linuxmusicians.com/viewforum.php?f=6 ; OP asks native recommendations. [firsthand/dated claims; Professional Linux production 2023; Native/bridged plugins]",
+      "rows": [
+        "P012:33"
+      ]
+    },
+    {
+      "id": "AU176",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Allen & Heath and other class-compliant reports: ZEDi10 class compliant seamless multitrack; MOTU/Zoom/A&H mixer/old NI Komplete Audio6 works. [reports; Linux audio interface selection; Allen & Heath/SSL/NI]",
+      "rows": [
+        "P034:9"
+      ]
+    },
+    {
+      "id": "AU177",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "SSL2+ and NI KA6 clock-control caveat: SSL2+ MkII OOTB and SSL2+ Arch; KA6 plug-and-go but S/PDIF/ADAT internal→external clock needs Windows app per user. [reports; Linux audio interface selection; Allen & Heath/SSL/NI]",
+      "rows": [
+        "P034:9"
+      ]
+    },
+    {
+      "id": "AU178",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Allen & Heath and Topping control reports: Allen & Heath CQ18T+SQ5/SQ Rack class compliant many I/O; Topping E4X4 self-written Linux control software works, 4 mixer buses/no FX, volume boost/pan availability queried. [reports/questions; Linux audio interface selection; Additional mixers/interfaces]",
+      "rows": [
+        "P034:15"
+      ]
+    },
+    {
+      "id": "AU179",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Tascam, Teenage Engineering and PreSonus: Tascam two units work but 16x8 software likely unavailable, not needed; Teenage Engineering TX-6 flawless; Presonus26c Mint Reaper good. [reports/questions; Linux audio interface selection; Additional mixers/interfaces]",
+      "rows": [
+        "P034:15"
+      ]
+    },
+    {
+      "id": "AU180",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Arch Reaper/MOTU UltraLite Mk5: migrated Windows machine to Linux, backup MacBook retained; cumbersome setup, most requirements working, not full compatibility, native Reaper, Wine+yabridge, PipeWire with Cable GUI and ProAudio profile as recalled, latency<8ms, Helix Native guitar live monitoring works; another similar setup recommends Wine9.21-ish due newer regressions. [firsthand and version caveat; Music migration and workflow]",
+      "rows": [
+        "P012:11"
+      ]
+    },
+    {
+      "id": "AU181",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Audio interfaces Manjaro: Focusrite/Behringer common support claimed; unspecified MOTU troublesome despite web-server control panel vendor denies Linux access per reporter; PreSonus1824c works after newer kernel, exact version not supplied. [firsthand vs vendor attribution; Professional Linux production 2023]",
+      "rows": [
+        "P012:26"
+      ]
+    },
+    {
+      "id": "AU182",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Arturia: noncompliant gear, web config like Novation suggested; developer MiniLab3 custom software worked in hours, proposes MIDI compatibility file format supported by DAW for plug/play, not completed. [reports/proposal; Audio pain points Dec2023]",
+      "rows": [
+        "P021:7"
+      ]
+    },
+    {
+      "id": "AU183",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Hardware/plugins: JACK/Wine setup hassle, commercial plugins absent/variable Wine, free quality/maintenance issues; ToneLib/Dragonfly Reverb/Helm/ZynFusion good but limited choice; Akai EIE Pro failed drivers, Yamaha MG166CX record only no return solved, most MIDI/Focusrite Scarlett fine; hobby/local band suitable vs full-time discouraged. [report/opinion; Professional audio 2020]",
+      "rows": [
+        "P021:18"
+      ]
+    },
+    {
+      "id": "AU184",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "MOTU M2: Upgraded from Scarlett for front monitoring, neutral preamps after1wk; M2 plug-and-play, headphone output/hi-res praised, more fuss Windows per user; setting default on boot requires global config fiddling. [reports; Linux audio interface selection]",
+      "rows": [
+        "P034:5"
+      ]
+    },
+    {
+      "id": "AU185",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "MOTU UltraLite mk5: All I/O works, no official Linux support claimed; web CueMix for mk5 claimed; separately generic MOTU Linux CueMixer with drivers/internal routing lower latency/CPU claimed, exact model unspecified; mk5 recommended in DSP discussion, native mk5 control/DSP monitoring FX parity unverified. [reports/claims; Linux audio interface selection]",
+      "rows": [
+        "P034:6"
+      ]
+    },
+    {
+      "id": "AU186",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Audient: iD14 difficult, advanced controls fussing/unsatisfactory prompted switch Focusrite; iD4 OOTB Debian13 and Arch, possible newer kernel/PipeWire improvements unverified. [model-dependent reports; Linux audio interface selection]",
+      "rows": [
+        "P034:7"
+      ]
+    },
+    {
+      "id": "AU187",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "RME: No official support/control software per commenter, TotalMixFX missing concern and invested presets barrier; Fireface UFX CC mode flawless, fully controllable on device; RME9652+Behringer ADA8000 and M-Audio1010lt PCI reliable years, RME band system; old MADIface PCIe adapter/external converters+HDSPe AES32 Ubuntu and Babyface Pro Manjaro professional setup works. [reports, model-specific; Linux audio interface selection]",
+      "rows": [
+        "P034:8"
+      ]
+    },
+    {
+      "id": "AU188",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Arturia: Rig16 USB CachyOS native Reaper works, deep config/app requires Windows; MiniFuse compatibility asked without answer. [report/question; Linux audio interface selection]",
+      "rows": [
+        "P034:10"
+      ]
+    },
+    {
+      "id": "AU189",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "FireWire legacy: Digidesign Digi002 rack+Yamaha O2r works; 3 Presonus FP10 Firepods ~$50 each, 24 channels/$150, NJBridge routes to Mac Logic. [reports; Linux audio interface selection]",
+      "rows": [
+        "P034:11"
+      ]
+    },
+    {
+      "id": "AU190",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Behringer: U-Phoria 100% PnP reports; UMC1820+AD8200, UMC1820 standalone, UM2 with Scarlett2i2 Gen2; UMC22 ~$30 one normal input+phantom mic PnP; one 1820 stopped working and insufficient inputs. [reports, failure counterexample; Linux audio interface selection]",
+      "rows": [
+        "P034:13"
+      ]
+    },
+    {
+      "id": "AU191",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Tested legacy interface list Dec2021: Working Apogee Duet2007/ONE2009, Behringer FCA202/FCA1616, Digidesign Mbox2 Mini, Douk Audio U2 USB, Focusrite Saffire Pro40/Scarlett Solo Gen3, M-Audio2626, MOTU Traveler MKI/828MKII/828MKIII, Phonic Firefly202, Presonus Firestudio26x26, RME HDSP9632; mostly FireWire some USB. [tester list https://linuxgamecast.com/linux-compatible-audio-interfaces/; Linux audio interface selection]",
+      "rows": [
+        "P034:16"
+      ]
+    },
+    {
+      "id": "AU192",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Mackie/Zoom: Onyx Artist1-2 Ubuntu >1y good https://www.sweetwater.com/store/detail/OnyxArtist12--mackie-onyx-artist-1-2-usb-audio-interface; Zoom H6 film recorder doubles as interface 4 XLR/3/4 inputs as stated, stereo mic or 3.5mm input, stereo/multitrack out, mostly1–2 mics tested; Zoom R24 standalone/interface all8 mic preamps JACK Linux. [reports; Linux audio interface selection]",
+      "rows": [
+        "P034:17"
+      ]
+    },
+    {
+      "id": "AU193",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Roland Quad Capture: User reports Windows-only software required for two FX, strong issue despite class compliance. [report; Linux audio interface selection]",
+      "rows": [
+        "P034:18"
+      ]
+    },
+    {
+      "id": "AU194",
+      "topic": "11 Linux audio interfaces, controls and hardware compatibility",
+      "claim": "Interface source leads: Manjaro user seeks updated compatibility list vs older https://www.reddit.com/r/linuxaudio/comments/apgqmj/officially_linux_supported_audio_interfaces/. [request/source lead; Linux audio interface selection]",
+      "rows": [
+        "P034:19"
+      ]
+    },
+    {
+      "id": "AU195",
+      "topic": "12 Budget microphone, interface and DAC selection",
+      "claim": "Blue Yeti Nano EndeavourOS dualboot May2025: Across tested distros mic plugged in blocks boot/slows PC/loses all audio randomly, fixes abandoned; Fifine Tank3 dynamic USB-C/XLR purchased after friend's trouble-free Linux use; wants XLR for perceived sound quality, Discord not production, <$120, physical full mute and adequate gain primary, phantom optional for future condenser. [OP report/requirements; Budget mic interface and controls]",
+      "rows": [
+        "P034:20"
+      ]
+    },
+    {
+      "id": "AU196",
+      "topic": "12 Budget microphone, interface and DAC selection",
+      "claim": "Fifine AmpliGame SC3 ~$50: Mute/soundboard/voice FX/phantom desired, OP cites reports malfunctioning ports or complete failure; counterexample SC3+Samson Q2U XLR works AMD/Intel miniPCs/notebook/Raspberry Pi, Ubuntu22.04 PulseAudio→PipeWire, Ubuntu MATE24.04, Fedora42 KDE; suggests Ubuntu24.04 live test Blue Yeti, pavucontrol profile/input level (sudo apt install pavucontrol). [conflicting reports, LTS advantage speculative; Budget mic interface and controls]",
+      "rows": [
+        "P034:21"
+      ]
+    },
+    {
+      "id": "AU197",
+      "topic": "12 Budget microphone, interface and DAC selection",
+      "claim": "Elgato Wave XLR/UMC202HD: OP research Wave XLR works and physical mute, Wave Link unavailable and mute state not retained reboot; UMC22/202HD reported reliable but no mute, external attenuator not true mute, standalone switches bulky/ugly; no purchase result. [secondhand/requirements; Budget mic interface and controls]",
+      "rows": [
+        "P034:22"
+      ]
+    },
+    {
+      "id": "AU198",
+      "topic": "12 Budget microphone, interface and DAC selection",
+      "claim": "Yamaha/Behringer budget: AG03MK2 suggested mute uncertain, ~$190 Amazon OP, reply AG06 $190/AG03 $150; XENYX302USB ~$50 without FX, post-record software FX proposed; Focusrite/Presonus/M-Audio good, USB mic alternative; separate unidentified parent device appears to have mute button, mic-specific function uncertain, ~$300 Amazon too expensive. [recommendations/dated prices; Budget mic interface and controls]",
+      "rows": [
+        "P034:23"
+      ]
+    },
+    {
+      "id": "AU199",
+      "topic": "12 Budget microphone, interface and DAC selection",
+      "claim": "Onboard vs external 2021: OP OneOdio headphones, music mouse+MIDI keyboard, no live playing, questions cost; onboard adequate absent recording needs; historical netbook stereo minijack in/out Linux SuperCollider/PureData JACK live use no issues, modern PCs often lack stereo line-in, output-only no separate interface needed. [reports/advice; Need for interface and DAC]",
+      "rows": [
+        "P034:31"
+      ]
+    },
+    {
+      "id": "AU200",
+      "topic": "12 Budget microphone, interface and DAC selection",
+      "claim": "DAC quality: Commenter favors external DAC over internal to avoid PC EMI, discourages internal cards; claims audible improvement even with lower-quality headphones but best with flat/reference equipment, decent onboard may already suffice; wireless headphones own DAC; claims DAC affects distro choice, prefers Ubuntu Studio GUI hi-fi support; DAC conversion distinct from broader interface functionality; Presonus AudioBox USB96+AKG K240+M-Audio AV42+1/4in TS→dual RCA cable ~$300–350 kit, claimed comparable twice-price sound. [subjective dated advice, no measured superiority; Need for interface and DAC]",
+      "rows": [
+        "P034:32"
+      ]
+    },
+    {
+      "id": "AU201",
+      "topic": "13 Recording diagnosis and resolution",
+      "claim": "Nov2025 Fedora42 all-in-one PC: 20+y Linux user spends evenings MIDI/hardware/ALSA/Pulse/PipeWire/routing debugging rather than making music; Mixxx+Reaper mix recording blocked hours, considers dedicated Windows; adequate PC wants all-in-one vs specialized distro, Ubuntu Studio activity uncertain. All devices recognized but suspended, no YouTube/system/test sound, videos fail unless GUI audio setting switched; PulseAudio/PipeWire configuration conflict/corruption or routing suspected. Systematic CLI debugging with LLM apparently fixed, no exact commands or confirmed diagnosis.",
+      "rows": [
+        "P020:18",
+        "P020:19"
+      ]
+    },
+    {
+      "id": "AU202",
+      "topic": "13 Recording diagnosis and resolution",
+      "claim": "Behringer Tube Ultragain MIC500 USB Aug2026: Windows/Ableton→Ubuntu/Bitwig novice bass line-in no detection, ALSA device/resource busy, fuser -v /dev/snd/* WirePlumber holds devices; switching PipeWire PCM USB Audio CODEC card2 dev0 subdevices0/1 recognized but no bass and audio-track record button grey, no other audio playing. [OP report; Bitwig Ubuntu recording diagnosis]",
+      "rows": [
+        "P034:24"
+      ]
+    },
+    {
+      "id": "AU203",
+      "topic": "13 Recording diagnosis and resolution",
+      "claim": "Routing diagnosis: Test system/browser without interface then Bitwig internal instrument; Helvum/qpwgraph connect input→Bitwig→outputs, some need reconnect each time; check device volumes; Ubuntu Settings Sound default I/O, headphones/speakers interface test playback; passive bass HI-Z vs active preamp line-in, arm/select track input (likely1) and sufficient gain; OP asks headphone connection alternatives. [proposals/questions; Bitwig Ubuntu recording diagnosis]",
+      "rows": [
+        "P034:26"
+      ]
+    },
+    {
+      "id": "AU204",
+      "topic": "13 Recording diagnosis and resolution",
+      "claim": "Reset and outcome: systemctl --user restart pipewire pipewire-pulse wireplumber; wpctl reset --all suggested because prior blind terminal commands may have disturbed state; disconnect USB audio/restart, only MIC500 USB+Phones, Ubuntu Sound select I/O, lsusb connected/disconnected identify, verify Ubuntu outgoing then incoming audio using MIC500 as sole output, then Bitwig routing, class compliant no extra drivers/config; OP confirms worked Sep1, exact successful step unstated. [suggested sequence and positive outcome; Bitwig Ubuntu recording diagnosis]",
+      "rows": [
+        "P034:27"
+      ]
+    },
+    {
+      "id": "AU205",
+      "topic": "14 Windows DAWs and interface comparisons (adjacent comparison)",
+      "claim": "Dec2026 Windows interface advice: RME driver stability and decades-old product support praised; MOTU M2 or RME Babyface Pro FS own drivers claimed superior especially ITB, ASIO advised. Budget Scarlett2i2/4th gen vs higher-cost MOTU/RME; RME owner says 4th-gen2i2 sufficient for stated one-mic/headphone needs. Competing explanation: host machine blamed for most issues, branded variants of same third-party driver alleged, any reputable brand fine vs own-driver advantage claim. Unverified generalizations.",
+      "rows": [
+        "P048:13",
+        "P048:17"
+      ]
+    },
+    {
+      "id": "AU206",
+      "topic": "14 Windows DAWs and interface comparisons (adjacent comparison)",
+      "claim": "Proposed Windows ITB monitoring upgrade: Babyface Pro FS claimed5x M2 cost; M2+Audient Nero allegedly still cheaper, multi-speaker switching/sub routing/multiple headphone outs/tactile monitor controls; relative prices unverified.",
+      "rows": [
+        "P048:14"
+      ]
+    },
+    {
+      "id": "AU207",
+      "topic": "14 Windows DAWs and interface comparisons (adjacent comparison)",
+      "claim": "Dec2026 Logic Pro X Mac failure: PC replacement seeks intuitive workflow similar to Logic with stock amps/effects. Evaluate trials and beginner videos by workflow/features/feel, own-DAW recommendation bias, DAWs complex by design, Logic skills transferable, ease not capability, expect relearning.",
+      "rows": [
+        "P048:34",
+        "P048:38"
+      ]
+    },
+    {
+      "id": "AU208",
+      "topic": "14 Windows DAWs and interface comparisons (adjacent comparison)",
+      "claim": "Studio One/Fender Studio Pro repeatedly recommended closest/easy/intuitive and first DAW successfully learned; stock guitar rigs/amp sims, mix/effects, EQ/compressor praised; Logic confusing/inefficient to infrequent user, familiarity matters. Cubase separately recommended closest concept/familiar production thinking with new controls, Studio One alternative, Reaper if budget. Opinions, renamed product as reported.",
+      "rows": [
+        "P048:35",
+        "P048:37"
+      ]
+    },
+    {
+      "id": "AU209",
+      "topic": "14 Windows DAWs and interface comparisons (adjacent comparison)",
+      "claim": "Ableton Live easier for self-produced music vs recording, different approach from Studio One; one switcher found it much easier than Logic. Other use-case suggestions Pro Tools live recording; electronic Reaper/FL/Ableton/Cubase/Cakewalk according to budget; LMMS/Luna/Caustic alternatives, Caustic easy but barely full DAW.",
+      "rows": [
+        "P048:36",
+        "P048:40"
+      ]
+    },
+    {
+      "id": "AU210",
+      "topic": "14 Windows DAWs and interface comparisons (adjacent comparison)",
+      "claim": "Win11 Ryzen5 5600 Dec2026: driver reliability priority, one dynamic mic/M30x headphones; need budget, instrument count, 5-pin MIDI requirement before precise recommendation. [OP and advice; Windows audio interfaces]",
+      "rows": [
+        "P048:12"
+      ]
+    },
+    {
+      "id": "AU211",
+      "topic": "14 Windows DAWs and interface comparisons (adjacent comparison)",
+      "claim": "Audient EVO8: Win user zero driver trouble, ASIO buffer ~128 mixing and higher recording suggested; Focusrite/MOTU reputation hearsay; separate user no Audient/MOTU problems vs another two Audient failures. [conflicting experiences, buffer advice as reported; Windows audio interfaces]",
+      "rows": [
+        "P048:15"
+      ]
+    },
+    {
+      "id": "AU212",
+      "topic": "14 Windows DAWs and interface comparisons (adjacent comparison)",
+      "claim": "MOTU vs Focusrite: multiple Focusrite devices/computers repeatedly problematic, first MOTU no issue; separate UltraLite Mk5 owner very satisfied after couple years. [firsthand; Windows audio interfaces]",
+      "rows": [
+        "P048:16"
+      ]
+    },
+    {
+      "id": "AU213",
+      "topic": "14 Windows DAWs and interface comparisons (adjacent comparison)",
+      "claim": "Budget interfaces: NI Komplete vs cheap toy-like interface no perceived difference, cheaper adds Bluetooth/SD playback, no driver problems; Scarlett quoted $99. [reports/recommendations, price unverified; Windows audio interfaces]",
+      "rows": [
+        "P048:18"
+      ]
+    },
+    {
+      "id": "AU214",
+      "topic": "14 Windows DAWs and interface comparisons (adjacent comparison)",
+      "claim": "Bitwig: Studio One switcher reports fast loading, rare/no crashes, many stock plugins but still learning. [firsthand; Windows DAW migration from Logic]",
+      "rows": [
+        "P048:39"
+      ]
+    },
+    {
+      "id": "AU215",
+      "topic": "14 Windows DAWs and interface comparisons (adjacent comparison)",
+      "claim": "Reaper: automatic bus creation like Logic claimed; $60 powerful, basic video editing, official This is Reaper guides reaper.fm; another user year6 with consistent updates, avoids expensive subscriptions. [reports/recommendations; Windows DAW migration from Logic]",
+      "rows": [
+        "P048:41"
+      ]
+    },
+    {
+      "id": "AU216",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "May2025 Reaper on Raspberry Pi used for fanless/noiseless voiceover booth.",
+      "rows": [
+        "P011:18"
+      ]
+    },
+    {
+      "id": "AU217",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Same folk/acoustic hobbyist: Yamaha AW1600 standalone mixer transfers tracks USB, no interface; Ardour mix/master LSP plugins preferred sound/configurability; ancient Dell KDE Neon24.04 Ardour8.10 test works.",
+      "rows": [
+        "P027:13"
+      ]
+    },
+    {
+      "id": "AU218",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Remote Windows plugin GUI and developer toolkit proposal: two-PC Windows plugin GUI remote to Linux works but complex MIDI/audio routing, wants Steam-like compatibility organization; developer proposes libre GPL toolkit/plugins GPL unless independent toolkit implementing open format. [reports/proposals; Audio pain points Dec2023; Windows plugins]",
+      "rows": [
+        "P021:10"
+      ]
+    },
+    {
+      "id": "AU219",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Mastering reliability and workload: professional Linux trial good but tuned Win preferred client reliability/hypothetical wrapped session corruption concern, not observed incident; analog capable, prefers hybrid/ITB for delicate mastering, no VSTi, refuses wrapping. [specialist report/opinion; Audio pain points Dec2023; Mastering engineer]",
+      "rows": [
+        "P021:11"
+      ]
+    },
+    {
+      "id": "AU220",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Bitwig/U-He and Reaper cases: Bitwig+U-He synths/effects, Ableton previous Windows blocker, Grid sound design/electronic praised; Reaper band/radio. [reports/leads; Professional audio 2020; Positive cases]",
+      "rows": [
+        "P021:17"
+      ]
+    },
+    {
+      "id": "AU221",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Radio, media and podcast workflows: OpenShot/Audacity nonprofessional laptop; Debian Stable radio Ardour editing/Rhythmbox playlists/ffmpeg audio extraction, station closed; Jupiter Broadcasting audio engineer (Linux Unplugged, Self-Hosted, Linux Headlines, Jupiter Extras) 100% Linux workflow with Wine apps/plugins; Noah radio hearsay AskNoah https://www.altispeed.com/asknoah/ Linux Unplugged https://linuxunplugged.com/ Chris Fisher. [reports/leads; Professional audio 2020; Positive cases]",
+      "rows": [
+        "P021:17"
+      ]
+    },
+    {
+      "id": "AU222",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Vitruvian Devenir: entirely recorded/mixed/mastered on Mint+Arch with Reaper/Wine/yabridge claimed https://open.spotify.com/album/3dtZVRPFmlreB5RYI891Ga?si=CcVzKE9ZRQywTBqLdNz7vA&utm_source=copy-link ; ALSA Reaper beginner simplicity vs JACK complex routing/PipeWire; FOSS guitar effects/VST/synth/soundfonts/CLI synths. [self-promotion and firsthand, recording not independently reviewed; Professional Linux production 2023]",
+      "rows": [
+        "P012:34"
+      ]
+    },
+    {
+      "id": "AU223",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Debian13 Ardour/Mixxx: production years Ardour, Debian updates stable configs/fewer packages, audio set once, perceived better performance; LSP manuals/presets for instrument EQ/comp then minor tweaks, avoids indiscriminate repo plugins; 2015→2025 quality/usability improved, formerly frequent crashes now hours/days crash-free; PT-BR audio config tutorials (channel contents unreviewed) https://www.youtube.com/@tonilinkxlr (ALSA-only/PipeWire+JACK/JACK+Pulse/PipeWire-only). [firsthand/subjective comparison; Audio production and DJing 2025]",
+      "rows": [
+        "P020:24"
+      ]
+    },
+    {
+      "id": "AU224",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Mixxx recording vs Reaper: Mixxx records sets in various formats, import file to Reaper if editing; OP two-channel planned set can record direct, future drum machine/sampler+decks via Behringer mixer FX send and USB ADC→Reaper, beginner two-channel decks cannot currently combine external source, better decks possibility uncertain; Mixxx format/quality unanswered. [workflow proposal and actual gear; Audio production and DJing 2025]",
+      "rows": [
+        "P020:25"
+      ]
+    },
+    {
+      "id": "AU225",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "VM audio: KVM+GPU passthrough+Looking Glass, spare GPU/beefy CPU, low-latency Windows on Fedora desktop suggested; substantial setup time; OP prior passthrough experience expects more config burden. [untested proposal/OP concern; Audio production and DJing 2025]",
+      "rows": [
+        "P020:28"
+      ]
+    },
+    {
+      "id": "AU226",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Hybrid project transfer: paid plugins fail Linux; old Windows laptop add instruments then return project Linux Reaper, acceptable friction. [firsthand; Cross-platform production 2023]",
+      "rows": [
+        "P020:39"
+      ]
+    },
+    {
+      "id": "AU227",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Collaboration Ardour: non-Linux collaborators could not run Ardour/share format, GarageBand/Logic projects difficult or unusable as recalled; WAV/MP3 exchange works but loses DAW metadata. [firsthand limitation; Cross-platform production 2023]",
+      "rows": [
+        "P020:40"
+      ]
+    },
+    {
+      "id": "AU228",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Industry: Digital Performer/Cubase/Pro Tools job skills years to master; hardware support and session reliability/system maintenance concerns; user3 Linux PCs + offline Win LTSC DAW predictable boots/no glitches; hobby/artist okay, professional studio discouraged. [individual advice/report; Music production 2021]",
+      "rows": [
+        "P021:4"
+      ]
+    },
+    {
+      "id": "AU229",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Home studio: recording few plugins Reaper/Fedora good; electronic/many VST Windows favored due setup/maintenance, native selection limited, realtime Wine discouraged dual boot; separate PulseAudio JACK config painful, Win10 Pro Tools smoother. [reports/opinions; Music production 2021]",
+      "rows": [
+        "P021:6"
+      ]
+    },
+    {
+      "id": "AU230",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Migration: Bitwig professional proprietary Ableton alternative, Resolve Hollywood video use; re-learning barrier; two Win power users switched after15y encouragement; Reaper adoption vs Bitwig question $60/$300 hypothesis linuxmusicians forum; mutual file format collaboration, audio VST dependence vs commercial video/3D support; former Mac user asks actual professional adoption of Fedora Design Suite/Ubuntu Studio, progress vs stagnation; no prevalence conclusion. [opinions/reports; Professional audio 2020]",
+      "rows": [
+        "P021:14"
+      ]
+    },
+    {
+      "id": "AU231",
+      "topic": "15 Professional production, collaboration and hybrid setups",
+      "claim": "Consulting: not pro-audio specialist, friends referrals, small business Linux server client half previous cost/no licensing (not audio workstation benchmark), helped pro-audio contact; separate studio Apple/license expense demo workstation retooled workflow, saving unquantified; Unfa YouTube, unnamed indie FOSS album hearsay. [reports; Professional audio 2020]",
+      "rows": [
+        "P021:15"
+      ]
+    },
+    {
+      "id": "AU232",
+      "topic": "16 Native plugin formats and developer ecosystem",
+      "claim": "Rust plugin format: shipped native Linux VST3 first; shared Rust DSP+egui wrapper reportedly compiles Linux/Win/macOS alongside AU, not evidence all tools shipped for all platforms; LV2 RDF/TTL manifests/separate X11 UI embedding across7 plugins extra work; native CLAP+clap-wrapper LV2 or direct LV2 under consideration after request; Carla CLAP support motivates prioritization. [developer roadmap not released features; Native Linux plugin ecosystem]",
+      "rows": [
+        "P048:51"
+      ]
+    },
+    {
+      "id": "AU233",
+      "topic": "16 Native plugin formats and developer ecosystem",
+      "claim": "Native VST3 Jan2022: Win/Mac plugin developer wants cross-platform Linux port, existing VST3 easiest; search found Windows VST bridging tutorials rather than native host support; intends VST3 after compatibility feedback. [developer intent; Native Linux plugin ecosystem]",
+      "rows": [
+        "P048:53"
+      ]
+    },
+    {
+      "id": "AU234",
+      "topic": "16 Native plugin formats and developer ecosystem",
+      "claim": "VST2 vs VST3 Jan2022: some users still VST2-only plugins; VST2 unnecessary threads/proprietary/deprecated, new publishing prohibited by Steinberg license alleged; VST3 should consume no resources when not receiving input per commenter (normative, unmeasured), GPL compatibility claimed. [historical technical/licensing claims, unverified; Native Linux plugin ecosystem]",
+      "rows": [
+        "P048:54"
+      ]
+    },
+    {
+      "id": "AU235",
+      "topic": "16 Native plugin formats and developer ecosystem",
+      "claim": "JUCE VST3: native Linux compilation via CMake line or Projucer checkbox; commenter tested Ardour/Carla and believes almost all hosts support VST3 and expected remaining hosts to follow soon (Jan2022), LV2 port more effort. [dated firsthand and extrapolation; Native Linux plugin ecosystem]",
+      "rows": [
+        "P048:55"
+      ]
+    },
+    {
+      "id": "AU236",
+      "topic": "16 Native plugin formats and developer ecosystem",
+      "claim": "CLAP/DPF Jan2022: then-new cross-platform CLAP examples/source worth inspecting to design flexible architecture supporting wider feature range, Logic/Cubase adoption expected slow; https://www.kvraudio.com/forum/viewtopic.php?f=31&t=574861 ; DISTRHO DPF https://github.com/DISTRHO/DPF and falkTX community https://chat.kx.studio/channel/dpf. [historical recommendations, adoption prediction; Native Linux plugin ecosystem]",
+      "rows": [
+        "P048:56"
+      ]
+    },
+    {
+      "id": "AU237",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Type Pad: Pad standalone+Linux VST3 16-pad 808/909 drum machine and drag-drop WAV sampler. [developer description; Native Linux plugin ecosystem; Type Pad/Piano]",
+      "rows": [
+        "P048:43"
+      ]
+    },
+    {
+      "id": "AU238",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Type Piano: Piano 88-key sampled grand Web/USB MIDI. [developer description; Native Linux plugin ecosystem; Type Pad/Piano]",
+      "rows": [
+        "P048:43"
+      ]
+    },
+    {
+      "id": "AU239",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Practice Rack guitar: guitar amp standalone+VST3 15free+6Pro, custom WAV cabinet IR/looper/tuner. [developer description; Native Linux plugin ecosystem; Practice Rack/Thump Forge]",
+      "rows": [
+        "P048:45"
+      ]
+    },
+    {
+      "id": "AU240",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Thump Forge bass: bass VST3 split-band SUB-LOCK clean sub150Hz with tube drive,11free+5Pro. [developer description; Native Linux plugin ecosystem; Practice Rack/Thump Forge]",
+      "rows": [
+        "P048:45"
+      ]
+    },
+    {
+      "id": "AU241",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Vocal Forge: vocal VST3 21 modules14free+7Pro de-esser/opto comp/pitch tune/harmony/delay/reverb. [developer description; Native Linux plugin ecosystem; Vocal Forge/Tone Forge]",
+      "rows": [
+        "P048:46"
+      ]
+    },
+    {
+      "id": "AU242",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Tone Forge: modular synth VST3 64-bit PolyBLEP oscillators/analog-modeled filters/patch cables/live scope. [developer description; Native Linux plugin ecosystem; Vocal Forge/Tone Forge]",
+      "rows": [
+        "P048:46"
+      ]
+    },
+    {
+      "id": "AU243",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Backbeat Forge drum transcription: Backbeat Forge drum separation/editable5-line notation/A4 PDF/GM Ch10 MIDI. [developer description, AppImage; Native Linux plugin ecosystem; Offline transcription]",
+      "rows": [
+        "P048:47"
+      ]
+    },
+    {
+      "id": "AU244",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "LowEnd Forge bass transcription: LowEnd Forge bass isolation/synced4–5-string TAB/PDF/MIDI. [developer description, AppImage; Native Linux plugin ecosystem; Offline transcription]",
+      "rows": [
+        "P048:47"
+      ]
+    },
+    {
+      "id": "AU245",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Keys Forge piano transcription: Keys Forge piano grand staff/chords/MusicXML/two-staff MIDI. [developer description, AppImage; Native Linux plugin ecosystem; Offline transcription]",
+      "rows": [
+        "P048:47"
+      ]
+    },
+    {
+      "id": "AU246",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Score Craft OMR: Score Craft scanned/PDF sheet music OMR to MusicXML/MIDI for MuseScore. [developer description, AppImage; Native Linux plugin ecosystem; Offline transcription]",
+      "rows": [
+        "P048:47"
+      ]
+    },
+    {
+      "id": "AU247",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Transcription limitations: dense cymbal-heavy live recordings and heavily pedaled jazz piano benefit from human transcription cleanup in built-in editors or MuseScore, developer claims local AI gets 80–90% there without uploads, unbenchmarked. [developer caveats; Native Linux plugin ecosystem; Transcription/QA]",
+      "rows": [
+        "P048:49"
+      ]
+    },
+    {
+      "id": "AU248",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Testing scope and host quirks: tests primarily Linux x86_64 PipeWire/ALSA REAPER/Ardour/Bitwig; possible Wayland/HiDPI and Carla/Renoise/Qtractor host quirks. [developer caveats; Native Linux plugin ecosystem; Transcription/QA]",
+      "rows": [
+        "P048:49"
+      ]
+    },
+    {
+      "id": "AU249",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Hannes Software Dec2026: indie developer built tools over several years to avoid Windows plugin bridges and uploading rehearsal recordings to cloud-credit sites; pure Rust+egui shared DSP, native x86_64 AppImages/Linux VST3, no Electron/WebView/Wine/cloud; closed source, no telemetry/account/iLok/mandatory subscription; free permanent community tiers, one-time Pro unlock for full MIDI/PDF/MusicXML export or extra FX, Type Pad/Piano fully free. [developer self-report, not independent review; Native Linux plugin ecosystem]",
+      "rows": [
+        "P048:42"
+      ]
+    },
+    {
+      "id": "AU250",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Session Craft: offline 6-stem separation, pitch-locked slowdown, A/B looper, standalone+VST3. [developer description; Native Linux plugin ecosystem]",
+      "rows": [
+        "P048:44"
+      ]
+    },
+    {
+      "id": "AU251",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Pitch Craft: offline vocal note-blob pitch/vibrato/formant/harmony editing, standalone not live ARA2 insert. [developer caveat; Native Linux plugin ecosystem]",
+      "rows": [
+        "P048:48"
+      ]
+    },
+    {
+      "id": "AU252",
+      "topic": "17 Hannes Software product suite (developer claims)",
+      "claim": "Distribution/updates: signed downloads/SHA256/45s browser demos https://hannes-software.com/music-tools/ ; 33 free zero-upload web audio tools https://hannes-software.com/tools/ ; Dec12 Bus Forge mix-bus processor and UI cleanup, latest builds advised; free tiers no time limits, test before paying, Mixbus32C scaling/scanning feedback invited; website/plugin appearance criticized without specific defect. [developer claims and separate aesthetic criticism; Native Linux plugin ecosystem]",
+      "rows": [
+        "P048:50"
+      ]
+    },
+    {
+      "id": "AU253",
+      "topic": "18 Synkopa DAW and AI-assisted development",
+      "claim": "Project maturity, workflow and developer feature claims: ~1mo since presentation/~1000 commits, community users incl Linux, claims stable, not FL clone but different intuitive workflow, vocal comping/auto master/free plugin marketplace claimed absent from FL Studio (unverified developer comparison; video demonstration claimed, not inspected) https://v.redd.it/5h7n8d9xok6i1 ; repo https://github.com/miskibin/synkopa. [developer statements/video unresolved; Synkopa OSS DAW Dec2026; Synkopa developer]",
+      "rows": [
+        "E004:17"
+      ]
+    },
+    {
+      "id": "AU254",
+      "topic": "18 Synkopa DAW and AI-assisted development",
+      "claim": "Human design and AI-assisted coding account: AI writes code not ideas, button placement/function human Discord discussions, samples/presets/sounds handpicked, distinguishes tested AI assistance from blind vibe coding. [developer statements/video unresolved; Synkopa OSS DAW Dec2026; Synkopa developer]",
+      "rows": [
+        "E004:17"
+      ]
+    },
+    {
+      "id": "AU255",
+      "topic": "18 Synkopa DAW and AI-assisted development",
+      "claim": "Trust, maintainership and code-review concerns: Critic pre-LLM trust checks maintainer/contributors/reviews/repo age/maintenance/code now inadequate, repo <3mo/month old, mostly maintainer+Claude+another and various early assistants claimed, late-Nov Claude commits stopped as maintainer activity spiked, speculates connector use and excessive commit/change volume precludes thorough review, bad practices/abandonware feared; other commenter would wait2y, Zrhythm2019/2020 still not stable but longer human testing/community earns trust, AI use there too. [opinions not independent code audit; Synkopa OSS DAW Dec2026; Maturity/trust dispute]",
+      "rows": [
+        "E004:18"
+      ]
+    },
+    {
+      "id": "AU256",
+      "topic": "18 Synkopa DAW and AI-assisted development",
+      "claim": "Contributor fragmentation and opposing OSS/UX perspective: proliferation/duplicative FL-like DAWs scatters contributors, low barrier AI credits alleged, pretty stable inadequate; alternative view Linux first-class OSS options welcome regardless tools, free UX-focused software growth praised. [opinions not independent code audit; Synkopa OSS DAW Dec2026; Maturity/trust dispute]",
+      "rows": [
+        "E004:18"
+      ]
+    },
+    {
+      "id": "AU257",
+      "topic": "18 Synkopa DAW and AI-assisted development",
+      "claim": "Maintainer response: Sejm Stats pre-LLM OSS Polish parliamentary data funded by donations, fabricated competitor data allegedly reduced trust in own site; AI pressure to keep pace, heavy LLM use disclosed; pre-LLM DAW spent week on EQ, spare time unlikely complete usable DAW, now daily Synkopa beats preferred to FL, some Discord users make music, acknowledges young project/trust wait valid. [developer account; Synkopa OSS DAW Dec2026]",
+      "rows": [
+        "E004:19"
+      ]
+    },
+    {
+      "id": "AU258",
+      "topic": "18 Synkopa DAW and AI-assisted development",
+      "claim": "Actual use/alternatives: M-Audio Axiom61 MIDI unrecognized other DAWs but works Synkopa, piano-roll highlighted notes requested; Win10 EXE twice installed brief load/no launch unresolved; contribute to Lynx share suggestion vs too FL-like for commenter and Synkopa lookalike criticism. [reports/preferences; Synkopa OSS DAW Dec2026]",
+      "rows": [
+        "E004:20"
+      ]
+    },
+    {
+      "id": "AU259",
+      "topic": "19 BlankCloud media player (adjacent audio application)",
+      "claim": "BlankCloud architecture and playback: Linux-first young MIT Go single binary, mpv JSON IPC, yt-dlp streams, MPRIS D-Bus media/headphone keys and DE/bar widget, no background services on exit. [developer claims, gallery unread; BlankCloud terminal audio Dec2026; BlankCloud]",
+      "rows": [
+        "E006:17"
+      ]
+    },
+    {
+      "id": "AU260",
+      "topic": "19 BlankCloud media player (adjacent audio application)",
+      "claim": "Local usage, config, controls and uninspected gallery: local bcd track.flac or bcd ~/Music/default audio handler; ~/.config/blankcloud/config.json BLANKCLOUD_HOME BLANKCLOUD_MPV_ARGS e.g. --audio-device=..., remappable keys Russian layout; https://github.com/MrSnowman169/BlankCloud ; gallery https://www.reddit.com/gallery/1ygz10e. [developer claims, gallery unread; BlankCloud terminal audio Dec2026; BlankCloud]",
+      "rows": [
+        "E006:17"
+      ]
+    },
+    {
+      "id": "AU261",
+      "topic": "19 BlankCloud media player (adjacent audio application)",
+      "claim": "Playback, search, lyrics and remote features: YouTube Music/YouTube/SoundCloud/local search artist/album, similar music Wave, synced karaoke lyrics, playlist import Spotify/YouTube/SoundCloud link, equalizer (band count unspecified), 7 themes, 5 UI styles, Android remote/lyrics home WiFi. [developer claims, code not inspected; BlankCloud terminal audio Dec2026; Features/install]",
+      "rows": [
+        "E006:18"
+      ]
+    },
+    {
+      "id": "AU262",
+      "topic": "19 BlankCloud media player (adjacent audio application)",
+      "claim": "Installation, tested platforms and authoring claims: install script https://raw.githubusercontent.com/MrSnowman169/BlankCloud/main/install.sh installs mpv/yt-dlp, Releases binary or go build -trimpath -ldflags \"-s -w\" -o blankcloud . ; Arch-based tested only, GNOME/KDE/Hyprland MPRIS feedback requested, AUR absent; substantial Claude Code assistance decisions/tests author. [developer claims, code not inspected; BlankCloud terminal audio Dec2026; Features/install]",
+      "rows": [
+        "E006:18"
+      ]
+    },
+    {
+      "id": "AU263",
+      "topic": "19 BlankCloud media player (adjacent audio application)",
+      "claim": "Local file format requirements and missing playlists: FLAC WAV TTA APE WavPack DSF ALAC Musepack no recompression claimed, user requires cue+TTA and cue+WAV/FLAC combinations and .m3u; CUE/.m3u missing planned next update, combined compatibility untested. [developer/replies; BlankCloud terminal audio Dec2026; Local media]",
+      "rows": [
+        "E006:19"
+      ]
+    },
+    {
+      "id": "AU264",
+      "topic": "19 BlankCloud media player (adjacent audio application)",
+      "claim": "Local navigation and project motivation: open file/folder via CLI or path in search bar; folder recursive files tags/covers from files save playlist, double-click file manager possible; no full scanned artist/album library yet next step; alternative cmus plugins suggested, personal interest, no suitable alternative for own laptop, old laptop5min boot motivation, author unaware similar terminal+phone feature set. [developer/replies; BlankCloud terminal audio Dec2026; Local media]",
+      "rows": [
+        "E006:19"
+      ]
+    },
+    {
+      "id": "AU265",
+      "topic": "19 BlankCloud media player (adjacent audio application)",
+      "claim": "UI requests and reported changes: request optional top menu/more dark themes/vim controls via flag/bashrc/EQ bottom/disable animations; author says implemented all if understood correctly; rotating cover praised/textual lower footer preference; reluctance to migrate to new apps. [textual reports, screenshot unresolved, changes untested; BlankCloud terminal audio Dec2026; UI/adoption]",
+      "rows": [
+        "E006:21"
+      ]
+    },
+    {
+      "id": "AU266",
+      "topic": "19 BlankCloud media player (adjacent audio application)",
+      "claim": "AI authorship dispute and uninspected screenshot: AI-assisted authorship criticized with image https://preview.redd.it/%D0%BF%D0%B8%D1%88%D1%83-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BF%D0%BB%D0%B5%D0%B5%D1%80-%D0%BF%D0%BE%D0%B4-linux-mpris-mpv-v0-pov9jqnnso6i1.png?width=233&format=png&auto=webp&s=b626ad336368b8de696e9fdbf350315edc12b13c ; author reiterates Claude tool not fully handwritten, denies inability to code, regards manual-only coding slow/unproductive. [textual reports, screenshot unresolved, changes untested; BlankCloud terminal audio Dec2026; UI/adoption]",
+      "rows": [
+        "E006:21"
+      ]
+    },
+    {
+      "id": "AU267",
+      "topic": "19 BlankCloud media player (adjacent audio application)",
+      "claim": "Audio/service: audio output API question reply YTm and SoundCloud session_id cookies (doesn't answer backend); MPD not supported, launches/controls mpv directly, MPD idea noted, MPRIS playerctl/media keys/panel; Yandex Music request declined author outside Russia no access. [developer/replies; BlankCloud terminal audio Dec2026]",
+      "rows": [
+        "E006:20"
+      ]
+    },
+    {
+      "id": "AU268",
+      "topic": "20 Community resources, quality and media leads",
+      "claim": "Recurring specialist leads: r/linuxaudio (Jan2022, Jan/May2026, Apr2026), linuxmusicians.com forum, WineHQ AppDB ratings/dependencies/workarounds; unfa open-source music tutorials https://www.youtube.com/@unfa00 and Ubuntu Studio https://ubuntustudio.org/ (uninspected).",
+      "rows": [
+        "P011:28",
+        "P027:37",
+        "P048:11"
+      ]
+    },
+    {
+      "id": "AU269",
+      "topic": "20 Community resources, quality and media leads",
+      "claim": "Migration OP plans crosspost to r/linuxaudio, finds distro journey guide useful https://www.reddit.com/r/linux/comments/1j8j2ud/distros_my_journey_and_advice_for_noobs/ ; licensing questions remain unresolved.",
+      "rows": [
+        "P027:37"
+      ]
+    },
+    {
+      "id": "AU270",
+      "topic": "20 Community resources, quality and media leads",
+      "claim": "Plugin, bridge and workstation leads: native VST2/VST3/LV2 https://lsp-plug.in/?page=home ; yabridge https://github.com/robbert-vdh/yabridge ; Cubase AppDB https://appdb.winehq.org/objectManager.php?sClass=application&iId=1181 ; workstation guide https://arslaan.studio/setting-up-a-linux-media-studio-workstation-audio-video-graphics-davinci-resolve-etc/. [recommendations, no guarantee equivalent features; Music migration and workflow; Ardour/native cross-platform]",
+      "rows": [
+        "P012:19"
+      ]
+    },
+    {
+      "id": "AU271",
+      "topic": "20 Community resources, quality and media leads",
+      "claim": "Synthesis and uninspected learning leads: SuperCollider programming, VCV/Cardinal synthesis, https://github.com/nodiscc/awesome-linuxaudio ; Unfa intro https://www.youtube.com/watch?v=KYeTg4_k1Q0 OP reports watching Unfa; specific video contents not independently inspected; professional feasibility asserted. [advice; Professional Linux production 2023; Native tools/routing]",
+      "rows": [
+        "P012:23"
+      ]
+    },
+    {
+      "id": "AU272",
+      "topic": "20 Community resources, quality and media leads",
+      "claim": "Artist lead, Linux use conjecture: Velvet Acid Christ Renoise cross-platform, Linux use conjecture. [reports/leads; Professional audio 2020; Positive cases]",
+      "rows": [
+        "P021:17"
+      ]
+    },
+    {
+      "id": "AU273",
+      "topic": "20 Community resources, quality and media leads",
+      "claim": "Early alternative projects and creative suite leads: ArtCraft PhotoCraft/SoundCraft alpha beta hoped endNov, Affinity Linux development alleged; Mint22.3 uses Ardour/Mixbus/Reaper/LMMS, trying Kdenlive/Flowblade, knows GIMP/Darktable alternatives; suggested video uninspected https://youtu.be/Eeh_mOS3-cU?is=PtFB0FTzvcwaZ-nN . [leads/reports; Audio Nov2026; Alternatives]",
+      "rows": [
+        "P021:22"
+      ]
+    },
+    {
+      "id": "AU274",
+      "topic": "20 Community resources, quality and media leads",
+      "claim": "Microtonal music: artist resource https://sevish.com/2019/how-to-make-microtonal-music-on-linux/. [link recommendation, content unreviewed; Audio stack and workflow 2020]",
+      "rows": [
+        "P020:17"
+      ]
+    },
+    {
+      "id": "AU275",
+      "topic": "20 Community resources, quality and media leads",
+      "claim": "Musicians and vibe-coded plugins Dec2026: Video https://www.youtube.com/watch?v=Og4uFuf2qGg title claims data analysis, OP says linuxaudio mentioned; commenter criticizes host's 'my research' vs partner did research, local LLMs/triple checked without disclosed method, AI-style visuals alleged initially, AI-like prose recalled later without rewatch; cautions inconsistencies but allows useful insights; source lead https://www.reddit.com/r/linuxaudio/s/6Ltsobn6Ri; no dataset or actual video conclusions established. [attributed criticism, video/link unread; Vibe-coded audio plugins]",
+      "rows": [
+        "E007:27"
+      ]
+    },
+    {
+      "id": "AU276",
+      "topic": "20 Community resources, quality and media leads",
+      "claim": "Community quality: Commenters perceive linuxaudio quality decline, want moderation/downvotes; vibe-coded VSTs changed older coworker's anti-LLM view; concern high low-quality project volume reduces willingness to evaluate, distinguishes AI assistance from unskilled vibe coding lacking validation/debugging and design; GIF-only reply unresolved. [opinions/anecdote; Vibe-coded audio plugins]",
+      "rows": [
+        "E007:28"
+      ]
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "primaryCovered": 251,
+    "secondaryReferenced": 0,
+    "unitCount": 276,
+    "missingPrimary": [],
+    "crossOnly": [],
+    "foreignRows": []
+  },
+  "limitations": [
+    "All nine immutable packet chunks read in full, SHA and length verified; all 251 primary rows compared with resulting mapped units. Thematic ordering and equivalence/complementary grouping were manual; unique configuration-specific anecdotes retained verbatim in scoped units where semantic reduction would risk loss; selected compound rows split using exact source boundaries, preserving source wording and qualifiers.",
+    "Multiple rows support only the scoped propositions described; distinct speakers, test conditions and dates retained. All exact http(s) links in mapped claims checked for retention; underlying media, external pages and projects uninspected. No inferred external content; adjacent Windows comparisons and BlankCloud media application explicitly scoped.",
+    "Facet index used for candidate routing, not equivalence. No secondary ownership; global cross-theme reconciliation deferred. No raw-corpus re-extraction, no independent atomic gold set or production acceptance. Structural validation cannot certify semantic completeness.",
+    "Manual grouped rows were reviewed against packet source; exact retained/split rows preserve original clauses by construction. Original corrected rows and canonical pointer expressions remain resolvable via packetBlobSha and row IDs."
+  ],
+  "elapsedMs": 316306
+}
