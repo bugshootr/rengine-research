@@ -1,0 +1,146 @@
+{
+  "status": "targeted comparative source review; not exhaustive independent atomic-claim adjudication",
+  "records": 241,
+  "method": "Inspected stored ledgers, canonical uncited passages and exact source text in conversation. Flags are specific examples, not measured recall. Preserve original immutable candidates.",
+  "findings": [
+    {
+      "pack": "P004",
+      "severity": "material",
+      "pointers": [
+        10648,
+        10656,
+        10657,
+        10658
+      ],
+      "issue": "Hardware row conflates OP's earlier unnamed Wi-Fi chip/laptop return with later Realtek report of replacing the laptop. Both OP comments may describe same event, but exact identity is not explicit.",
+      "repair": "OP reported returning a laptop because Wi-Fi lacked Linux drivers; separately named Realtek and said another laptop was necessary. Different commenter could never get Broadcom wireless working."
+    },
+    {
+      "pack": "P004",
+      "severity": "minor",
+      "pointers": [
+        10651,
+        10652
+      ],
+      "issue": "Excluded R2162 contains a budget/used hardware constraint and lack of sound card amid sarcasm; no reason to infer driver issue.",
+      "repair": "Retain as low-priority historical affordability constraint if within brief; revise exclusion reason."
+    },
+    {
+      "pack": "P004",
+      "severity": "minor",
+      "pointers": [
+        8602
+      ],
+      "issue": "Source's malformed quantitative phrase '9 times our of 19' cannot safely be normalized. Existing summary omits it.",
+      "repair": "Retain only qualitative firsthand claim; flag ambiguous numerical phrase if needed."
+    },
+    {
+      "pack": "P004",
+      "severity": "minor",
+      "pointers": [
+        8599,
+        8600
+      ],
+      "issue": "Decentralized coordination critique retained generally but explicit lack of coordinating body omitted and 8600 uncited.",
+      "repair": "Add attributed mechanism: independently developed components expected to interoperate without central coordination."
+    },
+    {
+      "pack": "P005",
+      "severity": "material",
+      "pointers": [
+        22598,
+        22599,
+        22600
+      ],
+      "issue": "Phrase 'AutoCAD/SolidWorks native and compatibility layers inadequate' is ambiguous; source claims neither has native Linux build nor runs acceptably via compatibility layers.",
+      "repair": "Explicitly state dated commenter claim: no native Linux version and unacceptable compatibility-layer execution."
+    },
+    {
+      "pack": "P005",
+      "severity": "material",
+      "pointers": [
+        21267,
+        21268,
+        21278,
+        21279,
+        21280,
+        21281,
+        21282,
+        21283
+      ],
+      "issue": "OP's summary of respondents is secondary within-thread synthesis, not independent evidence. Existing porting row omits explicit conjecture that porting might cost more than building from scratch.",
+      "repair": "Attribute to OP's synthesis and retain cost-scale conjecture as unverified, avoid double counting respondents."
+    },
+    {
+      "pack": "P005",
+      "severity": "minor",
+      "pointers": [
+        21079
+      ],
+      "issue": "University Unix CAD/layout server history cited but Windows X-terminal incorrect color rendering for color-coded designs omitted.",
+      "repair": "Retain concrete historical reason for choosing Linux."
+    },
+    {
+      "pack": "P005",
+      "severity": "minor",
+      "pointers": [
+        22612,
+        22613
+      ],
+      "issue": "Existing Windows options row omits explicit variation in quality/features of supported paid and FOSS Linux alternatives; partially represented elsewhere.",
+      "repair": "Preserve caveat."
+    },
+    {
+      "pack": "P010",
+      "severity": "material",
+      "pointers": [
+        19117,
+        19118,
+        19126,
+        19127
+      ],
+      "issue": "EAC 'no kernel module' requires explicit scope: Linux/Proton userspace implementation discussed, not EAC on all platforms.",
+      "repair": "Qualify platform in same clause; preserve disagreement about effectiveness."
+    },
+    {
+      "pack": "P010",
+      "severity": "minor",
+      "pointers": [
+        20226,
+        20227,
+        20235
+      ],
+      "issue": "Current report of VM rejection and historical allowance are distinguishable; do not reconcile as verified current policy.",
+      "repair": "Retain time-scoped contradictory reports."
+    },
+    {
+      "pack": "P010",
+      "severity": "scope",
+      "pointers": [
+        20238,
+        20239,
+        20119,
+        20144,
+        20156,
+        20157
+      ],
+      "issue": "Operational anti-cheat evasion details intentionally omitted from output; high-level compatibility, security and performance findings retained. Not exhaustive verbatim technical extraction.",
+      "repair": "Keep conceptual findings and flag scope limitation."
+    }
+  ],
+  "decision": "Do not mark 241 accepted yet. Correct material scope/attribution, then independently or in a context-separated review check claim coverage and exclusions. Freeze pipeline unless a measured new bottleneck warrants a test.",
+  "next": [
+    "Materialize remaining text packs and canonical maps, with bounded source display",
+    "Audit mixed external threads at record/dependency level",
+    "Reconcile H03 ledger and checkpoint only after approval",
+    "Extract pending corpus using one-pass Instant, structural validation, risk-based review plus random audit",
+    "Global consolidation with retained provenance and conservative scope-aware merging",
+    "End-to-end timing and final-answer coverage evaluation"
+  ],
+  "limits": [
+    "Same reviewer exposed to outputs and sources",
+    "No independent gold or quantified semantic recall",
+    "P004 first fetch excluded",
+    "No production checkpoint updates"
+  ]
+}
