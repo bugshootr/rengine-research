@@ -1,0 +1,225 @@
+{
+  "source": "topic-013 / R5696",
+  "directBlob": "0f30ccbc2e364c0df0234ff86ed5afd60d3d0555",
+  "retrievedBlob": "716b57081058131a4c0d03f2bb6a0e78f1fe29ed",
+  "review": "Same-assistant sequential reconciliation of frozen direct extraction against retrieved top-160 ledger. Not an independent direct-delta arm. Local novelty only; no global semantic search or claim verification.",
+  "delta": [
+    {
+      "from": "D02",
+      "op": "ADD",
+      "baseline": [
+        "topic-002:30",
+        "topic-002:62"
+      ],
+      "claim": "Canalul de licențiere poate bloca un DAW nativ Linux: Bitwig prin Splice este raportat ca oferit numai pentru Windows/macOS; verifică accesul la versiunea Linux separat. Afirmație citată indirect, neconfirmată în documentația oficială în acest test.",
+      "e": [
+        24737,
+        24738,
+        24739,
+        24740
+      ]
+    },
+    {
+      "from": "D03",
+      "op": "QUALIFY",
+      "baseline": [
+        "topic-002:18",
+        "topic-002:62",
+        "topic-004:6"
+      ],
+      "claim": "Pentru software muzical deja cumpărat, separă costul istoric nerecuperabil de utilitatea actuală, costul înlocuirii și al învățării. Testează alternativele pe un sistem Linux deja disponibil înainte de schimbarea laptopului de producție. Recomandări, nu rezultat testat.",
+      "e": [
+        24752,
+        24753,
+        24754,
+        24755,
+        24756
+      ]
+    },
+    {
+      "from": "D05",
+      "op": "QUALIFY",
+      "baseline": [
+        "topic-002:43",
+        "topic-002:50",
+        "topic-002:8"
+      ],
+      "claim": "Un comentator afirmă că o distribuție audio specializată nu mai este obligatorie datorită suportului realtime din kernelul principal; configurarea serverului audio și a bridgingului rămâne necesară. Afirmație tehnică de verificat; nu presupune latență garantată.",
+      "e": [
+        24757,
+        24758
+      ]
+    },
+    {
+      "from": "D06",
+      "op": "ADD",
+      "baseline": [
+        "topic-002:47",
+        "topic-002:54",
+        "topic-002:8"
+      ],
+      "claim": "Caz practic Arch/Reaper nativ/Wine/Yabridge/PipeWire, Cable și profil ProAudio (din memorie), MOTU UltraLite MK5: latență raportată sub 8 ms și monitorizare live chitară prin Helix Native. MacBook de rezervă; metodă de măsurare neprecizată.",
+      "e": [
+        24771,
+        24772,
+        24773,
+        24775,
+        24777,
+        24778
+      ]
+    },
+    {
+      "from": "D07",
+      "op": "QUALIFY",
+      "baseline": [
+        "topic-003:2",
+        "topic-002:1"
+      ],
+      "claim": "Un utilizator cu setup similar sugerează Wine aproximativ 9.21 pentru Yabridge, cu versiune nesigură. Coroborează ruptura deja cunoscută la Wine 9.22 staging; păstrează o configurație validată individual, fără a garanta că 9.21 funcționează universal.",
+      "e": [
+        24779,
+        24780,
+        24781
+      ]
+    },
+    {
+      "from": "D12",
+      "op": "QUALIFY",
+      "baseline": [
+        "topic-002:22",
+        "topic-002:20",
+        "topic-002:50"
+      ],
+      "claim": "LMMS, Ardour și PipeWire-JACK au acoperit un workflow simplu de drum machine și înregistrare chitară. Limitează concluzia la aceste sarcini, fără extrapolare la producție complexă.",
+      "e": [
+        24807,
+        24808
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "D01",
+      "op": "CORROBORATE",
+      "baseline": [
+        "topic-002:18",
+        "topic-002:62",
+        "topic-003:39"
+      ],
+      "e": [
+        24730,
+        24731,
+        24732,
+        24733,
+        24734,
+        24746,
+        24747,
+        24748,
+        24763,
+        24764
+      ],
+      "note": "Păstrează contextul de circa $2.000, openSUSE pe desktop, Windows 11 pe laptop și software-ul nominalizat; amânarea este decizie după discuție, nu dovadă că pluginurile au eșuat. Splice tratat distinct în D02."
+    },
+    {
+      "from": "D04",
+      "op": "CORROBORATE",
+      "baseline": [
+        "topic-002:2",
+        "topic-002:11",
+        "topic-002:17"
+      ],
+      "e": [
+        24742,
+        24743,
+        24750,
+        24765,
+        24766,
+        24767
+      ],
+      "note": "Două relatări distincte despre păstrarea Linux pentru uz general și migrarea audio spre Mac din cauza pluginurilor; reține Mac Mini 2024 și M1/Logic în evidență, fără a număra același tipar ca nou."
+    },
+    {
+      "from": "D08",
+      "op": "LEAD",
+      "baseline": [
+        "topic-002:61",
+        "topic-003:16",
+        "topic-004:6"
+      ],
+      "e": [
+        24782,
+        24783,
+        24784,
+        24785
+      ],
+      "note": "WineHQ AppDB URL în sursă, Ableton v8 invocat; pistă pentru verificare pe versiunea necesară, nu probă de compatibilitate actuală."
+    },
+    {
+      "from": "D09",
+      "op": "LEAD",
+      "baseline": [
+        "topic-002:19",
+        "topic-003:14",
+        "topic-004:15"
+      ],
+      "e": [
+        24786,
+        24787,
+        24788,
+        24789,
+        24809,
+        24810
+      ],
+      "note": "QEMU/dual boot deja acoperite; WinBoat sugerat fără test DAW sau pluginuri. Nu îl promova la soluție funcțională."
+    },
+    {
+      "from": "D10",
+      "op": "CORROBORATE",
+      "baseline": [
+        "topic-002:50",
+        "topic-002:6",
+        "topic-002:10"
+      ],
+      "e": [
+        24796,
+        24797,
+        24798,
+        24799
+      ],
+      "note": "Hobbyist: Carla adaugă complexitate și comportamente ciudate; vechi laptop dedicat. Nu afirmă explicit că a testat fiecare scenariu Carla."
+    },
+    {
+      "from": "D11",
+      "op": "CORROBORATE",
+      "baseline": [
+        "topic-002:69",
+        "topic-002:47",
+        "topic-003:2"
+      ],
+      "e": [
+        24800,
+        24801,
+        24802
+      ],
+      "note": "Setup Bottles/Yabridge satisfăcător după configurare, dar nu toate pluginurile sunt compatibile."
+    }
+  ],
+  "ignored": {
+    "R5706": "reacție fără detaliu nou",
+    "R5712": "reacție fără rezultat",
+    "R5713": "dual boot repetat, fără condiție nouă",
+    "R5714": "resursă franceză generală; URL 24795 conservat în sursa brută, nu necesar concluziei H03",
+    "R5717": "aplicație Windows nespecificată; succesul Bottles nu demonstrează compatibilitatea DAW/pluginului"
+  },
+  "validation": {
+    "records": 24,
+    "directGroups": 12,
+    "deltaUpdates": 6,
+    "corroborations": 4,
+    "leads": 2,
+    "invalidPointers": [],
+    "invalidBaselineIds": [],
+    "missingDirectGroups": [],
+    "unaccountedRecords": []
+  }
+}
