@@ -1,0 +1,1590 @@
+{
+  "schema": "ai-view-manifest-part-v1",
+  "part": 1,
+  "files": [
+    {
+      "theme": "stability",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/ai-view-v1/stability.md",
+      "sourceSha": "62503268b2a7e014d2eb765fe143de4d07dcc96a",
+      "commit": "0487444dda8ce6da80ac866948f4fc28883c9ad3",
+      "units": 98,
+      "full": 98,
+      "redirects": 0,
+      "chars": 75760,
+      "topics": [
+        {
+          "topic": "Release models: stability versus reliability",
+          "start": 4,
+          "end": 5,
+          "units": 1
+        },
+        {
+          "topic": "Release models: ordinary desktop and support cadence",
+          "start": 7,
+          "end": 8,
+          "units": 1
+        },
+        {
+          "topic": "Release models: old base versus fresh applications",
+          "start": 10,
+          "end": 11,
+          "units": 1
+        },
+        {
+          "topic": "Release models and hardware freshness / driver compatibility",
+          "start": 13,
+          "end": 14,
+          "units": 1
+        },
+        {
+          "topic": "Release models and hardware freshness / rollback and distro choice",
+          "start": 16,
+          "end": 17,
+          "units": 1
+        },
+        {
+          "topic": "Release models: workflow and update tolerance",
+          "start": 19,
+          "end": 20,
+          "units": 1
+        },
+        {
+          "topic": "Latest nonrolling KDE: April 2025 selection",
+          "start": 22,
+          "end": 23,
+          "units": 1
+        },
+        {
+          "topic": "Atomic update rationale and rollback",
+          "start": 25,
+          "end": 26,
+          "units": 1
+        },
+        {
+          "topic": "Fedora upgrade cadence and conservative alternatives",
+          "start": 28,
+          "end": 29,
+          "units": 1
+        },
+        {
+          "topic": "Unattended family laptop requirements and LTS tradeoffs",
+          "start": 31,
+          "end": 32,
+          "units": 1
+        },
+        {
+          "topic": "Mint release upgrades and Ubuntu comparison",
+          "start": 34,
+          "end": 35,
+          "units": 1
+        },
+        {
+          "topic": "Backup before release upgrades; snapshot vs data backup",
+          "start": 37,
+          "end": 38,
+          "units": 1
+        },
+        {
+          "topic": "Security patch policy: exposure and cadence",
+          "start": 40,
+          "end": 41,
+          "units": 1
+        },
+        {
+          "topic": "Actual update schedules and notifications",
+          "start": 43,
+          "end": 44,
+          "units": 1
+        },
+        {
+          "topic": "Frozen headless/online systems: security risk",
+          "start": 46,
+          "end": 47,
+          "units": 1
+        },
+        {
+          "topic": "Legacy systems: compatibility and migration debt",
+          "start": 49,
+          "end": 50,
+          "units": 1
+        },
+        {
+          "topic": "Offline/frozen workload and disposable VM options",
+          "start": 52,
+          "end": 53,
+          "units": 1
+        },
+        {
+          "topic": "Writer's frozen Ubuntu display configuration case",
+          "start": 55,
+          "end": 56,
+          "units": 1
+        },
+        {
+          "topic": "Enterprise kernel EOL vs vendor support",
+          "start": 58,
+          "end": 59,
+          "units": 1
+        },
+        {
+          "topic": "Enterprise kernel upgrade testing and workload isolation",
+          "start": 61,
+          "end": 62,
+          "units": 1
+        },
+        {
+          "topic": "Legacy hardware/protocol continuity and failure cases",
+          "start": 64,
+          "end": 65,
+          "units": 1
+        },
+        {
+          "topic": "Personal kernel strategies and unpatched Fedora anecdote",
+          "start": 67,
+          "end": 68,
+          "units": 1
+        },
+        {
+          "topic": "Dec2026 kernel CVE disclosure and patch status",
+          "start": 70,
+          "end": 71,
+          "units": 1
+        },
+        {
+          "topic": "Android kernel exposure and vendor lifecycle",
+          "start": 73,
+          "end": 74,
+          "units": 1
+        },
+        {
+          "topic": "Distribution response speed and Fedora/RHEL timing",
+          "start": 76,
+          "end": 77,
+          "units": 1
+        },
+        {
+          "topic": "Debian coverage, backport methodology and contested estimates",
+          "start": 79,
+          "end": 80,
+          "units": 1
+        },
+        {
+          "topic": "Security update headline, AI screening and maintenance costs",
+          "start": 82,
+          "end": 83,
+          "units": 1
+        },
+        {
+          "topic": "AUR incident: official repos vs user packages, cadence",
+          "start": 85,
+          "end": 86,
+          "units": 1
+        },
+        {
+          "topic": "AUR risk assessment: review, detection and alternatives",
+          "start": 88,
+          "end": 89,
+          "units": 1
+        },
+        {
+          "topic": "AUR local maintenance and governance",
+          "start": 91,
+          "end": 92,
+          "units": 1
+        },
+        {
+          "topic": "AUR advice authorship and AI attribution",
+          "start": 94,
+          "end": 95,
+          "units": 1
+        },
+        {
+          "topic": "OS update satire: unresolved target media",
+          "start": 97,
+          "end": 98,
+          "units": 1
+        },
+        {
+          "topic": "Desktop privacy boundaries and security costs",
+          "start": 100,
+          "end": 101,
+          "units": 1
+        },
+        {
+          "topic": "Application alternatives: video editors, Steam, subscriptions",
+          "start": 103,
+          "end": 106,
+          "units": 3
+        },
+        {
+          "topic": "Unidentified service privacy reply",
+          "start": 108,
+          "end": 109,
+          "units": 1
+        },
+        {
+          "topic": "Kernel anti-cheat privilege and security tradeoffs",
+          "start": 111,
+          "end": 112,
+          "units": 1
+        },
+        {
+          "topic": "Anti-cheat proposals and deterrence economics",
+          "start": 114,
+          "end": 115,
+          "units": 1
+        },
+        {
+          "topic": "General hardware troubleshooting examples",
+          "start": 117,
+          "end": 118,
+          "units": 1
+        },
+        {
+          "topic": "Storage mount and PipeWire bridge incident",
+          "start": 120,
+          "end": 121,
+          "units": 1
+        },
+        {
+          "topic": "Virtualization hardware boot/passthrough incidents",
+          "start": 123,
+          "end": 124,
+          "units": 1
+        },
+        {
+          "topic": "Dell fingerprint identification and driver lead",
+          "start": 126,
+          "end": 127,
+          "units": 1
+        },
+        {
+          "topic": "Fedora KDE HTPC migration: base hardware/display/storage",
+          "start": 129,
+          "end": 130,
+          "units": 1
+        },
+        {
+          "topic": "Fedora HTPC audio and receiver symptoms",
+          "start": 132,
+          "end": 133,
+          "units": 1
+        },
+        {
+          "topic": "Fedora HTPC remote desktop failure and alternative",
+          "start": 135,
+          "end": 136,
+          "units": 1
+        },
+        {
+          "topic": "HTPC alternate distributions",
+          "start": 138,
+          "end": 139,
+          "units": 1
+        },
+        {
+          "topic": "Installation and beginner learning resources",
+          "start": 141,
+          "end": 143,
+          "units": 2
+        },
+        {
+          "topic": "Feb2026 desktop migration: unresolved baseline and NIC diagnosis",
+          "start": 145,
+          "end": 146,
+          "units": 1
+        },
+        {
+          "topic": "Feb2026 desktop migration: terminal, setup and troubleshooting",
+          "start": 148,
+          "end": 149,
+          "units": 1
+        },
+        {
+          "topic": "Installation media: Zorin and Mint/Ubuntu unresolved",
+          "start": 151,
+          "end": 152,
+          "units": 1
+        },
+        {
+          "topic": "openSUSE Leap bare-metal installer failures and Ventoy support",
+          "start": 154,
+          "end": 155,
+          "units": 1
+        },
+        {
+          "topic": "Leap lifecycle and Tumbleweed choice",
+          "start": 157,
+          "end": 158,
+          "units": 1
+        },
+        {
+          "topic": "Linux reliability: 20-year user's sequence and Fedora regression",
+          "start": 160,
+          "end": 161,
+          "units": 1
+        },
+        {
+          "topic": "Linux reliability: longitudinal counterexamples",
+          "start": 163,
+          "end": 164,
+          "units": 1
+        },
+        {
+          "topic": "Desktop environment memory and cache comparisons",
+          "start": 166,
+          "end": 167,
+          "units": 1
+        },
+        {
+          "topic": "Fedora Wayland/NVIDIA/HiDPI and release strategy",
+          "start": 169,
+          "end": 170,
+          "units": 1
+        },
+        {
+          "topic": "CentOS VM vs Ubuntu desktop nonmatched comparison",
+          "start": 172,
+          "end": 173,
+          "units": 1
+        },
+        {
+          "topic": "Reliability perception and kernel reversion hypotheses",
+          "start": 175,
+          "end": 176,
+          "units": 1
+        },
+        {
+          "topic": "Aging laptop adoption: benefits, recurring failures and autonomy",
+          "start": 178,
+          "end": 179,
+          "units": 1
+        },
+        {
+          "topic": "OS as tool: daily workflow, control and consumer tradeoffs",
+          "start": 181,
+          "end": 182,
+          "units": 1
+        },
+        {
+          "topic": "Gradual migration and hardware compatibility",
+          "start": 184,
+          "end": 185,
+          "units": 1
+        },
+        {
+          "topic": "Power-management hypotheses and scanner analogy",
+          "start": 187,
+          "end": 188,
+          "units": 1
+        },
+        {
+          "topic": "Negative desktop reliability reports and Windows comparison",
+          "start": 190,
+          "end": 191,
+          "units": 1
+        },
+        {
+          "topic": "HP ProBook6360b distro-hopping, thermal and stability case",
+          "start": 193,
+          "end": 194,
+          "units": 1
+        },
+        {
+          "topic": "Debian work/learning backgrounds and preference",
+          "start": 196,
+          "end": 197,
+          "units": 1
+        },
+        {
+          "topic": "Rolling gaming and Big Linux configuration",
+          "start": 199,
+          "end": 200,
+          "units": 1
+        },
+        {
+          "topic": "Distro selection and hardware heuristic",
+          "start": 202,
+          "end": 203,
+          "units": 1
+        },
+        {
+          "topic": "Memory pressure: AI workload and OOM behavior",
+          "start": 205,
+          "end": 206,
+          "units": 1
+        },
+        {
+          "topic": "Production/HPC fail-fast vs swap latency",
+          "start": 208,
+          "end": 209,
+          "units": 1
+        },
+        {
+          "topic": "RHEL stability and mid-release feature caveat",
+          "start": 211,
+          "end": 212,
+          "units": 1
+        },
+        {
+          "topic": "Overcommit and failure-mode tradeoffs",
+          "start": 214,
+          "end": 215,
+          "units": 1
+        },
+        {
+          "topic": "Runaway process: Windows vs Linux server recovery",
+          "start": 217,
+          "end": 218,
+          "units": 1
+        },
+        {
+          "topic": "ZRAM/ZSwap configuration and saturation counterexamples",
+          "start": 220,
+          "end": 221,
+          "units": 1
+        },
+        {
+          "topic": "Desktop stability polemic: architecture vs server context",
+          "start": 223,
+          "end": 224,
+          "units": 1
+        },
+        {
+          "topic": "Suspend reliability and Windows comparison polemic",
+          "start": 226,
+          "end": 227,
+          "units": 1
+        },
+        {
+          "topic": "Hybrid GPU polemical claims",
+          "start": 229,
+          "end": 230,
+          "units": 1
+        },
+        {
+          "topic": "Unidentified laptop photo and unresolved model",
+          "start": 232,
+          "end": 233,
+          "units": 1
+        },
+        {
+          "topic": "Distribution longevity: project continuity and Solus case",
+          "start": 235,
+          "end": 236,
+          "units": 1
+        },
+        {
+          "topic": "Distribution longevity: derivatives, maintenance backing and fallback",
+          "start": 238,
+          "end": 239,
+          "units": 1
+        },
+        {
+          "topic": "Current stable desktop: Fedora43 developer requirements and choices",
+          "start": 241,
+          "end": 242,
+          "units": 1
+        },
+        {
+          "topic": "NixOS long-lived hardware and editor workload",
+          "start": 244,
+          "end": 245,
+          "units": 1
+        },
+        {
+          "topic": "Arch/Gentoo tradeoffs and Oracle/Debian preferences",
+          "start": 247,
+          "end": 248,
+          "units": 1
+        },
+        {
+          "topic": "Kernel scheduling: migration mechanism and tracing demo",
+          "start": 250,
+          "end": 251,
+          "units": 1
+        },
+        {
+          "topic": "Kernel scheduling: documentation plans and OS concept overlap",
+          "start": 253,
+          "end": 255,
+          "units": 2
+        },
+        {
+          "topic": "Realtime scheduling deadlock warning",
+          "start": 257,
+          "end": 258,
+          "units": 1
+        },
+        {
+          "topic": "ButterUp update tool: features, audience, AI and Snap rationale",
+          "start": 260,
+          "end": 261,
+          "units": 1
+        },
+        {
+          "topic": "Existing GUI package managers and learning",
+          "start": 263,
+          "end": 264,
+          "units": 1
+        },
+        {
+          "topic": "Stock configuration, rolling and stability definition",
+          "start": 266,
+          "end": 267,
+          "units": 1
+        },
+        {
+          "topic": "Arch panic: symptom, emergency stop and diagnosis",
+          "start": 269,
+          "end": 270,
+          "units": 1
+        },
+        {
+          "topic": "Fedora KDE application crashes and Discord update workaround",
+          "start": 272,
+          "end": 273,
+          "units": 1
+        },
+        {
+          "topic": "Application crash vs OS stability and desktop fragmentation",
+          "start": 275,
+          "end": 276,
+          "units": 1
+        },
+        {
+          "topic": "Fedora KDE updates: positive and negative reports",
+          "start": 278,
+          "end": 279,
+          "units": 1
+        },
+        {
+          "topic": "Distro matrix: unread map, Void difficulty and release speed",
+          "start": 281,
+          "end": 282,
+          "units": 1
+        },
+        {
+          "topic": "KDE Linux vs Neon and intended use",
+          "start": 284,
+          "end": 285,
+          "units": 1
+        },
+        {
+          "topic": "EndeavourOS recoverability and Yocto placement",
+          "start": 287,
+          "end": 288,
+          "units": 1
+        }
+      ]
+    },
+    {
+      "theme": "adoption",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/ai-view-v1/adoption.md",
+      "sourceSha": "a523e83339cdba47633cd74957c6c43b8496e9bf",
+      "commit": "18c6ce8da9e4db6742a261c526e53bab41732098",
+      "units": 180,
+      "full": 180,
+      "redirects": 0,
+      "chars": 85376,
+      "topics": [
+        {
+          "topic": "Learning through real workloads and Linux adoption histories",
+          "start": 4,
+          "end": 7,
+          "units": 3
+        },
+        {
+          "topic": "Learning strategy: use, repetition, recovery and documentation",
+          "start": 9,
+          "end": 10,
+          "units": 1
+        },
+        {
+          "topic": "Learning resources and documentation friction",
+          "start": 12,
+          "end": 14,
+          "units": 2
+        },
+        {
+          "topic": "Support and AI: contrasting experience",
+          "start": 16,
+          "end": 17,
+          "units": 1
+        },
+        {
+          "topic": "System fundamentals, administrative skills and hands-on projects",
+          "start": 19,
+          "end": 22,
+          "units": 3
+        },
+        {
+          "topic": "GUI-first onboarding and optional terminal",
+          "start": 24,
+          "end": 25,
+          "units": 1
+        },
+        {
+          "topic": "Initial Fedora Plasma migration and symptom diagnosis",
+          "start": 27,
+          "end": 29,
+          "units": 2
+        },
+        {
+          "topic": "Fedora desktop selection and Resolve setup caveats",
+          "start": 31,
+          "end": 32,
+          "units": 1
+        },
+        {
+          "topic": "Mint versus Ubuntu and Debian: beginner defaults, release policy and software",
+          "start": 34,
+          "end": 35,
+          "units": 1
+        },
+        {
+          "topic": "Minimal Debian daily-driver experience",
+          "start": 37,
+          "end": 38,
+          "units": 1
+        },
+        {
+          "topic": "Gaming-oriented distributions and Arch derivative preferences",
+          "start": 40,
+          "end": 41,
+          "units": 1
+        },
+        {
+          "topic": "Bazzite design, preconfigured desktop and developer features",
+          "start": 43,
+          "end": 44,
+          "units": 1
+        },
+        {
+          "topic": "Platform selection by required software and willingness to learn",
+          "start": 46,
+          "end": 47,
+          "units": 1
+        },
+        {
+          "topic": "OS capability, application availability and engineering ecosystem",
+          "start": 49,
+          "end": 50,
+          "units": 1
+        },
+        {
+          "topic": "P049 software design and coordination critique",
+          "start": 52,
+          "end": 53,
+          "units": 1
+        },
+        {
+          "topic": "P043 alternatives suggested to Windows-dependent single-OS user",
+          "start": 55,
+          "end": 56,
+          "units": 1
+        },
+        {
+          "topic": "Professional migration: engineering education and application availability",
+          "start": 58,
+          "end": 63,
+          "units": 5
+        },
+        {
+          "topic": "Separate OS environments when both ecosystems are needed",
+          "start": 65,
+          "end": 66,
+          "units": 1
+        },
+        {
+          "topic": "Commercial Linux CAD alternatives",
+          "start": 68,
+          "end": 69,
+          "units": 1
+        },
+        {
+          "topic": "Native port economics: technical burden versus market incentives",
+          "start": 71,
+          "end": 72,
+          "units": 1
+        },
+        {
+          "topic": "Historical Linux migration: hardware discovery, connectivity and installation",
+          "start": 74,
+          "end": 79,
+          "units": 5
+        },
+        {
+          "topic": "Current novice migration after historical Windows experience",
+          "start": 81,
+          "end": 82,
+          "units": 1
+        },
+        {
+          "topic": "Desktop suitability: negative cases and hardware coverage",
+          "start": 84,
+          "end": 86,
+          "units": 2
+        },
+        {
+          "topic": "Consumer desktop coordination and fragmentation",
+          "start": 88,
+          "end": 89,
+          "units": 1
+        },
+        {
+          "topic": "Learning burden and counterexamples from compatible desktops",
+          "start": 91,
+          "end": 93,
+          "units": 2
+        },
+        {
+          "topic": "Platform alternatives and everyday applications",
+          "start": 95,
+          "end": 96,
+          "units": 1
+        },
+        {
+          "topic": "Isolate risky tinkering from valuable data",
+          "start": 98,
+          "end": 99,
+          "units": 1
+        },
+        {
+          "topic": "Librem Mini June2022: longitudinal case and success criteria",
+          "start": 101,
+          "end": 102,
+          "units": 1
+        },
+        {
+          "topic": "Librem Mini June2022: distinct distro trials and failures",
+          "start": 104,
+          "end": 108,
+          "units": 4
+        },
+        {
+          "topic": "Librem Mini June2022: wireless diagnostics, competing explanations and incomplete tests",
+          "start": 110,
+          "end": 114,
+          "units": 4
+        },
+        {
+          "topic": "Independent Bluetooth/productivity experiences and unresolved kernel question",
+          "start": 116,
+          "end": 118,
+          "units": 2
+        },
+        {
+          "topic": "Reverse migration Mac→Windows and new device motivations",
+          "start": 120,
+          "end": 121,
+          "units": 1
+        },
+        {
+          "topic": "Baseline before OS change and Windows setup/update tradeoffs",
+          "start": 123,
+          "end": 124,
+          "units": 1
+        },
+        {
+          "topic": "Windows OOBE and version-dependent offline setup advice",
+          "start": 126,
+          "end": 127,
+          "units": 1
+        },
+        {
+          "topic": "Windows customization and debloat tools",
+          "start": 129,
+          "end": 131,
+          "units": 2
+        },
+        {
+          "topic": "Windows LTSC tradeoffs and Windows/Linux/macOS choice",
+          "start": 133,
+          "end": 134,
+          "units": 1
+        },
+        {
+          "topic": "Windows editions, update behavior and privacy opinions",
+          "start": 136,
+          "end": 138,
+          "units": 2
+        },
+        {
+          "topic": "macOS architecture comparison caveat",
+          "start": 140,
+          "end": 141,
+          "units": 1
+        },
+        {
+          "topic": "Reversible migration, Windows installation media and recovery",
+          "start": 143,
+          "end": 144,
+          "units": 1
+        },
+        {
+          "topic": "Platform ecosystem and reverse-switch tradeoffs",
+          "start": 146,
+          "end": 147,
+          "units": 1
+        },
+        {
+          "topic": "Omarchy recommendation and unviewed release video",
+          "start": 149,
+          "end": 150,
+          "units": 1
+        },
+        {
+          "topic": "Creative software migration and tradeoffs",
+          "start": 152,
+          "end": 155,
+          "units": 3
+        },
+        {
+          "topic": "WSL2 mixed Windows/Linux workflow",
+          "start": 157,
+          "end": 158,
+          "units": 1
+        },
+        {
+          "topic": "Work disruption: Windows updates and proprietary drivers",
+          "start": 160,
+          "end": 161,
+          "units": 1
+        },
+        {
+          "topic": "Anticheat adoption: platform leverage, future proposals, preferences and evidence limits",
+          "start": 163,
+          "end": 167,
+          "units": 4
+        },
+        {
+          "topic": "Mint Nov2025 third migration, GUI ergonomics and sleep troubleshooting",
+          "start": 169,
+          "end": 172,
+          "units": 3
+        },
+        {
+          "topic": "Mint comparison Dec2026: installation, graphics and peripheral compatibility",
+          "start": 174,
+          "end": 176,
+          "units": 2
+        },
+        {
+          "topic": "Mint long-term use, previous distro experiences and workplace integration",
+          "start": 178,
+          "end": 183,
+          "units": 5
+        },
+        {
+          "topic": "Dec2026 desktop newcomer requirements and hardware/file migration",
+          "start": 185,
+          "end": 188,
+          "units": 3
+        },
+        {
+          "topic": "Windows return: Office ecosystem, freedom versus friction and dualboot overhead",
+          "start": 190,
+          "end": 193,
+          "units": 3
+        },
+        {
+          "topic": "Commercial software Linux: native port question, market and interoperability",
+          "start": 195,
+          "end": 201,
+          "units": 6
+        },
+        {
+          "topic": "Jan2026 migration installer proposal: preflight and installation",
+          "start": 203,
+          "end": 204,
+          "units": 1
+        },
+        {
+          "topic": "Jan2026 migration installer proposal: preserving workflows and first boot",
+          "start": 206,
+          "end": 207,
+          "units": 1
+        },
+        {
+          "topic": "OEM preinstallation, hardware and application preflight limitations",
+          "start": 209,
+          "end": 214,
+          "units": 5
+        },
+        {
+          "topic": "Bazzite migration Dec2026: first-week case",
+          "start": 216,
+          "end": 217,
+          "units": 1
+        },
+        {
+          "topic": "Bazzite Xbox ecosystem compatibility and residual constraints",
+          "start": 219,
+          "end": 220,
+          "units": 1
+        },
+        {
+          "topic": "Bazzite remote streaming case",
+          "start": 222,
+          "end": 223,
+          "units": 1
+        },
+        {
+          "topic": "Bazzite installation and remote control leads; Video2X unresolved",
+          "start": 225,
+          "end": 228,
+          "units": 3
+        },
+        {
+          "topic": "Bazzite and alternatives: independent longer-term and gaming outcomes",
+          "start": 230,
+          "end": 232,
+          "units": 2
+        },
+        {
+          "topic": "Arch migration return May2026: setup, per-game friction and VR",
+          "start": 234,
+          "end": 237,
+          "units": 3
+        },
+        {
+          "topic": "Distribution selection for less gaming setup overhead",
+          "start": 239,
+          "end": 240,
+          "units": 1
+        },
+        {
+          "topic": "Launchers and shared compatibility-layer limits",
+          "start": 242,
+          "end": 243,
+          "units": 1
+        },
+        {
+          "topic": "Nobara and return-to-Windows experiences: gaming/modding and support burden",
+          "start": 245,
+          "end": 248,
+          "units": 3
+        },
+        {
+          "topic": "Historical daily-driver reports Nov2021: Kubuntu, Xubuntu and gaming",
+          "start": 250,
+          "end": 254,
+          "units": 4
+        },
+        {
+          "topic": "Migration Jan2026: motives, EOL, community momentum and geopolitical opinions",
+          "start": 256,
+          "end": 260,
+          "units": 4
+        },
+        {
+          "topic": "Family migration Mint Aug2026: caregiver support and missing workflows",
+          "start": 262,
+          "end": 265,
+          "units": 3
+        },
+        {
+          "topic": "Office migration: common alternatives, document fidelity and historical limitations",
+          "start": 267,
+          "end": 268,
+          "units": 1
+        },
+        {
+          "topic": "Family migration: authentication, update delegation and support",
+          "start": 270,
+          "end": 271,
+          "units": 1
+        },
+        {
+          "topic": "Family migration: app-specific and caregiver support case details",
+          "start": 273,
+          "end": 274,
+          "units": 1
+        },
+        {
+          "topic": "Ubuntu migration 2020: newcomer setup, themes and power/security",
+          "start": 276,
+          "end": 278,
+          "units": 2
+        },
+        {
+          "topic": "FreeOffice formula editing blocker and historical cloud-sync tools",
+          "start": 280,
+          "end": 282,
+          "units": 2
+        },
+        {
+          "topic": "Ubuntu migration 2020: gaming compatibility lead",
+          "start": 284,
+          "end": 285,
+          "units": 1
+        },
+        {
+          "topic": "Ubuntu migration 2020: media and editing leads",
+          "start": 287,
+          "end": 288,
+          "units": 1
+        },
+        {
+          "topic": "Ubuntu migration 2020: statistics software and installation",
+          "start": 290,
+          "end": 291,
+          "units": 1
+        },
+        {
+          "topic": "Ubuntu migration 2020: software installation guide",
+          "start": 293,
+          "end": 294,
+          "units": 1
+        },
+        {
+          "topic": "Ubuntu migration 2020: system restore versus data backup",
+          "start": 296,
+          "end": 297,
+          "units": 1
+        },
+        {
+          "topic": "Single-OS migration requirements and delayed decision June2025",
+          "start": 299,
+          "end": 300,
+          "units": 1
+        },
+        {
+          "topic": "Migration and adoption July2025: actual experiences and skepticism",
+          "start": 302,
+          "end": 304,
+          "units": 2
+        },
+        {
+          "topic": "Migration and adoption July2025: gaming distro preferences and older devices",
+          "start": 306,
+          "end": 308,
+          "units": 2
+        },
+        {
+          "topic": "Ubuntu migration Nov2026: authentication requirements and alternatives",
+          "start": 310,
+          "end": 313,
+          "units": 3
+        },
+        {
+          "topic": "Ubuntu migration Nov2026: hybrid graphics and Wayland screensavers",
+          "start": 315,
+          "end": 317,
+          "units": 2
+        },
+        {
+          "topic": "Windows return Apr2026: installer failure and eventual recovery",
+          "start": 319,
+          "end": 320,
+          "units": 1
+        },
+        {
+          "topic": "Linux capability Dec2026: diagnostics, software availability and task-specific performance",
+          "start": 322,
+          "end": 325,
+          "units": 3
+        },
+        {
+          "topic": "Returning to Linux Nov2026: prior experience, graphics and Resolve limits",
+          "start": 327,
+          "end": 330,
+          "units": 3
+        },
+        {
+          "topic": "OS choice 2017: aging hardware and return outcomes",
+          "start": 332,
+          "end": 335,
+          "units": 3
+        },
+        {
+          "topic": "Unresolved external media: adoption and Windows/Linux return discussion",
+          "start": 337,
+          "end": 344,
+          "units": 7
+        },
+        {
+          "topic": "Deepin daily-driver evaluation: UI, compatibility, privacy and separate reports",
+          "start": 346,
+          "end": 355,
+          "units": 9
+        },
+        {
+          "topic": "Unresolved external media: Cinnamon daily driver title",
+          "start": 357,
+          "end": 358,
+          "units": 1
+        }
+      ]
+    },
+    {
+      "theme": "ergonomics",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/ai-view-v1/ergonomics.md",
+      "sourceSha": "aca8901c7c2ca4ceefae04342e42a541e6dd30dd",
+      "commit": "002317077f29c97dd7a6d07be5698466721c693b",
+      "units": 18,
+      "full": 16,
+      "redirects": 2,
+      "chars": 6194,
+      "topics": [
+        {
+          "topic": "Desktop choice and customization",
+          "start": 4,
+          "end": 8,
+          "units": 4
+        },
+        {
+          "topic": "Fonts, visibility and rendering",
+          "start": 10,
+          "end": 13,
+          "units": 3
+        },
+        {
+          "topic": "Distro learning and workload fit",
+          "start": 15,
+          "end": 19,
+          "units": 4
+        },
+        {
+          "topic": "Display regressions and troubleshooting",
+          "start": 21,
+          "end": 25,
+          "units": 4
+        },
+        {
+          "topic": "Mobile desktop and external media",
+          "start": 27,
+          "end": 30,
+          "units": 3
+        }
+      ]
+    },
+    {
+      "theme": "coexistence",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/ai-view-v1/coexistence.md",
+      "sourceSha": "ef76dd46f4fc7c20a48f7efcb90fc3d882e62870",
+      "commit": "cf4f76c449f6db9881725b5d004758d6e2232279",
+      "units": 43,
+      "full": 31,
+      "redirects": 12,
+      "chars": 10868,
+      "topics": [
+        {
+          "topic": "Choice of host, guest and application workflow",
+          "start": 4,
+          "end": 13,
+          "units": 9
+        },
+        {
+          "topic": "VFIO capabilities and limitations",
+          "start": 15,
+          "end": 20,
+          "units": 5
+        },
+        {
+          "topic": "Dual boot and migration fallback",
+          "start": 22,
+          "end": 31,
+          "units": 9
+        },
+        {
+          "topic": "Shared disks and filesystems",
+          "start": 33,
+          "end": 36,
+          "units": 3
+        },
+        {
+          "topic": "Hybrid-use cases and reversals",
+          "start": 38,
+          "end": 47,
+          "units": 9
+        },
+        {
+          "topic": "Adobe and Flash compatibility, historical advice",
+          "start": 49,
+          "end": 54,
+          "units": 5
+        },
+        {
+          "topic": "Linux guest on Windows Hyper-V",
+          "start": 56,
+          "end": 59,
+          "units": 3
+        }
+      ]
+    },
+    {
+      "theme": "gaming",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/ai-view-v1/gaming.md",
+      "sourceSha": "8c58e769a8bcdc049a5f9d53e6e823a9d585729b",
+      "commit": "988a78584db4c4a1dc19024f177a1c2ffa56f82f",
+      "units": 148,
+      "full": 148,
+      "redirects": 0,
+      "chars": 59485,
+      "topics": [
+        {
+          "topic": "Migration requirements / gaming-only PC and hypothetical edge cases",
+          "start": 4,
+          "end": 5,
+          "units": 1
+        },
+        {
+          "topic": "Dual-boot transition / historical examples",
+          "start": 7,
+          "end": 8,
+          "units": 1
+        },
+        {
+          "topic": "Dual-boot transition / library and work exceptions",
+          "start": 10,
+          "end": 11,
+          "units": 1
+        },
+        {
+          "topic": "Reversible migration, distro trial and preflight",
+          "start": 13,
+          "end": 14,
+          "units": 1
+        },
+        {
+          "topic": "CachyOS / independent non-online gaming report",
+          "start": 16,
+          "end": 17,
+          "units": 1
+        },
+        {
+          "topic": "Gaming-only migration / heavily modded library and support costs",
+          "start": 19,
+          "end": 20,
+          "units": 1
+        },
+        {
+          "topic": "Historical gaming migration / manual modding and purchase timing",
+          "start": 22,
+          "end": 23,
+          "units": 1
+        },
+        {
+          "topic": "Skyrim modlist support / separate report",
+          "start": 25,
+          "end": 26,
+          "units": 1
+        },
+        {
+          "topic": "Migration exceptions and day-to-day constraints",
+          "start": 28,
+          "end": 33,
+          "units": 5
+        },
+        {
+          "topic": "High-end NVIDIA / requirements and performance",
+          "start": 35,
+          "end": 52,
+          "units": 17
+        },
+        {
+          "topic": "Gaming distributions and desktop configuration",
+          "start": 54,
+          "end": 58,
+          "units": 4
+        },
+        {
+          "topic": "RTX3060 migration / mature-driver caveat Feb2026",
+          "start": 60,
+          "end": 62,
+          "units": 2
+        },
+        {
+          "topic": "Reversal to Windows for gaming / Mac daily Apr2026",
+          "start": 64,
+          "end": 72,
+          "units": 8
+        },
+        {
+          "topic": "Linux challenge / audience expectations Oct2025",
+          "start": 74,
+          "end": 75,
+          "units": 1
+        },
+        {
+          "topic": "Linux desktop adoption / older hardware",
+          "start": 77,
+          "end": 78,
+          "units": 1
+        },
+        {
+          "topic": "SteamOS appliance scope and immutability",
+          "start": 80,
+          "end": 81,
+          "units": 1
+        },
+        {
+          "topic": "Desktop adoption and independent compatibility barriers",
+          "start": 83,
+          "end": 90,
+          "units": 7
+        },
+        {
+          "topic": "Gaming compatibility and publisher decisions (2024)",
+          "start": 92,
+          "end": 95,
+          "units": 3
+        },
+        {
+          "topic": "Desktop gaming stability / attributed comparisons",
+          "start": 97,
+          "end": 99,
+          "units": 2
+        },
+        {
+          "topic": "Battlefield and Linux exclusion / contradictory cheating views Feb2026",
+          "start": 101,
+          "end": 102,
+          "units": 1
+        },
+        {
+          "topic": "Publisher response and market growth predictions",
+          "start": 104,
+          "end": 105,
+          "units": 1
+        },
+        {
+          "topic": "Dual boot and alternatives / individual gaming workflows",
+          "start": 107,
+          "end": 111,
+          "units": 4
+        },
+        {
+          "topic": "Alternative anti-cheat designs and costs",
+          "start": 113,
+          "end": 114,
+          "units": 1
+        },
+        {
+          "topic": "Microsoft kernel access rumor / developer enablement",
+          "start": 116,
+          "end": 117,
+          "units": 1
+        },
+        {
+          "topic": "Kernel anti-cheat / security and privacy positions",
+          "start": 119,
+          "end": 120,
+          "units": 1
+        },
+        {
+          "topic": "Compatibility resources / tracker and game-specific advice",
+          "start": 122,
+          "end": 123,
+          "units": 1
+        },
+        {
+          "topic": "Publisher decision and platform attribution",
+          "start": 125,
+          "end": 126,
+          "units": 1
+        },
+        {
+          "topic": "AC games / migration question Mar2026",
+          "start": 128,
+          "end": 129,
+          "units": 1
+        },
+        {
+          "topic": "Overwatch and Marvel Rivals / individual compatibility Mar2026",
+          "start": 131,
+          "end": 132,
+          "units": 1
+        },
+        {
+          "topic": "iRacing as migration blocker / dated cross-theme corroboration",
+          "start": 134,
+          "end": 135,
+          "units": 1
+        },
+        {
+          "topic": "Community attitudes and non-equivalent replies Mar2026",
+          "start": 137,
+          "end": 141,
+          "units": 4
+        },
+        {
+          "topic": "Dual boot and console alternatives Mar2026",
+          "start": 143,
+          "end": 148,
+          "units": 5
+        },
+        {
+          "topic": "Opt-in anti-cheat and userspace boundary / historical scope",
+          "start": 150,
+          "end": 151,
+          "units": 1
+        },
+        {
+          "topic": "VM restrictions / detection claim",
+          "start": 153,
+          "end": 154,
+          "units": 1
+        },
+        {
+          "topic": "Skip unsupported games / personal scope",
+          "start": 156,
+          "end": 157,
+          "units": 1
+        },
+        {
+          "topic": "Proton historical compatibility and platform strategy",
+          "start": 159,
+          "end": 166,
+          "units": 7
+        },
+        {
+          "topic": "Brawlhalla / individual reports and runtime advice",
+          "start": 168,
+          "end": 172,
+          "units": 4
+        },
+        {
+          "topic": "Gray Zone Warfare / post-session EAC verification (Apr2026)",
+          "start": 174,
+          "end": 175,
+          "units": 1
+        },
+        {
+          "topic": "Bodycam handshake / cross-platform reports Nov-Dec2026",
+          "start": 177,
+          "end": 178,
+          "units": 1
+        },
+        {
+          "topic": "Bodycam Mint / retry and persistent map freeze Nov2026",
+          "start": 180,
+          "end": 181,
+          "units": 1
+        },
+        {
+          "topic": "Bodycam / different Proton versions and OS tangent",
+          "start": 183,
+          "end": 185,
+          "units": 2
+        },
+        {
+          "topic": "High-end 9800X3D/RTX5080 migration / repeated AAA troubleshooting",
+          "start": 187,
+          "end": 188,
+          "units": 1
+        },
+        {
+          "topic": "Windows reversal / configuration and feature availability",
+          "start": 190,
+          "end": 191,
+          "units": 1
+        },
+        {
+          "topic": "High-end Windows alternatives and opinions Oct2026",
+          "start": 193,
+          "end": 195,
+          "units": 2
+        },
+        {
+          "topic": "Desktop UX friction / installation, input and controls",
+          "start": 197,
+          "end": 198,
+          "units": 1
+        },
+        {
+          "topic": "Gaming UX friction / shader compilation and GPU settings",
+          "start": 200,
+          "end": 201,
+          "units": 1
+        },
+        {
+          "topic": "Desktop monitoring and taskbar controls",
+          "start": 203,
+          "end": 204,
+          "units": 1
+        },
+        {
+          "topic": "VM workflow / separate reports",
+          "start": 206,
+          "end": 207,
+          "units": 1
+        },
+        {
+          "topic": "Gaming onboarding and distribution support Dec2025",
+          "start": 209,
+          "end": 216,
+          "units": 7
+        },
+        {
+          "topic": "Kernel 7.0 / version policy, regression and independent tests Apr2026",
+          "start": 218,
+          "end": 224,
+          "units": 6
+        },
+        {
+          "topic": "Gaming readiness / unresolved image-only lead",
+          "start": 226,
+          "end": 227,
+          "units": 1
+        },
+        {
+          "topic": "Migration / video dependency and motives Oct2025",
+          "start": 229,
+          "end": 233,
+          "units": 4
+        },
+        {
+          "topic": "Migration motives / separate proprietary-software and community friction reports",
+          "start": 235,
+          "end": 236,
+          "units": 1
+        },
+        {
+          "topic": "Windows friction / contrary experience and design preferences",
+          "start": 238,
+          "end": 239,
+          "units": 1
+        },
+        {
+          "topic": "Endfield ACE after update / dated reports and unresolved screenshot",
+          "start": 241,
+          "end": 243,
+          "units": 2
+        },
+        {
+          "topic": "MacBook Pro M6 / Minecraft performance and hardware scope Dec2026",
+          "start": 245,
+          "end": 246,
+          "units": 1
+        },
+        {
+          "topic": "MacBook Pro M6 / input and Office scope",
+          "start": 248,
+          "end": 249,
+          "units": 1
+        },
+        {
+          "topic": "Apple Silicon gaming and macOS migration",
+          "start": 251,
+          "end": 256,
+          "units": 5
+        },
+        {
+          "topic": "Darling League / experimental compatibility, risk, architecture and longevity",
+          "start": 258,
+          "end": 265,
+          "units": 7
+        },
+        {
+          "topic": "Rocket League and Epic / dated reports and unresolved support claims",
+          "start": 267,
+          "end": 270,
+          "units": 3
+        }
+      ]
+    }
+  ]
+}
