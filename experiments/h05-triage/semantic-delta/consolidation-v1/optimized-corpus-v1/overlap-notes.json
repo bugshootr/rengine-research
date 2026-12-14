@@ -1,0 +1,25 @@
+{
+  "schema": "historical-overlap-adjudication-v1",
+  "sources": [
+    "9d51fa262510f622f620821a18d0de97f39db9f8",
+    "1db5f7f36db49b807947ab1f682d39d3993fdf45",
+    "6d2f51b374c6c5964cf5c0f3603f2c08004ddcf1"
+  ],
+  "decisions": [
+    {
+      "a": "H-L01:030",
+      "b": "H-L01:031",
+      "verdict": "partial_overlap_keep_both",
+      "reason": "First claim retains easy installation; both describe comparable daily ease, second uses stronger indistinguishable phrasing. Same R0015 source, not independent corroboration. Keep both linked; do not silently strengthen first claim."
+    }
+  ],
+  "historicalRecent": {
+    "id": "H-W06:001",
+    "decision": "keep_with_source_crosslinks",
+    "reason": "Broad historic mixed-workload summary and richer recent scoped units overlap in reverse migration advice but have distinct Adobe and VM scope; cannot safely replace whole claim with a single unit."
+  },
+  "limitations": [
+    "Lexical candidate generation is not exhaustive semantic equivalence, particularly across languages.",
+    "No additional suppressed claims; link overlap to avoid treating duplicate sources as independent."
+  ]
+}
