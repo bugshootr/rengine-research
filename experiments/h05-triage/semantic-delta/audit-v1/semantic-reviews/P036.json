@@ -1,0 +1,272 @@
+{
+  "schema": "semantic-audit-v1-pack",
+  "pack": "P036",
+  "candidateBlobSha": "f61ebba2ae89c717a2c33d4c564f6de1483a0c3e",
+  "sourceBlobSha": "3496264e8383ecf67ac93f44369226f37d416100",
+  "chunkCountRead": 2,
+  "targetsReviewed": 107,
+  "contextReviewed": 0,
+  "rowsReviewed": 57,
+  "exclusionsReviewed": 11,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 2,
+      "pointers": [
+        19762,
+        19764,
+        19765,
+        19766,
+        19767,
+        19768,
+        19769
+      ],
+      "targetIds": [
+        "R4417",
+        "R4419"
+      ],
+      "detail": "Initial commenter speculates isolation good enough, then explicitly says actual vendors may use different methods. Ledger captures uncertainty but 'alternative to eBPF' should not imply demonstrated functional equivalence.",
+      "proposedRepair": "Process isolation proposed as easy/fast/secure option if suitable; actual vendor implementation unknown and may vary."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 10,
+      "pointers": [
+        19796,
+        19797
+      ],
+      "targetIds": [
+        "R4430"
+      ],
+      "detail": "Commenter explicitly divides trust feasibility from economics; low market share is why a feasible approach may still not be attempted.",
+      "proposedRepair": "Kernel trust requirements debated; even feasible eBPF approach may not justify investment at small market share. No operational detail."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 18,
+      "pointers": [
+        19272
+      ],
+      "targetIds": [
+        "R4259"
+      ],
+      "detail": "Epic's confidence in its own anti-cheat questioned by commenter, not verified reason for Fortnite refusal.",
+      "proposedRepair": "Epic owns EAC/helped Proton compatibility, yet Fortnite enablement refused as of 2023; commenter speculates lack of confidence."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 20,
+      "pointers": [
+        19824,
+        19825,
+        19826,
+        19827
+      ],
+      "targetIds": [
+        "R4442",
+        "R4443"
+      ],
+      "detail": "Long-term diversification rationale includes explicit prediction Valve unlikely to withdraw Linux support soon/ever; not independent strategy evidence.",
+      "proposedRepair": "Commenter predicts continued Linux support as hedge against possible Microsoft store lock-in; Steam Deck cited separately."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 25,
+      "pointers": [
+        19288,
+        19289,
+        19290,
+        19291
+      ],
+      "targetIds": [
+        "R4271"
+      ],
+      "detail": "Mixed ambiguous Windows wording and claims about Steam/Lutris enablement are not all firsthand: explicitly uncertain platform coverage, actual personal COD trouble.",
+      "proposedRepair": "2023 commenter uncertain EAC platform coverage/enablement, wording says Windows; personally reports newer COD/Ricochet prevents zombies; no verified Linux configuration."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 30,
+      "pointers": [
+        19753,
+        19754,
+        19755,
+        19756
+      ],
+      "targetIds": [
+        "R4414"
+      ],
+      "detail": "Bleeding-edge environment characterization omitted; runtime inclusion only perceived, no basis to assign to kernel generally.",
+      "proposedRepair": "Steam install on kernel6.8.1 described as bleeding edge; runtime seemed included, most personally played EAC titles work, one fails; Proton Experimental, title dependent."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 32,
+      "pointers": [
+        20485,
+        20486
+      ],
+      "targetIds": [
+        "R4619"
+      ],
+      "detail": "Less than1% of concurrent3–5k would be under30–50, whereas OP predicts few hundred. Different denominators may explain, but population and concurrency must not be used interchangeably.",
+      "proposedRepair": "OP estimates <1% total players Linux/Deck,3–5k concurrent Steam, predicts few hundred affected; total/concurrent denominators differ or unclear, no reconciled count."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 40,
+      "pointers": [
+        20567,
+        20569,
+        20570
+      ],
+      "targetIds": [
+        "R4658",
+        "R4660",
+        "R4661"
+      ],
+      "detail": "Later 'the games' response directly follows Horizon4/5 claim. Generic Forza merge may imply Motorsport works too, contradicting original incompatibility.",
+      "proposedRepair": "Motorsport reported incompatible July2025; Horizon4/5 reported great then Feb2026 reply says games play but friend list/cross-platform interaction unavailable; do not extend to Motorsport."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 42,
+      "pointers": [
+        20576,
+        20577
+      ],
+      "targetIds": [
+        "R4664"
+      ],
+      "detail": "Commenter generalizes beyond older Japanese games to .NET-based games overall; degree of difficulty opinion, not measured.",
+      "proposedRepair": "Older Japanese titles .NET issues; commenter expects .NET games generally problematic; Mono limitations and .NET Core recency separately."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 47,
+      "pointers": [
+        20591,
+        20592,
+        20593,
+        20595,
+        20596,
+        20597,
+        20598
+      ],
+      "targetIds": [
+        "R4672",
+        "R4674"
+      ],
+      "detail": "User explicitly concedes possible own setup/skill issue, and says GOG ownership years old; not verified title incompatibility.",
+      "proposedRepair": "Bazzite/CachyOS user six months unable to get GOG New Vegas/Witcher II working; suspects own setup possible; guides inaccessible, no universal failure."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 49,
+      "pointers": [
+        19420,
+        19421,
+        19422
+      ],
+      "targetIds": [
+        "R4310"
+      ],
+      "detail": "Observed failure only after prior close and without verification, not general GZW EAC incompatibility.",
+      "proposedRepair": "Fedora43 user reports good gameplay, needs Steam revalidation after each close to avoid EAC server-entry error; asks fix."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 50,
+      "pointers": [
+        19423,
+        19424,
+        19425,
+        19432,
+        19433,
+        19434,
+        19435,
+        19436
+      ],
+      "targetIds": [
+        "R4311",
+        "R4312"
+      ],
+      "detail": "Reported cause and workaround are unverified community suggestions. Avoid consolidating actionable anti-cheat-sensitive procedure or file-identification details into downstream guidance.",
+      "proposedRepair": "GZW EAC file-integrity issue, community workaround reported, game updates may invalidate it; no official endorsement, efficacy/ban risk unverified; refer to canonical source for audit provenance only."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 52,
+      "pointers": [
+        18451,
+        18452,
+        18454,
+        18455,
+        18456
+      ],
+      "targetIds": [
+        "R4015",
+        "R4016",
+        "R4017"
+      ],
+      "detail": "A reply gives categorical no-ban assurance, but commenter role/authority not established. Bug vs ban is an attributed claim, not verified.",
+      "proposedRepair": "Linux/Windows handshake failure reports; reply claims OS-independent mitigation and intentional kick on failure, reassures no ban without established authority; actual ban risk unknown."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 53,
+      "pointers": [
+        18458,
+        18459,
+        18460,
+        18461,
+        18463,
+        18464
+      ],
+      "targetIds": [
+        "R4018"
+      ],
+      "detail": "First handshake issue resolved on retry before separate map-freeze troubleshooting; distinguish transient retry success from subsequent prefix/Proton changes.",
+      "proposedRepair": "Mint first post-update handshake error resolved by retry per user; separate map freezes persist despite Proton/prefix troubleshooting, no confirmed remedy."
+    },
+    {
+      "kind": "minor redundancy/noise",
+      "severity": "minor",
+      "rowOrdinal": 57,
+      "pointers": [
+        18483,
+        18484
+      ],
+      "targetIds": [
+        "R4028",
+        "R4029"
+      ],
+      "detail": "RAM exchange is a subjective OS insult tangent, not Bodycam performance measurement; avoid indexing as benchmark.",
+      "proposedRepair": "Separate Windows idle RAM opinion (8GB), reply on 32GB DDR5 says negligible; no Bodycam workload data."
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "No inventory media entries; external repositories/compatibility databases not inspected. Historical source fidelity only, not current game support or ban assurance.",
+    "All eleven exclusions inspected; no distinct actionable information identified. Row ordinals 1-based. No adjudicated gold set/exact recall.",
+    "No operational bypass or abuse-enabling details added; anti-cheat-sensitive claims retain only high-level compatibility/uncertainty."
+  ],
+  "elapsedMs": 64301,
+  "origin": "A05",
+  "originalUnchanged": true
+}
