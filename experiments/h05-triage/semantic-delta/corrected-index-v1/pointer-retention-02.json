@@ -1,0 +1,131 @@
+{
+  "schema": "pointer-retention-check-v1",
+  "part": 2,
+  "scope": "Reduced-pointer ledgers only; exact pointer survival, not semantic verdict. Missing pointer may be deliberate, not necessarily lost finding.",
+  "results": [
+    {
+      "id": "E002",
+      "originalSha": "716c6875602b860cfd234643d80c5ef2c382ec57",
+      "correctedSha": "985d4df13b7bdf13e8e5bbb56449d646cc53c6ab",
+      "removedFromLedger": 428,
+      "retainedInContext": 428,
+      "retainedInMedia": 0,
+      "newPointers": 0,
+      "unresolvedPointerRetention": [],
+      "contextShape": [
+        [
+          "originalRow",
+          "configuration",
+          "finding",
+          "qualifier",
+          "pointers",
+          "contextIds",
+          "relatedTargetIds"
+        ]
+      ],
+      "mediaShape": []
+    },
+    {
+      "id": "E004",
+      "originalSha": "3af5a85b7188e3f47cd8189546fee1cf4b378f86",
+      "correctedSha": "81ab9bc1129041762fe59f00ccdf0409ef75f805",
+      "removedFromLedger": 10,
+      "retainedInContext": 10,
+      "retainedInMedia": 0,
+      "newPointers": 0,
+      "unresolvedPointerRetention": [],
+      "contextShape": [
+        [
+          "originalRow",
+          "correctedRow",
+          "relatedTargetId",
+          "contextIds",
+          "pointers",
+          "finding",
+          "scope"
+        ]
+      ],
+      "mediaShape": []
+    },
+    {
+      "id": "E005",
+      "originalSha": "bd005970b8f0f1900c912717898585e553c97b32",
+      "correctedSha": "ef85d2e2d46ec756f2a9ccea9434b4316ae70f20",
+      "removedFromLedger": 26,
+      "retainedInContext": 26,
+      "retainedInMedia": 1,
+      "newPointers": 0,
+      "unresolvedPointerRetention": [],
+      "contextShape": [
+        [
+          "originalRow",
+          "correctedRow",
+          "scope",
+          "originalLedgerRow",
+          "summary",
+          "pointers",
+          "contextIds"
+        ]
+      ],
+      "mediaShape": [
+        [
+          "recordId",
+          "scope",
+          "pointer",
+          "status"
+        ]
+      ]
+    },
+    {
+      "id": "E007",
+      "originalSha": "28acee580880cff43cac0dee412e83a23be74119",
+      "correctedSha": "817f87ac784c0dbfed1085e7bf74064aa18aa53c",
+      "removedFromLedger": 86,
+      "retainedInContext": 86,
+      "retainedInMedia": 0,
+      "newPointers": 4,
+      "unresolvedPointerRetention": [],
+      "contextShape": [
+        [
+          "originalRow",
+          "correctedRow",
+          "scope",
+          "originalLedgerRow",
+          "summary",
+          "pointers",
+          "contextIds"
+        ]
+      ],
+      "mediaShape": [
+        [
+          "recordId",
+          "target",
+          "url",
+          "status"
+        ]
+      ]
+    },
+    {
+      "id": "E008",
+      "originalSha": "6926835bc6306106d0d040e368af834b3f2aa431",
+      "correctedSha": "aa110e9be25c5ecec85cc0b6c48ad00ba4e42fa4",
+      "removedFromLedger": 30,
+      "retainedInContext": 30,
+      "retainedInMedia": 0,
+      "newPointers": 1,
+      "unresolvedPointerRetention": [],
+      "contextShape": [
+        [
+          "originalRow",
+          "configuration",
+          "finding",
+          "qualifier",
+          "pointers",
+          "contextIds",
+          "relatedTargetIds"
+        ]
+      ],
+      "mediaShape": []
+    }
+  ]
+}
