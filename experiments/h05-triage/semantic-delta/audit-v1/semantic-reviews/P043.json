@@ -1,0 +1,168 @@
+{
+  "id": "P043",
+  "candidateBlobSha": "fc94ee8745ef2ea80354a8f2cd487d817c4b2b29",
+  "sourceBlobSha": "7a58704f65361de16f6789e79b5f2202ed112a65",
+  "chunkCountRead": 4,
+  "targetsReviewed": 117,
+  "rowsReviewed": 20,
+  "exclusionsReviewed": 8,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "classification": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "pointers": [
+        8880,
+        8881,
+        9277,
+        9278
+      ],
+      "targetIds": [
+        "R1819",
+        "R1889"
+      ],
+      "explanation": "Color-profile hypothesis conditional on colors not changing; OP explicitly confirms colors do change, so this diagnosis is not supported for their case.",
+      "proposedRepair": "Mint eye comfort|color-profile issue suggested only if colors fail to change; OP confirms color changes without relief|hypothesis not established|8880-8881,9277-9278"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 7,
+      "pointers": [
+        9433,
+        9434
+      ],
+      "targetIds": [
+        "R1928"
+      ],
+      "explanation": "Repeated authentication example specifies 20s then 30s and respondent reports no virus since XP; ledger omits concrete intervals and limited personal security claim.",
+      "proposedRepair": "App install|three password prompts separated by ~20s/~30s vs Windows UAC; respondent reports no virus since XP|individual anecdote|9433-9434"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 7,
+      "pointers": [
+        9438,
+        9439,
+        9440,
+        9441,
+        9442
+      ],
+      "targetIds": [
+        "R1928"
+      ],
+      "explanation": "Windows shader compilation <=5min and Linux >=30min are personal comparative claims for some games; 80 launch args/10 Proton builds and ~5 NVCP options rhetorical or approximate, not benchmark. Ledger should explicitly preserve limited game scope and avoid generic timings.",
+      "proposedRepair": "Game stutter troubleshooting|respondent reports many launch args/Proton versions and recompilation 30min+ for some games vs claimed Windows max5min; NVCP ~5 settings|anecdotal, no common workload|9438-9442"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 10,
+      "pointers": [
+        23341,
+        23342,
+        23343,
+        23344,
+        23345
+      ],
+      "targetIds": [
+        "R5350",
+        "R5351"
+      ],
+      "explanation": "Huion Kamvas16 Pro failure follows Winboat recommendation but user never explicitly identifies method used. Do not assign success/failure to Winboat specifically.",
+      "proposedRepair": "CSP|user got app running by unspecified method, Huion Kamvas16 Pro pen only partly works; separate Winboat no GPU passthrough claim|distinct reports|23341-23345"
+    },
+    {
+      "classification": "material omission",
+      "severity": "material",
+      "rowOrdinal": 10,
+      "pointers": [
+        23390,
+        23391,
+        23392,
+        23393,
+        23394,
+        23395
+      ],
+      "targetIds": [
+        "R5366"
+      ],
+      "explanation": "Bottles report is explicitly an unauthorized Clip Studio EX build, so cannot establish behavior of official distribution or licensing flow. Ledger omits this condition and promised guide was not provided.",
+      "proposedRepair": "CSP EX Bottles|unofficial build opens/edits/exports CLIP; tablet cursor lag/disappears; Proton/Lutris speculative; steps not supplied|official build behavior unverified|23390-23395"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 11,
+      "pointers": [
+        23346,
+        23347,
+        23348,
+        23349,
+        23350,
+        23351
+      ],
+      "targetIds": [
+        "R5352"
+      ],
+      "explanation": "Package formats are available, but author says overall setup more complex than merely installing such a package or running AppImage. Ledger's 'setup options more complex' ambiguous.",
+      "proposedRepair": "Winboat|local Windows VM presents individual apps; .deb/.rpm/AUR/AppImage offered, setup beyond package install; author experimenting, Adobe/MS compatibility hearsay|report|23346-23352"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 10,
+      "pointers": [
+        23370,
+        23371,
+        23372
+      ],
+      "targetIds": [
+        "R5360"
+      ],
+      "explanation": "CSP guide removed; speaker remembers specific Microsoft packages via winetricks, but none identified; ledger generic dependencies omits tool and reproducibility limit.",
+      "proposedRepair": "CSP Linux|main editor may run, hub imperfect; deleted guide reportedly used unspecified MS packages via winetricks|no reproducible configuration supplied|23370-23372"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 5,
+      "pointers": [
+        9401,
+        9402,
+        9403
+      ],
+      "targetIds": [
+        "R1919",
+        "R1920"
+      ],
+      "explanation": "99% rhetoric concerns general population suitability, not game or software compatibility percentage.",
+      "proposedRepair": "Linux adoption|critic asserts OS does not work for 99% of society without evidence; OP says Valve/Proton promises motivated attempt|rhetoric, not measured compatibility|9401-9403"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 15,
+      "pointers": [
+        15147,
+        15148
+      ],
+      "targetIds": [
+        "R3131"
+      ],
+      "explanation": "Firsthand move all laptops to Linux also explicitly hopes adoption improves software/gaming support; ledger only records migration motive.",
+      "proposedRepair": "Linux adoption|speaker moved all laptops due Win10 EOL/older hardware bottleneck and hopes greater adoption improves software/gaming support|report/expectation|15147-15148"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "All 8 exclusions independently examined; generic bot, insults, jokes, duplicate AI authorship and acknowledgments do not add material findings.",
+    "No indexed media dependency; referenced video/tutorial not inspected; no visual claims established.",
+    "No adjudicated atomic gold set; no precision/recall claim.",
+    "Row ordinals 1-based; frozen part-06 hashes and chunk lengths matched."
+  ],
+  "elapsedMs": 65562,
+  "origin": "A02 independent semantic audit"
+}
