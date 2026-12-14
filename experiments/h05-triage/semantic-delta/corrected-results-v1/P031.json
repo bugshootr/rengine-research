@@ -1,0 +1,317 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P031",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "49cdfc959b25a0a0ab531c49313d6c11d776deea",
+  "sourceBlobSha": "3a10d2435b7ae0d7206ec223392b4a1dc9be8f48",
+  "auditBlobSha": "2a96f04d1cd0835bb69a5561f59d6fc3edd0ac6b",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R5416",
+    "R5417",
+    "R5418",
+    "R5419",
+    "R5420",
+    "R5421",
+    "R5586",
+    "R5587",
+    "R5422",
+    "R5567",
+    "R5423",
+    "R5424",
+    "R5425",
+    "R5426",
+    "R5427",
+    "R5428",
+    "R5429",
+    "R5430",
+    "R5431",
+    "R5432",
+    "R5433",
+    "R5434",
+    "R5435",
+    "R5436",
+    "R5437",
+    "R5438",
+    "R4893",
+    "R4894",
+    "R4895",
+    "R4896",
+    "R4897",
+    "R4898",
+    "R4899",
+    "R4900",
+    "R4901",
+    "R4902",
+    "R4903",
+    "R4904",
+    "R4905",
+    "R4906",
+    "R4907",
+    "R4908",
+    "R4909",
+    "R4910",
+    "R4911",
+    "R4912",
+    "R4913",
+    "R4914",
+    "R4915",
+    "R4916",
+    "R4917",
+    "R2969",
+    "R2970",
+    "R2971",
+    "R2972",
+    "R2973",
+    "R3109",
+    "R2974",
+    "R3128",
+    "R2975",
+    "R2976",
+    "R2977",
+    "R3127",
+    "R2978",
+    "R2979",
+    "R2980",
+    "R2981",
+    "R5485",
+    "R5486",
+    "R5487",
+    "R5488",
+    "R5489",
+    "R5490",
+    "R5491",
+    "R5492",
+    "R5493",
+    "R5494",
+    "R5495",
+    "R5496",
+    "R5497",
+    "R5498",
+    "R5499",
+    "R5500"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 37,
+    "uniqueEvidence": 408,
+    "coveredTargets": 75,
+    "excludedTargets": 8,
+    "totalTargets": 83,
+    "contextCount": 0
+  },
+  "ledger": "# AI CAD and engineering\nAdam new/SolidWorks Dec2026|OP tried unnamed AI CAD tools then identifies Adam new; single PDF→fairly complex clean part, organized/named features and folders rather than mesh/garbage geometry; editability not explicitly tested; training tool on print reading/shop machine capabilities/drawings/DXF/2D layouts/specs; anticipates five-person workload may shrink to one, considers hands-on mechanic job|firsthand demonstration, staffing projection unverified|23602-23614\nDrafting vs engineering|2D→3D conversion characterized as drawing others' designs without calculations/GD&T/design insight, often delegated to lower-paid nondegreed designers; dissent: engineering includes accurate/fast implementation of existing ideas, not all original design, coding analogy claimed70% doing coding without being whole IT; disagreement remains|occupational opinions, 70% not established|23615-23622,24235-24238,24365-24367\nExisting CAD libraries|TraceParts/3Dfindit/McMaster-Carr/3Dcontentcentral/Misumi claimed hundreds of millions of models combined; local pipe fitting supplier offers CAD inventory; for drawings from last~20y model likely exists, find/request before generating; AI conversion useful for missing models, frees engineering time|experience and broad estimates|23623-23626\nProduct engineering/standards|functional fit and reliable transmission of design intent to machine shop/floor regarded harder than CAD; AI could remove drafting, modernize legacy drawings to standards, normalize properties, free time solving issues; counterexample complex Alias surfaces in Creo may make modeling hard|proposals/opinions, no complex-surface test|23627-23636,23643-23644\nModel-based definition|MBD could reduce paper drafting, historically adoption resisted per commenter; GD&T/tolerances/datums on3D model, designer already considers datums/machining operations and could annotate during design|discussion, workflow proposal|23637-23642\nNovel design limits|demands full assemblies of unprecedented products without blueprint/sketch as stronger engineering test; complex geometry/interfaces/motion/DFM/design intent difficult to translate into language/commands, pictures convey more; asks 3D→2D counterpart, no answer|critique/questions, not evidence impossibility|23645-23653\nSolidWorks chatbot demo|attendee reports SW chatbot generated model for Iowa water tower60ft/30k gallons and referenced building codes/drawings; attendee regards result dangerous, no engineering verification|eyewitness demonstration account, no independent engineering validation|23654-23658\nEmployment exposure|questions whether pure drafters disappear or become prompt/check operators; colleagues comfortable digitizing old drawings/small predetermined details compared to routine programmers; commenter alleges companies stopped hiring entry-level programmers because AI can replace them, predicts reduced senior pipeline and same ME impact; advises upskilling and safe/efficient AI use, explicitly sets ethics aside; desk ME jobs threatened per other commenter|predictions and opinions, no labor statistics|23659-23668,23671-23673\nProduction planning scope|OP clarifies concern extends beyond CAD drawings rarely created from scratch to project analysis and production preparation|OP scope|23669-23670\nAI adaptation vs domain expertise|monitor advances/apply to requirements, train AI on explainable work and discover new problems; claim properly trained AI executes intuition/info more thoroughly and nonadapters jobless in5y; counterargument engineers can supply context/constraints and ask appropriate questions far better than laypeople, drafting automation does not imply engineering replacement; commenter considers jobs safe only while engineers retain this advantage|opposing predictions/opinions|23674-23689\n# AdobeWine and alternatives 2026\nAdobeWine0.3.1 Oct23|Wine11.18+90 patches, free/open-source/nonprofit, users install own Adobe CC installer/subscription, no Adobe bundled/downloaded by project; developer says built almost entirely with AI under human direction; https://github.com/le-birnes/AdobeWine docs/INSTALL.md; showreel https://youtu.be/3Vbzt4cGSQQ Photoshop→Premiere→Media Encoder uses simulated tablet and mostly scripted actions|developer report, video not inspected|21441-21449,21463-21470\nGPU scope|developer RTX4070 laptop, community RTX4060/4090/Intel UHD620 reports; AMD unconfirmed Premiere fix awaiting test, Intel/AMD lack CUDA features, AE heavy3D previews high RAM, Bridge barely tested; developer requests AMD/Intel/distro/real-workflow reports/issues/PRs|dated caveats|21449,21462,21468-21470\nCreative Cloud/Photoshop|CC sign-in/install/update/launch/Fonts/Files/self-update; PS layers/masks/type/filters/Remove Background/Generative Fill/export,75 tested filters/adjustments same output as Win, pressure works|developer tests, scope not all versions/features|21450-21453\nIllustrator/InDesign|AI shapes/pen/type/effects/Pathfinder/Image Trace/save/export/pressure Blob Brush,107/139 reference outputs match Windows, remaining32 not compared rather than failed; InDesign styles/tables/PSD+AI placement/PDF export|developer tests|21454-21455,21460\nPremiere/Media Encoder|import/timeline/Lumetri/titles/playback/NVENC export/AE Dynamic Link; encoder queue/presets/CUDA renderer/NVENC/NVDEC|developer tests|21456-21457\nAudition/After Effects/tablets|Audition recording/multitrack/effects/noise reduction/mixdown; AE scripting/keyframes/Cinema4D3D text/CUDA composition viewer, real300-layer project renders like Windows; pressure tablets XWayland no extra software|developer tests, AE RAM caveat above|21458-21461\nNobara Fedora44 MacBook Pro|0.3.1 Xlib-related build error, installing XWayland/reboot did not fix; two systems same distro different errors, logs pending, developer asks GitHub issues|firsthand failed build|21476-21483,21499-21502\nAdobeWine0.4 Oct25|CCINSTALLER.flatpak double-click Install/Open→setup stops at Adobe sign-in, developer tested Fedora/Ubuntu/Debian/Mint/openSUSE/Arch; Nobara user installer smooth initially then CC update crash, closed all apps/retried, CC and Illustrator running better than expected|developer + independent firsthand result|21484-21498\nBridge/Lightroom|Bridge-interested user plans test and dev requests GitHub feedback, no result; Lightroom support plans asked unanswered|unresolved feature requests|21503-21508,21535\nArtCraft vs AdobeWine|commenters describe ArtCraft as free/cheaper, more native/easier install, possibly more buggy and suited to simple use; AdobeWine developer claims official suite meets heavy audiovisual users' needs, including functions/integrations absent in ArtCraft; AE comp inside Premiere with editable PSD and subscription generative credits cited as difficult for clones; developer favors adapting existing suite for these workflows; concern next Adobe release may break Wine, Photocraft contribution alternative|opinions/workflow dependencies, no comprehensive comparison|21509-21519,21536-21540,21542-21549\nAI-assisted creative tools|ArtCraft/Photon Studio/CAD clones/MorningDAW/AdobeWine endorsed as AI-built human creative tools reducing access barriers for independent artists/small studios; distinction from AI-generated media criticized for quality/resource use; developer says human-directed finishing matters|opinions, not measured quality/cost|21464-21467,21520-21527\nClone litigation/cloud risk|Figma/MSOffice rewrites added per commenter, legal exposure questioned; depends creation details/EULA, prediction vendors move fully cloud and rising AI-driven PC costs lead thin/zero clients|speculation, no legal finding|21528-21534\n# Desktop migration UX\nWindows→Linux installer Jan2026|OP's ChatGPT-assisted thesis: migration/install friction is biggest adoption blocker rather than performance/security/capability (not established by adoption study), nontechnical users want apps/workflows without distro choices/terminal/driver hunts/manual replacements; .exe preinstall CPU/GPU/WiFi/storage/Win version/partition audit, download Ubuntu LTS dual boot/autobootloader, Fedora business/SteamOS gaming; migrate Documents/Desktop/Pictures/wallpaper/theme/fonts/browser profiles/bookmarks; preprovision NVIDIA/AMD/Intel drivers/WiFi firmware/audio/peripherals; detect Win apps/Wine+Proton/launchers/runtimes, ready first login no wizard/terminal|proposal not implemented|14127-14140\nOEM adoption|most users would struggle equally installing Windows, preinstalled Linux preferred; Dell/HP/Lenovo thousands Ubuntu LTS business/gov/education/institutional units under Canonical agreements claimed, gap100% compatible consumer laptops; installer bridges existing hardware transition, Steam Deck preconfigured friction reduction example|claims and recommendations|14141-14149\nPre-install hardware audit|unsupported WiFi/RAID/dGPU/firmware hidden barriers, fragmented wiki/forum knowledge; Windows audit utility should flag/stop before disk changes; counterargument detection does not fix NVIDIA/MediaTek/OEM incompatibility, decision stop vs patches/workarounds unresolved at first|proposal/critique, vendor generalizations unverified|14150-14153,14901-14903,14162-14167\nApplication compatibility audit|detect not resolve AutoCAD/MS365/SolidWorks etc; stop vs WinBoat/dual boot choice; diagnostic-only Windows utility could warn Valorant/pro CAD users and recommend stay Windows; OP agrees explicit limits, not force migration; optional try Linux alongside Windows/live-style intended by OP to reduce risk (risk-free claim not established) and anonymized blocked app category feedback to Proton/Canonical/Fedora; SteamOS+Proton treatment for nongaming software desired|proposals, compatibility examples not independently tested|14168-14171,14188-14194,15136-15139\nFragmentation/consumer product|commenter cites Torvalds2014 fewer distros/apps quality over quantity; universal installer solves installation not ongoing plug-and-play, forks could recreate fragmentation despite limited Ubuntu/Fedora/SteamOS choices; Android/ChromeOS successful consumer Linux examples share narrow use case, low maintenance, specific compatible hardware, corporate top-down funding/ROI/ecosystem; not necessarily desktop model|attributed interpretation/prediction|14155-14161,14172-14187\nDell Precision Mobile Workstation|clearance <$5k, Ubuntu24.04 LTS preinstall option claimed100% Linux hardware compatible; longtime separate Linux/macOS/Win user approaching80 wants one machine, MS365+LibreOffice+SolidWorks+Photoshop installed, OneDrive backup, assistive apps specifically unavailable/nonfunctional on Linux, mixed Proton compatibility for Banished/Red Alert2/Crash Drive/Gettysburg/FSX, Ubuntu WSL network design/testing+Aisleriot/Mahjong/SuperTuxKart; audit should recommend Windows despite hardware, OP agrees|firsthand workload/claims, exact model unspecified|14195-14210,15136-15138\nMigration scope disagreement|some users want Windows workflow, Linux need not become free drop-in replacement; OP seeks supported modern Win10/11 migration path handling driver/app/first-boot, old Wubi/community tools insufficient, SteamOS/Proton-like backing needed; OP predicts Windows will drive users toward Mac/Linux; Wubi docs https://help.ubuntu.com/community/Wubi Windows98/ME/2000/XP/Vista/7 install/uninstall without formatting/partitioning, no Win10/11 in quoted list|opinion and historical docs quote|14212-14225\nMigration proposal provenance|OP acknowledges some replies AI-assisted with own additions to condense ideas; reports AI helped coding, no implemented migration tool demonstrated|author disclosure|15140-15142\n# Adobe Linux historical 2021–22\nNative port incentives|small Linux desktop/Adobe audience, market share and customers requesting/leaving ecosystem needed; many distro/package formats/static vs rolling burden even Flatpak/Snap/AppImage; Resolve Linux may attract video users; cross-app integration valuable, studio software/DSP costs thousands dwarf OS/hardware, Win/mac license minor; another alleges intentional Linux obstruction and advocates retraining on independent tools, no evidence of sabotage; Final Cut analogy pessimistic|opinions/predictions, not current facts|23808-23811,23821-23830,23856-23863,23870-23875,23889-23893\nWine reliability|2021 reports no reliable Adobe route, updates may render app incompatible, one commenter asserts older frozen version sufficient 99.9% of time (rhetorical estimate), countered by lack of long-term guarantee; Wine improving with commercial/game focus and syscall capture may help apps, complex vertical software still poor; professionally prefer native-supported OS, experiments personal only|dated advice vs later AdobeWine evidence|23812-23820,23864-23869,23894-23898\nAdobe Windows VM|KVM/QEMU Windows guest, copy protection uncertain, optional PCI/GPU passthrough, per-client snapshots/templates isolate data; only if real incentive for concurrent Linux/Adobe: enough RAM/SSD for2 OS, research compatible second GPU and passthrough for graphics performance/color management, dual monitors or Looking Glass Linux window; VirtualBox daily work Win apps performance penalty but claimed100% compatibility for user's own workload (Adobe-specific not established)|proposal and scoped report|23834-23846,23876-23879\nLooking Glass color management|Windows ICC Adobe adapts but display uses Linux GPU LUT per commenter; equivalent Linux ICC needed, identical GPU same profile vs different GPUs matched profiles error-prone; not tested, photographic color accuracy caveat|untested explanation|23847-23855\nSeparate workstation/WinApps|treat supported Win/mac OS as required Adobe equipment component, remote access or keyboard/video switch; Windows Pro+WinApps VM exposes apps alongside Linux https://github.com/Fmstrat/winapps|recommendations, no Adobe validation|23880-23886\nGIMP|free/open-source native Linux Photoshop alternative, claimed equally powerful despite UI differences|opinion, no feature parity test|23887-23888\nVM licensing/file integration|Win10 ISO free download, one physical or virtual system per license, existing key transferable/P2V claimed (license restrictions not verified); if Windows primary reverse guest roles; VM networking/web/LAN/host file sharing and shared folders; concurrent OS avoids reboots/dual boot; VirtualBox cross-platform GPL base free, extensions free personal use claimed|2021 advice, not legal determination|23899-23913\n# UNLINKED\nR4894|generic praise and intention to test, no compatibility result\nR4895|thanks and invitation only\nR4914|ArtCraft cheer without concrete finding\nR4917|intention to seek unauthorized Adobe copy, no compatibility evidence\nR2974|criticism of ChatGPT-written comments, no migration evidence\nR2978|generic ChatGPT criticism\nR5489|sympathy, no new compatibility evidence\nR5500|redirect to Adobe without substantive answer",
+  "repairLog": [
+    {
+      "originalRow": 1,
+      "operation": "targeted_replace",
+      "auditFinding": 1
+    },
+    {
+      "originalRow": 7,
+      "operation": "targeted_replace",
+      "auditFinding": 2
+    },
+    {
+      "originalRow": 8,
+      "operation": "targeted_replace",
+      "auditFinding": 3
+    },
+    {
+      "originalRow": 10,
+      "operation": "targeted_replace",
+      "auditFinding": 4
+    },
+    {
+      "originalRow": 20,
+      "operation": "targeted_replace",
+      "auditFinding": 5
+    },
+    {
+      "originalRow": 23,
+      "operation": "targeted_replace",
+      "auditFinding": 6
+    },
+    {
+      "originalRow": 26,
+      "operation": "targeted_replace",
+      "auditFinding": 7
+    },
+    {
+      "originalRow": 28,
+      "operation": "targeted_replace",
+      "auditFinding": 8
+    },
+    {
+      "originalRow": 29,
+      "operation": "targeted_replace",
+      "auditFinding": 9
+    },
+    {
+      "originalRow": 31,
+      "operation": "targeted_replace",
+      "auditFinding": 10
+    },
+    {
+      "originalRow": 32,
+      "operation": "targeted_replace",
+      "auditFinding": 11
+    },
+    {
+      "originalRow": null,
+      "operation": "add_row_after_29_and_remove_exclusion_R3128",
+      "auditFinding": 12
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    },
+    {
+      "original": 21,
+      "corrected": 21
+    },
+    {
+      "original": 22,
+      "corrected": 22
+    },
+    {
+      "original": 23,
+      "corrected": 23
+    },
+    {
+      "original": 24,
+      "corrected": 24
+    },
+    {
+      "original": 25,
+      "corrected": 25
+    },
+    {
+      "original": 26,
+      "corrected": 26
+    },
+    {
+      "original": 27,
+      "corrected": 27
+    },
+    {
+      "original": 28,
+      "corrected": 28
+    },
+    {
+      "original": 29,
+      "corrected": 29
+    },
+    {
+      "original": 30,
+      "corrected": 31
+    },
+    {
+      "original": 31,
+      "corrected": 32
+    },
+    {
+      "original": 32,
+      "corrected": 33
+    },
+    {
+      "original": 33,
+      "corrected": 34
+    },
+    {
+      "original": 34,
+      "corrected": 35
+    },
+    {
+      "original": 35,
+      "corrected": 36
+    },
+    {
+      "original": 36,
+      "corrected": 37
+    }
+  ],
+  "limitations": [
+    "Targeted source pointers checked; unchanged clauses preserved. All 12 findings addressed, R2974 remains excluded. No media verification or production acceptance. Validator reproduced in JS."
+  ]
+}
