@@ -1,0 +1,305 @@
+{
+  "schema": "semantic-audit-v1-pack",
+  "pack": "P014",
+  "candidateBlobSha": "042ec417f615ff8eaefc9d6488f310c8e1360e79",
+  "sourceBlobSha": "21bf6de9f5d860c96c7cac589ed141973eb0a2f3",
+  "chunkCountRead": 4,
+  "targetsReviewed": 90,
+  "contextReviewed": 0,
+  "rowsReviewed": 22,
+  "exclusionsReviewed": 0,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "pointers": [
+        30720,
+        30723,
+        30724,
+        30725
+      ],
+      "targetIds": [
+        "R7028"
+      ],
+      "detail": "OP had no existing cloud products and wanted to avoid VPN dependency; envisaged domain credentials and This PC drive listing as question, not known UX.",
+      "proposedRepair": "On-prem-only org seeks remote relief from VPN/maps; asks domain login and This PC visibility, no confirmed experience."
+    },
+    {
+      "kind": "misattribution",
+      "severity": "material",
+      "rowOrdinal": 1,
+      "pointers": [
+        30741,
+        30834,
+        30835,
+        30836,
+        30837
+      ],
+      "targetIds": [
+        "R7030",
+        "R7046"
+      ],
+      "detail": "Separate respondent asks Azure File Sync cost per user when on-site server eliminated or backup only; row labels whole combined question OP and loses scenario.",
+      "proposedRepair": "OP asks Azure cost for300 users500GB–1TB/user + CPU/AD sync; separate commenter asks monthly per-user cost with Azure primary/on-prem removed or backup only; neither answered."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 2,
+      "pointers": [
+        30748,
+        30749,
+        30750,
+        30751,
+        30752
+      ],
+      "targetIds": [
+        "R7031"
+      ],
+      "detail": "Group membership grants site access; syncing library is voluntary, not automatically added on login as OP hypothesized.",
+      "proposedRepair": "O365/AAD licensed site access via group/private or org/public; user chooses browser or endpoint library sync."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 4,
+      "pointers": [
+        30743,
+        30744,
+        30745,
+        30746,
+        30747
+      ],
+      "targetIds": [
+        "R7031"
+      ],
+      "detail": "Migration changes collaborative workflow, not merely storage; reading/architecture preparation explicitly advised.",
+      "proposedRepair": "SP migration changes access/work/collaboration; several months mostly training, architecture and prior research critical."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 5,
+      "pointers": [
+        30770,
+        30823
+      ],
+      "targetIds": [
+        "R7033",
+        "R7044"
+      ],
+      "detail": "80-character report is support eligibility claim for paths with spaces/special chars, not a hard sync-engine path limit; ledger close but compressed wording may be indexed as limit.",
+      "proposedRepair": "Microsoft support allegedly refuses troubleshooting paths ~80+ chars with spaces/special chars, longer paths may work; unverified support policy, not established product limit."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 9,
+      "pointers": [
+        30879
+      ],
+      "targetIds": [
+        "R7053"
+      ],
+      "detail": "Vendor offers trial for evaluation; useful qualifier omitted.",
+      "proposedRepair": "Vendor WebDrive claims stable mapped access; downloadable trial offered; no independent evaluation."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 11,
+      "pointers": [
+        29998,
+        29999
+      ],
+      "targetIds": [
+        "R6825"
+      ],
+      "detail": "Email-based collection may get annoying quickly, omitted scalability concern.",
+      "proposedRepair": "User-context logon script writes per-user CSV to TEMP, retrieve or email (email may become noisy at scale)."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 12,
+      "pointers": [
+        30003,
+        30004,
+        30005,
+        30006
+      ],
+      "targetIds": [
+        "R6827",
+        "R6828",
+        "R6829"
+      ],
+      "detail": "Original suggestion spells gpresults /r; ledger silently corrects to gpresult. Command correction is likely appropriate but distinguish source typo from executed outcome.",
+      "proposedRepair": "gpupdate /force + gpresults /r as written proposed; no SBL/DC at login means restart cannot apply KFM; exact diagnostic command not tested."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 12,
+      "pointers": [
+        30012,
+        30013,
+        30014,
+        30015
+      ],
+      "targetIds": [
+        "R6832"
+      ],
+      "detail": "Always On VPN stable connections prerequisite and encouraging test result omitted.",
+      "proposedRepair": "Always On VPN proposed assuming stable connections; >20k deployments, initial tests promising, capacity still unproven."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 13,
+      "pointers": [
+        30026,
+        30027,
+        30028,
+        30029,
+        30030,
+        30031,
+        30036,
+        30037,
+        30038
+      ],
+      "targetIds": [
+        "R6834",
+        "R6836"
+      ],
+      "detail": "Credential caching practice is historical report, not security-endorsed best practice; alternative allows admin login before user sets password. SCCM screen share explicitly avoids login as user.",
+      "proposedRepair": "Historical admin-assisted temporary credential caching and immediate user change reported, not endorsed as security standard; alternative user logs in themselves via SCCM/Teams, avoiding admin impersonation."
+    },
+    {
+      "kind": "material omission",
+      "severity": "material",
+      "rowOrdinal": 14,
+      "pointers": [
+        30336,
+        30337,
+        30338,
+        30339,
+        30340,
+        30341,
+        30345
+      ],
+      "targetIds": [
+        "R6910"
+      ],
+      "detail": "Weeks of VBA investment and fear nontechnical boss would attribute failure to intern omitted; central operational/social impact.",
+      "proposedRepair": "Applied maths engineering intern in finance, weeks building3 linked xlsm files; nontechnical boss may misattribute cloud bug to intern; browser macros unavailable."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 17,
+      "pointers": [
+        30386,
+        30387
+      ],
+      "targetIds": [
+        "R6923"
+      ],
+      "detail": "Former IT worker explicitly weighed cloud's remote access advantage against feature/quality cuts making old ways attractive.",
+      "proposedRepair": "Mapped-drive VBA/Access remote-site latency painful; cloud would have helped, but service/feature cuts motivate old workflow preference."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 18,
+      "pointers": [
+        28944,
+        28945,
+        28947,
+        28950,
+        28951,
+        28952,
+        28960
+      ],
+      "targetIds": [
+        "R6599",
+        "R6600",
+        "R6601"
+      ],
+      "detail": "First respondent explicitly acknowledges correction of upload/download distinction; local deletion assertion is unsupported after correction, not equally plausible outcome.",
+      "proposedRepair": "Existing cloud files remain; upload/change block only, downloads continue per cited doc; first respondent concedes distinction; local deletion claim unresolved, not established."
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 18,
+      "pointers": [
+        28961,
+        28962
+      ],
+      "targetIds": [
+        "R6601"
+      ],
+      "detail": "Propagation delay can trigger redundant configuration or unnecessary rollbacks; lost operational consequence.",
+      "proposedRepair": "~8h propagation claimed, test next day; avoid premature repeated config/rollback."
+    },
+    {
+      "kind": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 20,
+      "pointers": [
+        28736,
+        28737,
+        28738,
+        28739,
+        28740,
+        28741,
+        28742,
+        28743
+      ],
+      "targetIds": [
+        "R6538",
+        "R6539"
+      ],
+      "detail": "256 figure cited without specifying which path/component scope applies; source does not establish exact scope. OSX commenter unsure and has not used registry option.",
+      "proposedRepair": "Distinguish 400 cloud URL,260 Windows local, commenter-cited256 limit with unspecified scope, Excel218; OSX1024 tentative claim; no verification of registry behavior from OSX commenter."
+    },
+    {
+      "kind": "minor redundancy/noise",
+      "severity": "minor",
+      "rowOrdinal": 22,
+      "pointers": [
+        28753,
+        28754
+      ],
+      "targetIds": [
+        "R6543",
+        "R6544"
+      ],
+      "detail": "Last response says rename easy only if high enough in path; ledger phrase 'rename higher path easy claim' vague but reflects condition; no method supplied.",
+      "proposedRepair": "Higher-level path rename may be easy per reply; exact method unanswered."
+    },
+    {
+      "kind": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 20,
+      "pointers": [
+        28743
+      ],
+      "targetIds": [
+        "R6539"
+      ],
+      "detail": "Official documentation link retained but not inspected; path-length limits and component scope need verification separately.",
+      "proposedRepair": "Retain official docs URL; no inference beyond commenter report."
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "No excluded targets and no inventory media entries. External vendor/docs/blog links not inspected; no present-day product verification or atomic gold set.",
+    "Row ordinals 1-based; historical credential workflow preserved only at high level, no security endorsement."
+  ],
+  "elapsedMs": 74399,
+  "origin": "A05",
+  "originalUnchanged": true
+}
