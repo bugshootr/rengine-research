@@ -1,0 +1,37 @@
+{
+  "pilot": "pilot-06-direct-batch.json",
+  "audit": "same reviewer, re-read all 85 source records; not blinded; audit is diagnostic, not gold recall",
+  "corrections": [
+    {
+      "group": 3,
+      "claim": "Ubuntu commenter explicitly says configuration may have been wrong; do not attribute every subsequent password prompt to GNOME keyring. Another user reports not using browser keyring because credentials are in Bitwarden; describes removing keyring password as less secure, not a recommended remedy.",
+      "e": [
+        31363,
+        31364,
+        31365,
+        31366,
+        31367,
+        31368
+      ]
+    },
+    {
+      "group": 9,
+      "claim": "Fusion user is willing to learn a less convenient interface but is reluctant to reboot just for one program; sketch→model/dimensioning is the non-negotiable requirement.",
+      "e": [
+        23044,
+        23045
+      ]
+    },
+    {
+      "group": 8,
+      "claim": "The ASUS user's exact laptop model is unspecified; their description of possible hardware damage is an inference, not an observed damaged speaker.",
+      "e": [
+        32167,
+        32168,
+        32169,
+        32170
+      ]
+    }
+  ],
+  "decision": "No major new solution identified by this reviewer; two useful contextual qualifiers and one precision clarification retained. Original groups are compound, so counting groups is not an atomic recall measurement. Must test smaller evidence-linked atomic clauses; preserve differences without extended prose."
+}
