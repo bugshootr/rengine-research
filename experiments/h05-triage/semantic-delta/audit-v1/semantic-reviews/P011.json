@@ -1,0 +1,172 @@
+{
+  "id": "P011",
+  "candidateBlobSha": "e19637969a601911ca9af537da3e00a0f6445369",
+  "sourceBlobSha": "708deb4cca822fe28b82acd919c8846638bc1ade",
+  "chunkCountRead": 4,
+  "targetsReviewed": 129,
+  "rowsReviewed": 28,
+  "exclusionsReviewed": 8,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "classification": "material omission",
+      "severity": "material",
+      "rowOrdinal": 3,
+      "pointers": [
+        18925,
+        18926,
+        18927
+      ],
+      "targetIds": [
+        "R4158"
+      ],
+      "explanation": "Apex report retained but explicit comparative claim that long-lived public cheats are unusual on Windows with kernel AC omitted; this is the speaker's unverified contrast, not demonstrated efficacy.",
+      "proposedRepair": "Apex|commenter alleges public cheats stayed undetected months/possibly years until Linux support ended, contrasts with allegedly uncommon persistence under Windows kernel AC|unverified anecdotal comparison|18925-18927"
+    },
+    {
+      "classification": "contradiction loss",
+      "severity": "material",
+      "rowOrdinal": 6,
+      "pointers": [
+        20845
+      ],
+      "targetIds": [
+        "R4751"
+      ],
+      "explanation": "Cited speaker challenges the apparent tension between small Linux player base and cheating justification; ledger omits that argument. The rhetorical 90% is not evidence of prevalence.",
+      "proposedRepair": "Support removal|commenter questions consistency of citing small Linux user base and cheating risk|rhetorical objection, no measured prevalence|20845"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 7,
+      "pointers": [
+        20850,
+        20851,
+        20852,
+        20853
+      ],
+      "targetIds": [
+        "R4754"
+      ],
+      "explanation": "Source distinguishes publisher-disabled compatible path from small number with no path, and attributes Valve's perceived prioritization to low overall affected share. Ledger preserves distinction but not asserted prioritization rationale.",
+      "proposedRepair": "Valve/publishers|commenter claims affected games few relative to all games, hence Valve sees limited urgency; publisher choice vs no compatible path|unverified community interpretation|20850-20853"
+    },
+    {
+      "classification": "misattribution",
+      "severity": "material",
+      "rowOrdinal": 9,
+      "pointers": [
+        18485,
+        18486,
+        18487,
+        18489,
+        18490
+      ],
+      "targetIds": [
+        "R4030",
+        "R4031",
+        "R4032"
+      ],
+      "explanation": "Qualifier 'firsthand OP, requirements/percentage as reported' groups another respondent's 90% Windows11 assertion with OP's experience. Split attribution; percentage unverified.",
+      "proposedRepair": "EACv2 CachyOS|OP reports successful Fortnite test with hardware security requirements; separate commenter claims90% of Win11 users already have them enabled|dated report vs unverified estimate|18485-18490"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 11,
+      "pointers": [
+        18501,
+        18502,
+        18503,
+        18504,
+        18505,
+        18506,
+        18507,
+        18508,
+        18509,
+        18510
+      ],
+      "targetIds": [
+        "R4037"
+      ],
+      "explanation": "Commenter's description says experimenting, but quoted interview says Embark may experiment on desktop Linux. Ledger treats experimentation as established and omits citation for community input at18510.",
+      "proposedRepair": "Embark|quoted interview says support continues under stricter conditions, desktop eBPF experimentation possible, community ideas may help|quoted via commenter, article unread|18501-18510"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 15,
+      "pointers": [
+        18547,
+        18548,
+        18549
+      ],
+      "targetIds": [
+        "R4050"
+      ],
+      "explanation": "Speaker distinguishes lack of Windows-style cheat-hunting module from existence of kernel protection component. Ledger retains first but not explicit distinction; preserve only high-level conditions, not circumvention technique.",
+      "proposedRepair": "EACv2|commenter distinguishes protective kernel component from Windows-style scanning module, security depends on correct implementation and firmware|unverified claim|18547-18549"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 18,
+      "pointers": [
+        25729,
+        25730,
+        25731,
+        25732,
+        25733,
+        25734,
+        25735,
+        25737,
+        25738
+      ],
+      "targetIds": [
+        "R5904"
+      ],
+      "explanation": "Distinct report of 100% switch for music production and source author co-founded Linux Audio Development omitted; resource list retained but firsthand provenance matters.",
+      "proposedRepair": "Linux audio|Arch user reports fully switched for production, uses native software daily; co-founded Linux Audio Development interviews initiative; recommends modern PipeWire distro/Bitwig|report and source lead|25729-25738"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 22,
+      "pointers": [
+        25768,
+        25769,
+        25770
+      ],
+      "targetIds": [
+        "R5912"
+      ],
+      "explanation": "Ubuntu Studio respondent runs 24.04 LTS personally, recommends 24.10 only on reasoning about PipeWire version. Ledger combines with other user's tested 24.10, obscuring respective evidence.",
+      "proposedRepair": "Ubuntu Studio|one user on24.04 LTS KDE considers24.10 likely better due PipeWire; separate user actually used24.10 and preferred RT setup|report vs recommendation|25752-25753,25768-25770"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 20,
+      "pointers": [
+        25801,
+        25806,
+        25807
+      ],
+      "targetIds": [
+        "R5918"
+      ],
+      "explanation": "Mixed-format >2000 plugin test includes Linux native as well as Windows, correctly retained; omitted prior large search for free guitar amp sims, relevant to alternative workflow but not proof Neural DSP compatibility.",
+      "proposedRepair": "Plugin testing|speaker tested many free guitar amp sims; Neural DSP unknown; ~90% across mixed native/Windows formats, not Windows-only|anecdotal scope|25801,25806-25807"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "All eight exclusions independently reviewed: agreement, praise, requests without new findings, dismissive reaction or thanks.",
+    "No indexed media dependency; linked interview, technical resources and code not inspected; no operational bypass instructions added.",
+    "No adjudicated atomic gold set; no exact precision/recall.",
+    "Row ordinals 1-based; frozen part-02 hashes and chunk lengths matched."
+  ],
+  "elapsedMs": 72854,
+  "origin": "A02 independent semantic audit"
+}
