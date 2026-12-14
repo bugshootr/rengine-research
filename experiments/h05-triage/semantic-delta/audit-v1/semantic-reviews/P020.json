@@ -1,0 +1,186 @@
+{
+  "id": "P020",
+  "candidateBlobSha": "9965ccaff52c2d716b2da3937e9dd9e3d2f42932",
+  "sourceBlobSha": "4da07b448ac57ea96bd564ff2c227cbdc5cd1122",
+  "chunkCountRead": 4,
+  "targetsReviewed": 62,
+  "contextReviewed": 0,
+  "rowsReviewed": 41,
+  "exclusionsReviewed": 3,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "category": "material omission",
+      "severity": "material",
+      "rowOrdinal": 5,
+      "pointers": [
+        25515,
+        25516,
+        25517,
+        25518,
+        25519,
+        25520
+      ],
+      "targetIds": [
+        "R5856"
+      ],
+      "explanation": "The successful Ardour/Redux setup is scoped to lightweight remixing: arrangement, slicing, basic filters/EQ. Omitting that workload encourages overgeneralization of usability to heavy production.",
+      "proposedRepair": "Ardour+Redux|electronic/pop remix arrangement, light slicing/basic filters/EQ; former JACK Renoise capture replaced by Redux|firsthand limited workload|25515-25521"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 5,
+      "pointers": [
+        25487,
+        25488,
+        25489
+      ],
+      "targetIds": [
+        "R5854"
+      ],
+      "explanation": "Reaper's apparent PulseAudio support and switching/relearning cost were explicit considerations before Redux fix; ledger retains proposed switch but loses the motivation and delay risk.",
+      "proposedRepair": "Reaper alternative|OP considers apparent PulseAudio support/fixed focus bug but fears relearning Ardour skills and another prolonged production hiatus|2020 consideration, not switch|25487-25489"
+    },
+    {
+      "category": "unresolved media dependency",
+      "severity": "requirement",
+      "rowOrdinal": 5,
+      "pointers": [
+        25525
+      ],
+      "targetIds": [
+        "R5856"
+      ],
+      "explanation": "Media index flags exact Imgur URL absent. Ledger says screenshot unresolved but does not retain URL; pointer 25525 is included in row3, thus resolvable canonical reference exists. Preserve it with the workflow.",
+      "proposedRepair": "Ardour/Redux screenshot|https://i.imgur.com/yUVarfy.png|unreviewed; no inferred UI or configuration|25525"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 16,
+      "pointers": [
+        25586,
+        25587,
+        25589
+      ],
+      "targetIds": [
+        "R5875"
+      ],
+      "explanation": "Confusing/outdated UI is a distinct friction factor missing from setup-loop summary.",
+      "proposedRepair": "Linux production|config/install/broken packages/updates, confusing outdated UI, crashes; smooth after setup until workflow changes|individual report|25585-25589"
+    },
+    {
+      "category": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 20,
+      "pointers": [
+        25254,
+        25256,
+        25257
+      ],
+      "targetIds": [
+        "R5804"
+      ],
+      "explanation": "Ubuntu LTS recommendation from two-decade Linux user who prioritizes productivity over occasional tinkering; experience and motive omitted.",
+      "proposedRepair": "Ubuntu LTS|2y major change cadence per 20y Linux user prioritizing productivity|preference|25252-25257"
+    },
+    {
+      "category": "unresolved media dependency",
+      "severity": "requirement",
+      "rowOrdinal": 24,
+      "pointers": [
+        25319,
+        25320
+      ],
+      "targetIds": [
+        "R5814"
+      ],
+      "explanation": "Indexed YouTube channel exact URL retained; Portuguese tutorial contents not independently reviewed.",
+      "proposedRepair": "Linux audio tutorial lead|https://www.youtube.com/@tonilinkxlr PT-BR, author describes four routing configurations|channel unreviewed|25319-25320"
+    },
+    {
+      "category": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 32,
+      "pointers": [
+        28243,
+        28244,
+        28245,
+        28257
+      ],
+      "targetIds": [
+        "R6423"
+      ],
+      "explanation": "Calling OP 'novice' without qualification masks many years of Arch desktop experience. Novice concerns are music production, not general Linux use.",
+      "proposedRepair": "Music PC|many-year Arch daily user, prefers Linux for general computing but flexible; novice music producer choosing dedicated build OS|OP scope|28243-28259"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 35,
+      "pointers": [
+        28312
+      ],
+      "targetIds": [
+        "R6429"
+      ],
+      "explanation": "Independent report PipeWire good enough for most use cases omitted while hardware firmware caveat from same record is retained.",
+      "proposedRepair": "PipeWire|good enough for most use cases per commenter; firmware updates may need Windows|experience/opinion|28312-28314"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 36,
+      "pointers": [
+        28290,
+        28291,
+        28295
+      ],
+      "targetIds": [
+        "R6426"
+      ],
+      "explanation": "JACK preference partly explained by years of familiarity and ability to tune it; potential better PipeWire tuning acknowledged. Important scope for comparison.",
+      "proposedRepair": "Realtime guitar/bass|JACK familiarity/tuning experience partly drives preference; PipeWire possibly tunable further; JACK2+DBus/Pulse works easily for reporter|subjective comparison|28290-28295"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 37,
+      "pointers": [
+        28296,
+        28297,
+        28300,
+        28301
+      ],
+      "targetIds": [
+        "R6427"
+      ],
+      "explanation": "Pro Tools-trained amateur's longstanding Linux home/work experience is part of why they could manage troubleshooting; ledger mentions skills but loses duration/context.",
+      "proposedRepair": "Ubuntu Studio LTS/Ardour|longtime Linux home/work user and amateur studio producer; college Pro Tools training, chose Ardour after good trials and confidence troubleshooting|scoped report|28296-28303"
+    },
+    {
+      "category": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 38,
+      "pointers": [
+        28304,
+        28305,
+        28306,
+        28307
+      ],
+      "targetIds": [
+        "R6428"
+      ],
+      "explanation": "Commenter calls plugin/virtual-instrument gaps the only downside conditional on OP's Linux/Arch experience, not a universal conclusion; ledger leaves that framing out.",
+      "proposedRepair": "Mint/Reaper|for experienced Linux/Arch user, commenter considers incompatible Windows plugins/VIs only con; setup time then reliable except some plugins, perceived better performance|individual opinion/report|28304-28307"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Three exclusions reviewed, no material false exclusion established. Both indexed media assets uninspected, one exact URL absent but canonical pointer retained. No external linked resources reviewed.",
+    "No adjudicated atomic gold set; no precision/recall estimate or production acceptance."
+  ],
+  "elapsedMs": 66855,
+  "origin": "A06; full frozen source/ledger comparison; global part-03 SHA verified"
+}
