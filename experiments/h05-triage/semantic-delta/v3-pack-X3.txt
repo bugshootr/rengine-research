@@ -1,0 +1,418 @@
+~T t3_11caby1 R7357
+
+~R7357 P 2023-02-26 - 1
+~t [32068] Is anybody using the fingerprint reader under Linux?
+~B
+[32069] As I have the fingerprint login option set up on my T14 running Windows, that got me asking if that could be set up on my X1C5th running Arch.
+    
+      [32070] The Arch Wiki pointed me to https://gitlab.freedesktop.org/libfprint/wiki/-/wikis/Unsupported-Devices , which states that the fingerprint reader device in my model (138a:0097 Validity Sensors, Inc.) is unsupported.
+    
+      [32071] Does anybody use the fingerprint reader on a ThinkPad running Linux? [32072] How hard is it to set up? [32073] How reliable is it?
+~E
+
+~R7358 C = ? 2
+~B
+[32074] Python validity.
+    
+      [32075] 0097 works well, but it can't be enrolled under linux (use windows).
+    
+      [32076] Setup not so hard, works without any issues.
+[32077] https://github.com/uunicorn/python-validity
+~E
+
+~R7359 C 2025-12-23 R7358 3
+~B
+[32078] Don't want to be the guy to necro this post, but as of December 2025, you can actually enroll fingerprints on linux using "fprintd-enroll".after like 10 times of putting the finger on the reader and lifting it again it says "enroll-complete" ^^
+    
+      [32079] (This is for people who'll find this post years after)
+~E
+
+~R7360 C 2026-01-08 R7359 4
+~B
+[32080] Does this work with older fingerprint readers (i.e., X220/X230)?
+~E
+
+~R7472 C = R7360 3
+~B
+[32471] Depends on the fingerprint and drivers. [32472] What Fingerprint reader do you have?
+~E
+
+~R7361 C 2023-02-26 R7358 1
+~B
+[32081] well, that's a no-go for me then, the X1C was Windows-free from the moment I rescued it from the e-waste bin at my office and peeled off the sticker on the bottom :)
+~E
+
+~R7362 C = R7361 2
+~B
+[32082] Set another M.2 SSD -> install windows and drivers -> enroll your fingers (it's keeps into TPM) -> put SSD with arch back.
+    
+      [32083] 0097 sensor shares many of 70th ThinkPads (T470x, T570, 25, etc), so I saw many guides at google.
+~E
+
+~R7363 C = ? 5
+~B
+[32084] On T470s and Lubuntu I set it up without a problem but it is not working consistently. [32085] Sometimes it works flawlessly, other times it does nothing and needs typing the password.
+~E
+
+~R7364 C = ? 6
+~B
+[32086] I'm using it on my T430, but it's hilariously unreliable and I just end up keying my password instead after authentication fails enough times.
+    
+      [32087] When it works, it works well, even for console applications (like sudo or systemctl)
+    
+      [32088] More recent hardware might work better.
+~E
+
+~R7365 C = ? 7
+~B
+[32089] ubuntu 22.10, x220, set it up in settings
+    
+      [32090] but it still requires password right after log in, and i stopped using it
+~E
+
+~R7366 C = R7365 6
+~B
+[32091] That's normal security practice; you'll see iOS and Android do the same thing.
+~E
+
+~R7367 C = R7366 7
+~B
+[32092] My android phone asks for passcode only every 72 hours, not every time I use fpr. [32093] What's the point to scan your finger AND enter the code every time for regular user?
+~E
+
+~R7474 C = R7367 6
+~B
+[32476] It shouldn't.  [32477] The password is used on initial login to decrypt data in the TPM (on a x86 PC, like your ThinkPad; on an iOS device this is called the "secure enclave", but it does the same thing).
+    
+      [32478] Your (hashed) fingerprint is stored in the TPM because the TPM a secure, safe place for sensitive data.  [32479] If your fingerprint could unlock the TPM, your fingerprint wouldn't have been stored securely in the first place, and someone could "read" it from memory and use it to all sorts of other things (get all your passwords, log into your computer, etc)
+    
+      [32480] The reason your phone or computer occasionally (usually after a time limit, or a few failed attempts, or a reboot) asks for your passcode is to make sure that you're still you, because there's no secure way to store your fingerprint on your computer--outside of the TPM--that someone couldn't read back.
+    
+      [32481] There's no really good real-world analogy for this to compare this to, but the general idea is that anything that could be "risky" for a hacker to have is never stored in memory the computer in an unencrypted form.  [32482] It's either in the TPM, or in your own head.
+    
+      [32483] You could allow a fingerprint to unlock the computer even from boot, but doing so seriously degrades the security of your system to the point where it's pretty much just security theatre.
+~E
+
+~R7368 C = R7365 8
+~B
+[32094] Same setup here, doesn't do that for me.
+~E
+
+~R7369 C 2024-08-28 ? 9
+~B
+[32095] I’ve been wondering why this feature is not enabled under Ubuntu or Fedora. [32096] I’m using a gen 6 thinkpad x1 and tho I’d like to enable the fingerprint reader, it seems instructions are all over the place. [32097] Any advice for someone like me who is running Fedora 40?
+~E
+
+~R7370 C 2024-11-03 R7369 10
+~B
+[32098] I also use Fedora 40 on an X13, and the fingerprint option is available
+~E
+
+~R7371 C 2025-01-14 ? 11
+~B
+[32099] Yes. [32100] Works perfectly. [32101] As everything else does on my yoga. [32102] See https://www.reddit.com/r/linuxhardware/comments/1hv36nt/yoga_7_2in1_14iml9_just_works_perfectly_with/
+    
+      [32103] UPDATE: I hope a yoga counts as a thinkpad here ;-)
+https://www.reddit.com/r/linuxhardware/comments/1hv36nt/yoga_7_2in1_14iml9_just_works_perfectly_with/
+~E
+
+~R7372 C 2025-12-15 ? 12
+~B
+[32104] Synaptics 06cb:0126 on a P16 Gen 2 works sometimes in Ubuntu Noble, but usually it says my fingerprint is not recognized. [32105] I have tried multiple times to re-enroll my print, which seems to make it work more often (though not consistently) for a few days, before it degrades. [32106] fwupdmgr says my firmware is up to date. [32107] I do not have a Windows installation to check whether the issue is hardware/firmware or software.
+~E
+
+~R7373 C 2023-02-26 ? 13
+~B
+[32108] I had mine on the T460p and the T480s working. [32109] I set them up, configured the fingers, used them for ten minutes, then disabled  them. [32110] No current linux DE incorporates the fingerprint reader well enough. [32111] IF anything, it breaks the workflow, having to move your hand off the keyboard everytime you type sudo. [32112] Very annoying.
+~E
+
+~R7374 C = R7373 1
+~B
+[32113] I don't care about using the FPR with sudo, I just want to be able to log in to my desktop after boot, without typing in the password in the morning.
+    
+      [32114] Did you have to use Windows to set them up, as the other replies instruct?
+~E
+
+~R7375 C = R7374 13
+~B
+[32115] The T460p yes. [32116] The T480s I don't remember needing it. [32117] But I dual boot all my systems anyway so if I had to as well, it wouldn't be too much trouble.
+~E
+
+~R7376 C = ? 14
+~B
+[32118] iirc it worked on fedora ootb
+~E
+
+~R7377 C 2024-02-20 ? 15
+~B
+[32119] I saw this driver on the Lenovo website as a recommendation: https://support.lenovo.com/us/en/downloads/ds560884-goodix-fingerprint-driver-for-linux-thinkpad-e14-gen-4-e15-gen-4
+https://support.lenovo.com/us/en/downloads/ds560884-goodix-fingerprint-driver-for-linux-thinkpad-e14-gen-4-e15-gen-4
+~E
+
+~T t3_1vsexuw R3260
+
+~R3260 P 2026-08-19 - 1
+~t [15784] Looking for Linux Laptop with Long Battery Life
+~B
+[15785] Hey y'all. [15786] I'm in the market for a new laptop and plan to run Fedora or Arch (or i guess whatever distro turns out to be most efficient). [15787] I was wondering if anyone has any recommendations for a modern laptop with good battery life. [15788] I found a post from ThePrimeAgen on Twitter claiming decent battery life on the new Dell XPS 14 with Omarchy, but he doesn't specify configuration or anything (plus i don't want to use Omarchy). [15789] I also looked at the Framework laptops but it seems like those are pushed out to Nov/Dec and I'd need something a little quicker (this is replacing a MB Pro).
+    
+      [15790] To give an idea of my use case, I'd basically just be watching videos and web browsing with a touch of logging in to FF14 sometimes for very basic tasks (crafting/chatting) and saving anything heavy for my desktop. [15791] Battery life is my big feature as I want to be able to carry it around the house and not be attached to the wall.
+    
+      [15792] I'd be very very appreciative of any recommendations. [15793] Thank you!
+~E
+
+~R3261 C = ? 2
+~B
+[15794] i got my gf the leonovo e14 grn 6 amd. [15795] it runs cachyos and she gets 7-10hrs battery for schoolwork.
+    
+      [15796] personally I got the 'better' t14 gen 6 amd but it lasts 3-5hrs in comparison.
+~E
+
+~R3262 C = R3261 3
+~B
+[15797] Phew, that's not much tbh - not a great selling argument for the oh so famous Lenovos 😢
+    
+      [15798] My 15 yr old Sony was able to do better than that
+~E
+
+~R3263 C = R3262 4
+~B
+[15799] Which mostly depends on battery size, CPU and screen type. [15800] I get 10-12 hours on a T14s Gen 3 AMD
+~E
+
+~R3264 C = ? 5
+~B
+[15801] Look for the latest or previous generation Intel Core Ultra 5 or 7 CPU.
+    
+      [15802] Series 3 Panther Lake (latest, 2026) Core Ultra 5: 322, 325, 332, 335 Core Ultra 7: 355, 365
+    
+      [15803] Series 2 Lunar Lake, V-suffix (2024) Core Ultra 5: 226V, 228V, 234V, 238V Core Ultra 7: 256V, 258V, 268V
+    
+      [15804] Series 2 Arrow Lake, U-suffix (2025) Core Ultra 5: 225U, 235U Core Ultra 7: 255U, 265U
+    
+      [15805] These are all pretty power efficient, series 3 is better of course.
+    
+      [15806] I had good experience with Asus ZenBooks on Linux, nice OLED screen, good battery and everything working.
+~E
+
+~R3265 C 2026-08-20 R3264 6
+~B
+[15807] Series 3 has severely nerfed iGPU vs lunar lake. [15808] 256V/258V is still on top for sure
+~E
+
+~R3266 C 2026-08-19 R3264 7
+~B
+[15809] I've had a less good experience with Asus ZenBook but due to the OLED screen I can work on code for >10h as long as most of the screen is black. [15810] This isn't relevant to the OP since they didn't mention that use case.
+~E
+
+~R3267 C = ? 3
+~B
+[15811] I have Dell DB14250, 14 inch laptop with Intel Core Ultra 9 288V, 32 GB memory and 1 TB SSD and i'm highly satisfied with it.
+    
+      [15812] Battery life on YouTube or browsing is more than 14 hrs.
+    
+      [15813] Running Tuxedo OS with KDE on Wayland.
+    
+      [15814] For short burst loads is faster than my Desktop Ryzen 7 5700X.
+~E
+
+~R3268 C 2026-08-20 R3267 8
+~B
+[15815] may i know which Tuxedo/kernel version is being used?TIA
+~E
+
+~R3269 C 2026-08-19 ? 9
+~B
+[15816] Check out framework and if it fits your budget
+~E
+
+~R3270 C = ? 10
+~B
+[15817] The Kubuntu Focus Ar GEN 1 is panther lake, and it easily lasts all day and is amazingly fast and light too. [15818] Yes, I work there, and have used one as a daily driver for over a month. [15819] The excellent battery life is liberating and the iGPU is powerful and efficient enough to game on battery.
+~E
+
+~R3271 C 2026-08-20 R3270 6
+~B
+[15820] Way too expensive
+~E
+
+~R3272 C 2026-08-19 ? 11
+~B
+[15821] I’m not sure, but maybe you can install Linux on a MacBook. [15822] The five year old models got a ARM CPU. [15823] And have a great battery life
+~E
+
+~R3273 C = ? 12
+~B
+[15824] I've heard the x9 15 [and x9 15p] has good battery life on linux. [15825] Just bought one so can't confirm until it gets here, but that could be an option for you.
+~E
+
+~R3274 C = ? 13
+~B
+[15826] I’ve been looking for the same thing and found the HP EliteBook X G1A. [15827] It has a huge 74.5 Wh battery. [15828] Since it’s a business laptop, the hardware should work great on Linux out of the box. [15829] The X series isn't Ubuntu-certified yet like the 600 or 800 series, but support should be solid.
+[15830] https://ubuntu.com/certified/laptops?q=elitebook+g1a&category=Laptop&limit=20
+~E
+
+~R3275 C = ? 14
+~B
+[15831] I’ve been super happy with my t14s gen 4 AMD (other than soldered RAM)
+~E
+
+~R3276 C = ? 15
+~B
+[15832] Has anyone tried the new XPS series with panther lake? [15833] I'd love the 16inch, but I couldn't find much info online.
+~E
+
+~R3277 C = ? 16
+~B
+[15834] My Macbook M1 runs Asahi Linux and gets 15-18hrs on battery.
+~E
+
+~R3278 C 2026-08-20 ? 17
+~B
+[15835] My core 2 Intel based lenovo laptop gets a good 8-9 hours.
+~E
+
+~R3279 C = ? 18
+~B
+[15836] system76 lemur pro I hear is very high battery life like 15 hours and I think they mean even on full brightness. [15837] But ask them.
+~E
+
+~R3280 C = ? 19
+~B
+[15838] d basically just be watching videos and web browsing
+    
+      [15839] mac air m4
+~E
+
+~R3281 C = R3280 20
+~B
+[15840] Sokka-Haiku by my-ka:
+    
+      [15841] D basically just
+    
+      [15842] Be watching videos and
+    
+      [15843] Web browsing mac air m4
+    
+      [15844] Remember that one time Sokka accidentally used an extra syllable in that Haiku Battle in Ba Sing Se? [15845] That was a Sokka Haiku and you just made one.
+[15846] https://www.reddit.com/r/SokkaHaikuBot/comments/15kyv9r/what_is_a_sokka_haiku/
+~E
+
+~R3282 C 2026-08-22 ? 21
+~B
+[15847] ¡Buen día! [15848] Tengo excelentes experiencias con Kali Linux en una Dell Inspiron y en una ASUS ZenBook con Nvidia, consultando y preguntando a Claude.ai Claude me ha auxiliado notablemente en la configuración, wireguard con VPN, backup del /home y respaldo completo con Timeshift que me han salvado varias veces.
+    
+      [15849] Tan satisfecha estoy que, como mis laptops tienen ya unos años, le he preguntado a Claude qué nueva notebook comprar. [15850] Y me ha contestado que sin lugar a dudas, Lenovo ThinkPad X1 Carbon, y dentro de esta serie, la Generación 12, 1Tb SSD y 32 Gb de RAM,  aunque va por la 14, ya que el Kernel de Linux y el software OpenSource tarda algunos meses o años en "madurar" para determinado hardware.
+    
+      [15851] También he comprado una dock station Lenovo según los consejos de Claude, para tenerla permanentemente enchufada a uno o dos monitores, y cuando le coloque la ThinkPad al conjunto, será mejor que una desktop, además de carga rápida para la notebook. [15852] Pregunta si quieres saber más.
+    
+      [15853] He puesto los manuales y varios videos en un cuaderno de NotebookLM, y le hago diversas preguntas. [15854] En fin, la IA marca un antes y un después en el uso de notebooks y desktops, así como de móviles y tablets.
+~E
+
+~R3283 C = ? 22
+~B
+[15855] Lenovo Thinkpad, I recommend the Ryzen chips. [15856] Pretty much anything you pick will give you great battery life. [15857] Just remember that battery life specs are crafted with the display turning off when not being actively used, and system going to sleep with 3 minutes of inactivity.
+~E
+
+~R3284 C 2026-08-24 ? 23
+~B
+[15858] If you have configuration options for the same model, choose IPS displays over OLED displays. [15859] Stick with the lowest resolution that you would still enjoy. [15860] Run it at 60 Hz rather than amping it up to 90 or 120 Hz even if the screen supports that.
+    
+      [15861] The image drawbacks drawbacks are real, but so are the power savings.
+~E
+
+~R3285 C 2026-08-19 ? 24
+~B
+[15862] I dont own a Tuxedo but I've heard their battery life is really good
+~E
+
+~T t3_1mnomj0 R3786
+
+~R3786 P 2025-08-11 - 1
+~t [17717] Should some laptops just not run Linux due to battery drain?
+~B
+[17718] Title pretty much says it all. [17719] I've got a Dell Precision 5530 that I want to get off of Windows. [17720] i7, 32GB of RAM, 1 M.2 drive, 1 SATA SSD, discrete Nvidia graphics. [17721] I've tried Linux Mint, Ubuntu, Ubuntu Mate, and Ubuntu Cinnamon, all basically suck where battery life is concerned. [17722] It never Suspends correctly, so it's constantly draining the battery. [17723] Lid closed, doesn't matter. [17724] Manually suspending through GUI, doesn't matter.
+    
+      [17725] I had 3 other laptops that I tested against, granted they're different models of Latitudes with no discrete GPU, so a very "loose" test. [17726] They're all varying ages, so varying battery lifespans, but the Precision totally sucks compared to them. [17727] Precision installed Ubuntu, charged to 100%, unplugged, lid shut, totally dead at 7:30 the next morning. [17728] Contrast that with the Latitudes, that have all been suspended since the same time (10:00AM last Wednesday), 1 died after 48 hours (but it's a decade old), 1 died over the weekend, and 1 of them, a Latitude 5580 still has 49% battery life left today, so it'll probably clear 10 days on Suspend.
+    
+      [17729] I thought I needed to temper my expectations of Linux battery life based on the Precision, but the Latitudes seem to be doing just fine. [17730] Thus the question...are there some laptops that you just shouldn't bother trying to run Linux on?
+    
+      [17731] Note: Not intending to cross-post, initially had this on r/linux, was advised to move it here.
+~E
+
+~R3787 C = ? 2
+~B
+[17732] It sounds like you need to look into GPU switching and sleep states for the Precision, since that's the one getting slammed.
+~E
+
+~R3788 C = R3787 1
+~B
+[17733] Getting ready to load Mint back on it, that's my preferred distro, only went with Ubuntu because it supposedly had some additional battery mgmt. [17734] baked in.  [17735] When I had Mint on it the first time, I was using the Intel GPU, theoretically Nvidia was not in use.  [17736] Sleep states didn't seem to matter and Mint forums had be digging into Slimbook, CPUfreqs, etc., trying to get something decent working.
+~E
+
+~R3789 C 2025-08-12 !t1_n89igjf 1
+~B
+[17737] Nvidia was what I was suspecting, as the other laptops I've played around with didn't have discrete graphics.  [17738] I never put the time into figuring out what was pulling the battery down, which I should, but seemed the Nvidia card was almost a foregone conclusion, so I went straight to how to resolve the computer not Suspending correctly.
+~E
+
+~R3790 C 2025-08-31 !t1_n89igjf 3
+~B
+[17739] I did have the same issue with my Razer Blade 14 because the GPU always drained the battery even when not using it. [17740] I used a program to disable the gpu but had to restart every time which was a bit annoying. [17741] Do you have to restart when doinh this?
+~E
+
+~R3791 C 2025-08-11 ? 4
+~B
+[17742] Have you tried switching to the internal intel gpu before suspending?
+~E
+
+~R3792 C 2025-08-12 R3791 1
+~B
+[17743] I'm new to switching GPUs in Linux, but in theory I was only using the Intel GPU after the initial setup.
+~E
+
+~R3793 C 2025-08-11 ? 5
+~B
+[17744] linux mint only tickles your battery :)
+~E
+
+~R3794 C = R3793 1
+~B
+[17745] 3 out of 4 laptops agree....problem is, I want the 4th to be my daily driver and Linux Mint dropped the atomic elbow on the Precision's battery.
+~E
+
+~R3795 C = ? 6
+~B
+[17746] I get better battery life with Linux than when I boot to windows?
+~E
+
+~R3796 C = R3795 7
+~B
+[17747] Just because this r/linuxquestions, doesn't mean you can't your sentences with a period.
+[17748] /r/linuxquestions/
+~E
+
+~R3797 C 2025-08-12 ? 8
+~B
+[17749] I have a 5520 with the same specs and a 97Whr 6cell battery running Cinnamon 22.1 that doesn't seem to have any problem (windows 11 run's a few hours longer but that's to be expected).  [17750] Do you know for sure you don't have a lame battery?
+~E
+
+~R3798 C = R3797 1
+~B
+[17751] It seemed fine on Win11, but I may have to check again. [17752] Glad to hear yours is working well,that give me some hope. [17753] Curious, how much do you think you can trust Mint's  battery capacity measurement?
+~E
+
+~R3799 C = R3798 8
+~B
+[17754] I use the BIOS battery health to monitor battery status. [17755] I haven't noticed mint being a complete fantasy (but dont really watch the os status).
+~E
+
+~R3913 C = R3799 1
+~B
+[18126] BIOS Battery Health says it's Excellent, so ruling out bad battery.
+~E
+
+~R3941 C 2025-08-31 !t1_nbn1f2d 3
+~B
+[18220] thats actually pretty sick, that might give the possibility to switch back to linux again! [18221] Do you mind sharing it?
+~E
+
