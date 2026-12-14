@@ -1,0 +1,300 @@
+{
+  "id": "P016",
+  "candidateBlobSha": "e1fe6ad34fb34db5c67da609bda54bcd2c698e56",
+  "sourceBlobSha": "0aa62c36f43bb6835d325c9885acd713e7a7e890",
+  "chunkCountRead": 4,
+  "targetsReviewed": 109,
+  "rowsReviewed": 32,
+  "exclusionsReviewed": 7,
+  "fullSourceRead": true,
+  "contextRecordsReviewed": 0,
+  "findings": [
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "targetIds": [
+        "R7205"
+      ],
+      "pointers": [
+        31400,
+        31401,
+        31402,
+        31403,
+        31404,
+        31405,
+        31406
+      ],
+      "explanation": "Longstanding search for standalone USB reader rather than integrated laptop models and German review provided USB ID only, not success report. This distinction matters to strength of purchase lead.",
+      "proposedRepair": "Benss UA002|OP sought external home-PC reader for years; German Amazon review gave04f3:0c26 only, subsequent research suggested support; received0c28 worked Ubuntu20.04|31400-31407"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 3,
+      "targetIds": [
+        "R7339"
+      ],
+      "pointers": [
+        32007,
+        32008
+      ],
+      "explanation": "Dependency mismatch abandonment retained, but pointer 32008 specifically contains planned wait for Ubuntu20.04.1 and is not cited. Repair attribution and pointer coverage.",
+      "proposedRepair": "Ubuntu compile|mismatched dependencies, abandoned, expects waiting for20.04.1 easier; no upgrade result|32007-32008"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 6,
+      "targetIds": [
+        "R7218"
+      ],
+      "pointers": [
+        31464,
+        31465,
+        31466,
+        31473,
+        31476,
+        31480,
+        31482,
+        31483,
+        31484,
+        31485,
+        31488,
+        31489
+      ],
+      "explanation": "Source investigation explicitly suspects either default driver or Ubuntu User code; hardcoded swipe settings are shown but no actual press test or proven causal link. Preserve missing core.c/hwdb leads and exact distinction between unsupported-device list and supported IDs.",
+      "proposedRepair": "04f3:0c28|Windows touch works, Linux swipe/verification poor; author suspects driver or Ubuntu Users scan-type; cited core.c and elan/elanspi settings plus fprint-list-udev-hwdb.c unsupported list, no confirmed fix|31464-31489"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 9,
+      "targetIds": [
+        "R7259",
+        "R7281",
+        "R7266"
+      ],
+      "pointers": [
+        31688,
+        31689,
+        31694,
+        31695,
+        31697,
+        31699,
+        31700,
+        31717,
+        31718,
+        31824,
+        31827,
+        31828,
+        31829,
+        31830,
+        31831,
+        31745,
+        31746,
+        31747
+      ],
+      "explanation": "Same ASIN referenced in a separate thread; two failed readers and ~1/50 successful logins are R7281's report, not proven same author as R7259. Negative Amazon reviews are R7266's third-party leads.",
+      "proposedRepair": "Eikon Mini|R7259 tested Arch x64 KDE/SDDM successful, exact ID08ff:2691; R7281 separately endorses same ASIN after two other readers failed incl nominal support ~1/50 logins; R7266 reports negative reviews of other devices|31688-31718,31824-31833,31745-31748"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 10,
+      "targetIds": [
+        "R7267",
+        "R7268"
+      ],
+      "pointers": [
+        31749,
+        31750,
+        31751,
+        31754,
+        31755,
+        31756,
+        31757
+      ],
+      "explanation": "R7268's older Upek Eikon model/USB ID not established as same Eikon Mini; avoid transferring exact model to that independent success.",
+      "proposedRepair": "Ubuntu20.04|R7267 recommended reader works but Win10 not recognized; R7268 separate >10y Upek Eikon of unspecified model/ID works after GNOME enrollment|31749-31757"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 12,
+      "targetIds": [
+        "R7350"
+      ],
+      "pointers": [
+        32041,
+        32042,
+        32043,
+        32044,
+        32045,
+        32046
+      ],
+      "explanation": "Source says no drivers needed after udev rules, but likely means no additional driver installation; existing kernel/software driver mechanism not established. Distro mapping unspecified as ledger notes.",
+      "proposedRepair": "UrU4500|udev rules only, no additional driver installation per commenter; Futronic FS80H works when software root, Ubuntu/OpenSuSE mapping unspecified; ThinkPad OOTB fprintd suspected|32041-32046"
+    },
+    {
+      "type": "contradiction loss",
+      "severity": "material",
+      "rowOrdinal": 13,
+      "targetIds": [
+        "R7292",
+        "R7291"
+      ],
+      "pointers": [
+        31861,
+        31862,
+        31863,
+        31865,
+        31866
+      ],
+      "explanation": "Commenter explicitly thinks most sensors work but has yet to see any work well. Ledger retains distro-independence claim and uncertainty but omits distinct support-versus-quality contrast.",
+      "proposedRepair": "USB reader shopping|R7291 distro allegedly irrelevant, model→chip disclosure absent; R7292 believes most work but none observed working well; contrast nominal support vs quality, no prevalence estimate|31861-31866"
+    },
+    {
+      "type": "false exclusion",
+      "severity": "material",
+      "rowOrdinal": null,
+      "targetIds": [
+        "R7284"
+      ],
+      "pointers": [
+        31845,
+        31846
+      ],
+      "explanation": "Excluded as generic request, but contains decision-relevant Linux kernel version threshold (5.4+) for useful reports and explicit supported-list usability complaint.",
+      "proposedRepair": "Buyer requirements Jan2022|requests known-working readers on Linux kernel5.4 or newer; fprint page insufficient to find compatible purchase|31845-31846"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 17,
+      "targetIds": [
+        "R7261"
+      ],
+      "pointers": [
+        31723,
+        31724,
+        31725,
+        31726,
+        31727,
+        31728,
+        31729,
+        31730,
+        31731,
+        31732,
+        31733,
+        31734
+      ],
+      "explanation": "Vendor model-to-ID information absent and reviews may identify USB IDs; row 13 has broad shopping problem but lacks R7261's specific workaround and explicit distinction support necessary not sufficient.",
+      "proposedRepair": "fprint Jan2021|check review-reported USB ID plus unofficial nonworking list; official listing can be wrong or quality too poor; missing libfprint support blocks use per author|31723-31734"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 18,
+      "targetIds": [
+        "R7340",
+        "R7343"
+      ],
+      "pointers": [
+        32009,
+        32010,
+        32011,
+        32012,
+        32017,
+        32018,
+        32019,
+        32020
+      ],
+      "explanation": "OP asks why support lags touchpads/webcams and whether bad luck; separate commenter suggests lower value in Linux vs Windows, removable HSM used instead, not solely small market.",
+      "proposedRepair": "Support demand|OP >10 laptops never working reader, asks bad luck vs low demand and comparison touchpads/webcams; R7343 perceives lower Linux value because removable authenticators used|32009-32012,32017-32020"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 21,
+      "targetIds": [
+        "R7378",
+        "R7381",
+        "R7382",
+        "R7383"
+      ],
+      "pointers": [
+        32120,
+        32121,
+        32132,
+        32133,
+        32134,
+        32135,
+        32136,
+        32137,
+        32138,
+        32139
+      ],
+      "explanation": "Reliability and security requested explicitly; workflow interruption is R7381's criticism, while R7382 clarifies regular sudo stays unchanged. Source request unanswered except Windows-only example.",
+      "proposedRepair": "Ubuntu buyer|reliable secure USB reader; R7381 says biometric sudo disrupts workflow, R7382 wants password-manager only and regular sudo; Linux-specific setup asked, no tested method|32120-32121,32132-32139"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 31,
+      "targetIds": [
+        "R7556",
+        "R7559",
+        "R7593"
+      ],
+      "pointers": [
+        32703,
+        32704,
+        32705,
+        32706,
+        32707,
+        32708,
+        32714,
+        32715,
+        32821
+      ],
+      "explanation": "Pointer32715 supplies distro and laptop model to AI suggestion but is not cited. Candidate captures broad idea; preserve unresolved universal driver question and avoid endorsing command blindly.",
+      "proposedRepair": "X1 Carbon5 PopOS|external driver methods untested, asks whether universal across older ThinkPads; AI terminal command suggestion conditioned on distro+model, OP distrusts|32703-32708,32714-32715,32821"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 32,
+      "targetIds": [
+        "R7143",
+        "R7144",
+        "R7146",
+        "R7147",
+        "R7148"
+      ],
+      "pointers": [
+        31177,
+        31178,
+        31179,
+        31180,
+        31181,
+        31182,
+        31183,
+        31184,
+        31185,
+        31186
+      ],
+      "explanation": "R7144 does not identify their laptop or distro, so cannot establish X1 Nano success. Ledger row heading merges generic fprint report with Gen1 support inferred from ArchWiki. Preserve OP's portability tradeoff, no Fedora test.",
+      "proposedRepair": "X1 Nano Gen1 i7/16GB|secondhand, Fedora Workstation planned; ArchWiki Gen1 support suggested, no Fedora outcome; separate R7144 reports fprint login/sudo and edits without model/distro; OP values thin/light despite possible overpay, browsing/emulation/Hearthstone unanswered|31177-31186,31680"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Independent single-model comparison of complete text; no adjudicated atomic gold set or exact recall/precision.",
+    "All seven exclusions examined: R7265 and R7345/R7380 thanks only; R7352/R7353 contribution dispute without new device evidence; R7125 bot accusation; R7284 contains useful kernel version condition and is false exclusion.",
+    "No indexed media dependency; external product links, code, documentation and support lists not fetched; retain dated attributed compatibility claims and conflicting reports.",
+    "Biometric security discussion retained only at high level; no operational bypass instructions. Row ordinals 1-based excluding headings/UNLINKED. No production acceptance."
+  ],
+  "elapsedMs": 81251,
+  "origin": "A01"
+}
