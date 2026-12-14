@@ -1,0 +1,280 @@
+{
+  "sourceCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "sourcePath": "source-pack/batches/topic-013.txt",
+  "threads": [
+    "R5952",
+    "R6064"
+  ],
+  "ledger": "45 selected entries from pilot-03 retrieval reused with manually selected ranks for adjacent audio threads; not a fresh retrieval, not global novelty",
+  "method": "one assistant directly extracted semantic deltas against limited ledger; no separate exhaustive extraction generated; prior context exposed",
+  "updates": [
+    {
+      "op": "QUALIFY",
+      "claim": "Înlocuirea Cubase depinde de tipul de workflow. Un utilizator care a încercat mai multe DAW-uri preferă Bitwig pentru modulare, DSP și lucru neliniar; percepe Ardour ca accesibil, cu comping și Lua, dar MIDI și DSP intern mai slabe; Mixbus pentru interfața apropiată de Pro Tools și DSP; critică interfața/rutarea și comping-ul Reaper. Altul preferă Ardour/Reaper ca alternative apropiate de Cubase. Sunt evaluări subiective, nu paritate funcțională demonstrată.",
+      "e": [
+        25969,
+        25971,
+        25972,
+        25973,
+        25974,
+        26007,
+        26008,
+        26009,
+        26448,
+        26449,
+        26455,
+        26456
+      ],
+      "base": [
+        "topic-003:2",
+        "topic-002:50",
+        "topic-002:37"
+      ]
+    },
+    {
+      "op": "ADD",
+      "claim": "Un migrant pe CachyOS raportează că FL Studio pornea prin Wine, dar pluginurile native FL se prăbușeau frecvent la încărcare (estimarea lui: 70%); pluginurile terțe prin Yabridge/Carla aveau compatibilitate variabilă. A trecut la Bitwig. Procentul nu este un benchmark și nu se generalizează la alte versiuni.",
+      "e": [
+        25986,
+        25987,
+        25988,
+        25989,
+        25990
+      ],
+      "base": [
+        "topic-002:61",
+        "topic-002:19"
+      ]
+    },
+    {
+      "op": "QUALIFY",
+      "claim": "Compatibilitatea DRM trebuie testată pe fiecare plugin. Un respondent avertizează asupra iLok; altul raportează NI Komplete și Cableguys ShaperBox funcționale prin Yabridge, dar suspectează incompatibilitate pentru unele produse iZotope. Nu este demonstrație că toate produsele iLok/iZotope eșuează.",
+      "e": [
+        25978,
+        25979,
+        26461,
+        26462,
+        26463,
+        26464
+      ],
+      "base": [
+        "topic-002:50",
+        "topic-003:2",
+        "topic-002:62"
+      ]
+    },
+    {
+      "op": "ADD",
+      "claim": "Un utilizator recomandă combinarea unui tracker Renoise multiplatformă cu un DAW liniar; HackeyTrackey pentru Reaper și SunVox ca tracker/synth modular sunt alte opțiuni sugerate. Relevante pentru migranți cu workflow tracker; nu există test comparativ aici.",
+      "e": [
+        25970,
+        25975,
+        26436,
+        26437,
+        26438,
+        26439,
+        26440,
+        26441,
+        26442,
+        26443
+      ],
+      "base": [
+        "topic-002:50"
+      ]
+    },
+    {
+      "op": "QUALIFY",
+      "claim": "Reaper poate fi preferat pentru film/jocuri față de Bitwig, în opinia unui comentator; Playtime adaugă workflow neliniar de tip Live/Bitwig, iar o extensie poate adăuga înregistrare retroactivă. Aceasta contrazice ideea că Reaper nu are opțiuni neliniare; funcțiile nu au fost testate aici.",
+      "e": [
+        25974,
+        26450,
+        26451,
+        26452,
+        26453
+      ],
+      "base": [
+        "topic-003:2",
+        "topic-002:50"
+      ]
+    },
+    {
+      "op": "COUNTEREXAMPLE",
+      "claim": "Un utilizator declară că a lucrat ani de zile cu LMMS și VST fără probleme, contrar opiniei că LMMS este doar un proiect hobby; configurația și complexitatea proiectelor nu sunt precizate.",
+      "e": [
+        25976,
+        25977,
+        26025,
+        26468,
+        26469
+      ],
+      "base": [
+        "topic-002:50"
+      ]
+    },
+    {
+      "op": "ADD",
+      "claim": "Un utilizator FL Studio raportează că instalarea Lutris a eșuat, dar instalarea manuală a pachetelor Wine a permis pornirea prin `winedbg --command cont FL64.exe`; lansarea directă cu Wine îngheța la startup. Workaround istoric, versiuni necunoscute, fără garanție pentru versiunile actuale.",
+      "e": [
+        26473,
+        26474,
+        26475,
+        26476
+      ],
+      "base": [
+        "topic-002:61",
+        "topic-002:19"
+      ]
+    },
+    {
+      "op": "QUALIFY",
+      "claim": "Pentru instalarea unui ecosistem audio, un utilizator indică grupul pro-audio pe Arch, @audio pe Fedora (nume aproximativ) și ubuntu-studio-installer pentru distribuții Ubuntu-based; pot reduce configurarea inițială. Sugestii, nume și disponibilitate de verificat.",
+      "e": [
+        26485,
+        26486,
+        26487
+      ],
+      "base": [
+        "topic-002:50",
+        "topic-002:43"
+      ]
+    },
+    {
+      "op": "LEAD",
+      "claim": "Rularea versiunii Windows a Reaper în Wine este descrisă de un comentator ca o configurație suportată; necesită verificarea documentației oficiale înainte de recomandare.",
+      "e": [
+        26019,
+        26020
+      ],
+      "base": [
+        "topic-002:61",
+        "topic-002:47"
+      ]
+    }
+  ],
+  "corroborations": [
+    {
+      "e": [
+        25961,
+        25962,
+        25963,
+        25964,
+        25965,
+        25966,
+        25967,
+        25968
+      ],
+      "base": [
+        "topic-002:62"
+      ],
+      "note": "Investiția în Cubase blochează migrarea; intenție, fără test."
+    },
+    {
+      "e": [
+        25980,
+        25981,
+        25982,
+        25983,
+        25984,
+        26002,
+        26003,
+        26004,
+        26005,
+        26010,
+        26011,
+        26012,
+        26013,
+        26014,
+        26015,
+        26016,
+        26017,
+        26018
+      ],
+      "base": [
+        "topic-002:50",
+        "topic-002:53",
+        "topic-002:10"
+      ],
+      "note": "Native formats, testare multiplatformă, alternative funcționale și USB class compliant deja acoperite; procentul 90% nu e susținut. Linkurile rămân în sursă."
+    },
+    {
+      "e": [
+        25993,
+        25994
+      ],
+      "base": [
+        "topic-002:30",
+        "topic-002:23"
+      ],
+      "note": "Preferință pentru licență perpetuă; afirmația despre Logic rental nu este verificată."
+    },
+    {
+      "e": [
+        26026,
+        26027,
+        26028
+      ],
+      "base": [
+        "topic-002:42",
+        "topic-002:47"
+      ],
+      "note": "Dezvoltator Linux audio de 15 ani a trecut la Windows; motiv concret nespecificat; expertiza nu garantează preferința Linux."
+    },
+    {
+      "e": [
+        26459,
+        26460,
+        26466,
+        26467,
+        26480,
+        26481,
+        26482,
+        26483,
+        26484,
+        26490,
+        26491,
+        26492,
+        26493
+      ],
+      "base": [
+        "topic-002:47",
+        "topic-002:54",
+        "topic-002:39"
+      ],
+      "note": "Revenire pentru Ableton/pluginuri, Reaper/Ardour apreciate, opinie despre LMMS ca apropiat UI de FL, alt utilizator OSX→Linux cu Bitwig/JACK/Yabridge și toate pluginurile proprii funcționale."
+    }
+  ],
+  "ignored": {
+    "R5954": "mulțumire",
+    "R5956": "mulțumire",
+    "R5958": "link Ardour și recomandare generică, fără rezultat",
+    "R6155": "reacție",
+    "R5959": "generalizare ASIO/drivere, fără configurație sau rezultat nou",
+    "R5960": "preferință generică fără detalii",
+    "R5963": "link Ubuntu Studio deja cunoscut",
+    "R5964": "Reaper recomandare duplicată",
+    "R6064": "întrebare fără rezultat",
+    "R6066": "mulțumire",
+    "R6067": "Bitwig deja acoperit",
+    "R6068": "acord",
+    "R6072": "Ardour deja acoperit",
+    "R6075": "întrebare fără răspuns",
+    "R6077": "întrebare",
+    "R6078": "comunitate generică",
+    "R6080": "GeekosDAW deja acoperit",
+    "R6082": "LMMS deja acoperit",
+    "R6083": "fork Audacity, motiv vag, pistă neesențială",
+    "R6085": "întrebare fără rezultat"
+  },
+  "validation": {
+    "records": 38,
+    "invalidPointers": [],
+    "unaccountedRecords": []
+  },
+  "timing": {
+    "startMs": 1797247597550,
+    "extractionReadyMs": 1797247666052,
+    "validationReadyMs": 1797247666586,
+    "elapsedThroughValidationMs": 69036,
+    "scope": "wall time from previous fetch start to validation, includes model reasoning, tool overhead and any orchestration delay; not isolated inference or representative corpus estimate"
+  }
+}
