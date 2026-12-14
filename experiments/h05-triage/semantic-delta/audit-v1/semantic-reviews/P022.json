@@ -1,0 +1,185 @@
+{
+  "id": "P022",
+  "candidateBlobSha": "2e9347307d550de4398553883f93270b0018562f",
+  "sourceBlobSha": "a098eca86191af5d9b1c416e67fc4d3cf7eed4de",
+  "chunkCountRead": 4,
+  "targetsReviewed": 69,
+  "rowsReviewed": 22,
+  "exclusionsReviewed": 2,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "classification": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 3,
+      "pointers": [
+        16431,
+        16432
+      ],
+      "targetIds": [
+        "R3440"
+      ],
+      "explanation": "NVMe autosuspend_delay_ms is explicitly unavailable, not zero or 'no delay'; missing attribute does not establish a timing setting.",
+      "proposedRepair": "Spectre NVMe HBRPEKNX0202AH HPS3|runtime PM control auto, autosuspend_delay_ms unavailable|AC log, no suspend measurement|16431-16432"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 4,
+      "pointers": [
+        16414,
+        16439
+      ],
+      "targetIds": [
+        "R3440"
+      ],
+      "explanation": "SOUND_POWER_SAVE_CONTROLLER=Y is a shared configured value, not specifically battery-only. Observed AC runtime controller=N and power_save=0.",
+      "proposedRepair": "Spectre audio|TLP config power_save AC0/BAT1, controller=Y; actual AC log power_save0/controllerN|configuration vs observation|16414,16439"
+    },
+    {
+      "classification": "material omission",
+      "severity": "material",
+      "rowOrdinal": 4,
+      "pointers": [
+        16414
+      ],
+      "targetIds": [
+        "R3440"
+      ],
+      "explanation": "Sleep troubleshooting context omits WOL_DISABLE=Y, persistent default0, USB autosuspend disable-on-shutdown0 and device state restore0. These are recorded settings, not proof of suspend behavior; preserve reproducibility without inferring cause.",
+      "proposedRepair": "Spectre TLP1.3.1|WOL_DISABLE=Y, persistent default0, USB autosuspend disable-on-shutdown0, restore device state/startup0 and thresholds on BAT0|configured values, no demonstrated cause|16414"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 1,
+      "pointers": [
+        16409,
+        16452
+      ],
+      "targetIds": [
+        "R3440",
+        "R3441"
+      ],
+      "explanation": "OP wording 'shutting the laptop' does not explicitly identify lid close or shutdown; title is suspend, ledger chooses lid without qualification. Follow-up says wait to see whether proposed fix helped, unresolved.",
+      "proposedRepair": "Spectre|manual suspend or 'shutting the laptop' leads to empty battery after ~1h+ unless plugged; mem_sleep still s2idle, fix outcome pending|exact shutdown/lid semantics unspecified|16409,16452"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 11,
+      "pointers": [
+        16997,
+        16998,
+        16999,
+        17000
+      ],
+      "targetIds": [
+        "R3584"
+      ],
+      "explanation": "Driver accepted numbers 'like 40,60,80' is illustrative, not an exhaustive supported set. Start70/end80 and plugged behavior retained.",
+      "proposedRepair": "Threshold user|cap80/start70; driver only accepts certain discrete values, examples40/60/80; no drain while plugged per user|device-specific|16997-17000"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 12,
+      "pointers": [
+        16651,
+        16652,
+        16653,
+        16654
+      ],
+      "targetIds": [
+        "R3502"
+      ],
+      "explanation": "Replacement price was an AliExpress listing found via service manual part number, not necessarily OEM replacement; actual purchase not reported.",
+      "proposedRepair": "ProBook|UEFI cap recommended for prolonged AC; user stopped bothering after finding ~€30 AliExpress replacement by service-manual part number|quoted listing, not tested battery|16651-16654"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 17,
+      "pointers": [
+        15678,
+        15679,
+        15680,
+        15681,
+        15682,
+        15683,
+        15721,
+        15722,
+        15723
+      ],
+      "targetIds": [
+        "R3240",
+        "R3245"
+      ],
+      "explanation": "Contrast changes to Dracula/Alacritty/Vim/web themes were considered for future dimming, not demonstrated script implementation. Hinting added but efficacy untested.",
+      "proposedRepair": "Battery script|font hinting disabled but savings untested; contrast increase for Alacritty/Vim/sites via Stylus contemplated to dim LCD further, not reported implemented|plan vs tested actions|15678-15683,15721-15723"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 19,
+      "pointers": [
+        15724,
+        15725,
+        15726,
+        15727,
+        15728,
+        15746,
+        15747,
+        15748,
+        15749,
+        15750
+      ],
+      "targetIds": [
+        "R3246",
+        "R3249",
+        "R3250"
+      ],
+      "explanation": "RT proposal claims higher CPU but shorter active time; original wording says 'increases battery usage' and is ambiguous, not measured battery improvement. OP prefers simple changes; counterargument says same total work.",
+      "proposedRepair": "Preemptible/RT kernel|speaker claims shorter active CPU time despite more CPU, wording about battery ambiguous; reports fluid desktop3y, no runtime benchmark; OP reluctant, scheduler objection|disputed|15724-15728,15746-15750"
+    },
+    {
+      "classification": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 7,
+      "pointers": [
+        17499,
+        17500
+      ],
+      "targetIds": [
+        "R3733"
+      ],
+      "explanation": "Indexed Plasma6.1 screenshot exact link retained; device support is text-reported only, image unread.",
+      "proposedRepair": "Plasma6.1 charge limit|reported supported-device setting; indexed screenshot retained, review pending|text only|17499-17500"
+    },
+    {
+      "classification": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": 21,
+      "pointers": [
+        17618,
+        17620,
+        17636,
+        17637
+      ],
+      "targetIds": [
+        "R3759"
+      ],
+      "explanation": "Source mentions Windows HWInfo/G-helper and Fedora TLP screenshots without asset URLs in frozen text. Ledger marks not inspected; exact images cannot be verified from pack.",
+      "proposedRepair": "G16|Windows and Fedora power screenshots mentioned but assets absent from frozen text; preserve reported numeric values as text, not image-confirmed|media retrieval outstanding|17618,17620,17636-17637"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Both exclusions independently examined: acknowledgment and non-owner statement do not add material findings.",
+    "Indexed screenshot retained; G16 screenshots mentioned without URLs; no external media or documents inspected.",
+    "No independently adjudicated atomic gold set; no exact precision/recall claim.",
+    "Row ordinals 1-based; frozen part-03 hashes and all chunk lengths matched."
+  ],
+  "elapsedMs": 74930,
+  "origin": "A02 independent semantic audit"
+}
