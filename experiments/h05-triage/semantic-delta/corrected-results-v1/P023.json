@@ -1,0 +1,545 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P023",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "988387950bddb9c0e182496f15de5a29743d04e9",
+  "sourceBlobSha": "59fe3c26e3d8eba0a9e0b76b3fdfa5f18eb2d75a",
+  "auditBlobSha": "8c8b09e6a7bde7b075a9bd9cdf48090fb860dbc8",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R3661",
+    "R3662",
+    "R3663",
+    "R3664",
+    "R3665",
+    "R3666",
+    "R3667",
+    "R3668",
+    "R3669",
+    "R3670",
+    "R3671",
+    "R3672",
+    "R3673",
+    "R3674",
+    "R3675",
+    "R3676",
+    "R3677",
+    "R3411",
+    "R3412",
+    "R3413",
+    "R3414",
+    "R3415",
+    "R3416",
+    "R3417",
+    "R3418",
+    "R3419",
+    "R3420",
+    "R3421",
+    "R3422",
+    "R3707",
+    "R3708",
+    "R3709",
+    "R3710",
+    "R3711",
+    "R3712",
+    "R3713",
+    "R3714",
+    "R3715",
+    "R3716",
+    "R3717",
+    "R3718",
+    "R3719",
+    "R3720",
+    "R3721",
+    "R3722",
+    "R3723",
+    "R3724",
+    "R3764",
+    "R3765",
+    "R3766",
+    "R3767",
+    "R3768",
+    "R3769",
+    "R3770",
+    "R3771",
+    "R3772",
+    "R3773",
+    "R3774",
+    "R3775",
+    "R3776",
+    "R3777",
+    "R3778",
+    "R3779",
+    "R3780",
+    "R3781",
+    "R3782",
+    "R3783",
+    "R3784",
+    "R3785",
+    "R3585",
+    "R3586",
+    "R3587",
+    "R3588",
+    "R3589",
+    "R3590",
+    "R3591",
+    "R3592",
+    "R3593",
+    "R3594",
+    "R3595",
+    "R3596",
+    "R3597",
+    "R3598",
+    "R3599",
+    "R3600",
+    "R3601",
+    "R3744",
+    "R3745",
+    "R3602",
+    "R3603",
+    "R3736",
+    "R3876",
+    "R3877",
+    "R3878",
+    "R3879",
+    "R3880",
+    "R3881",
+    "R3882",
+    "R3883",
+    "R3884",
+    "R3885",
+    "R3886",
+    "R3786",
+    "R3787",
+    "R3788",
+    "R3789",
+    "R3790",
+    "R3791",
+    "R3792",
+    "R3793",
+    "R3794",
+    "R3795",
+    "R3796",
+    "R3797",
+    "R3798",
+    "R3799",
+    "R3913",
+    "R3941",
+    "R3737",
+    "R3738",
+    "R3739",
+    "R3740",
+    "R3741",
+    "R3742",
+    "R3743",
+    "R7582",
+    "R7583",
+    "R7584"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 45,
+    "uniqueEvidence": 457,
+    "coveredTargets": 117,
+    "excludedTargets": 11,
+    "totalTargets": 128,
+    "contextCount": 0
+  },
+  "ledger": "# Battery comparison 2026\nGeneral|Aug2026 OP 2–3h Windows considering Linux; battery life hardware/CPU type/load, background processes, vendor drivers/firmware, power profiles, distro/Windows optimization dependent; compatible Linux can use power-saving features plus lower resource load, unsupported I/O/CPU idle states can reverse gains; Windows vendor tuning often better, recent hardware generally worse on Linux claimed, older hardware/ThinkPad exceptions; check Windows background apps before switching, 2–3h considered poor unless intensive tasks; platform advocacy bias|OP and conflicting community claims, no prevalence estimate|17236-17243,17263-17264,17270,17277-17279,17288-17290,17298-17306\nBattery health/workflow|Old battery degradation not remedied by OS; Windows admin powercfg /batteryreport, check health; one switch with already dead battery; Linux workflow compatibility matters, home user plugs in whenever seated and never runs out|advice/reports|17246-17251,17279-17287\nMachine tiers|High-end vendor Windows OOTB well tuned, reinstall Windows may slightly worsen, Linux similar until tuning then ~5% gain estimated; midgrade +10–15%, low-end potential larger gain (source wording ambiguous, not measured), poorly tuned HP office machine example|individual estimates, not measured population|17243,17252-17257\nChromebook|HP Chromebook11 Gen8EE ChromeOS~13h vs Void16–20h with proper sleep and >95% CLI, varies BT/WiFi; different Chromebook Lubuntu→NixOS surprisingly longer, trial and error required per reporter|individual reports, different machines, workloads not matched|17258-17260,17272-17274\nOther experiences|OLED trueblack Linux doubled; separate unmeasured less charging, moderate-load noticeable gain, separate ~3→6h with power saver|reports, configurations unspecified except OLED|17244-17245,17261-17262,17271,17275-17278\nCPU/distro tuning|Linux initially slightly worse, Windows adaptive CPU frequency/HDD power hypothesized; lightweight DE and CPU cap trade lag for endurance (30min concern), Debian12→13 improved newer kernel suspected; TLP/brightness/HDD→SSD/updates suggested|one report and advice|17265-17269\nSurface Go2|8GB Win11 progressively worse after years, battery saver2–3h; wiped to Debian-based Q4OS7–9h, idle startup RAM up to6GB vs2.5GB, less sluggish, no built-in telemetry/AI claimed|individual report, not controlled workload comparison|17291-17297\n# HP OMEN and power tuning 2023\nHP OMEN16|Ryzen7 6800H 16GB AMD iGPU+RTX3060 laptop512GB SSD, EndeavourOS DE45.0 (GNOME per later text), Wayland6.5.9-zen2-1-zen proprietary NVIDIA EnvyControl hybrid; Win6.5–7h→Linux2h→~10h after combined tweaks|OP NVIDIA-targeted guide claimed broader applicability; no isolated effects/workload control|16217-16241\nGPU|dGPU power hog for routine work; Mint Driver Manager recommended proprietary driver/reboot/tray hybrid; other distros install proprietary driver https://linuxconfig.org/installing-nvidia-drivers-all-major-linux-distributions ; EnvyControl https://github.com/bayasdev/envycontrol and sudo envycontrol -S hybrid, offload to iGPU/disable dGPU when unnecessary; OP hybrid better than integrated, NVIDIA driver issue suspected, added hours claimed|OP advice/report|16243-16256\nCPU/power tools|PPD or TLP and Laptop Mode Tools; OP PPD better and GNOME integration, LMT minor extra saving e.g. Ethernet off on battery; reboot; PPD guide https://linuxconfig.org/how-to-manage-power-profiles-over-d-bus-with-power-profiles-daemon-on-linux ; LMT install guide not supplied|OP advice, tool effects not isolated|16257-16266\nWayland/display|X.org power drain claimed; GNOME Wayland significant improvement proposed, KDE Wayland stability criticized as of2023; GNOME non-Windows-like UI, can install multiple DEs without switching distro via package manager/remove later; lower brightness,144/165→60Hz less smooth, disable unused BT; Timeshift backup before tweaks and learn CLI restore|OP advice, instability possible|16242,16267-16281,16285-16286\nPopOS|No tuning better battery, System76 OOTB config hypothesized; Windows fan always audible, ramps at brief load spikes opening apps vs Linux temperature-based ramp, fixed for commenter; PopOS NVIDIA compatibility praised|reports/opinion|16288-16292\nHP Envy17|Debian recent laptop difficult setup, NVIDIA drivers and Steam games eventually working; EnvyControl considered not yet tested, unrelated to HP Envy branding, NV power control name|separate commenter and reply|16293-16301\nKernel/ACPI leads|Manjaro ACPI arguments https://forum.manjaro.org/t/how-to-choose-the-proper-acpi-kernel-argument/1405 and power saving https://forum.manjaro.org/t/howto-power-savings-setup-2021-01-25/1394 ; Arch https://wiki.archlinux.org/title/kernel_parameters ; kernel6.4 https://www.kernel.org/doc/html/v6.4/admin-guide/kernel-parameters.html# and https://www.kernel.org/doc/html/v6.4/admin-guide/pm/index.html#|links only, not evaluated|16302-16306\nTLP+auto-cpufreq|One user Windows4–6h→Linux8–10h continuous with TLP then auto-cpufreq largely defaults; another auto-cpufreq only max2h, asks which TLP settings to disable for parallel use, unresolved|reports, no proof conflict-free|16307-16311\nXPS13|Quoted Arch comment uses powertop --auto-tune at startup+thermald service rather than TLP/LMT, battery parity Windows; modern Intel automatic frequency scaling sufficient; https://www.reddit.com/r/archlinux/comments/u4fldv/comment/i4vk3sx/ ; reply TLP/LMT overlapping, TLP easier than LMT and auto-cpufreq with sensible defaults; auto-cpufreq couldn't configure as desired, thermald Intel thermal performance adjustment and sustained load/gaming utility conjectured (untested)|quoted report/other opinion|16322-16330,16332-16333\n# Dell G15 hybrid graphics 2022\nDell G15 5155|OP lists Ryzen5 5800H+RTX3060 Win11 2h all saving tricks, occasional gaming/university notes target4h; built-in tracker attributes41% to Windows; other owners reportedly8h vs <=3h; OP RTX disabled and Task Manager unused; one disputed classroom outlet, existing large power strip but only five nearby tables, so plug-in workaround insufficient|OP, battery variation unexplained, model/CPU as written|17401-17407,17422-17426,17430-17431,17442,17443,17444\nHybrid/dGPU|BIOS hybrid graphics check, always-on NVIDIA suspected, doubling projected; system-level disable rather than BIOS allegedly blocks driver sleep communication on Linux20W vs<1W, Windows applicability uncertain; turn off GPU when unused may double|advice/claims, no measurement on OP|17427-17429,17432-17435,17441\nNVIDIA drivers|2022 proprietary more efficient than open drivers claimed; one good performance and separate Arch normal desktop fine, gaming caveat; Windows Optimus drivers alleged better on dGPU devices despite lower Linux resource use; performance-oriented gaming laptop, 2h still suspected abnormal; HWMonitor/diagnose drain,60Hz on battery|dated claims/advice|17413-17421\nLive USB/Optimus|Switchable graphics criticized; newer GPU may fare better than GTX1000 and older; try live USB e.g. Zorin then prime-select hybrid/restart/auto-cpufreq; GTX1060 owner Linux slightly worse than Win10, idle GPU3–4W, newer GPU~1W best estimate; optimus-manager easier disable and Tuxedo Control Centre compatible laptop easier CPU throttle, Windows likely possible and manufacturer Windows tools/Wine uncertain; TLP or ~3h Linux suggested|reports/advice, no OP resolution|17436,17445-17452\nThermals|Windows hot fans always on4h→Linux10h; separate Ubuntu/Win11 dual boot Ubuntu silent hours vs Win11 loud|independent reports, unspecified hardware|17437-17440\n# Battery comparison 2020\nHardware suitability|OP battery concern; Windows generally better, vendor optimization; firmware Linux support helps; Dell/Lenovo no NVIDIA or post2018 NVIDIA parity claimed, System76/Tuxedo Linux-optimized may win; shared parts of officially supported designs improve Linux support; business ThinkPads/Dell XPS preferred over generic retail/gaming laptops (generic Windows driver reliance, business designs expected to serve diverse professional software environments, gaming worse claimed); HP question and respondent uncertain|community opinions, not guarantees|17656-17658,17661-17663,17665-17666,17674,17684-17689\nCompatibility guides|Ubuntu certified desktop https://certification.ubuntu.com/desktop and Debian hardware https://wiki.debian.org/Hardware for PopOS; TLP https://linrunner.de/tlp/ , PowerTOP/LMT; ArchWiki https://wiki.archlinux.org/index.php/Power_management ; TLP oldest/most used claimed|advice, links unreviewed|17667-17673\nContrasting reports|HP-thread respondent PopOS2.5x better; other Pop community bias and Linux5–50% worse estimate; ASUS improved, separate no difference, temperature matters; Dell with factory Ubuntu now PopOS agrees with missing parent on fan, exact behavior unknown, Windows battery better; IdeaPad S54014in~5h proper settings; Windows superior but Linux improved since kernel5.0 claimed, separate Windows better; another 2.5x better using battery saver at start|individual reports/opinions, missing workloads|17664,17675-17678,17690-17706,17715-17716\nXPS13 PopOS|TLP+PowerTOP following https://support.system76.com/articles/battery/ , Windows parity or better especially Docker, Windows virtualization layer more RAM/battery hypothesized|report|17679-17683\nASUS TUF505DY|Linux6h vs Windows4h30, extensive tuning heavily harms performance|report|17712-17714\nMacBook|Unidentified laptop more powerful than MacBook Pro claimed (missing parent); MacBook endurance praised, ARM improvement alleged|opinion, no matched comparison|17707-17710\n# Ubuntu power optimization 2022\nGuide|Ubuntu PowerTOP pre/post discharge W idle/load, optimize PowerTOP plus TLP/TLP RDW and Slimbook Battery; 25% reduction idle terminal only,56% reduction heavy everyday load typical personal maximum (GIMP, many Docker containers, IDE, many intensive browser pages);8+h, one workday9h; idle3.14W terminal; asks Toshiba user for comparative PowerTOP wattage, monitor power, https://arcadian.cloud/linux/2022/10/06/optimizing-ubuntu-battery-life/ |OP report/guide, heavy load baseline vs tuned not idle vs load; linked screenshots/full methodology unreviewed|17001-17018,17027-17031,17035-17039,17050-17052\nPower vs energy|56% lower watts may reflect CPU throttle,70% longer execution conjectured; same workload and completion time required, governor changes affect performance too|critique, 70% hypothetical not measurement|17032-17034\nArch regression|Following guide10W→5W but crashes on suspend resume; disabling TLP did not fix, PowerTOP settings suspected; OP asks journalctl logs, warning if resolved|report, no confirmed cause/fix|17019-17026\nOther/threshold|cpupower 2.5→6h; Windows migrants may require >=5h; decade Linux user says fresh popular distros consume more than Windows, Arch/Gentoo exceptions asserted by commenter, not population evidence|report/opinions|17040,17044-17046,17055-17057\nCounterexamples|Toshiba8y factory Win7 now Win10~2h vs Mint0.5h; separate Fedora~2days claimed, battery size/watts/load unknown and under-load claim challenged; T480 larger battery than T480s per OP, after tuning/travel regrets smaller model|reports and dispute, Fedora workload not specified|17048-17049,17053-17054,17547-17555\n# Battery comparison 2022\nOptimization limits|OP Linux barely2h; hardware/Linux optimization, CPU settings, software/browser CPU/GPU/RAM use; Windows-targeted design/proprietary drivers harder to optimize via reverse engineering, reverse outcomes possible|OP and community hypotheses, latter2024|18008-18019\nConflicting power tools|Windows7–8h vs Linux4–5h despite all combinations TLP/auto-cpufreq/power profiles; wiki conflict alleged, user now auto-cpufreq alone but no resulting duration; TLP install/check suggested, run once uncertain|reports/advice, contrasts default combination success elsewhere|18020-18031\nWayland/ASUS|One Wayland significantly better than X; ASUS UX305 Ubuntu MATE parity Win10 after tuning, lid suspend reliable|independent reports|18032-18035\n# Precision suspend 2025\nPrecision5530|i7 32GB M.2+SATA SSD NVIDIA; Mint/Ubuntu/MATE/Cinnamon lid or GUI suspend fails, Ubuntu100%→dead by7:30 next morning; 3 non-dGPU Latitudes varying ages/battery health loose comparison suspended same time (10AM Wed), decade-old48h, another weekend,5580 49% left projected10d; 3/4 okay, Mint on desired daily driver drains; Win11 seemed fine, BIOS health Excellent, not definitive battery test|OP, hardware/workload not matched|17717-17731,17745,17751-17753,18126\nGPU/sleep diagnosis|Switching and sleep states suggested; Mint initially theoretically Intel only, Nvidia use not measured; sleep tweaks/Slimbook/CPUfreq unsuccessful, Ubuntu tried for purported additional built-in battery management, no demonstrated superiority, returning to Mint; internal Intel before suspend suggested, novice OP unsure, Nvidia suspected from comparison only|OP and advice, no established causality|17732-17738,17742-17743\nRazer Blade14|Idle GPU drain even unused, unnamed program disabled GPU but reboot every time inconvenient; another asks name to migrate back, not supplied in pack|report/unresolved lead|17739-17741,18220-18221\nCounterexamples/health|Mint gentle on battery claimed; separate Linux longer than Windows; Precision5520 same specs per commenter97Wh6cell Cinnamon22.1 no issue, Win11 few hours longer, check faulty battery; BIOS health preferred, Mint capacity reading not closely watched but no gross error noticed|reports, separate configurations|17744,17746,17749-17750,17754-17755\n# ASUS TUF shutdown drain 2025\nASUS TUF F15 Intel i5|Nearly new Mint after weeks, battery dead within couple hours unplugged whether on/off/suspend/possibly hibernate (function uncertain), Windows unplugged days before, keyboard RGB persists during suspend and brightness-only RGB controls on Linux; balanced/performance/auto profiles no difference; updates and https://www.reddit.com/r/linuxmint/comments/18bwlj2/battery_drain_issue/ comment fix suggested untested; question asks power/GPS mode as written (possibly GPU), actual GPU mode unspecified|OP, abnormal parasitic drain suspected, no resolution|17509-17529\nDell Chromebook|Twice shutdown drain similar to active; physically disconnect battery briefly fixed both, rare, none since custom firmware, Linux-stock firmware interaction conjectured|report, unconfirmed cause/ASUS applicability|17530-17535\nTUF15a unspecified|Wireless USB mouse desk bump wakes closed lid, moving laptop even with dongle removed once/twice; now disconnect mouse, keep lid open to observe, full shutdown for hours away, no recurrence >1y; occurred only Windows, never live Linux USB|separate report, not established OP cause|17537-17546\n# USB-C docks 2023\nHP EliteBook845 G9|AMD Fedora39 OP wants PD/multiple HDMI/Ethernet dock Amazon.ca; USB4 supports many TB3/4 docks per reply|requirements/compatibility claim|32782-32785,32792\nStarTech DK31C2DHSPD|100W PD, dual external1440p120Hz+4K60Hz, third untested, good headphone audio, USB10Gbps support; extensively tested Acer Swift X AMD5800U and ASUS G14 2022 AMD6900HS, brief HP EliteBook845 G9 same performance; Ethernet/HDMI specifics not established in reply|firsthand report|32786-32791\nHP Open Accelerator|TB3 eGPU/dock with GPU installed worked on EliteBook845 G9|firsthand report, GPU unspecified|32793\n# UNLINKED\nR3420|Automated generic migration/moderation boilerplate, no battery-specific information.\nR3708|Automated support/subreddit referral, no technical finding.\nR3766|Intent to perform future testing, no actual result.\nR3595|Typo correction and generic known battery complaint already stated, no distinct technical content.\nR3596|Acknowledges typo correction only.\nR3598|Bare denial of battery complaint without conditions or evidence.\nR3603|Accusation about blog promotion/bot, no technical information.\nR3736|Explains motivation for providing TLDR, no new technical finding.\nR3796|Punctuation criticism only.\nR3742|Intention to try suggested battery disconnect, no result.\nR7584|Acknowledgement of dock recommendation only.",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 1,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17242
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 3,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17254,
+        17255,
+        17256,
+        17257
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 4,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17272,
+        17273,
+        17274
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 8,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16217,
+        16218,
+        16219,
+        16221,
+        16223
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 12,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16289,
+        16290,
+        16291
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 16,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        16329,
+        16330,
+        16331,
+        16332,
+        16333
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 17,
+      "operation": "restore_excluded_targets_R3721_R3722",
+      "decision": "applied",
+      "pointers": [
+        17403,
+        17404,
+        17405,
+        17407,
+        17442,
+        17443,
+        17444
+      ],
+      "justification": "Outlet suggestion and actual constraint verified; both exclusions replaced with scoped classroom context in row17."
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 19,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17417,
+        17418,
+        17419,
+        17420
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 22,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17684,
+        17685,
+        17686,
+        17687,
+        17688
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 10,
+      "originalRow": 24,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17695,
+        17696,
+        17697,
+        17700
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 11,
+      "originalRow": 28,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17006,
+        17037,
+        17038,
+        17039,
+        17051,
+        17052
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 12,
+      "originalRow": 31,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17055,
+        17056,
+        17057
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 13,
+      "originalRow": 36,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17727,
+        17728
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 14,
+      "originalRow": 37,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17733,
+        17734,
+        17735,
+        17736
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 15,
+      "originalRow": 40,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "pointers": [
+        17519,
+        17520,
+        17521
+      ],
+      "justification": "Verified cited source; retained original valid clauses and pointer ranges."
+    },
+    {
+      "auditFinding": 16,
+      "originalRow": 28,
+      "operation": "retain_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        17008,
+        17018,
+        17036
+      ],
+      "justification": "Blog lead retained and screenshots explicitly unreviewed; no inference."
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    },
+    {
+      "original": 21,
+      "corrected": 21
+    },
+    {
+      "original": 22,
+      "corrected": 22
+    },
+    {
+      "original": 23,
+      "corrected": 23
+    },
+    {
+      "original": 24,
+      "corrected": 24
+    },
+    {
+      "original": 25,
+      "corrected": 25
+    },
+    {
+      "original": 26,
+      "corrected": 26
+    },
+    {
+      "original": 27,
+      "corrected": 27
+    },
+    {
+      "original": 28,
+      "corrected": 28
+    },
+    {
+      "original": 29,
+      "corrected": 29
+    },
+    {
+      "original": 30,
+      "corrected": 30
+    },
+    {
+      "original": 31,
+      "corrected": 31
+    },
+    {
+      "original": 32,
+      "corrected": 32
+    },
+    {
+      "original": 33,
+      "corrected": 33
+    },
+    {
+      "original": 34,
+      "corrected": 34
+    },
+    {
+      "original": 35,
+      "corrected": 35
+    },
+    {
+      "original": 36,
+      "corrected": 36
+    },
+    {
+      "original": 37,
+      "corrected": 37
+    },
+    {
+      "original": 38,
+      "corrected": 38
+    },
+    {
+      "original": 39,
+      "corrected": 39
+    },
+    {
+      "original": 40,
+      "corrected": 40
+    },
+    {
+      "original": 41,
+      "corrected": 41
+    },
+    {
+      "original": 42,
+      "corrected": 42
+    },
+    {
+      "original": 43,
+      "corrected": 43
+    },
+    {
+      "original": 44,
+      "corrected": 44
+    },
+    {
+      "original": 45,
+      "corrected": 45
+    }
+  ],
+  "limitations": [
+    "Targeted repair only, not full re-audit. Two previously excluded targets restored. All original semantic rows and evidence pointers retained. Blog screenshots and other linked assets uninspected; no production acceptance."
+  ],
+  "elapsedMs": 25224
+}
