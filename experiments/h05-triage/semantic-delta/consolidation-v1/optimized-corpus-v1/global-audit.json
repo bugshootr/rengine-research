@@ -1,0 +1,269 @@
+{
+  "schema": "optimized-corpus-global-audit-v1",
+  "summary": {
+    "documents": 14,
+    "records": 8398,
+    "historicalTargets": 2593,
+    "historicalCovered": 1931,
+    "historicalExcluded": 662,
+    "deltaTargets": 5805,
+    "deltaCovered": 5310,
+    "deltaExcluded": 495,
+    "covered": 7241,
+    "excluded": 1157,
+    "missing": 0,
+    "historicalDisplayed": 2594,
+    "historicalAliases": 70,
+    "recentDisplayed": 1570,
+    "recentRedirects": 14,
+    "fullDisplayed": 4164,
+    "indexedUnits": 4178,
+    "characters": 1336134,
+    "historicalSections": 642,
+    "errors": 0
+  },
+  "sources": [
+    {
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/manifest-part-01.json",
+      "sha": "d4bd75747d7a8f9aeb9c987c053383bfb300fc7a"
+    },
+    {
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/manifest-part-02.json",
+      "sha": "a12650d91018ce3c51d129c6bcafc34fb6a7b15a"
+    },
+    {
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/manifest-part-03.json",
+      "sha": "a4af6f2ce21b20e11371bfbbb0c047dc0e498202"
+    },
+    {
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/finalization-v1/historical-routing-v1.json",
+      "sha": "dfad0283fa0c70e579c28576954ec28ba3d5e4d3"
+    },
+    {
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/cross-theme-v1/adjudication-v1.json",
+      "sha": "97a1644f3231d743cc8a538d92f3bc5609eb392f"
+    },
+    {
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/finalization-v1/delta-accounting.json",
+      "sha": "766b6ab5dfc592e4cc98b83779271c5921381c31"
+    },
+    {
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/finalization-v1/historical-coverage-audit.json",
+      "sha": "d5d078df1cee0ba57f0bf14d959a0d2127d46cae"
+    },
+    {
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/finalization-v1/historical-gap-recovery.json",
+      "sha": "81954f3732a35e6ecf3b5ca2dd395e8806bb97f7"
+    },
+    {
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/finalization-v1/full-scope-v1.json",
+      "sha": "121e778b09b3620c2a4804115c6e05aa1dce2c54"
+    },
+    {
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/finalization-v1/source-catalog.json",
+      "sha": "2a6e5aec21b566242ebd24f252ca9d1956282777"
+    }
+  ],
+  "method": "Validate published manifests (each document read back byte-for-byte in build phase), unique global IDs, alias targets, routing, and full target disposition reconciliation. Structural only; no full semantic equivalence or recall claim.",
+  "errors": [],
+  "files": [
+    {
+      "theme": "stability",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/stability.md",
+      "sha": "3e595ecf798f635fe1ea36fb9d6144bef81333d1",
+      "recent": 98,
+      "redirect": 0,
+      "historical": 179,
+      "historicalAliases": 11,
+      "chars": 127806,
+      "errors": [],
+      "indexedUnits": 277,
+      "historicalSections": 66
+    },
+    {
+      "theme": "adoption",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/adoption.md",
+      "sha": "19498bd8057f061b294136deec8a432963b163b5",
+      "recent": 180,
+      "redirect": 0,
+      "historical": 364,
+      "historicalAliases": 12,
+      "chars": 160662,
+      "errors": [],
+      "indexedUnits": 544,
+      "historicalSections": 73
+    },
+    {
+      "theme": "ergonomics",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/ergonomics.md",
+      "sha": "9bc81ab17aeb2d2ce701aae3a5e7b585613135d2",
+      "recent": 16,
+      "redirect": 2,
+      "historical": 224,
+      "historicalAliases": 7,
+      "chars": 50401,
+      "errors": [],
+      "indexedUnits": 242,
+      "historicalSections": 59
+    },
+    {
+      "theme": "coexistence",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/coexistence.md",
+      "sha": "5d3a2c3ef53140fe55fe9bf6011ec18ff2c6d88f",
+      "recent": 31,
+      "redirect": 12,
+      "historical": 152,
+      "historicalAliases": 5,
+      "chars": 45010,
+      "errors": [],
+      "indexedUnits": 195,
+      "historicalSections": 62
+    },
+    {
+      "theme": "gaming",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/gaming.md",
+      "sha": "dd5a0718bc13e2260d81df1251cfe6843b44edd0",
+      "commit": "17d3386070c55f016d6e19291a5494a49c8e85dd",
+      "recent": 148,
+      "redirect": 0,
+      "historical": 294,
+      "historicalAliases": 11,
+      "chars": 124607,
+      "errors": [],
+      "indexedUnits": 442,
+      "historicalSections": 70
+    },
+    {
+      "theme": "creative",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/creative.md",
+      "sha": "53faaa19182801df1d1d391cc80e05a9d467738e",
+      "commit": "4c3156965bc01e81594bdfaec4f7f41a02c4caba",
+      "recent": 206,
+      "redirect": 0,
+      "historical": 80,
+      "historicalAliases": 2,
+      "chars": 113793,
+      "errors": [],
+      "indexedUnits": 286,
+      "historicalSections": 36
+    },
+    {
+      "theme": "hardware",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/hardware.md",
+      "sha": "3b7bd8358622da951506765ade329208f4b48d04",
+      "commit": "78d5acd6e02fbc7cc74af7fecebb126984e1318e",
+      "recent": 121,
+      "redirect": 0,
+      "historical": 323,
+      "historicalAliases": 6,
+      "chars": 166299,
+      "errors": [],
+      "indexedUnits": 444,
+      "historicalSections": 75
+    },
+    {
+      "theme": "anticheat",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/anticheat.md",
+      "sha": "7ff40adbae110207f0786631867d0b423704bd12",
+      "commit": "46866db8bb00d91589a68c43913ce81aa505390f",
+      "recent": 209,
+      "redirect": 0,
+      "historical": 56,
+      "historicalAliases": 3,
+      "chars": 94468,
+      "errors": [],
+      "indexedUnits": 265,
+      "historicalSections": 28
+    },
+    {
+      "theme": "audio",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/audio.md",
+      "sha": "cbc2394f5a60cbaa2b8873cc61a27abc58ece52c",
+      "commit": "738e3048b0f7e15bcb1792fef70b8a6a26c8a620",
+      "recent": 276,
+      "redirect": 0,
+      "historical": 104,
+      "historicalAliases": 3,
+      "chars": 151601,
+      "errors": [],
+      "indexedUnits": 380,
+      "historicalSections": 23
+    },
+    {
+      "theme": "office",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/office.md",
+      "sha": "2077d3ef0b710782439ce8c4ba61c0335fb173de",
+      "commit": "387e96e865f2ebc51b7c9a35fe18757ff2dfb7a7",
+      "recent": 125,
+      "redirect": 0,
+      "historical": 125,
+      "historicalAliases": 6,
+      "chars": 98058,
+      "errors": [],
+      "indexedUnits": 250,
+      "historicalSections": 38
+    },
+    {
+      "theme": "energy",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/energy.md",
+      "sha": "d7bfb5525c1768d58033ce3d5c4c7fda539b5835",
+      "commit": "c186012bd6eb5919ea37b06eabceca16ef0805a1",
+      "recent": 119,
+      "redirect": 0,
+      "historical": 29,
+      "historicalAliases": 2,
+      "chars": 81105,
+      "errors": [],
+      "indexedUnits": 148,
+      "historicalSections": 19
+    },
+    {
+      "theme": "adjacent",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/adjacent.md",
+      "sha": "b0e0a871df3af84e5d13568ef5dad70b7c59ebbd",
+      "commit": "14f88f16442f7760f85aa2d8a9f9f379a2f255a6",
+      "recent": 35,
+      "redirect": 0,
+      "historical": 11,
+      "historicalAliases": 1,
+      "chars": 26672,
+      "errors": [],
+      "indexedUnits": 46,
+      "historicalSections": 8
+    },
+    {
+      "theme": "media",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/media.md",
+      "sha": "4bfaf795dce9286aeb2b3a0890ff8f5a19fee4cb",
+      "commit": "ce4c144572fca5000bb6e83345fd47b113716f1c",
+      "recent": 6,
+      "redirect": 0,
+      "historical": 0,
+      "historicalAliases": 0,
+      "chars": 1867,
+      "errors": [],
+      "indexedUnits": 6,
+      "historicalSections": 0
+    },
+    {
+      "theme": "general",
+      "path": "experiments/h05-triage/semantic-delta/consolidation-v1/optimized-corpus-v1/general.md",
+      "sha": "6a9f0fab10268d96afc1ff10bc20ce76ba66c057",
+      "commit": "b63a08bb4c5c1d2616ba3f919ed87579bec3103d",
+      "recent": 0,
+      "redirect": 0,
+      "historical": 653,
+      "historicalAliases": 1,
+      "chars": 93785,
+      "errors": [],
+      "indexedUnits": 653,
+      "historicalSections": 85
+    }
+  ],
+  "limitations": [
+    "Historical excluded records inherit no-finding dispositions except gap recovery, not independently re-audited.",
+    "Historical thematic routing is heuristic; 653 general claims remain explicitly accessible.",
+    "Media/external contents unverified. Six recent media units retained as deferred.",
+    "No benchmark performed."
+  ]
+}
