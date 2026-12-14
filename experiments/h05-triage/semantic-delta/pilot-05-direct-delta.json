@@ -1,0 +1,256 @@
+{
+  "sourceCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "sourcePath": "source-pack/batches/topic-032.txt",
+  "threads": [
+    "R7441",
+    "R7395",
+    "R2834"
+  ],
+  "method": "direct useful-claim delta against freshly retrieved top 40 historical groups; global novelty not verified; broad retrieved groups lacked specific biometric details; same assistant; no independent exhaustive comparator",
+  "updates": [
+    {
+      "op": "QUALIFY",
+      "claim": "Utilitatea senzorului biometric depinde și de modul de lucru: administratorul de laptopuri a dezactivat senzorul ThinkPad suportat după o lună și raportează că utilizatorii administrați l-au dezactivat; alt utilizator nu folosește senzorul când laptopul este în dock. Relatări, nu prevalență.",
+      "e": [
+        32382,
+        32383,
+        32384,
+        32385,
+        32386,
+        32387,
+        32388
+      ]
+    },
+    {
+      "op": "QUALIFY",
+      "claim": "Suportul biometric trebuie verificat separat la login inițial și deblocare: un utilizator a migrat KDE→GNOME după probleme la login; altul distinge SDDM cu probleme de lock screen KDE funcțional; primul raportează înghețarea ecranului și instalarea altui DE prin TTY. Versiuni neprecizate; documentație SDDM indicată.",
+      "e": [
+        32397,
+        32399,
+        32400,
+        32401,
+        32402,
+        32528,
+        32529,
+        32530
+      ]
+    },
+    {
+      "op": "QUALIFY",
+      "claim": "Dell Vostro cu senzor suportat și XPS13 contemporan presupus cu senzor diferit, nesuportat; Lenovo cu senzor proprietar raportat nefuncțional; identificarea modelului exact înainte de cumpărare contează. Afirmațiile despre toate distribuțiile ori suportul exclusiv Windows nu sunt demonstrate.",
+      "e": [
+        32396,
+        32398,
+        32406,
+        32407
+      ]
+    },
+    {
+      "op": "ADD",
+      "claim": "Framework cu Fedora/Ubuntu este recomandat de un utilizator pentru suportul senzorului, firmware și drivere; statutul oficial al distribuțiilor necesită verificare. ThinkPad Mint a funcționat după configurare suplimentară pentru home criptat; ThinkPad Ubuntu a funcționat direct, dar cu precizie percepută inferioară telefonului.",
+      "e": [
+        32409,
+        32410,
+        32411,
+        32416,
+        32417,
+        32418,
+        32419,
+        32420
+      ]
+    },
+    {
+      "op": "ADD",
+      "claim": "ThinkPad L14 Gen1 AMD Ryzen 5 PRO 4650U, Fedora 40/GNOME 46: autorul a înlocuit Synaptics Tudor 06cb:00be, pentru care compilarea synaTudor/fprintd îi dăduse dificultăți, cu Prometheus 06cb:00bd; după actualizarea firmware-ului și configurației Prometheus prin GNOME Software, opțiunea login biometric a apărut și înrolarea a funcționat. fwupd indicat ca alternativă. Compatibilitatea mecanică și software trebuie verificată pentru fiecare model.",
+      "e": [
+        32177,
+        32188,
+        32196,
+        32197,
+        32198,
+        32199,
+        32200,
+        32201,
+        32202,
+        32203,
+        32204,
+        32205,
+        32206,
+        32209,
+        32210,
+        32211,
+        32212,
+        32213,
+        32214,
+        32215,
+        32216
+      ]
+    },
+    {
+      "op": "QUALIFY",
+      "claim": "În același caz L14, webcamul era detectat dar afișa negru și provoca crash aplicației; cauza hardware/software necunoscută. Repararea touchpadului prin curățare contacte și reconectarea ventilatorului au rezolvat aparent defecte hardware anterioare; nu le atribui migrării Linux.",
+      "e": [
+        32190,
+        32191,
+        32192,
+        32193,
+        32217,
+        32218,
+        32219
+      ]
+    },
+    {
+      "op": "QUALIFY",
+      "claim": "Înlocuirea fizică a senzorului nu garantează succesul: un cumpărător al piesei indicate a primit tot Tudor 06cb:00be, fără opțiuni firmware; alt cumpărător cu 06cb:00bd a raportat eșec Linux și Windows (error 43), firmware eșuat cu 0x5ae, cauză necunoscută. FRU sugerate 01AY940/01AY941/01LW329/SC50F54350 sunt piste nevalidate, nu garanții de cumpărare.",
+      "e": [
+        32224,
+        32225,
+        32226,
+        32227,
+        32228,
+        32229,
+        32244,
+        32245,
+        32246,
+        32247,
+        32248,
+        32249,
+        32518,
+        32519
+      ]
+    },
+    {
+      "op": "ADD",
+      "claim": "X395 și T440p: cititoare funcționale conform utilizatorului, dar la Kubuntu LTS trebuie apăsat Enter înainte de scanare; X220 problematic. L13 Mint/Windows 11 cu Prometheus 06cb:00bd funcțional prin fprintd; nu toate exemplarele L13 au același senzor. T480s nefuncțional în relatarea altui utilizator; schimbarea la Prometheus e doar sugerată pentru acest model.",
+      "e": [
+        32180,
+        32181,
+        32182,
+        32183,
+        32184,
+        32231,
+        32232,
+        32233,
+        32234,
+        32235,
+        32236,
+        32237,
+        32238,
+        32239,
+        32240,
+        32241,
+        32520,
+        32521,
+        32242,
+        32243
+      ]
+    },
+    {
+      "op": "QUALIFY",
+      "claim": "Mint 22.3 după înlocuirea Windows pe SSD: HDD NTFS de date rămas read-only, schimbarea proprietarului și montarea rw nu au rezolvat; mesajul indica filesystem unclean și cache Windows/hibernare. Autorul raportează rezolvare cu ntfsfix -b -d /dev/sdb1 după instalarea pachetului indicat, fără confirmare independentă a integrității datelor. Recomandarea de reparare din Windows și shutdown complet are prioritate când e posibil; nu se aplică orbește comanda pe alt disc.",
+      "e": [
+        13440,
+        13441,
+        13442,
+        13443,
+        13444,
+        13445,
+        13449,
+        13450,
+        13451,
+        13452,
+        13453,
+        13454,
+        13455,
+        13456,
+        13457,
+        13458,
+        13463,
+        13464,
+        13466,
+        13467,
+        13468,
+        14013,
+        14014,
+        13482,
+        13483
+      ]
+    },
+    {
+      "op": "QUALIFY",
+      "claim": "Pentru un HDD rămas exclusiv Linux, comentatorii sugerează backup complet înainte de reformatare ext4/Btrfs; exFAT este propus când accesul Windows rămâne necesar, cu compromisuri de funcționalitate. Sugestii, nu rezultate demonstrate pentru autor; păstrează NTFS dacă cerințele concrete o impun.",
+      "e": [
+        13469,
+        13470,
+        13471,
+        13472,
+        13473,
+        13484,
+        13485,
+        13486,
+        13487,
+        13488
+      ]
+    }
+  ],
+  "corroborations": [
+    {
+      "e": [
+        32389,
+        32390,
+        32391,
+        32392,
+        32393,
+        32394,
+        32395
+      ],
+      "note": "SSH de pe Windows/macOS ca alternativă la laptop Linux, deja acoperită; contraexemplu desktop Linux stabil >10 ani, fără detalii."
+    },
+    {
+      "e": [
+        32375,
+        32377,
+        32379,
+        32403,
+        32404,
+        32405
+      ],
+      "note": "Suport dependent de senzor și producător; lista LVFS sugerată, generalizarea că laptopurile Windows nu sunt suportate este contrazisă de cazurile din lot."
+    },
+    {
+      "e": [
+        32185,
+        32186,
+        32187
+      ],
+      "note": "Prometheus perceput rapid și fiabil inițial; 99% estimare personală, test pe termen lung și degete umede/reci absent."
+    }
+  ],
+  "ignored": {
+    "R7441": "întrebare generică, fără rezultat",
+    "R7490": "mulțumire",
+    "R7452": "observație SPI vagă, fără model sau consecință concretă",
+    "R7454": "speculații SSH/biometrie fără rezultat",
+    "R7457": "generalizare distribuții/mărci fără model",
+    "R7396": "opinie generică",
+    "R7401": "intenție de cumpărare, fără rezultat",
+    "R7485": "mulțumire",
+    "R2835": "întrebare NTFS confirmată de autor, deja inclusă",
+    "R2836": "confirmare NTFS",
+    "R2837": "opinie generică",
+    "R2839": "clarificare montare deja în postare",
+    "R2842": "bot"
+  },
+  "validation": {
+    "records": 52,
+    "invalidPointers": [],
+    "unaccountedRecords": []
+  },
+  "timing": {
+    "startMs": 1797247712678,
+    "extractionReadyMs": 1797247774760,
+    "validationReadyMs": 1797247775273,
+    "elapsedThroughValidationMs": 62595,
+    "scope": "wall time from fetch/retrieval start through structural validation, includes extra source fetch due to truncated tool response; not isolated inference"
+  }
+}
