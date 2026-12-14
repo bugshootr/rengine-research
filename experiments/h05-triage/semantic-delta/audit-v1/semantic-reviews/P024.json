@@ -1,0 +1,138 @@
+{
+  "schema": "semantic-audit-v1",
+  "id": "P024",
+  "origin": "A04",
+  "candidateBlobSha": "6cbce5c9b01efed2cff38e04f3223d0efbac02de",
+  "sourceBlobSha": "a5e7477f57e15bd23ebde1ede616c9eed7dc401f",
+  "chunkCountRead": 4,
+  "targetsReviewed": 78,
+  "contextReviewed": 0,
+  "rowsReviewed": 32,
+  "exclusionsReviewed": 10,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "kind": "unresolved media dependency",
+      "severity": "material",
+      "row": null,
+      "pointers": [
+        9334
+      ],
+      "targetIds": [
+        "R1904"
+      ],
+      "detail": "R1904 is correctly recognized as image-only but exclusion loses its resolvable media URL; media-link index confirms exactPresent=false. No visual content was inspected.",
+      "repair": "R1904|Image-only reply, meaning unknown|Media review pending; https://preview.redd.it/has-anyone-else-moved-back-to-windows-or-considered-moving-v0-60mv717e8e5h1.jpeg?width=603&format=pjpg&auto=webp&s=4777301993d34c7c9618daf7c14c191addbef041 |9334"
+    },
+    {
+      "kind": "material omission",
+      "severity": "material",
+      "row": 9,
+      "pointers": [
+        33903,
+        33904,
+        33905,
+        33906,
+        35155,
+        35156,
+        35157
+      ],
+      "targetIds": [
+        "R7873",
+        "R8143"
+      ],
+      "detail": "OP explicitly recommends Mint for Windows migrants/immediate operation but Debian for learning/lightweight stability; settling was motivated by time lost distro-hopping, and KDE would be preferred if hardware could run it smoothly. Row lists experience but loses conditional recommendation and preference.",
+      "repair": "HP6360b|Mint recommended for newcomers/immediate use; Debian preferred for learning and lightweight stability, stop hopping to use computer; XFCE chosen due hardware, KDE preferred if smooth|OP Jun2026|33903-33906,35155-35157"
+    },
+    {
+      "kind": "unsupported claim",
+      "severity": "minor",
+      "row": 4,
+      "pointers": [
+        9153,
+        9154,
+        9155
+      ],
+      "targetIds": [
+        "R1870"
+      ],
+      "detail": "Privacy is an extrapolation from monopoly/profit/control criticism; this speaker does not explicitly discuss privacy.",
+      "repair": "Corporate computing|Monopoly/captive audience, profit and corporate/government control concerns|Sarcastic opinion|9153-9155"
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "row": 15,
+      "pointers": [
+        11549,
+        11550
+      ],
+      "targetIds": [
+        "R2410"
+      ],
+      "detail": "Taskbar was claimed to be highest-rated feedback-hub issue since preview, with no action; ledger preserves taskbar dissatisfaction but not the cited adoption signal.",
+      "repair": "Win11 taskbar|Commenter claims highest-rated Feedback Hub issue since preview, no remedy|Unverified Oct2022 report|11549-11550"
+    },
+    {
+      "kind": "material omission",
+      "severity": "minor",
+      "row": 19,
+      "pointers": [
+        11568,
+        11569,
+        11570,
+        11572
+      ],
+      "targetIds": [
+        "R2415"
+      ],
+      "detail": "Speaker invokes unspecified former Microsoft engineers agreeing Windows deteriorated from 10; ledger omits this attribution (not independent confirmation).",
+      "repair": "Win10/11|Former Windows enthusiast cites unspecified past MS engineers as agreeing deterioration since10|Unverified hearsay|11568-11572"
+    },
+    {
+      "kind": "false exclusion",
+      "severity": "minor",
+      "row": null,
+      "pointers": [
+        9362,
+        9363
+      ],
+      "targetIds": [
+        "R1912"
+      ],
+      "detail": "R1912 contains a distinct migration tradeoff: willingness to sacrifice convenience to break monopoly; no concrete benchmark, but relevant to user adoption motives.",
+      "repair": "Migration|Accept sacrifices to break monopoly|Community value judgment, antecedent of built for it unclear|9362-9363"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "exclusionReview": {
+    "confirmed": [
+      "R1868",
+      "R1875",
+      "R7885",
+      "R2414",
+      "R2416",
+      "R1899",
+      "R1900",
+      "R1902"
+    ],
+    "mediaPending": [
+      "R1904"
+    ],
+    "falseExclusion": [
+      "R1912"
+    ]
+  },
+  "positiveChecks": [
+    "Rows 1–8 preserve hardware-life motivation, battery doubling, recurrent input/audio failures, diverse viewpoints and speculative BIOS remedy.",
+    "Rows 9–14 preserve actual distro sequence, Intel HD3000, cleaning/repaste outcome, package counts, rolling release tradeoffs and Mint RAM heuristic.",
+    "Rows 15–23 preserve separate dated Windows reports and OOBE contradiction, Office/Docker/RDR2, reward modal, updates, OEM feedback and activation constraints.",
+    "Rows 24–32 preserve distinct Windows/Linux hybrid workflows, Dell tablet failure conditions, CachyOS scale/microphone issues and uncertainty."
+  ],
+  "limitations": [
+    "Complete textual source compared; original media not opened. R1904 remains media gate.",
+    "Missing parents not reconstructed; no exact precision/recall or production acceptance.",
+    "Minor omitted propositions are marked material-omission category with minor severity where unlikely to affect decision."
+  ],
+  "elapsedMs": 71397
+}
