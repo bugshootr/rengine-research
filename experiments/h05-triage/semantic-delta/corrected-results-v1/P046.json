@@ -1,0 +1,327 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P046",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "1121472ce1733085986fb685411c1e9e1d07fafa",
+  "sourceBlobSha": "c1fe66793ac7967786eb37d8e5118d4de15522ed",
+  "auditBlobSha": "87fae1fee82b79d54e721ca3e61e0d68bb5d14e6",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R7741",
+    "R7742",
+    "R7743",
+    "R7744",
+    "R7982",
+    "R7745",
+    "R7746",
+    "R7747",
+    "R7748",
+    "R7749",
+    "R7750",
+    "R7751",
+    "R7752",
+    "R7753",
+    "R7754",
+    "R0610",
+    "R2183",
+    "R2185",
+    "R2184",
+    "R2186",
+    "R2187",
+    "R2188",
+    "R2189",
+    "R2190",
+    "R2191",
+    "R2192",
+    "R2193",
+    "R2194",
+    "R2195",
+    "R2196",
+    "R2197",
+    "R2198",
+    "R2199",
+    "R2200",
+    "R2201",
+    "R2202",
+    "R2203",
+    "R2204",
+    "R2273",
+    "R2274",
+    "R2275",
+    "R2276",
+    "R2277",
+    "R2278",
+    "R2279",
+    "R2280",
+    "R2281",
+    "R2282",
+    "R2283",
+    "R2284",
+    "R2285",
+    "R2286",
+    "R2287",
+    "R2288",
+    "R2289",
+    "R2290",
+    "R2291",
+    "R2139",
+    "R2140",
+    "R2141",
+    "R2142",
+    "R2143",
+    "R2144",
+    "R2145",
+    "R2146",
+    "R2147",
+    "R2148"
+  ],
+  "contextIds": [
+    "R0596",
+    "R0597",
+    "R0598",
+    "R0599",
+    "R0600",
+    "R0601",
+    "R0602",
+    "R0603",
+    "R0604",
+    "R0605",
+    "R0606",
+    "R0607",
+    "R0608",
+    "R0609",
+    "R0611",
+    "R0887"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 13,
+    "uniqueEvidence": 144,
+    "coveredTargets": 52,
+    "excludedTargets": 15,
+    "totalTargets": 67,
+    "contextCount": 16
+  },
+  "ledger": "# Hardware longevity Jul2026\nThermals|OP asserts NVIDIA same-game Linux usually hotter (~5°C in a good case), less optimized drivers/possible lower performance; no GPU model/game/settings/driver versions/measurement protocol supplied, AMD untested, SSD handling not deeply researched, daily-update longevity concern speculative; distinction extending usable life after Windows requirements vs physical longevity; Vulkan fan wear alleged; OP values optimized OS avoiding unnecessary hardware stress regardless of SSD replacement cost, questions gaming/physical-lifespan tradeoff; separate commenter says SSDs not currently cheap; another considers desktop gaming weak Linux use case despite other useful applications, separate reply calls drivers major issue|opinions/anecdotes, no controlled lifespan evidence|33503-33515,33527-33532\nOld devices|Linux benefit claimed only Win7-locked <=2GB RAM, Win10 LTSC smooth4GB claim; old Windows offline + phone online suggested, XP2GB retro gaming; counterreport Q4OS poor performance2GB and Arch install failed without Ethernet|reports/opinions|33516-33522,34314-34315\nThinkPad|proprietary EC, ArchWiki power management solutions ineffective, fan minimum3700rpm always Linux vs Windows no issue|report|33523-33526\nBattery|older still-functional laptop, latest Ubuntu early2026 usable, fewer installable apps seen as upside for WFH decluttering, after week online video sudden drain and manufacturer reboot battery EOL/unstable replacement warning; reinstall Win11 couple charge/discharge cycles returned normal,2h unplugged Zoom; no measured degradation or causal proof|report|33533-33541\nRAM|Win11 minimum4GB vs generic Linux6GB claim unsupported (varies distro); toolkit dependencies bloat concern, lower RAM vs adoption argument; image https://preview.redd.it/does-linux-really-extend-hardware-lifespan-a-critical-look-v0-mh6u0lrej1dh1.jpeg?width=1008&format=pjpg&auto=webp&s=f04b3d28e16b46b5ea5315f28f371413ce867186 content uninspected|claims/media unresolved|33542-33547\n# Gaming onboarding Dec2025\nOnboarding|missing OP thread, commenter claims right knowledge resolves most complained-of problems but Linux onboarding poor, Bazzite gaming defaults vs Mint desktop recommendation; Windows main hardware/software setup <1h no tutorial claimed, automatic guidance; Linux distro-dependent browser extension/web research for basic desktop, fstab automount, first-setup polish needed; philosophy insufficient; commenter claims hardware info/tweak GUIs exist but particular newcomer lacks utility names, rejects elitism; Microsoft AI/cloud priorities criticized|opinions/advice|10728-10732,10741-10749,10773-10775\nAtomic Bazzite|immutable atomic installs/upgrades preserve prior state and completed update vs in-place writes, rollback NixOS example; state drift blamed for breaks, consistent deployments allow gaming-specific NVIDIA flags/kernel optimizations vs Mint|commenter explanation, simplified|10733-10740\nShaders|Win11 ~25min compile firsthand, not uniquely Linux; several advise cancelling/skipping Vulkan precompile; only R2199 reports no noticeable difference from skipping, R2200 claims one-time wait; counterclaim runtime compilation slow and allegedly caused missing OP's stutter, cause unconfirmed; SteamOS/Gabe Cube future improvement conjecture|reports/advice/conflicting explanations|10751-10753,10760,10771-10772,10774,10776,11158-11163,11173-11175\nHardware/game|broken GPU and faulty RAM suggested in missing OP context, not confirmed; temporary Win LTSC IoT partition for modding, removed Defender/disabled services with tool per user (not endorsed); commenter alleges desktop workloads beyond browsing/light games problematic, characterizes Linux use as old hardware/servers and gaming mostly older/light/offline; polemical opinion, no prevalence or performance evidence|reports/hypotheses/opinions|10766-10767,10783-10788\nUbuntu GNOME|new switch multitasking no lag vs Win11 lag same usage,3d familiar shortcuts|report|10777-10782\nCutscenes|default Proton missing prerendered video codecs suggested Proton-GE, NTFS game drive queried as possible factor, no diagnosis|advice/question|11147-11149\nMigration|different OS different issues, debugging willingness/Windows habits; commenter thinks reasons to leave Windows may outweigh some debugging, 20y professional25y personal Linux user questions expectations of users struggling Windows; Bazzite trial fair per commenter who says issues fixable with knowledge, onboarding barrier warrants improvement, Linux gaming requires willingness to investigate; separate commenter alleges insufficient troubleshooting, unverified as root missing; Win10 tolerable vs Win11; one Linux gaming fine1wk then all games black screen, another left Windows privacy, main desktop holdout fears undiscovered use case|reports/opinions|11150-11151,11154-11163,11166-11172,11176-11177,11180-11186\n# Return to Windows Apr2026\nWin11 install|returned from Linux after only few days, previously on NVMe reset drive, installer fails/resets ~30%; diskpart wipe/reformat moved failure85%, eventually diskpart both USB/SSD and repeated boot stick attempts succeeded; exact failure cause unknown; similar Ubuntu return installer Linux partitions suspicion, wipe partition table, repartition query; 30% slow up to8h claim countered explicit error; install Win10 ISO then upgrade via Windows Update suggested, explicitly discourages direct Win11 25H2; alternative not tested|OP resolution and untested advice|10600-10602,10608-10621\n# UNLINKED\nR0610|GIF-only reaction in context thread; no textual claim; media uninspected https://external-preview.redd.it/x7H_qhsk1U0WU0Eqt700YlAI5vbU544sUV7E3CuTZZE.gif?auto=webp&s=e4140cb4492c03d5dfb476379cf7b49ca0784ace\nR2186|Generic frustration joke\nR2188|Relationship stereotype joke\nR2189|Arch joke\nR2190|Relationship anecdote without technical detail\nR2192|Generic frustration cycle\nR2193|Unsubstantiated custom OS joke without relevant details\nR2194|Temple joke\nR2197|Expresses anger only\nR2198|Sarcasm\nR2276|Prediction OP retries without technical evidence\nR2280|Agreement only\nR2285|TempleOS joke\nR2286|Welcome only\nR2140|Automated Discord advertisement",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 1,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "The roughly 5°C NVIDIA temperature difference is a generalized assertion, not a documented matched test or measured result. The source supplies no GPU model, game, settings, driver versions, workload controls or measurement protocol; the author explicitly has no AMD experience and has not researched Linux SSD handling deeply. The compact configuration/result wording risks treating it as empirical evidence.",
+      "pointers": [
+        33505,
+        33506,
+        33507,
+        33508,
+        33509
+      ]
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 1,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "The source distinguishes the user's optimization/longevity preference from the separate SSD replacement-price argument. 'SSD price objection' does not retain the central condition that inexpensive replacement is irrelevant to avoiding unnecessary hardware stress, and another commenter separately disputes cheap SSD prices.",
+      "pointers": [
+        33509,
+        33510,
+        33511,
+        33512,
+        33513,
+        33528
+      ]
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 1,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Gaming suitability is criticized in R7749 even while other uses are acknowledged; the row cites it but does not state this distinct qualified opinion. Driver complaint by R7750 is a separate agreement.",
+      "pointers": [
+        33529,
+        33530,
+        33531,
+        33532
+      ]
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 4,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Battery failure sequence is well retained, but the positive usability and reduced-software/decluttering motivation under work-from-home conditions is omitted. No exact laptop model or battery capacity established.",
+      "pointers": [
+        33533,
+        33534,
+        33535,
+        33536,
+        33537,
+        33538,
+        33539,
+        33540,
+        33541
+      ]
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 6,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "R2183 asserts most problems are not true with the right knowledge while onboarding is poor; 'onboarding poor despite knowledge' blurs this conditional counterpoint. R2200 says the particular newcomer does not know GUI utility names, not that names are generally unknown. Explicit rejection of elitism is also compressed away.",
+      "pointers": [
+        10728,
+        10729,
+        10730,
+        10731,
+        10732,
+        10773,
+        10775
+      ]
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 8,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Only R2199 reports no noticeable difference from skipping; other replies advise skipping or claim one-time compilation, not comparable performance observations. R2282 attributes stutter to runtime compilation but original complaint is absent, so cause unconfirmed.",
+      "pointers": [
+        10751,
+        10752,
+        10760,
+        10771,
+        10772,
+        10774,
+        10776,
+        11163,
+        11173,
+        11174,
+        11175
+      ]
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 9,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Broad anti-Linux opinion includes alleged niche suitability for old hardware and servers, contrasted with browsing/light games and non-online gaming. Ledger keeps gaming allegation but drops this scope; preserve as viewpoint, not proof.",
+      "pointers": [
+        10785,
+        10786,
+        10787,
+        10788
+      ]
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 12,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Missing counterposition that Linux migration benefits may outweigh debugging burden; R2279 explicitly calls all problems fixable with knowledge and onboarding a community wake-up call. R2284 alleges OP did not troubleshoot before switching, but root missing so this cannot be treated as fact.",
+      "pointers": [
+        11150,
+        11151,
+        11158,
+        11159,
+        11160,
+        11161,
+        11162,
+        11176,
+        11177
+      ]
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 13,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "OP returned from Linux after only a few days; recommendation explicitly discourages direct Win11 25H2, not just presents Win10-first as an equivalent alternative. Ledger otherwise correctly preserves the failure/success chronology and unknown cause.",
+      "pointers": [
+        10601,
+        10602,
+        10618,
+        10619,
+        10620
+      ]
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    }
+  ],
+  "contextualEvidence": [],
+  "mediaDependencies": [
+    {
+      "pack": "P046",
+      "candidateBlobSha": "1121472ce1733085986fb685411c1e9e1d07fafa",
+      "record": "R7753",
+      "kind": "embedded_media",
+      "url": "https://preview.redd.it/does-linux-really-extend-hardware-lifespan-a-critical-look-v0-mh6u0lrej1dh1.jpeg?width=1008&format=pjpg&auto=webp&s=f04b3d28e16b46b5ea5315f28f371413ce867186",
+      "exactPresent": true,
+      "mediaReview": "unreviewed"
+    },
+    {
+      "record": "R0610",
+      "url": "https://external-preview.redd.it/x7H_qhsk1U0WU0Eqt700YlAI5vbU544sUV7E3CuTZZE.gif?auto=webp&s=e4140cb4492c03d5dfb476379cf7b49ca0784ace",
+      "mediaReview": "unreviewed"
+    }
+  ],
+  "limitations": [
+    "Targeted source records reviewed; original rows and pointers retained; original ledger contains no citations to the 16 context records, hence no cited contextual evidence to transfer; image and GIF unreviewed; no production acceptance."
+  ],
+  "elapsedMs": 47632,
+  "origin": "C06"
+}
