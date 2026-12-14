@@ -1,0 +1,877 @@
+{
+  "pilot": "35",
+  "source": "pilot-34-hybrid-ledger-retrieval.json",
+  "baselineRows": 98,
+  "queryRows": 42,
+  "fullLedgerBytes": 31430,
+  "results": [
+    {
+      "k": 3,
+      "batchSize": 1,
+      "batches": 42,
+      "hit": 9,
+      "strong": 0,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Q13",
+          "D23"
+        ],
+        [
+          "Q13",
+          "A5"
+        ],
+        [
+          "Z3",
+          "B11"
+        ],
+        [
+          "Z12",
+          "C18"
+        ],
+        [
+          "Z17",
+          "D12"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z20",
+          "B8"
+        ],
+        [
+          "Z20",
+          "B3"
+        ],
+        [
+          "Z22",
+          "B3"
+        ],
+        [
+          "Z22",
+          "C12"
+        ],
+        [
+          "Z22",
+          "C11"
+        ],
+        [
+          "Z23",
+          "D7"
+        ]
+      ],
+      "meanCandidateRows": 3,
+      "totalContextBytes": 43991,
+      "reduction": 0.9666749996212294,
+      "relativeToFullLedgerOnce": 1.3996500159083678
+    },
+    {
+      "k": 3,
+      "batchSize": 4,
+      "batches": 11,
+      "hit": 13,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Q13",
+          "D23"
+        ],
+        [
+          "Q13",
+          "A5"
+        ],
+        [
+          "Z3",
+          "B11"
+        ],
+        [
+          "Z12",
+          "C18"
+        ],
+        [
+          "Z17",
+          "D12"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ],
+        [
+          "Z22",
+          "C11"
+        ]
+      ],
+      "meanCandidateRows": 7.636363636363637,
+      "totalContextBytes": 28198,
+      "reduction": 0.918439244497151,
+      "relativeToFullLedgerOnce": 0.8971683105313395
+    },
+    {
+      "k": 3,
+      "batchSize": 8,
+      "batches": 6,
+      "hit": 13,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Q13",
+          "D23"
+        ],
+        [
+          "Q13",
+          "A5"
+        ],
+        [
+          "Z3",
+          "B11"
+        ],
+        [
+          "Z12",
+          "C18"
+        ],
+        [
+          "Z17",
+          "D12"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ],
+        [
+          "Z22",
+          "C11"
+        ]
+      ],
+      "meanCandidateRows": 11.166666666666666,
+      "totalContextBytes": 22219,
+      "reduction": 0.8821773252730937,
+      "relativeToFullLedgerOnce": 0.7069360483614381
+    },
+    {
+      "k": 3,
+      "batchSize": 16,
+      "batches": 3,
+      "hit": 13,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Q13",
+          "D23"
+        ],
+        [
+          "Q13",
+          "A5"
+        ],
+        [
+          "Z3",
+          "B11"
+        ],
+        [
+          "Z12",
+          "C18"
+        ],
+        [
+          "Z17",
+          "D12"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ],
+        [
+          "Z22",
+          "C11"
+        ]
+      ],
+      "meanCandidateRows": 18,
+      "totalContextBytes": 17340,
+      "reduction": 0.8160992682150812,
+      "relativeToFullLedgerOnce": 0.5517021953547566
+    },
+    {
+      "k": 3,
+      "batchSize": 42,
+      "batches": 1,
+      "hit": 15,
+      "strong": 1,
+      "miss": [
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Q13",
+          "D23"
+        ],
+        [
+          "Z3",
+          "B11"
+        ],
+        [
+          "Z12",
+          "C18"
+        ],
+        [
+          "Z17",
+          "D12"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ],
+        [
+          "Z22",
+          "C11"
+        ]
+      ],
+      "meanCandidateRows": 43,
+      "totalContextBytes": 13817,
+      "reduction": 0.5603881641743558,
+      "relativeToFullLedgerOnce": 0.4396118358256443
+    },
+    {
+      "k": 5,
+      "batchSize": 1,
+      "batches": 42,
+      "hit": 14,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Z3",
+          "B11"
+        ],
+        [
+          "Z12",
+          "C18"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z20",
+          "B8"
+        ],
+        [
+          "Z22",
+          "C12"
+        ],
+        [
+          "Z22",
+          "C11"
+        ],
+        [
+          "Z23",
+          "D7"
+        ]
+      ],
+      "meanCandidateRows": 5,
+      "totalContextBytes": 72236,
+      "reduction": 0.9452782449282608,
+      "relativeToFullLedgerOnce": 2.298313713013045
+    },
+    {
+      "k": 5,
+      "batchSize": 4,
+      "batches": 11,
+      "hit": 16,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Z3",
+          "B11"
+        ],
+        [
+          "Z12",
+          "C18"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ],
+        [
+          "Z22",
+          "C11"
+        ]
+      ],
+      "meanCandidateRows": 13,
+      "totalContextBytes": 48176,
+      "reduction": 0.8606542677812166,
+      "relativeToFullLedgerOnce": 1.5328030544066178
+    },
+    {
+      "k": 5,
+      "batchSize": 8,
+      "batches": 6,
+      "hit": 16,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Z3",
+          "B11"
+        ],
+        [
+          "Z12",
+          "C18"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ],
+        [
+          "Z22",
+          "C11"
+        ]
+      ],
+      "meanCandidateRows": 19.5,
+      "totalContextBytes": 39045,
+      "reduction": 0.7929525930639516,
+      "relativeToFullLedgerOnce": 1.2422844416162901
+    },
+    {
+      "k": 5,
+      "batchSize": 16,
+      "batches": 3,
+      "hit": 18,
+      "strong": 1,
+      "miss": [
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Z12",
+          "C18"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ],
+        [
+          "Z22",
+          "C11"
+        ]
+      ],
+      "meanCandidateRows": 31,
+      "totalContextBytes": 30445,
+      "reduction": 0.6771131615229611,
+      "relativeToFullLedgerOnce": 0.9686605154311168
+    },
+    {
+      "k": 5,
+      "batchSize": 42,
+      "batches": 1,
+      "hit": 19,
+      "strong": 1,
+      "miss": [
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ],
+        [
+          "Z22",
+          "C11"
+        ]
+      ],
+      "meanCandidateRows": 59,
+      "totalContextBytes": 19453,
+      "reduction": 0.3810690423162584,
+      "relativeToFullLedgerOnce": 0.6189309576837416
+    },
+    {
+      "k": 8,
+      "batchSize": 1,
+      "batches": 42,
+      "hit": 17,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Z3",
+          "B11"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z20",
+          "B8"
+        ],
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 8,
+      "totalContextBytes": 116565,
+      "reduction": 0.911697195582019,
+      "relativeToFullLedgerOnce": 3.708717785555202
+    },
+    {
+      "k": 8,
+      "batchSize": 4,
+      "batches": 11,
+      "hit": 19,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 20.818181818181817,
+      "totalContextBytes": 79026,
+      "reduction": 0.7714227865675527,
+      "relativeToFullLedgerOnce": 2.5143493477569203
+    },
+    {
+      "k": 8,
+      "batchSize": 8,
+      "batches": 6,
+      "hit": 19,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 31,
+      "totalContextBytes": 63925,
+      "reduction": 0.6610191960971471,
+      "relativeToFullLedgerOnce": 2.033884823417117
+    },
+    {
+      "k": 8,
+      "batchSize": 16,
+      "batches": 3,
+      "hit": 20,
+      "strong": 1,
+      "miss": [
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 48,
+      "totalContextBytes": 49163,
+      "reduction": 0.47859794251776433,
+      "relativeToFullLedgerOnce": 1.564206172446707
+    },
+    {
+      "k": 8,
+      "batchSize": 42,
+      "batches": 1,
+      "hit": 20,
+      "strong": 1,
+      "miss": [
+        [
+          "Q11",
+          "A15"
+        ],
+        [
+          "Q12",
+          "A15"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 80,
+      "totalContextBytes": 26608,
+      "reduction": 0.1534202990773147,
+      "relativeToFullLedgerOnce": 0.8465797009226853
+    },
+    {
+      "k": 12,
+      "batchSize": 1,
+      "batches": 42,
+      "hit": 21,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 12,
+      "totalContextBytes": 172616,
+      "reduction": 0.869236246837265,
+      "relativeToFullLedgerOnce": 5.492077632834871
+    },
+    {
+      "k": 12,
+      "batchSize": 4,
+      "batches": 11,
+      "hit": 21,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 29.363636363636363,
+      "totalContextBytes": 110740,
+      "reduction": 0.6796922453938044,
+      "relativeToFullLedgerOnce": 3.5233853006681515
+    },
+    {
+      "k": 12,
+      "batchSize": 8,
+      "batches": 6,
+      "hit": 21,
+      "strong": 1,
+      "miss": [
+        [
+          "Q9",
+          "D7"
+        ],
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 41.666666666666664,
+      "totalContextBytes": 85476,
+      "reduction": 0.5467387846006999,
+      "relativeToFullLedgerOnce": 2.7195672923958
+    },
+    {
+      "k": 12,
+      "batchSize": 16,
+      "batches": 3,
+      "hit": 22,
+      "strong": 1,
+      "miss": [
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 63,
+      "totalContextBytes": 64076,
+      "reduction": 0.32043694983561355,
+      "relativeToFullLedgerOnce": 2.0386891504931595
+    },
+    {
+      "k": 12,
+      "batchSize": 42,
+      "batches": 1,
+      "hit": 24,
+      "strong": 2,
+      "miss": [],
+      "meanCandidateRows": 92,
+      "totalContextBytes": 30339,
+      "reduction": 0.03471205854279347,
+      "relativeToFullLedgerOnce": 0.9652879414572065
+    },
+    {
+      "k": 24,
+      "batchSize": 1,
+      "batches": 42,
+      "hit": 22,
+      "strong": 1,
+      "miss": [
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 24,
+      "totalContextBytes": 343909,
+      "reduction": 0.7394747208460222,
+      "relativeToFullLedgerOnce": 10.94206172446707
+    },
+    {
+      "k": 24,
+      "batchSize": 4,
+      "batches": 11,
+      "hit": 22,
+      "strong": 1,
+      "miss": [
+        [
+          "Z17",
+          "A18"
+        ],
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 51.36363636363637,
+      "totalContextBytes": 192878,
+      "reduction": 0.44211378821623815,
+      "relativeToFullLedgerOnce": 6.136748329621381
+    },
+    {
+      "k": 24,
+      "batchSize": 8,
+      "batches": 6,
+      "hit": 23,
+      "strong": 1,
+      "miss": [
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 65.16666666666667,
+      "totalContextBytes": 132801,
+      "reduction": 0.29578428253261213,
+      "relativeToFullLedgerOnce": 4.225294304804327
+    },
+    {
+      "k": 24,
+      "batchSize": 16,
+      "batches": 3,
+      "hit": 23,
+      "strong": 1,
+      "miss": [
+        [
+          "Z22",
+          "C12"
+        ]
+      ],
+      "meanCandidateRows": 79.33333333333333,
+      "totalContextBytes": 80129,
+      "reduction": 0.15018559762435035,
+      "relativeToFullLedgerOnce": 2.5494432071269486
+    },
+    {
+      "k": 24,
+      "batchSize": 42,
+      "batches": 1,
+      "hit": 24,
+      "strong": 2,
+      "miss": [],
+      "meanCandidateRows": 95,
+      "totalContextBytes": 31019,
+      "reduction": 0.013076678332803016,
+      "relativeToFullLedgerOnce": 0.986923321667197
+    }
+  ],
+  "limitations": "Same retrospective nonexhaustive annotations as pilot 34, no independent adjudication. Union by original query row order, not actual source-thread packing. Cost counts only baseline candidate rows, excludes query text, framing, output and inference. Full-ledger-once is a lower-bound reference only."
+}
