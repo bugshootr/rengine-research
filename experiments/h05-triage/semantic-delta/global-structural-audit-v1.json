@@ -1,0 +1,93 @@
+{
+  "schema": "global-structural-audit-v1",
+  "date": "2026-12-14",
+  "branch": "exp/h05-triage",
+  "method": "Exact logic of canonical prepack-validator-v1.js reproduced in JavaScript tool runtime; independent candidate, plan, frozen header, provenance, source blob and journal checks; global target uniqueness and snapshot verification.",
+  "planBlobs": {
+    "P": "ba4fef808fc987efb51702f794cfc2e2529b08f5",
+    "E": "53dd7c3aed71315212271efe8b4f9747a7a96617"
+  },
+  "parts": [
+    {
+      "path": "audit-v1/part-01.json",
+      "blobSha": "f1aec43cb27a4582dcec01e45b2d6a0f0f716bf8"
+    },
+    {
+      "path": "audit-v1/part-02.json",
+      "blobSha": "ad05284472f5d7b4e751b5dac17dcfb261c11de0"
+    },
+    {
+      "path": "audit-v1/part-03.json",
+      "blobSha": "d62e81483b3cf7df4befc3debdaf3e41aef8e5d6"
+    },
+    {
+      "path": "audit-v1/part-04.json",
+      "blobSha": "86195772341b8a74b18bc30b521ffeb0d9c07cab"
+    },
+    {
+      "path": "audit-v1/part-05.json",
+      "blobSha": "ffc73a8d45c8989c9fe31fc0c68ab35dcc7c76f3"
+    },
+    {
+      "path": "audit-v1/part-06.json",
+      "blobSha": "fad711d8798811d615d9d9630caf83c4b0a6ff79"
+    },
+    {
+      "path": "audit-v1/part-07.json",
+      "blobSha": "fdf9ae98a1d22363821e236edb266be93274728f"
+    },
+    {
+      "path": "audit-v1/part-08.json",
+      "blobSha": "2c1bb493b964324c7f0195b813fbe913ed489cd2"
+    }
+  ],
+  "summary": {
+    "P": {
+      "packs": 50,
+      "valid": 50,
+      "targets": 4937,
+      "covered": 4523,
+      "excluded": 414,
+      "rows": 1658,
+      "pointerMemberships": 19394,
+      "availablePointerMemberships": 20866,
+      "ledgerChars": 558174,
+      "timedPacks": 40
+    },
+    "E": {
+      "packs": 8,
+      "valid": 8,
+      "targets": 868,
+      "covered": 780,
+      "excluded": 88,
+      "rows": 205,
+      "pointerMemberships": 2952,
+      "availablePointerMemberships": 3371,
+      "ledgerChars": 93719,
+      "timedPacks": 8
+    },
+    "all": {
+      "packs": 58,
+      "valid": 58,
+      "targets": 5805,
+      "covered": 5303,
+      "excluded": 502,
+      "rows": 1863,
+      "pointerMemberships": 22346,
+      "availablePointerMemberships": 24237,
+      "ledgerChars": 651893,
+      "timedPacks": 48
+    },
+    "uniqueTargets": 5805,
+    "duplicateTargets": [],
+    "globalErrors": [],
+    "individualErrors": [],
+    "structuralPass": true
+  },
+  "limitations": [
+    "No full semantic audit or external-media acceptance.",
+    "Pointer counts are pack memberships, not globally distinct pointers.",
+    "Original Node.js file was inspected, its validation logic independently reproduced, not executed through Node.",
+    "No production acceptance; candidate files unchanged."
+  ]
+}
