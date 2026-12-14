@@ -1,0 +1,433 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P014",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "042ec417f615ff8eaefc9d6488f310c8e1360e79",
+  "sourceBlobSha": "21bf6de9f5d860c96c7cac589ed141973eb0a2f3",
+  "auditBlobSha": "ad57b5d0bd397c745ce54f3fed72a2ad6a485bac",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R7028",
+    "R7029",
+    "R7030",
+    "R7031",
+    "R7032",
+    "R7033",
+    "R7034",
+    "R7035",
+    "R7036",
+    "R7037",
+    "R7038",
+    "R7039",
+    "R7040",
+    "R7041",
+    "R7042",
+    "R7043",
+    "R7044",
+    "R7045",
+    "R7046",
+    "R7047",
+    "R7048",
+    "R7049",
+    "R7050",
+    "R7051",
+    "R7052",
+    "R7053",
+    "R6824",
+    "R6825",
+    "R6826",
+    "R6827",
+    "R6828",
+    "R6829",
+    "R6940",
+    "R6830",
+    "R6937",
+    "R6938",
+    "R6939",
+    "R6831",
+    "R6935",
+    "R6936",
+    "R6832",
+    "R6833",
+    "R6834",
+    "R6835",
+    "R6836",
+    "R6910",
+    "R6911",
+    "R6912",
+    "R6913",
+    "R7026",
+    "R6914",
+    "R6915",
+    "R6916",
+    "R6917",
+    "R6918",
+    "R6919",
+    "R6920",
+    "R6921",
+    "R6922",
+    "R6923",
+    "R6924",
+    "R6925",
+    "R6926",
+    "R6927",
+    "R6928",
+    "R6929",
+    "R6930",
+    "R6931",
+    "R6932",
+    "R6933",
+    "R6598",
+    "R6599",
+    "R6600",
+    "R6601",
+    "R6602",
+    "R6603",
+    "R6604",
+    "R6534",
+    "R6535",
+    "R6536",
+    "R6537",
+    "R6643",
+    "R6644",
+    "R6538",
+    "R6539",
+    "R6540",
+    "R6541",
+    "R6542",
+    "R6543",
+    "R6544"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 22,
+    "uniqueEvidence": 407,
+    "coveredTargets": 90,
+    "excludedTargets": 0,
+    "totalTargets": 90,
+    "contextCount": 0
+  },
+  "ledger": "# OneDrive/SharePoint architecture Jul2020\nServer2019 on-prem|~300 users,30+ shares logon net use scripts group-based (Sales G:), VPN maps disappear between logons slow rerun; management resists nested consolidation, overlapping groups duplicate maps; O365 Business Standard Dell quote,500GB–1TB/user Azure cost/CPU/AD sync concerns, pricing unanswered; R7046 separately asks monthly per-user Azure-primary cost if onsite server removed or backup only; no current cloud products, seeks to reduce remote VPN/map burden; asks whether domain login shows storage under This PC, UX untested|OP and separate question|30719-30726,30739-30741,30791-30795,30802-30805,30834-30837\nPersonal vs shared|OneDrive personal/home drives not server sync or drive letter, client-cloud SharePoint backend single user; team shared libraries SharePoint site via browser or user-selected library sync with OneDrive agent (not automatic on group login), O365/AzureAD licenses/group membership private vs public, 1TB personal per licensed user claim; team data owned by departing employee creates access/admin risk, deleted AD/AAD account retention uncertain; restrict personal sharing transient/secure files|advice/claims|30727-30731,30748-30753,30759-30768,30779-30782,30800-30801,30806-30819,30847-30850\nAzure File Sync|replicate on-prem shares to storage account, mapped drives/DFS-N or direct Azure access, secondary Azure/site server replication replacing DFS-R/robocopy; tier frequently used files locally e.g.4TB SSD+80TB cloud, OP proposes Ryzen3 2TB NVMe local replicas; simpler existing shares, cloud identities not necessarily needed for normal local access; https://docs.microsoft.com/en-us/azure/storage/files/storage-sync-files-planning https://docs.microsoft.com/en-us/azure/storage/files/storage-sync-cloud-tiering|advice/illustrative capacity, no cost answer|30732-30738,30754-30758,30783-30787,30834-30837\nSharePoint migration|several months legacy DMS transition mostly end-user training vs technical work, architecture critical; migration guide https://docs.microsoft.com/en-us/sharepointmigration/fileshare-to-odsp-migration-guide ,150+ licenses FastTrack engineer claim, plans https://www.microsoft.com/en-gb/microsoft-365/sharepoint/compare-sharepoint-plans?SilentAuth=1&f=255&MSPPError=-2147217396 ; coauthoring seamless/no noticeable lag except macros per reply, identity provider queried; changes access/work/collaboration, prior architecture research advised|report/advice dated|30742-30747,30758,30788-30799\nSync failure|deep nested folders OneDrive/SharePoint sync major CPU/resource processing, constant conflicts/duplicates/overwrites/data loss, deleted items resurrected with computer name; MS support allegedly declines troubleshooting paths over ~80 chars with spaces/special chars even if they work, not an established engine limit, intermittent Fiddler logs infeasible all PCs24h, support says SP not file storage; repeated post same author, not independent evidence|negative report, limit unverified|30769-30778,30820-30831\nHybrid workflow|SharePoint not drop-in or on-prem mesh, some data local; SMB high-latency remote poor vs SP improvement, office may downgrade; sync only daily libraries due local space/browser others; one removed on-prem shares uploaded SP, generally works except simultaneous offline edits conflict/ticket; GPO sync libraries Explorer folder hit/miss|reports/advice|30854-30865,30870-30871\nDrive mappings|user GPO reconnect/persistent rather than scripts, force VPN SSO/cert/2FA, maintain domain trust/control even cloud|advice|30800-30801,30832-30833,30861\nKFM/Teams|GPO OneDrive Desktop/Documents/Pictures/Favorites redirect, local sync cloud/mobile access, autologin Files On-Demand; personal drives migration saves ~15TB one org; Teams group sharing calendar/video/chat COVID useful deploy lightweight client or browser; SP modules/wiki useful but archaic opinion|reports/advice|30838-30846,30851-30853,30866-30872\nWebDrive|stable mappings logoff/reboot claimed, drive letters Explorer/native apps, default no local sync, Backup Sync/offline options, https://www.webdrive.com https://www.webdrive.com/download; downloadable trial offered|vendor promotion|30873-30880\n# Remote KFM Aug2020\nDeployment|COVID remote refresh one onsite helpdesk images bench laptops, LanDesk remote old PC/RDP new cache account before ship; insufficient login/logoff cycles for GPO KFM, no VPN SBL/DC at login, cannot enable currently; query users working KFM and remote force local policy desired|OP|29970-29979\nLocal policy/reporting|set image local vs domain policy so DC unnecessary; user-context logon PowerShell hostname/$Env:username + [Environment]::GetFolderPath Desktop/MyDocuments/MyPictures, PSObject CSV Export-Csv -NoTypeInformation -NoOverwrite $env:TEMP\\userlibraries.csv; retrieve/email results; existing remote manual OneDrive sync, deployment checklist user enables backup; email collection may become noisy quickly|proposals/OP adoption|29980-30002,30420\nVPN alternatives|gpupdate /force + gpresults /r (source spelling, untested) proposed but policy login/restart lacks SBL; CheckPoint secure domain login worked COVID, Cisco ASA SBL suggested; local login VPN switch user fails Cisco AnyConnect terminates session; other VPN similarly disconnects; RDP cache/update/reboot suggestion, TS RDP applies to server not laptop; Always On VPN assumes stable connections, >20k deployed, tests promising but capacity not yet proven|reports/advice|30003-30016,30421-30431\nOther deployment|SP Migration Tool manual user files to OD, GPO login 3 registry keys (unspecified), docs/pics/desktop Files On-Demand saves small SSD, image registry proposal; historical admin-assisted temporary credential caching before shipping and immediate user password change reported, not security-endorsed; alternative admin login before user sets password; AAD-only users change anytime; alternative SCCM remote screen Teams user logs in personally without impersonation, checks mappings/apps, builds Outlook overnight if shipping delayed|reports/advice|30017-30039\n# Shared folders browser links Jul2024\nVBA internship|wealth management student2mo internship halfway, 3 linked xlsm desktop Excel macros required; 2 corporate test accounts initially worked, since lateMay random accounts/PCs shared folders links browser not Explorer/Excel, thousands alleged/no fix month; independent confirmations disrupted workflows, previous Dropbox->OD migration reluctance; https://answers.microsoft.com/en-us/msoffice/forum/all/shared-folders-on-onedrive-are-appearing-as-a-link/581e271b-6c49-47e3-84fb-5fbd69cbceca; applied-maths engineering student spent weeks on three files; browser cannot run macros, fears nontechnical boss blaming intern for cloud bug|reports|30334-30347,30355,30390-30397\nDropbox|immediate OP success editing warning, desktop sync shared recipients/Office coauthoring/autosave/Teams claimed, price objection; another workplace pivot same bug; OP would abandon project without replacement|reports|30360-30370,30376-30377,30382-30384,30398-30400,30407\nWorkarounds|local filename VBA gist https://gist.github.com/guwidoe/038398b6be1b16c458365716a921814d breaks on updates, rejected wrong issue; move outside OD/downloads, open directly Excel untested, download/edit/upload or rclone sync+backup linked macro concern; GoogleDrive feasibility macros/dual platform impractical, document reversal|proposals|30348-30359,30716,30371-30375,30388-30389,30401-30406\nSaaS risk|SharePoint365 key feature removed after >1y planning discovered implementation despite release note review, project scrapped estimated2x cost/3x time/client lost; preserve pivot; former VBA/Access mapped drives slow remote sites vs cloud benefits; separate access denied2mo finals project3wk scrapped poor support, other user Google Sheets shared/Excel private; former IT worker would have welcomed cloud remote access but feature/service cuts motivate old workflow preference|reports/advice|30378-30381,30385-30387,30408-30412\n# OneDrive exclusion Sep2026\nVMDK block|Set-SPOTenantSyncClientRestriction existing cloud files stay; first reply claims no downloads/active-sync local removal; separate reply cites upload-only block, downloads continue, subsequent acknowledgement of correction; local removal assertion unresolved, local changes not uploaded, disk cleanup needed; ~8h policy propagation, test one user/client version and next day, sync errors/tickets preannounce; https://learn.microsoft.com/en-us/sharepoint/block-file-types; delay may trigger redundant configuration or premature rollback|contradiction/correction, removal claim unverified|28935-28965\nFolder exclusion|PowerShell module folder sync block/Intune policy unresolved, admin vs personal scope queried; MS support ticket suggested|questions/advice|28966-28972\n# Path limits Jul-Nov2026\nSharePoint shortcuts|400char cloud URL vs Windows260 local path incl long org root and nested folders, sync errors; LongPathsEnabled helps Unicode Win32 but OD engine allegedly not fully honors, shorten root/org name; official docs https://support.microsoft.com/en-us/onedrive/restrictions-and-limitations-in-onedrive-and-sharepoint#filenamepathlengths cited256 limit with unspecified component/path scope, Excel218 target, OSX1024 tentative claim; OSX commenter has not tried registry change; compounding limits not independently verified|OP/replies|28715-28727,28732-28744\nWindows Explorer|7Zip delete/rename long paths workaround; Explorer workarounds rely short filename generation, full compliance would break MAX_PATH shell extensions requiring recompile claim; user education against >256 nesting vs frustration longstanding|reports/opinions|28728-28731,29153-29157\nRemediation|pre-migration file share scan checks long paths/macros external references https://lieben.nu/liebensraum/2026/07/thorough-reporting-of-a-fileshare-before-migration-to-sharepoint-and-teams/ ; free existing M365/Excel218 remediation https://github.com/jflieben/assortedFunctionsV2/tree/main/Sharepoint%20Fixes ; actual org Long Name Business Group->LNBG and shallower hierarchy, MS365 UI changed since prior year, higher-level folder rename may be easy if high enough in path per reply, exact method unanswered|author/tool leads and report|28745-28754\n# UNLINKED\n",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 1,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Preserve starting state and question",
+      "pointers": [
+        30720,
+        30723,
+        30724,
+        30725
+      ]
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 1,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Distinct respondent and scenario",
+      "pointers": [
+        30741,
+        30834,
+        30835,
+        30836,
+        30837
+      ]
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 2,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Group access differs from optional sync",
+      "pointers": [
+        30748,
+        30749,
+        30750,
+        30751,
+        30752
+      ]
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 4,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Workflow and preparatory scope",
+      "pointers": [
+        30743,
+        30744,
+        30745,
+        30746,
+        30747
+      ]
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 5,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Support policy allegation distinct from product constraint",
+      "pointers": [
+        30770,
+        30823
+      ]
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 9,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Vendor trial",
+      "pointers": [
+        30879
+      ]
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 11,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Scale caveat",
+      "pointers": [
+        29998,
+        29999
+      ]
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 12,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Preserve original typo without presenting as tested command",
+      "pointers": [
+        30003,
+        30004,
+        30005,
+        30006
+      ]
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 12,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Prerequisite and test result",
+      "pointers": [
+        30012,
+        30013,
+        30014,
+        30015
+      ]
+    },
+    {
+      "auditFinding": 10,
+      "originalRow": 13,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Preserve historical practice and safer alternative, high level",
+      "pointers": [
+        30026,
+        30027,
+        30028,
+        30029,
+        30030,
+        30031,
+        30036,
+        30037,
+        30038
+      ]
+    },
+    {
+      "auditFinding": 11,
+      "originalRow": 14,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Investment and operational consequence",
+      "pointers": [
+        30336,
+        30337,
+        30338,
+        30339,
+        30340,
+        30341,
+        30345
+      ]
+    },
+    {
+      "auditFinding": 12,
+      "originalRow": 17,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Tradeoff",
+      "pointers": [
+        30386,
+        30387
+      ]
+    },
+    {
+      "auditFinding": 13,
+      "originalRow": 18,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Correction distinguished from unsupported local deletion",
+      "pointers": [
+        28944,
+        28945,
+        28947,
+        28950,
+        28951,
+        28952,
+        28960
+      ]
+    },
+    {
+      "auditFinding": 14,
+      "originalRow": 18,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Operational consequence",
+      "pointers": [
+        28961,
+        28962
+      ]
+    },
+    {
+      "auditFinding": 15,
+      "originalRow": 20,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Clarify unverified scope",
+      "pointers": [
+        28736,
+        28737,
+        28738,
+        28739,
+        28740,
+        28741,
+        28742,
+        28743
+      ]
+    },
+    {
+      "auditFinding": 16,
+      "originalRow": 22,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Condition explicit",
+      "pointers": [
+        28753,
+        28754
+      ]
+    },
+    {
+      "auditFinding": 17,
+      "originalRow": 20,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "Official documentation URL retained; external scope not independently verified.",
+      "pointers": [
+        28743
+      ]
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    },
+    {
+      "original": 21,
+      "corrected": 21
+    },
+    {
+      "original": 22,
+      "corrected": 22
+    }
+  ],
+  "limitations": [
+    "Targeted source records verified for all findings; unchanged clauses preserved. External documentation uninspected, no production acceptance. Exact validator logic reproduced in JS."
+  ],
+  "elapsedMs": 84510,
+  "origin": "C05"
+}
