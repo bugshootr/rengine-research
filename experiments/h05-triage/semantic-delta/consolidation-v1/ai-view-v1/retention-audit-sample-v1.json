@@ -1,0 +1,539 @@
+{
+  "schema": "thematic-retention-sample-v1",
+  "status": "audit_sample_not_benchmark_gold",
+  "method": "Within each primary theme, FNV-1a 32-bit hash of H03-retention-audit-v1:<rowId>, choose two lowest hashes, except media choose one. Frozen selection from routing before reading claim output.",
+  "routingBlobSha": "2866519129667bb1a13b46a8282d514f346934e5",
+  "sources": [
+    {
+      "part": 1,
+      "sha": "8be789ce5128ec8de21e6ad8914ade6b0c2522ce"
+    },
+    {
+      "part": 2,
+      "sha": "35cf37e3846dccc7d8521bbec72678e9c1fdb277"
+    },
+    {
+      "part": 3,
+      "sha": "149143d200751ea8bd4e36fca526f4207044023b"
+    },
+    {
+      "part": 4,
+      "sha": "93a8fc125e23b06f169d3164081ed6516eb554c2"
+    },
+    {
+      "part": 5,
+      "sha": "81df68258422add6e2eca7f65237a0d98e1a4880"
+    },
+    {
+      "part": 6,
+      "sha": "f2fa8c6330110461fd7db34fc619b62650624231"
+    },
+    {
+      "part": 7,
+      "sha": "5ade006bab80ac49be50bb6185cbf4800fe235aa"
+    },
+    {
+      "part": 8,
+      "sha": "05eed1f84d8ccd3eb85da4c59a62f8628d47381e"
+    }
+  ],
+  "rows": [
+    {
+      "theme": "stability",
+      "row": {
+        "id": "E007:25",
+        "topic": "Fedora updates",
+        "subject": "Update rollback strategy",
+        "claim": "BTRFS snapshots/Snapper suggested; Fedora Atomic/Universal Blue variants recommended to mitigate update breakage, not guarantee",
+        "qualifier": "advice",
+        "evidence": "33259-33262",
+        "targets": [
+          "R7677",
+          "R7678",
+          "R7679",
+          "R7680"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "stability",
+      "row": {
+        "id": "E007:24",
+        "topic": "Fedora updates",
+        "subject": "Fedora robustness",
+        "claim": "Server10y now F44, PC since34, laptop broken update3y ago due battery depletion/unplugged; Kinoite PC/laptop upgrades easy; Discover may crash app removal, update failures frequent for another; offline update during reboot recommended, sudo dnf update successful or diagnostic; GNOME updates may break third-party extensions",
+        "qualifier": "reports/proposals",
+        "evidence": "33243-33258",
+        "targets": [
+          "R7671",
+          "R7672",
+          "R7673",
+          "R7674",
+          "R7675",
+          "R7676"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "adoption",
+      "row": {
+        "id": "P003:18",
+        "topic": "Professional software and migration constraints",
+        "subject": "Native software availability",
+        "claim": "Windows-dependent examples AutoCAD, SolidWorks, Adobe, MS365 and professional accounting/tax; correction: several Autodesk products do support Linux, VFX worker reports Linux with Maya and other modeling/animation tools; designers may have no professional choice of Adobe alternatives, browser-based job avoids issue",
+        "qualifier": "experience and claims",
+        "evidence": "22794-22798,22807-22808,22811-22814",
+        "targets": [
+          "R5218",
+          "R5219",
+          "R5221"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "adoption",
+      "row": {
+        "id": "P013:18",
+        "topic": "Mint comparison Dec2026",
+        "subject": "Retired user",
+        "claim": "no Windows apps needed, Windows update bricked laptop, Mint5–6y trouble-free until Brave1.101.63 APT crash launch, prior version downgrade fixed (~15min research), Flatpak download failed; APT+some Flatpaks, tray brown dot click updates",
+        "qualifier": "report",
+        "evidence": "36048-36061",
+        "targets": [
+          "R8377"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "ergonomics",
+      "row": {
+        "id": "E007:15",
+        "topic": "KDE Windows appearance",
+        "subject": "KDE Plasma satire Mar2023",
+        "claim": "Root title claims return to Windows but screenshot unread; R2390 reports satire label; R2391 describes default KDE Plasma with Windows wallpaper/start menu logo, commenters surprised two changes resemble Win11, KDE low-friction Windows transition and preferred over real Windows; activate-linux omitted per reply; software PM customized KDE Win11-like for frequent screen sharing, >1y nobody noticed",
+        "qualifier": "text attribution only, screenshot/GIF content unresolved",
+        "evidence": "11505-11514,11521-11530,11534-11535",
+        "targets": [
+          "R2389",
+          "R2390",
+          "R2391",
+          "R2392",
+          "R2393",
+          "R2394",
+          "R2399",
+          "R2400",
+          "R2401",
+          "R2402",
+          "R2403",
+          "R2405"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "ergonomics",
+      "row": {
+        "id": "P007:4",
+        "topic": "Desktop migration and display",
+        "subject": "Suspend and monitors",
+        "claim": "Ask distro/version/GPU/proprietary drivers/DP/DE; one user hibernate never worked, another Windows hibernate failed 10–20% by estimate; Mint user without discrete GPU also reports login/monitor rotation, suspects Wayland recognition and claims RPM/openSUSE standby better; sudo pm-suspend test suggested, OP planned not tested; separate user reports resolution/scaling/layout changes and GTK drawing affected by differing resolutions, GTK3 helped, Ubuntu worse PopOS initially okay then same issues, improved over four years",
+        "qualifier": "reports and untested hypotheses",
+        "evidence": "14825-14828,14832-14833,14861-14869,14871-14877,14891-14899",
+        "targets": [
+          "R3090",
+          "R3092",
+          "R3096",
+          "R3097",
+          "R3098",
+          "R3099",
+          "R3100",
+          "R3107"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "coexistence",
+      "row": {
+        "id": "P003:31",
+        "topic": "Virtualization and passthrough",
+        "subject": "AutoCAD performance",
+        "claim": "One user built VDI for hundreds of Autodesk users; separate question asks whether power-user production achieved zero lag on large site plans/complex buildings and how, unanswered; another user reports KVM/QEMU VFIO AutoCAD feels like bare metal with sufficient CPU/RAM, dedicated video card and USB controller; actual file/project sizes asked but unanswered",
+        "qualifier": "firsthand, unresolved scale",
+        "evidence": "24073-24081",
+        "targets": [
+          "R5531",
+          "R5532",
+          "R5533",
+          "R5534"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "coexistence",
+      "row": {
+        "id": "P003:30",
+        "topic": "Virtualization and passthrough",
+        "subject": "Gaming limits",
+        "claim": "Author reports kernel anti-cheat may block VMs and attempts to bypass risk permanent bans; blanket claim other games work disputed by reply reporting some noncompetitive games also fail on Linux; VFIO still useful for Windows-only software not working in Wine, e.g. AutoCAD",
+        "qualifier": "claims and counterexample",
+        "evidence": "24066-24069,24072",
+        "targets": [
+          "R5528",
+          "R5530"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "gaming",
+      "row": {
+        "id": "P035:68",
+        "topic": "Overwatch and AC on Linux (r/linux thread 2026-03)",
+        "subject": "Overwatch works",
+        "claim": "Overwatch reported working since day one; same commenter plays Overwatch and Marvel Rivals, both work",
+        "qualifier": "firsthand",
+        "evidence": "19011,19024,19029,19042,19056-19058",
+        "targets": [
+          "R4183",
+          "R4186",
+          "R4187",
+          "R4195",
+          "R4202"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "gaming",
+      "row": {
+        "id": "E007:20",
+        "topic": "macOS migration and gaming",
+        "subject": "Fn keyboard workaround",
+        "claim": "Settings Keyboard shortcuts remove shortcut; Karabiner remap Fn→second Control and right Cmd/Option→Fn if needed; remove extra input sources; OP removed Chinese layout/learned Control",
+        "qualifier": "advice/outcome",
+        "evidence": "10413-10423",
+        "targets": [
+          "R2110",
+          "R2111"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "creative",
+      "row": {
+        "id": "E007:14",
+        "topic": "AI-developed Office and Adobe alternatives",
+        "subject": "Craft vs LibreOffice features",
+        "claim": "R4864 finds LO cumbersome filtering/duplicates/highlighting/data transformation missing or buried vs Excel formula/Ribbon, preference not necessarily functionality; word processor unremarkable; DeckCraft closest PowerPoint/pptx handling, LO Impress clunky; separate R4865 reports customer files marked corrupt LO opened Gridcraft like Excel; another claims better Office compatibility despite early stage",
+        "qualifier": "reports, files/formats not independently tested",
+        "evidence": "21244-21253",
+        "targets": [
+          "R4863",
+          "R4864",
+          "R4865",
+          "R4866"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "creative",
+      "row": {
+        "id": "E007:12",
+        "topic": "AI-developed Office and Adobe alternatives",
+        "subject": "AI software adoption",
+        "claim": "Critic R4923 links AI to computer prices, R4927/R4928 argue app use supports AI, R4934/R4937 sarcastic water/environment objections; others blame RAM manufacturer profit or inevitability; R4935 says apps already made, no AI required at runtime, entirely local; R5054 counters Windows alternative; kernel anti-cheat remains blocker per commenter",
+        "qualifier": "opinions/claims not measured; linked GIFs/image unread",
+        "evidence": "21565-21574,22071-22072,21580,21582-21588",
+        "targets": [
+          "R4923",
+          "R4924",
+          "R4925",
+          "R4926",
+          "R4927",
+          "R4928",
+          "R5054",
+          "R4932",
+          "R4934",
+          "R4935",
+          "R4936",
+          "R4937"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "hardware",
+      "row": {
+        "id": "P018:9",
+        "topic": "Hardware repair",
+        "subject": "Migration concern",
+        "claim": "Windows10→Linux prior post https://www.reddit.com/r/computadores/s/KSPvYGakbo ; hardware CPU/GPU/RAM/SSD/PSU/game diagnostic/service competence; bootable technician Windows/Linux USB/Ventoy or bench SSD/HDD independent of client OS, no SSD required; reproduce bug, remove client SSD privacy, encryption key concern; Linux diagnostics easier per some; distro expertise disputed, separate hardware/software support",
+        "qualifier": "OP/advice",
+        "evidence": "13907-13924,13927-13930,13941-13948,13951,13956-13959,13961-13964",
+        "targets": [
+          "R2924",
+          "R2925",
+          "R2926",
+          "R2927",
+          "R2928",
+          "R2929",
+          "R2930",
+          "R2932",
+          "R2933",
+          "R2934",
+          "R2935",
+          "R2936",
+          "R2937",
+          "R2938",
+          "R2939",
+          "R2940",
+          "R2942",
+          "R2943"
+        ],
+        "context": [],
+        "baseline": [
+          "C125"
+        ]
+      }
+    },
+    {
+      "theme": "hardware",
+      "row": {
+        "id": "E004:7",
+        "topic": "Fingerprint enrollment and support May2026",
+        "subject": "HP Envy Ryzen4500U Jan2022",
+        "claim": "Thread title Fingerprint Disabled gallery https://www.reddit.com/gallery/ry9y5o uninspected; commenter new-gen reader Windows works Ubuntu migration issue, identify USB reader brand/model via lsusb e.g. Goodix, OP reports not listed; no solution",
+        "qualifier": "text report/gallery unresolved",
+        "evidence": "31267-31275,31869",
+        "targets": [
+          "R7163",
+          "R7164",
+          "R7165",
+          "R7166",
+          "R7167",
+          "R7295"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "anticheat",
+      "row": {
+        "id": "P035:56",
+        "topic": "Competitive/multiplayer impact (r/linux thread 2026-10)",
+        "subject": "Single player",
+        "claim": "Almost only SP; no issue",
+        "qualifier": "firsthand",
+        "evidence": "19232-19233",
+        "targets": [
+          "R4247"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "anticheat",
+      "row": {
+        "id": "P035:57",
+        "topic": "Competitive/multiplayer impact (r/linux thread 2026-10)",
+        "subject": "Barrier",
+        "claim": "Barrier to entry for Linux and Steam Machine; SP with MP (Elden Ring, Lords of Fallen) could become barrier",
+        "qualifier": "speculation",
+        "evidence": "19234-19240",
+        "targets": [
+          "R4248"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "audio",
+      "row": {
+        "id": "E007:27",
+        "topic": "Vibe-coded audio plugins",
+        "subject": "Musicians and vibe-coded plugins Dec2026",
+        "claim": "Video https://www.youtube.com/watch?v=Og4uFuf2qGg title claims data analysis, OP says linuxaudio mentioned; commenter criticizes host's 'my research' vs partner did research, local LLMs/triple checked without disclosed method, AI-style visuals alleged initially, AI-like prose recalled later without rewatch; cautions inconsistencies but allows useful insights; source lead https://www.reddit.com/r/linuxaudio/s/6Ltsobn6Ri; no dataset or actual video conclusions established",
+        "qualifier": "attributed criticism, video/link unread",
+        "evidence": "25438-25452",
+        "targets": [
+          "R5844",
+          "R5845",
+          "R5846",
+          "R5847"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "audio",
+      "row": {
+        "id": "P034:24",
+        "topic": "Bitwig Ubuntu recording diagnosis",
+        "subject": "Behringer Tube Ultragain MIC500 USB Aug2026",
+        "claim": "Windows/Ableton→Ubuntu/Bitwig novice bass line-in no detection, ALSA device/resource busy, fuser -v /dev/snd/* WirePlumber holds devices; switching PipeWire PCM USB Audio CODEC card2 dev0 subdevices0/1 recognized but no bass and audio-track record button grey, no other audio playing",
+        "qualifier": "OP report",
+        "evidence": "25144-25154,25168-25177,25206",
+        "targets": [
+          "R5788",
+          "R5790",
+          "R5798"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "office",
+      "row": {
+        "id": "P042:16",
+        "topic": "Work accounts and personal data",
+        "subject": "Teacher personal Word Oct2026",
+        "claim": "Graduated university Word license expired, public-school employee account for grad-school application personal laptop; separation recommendation incl email, legal seizure/investigation/mandated reporting risk alleged jurisdiction-dependent, commenter generally alleges OneDrive syncing/removing local copies and hard disentanglement (not a firsthand incident); personally shares/emails nonsensitive personal file to work temporarily then unshares; separation reduces stress",
+        "qualifier": "OP/opinions not established legal advice",
+        "evidence": "28612-28635,28648-28651",
+        "targets": [
+          "R6509",
+          "R6510",
+          "R6511",
+          "R6512",
+          "R6513",
+          "R6514",
+          "R6519"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "office",
+      "row": {
+        "id": "P042:17",
+        "topic": "Work accounts and personal data",
+        "subject": "Personal office alternatives",
+        "claim": "Free online Microsoft apps claimed, LibreOffice/AbiWord/Google Docs export PDF for formatting, LaTeX/TeXnicCenter science learning curve; contrary view web-only use acceptable depending contract, union/school board blocked desktop downloads for school IDs, no device access claimed not guarantee; generally keep work account off personal devices",
+        "qualifier": "advice/individual policy",
+        "evidence": "28636-28647",
+        "targets": [
+          "R6515",
+          "R6516",
+          "R6517",
+          "R6518"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "energy",
+      "row": {
+        "id": "P039:9",
+        "topic": "Suspend 2024 Acer and related",
+        "subject": "Dell Latitude Mint",
+        "claim": "originally shipped Ubuntu, kernel upgrade/autocpuconfig helped awake but lid suspend drains, long-time user Linux power management criticism; TLP user fans spin asleep without it, Fedora power-profiles-daemon only CPU claim",
+        "qualifier": "separate reports",
+        "evidence": "16092-16095,16873-16876",
+        "targets": [
+          "R3361",
+          "R3554"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "energy",
+      "row": {
+        "id": "P039:8",
+        "topic": "Suspend 2024 Acer and related",
+        "subject": "Diagnosis",
+        "claim": "hybrid graphics suggested (another user fix hearsay), same laptop no issue recommends hybrid or disable NVIDIA on battery; separate last-resort full NVIDIA disable; SSH/logs distinguish graphics failure; latest BIOS proposed as likely black-screen fix, unconfirmed; spec-specific Arch forum advice transferable, 6.5 kernel test; separate laptop refuses hibernate/S3 resume low-power Intel CPU bug suspected https://wiki.archlinux.org/title/intel_graphics#Crash/freeze_on_low_power_Intel_CPUs vendor fix and Windows laptops affected",
+        "qualifier": "reports/advice",
+        "evidence": "16104-16105,16107-16114,16862-16872",
+        "targets": [
+          "R3365",
+          "R3367",
+          "R3368",
+          "R3369",
+          "R3370",
+          "R3552",
+          "R3553"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "adjacent",
+      "row": {
+        "id": "P030:20",
+        "topic": "GNOME disposable software 2026",
+        "subject": "Disposable software thesis",
+        "claim": "everyday custom software easier than spreadsheet3y earlier; agents could make personal apps cheaper than searching/learning/adapting products, UI changes potentially beyond CLI→GUI; Linux/GTK/PipeWire/Python/libraries decades collective work essential; shift FOSS talent toward enabling infrastructure, free means of production and user control",
+        "qualifier": "OP prediction/advocacy",
+        "evidence": "26375-26398",
+        "targets": [
+          "R6053"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "adjacent",
+      "row": {
+        "id": "P030:21",
+        "topic": "GNOME disposable software 2026",
+        "subject": "Maintained alternative",
+        "claim": "another user mocked up GNOME music player then agent coded, 33 versions and counting bugfix/optimization; university programming and decades tech career, cares about code/performance/maintenance; shared repo, personal fit/seamless GNOME integration, AI positive for FOSS if effort/maintenance",
+        "qualifier": "separate report and opinion",
+        "evidence": "26419-26426",
+        "targets": [
+          "R6062"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    },
+    {
+      "theme": "media",
+      "row": {
+        "id": "E007:10",
+        "topic": "OS update satire and media-only records",
+        "subject": "Linux update meme thread May2026",
+        "claim": "R0471/R0472 image-only replies; no recoverable text; exact URLs preserved in mediaDependencies",
+        "qualifier": "uninspected images, not new substantive findings",
+        "evidence": "2567-2568",
+        "targets": [
+          "R0471",
+          "R0472"
+        ],
+        "context": [],
+        "baseline": []
+      }
+    }
+  ]
+}
