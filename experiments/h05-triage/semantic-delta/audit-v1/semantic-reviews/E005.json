@@ -1,0 +1,240 @@
+{
+  "id": "E005",
+  "candidateBlobSha": "bd005970b8f0f1900c912717898585e553c97b32",
+  "sourceBlobSha": "60e107ff596b40b57d5ed21d74ec3aac9bb565eb",
+  "chunkCountRead": 3,
+  "targetsReviewed": 128,
+  "rowsReviewed": 29,
+  "exclusionsReviewed": 16,
+  "contextRecordsReviewed": 23,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "classification": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 6,
+      "pointers": [
+        33840,
+        33841,
+        33842,
+        33843
+      ],
+      "targetIds": [
+        "R7857"
+      ],
+      "contextIds": [],
+      "explanation": "Ledger says Fairphone/PinePhone unavailable locally, while user only explicitly says importing would be very expensive; power-button behavior attributed to Google by speaker, not established general Android behavior.",
+      "proposedRepair": "Xiaomi migration|speaker attributes power-button AI shortcut to Google, no setting found, awkward shutdown combination; Fairphone/PinePhone import prohibitively expensive; chose iPhone|individual experience|33840-33843"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 6,
+      "pointers": [
+        33845,
+        33846,
+        33847,
+        33848
+      ],
+      "targetIds": [
+        "R7859"
+      ],
+      "contextIds": [],
+      "explanation": "Loss of previously purchased feature and claimed long prior availability omitted; useful distinction between changed default and removed option.",
+      "proposedRepair": "Android assistant|speaker reports legacy Assistant replaced by Gemini and no switch back, loss of feature present when phone bought, claimed available twenty years prior|dated subjective report|33845-33848"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 14,
+      "pointers": [
+        32190,
+        32191,
+        32192,
+        32193
+      ],
+      "targetIds": [
+        "R7400"
+      ],
+      "contextIds": [],
+      "explanation": "Fan error mainly on battery at startup is retained imprecisely as 'battery error'; source says reconnecting fan cable seemed to fix it, not confirmed resolution. Separate fan symptom from battery fault.",
+      "proposedRepair": "L14 Gen1|intermittent fan error at startup mostly on battery; reconnecting fan cable seemed to resolve it; separate touchpad contact cleaning/bending fixed clicker|owner report, fan fix tentative|32190-32193"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 15,
+      "pointers": [
+        32204,
+        32205,
+        32206
+      ],
+      "targetIds": [
+        "R7400"
+      ],
+      "contextIds": [],
+      "explanation": "LED/light-pipe variants retained, but developer's hypothesis about physical case aperture is absent; relevant when selecting fitting replacement, not confirmed compatibility.",
+      "proposedRepair": "Prometheus variants|same PCB shape, some underside semicircular LED and transparent light pipe; OP suspects models with case hole above reader; colors vary|physical fit hypothesis|32204-32206"
+    },
+    {
+      "classification": "material omission",
+      "severity": "material",
+      "rowOrdinal": 17,
+      "pointers": [
+        32221,
+        32222,
+        32223,
+        32224,
+        32225,
+        32226,
+        32227,
+        32228,
+        32229
+      ],
+      "targetIds": [
+        "R7401",
+        "R7402",
+        "R7403",
+        "R7404"
+      ],
+      "contextIds": [],
+      "explanation": "Original purchase link reportedly still worked Jun2025, LED auction ended by Aug2025 so part identification needed, and Jan2026 non-LED listing yielded wrong USB ID. Ledger retains wrong-ID result/FRUs but loses listing expiry and dated availability distinction.",
+      "proposedRepair": "Prometheus sourcing|Jun2025 commenter reports original link active and plans purchase (no outcome); Aug2025 LED listing ended, FRUs supplied; Jan2026 non-LED listing yielded Tudor06cb:00be, identical markings and no firmware update option|listing availability and identity vary; verify actual device|32221-32229"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 18,
+      "pointers": [
+        32235,
+        32236,
+        32237,
+        32238,
+        32239,
+        32240,
+        32241,
+        32242,
+        32243,
+        32520,
+        32521
+      ],
+      "targetIds": [
+        "R7406",
+        "R7407",
+        "R7408",
+        "R7409",
+        "R7487"
+      ],
+      "contextIds": [],
+      "explanation": "Two repeated lsusb lines under same question are summarized as confirmed twice. Record ordering does not establish independent devices or authors, and L13 facial recognition is explicitly Windows11, not Linux.",
+      "proposedRepair": "L13|Mint fprintd works; Windows11 reader and facial recognition work; replies repeat Prometheus MIS Touch06cb:00bd, independence unknown; some L13 Tudor variants claimed|reports; facial recognition Linux not established|32235-32243,32520-32521"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 20,
+      "pointers": [
+        23710,
+        23711,
+        23712,
+        23713
+      ],
+      "targetIds": [
+        "R5446"
+      ],
+      "contextIds": [],
+      "explanation": "Source user continues using FreeCAD despite slow booleans/instability and has actually made complex parts with Python macros; ledger describes instability but underrepresents successful continued use.",
+      "proposedRepair": "FreeCAD Oct2023|slow booleans and instability persist despite improvement since0.18; commenter still uses it and made complex parts via Python macros, doubts suitability for pictured model|report; image unread|23710-23713"
+    },
+    {
+      "classification": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 28,
+      "pointers": [
+        10789,
+        10790,
+        10802,
+        10803,
+        10804,
+        10805,
+        10806,
+        11335
+      ],
+      "targetIds": [
+        "R2205"
+      ],
+      "contextIds": [
+        "R2215",
+        "R2216",
+        "R2345"
+      ],
+      "explanation": "Context screenshot provenance concern (possible bot/reposting and OP not answering repeated wallpaper requests) is omitted; it is unverified but relevant to trust in screenshot-derived attribution. No target finding may be established from it.",
+      "proposedRepair": "Niri gallery context|commenter suspects bot/reposted screens because repeated wallpaper questions unanswered; claims removed UI/upscaled4K; artist unknown, AI origin conjecture|context only, no verification|10802-10806,11335"
+    },
+    {
+      "classification": "scope distortion",
+      "severity": "material",
+      "rowOrdinal": 29,
+      "pointers": [
+        13758,
+        13759,
+        13760,
+        13761
+      ],
+      "targetIds": [
+        "R2874"
+      ],
+      "contextIds": [
+        "R2875",
+        "R2876"
+      ],
+      "explanation": "Title 'solutions' might be interpreted literally; context OP explicitly describes using short quippy labels for others' 'articulated' solutions. Ledger records short phrase but loses satirical framing; image unavailable, cannot characterize contents.",
+      "proposedRepair": "Linux solutions image|title says collected solutions; context OP says 'distro hop' chosen as short quippy substitute for blaming distro choice|possible satire per text; actual image content unresolved|13758-13761"
+    },
+    {
+      "classification": "unresolved media dependency",
+      "severity": "unresolved",
+      "rowOrdinal": null,
+      "pointers": [
+        33822,
+        33468,
+        33501,
+        32177,
+        32230,
+        23690,
+        23449,
+        10789,
+        13758,
+        23733,
+        10805
+      ],
+      "targetIds": [
+        "R7847",
+        "R7729",
+        "R7740",
+        "R7395",
+        "R7404",
+        "R5439",
+        "R5379",
+        "R2205",
+        "R2874",
+        "R5458"
+      ],
+      "contextIds": [
+        "R2215"
+      ],
+      "explanation": "All nine indexed external links retained verbatim; additional imgflip meme in R5458 exclusion and context wallpaper Catbox image in row28 retained. Linked articles, video, galleries and images not inspected. No visual or external-source findings established.",
+      "proposedRepair": "Keep external review gate open; review actual media and external documents independently, preserving target/context distinction. Do not infer benchmarks or image details."
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Text-only review; external media and documents not inspected.",
+    "All 16 exclusions independently reviewed; no material false exclusion identified. R7396 conveys generic dissatisfaction, R5397 rhetorical category objection tied to unread image.",
+    "Context-only observations in rows28–29 explicitly identified as context; must be routed separately and cannot establish new target claims.",
+    "No adjudicated atomic gold set; no precision/recall claim.",
+    "Row ordinals 1-based, hashes matched verified structural part-08, chunk lengths matched."
+  ],
+  "elapsedMs": 110910,
+  "origin": "A05 independent semantic audit"
+}
