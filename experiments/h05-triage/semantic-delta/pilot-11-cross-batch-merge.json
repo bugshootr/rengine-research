@@ -1,0 +1,730 @@
+{
+  "sourceBlobs": [
+    "83f98d04d4315995985237fa14c11bae052e8119",
+    "1915d798e62542cb42f68c1f9097a898c43c24eb",
+    "0b46e3f2ad6be28f592bcdcb31d21b48a6e50681"
+  ],
+  "sourceFiles": [
+    "pilot-07-direct-batch.json",
+    "pilot-10-short-units.json",
+    "pilot-10-residual-audit.json"
+  ],
+  "method": "manual conservative cross-batch semantic reconciliation; six pairs merged, other partial overlaps left intact rather than risking loss of conditions; original claim IDs retained for reversible review",
+  "inputGroups": 44,
+  "outputGroups": 38,
+  "mergedPairs": 6,
+  "groups": [
+    {
+      "claim": "Dual boot pentru jocuri incompatibile întrerupe activitățile deschise și este perceput neplăcut; mai mulți utilizatori au redus sau abandonat jocurile Windows-only din cauza rebootului, chiar păstrând Windows. Un respondent pornește Windows numai dacă jocul nu funcționează pe Linux. Windows separat sau consola sunt alternative sugerate.",
+      "from": [
+        "A2",
+        "B3"
+      ],
+      "e": [
+        19020,
+        19021,
+        19022,
+        19023,
+        19039,
+        19040,
+        19041,
+        19049,
+        19050,
+        19051,
+        19078,
+        19079,
+        20635,
+        20636,
+        20656,
+        20666,
+        20694
+      ]
+    },
+    {
+      "claim": "Unii utilizatori refuză anti-cheat kernel din motive de confidențialitate și securitate, chiar dacă jocul dorit devine inaccesibil. Afirmațiile că aceste produse sunt spyware/malware ori încalcă GDPR sunt opinii, nu constatări verificate.",
+      "from": [
+        "A4",
+        "B2"
+      ],
+      "e": [
+        19026,
+        19027,
+        19028,
+        19048,
+        19075,
+        19076,
+        19077,
+        20466,
+        20467,
+        20631,
+        20632,
+        20650,
+        20651,
+        20658,
+        20659,
+        20660,
+        20663,
+        20671,
+        20675,
+        20676,
+        20677,
+        20678,
+        20695,
+        19803,
+        19804,
+        19805
+      ]
+    },
+    {
+      "claim": "Gray Zone Warfare pe SteamOS și Fedora43: verificarea fișierelor Steam înaintea sesiunii necesară după erori EAC și două fișiere cache nevalide; cauza incertă. Un respondent estimează ~1 minut. Workaround comunitar privind permisiunile cache, posibil de reaplicat după update, neconfirmat oficial și fără succes al autorului demonstrat. Preferă remedierea oficială.",
+      "from": [
+        "A10",
+        "B17"
+      ],
+      "e": [
+        20443,
+        20444,
+        20449,
+        20454,
+        20455,
+        20456,
+        20457,
+        20458,
+        20459,
+        19420,
+        19421,
+        19422,
+        19424,
+        19425,
+        19426,
+        19427,
+        19428,
+        19429,
+        19430,
+        19431,
+        19432,
+        19433,
+        19435,
+        19436,
+        19437,
+        19438
+      ]
+    },
+    {
+      "claim": "Biblioteca și jocurile cu prietenii pot împiedica migrarea înainte de testare. Un utilizator păstrează dual boot pentru Battlefield/Wardogs și instrumente Gaea/modding Arma; altul rezervă Windows pentru BF6/Wardogs, altul pentru grupul de prieteni. Un respondent raportează dificultăți recurente cu Warzone și alte titluri. Numărul total de jocuri compatibile nu reflectă neapărat accesul la titlurile importante pentru utilizator.",
+      "from": [
+        "A12",
+        "B8"
+      ],
+      "e": [
+        20461,
+        20462,
+        20463,
+        20468,
+        20469,
+        20470,
+        20471,
+        19197,
+        19250,
+        19251,
+        19252,
+        19253,
+        19254,
+        19256,
+        19257,
+        19258
+      ]
+    },
+    {
+      "claim": "Selecție comunitară: respondenții deja pe Linux pot subreprezenta persoanele împiedicate să migreze de anti-cheat; popularitatea unui titlu nu demonstrează cererea majoritară și discuția nu estimează prevalența. Prieteni interesați au renunțat la entuziasm după aflarea limitărilor; povara verificării ProtonDB/AWACY persistă.",
+      "from": [
+        "B10",
+        "P1"
+      ],
+      "e": [
+        19195,
+        19196,
+        19198,
+        19199,
+        19200,
+        19201,
+        19202,
+        19217,
+        19218,
+        19219,
+        19220,
+        20621,
+        20622
+      ]
+    },
+    {
+      "claim": "eBPF/izolarea proceselor/IMA-EVM discutate ca alternative posibile la anti-cheat kernel, fără demonstrație practică; portarea ar necesita cod și testare dedicate Linux, costul/piața mică fiind motive ipotetice. Rularea unor componente sub Wine este sugerată fără stabilirea arhitecturii exacte. Ipoteza că anti-cheat Linux ar fi ineficient și acceptat doar ca risc calculat nu este susținută de date.",
+      "from": [
+        "B13",
+        "P2"
+      ],
+      "e": [
+        19761,
+        19762,
+        19764,
+        19765,
+        19766,
+        19768,
+        19769,
+        19770,
+        19785,
+        19786,
+        19787,
+        19788,
+        19789,
+        19792,
+        19794,
+        19795,
+        19798,
+        19799,
+        19809,
+        19810,
+        19811,
+        19812,
+        19813,
+        19771,
+        19800,
+        19801
+      ]
+    },
+    {
+      "claim": "iRacing: un utilizator păstrează dual boot exclusiv pentru acest joc; intenționează să elimine Windows dacă apare suport Linux.",
+      "from": [
+        "A1"
+      ],
+      "e": [
+        19012,
+        19013,
+        19014
+      ]
+    },
+    {
+      "claim": "Consola separată rezolvă accesul la anumite jocuri fără Windows pe PC; Overwatch și Marvel Rivals funcționau pentru un respondent la data relatării.",
+      "from": [
+        "A3"
+      ],
+      "e": [
+        19024,
+        19025,
+        19054,
+        19055
+      ]
+    },
+    {
+      "claim": "VM poate fi detectată și blocată de anti-cheat (relatare generală); un utilizator preferă dual boot față de întreținerea GPU passthrough VM și a rămas cu 2–3 jocuri care cer Windows. Evoluția istorică invocată pentru Apex nu stabilește compatibilitatea prezentă.",
+      "from": [
+        "A5"
+      ],
+      "e": [
+        19032,
+        19033,
+        19069,
+        19070,
+        19071
+      ]
+    },
+    {
+      "claim": "Compatibilitatea EAC/BattlEye cu Proton depinde de activarea suportului de către dezvoltator; verificarea individuală prin AreWeAntiCheatYet, ProtonDB și aclist este preferabilă generalizării. Un utilizator cumpără doar jocuri evaluate cel puțin Gold pe ProtonDB (preferință). Listele de titluri din surse sunt istorice.",
+      "from": [
+        "A6"
+      ],
+      "e": [
+        19031,
+        19038,
+        19043,
+        19057,
+        19264,
+        19265,
+        19266,
+        19267,
+        19268,
+        19269,
+        19279,
+        19281,
+        19282,
+        19743,
+        19744
+      ]
+    },
+    {
+      "claim": "Fortnite este raportat ca incompatibil în discuție în pofida suportului Proton disponibil pentru EAC; un respondent precizează utilizarea EAC și BattlEye. Motivele comerciale atribuite Epic sunt speculații.",
+      "from": [
+        "A7"
+      ],
+      "e": [
+        19272,
+        19273,
+        19277,
+        19278
+      ]
+    },
+    {
+      "claim": "Compatibilitatea variază și între modurile aceluiași joc: un utilizator raportează Elden Ring funcțional, altul dificultăți cu titlurile Call of Duty recente inclusiv Zombies; întrebare MCC achievements fără răspuns. Alte nume listate fără test nu sunt confirmări.",
+      "from": [
+        "A8"
+      ],
+      "e": [
+        19284,
+        19285,
+        19286,
+        19287,
+        19290,
+        19292
+      ]
+    },
+    {
+      "claim": "Gray Zone Warfare: pe Debian un utilizator nu mai întâmpina crash-ul la intrarea în case de lemn avut pe Windows; altul, Linux daily de 3 ani, a descoperit prin ProtonDB că jocul rulează și percepe performanță mai bună.",
+      "from": [
+        "A9"
+      ],
+      "e": [
+        20427,
+        20428,
+        20429,
+        20430,
+        20445,
+        20446,
+        20447,
+        20448
+      ]
+    },
+    {
+      "claim": "Gray Zone Warfare: utilizatorii Debian/Arch/Bazzite/Fedora relatează joc funcțional dar se tem de schimbările anti-cheat; un comentator indică fix EAC Linux în dev vlog, fără confirmare independentă. Lipsa suportului oficial nu garantează menținerea compatibilității.",
+      "from": [
+        "A11"
+      ],
+      "e": [
+        20430,
+        20433,
+        20438,
+        20439,
+        20442,
+        20472,
+        20473,
+        20474,
+        20475,
+        20476,
+        20478,
+        20479,
+        20480
+      ]
+    },
+    {
+      "claim": "GTA V: mai mulți respondenți raportează single-player funcțional pe Linux, online incompatibil la data relatării; control BattlEye din launcher este menționat, fără verificare actuală. Nu extrapola la GTA VI sau servere neoficiale.",
+      "from": [
+        "A13"
+      ],
+      "e": [
+        18427,
+        18429,
+        18432,
+        18433,
+        18439,
+        18440,
+        18441,
+        18442,
+        18443,
+        18444,
+        18445,
+        18446
+      ]
+    },
+    {
+      "claim": "Brawlhalla: utilizator Ubuntu/Steam întâmpina blocaj ranked din cauza EAC și lag; ulterior confirmă că versiunea Steam Flatpak a permis funcționarea. Proton EAC runtime și altă versiune Proton sugerate; cauza lagului nu e stabilită.",
+      "from": [
+        "A14"
+      ],
+      "e": [
+        19736,
+        19737,
+        19739,
+        19747,
+        19748,
+        19749,
+        19750,
+        19751
+      ]
+    },
+    {
+      "claim": "Un alt utilizator raportează ranked Brawlhalla funcțional și sugerează o diferență în configurația ptrace; aceasta reduce o protecție de securitate și nu se recomandă automat. Un respondent raportează Proton Experimental/kernel 6.8.1 cu majoritatea jocurilor sale EAC funcționale, unul eșuat.",
+      "from": [
+        "A15"
+      ],
+      "e": [
+        19753,
+        19754,
+        19755,
+        19756,
+        19757,
+        19758,
+        19759
+      ]
+    },
+    {
+      "claim": "For Honor: un utilizator Steam Deck raportează 90 FPS și avantajul portabilității, anticipând joc mai rar după restricția Linux. Discuția despre prevalența trișorilor și eficiența interdicției este contradictorie, fără date de evaluare.",
+      "from": [
+        "A16"
+      ],
+      "e": [
+        20484,
+        20485,
+        20486,
+        20487,
+        20490,
+        20491,
+        20495,
+        20498,
+        20872,
+        20500,
+        20501,
+        20507,
+        20508,
+        20509,
+        20873,
+        20874
+      ]
+    },
+    {
+      "claim": "Incompatibilități non-anti-cheat: Forza Motorsport menționat nefuncțional, Horizon 4/5 funcționale dar interacțiunea friends list/cross-platform raportată ca limitată; detalii versiunilor lipsesc.",
+      "from": [
+        "A17"
+      ],
+      "e": [
+        20567,
+        20569,
+        20570
+      ]
+    },
+    {
+      "claim": "Jocuri japoneze vechi bazate pe .NET pot întâmpina incompatibilități, inclusiv biblioteci Microsoft absente în Mono, conform comentatorilor; UWP Minecraft Bedrock menționat ca problematic, cu varianta Android prin launcher sugerată. Necesită verificare tehnică.",
+      "from": [
+        "A18"
+      ],
+      "e": [
+        20576,
+        20577,
+        20579,
+        20580,
+        20581,
+        20582
+      ]
+    },
+    {
+      "claim": "Jocuri vechi (Max Payne, Fallout 3/New Vegas) pot necesita limitarea FPS la 60, patch comunitar sau opțiuni Proton/Lutris/Heroic; autorul spune că limitări similare există pe Windows. Compatibilitatea launcherelor EA/Battle.net poate regresa, remedierile rapide sunt relatate fără măsurătoare.",
+      "from": [
+        "A19"
+      ],
+      "e": [
+        20584,
+        20585,
+        20586,
+        20587,
+        20588,
+        20589,
+        20590
+      ]
+    },
+    {
+      "claim": "Fallout New Vegas GOG și Witcher II: un utilizator nu a reușit să le stabilizeze pe Bazzite/CachyOS timp de șase luni; ghidul GOG cu setup Proton/CLI de 20 min părea prea complicat. Altul raportează New Vegas funcțional indiferent de distro. Versiunea magazinului și toleranța la configurare contează.",
+      "from": [
+        "A20"
+      ],
+      "e": [
+        20591,
+        20592,
+        20593,
+        20594,
+        20595,
+        20596,
+        20597,
+        20598
+      ]
+    },
+    {
+      "claim": "Unii utilizatori doresc compatibilitatea jocurilor populare fără anti-cheat kernel; alții preferă să nu cumpere jocurile incompatibile, inclusiv pe Windows. Efectul exprimării publice asupra deciziilor publisherilor este ipotetic.",
+      "from": [
+        "B1"
+      ],
+      "e": [
+        20608,
+        20612,
+        20613,
+        20614,
+        20615,
+        20616,
+        20617,
+        20618,
+        20619,
+        20643,
+        20644,
+        20645,
+        20647,
+        20648,
+        20688,
+        20689,
+        20690,
+        20699,
+        20705,
+        20706
+      ]
+    },
+    {
+      "claim": "BF1/BF4 funcționau bine, uneori mai bine decât Windows pentru un respondent; update a stricat ambele, le-a dezinstalat, BF4 aparent a redevenit compatibil. Starea actuală neconfirmată.",
+      "from": [
+        "B4"
+      ],
+      "e": [
+        20684,
+        20685,
+        20686,
+        20687
+      ]
+    },
+    {
+      "claim": "Anti-cheat a schimbat efectiv preferințele: un migrant a abandonat Apex/Valorant/Fortnite și a devenit casual; altul a renunțat la Rust după 5.000 h, altul a rămas fără Rust 3 ani după dificultăți dual boot.",
+      "from": [
+        "B5"
+      ],
+      "e": [
+        19192,
+        19193,
+        19210,
+        19211,
+        19212,
+        19213,
+        19214,
+        19241,
+        19242
+      ]
+    },
+    {
+      "claim": "Bibliotecă Steam >1.000 jocuri: un utilizator identifică doar două blocate de anti-cheat, inclusiv Destiny 2, pe care nu le mai juca. Altul are doar Helldivers 2/Dune Awakening cu anti-cheat, fără blocaje personale.",
+      "from": [
+        "B6"
+      ],
+      "e": [
+        19203,
+        19204,
+        19205,
+        19206,
+        19207,
+        19208,
+        19260,
+        19261
+      ]
+    },
+    {
+      "claim": "BF1 singurul joc din biblioteca unui respondent pe care regretă că nu-l poate juca; a evitat o achiziție după reviewuri de incompatibilitate.",
+      "from": [
+        "B7"
+      ],
+      "e": [
+        19221,
+        19222
+      ]
+    },
+    {
+      "claim": "Un utilizator vrea R6/GTA Online/For Honor/Battlefield cu prietenii, ar accepta kernel restricționat separat, dar refuză dual boot/revenirea. Altul dorea Marathon/Wardogs.",
+      "from": [
+        "B9"
+      ],
+      "e": [
+        19224,
+        19225,
+        19226,
+        19227,
+        19228
+      ]
+    },
+    {
+      "claim": "Anti-cheat nu afectează doar esports: gacha single-player/co-op pot avea anti-cheat; respondentul declară că o variantă comunitară Proton i-a rezolvat cazul. Compatibilitatea viitoare a jocurilor cu elemente multiplayer rămâne incertă.",
+      "from": [
+        "B11"
+      ],
+      "e": [
+        19229,
+        19230,
+        19231,
+        19234,
+        19235,
+        19236,
+        19237,
+        19238,
+        19239
+      ]
+    },
+    {
+      "claim": "Souls/Elden Ring și CS:GO/Overwatch funcționale pentru respondenți, la data relatării. Jucătorii exclusiv single-player/co-op raportează impact redus.",
+      "from": [
+        "B12"
+      ],
+      "e": [
+        20625,
+        19209,
+        19223,
+        19232,
+        19233,
+        19244,
+        19245,
+        19249
+      ]
+    },
+    {
+      "claim": "Atestarea kernelului are provocări de compatibilitate: builduri, patchuri, module și chei Secure Boot diferite între distro; whitelist întreținută dificil. Discuție conceptuală, nu dovadă că o soluție este imposibilă.",
+      "from": [
+        "B14"
+      ],
+      "e": [
+        19772,
+        19773,
+        19774,
+        19775,
+        19776,
+        19777,
+        19778,
+        19779,
+        19780,
+        19781,
+        19782,
+        19783,
+        19784,
+        19796,
+        19797,
+        19806,
+        19807
+      ]
+    },
+    {
+      "claim": "Proiectele eBPF Windows și Azure Linux sunt invocate ca posibile indicii de convergență; nu confirmă planuri Microsoft pentru anti-cheat.",
+      "from": [
+        "B15"
+      ],
+      "e": [
+        19814,
+        19815,
+        19816,
+        19817,
+        19818,
+        19819
+      ]
+    },
+    {
+      "claim": "Runtime Driver Attestation/Vanguard on-demand: autorul sugerează analog Linux pentru reducerea nevoii de acces kernel al aplicației. Alții invocă încrederea în boot chain, module NVIDIA și distribuții semnate; fără prototip sau test și cu afirmații tehnice de verificat.",
+      "from": [
+        "B16"
+      ],
+      "e": [
+        19499,
+        19500,
+        19501,
+        19502,
+        19503,
+        19504,
+        19505,
+        19506,
+        19511,
+        19512,
+        19513,
+        19515,
+        19516,
+        19517,
+        19518,
+        19519
+      ]
+    },
+    {
+      "claim": "Bodycam: handshake anti-cheat eșuat și kick raportate; respondent declară bug independent de OS, altul persistent pe Windows; Bazzite fără kick propriu, dar vede notificări și mici hitch-uri. Afirmația că nu există risc de ban nu este confirmare oficială.",
+      "from": [
+        "B18"
+      ],
+      "e": [
+        18448,
+        18449,
+        18450,
+        18451,
+        18452,
+        18454,
+        18455,
+        18456,
+        18473,
+        18474,
+        18475,
+        18476,
+        18477
+      ]
+    },
+    {
+      "claim": "Bodycam Mint: după update prima eroare handshake a dispărut la retry; freeze pe load/rotire hărți, Proton Hotfix și refacerea prefixului au fost încercate, dar freeze a persistat. EAC runtime sugerat; nu șterge date fără backup.",
+      "from": [
+        "B19"
+      ],
+      "e": [
+        18457,
+        18458,
+        18459,
+        18460,
+        18461,
+        18462,
+        18463,
+        18464,
+        18465,
+        18466,
+        18467
+      ]
+    },
+    {
+      "claim": "Alt respondent Bodycam: crash intrare/ieșire meci; Proton 9.0-4 și 10.0-4 funcționale, Experimental/GE mai vechi crash, GE-Proton11-16 ulterior fluid. Versiuni raportate, nu recomandare universală.",
+      "from": [
+        "B20"
+      ],
+      "e": [
+        18468,
+        18469,
+        18470,
+        18471,
+        18472
+      ]
+    },
+    {
+      "claim": "Unii utilizatori reclamă dismissing-ul problemelor NVIDIA sau Adobe și vor libertatea de a alege inclusiv jocuri cu anti-cheat; frame generation lsfg-vk invocat ca exemplu de preferințe diferite, nu benchmark.",
+      "from": [
+        "B21"
+      ],
+      "e": [
+        20626,
+        20627,
+        20628,
+        20629,
+        20657
+      ]
+    },
+    {
+      "claim": "Preferință pentru jocuri cu servere proprii, modding și fără activare online, ca motiv de respingere a live-service/anti-cheat.",
+      "from": [
+        "B22"
+      ],
+      "e": [
+        20706,
+        20707,
+        20708,
+        20709
+      ]
+    }
+  ],
+  "validation": {
+    "missing": [],
+    "duplicateIds": [],
+    "lostPointers": []
+  },
+  "timing": {
+    "startMs": 1797248886988,
+    "elapsedThroughValidationMs": 30020,
+    "scope": "fetch through merge validation, excludes commit; includes orchestration and assistant reasoning"
+  },
+  "limitations": "Compound groups, not atomic fact counts. Same reviewer, no independent semantic audit. Overlap-rich gaming subset only, not a representative estimate of global deduplication."
+}
