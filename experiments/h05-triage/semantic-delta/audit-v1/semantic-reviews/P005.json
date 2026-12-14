@@ -1,0 +1,248 @@
+{
+  "id": "P005",
+  "candidateBlobSha": "02118fba71528acaf129dc00217c80bb5f15dc87",
+  "sourceBlobSha": "823718fdfa556baf13f5e4a549d9262e80d2033c",
+  "chunkCountRead": 4,
+  "targetsReviewed": 98,
+  "contextReviewed": 0,
+  "rowsReviewed": 20,
+  "exclusionsReviewed": 4,
+  "fullSourceRead": true,
+  "findings": [
+    {
+      "category": "material omission",
+      "severity": "material",
+      "rowOrdinal": 2,
+      "pointers": [
+        21256,
+        21259,
+        21260,
+        21261,
+        21262,
+        21264,
+        21265
+      ],
+      "targetIds": [
+        "R4868"
+      ],
+      "explanation": "The OP's numerical market premise (<10% Linux) and ~45% Microsoft cloud revenue estimate are missing, along with hypothesized preferential engineering support for Windows-exclusive apps and forgone Linux revenue. Distinct from DRM/contract speculation.",
+      "proposedRepair": "CAD port economics|OP cites <10% Linux market premise and ~45% MS cloud revenue, hypothesizes preferential Windows-only engineering assistance and opportunity cost of no Linux port|unverified numbers/hypotheses|21256-21265"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 2,
+      "pointers": [
+        21128,
+        21129
+      ],
+      "targetIds": [
+        "R4828"
+      ],
+      "explanation": "99% engineering-software claim excludes frontier self-developed tools, not all engineering; research lab counterexample retained elsewhere.",
+      "proposedRepair": "Commercial engineering SW|99% Windows estimate excludes frontier custom software; CERN/research varied|unverified|21128-21129"
+    },
+    {
+      "category": "material omission",
+      "severity": "material",
+      "rowOrdinal": 3,
+      "pointers": [
+        21274,
+        21275,
+        21276,
+        21277
+      ],
+      "targetIds": [
+        "R4868"
+      ],
+      "explanation": "The distinct client-side WebAssembly proposal and its claimed OS-dependent API barriers are lost in a general porting summary. It is not identical to conventional native compilation.",
+      "proposedRepair": "WASM CAD|OP summary proposes client-side execution of cloud CAD, but Windows-dependent external API calls/file/memory handling alleged obstacles; vendors allegedly uninterested in revamp|hypothesis, not feasibility finding|21274-21277"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 4,
+      "pointers": [
+        21350,
+        21355,
+        21366,
+        21374,
+        21375
+      ],
+      "targetIds": [
+        "R4881",
+        "R4882",
+        "R4883"
+      ],
+      "explanation": "Missing claim of Autodesk lobbying for creative-industry Linux hardware standard, counterclaim Microsoft has no say, conditional Android Google-books prediction, and specific Autodesk customer-support reluctance experience.",
+      "proposedRepair": "Platform economics|commenters allege Autodesk creative Linux hardware standard advocacy; deny MS control; predict Android Google-books port more likely if popular; report businesses reluctant to fund Autodesk support|opinions/claims|21350,21355,21366,21374-21376"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 5,
+      "pointers": [
+        21078,
+        21098,
+        21099,
+        21100,
+        21108,
+        21114,
+        21122
+      ],
+      "targetIds": [
+        "R4814",
+        "R4823"
+      ],
+      "explanation": "Historical 386 Unix workstation example, timing/market/inertia drivers, enterprise decision-maker familiarity and RHEL ISV support rationale compressed away; ECAD vendor contrast missing from this row.",
+      "proposedRepair": "MCAD history|386 Unix workstation ad remembered; standalone→integrated platforms; decision-makers favor familiar market leader; RHEL/clones near enterprise standard allegedly most ISV-supported; ECAD vendor Linux contrast|dated recollection/opinion|21078,21098-21100,21108,21114,21122"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 6,
+      "pointers": [
+        21058,
+        21062
+      ],
+      "targetIds": [
+        "R4810",
+        "R4812"
+      ],
+      "explanation": "Numerical 100% serious IC design assertion and 40+y chip-designer experience are lost. Preserve attribution, not a population statistic.",
+      "proposedRepair": "IC design|one claims 100% serious tools Linux, another 40+y chip design reports Unix/Linux since late80s|unverified market claim/experience|21057-21067"
+    },
+    {
+      "category": "material omission",
+      "severity": "material",
+      "rowOrdinal": 11,
+      "pointers": [
+        21200,
+        21201,
+        21202,
+        21203,
+        21204,
+        21205
+      ],
+      "targetIds": [
+        "R4847",
+        "R4848"
+      ],
+      "explanation": "Version-dependent distinction is sharper than 'improved': commenter calls pre1.0 unusable/developer test releases, but personally declines migration due Fusion workflow relearning; friend's Celeron success is secondhand. OP's small project was ~2y earlier.",
+      "proposedRepair": "FreeCAD|commenter regards pre1.0 unusable,1.0/1.1 competent if intended workflow learned; personally retains Fusion; friend Celeron satisfied; OP completed small project ~2y earlier and intends1.1 trial|opinions/secondhand|21200-21205"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 11,
+      "pointers": [
+        21134,
+        21426,
+        21427
+      ],
+      "targetIds": [
+        "R4829",
+        "R4889"
+      ],
+      "explanation": "OP considers Win10/11 offline due poor FOSS CAD UX; separate professional uses Linux personal computers and Windows work Adobe/CAD, relevant to decision rather than generic rejection.",
+      "proposedRepair": "CAD fallback|OP considers offline Windows10/11; 20y AutoCAD user Linux personal/Windows work for Adobe+CAD, rejects FOSS serious work|intent/report|21134,21426-21432"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 10,
+      "pointers": [
+        21433,
+        21434
+      ],
+      "targetIds": [
+        "R4890"
+      ],
+      "explanation": "IngeCAD lead mentioned without exact URL; canonical reference resolves it, preserve link.",
+      "proposedRepair": "IngeCAD|https://ingecad.org/ claims native Linux AutoCAD-like, untested|lead|21433-21434"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 15,
+      "pointers": [
+        21210,
+        21211,
+        22622
+      ],
+      "targetIds": [
+        "R4851",
+        "R5171"
+      ],
+      "explanation": "Maya forum lead and explicit OpenSCAD recommendation should remain identifiable in follow-up, though current pointer resolves URL.",
+      "proposedRepair": "Maya Linux lead|https://forums.autodesk.com/t5/maya-forum/maya-2025-2026-on-linux/td-p/13617041 ; FreeCAD/LibreCAD/OpenSCAD suggested|untested suggestions|21210-21211,22622"
+    },
+    {
+      "category": "contradiction loss",
+      "severity": "material",
+      "rowOrdinal": 18,
+      "pointers": [
+        22586,
+        22587,
+        22588,
+        22589
+      ],
+      "targetIds": [
+        "R5161"
+      ],
+      "explanation": "Ledger reverses comparison ('Win10 worse Win11 report'): past Win10 slow up to hour, Win11 effect MORE prominent per same user.",
+      "proposedRepair": "Infrequent Windows boot|Win10 past report slow up to hour; Win11 reportedly worse; updates/resource lag|individual experience|22586-22589"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 18,
+      "pointers": [
+        22569,
+        22570
+      ],
+      "targetIds": [
+        "R5155"
+      ],
+      "explanation": "Commenter specifically claims existing Windows-first installation avoids difficulty, while still preferring separate SSD. No universal guarantee.",
+      "proposedRepair": "Dualboot|existing Windows first considered easier, separate SSD preferred; Windows installed later may overwrite boot record|commenter advice|22566-22570"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 19,
+      "pointers": [
+        22594,
+        22595,
+        22596,
+        22597
+      ],
+      "targetIds": [
+        "R5163"
+      ],
+      "explanation": "~80% bare-metal is benchmark programs in VM, not established for CAD. Source characterizes VMware GPU virtualization as seamless zero-effort; retain as subjective claim.",
+      "proposedRepair": "VMware GPU|commenter claims seamless zero-effort GPU virtualization, benchmark programs ~80% bare-metal, workload unspecified; VirtualBox buggy for them|report, not CAD benchmark|22594-22597"
+    },
+    {
+      "category": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 16,
+      "pointers": [
+        21186,
+        21187
+      ],
+      "targetIds": [
+        "R4841"
+      ],
+      "explanation": "WinBoat recommendation for AutoCAD separate from later caveat of no GPU acceleration not explicitly retained in workflow row.",
+      "proposedRepair": "AutoCAD|commenter suggests retain AutoCAD via dual boot or WinBoat; later report claims no GPU acceleration in WinBoat|advice/uncertain|21186-21187,22580"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Four exclusions independently reviewed; no material false exclusion identified. Media index no P005 entries; video titles/other links not inspected.",
+    "No adjudicated atomic gold set; no precision/recall estimate or production acceptance."
+  ],
+  "elapsedMs": 79738,
+  "origin": "A06; full frozen source/ledger comparison; global part-01 SHA verified"
+}
