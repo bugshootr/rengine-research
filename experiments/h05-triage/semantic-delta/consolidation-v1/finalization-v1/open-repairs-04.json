@@ -1,0 +1,248 @@
+{
+  "schema": "open-repair-register-part-v1",
+  "sources": [
+    {
+      "pack": "P049",
+      "sha": "cf0e431d8b23bb99079e6c364a5a35b749f448d6"
+    },
+    {
+      "pack": "P050",
+      "sha": "9bfdf7b1e40527710ac3507efe1447cc94324f6e"
+    },
+    {
+      "pack": "E001",
+      "sha": "f59d218fc1599d22d2cf172e13ec6959c6f1ddd7"
+    },
+    {
+      "pack": "E003",
+      "sha": "25611995b400f91ebc4b443b0998856f4bd40952"
+    },
+    {
+      "pack": "E004",
+      "sha": "81ab9bc1129041762fe59f00ccdf0409ef75f805"
+    },
+    {
+      "pack": "E005",
+      "sha": "ef85d2e2d46ec756f2a9ccea9434b4316ae70f20"
+    },
+    {
+      "pack": "E006",
+      "sha": "34d78ee44823f1e09f2147c006c90fa29820cf29"
+    },
+    {
+      "pack": "E008",
+      "sha": "aa110e9be25c5ecec85cc0b6c48ad00ba4e42fa4"
+    }
+  ],
+  "rows": [
+    {
+      "pack": "P049",
+      "auditFinding": 18,
+      "originalRow": 6,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "Exact X URL retained and explicitly attributed to commenter; linked post not inspected.",
+      "pointers": [
+        18590,
+        18594
+      ]
+    },
+    {
+      "pack": "P050",
+      "auditFinding": 9,
+      "originalRow": 28,
+      "operation": "retain_unresolved_media",
+      "decision": "unresolved",
+      "justification": "Source references absent image without URL; retained unresolved canonical pointers and explicitly distinguished author-described demo from unobserved output.",
+      "pointers": [
+        13819,
+        13820,
+        13821
+      ]
+    },
+    {
+      "pack": "E001",
+      "auditFinding": 12,
+      "originalRow": null,
+      "operation": "retain_unreviewed_references",
+      "decision": "unresolved",
+      "justification": "All seven indexed links and the extra GIF/context screenshot retained; no media content inspected, gate remains open.",
+      "pointers": [
+        1503,
+        35158,
+        35997,
+        7179,
+        5361,
+        18787,
+        20039,
+        26280
+      ]
+    },
+    {
+      "pack": "E003",
+      "auditFinding": 11,
+      "originalRow": null,
+      "operation": "retain_external_reference",
+      "decision": "unresolved",
+      "justification": "All indexed URLs and additional GIF/context images retained; external assets not inspected.",
+      "pointers": [
+        22363,
+        22480,
+        22505,
+        29391,
+        29168,
+        19499,
+        19522,
+        29041,
+        3056,
+        3108
+      ]
+    },
+    {
+      "pack": "E004",
+      "auditFinding": 7,
+      "originalRow": null,
+      "operation": "retain_external_reference",
+      "decision": "unresolved",
+      "justification": "All nine indexed links and job posting retained; underlying assets uninspected.",
+      "pointers": [
+        30954,
+        31267,
+        32531,
+        18227,
+        20179,
+        20180,
+        20214,
+        24557,
+        3452,
+        30474
+      ]
+    },
+    {
+      "pack": "E005",
+      "auditFinding": 10,
+      "originalRow": null,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "All nine indexed leads retained; imgflip meme and contextual Catbox image retained. No media or external document examined.",
+      "pointers": [
+        33822,
+        33468,
+        33501,
+        32177,
+        32230,
+        23690,
+        23449,
+        10789,
+        13758,
+        23733,
+        10805
+      ]
+    },
+    {
+      "pack": "E006",
+      "auditFinding": 20,
+      "originalRow": 1,
+      "operation": "retain_unreviewed_media",
+      "decision": "unresolved",
+      "justification": "Canonical URL retained; external material not inspected; no media inference.",
+      "pointers": [
+        17779
+      ]
+    },
+    {
+      "pack": "E006",
+      "auditFinding": 21,
+      "originalRow": 5,
+      "operation": "retain_unreviewed_media",
+      "decision": "unresolved",
+      "justification": "Canonical URL retained; external material not inspected; no media inference.",
+      "pointers": [
+        32828
+      ]
+    },
+    {
+      "pack": "E006",
+      "auditFinding": 22,
+      "originalRow": 8,
+      "operation": "retain_unreviewed_media",
+      "decision": "unresolved",
+      "justification": "Canonical URL retained; external material not inspected; no media inference.",
+      "pointers": [
+        35908
+      ]
+    },
+    {
+      "pack": "E006",
+      "auditFinding": 23,
+      "originalRow": 12,
+      "operation": "retain_unreviewed_media",
+      "decision": "unresolved",
+      "justification": "Canonical URL retained; external material not inspected; no media inference.",
+      "pointers": [
+        13124,
+        13125
+      ]
+    },
+    {
+      "pack": "E006",
+      "auditFinding": 24,
+      "originalRow": 17,
+      "operation": "retain_unreviewed_media",
+      "decision": "unresolved",
+      "justification": "Canonical URL retained; external material not inspected; no media inference.",
+      "pointers": [
+        28332,
+        28333
+      ]
+    },
+    {
+      "pack": "E006",
+      "auditFinding": 25,
+      "originalRow": 21,
+      "operation": "retain_unreviewed_media",
+      "decision": "unresolved",
+      "justification": "Canonical URL retained; external material not inspected; no media inference.",
+      "pointers": [
+        28404,
+        28405,
+        28406,
+        28407
+      ]
+    },
+    {
+      "pack": "E006",
+      "auditFinding": 26,
+      "originalRow": 22,
+      "operation": "retain_unreviewed_media",
+      "decision": "unresolved",
+      "justification": "Canonical URL retained; external material not inspected; no media inference.",
+      "pointers": [
+        18328,
+        18329
+      ]
+    },
+    {
+      "pack": "E008",
+      "auditFinding": 8,
+      "originalRow": null,
+      "operation": "retain_unreviewed_media",
+      "decision": "unresolved",
+      "pointers": [
+        34229,
+        33715,
+        33733,
+        33734,
+        20511,
+        10622,
+        5654,
+        35557,
+        16123,
+        16133,
+        16134,
+        16135
+      ],
+      "justification": "All eight indexed URLs retained; media uninspected and cannot resolve content-dependent observations."
+    }
+  ]
+}
