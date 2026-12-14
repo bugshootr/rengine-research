@@ -1,0 +1,479 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P032",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "c7b6d1f5921bdcd4c669264fa8dde905507ce3ba",
+  "sourceBlobSha": "1ba6753b1ee9f66f2400aea20c576e91b3dfb1a3",
+  "auditBlobSha": "b69163f015c043054bf584f623e685d10fe680b8",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R1963",
+    "R1964",
+    "R1965",
+    "R1966",
+    "R1967",
+    "R1968",
+    "R1969",
+    "R1970",
+    "R1971",
+    "R1972",
+    "R1973",
+    "R1974",
+    "R1975",
+    "R1976",
+    "R1977",
+    "R1978",
+    "R1979",
+    "R1980",
+    "R1981",
+    "R1982",
+    "R1983",
+    "R1984",
+    "R1985",
+    "R1986",
+    "R1987",
+    "R1988",
+    "R1989",
+    "R1990",
+    "R1991",
+    "R1992",
+    "R1993",
+    "R1994",
+    "R1995",
+    "R1996",
+    "R1997",
+    "R1998",
+    "R1999",
+    "R2000",
+    "R2001",
+    "R2002",
+    "R2003",
+    "R2004",
+    "R2005",
+    "R2006",
+    "R2007",
+    "R2008",
+    "R2009",
+    "R2010",
+    "R2011",
+    "R2012",
+    "R2013",
+    "R2014",
+    "R2346",
+    "R2347",
+    "R2348",
+    "R6876",
+    "R6877",
+    "R6878",
+    "R6879",
+    "R6880",
+    "R6881",
+    "R6882",
+    "R6884",
+    "R6883",
+    "R6885",
+    "R6886",
+    "R6887",
+    "R6888",
+    "R6889",
+    "R6890",
+    "R6891",
+    "R6892",
+    "R6893",
+    "R6894",
+    "R6895",
+    "R6896",
+    "R6897",
+    "R6898",
+    "R6899",
+    "R5407",
+    "R5409",
+    "R5408",
+    "R5410",
+    "R5411",
+    "R5412",
+    "R5413",
+    "R5414",
+    "R5415"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 23,
+    "uniqueEvidence": 346,
+    "coveredTargets": 82,
+    "excludedTargets": 6,
+    "totalTargets": 88,
+    "contextCount": 0
+  },
+  "ledger": "# Bazzite migration Dec2026\nWeek1|former MS technician tired Win updates/drivers/resource use, gaming/Twitch interest, previous Linux trials; Bazzite daily apps/Flatpak easy outside Bazaar, gaming smooth, most hardware OOTB after RTX install issues solved, stable/lower idle resources subjective; enjoys learning but goal control over own PC not new hobby, intends no Windows return after week1; Video2X replacement unsolved, AI music/art and other creative workflows not yet tested|OP short-term report|9624-9665\nXbox|Ferestre login Xbox account plug-and-play, OP's purchased playable Xbox Store games work, restricted to official cross-platform/PC Xbox purchases per OP; speculates GTA VI Xbox-console purchase may require cloud and possible later PC version via Ferestre; no GTA VI availability/release timeline or compatibility established; xodus comparison unknown; Nexus Launcher alternative if Ferestre fails, Greenlight/XStreamingDesktop/Better xCloud leads, remote play needs Xbox Series per reply; Sunshine streams to living-room Google TV Streamer, Xbox support unresolved, avoid cloud preference|OP reports/advice/speculation|9637-9640,9670-9678,9690-9691,9704-9705,9723-9726,9730-9731\nSoftware leads|Bazaar Flathub, Gear Lever AppImage integration https://flathub.org/es/apps/it.mijorus.gearlever https://docs.bazzite.gg/Installing_and_Managing_Software/AppImage/; Nexus https://github.com/domsvoboda/nexus-launcher Greenlight https://flathub.org/es/apps/io.github.unknownskl.greenlight XStreamingDesktop https://flathub.org/es/apps/io.github.Geocld.XStreamingDesktop Better xCloud https://better-xcloud.github.io/; Bazzite-DX https://dev.bazzite.gg/|suggestions|9674-9686\nVideo2X|AppImage release https://github.com/k4yt3x/video2x or container https://docs.video2x.org/running/container.html /Distrobox; OP container fails custom GLSL shader needed old footage restoration; AMD-conditional suggestion (OP RTX, applicability untested) container ghcr.io/k4yt3x/video2x:latest GPU access/video and read-only shader mounts, libplacebo 3840x2160 custom shader; alternatively Distrobox build/export binary https://docs.video2x.org/building/linux.html https://docs.bazzite.gg/Installing_and_Managing_Software/Distrobox/; success unconfirmed|reported failure and advice|9642-9643,9681-9683,9689,9696-9699\nRemote control|OP personal Google Pixel command center app WOL/RDP/Sunshine toggle for secondary Linux machine; Couchside https://github.com/emerytech/couchside open source and official app7d trial per commenter; source URL fragment advertises personal self-build and $4.99 summer-launch one-time unlock, page/price not verified; Punktfunk https://punktfunk.unom.io/en/ plugins https://docs.punktfunk.unom.io/docs/plugins alternative Sunshine, paid Android/iOS apps or Moonlight/Artemis; screenshot https://preview.redd.it/one-week-with-bazzite-and-honestly-im-never-going-back-to-v0-fezb1ccte07i1.png?width=1330&format=png&auto=webp&s=3a2c715edf8ae9e49aa1563571c26747a89018d3 not reviewed|OP project/advice|9687-9688,9692-9695,9700-9705\nBazzite vs alternatives|one user >1y Windows-free stability/low maintenance/driver updates; Microsoft developer friend used Bazzite hearsay (OP technician not dev); old gaming desktop Bazzite primary CachyOS both good; OP son weekend gaming compatibility and competitive game-dependent expectations; repurposed old CPU/GPU local AI agent/OBS/MAME/Amiga distro question unresolved; NVIDIA user better average FPS Bazzite vs Cachy no numbers|reports/preferences|9706-9715,9718-9719,9721-9722\nOther outcomes|audio crackling separate user, OP no issue except separating HDMI secondary/DP primary outputs; switched since February same reasons, Fedora elsewhere chose Bazzite main PC some adjustments; Starfield stable vs prior crashes; another newcomer found Linux easier than expected|separate reports|9667,9727-9729,9732-9733,9735-9737,9740-9741\n# Arch migration return May2026\nOP setup|developer prior Ubuntu/terminal comfortable, Arch exclusive1y easy onboarding, snappy daily/gaming, obscure2.4GHz controllers/headsets plug-play; Ryzen7 5700X RTX4070 16GB, single-player capped60fps high settings acceptable; believes not reaching GPU peak FPS, no matched FPS benchmark; storage prevents dual boot, now Win11 debloat script, plans return|OP report|9742-9754,9766-9769\nGaming friction|per-game Proton/Heroic/GE swaps usually work but HDR/ReShade/mod launch commands, launcher/overlay conflicts/crashes, RenoDX HDR GTA V Enhanced and ProtonDB troubleshooting; KDE HDR praised, issues Proton/Wayland/Gamescope; OLED purchase motivates HDR; reply OLED small-screen HDR peak brightness penalty opinion|OP and reply|9755-9759,9794-9797,9822-9824\nVR|DCS flight sim Proton+VR layered friction, WiVRn followed instructions but less smooth than Windows Virtual Desktop, OP acknowledges layering and suspects own configuration, headset unused, Steam Frame hoped improvement; counterexample WiVRn used ~1y, Windows deleted previous Aug; WiVRn/WayVR more reliable than own Pico Connect/VD/Steam Link Windows stack, set Proton version/connect headset just works; Quest3 wired parity, headset PC detection issue both OS, some games fail/reprojection potentially absent|contrasting reports|9760-9765,9770-9778,9800-9803,9809-9811\nDistro suggestions|CachyOS Arch easy gaming/preinstalled tweaked Proton vs manual GE; OP Arch easy not distro-specific, separate Cachy user left after1mo same VR issues; Nobara/GOverlay reduce launch args, three launchers: Steam incl non-Steam, Heroic Epic+GOG, Faugus remainder, Game Pass Windows restriction claimed; Fedora KDE suggested; Devuan preference|advice/reports|9779-9784,9786,9804-9812,9825\nNobara report|2y migration, >1y no gaming fiddling, Steam Proton Experimental others GE latest; HDR not needed, launch flag+checkbox recalled; overlay opening bugs apparently fixed, no crash, game dependent; leshad ReShade lead untested, TCG Card Game Simulator modding comparable manual Windows; Quest2 unused motion sickness no VR test; preconfigured distro may reduce effort|report|9826-9834\nOther friction|Windows BSOD prompted return Arch after1mo without attempting BSOD fix, Windows troubleshooting worse; Windows old games early2000s/prior also fiddly, familiarity confound; dual boot suggested; GE works but second game drive/system crash possibly Fedora43→44 upgrade; Arch OS tinkering overwhelms; Wine current difficulty possibly lack of knowledge, bad Mac gaming10+y ago|distinct reports|9787-9793,9798-9799\nOther return|10y Linux/ex Arch user Win11 improved due EU ruling claimed, BTRFS bugs, GNOME padding/KDE polish, abandoned HDR, mods incompatible or lack good manager built own, Mass Effect Legendary EA launcher conflict; July2026 work app compatibility returned Windows gaming CachyOS plans return lack tinkering time; Ubuntu/Kali user app compatibility/familiarity/drivers terminal; gaming dual boot workaround|reports/opinions|9813-9821,11336-11342\n# Managed work PC Jun2023\nMonitoring scope|Win10 AD no admin VM personal gaming question; VM setup without admin privileges questioned/unexplained; conflicting claims broad monitoring/everything logged vs probably not direct visibility, actual monitoring depends tools/policy, host screen recording/remote view, keylogging, web traffic/firewall, application allowlist, idle and endpoint logs, VM virtual NIC traffic (Steam detectable), VM disk can be mounted/investigated; one commenter asserts direct guest visibility may be limited, another says not obvious initially but disk investigation possible; host controls remain, no privacy guarantee; corporate VPN whitelist may block VM|claims/advice not guarantee|30185-30190,30195-30206,30210-30215,30251-30260,30267-30273\nSecurity enforcement|SSH tunnel to home untrusted resource detected despite content hidden nearly job loss; ThreatLocker blocks/reports untrusted installs; portable registry tweak tool detected by CEO next day despite no install; enterprise IT can reset login/repossess without notice (actual accidental password reset); company property use only approved work, assume monitoring|reports/advice|30191-30194,30198-30202,30203-30209,30241-30247,30251-30254\nIsolation proposals|external OS/VM/network-isolation ideas unverified, authorization essential; commenter reports personal Win10/Zorin/Mint 1TB devices but no evidence of managed-PC privacy; network, screen/endpoint activity may remain observable; separate employee approved Linux host + locked-down AD Windows VM, claim host unseen unsupported; personal device recommended|claims/advice, employer policy constraints|30216-30223,30255-30260,30262-30273\nWork context|OP Heroes3 gaming while waiting access2w, work laptop more powerful than personal, actual job Monday expected; own device policy question, boss tasks/upskill suggested; separate WFH uses personal laptop + USB keyboard switch/two mice, shuts work PC off, avoids personal browsing despite permission|reports/advice|30224-30250\n# Creative work 2024\nAnimation student|Krita2D~2y, Blender3D taught university vs Maya, student reports Blender plugins work; separate R5409 explains native Blender/Python addon portability, not universal compatibility; Inkscape/Krita illustration basic Illustrator functionality not complete professional replacement, Photoshop blur/filter gallery missing/weak Krita; Kdenlive small edits, Resolve install issues Mint→Fedora retry planned; R5408 separately compares Krita to drawing-centric Photoshop without filters and speculates about Resolve equivalence; FOSS copyright/licensing preference, learn before migration, Windows dual boot emergency|student report and separate replies, identities not established|23550-23563,23566-23569,23578-23580\nResolve/distro|DaVinci After Effects+Premiere hybrid hearsay unverified; Manjaro reputation concern prefers EndeavourOS Arch, Distrobox container Resolve suggestion; Affinity/Resolve/Krita/Darktable/GIMP hearsay from non-designer, Affinity Linux compatibility assumption retracted|opinions/leads|23570-23577,23595-23599\nWork media|weekly Lightworks/Kdenlive/Audacity/GIMP work newly built on Linux not migrated workflow; Adobe easier UI perceived but subscription cost before use case rejected; GIMP learning by doing improves speed, Kdenlive rough UI works, Audacity installed work Macs, no Adobe need|report|23581-23590\nPhoto|macOS Luminar→Linux Darktable/GIMP preferred despite hiccups, denoising previously slower; verify color calibration hardware compatibility|report/advice|23591-23594\nAdobe dominance|R5415 separately speculates tolerance of individual piracy for industry dominance, unsupported by R5414 image-only parent; image https://preview.redd.it/full-time-creative-work-on-linux-v0-bpb382ks786d1.jpeg?width=828&format=pjpg&auto=webp&s=a2660baad2bbfec51a151d31862f4943e2acc94c unreviewed|opinion/media unresolved|23600-23601\n# UNLINKED\nR1965|agreement only\nR1985|welcome only\nR1987|chant only\nR1998|sarcasm only\nR6897|generic suspicion without specific monitoring claim\n\nR1976|Wordplay only; no distinct distro or gaming finding.",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 1,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Restored motivation and explicitly short-term intent.",
+      "pointers": [
+        9647,
+        9648,
+        9658,
+        9659,
+        9660,
+        9661,
+        9662
+      ]
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 2,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Restricted success to OP's playable purchased titles and made speculative future support explicit.",
+      "pointers": [
+        9637,
+        9638,
+        9639,
+        9640,
+        9723,
+        9724,
+        9725,
+        9726
+      ]
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 2,
+      "operation": "retain_supported_original",
+      "decision": "rejected",
+      "justification": "Rejected as defect: original already specifies 'remote play needs Xbox Series per reply', not all streaming services, and retains Sunshine uncertainty and cloud preference.",
+      "pointers": [
+        9690,
+        9691,
+        9704,
+        9705
+      ]
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 4,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Marked AMD-only suggestion applicability to RTX unresolved and added hardware evidence.",
+      "pointers": [
+        9697,
+        9698,
+        9699
+      ]
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 5,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Identified price/personal-build terms as source URL-fragment claims.",
+      "pointers": [
+        9693,
+        9694,
+        9695,
+        9701,
+        9702,
+        9703
+      ]
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 6,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Removed wordplay citation and added exclusion.",
+      "pointers": [
+        9720
+      ]
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 8,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Removed implication of measured peak FPS loss.",
+      "pointers": [
+        9753,
+        9754,
+        9769
+      ]
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 10,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Added OP configuration uncertainty and WiVRn timeline.",
+      "pointers": [
+        9760,
+        9761,
+        9762,
+        9763,
+        9764,
+        9765,
+        9771,
+        9772,
+        9777,
+        9778
+      ]
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 11,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Clarified three-launcher grouping.",
+      "pointers": [
+        9804,
+        9805,
+        9806
+      ]
+    },
+    {
+      "auditFinding": 10,
+      "originalRow": 13,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Added deliberate non-troubleshooting and possible knowledge limitation.",
+      "pointers": [
+        9787,
+        9798,
+        9799
+      ]
+    },
+    {
+      "auditFinding": 11,
+      "originalRow": 15,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Added unresolved VM setup without admin.",
+      "pointers": [
+        30187,
+        30188,
+        30258,
+        30259
+      ]
+    },
+    {
+      "auditFinding": 12,
+      "originalRow": 15,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Restored explicit disagreement and limitations, without adding evasion details.",
+      "pointers": [
+        30189,
+        30190,
+        30203,
+        30204,
+        30205,
+        30206,
+        30210,
+        30211,
+        30251,
+        30252,
+        30253
+      ]
+    },
+    {
+      "auditFinding": 13,
+      "originalRow": 17,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Distinguished authorization and unverified privacy assertions; retained high-level config and risks, no operational evasion guidance.",
+      "pointers": [
+        30216,
+        30217,
+        30218,
+        30219,
+        30220,
+        30221,
+        30222,
+        30255,
+        30256,
+        30257,
+        30258,
+        30259,
+        30260,
+        30262,
+        30263,
+        30264,
+        30265,
+        30266,
+        30267,
+        30268,
+        30269,
+        30270,
+        30271,
+        30272,
+        30273
+      ]
+    },
+    {
+      "auditFinding": 14,
+      "originalRow": 19,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Separated record-level attribution; portability is explanatory claim not guaranteed.",
+      "pointers": [
+        23550,
+        23551,
+        23552,
+        23553,
+        23554,
+        23555,
+        23556,
+        23557,
+        23558,
+        23559,
+        23560,
+        23561,
+        23562,
+        23563,
+        23566,
+        23567,
+        23568,
+        23569,
+        23578,
+        23579,
+        23580
+      ]
+    },
+    {
+      "auditFinding": 15,
+      "originalRow": 23,
+      "operation": "targeted_edit",
+      "decision": "applied",
+      "justification": "Separated image-only parent from independent opinion, retained exact unreviewed URL.",
+      "pointers": [
+        23600,
+        23601
+      ]
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    },
+    {
+      "original": 21,
+      "corrected": 21
+    },
+    {
+      "original": 22,
+      "corrected": 22
+    },
+    {
+      "original": 23,
+      "corrected": 23
+    }
+  ],
+  "contextualEvidence": [],
+  "mediaDependencies": [
+    {
+      "pack": "P032",
+      "candidateBlobSha": "c7b6d1f5921bdcd4c669264fa8dde905507ce3ba",
+      "record": "R1968",
+      "kind": "embedded_media",
+      "url": "https://preview.redd.it/one-week-with-bazzite-and-honestly-im-never-going-back-to-v0-fezb1ccte07i1.png?width=1330&format=png&auto=webp&s=3a2c715edf8ae9e49aa1563571c26747a89018d3",
+      "exactPresent": true,
+      "mediaReview": "unreviewed"
+    },
+    {
+      "pack": "P032",
+      "candidateBlobSha": "c7b6d1f5921bdcd4c669264fa8dde905507ce3ba",
+      "record": "R5414",
+      "kind": "embedded_media",
+      "url": "https://preview.redd.it/full-time-creative-work-on-linux-v0-bpb382ks786d1.jpeg?width=828&format=pjpg&auto=webp&s=a2660baad2bbfec51a151d31862f4943e2acc94c",
+      "exactPresent": true,
+      "mediaReview": "unreviewed"
+    }
+  ],
+  "limitations": [
+    "All 15 audit findings checked against relevant source records, including re-fetch of truncated root record. 14 applied, one rejected as already correctly scoped. R1976 newly excluded as wordplay. High-level monitoring findings preserved without operational evasion instructions. Two indexed media links retained, uninspected; no production acceptance. Validator logic reproduced exactly in JS."
+  ],
+  "elapsedMs": 68389,
+  "origin": "C01"
+}
