@@ -1,0 +1,43 @@
+{
+  "patches": [
+    [
+      "Mixbus bazat pe Ardour conform respondentului",
+      [
+        27110,
+        27111
+      ]
+    ],
+    [
+      "Un respondent cu puține pluginuri testate raportează configurare ușoară; LMMS sugerat ca alternativă FL, JACK/PipeWire pentru routing.",
+      [
+        25950,
+        25951,
+        25952
+      ]
+    ],
+    [
+      "Hobbyist fără produse Apple nu a resimțit lipsa lor; autorul profesional încă ezită între Linux/macOS/Windows10, motivație ideologică.",
+      [
+        26000,
+        26001,
+        27095,
+        27096,
+        27097,
+        27098
+      ]
+    ],
+    [
+      "Wine AppDB SolidWorks evaluări favorabile sugerate ironic, fără test propriu; alt comentator consideră CAD Linux insuficient, fără detalii.",
+      [
+        22018,
+        22019,
+        22067,
+        22068
+      ]
+    ]
+  ],
+  "review": "residual-only same reviewer; other residuals questions, reactions or repeated suggestions; no exhaustive independent audit",
+  "elapsedMs": 54787,
+  "fullMinutes": 69.08426816816817,
+  "scope": "includes partial response, commit and audit, excludes initial fetch and final commit"
+}
