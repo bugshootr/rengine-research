@@ -1,0 +1,451 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P041",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "923c7e8406a29d330bfa50b3384fd1bf507b6e49",
+  "sourceBlobSha": "8f8bd071f59b31f8cfbf93db700f208962930ee3",
+  "auditBlobSha": "7273745f82a0eae6cc294339f6ecdaeaf970e9c6",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R3153",
+    "R3154",
+    "R3155",
+    "R3156",
+    "R3157",
+    "R3158",
+    "R3159",
+    "R3160",
+    "R3161",
+    "R3162",
+    "R3163",
+    "R3164",
+    "R3202",
+    "R6501",
+    "R6502",
+    "R6503",
+    "R6504",
+    "R6505",
+    "R6506",
+    "R6507",
+    "R6508",
+    "R6854",
+    "R6855",
+    "R6856",
+    "R6857",
+    "R6858",
+    "R6859",
+    "R7022",
+    "R7023",
+    "R6860",
+    "R6861",
+    "R6862",
+    "R6863",
+    "R7024",
+    "R7025",
+    "R6864",
+    "R6865",
+    "R6866",
+    "R6867",
+    "R6868",
+    "R6869",
+    "R7021",
+    "R6870",
+    "R6871",
+    "R6872",
+    "R6873",
+    "R6674",
+    "R6675",
+    "R6676",
+    "R6677",
+    "R6678",
+    "R6679",
+    "R6743",
+    "R6680",
+    "R6681",
+    "R6682",
+    "R6683",
+    "R6684",
+    "R6685",
+    "R6686",
+    "R6687",
+    "R6688",
+    "R6689",
+    "R6690",
+    "R6691",
+    "R6692",
+    "R6693",
+    "R6694",
+    "R6695",
+    "R6795",
+    "R6796",
+    "R6797",
+    "R6798",
+    "R6934",
+    "R6726",
+    "R6727",
+    "R6728",
+    "R6729",
+    "R6730",
+    "R6731",
+    "R6732",
+    "R6733",
+    "R6941",
+    "R6942",
+    "R6943",
+    "R6944",
+    "R6945",
+    "R7027",
+    "R6946",
+    "R6947",
+    "R6948",
+    "R6949",
+    "R6701",
+    "R6702",
+    "R6703",
+    "R6704",
+    "R7000",
+    "R7001",
+    "R7002",
+    "R7003",
+    "R7004",
+    "R7005"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 26,
+    "uniqueEvidence": 444,
+    "coveredTargets": 89,
+    "excludedTargets": 13,
+    "totalTargets": 102,
+    "contextCount": 0
+  },
+  "ledger": "# Ubuntu migration 2020\nNewcomer setup|OP year to migrate Windows-free, recommends documented mainstream distro Ubuntu, r/FindMeADistro; GNOME themes/icons/wallpaper r/unixporn https://www.gnome-look.org/ macOS Catalina tutorial https://gamblisfx.com/install-mac-os-x-catalina-theme-on-ubuntu-19-04/; cleanup https://itsfoss.com/free-up-space-ubuntu-linux/|beginner advice|15206-15222\nPower/security|performance mode speed vs battery tradeoff https://askubuntu.com/questions/604720/setting-to-high-performance; UFW Ubuntu firewall https://www.cyberciti.biz/faq/how-to-configure-firewall-with-ufw-on-ubuntu-20-04-lts/ Linux safer opinion|advice not measured|15223-15229\nOffice|corporate/academic compatibility needed; free Office365 web Microsoft login https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web heavy docs slow over internet; VM may work but OP considers experience poor; or PlayOnLinux Office2010 tutorial http://linuxpitstop.com/install-microsoft-office-2010-on-ubuntu-15-04/; native OnlyOffice most compatible per OP, FreeOffice/LibreOffice/WPS alternate when formatting differs, web correction; native suite compatibility imperfect, testing ongoing; msttcorefonts and video https://www.youtube.com/watch?v=k3R58a0cg0Y unreviewed|2020 advice/report|15230-15245\nFreeOffice|liked trial, MS document compatibility but Linux math formulas visible not create/edit, migration blocker; https://www.freeoffice.com/en/freeoffice comparison https://www.softmaker.com/en/comparison-freeoffice-softmaker-office|OP report|15313-15317,15438-15443\nCloud 2020|Rclone/Odrive disliked, Insync one-time paid friendlier, Ubuntu Online Accounts Google Drive; free skilion OneDrive https://github.com/skilion/onedrive file-update display/easier config preferred by OP but abandoned2018 and successor warns data loss/corruption|dated OP/developer correction|15246-15253,15296-15298,15311-15312\nGaming/media|OP gaming issues resolved by Lutris https://lutris.net/ scripts/community choose popular script if unfamiliar, Steam Ubuntu store; free Kdenlive https://kdenlive.org/en/ alternatives video https://www.youtube.com/watch?v=hCyg56LgL5s&t=148s unreviewed; Krita (Photoshop-like per OP)/GIMP pixel editing, GIMP considered most documented, Darktable photo editor favored Linux/macOS and OP trial positive, Inkscape vector Illustrator-like not pixel (OP corrected); Photoshop via PlayOnLinux suggested unverified; OBS https://obsproject.com/ lead|2020 reports/advice|15254-15265,15278-15282,15288-15295\nStatistics/software|R https://www.r-project.org/ open source, largest/most complete statistical app per OP; SAS OnDemand powerful online processing free academics https://www.sas.com/en_us/software/on-demand-for-academics.html; native Stata https://acarril.github.io/posts/install-stata-linux icons fix https://github.com/dirtyhawk/stata-integration portable version mentioned without link; installation extensions guide https://www.ubuntupit.com/how-to-install-software-in-ubuntu-linux-a-complete-guide-for-newbie/|leads|15266-15276\nRecovery|Timeshift system restore point rather than general backup, reportedly saved NVIDIA issue; OP untested https://www.linuxtechi.com/timeshift-backup-restore-ubuntu-linux/|advice/report|15283-15287\n# OneDrive clients\nMigration requirements|Win11 directory-like access/development on HP Pavilion14 plus Core Ultra5 125H16GB512GB iGPU128MB; MS community lead https://techcommunity.microsoft.com/discussions/microsoft-365/onedrive-on-linux/1318644; separate tuition/work account >300GB exceeds local disk, wants on-demand/mixed offline, NAS months away; full sync initially downloads everything|Aug2026/Oct2025 OPs|28574-28577,28584-28587,29759-29772\nabraunegg client|https://github.com/abraunegg/onedrive FOSS active Linux/FreeBSD/OpenBSD, personal/business/M365/SharePoint libraries/shared folders, bi-/upload-/download-only sync, rule filtering, dry-run, state cache, WebSocket near realtime cloud, inotify local, multithread/bandwidth/resume/integrity/conflict handling/Trash/libnotify/deletion safeguards after config changes; OAuth2 native/device Entra/Intune SSO broker single/multitenant US govt/Germany/China21Vianet, cross-platform packages, national clouds for data residency, desktop/headless Docker x86_64 ARMHF AARCH64/Podman, optional https://github.com/bpozdena/OneDriveGUI|developer descriptions2020–2026 repeated across threads, not independent tests|15297-15310,28590-28595,30113-30117,29289-29293,29780-29784,29459-29463,30441-30445\nonedriver|https://github.com/jstaf/onedriver FOSS native filesystem on-demand download, personal/business no shared folders or SharePoint libraries, near-universal SharePoint backend caveat; downloaded files may stay local uncertain developer of other client; no realtime sync per OP|2023–26 descriptions|28596-28599,30118-30121,29294-29297,29775-29778,29785-29787,29464-29466,30446-30448,30109-30111\nrclone|https://rclone.org/ free/open-source CLI one-way copy/sync manual/cron/systemd, bisync advanced caveats; FUSE mount on-demand VFS cache different reliability not sync; SharePoint limitations despite mounting both https://rclone.org/onedrive/; one user says same experience middleware across platforms|2023–26 advice/reports|28600-28603,30122-30125,29298-29301,29788-29791,29467-29468,30449-30450,29320-29321,29474,29482\nOther access|browser; Insync/ExpanDrive listed paid (Jan2026 report ExpanDrive now free but business login failed); GNOME46+ limited OneDrive GVFS >=1.58.0 Dec2025/Apr2026 vs >=1.60.0 Aug2026; personal GNOME integration, corporate Insync proposed; konedrive https://github.com/kartas39/konedrive Dec12 lead|dated claims/links|28604-28608,30126-30130,29302-29307,29792-29795,29469-29470,30451-30452,29323-29324,28610,30176\nrclone mount updates|OP asks cloud↔local latency; local save uploads immediately per commenter, remote changes require polling ~30–60s if frequent (commenter unsure flag --poll-interval) or manual user-service restart when configured (reported rclone --user restart <service name>, syntax unverified); another praises rclone|advice|30133-30145,30708\nSelective sync|abraunegg auto/manual sync config dirs; one claimed full download mandatory contradicted by three replies, client-side filtering specific folders; files-on-demand in progress Apr2026, docs https://github.com/abraunegg/onedrive|reports/correction|30146-30160,30709-30715,29773-29774\nAlternatives/reliability|Insync unreliable per OP, another perfect GUI corporate/Teams shares, no harder than OneDrive to set up, recommended for nontechnical users, separate bug removed all local files recovered from cloud Trash, switched manual rclone bisync; OneDrive2.5.10 Fedora Kinoite immutable service live updates; kDrive after2mo research, highly satisfied Swiss Infomaniak storage in Switzerland/privacy motivation https://www.infomaniak.com/de/ksuite/kdrive|distinct reports|30111,30161-30164,30166-30170,30171-30175\nMultiple clients|OP considers both sync/on-demand clients; developer warns never run two different clients simultaneously; other options failed due insufficient admin access, OP considering client or WinApps/WinBoat VM layer, asks whether both safe for tests, unanswered; GNOME46+ to try|Oct2025 exchange|29796-29801,30413-30419\nTransfer speed|ExpanDrive business config failed and WebDAV throttling alleged; developer own client Graph/OneDrive REST HTTPS not WebDAV, dynamic rate/concurrency/small-file throttling/backoff, client rate limits/network/CPU/IO/workload shape|Jan2026 explanation|29307-29314\nDistro currency|Ubuntu/derivatives conservative stability useful enterprise/appliances but outdated critical packages years, bugs/missing features/security fixes, PPA/build/container workarounds; Debian Testing/Unstable, LMDE,Fedora,Manjaro,Arch,Gentoo suggested; Fedora timely updates and strong integration testing claimed; current libraries/toolchains reduce developer friction; conservative packaging can undermine reliability/maintainability, Arch/Gentoo currency/control, LMDE Debian robustness; separate Aug2026 Ubuntu packaging criticism|developer opinion|29279-29288,28611\n# Office/Teams migration\nOffice compatibility|Ubuntu OP needs complex Word docs, family/work use MS, partly values official Microsoft support, collaboration/comments/link sharing/Excel VBA, Mexico employers/government Office expectation; browser/PWA proposed but web Office cut-down, OneDrive extra features, Teams uncertain; full Office VM or Windows; OnlyOffice most compatible per user, Russian ties/sanctions alleged|Dec2025–Jan2026 reports/advice|29242-29249,29259-29262,29269,29277-29278,29322-29325,29326-29327\nOutlook|New Outlook web wrapper toggle, PSTs unavailable per user, web trend eases Linux switch; paid proper desktop remains, free personal/web not feature matched; toggle optional|exchange|29250-29258,29528-29531\nTeams|unofficial Flatpaks bundled dependencies 2–3 commands, Teams search; MS native Linux announcement https://techcommunity.microsoft.com/blog/microsoftteamsblog/microsoft-teams-is-now-available-on-linux/1056267 cited Dec2025 as native Teams available six years prior; another reports discontinued/files removed, saved copy second instance now mostly broken after2y features; third party https://github.com/IsmaelMartinez/teams-for-linux/blob/main/README.md|dated reports/leads|29263-29268,29315-29319\n# Other sync scenarios\nSharePoint|organization majority Linux no issue yet, asks SP/OneDrive/Dropbox preference; rclone mounting suggested; SP HTTPS/WebDAV supported Linux per former user, org migrated stack after dedicated resource left/no willing maintainer|2023 report/advice|29457-29458,29475-29481,29484-29487\nSteam Deck|Windows symlink sync for non-SteamCloud saves/mod configs/custom covers/banners/RetroArch playlists/saves/states, wants SteamOS equivalent; client install problems lack .exe, AUR not straightforward pacman SteamOS Gitlab CI signature corruption alleged; Steam Deck install remains unresolved, no successful installation demonstrated; distro package preferred, compile last resort https://github.com/abraunegg/onedrive/blob/master/docs/INSTALL.md; Insync ~$40 one-time Google Drive/OneDrive/dosbox as written, untested Deck no Flatpak/OOTB install|2023–24 reports and advice|30432-30440,30453-30461,30717-30718,30469-30473\nPrivacy|background sync even untouched folder concern, migrating Windows files too large/slow to download, AUR abraunegg-git https://aur.archlinux.org/packages/onedrive-abraunegg-git/; IP/metadata/unencrypted contents accessible, nonfree client risk; Tor+WebDAV+Tomb/Cryptomator suggested, unreviewed https://linuxnewbieguide.org/onedrive-client-linux/ https://www.dyne.org/software/tomb/ https://cryptomator.org/ but OP advanced/already plaintext; rclone moved GB and anti-tracking claim unverified, idle monitoring question unresolved|2018 exchange|29347-29366\nEmployee files|OneDrive Business home/personal work files, Known Folder Move desktop/documents/pictures; shared/org personnel docs private SharePoint restricted access avoids individual ownership/account closure; custom properties absent OneDrive per user; OneDrive file history supplemental backup/M365 integration|2021 admin advice|30634-30641,30644-30645\n# UNLINKED\nR3164|generic request for tutorials, no identified apps or specific lead\nR6502|automated subreddit network boilerplate\nR6506|thanks only\nR6856|thanks only\nR7022|acknowledgment only\nR7021|thanks only\nR6684|acknowledgment only\nR6685|joke about command count\nR6728|thanks only\nR6729|generic reaction to complexity\nR6948|automated moderator boilerplate\nR7004|asks outcome, no additional finding\nR6868|Asks what kDrive is; no independent finding, substantive answer retained.\n",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 3,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "15234 explicitly qualifies VM experience; preserved web latency.",
+      "pointers": [
+        15234
+      ]
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 3,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "15240–42 preserve unresolved compatibility and ongoing evaluation.",
+      "pointers": [
+        15240,
+        15241,
+        15242
+      ]
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 5,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Original repository and free status verified; existing warning retained.",
+      "pointers": [
+        15250,
+        15251,
+        15252
+      ]
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 6,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "15255–63 supports first-person outcome, links, price, documentation.",
+      "pointers": [
+        15255,
+        15256,
+        15257,
+        15258,
+        15261,
+        15263
+      ]
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 6,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Comparison attributed to OP.",
+      "pointers": [
+        15263
+      ]
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 7,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Source contains both assessments; preserved attribution.",
+      "pointers": [
+        15267,
+        15268
+      ]
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 10,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Explicit cross-platform packages and residency rationale verified.",
+      "pointers": [
+        30117,
+        29293,
+        29782
+      ]
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 12,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Both cited records explicitly state free/open-source.",
+      "pointers": [
+        29467,
+        30449
+      ]
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 14,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Literal reported command not endorsed, uncertainty and service condition retained.",
+      "pointers": [
+        30140,
+        30141,
+        30142,
+        30144,
+        30708
+      ]
+    },
+    {
+      "auditFinding": 10,
+      "originalRow": 16,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Preserved competing reliability reports and added explicit satisfaction/ease.",
+      "pointers": [
+        30164,
+        30171,
+        30172,
+        30173
+      ]
+    },
+    {
+      "auditFinding": 11,
+      "originalRow": 19,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "No personal comparative testing implied.",
+      "pointers": [
+        29281,
+        29282,
+        29283,
+        29284,
+        29285,
+        29286,
+        29288
+      ]
+    },
+    {
+      "auditFinding": 12,
+      "originalRow": 20,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Qualified response confirmed.",
+      "pointers": [
+        29259,
+        29260
+      ]
+    },
+    {
+      "auditFinding": 13,
+      "originalRow": 22,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Historical claim separated from discontinuation.",
+      "pointers": [
+        29258,
+        29315,
+        29316
+      ]
+    },
+    {
+      "auditFinding": 14,
+      "originalRow": 24,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Question and failure do not establish success.",
+      "pointers": [
+        30454,
+        30455,
+        30717,
+        30718
+      ]
+    },
+    {
+      "auditFinding": 15,
+      "originalRow": 25,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Three exact links retained.",
+      "pointers": [
+        29354
+      ]
+    },
+    {
+      "auditFinding": 16,
+      "originalRow": 16,
+      "operation": "targeted_replace",
+      "decision": "applied",
+      "justification": "Pure question removed from evidence and independently accounted in UNLINKED.",
+      "pointers": [
+        30165
+      ]
+    },
+    {
+      "auditFinding": 17,
+      "originalRow": 3,
+      "operation": "retain_pending_media",
+      "decision": "unresolved",
+      "justification": "URL and explicit unreviewed status already retained; no video inspection.",
+      "pointers": [
+        15245
+      ]
+    },
+    {
+      "auditFinding": 18,
+      "originalRow": 6,
+      "operation": "retain_pending_media",
+      "decision": "unresolved",
+      "justification": "URL and explicit unreviewed status already retained; no video inspection.",
+      "pointers": [
+        15261
+      ]
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    },
+    {
+      "original": 14,
+      "corrected": 14
+    },
+    {
+      "original": 15,
+      "corrected": 15
+    },
+    {
+      "original": 16,
+      "corrected": 16
+    },
+    {
+      "original": 17,
+      "corrected": 17
+    },
+    {
+      "original": 18,
+      "corrected": 18
+    },
+    {
+      "original": 19,
+      "corrected": 19
+    },
+    {
+      "original": 20,
+      "corrected": 20
+    },
+    {
+      "original": 21,
+      "corrected": 21
+    },
+    {
+      "original": 22,
+      "corrected": 22
+    },
+    {
+      "original": 23,
+      "corrected": 23
+    },
+    {
+      "original": 24,
+      "corrected": 24
+    },
+    {
+      "original": 25,
+      "corrected": 25
+    },
+    {
+      "original": 26,
+      "corrected": 26
+    }
+  ],
+  "contextualEvidence": [],
+  "limitations": [
+    "Targeted source passages verified against frozen blob and manifest. Unchanged valid clauses preserved; R6868 newly excluded for noise. Two media links retained but uninspected, media gate pending. Exact canonical validator function executed in JS runtime; no production acceptance."
+  ],
+  "elapsedMs": 56480,
+  "origin": "C04"
+}
