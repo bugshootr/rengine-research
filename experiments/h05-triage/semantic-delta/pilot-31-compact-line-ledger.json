@@ -1,0 +1,419 @@
+{
+  "sourceCommit": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "sourcePath": "source-pack/batches/topic-039.txt",
+  "sourceLines": [
+    1,
+    455
+  ],
+  "records": 64,
+  "previouslyProcessed": [
+    "R6989",
+    "R6990",
+    "R6991",
+    "R6992",
+    "R6993",
+    "R6994",
+    "R6995",
+    "R6996",
+    "R6997",
+    "R7057",
+    "R6998",
+    "R7054",
+    "R6768",
+    "R6769",
+    "R6770",
+    "R6771",
+    "R6841",
+    "R7006",
+    "R7007",
+    "R7008",
+    "R7009",
+    "R7010",
+    "R7011",
+    "R7012",
+    "R7013",
+    "R7014",
+    "R7560",
+    "R7561",
+    "R7562",
+    "R7563",
+    "R7594",
+    "R7564",
+    "R7565",
+    "R7566",
+    "R2206",
+    "R2207",
+    "R2208",
+    "R2209",
+    "R2210",
+    "R2211",
+    "R2212",
+    "R2213",
+    "R2214",
+    "R2215",
+    "R2216",
+    "R2345",
+    "R2217",
+    "R2218",
+    "R2219",
+    "R2220",
+    "R2221",
+    "R2222",
+    "R2223",
+    "R7538",
+    "R7539",
+    "R7540",
+    "R7541",
+    "R7542",
+    "R7543",
+    "R7544",
+    "R7545",
+    "R7546",
+    "R7547"
+  ],
+  "rows": 19,
+  "groups": 6,
+  "validations": {
+    "invalid": [],
+    "exactRoundTrip": true,
+    "unlinkedRecords": [
+      "R7011",
+      "R7012",
+      "R7563",
+      "R7565",
+      "R7566",
+      "R2217",
+      "R2222",
+      "R7539",
+      "R7545"
+    ],
+    "linkedRecords": 55,
+    "distinctEvidencePointers": 139
+  },
+  "sizes": {
+    "flatTuple": {
+      "characters": 5824,
+      "utf8Bytes": 5843
+    },
+    "groupedTuple": {
+      "characters": 5508,
+      "utf8Bytes": 5527
+    },
+    "flatRanges": {
+      "characters": 5428,
+      "utf8Bytes": 5447
+    },
+    "groupedRanges": {
+      "characters": 5112,
+      "utf8Bytes": 5131
+    },
+    "lineLedger": {
+      "characters": 4896,
+      "utf8Bytes": 4915
+    }
+  },
+  "elapsedSinceCheckpointFetchMs": 64379,
+  "limitations": [
+    "High per user, not independently verifiable. No controlled timing comparison; elapsed includes reasoning and tool overhead, starts after first source reads.",
+    "New to this turn, prior exposure across all historical pilots not exhaustively checked. H03 checkpoint reconciled.",
+    "Encoding comparison uses same extracted semantic strings; exact round trip proves serialization equivalence, not semantic completeness. No independent audit. Gallery images not inspected.",
+    "Evidence range validation checks actual numeric IDs, not entailment. Unlinked IDs require review; no production checkpoint updated."
+  ],
+  "ledger": "# OneDrive school bandwidth\n1200 Win +600 Chromebooks; 2×1Gbps balanced; FOD on|lesson start saturation ~20min; one link 100%; test user login ~100 devices caused ~500mb/s for ~15min; upgrade quote pending|reported; OneDrive suspected, not isolated|30596-30599,30613,30616-30619,30893-30896\ndiagnosis|identify exact process/firewall traffic; check GPO app installs, login scripts, backups/web traffic, proxy, delivery optimization, load balancing; updates often culprit; FOD downloads placeholders|suggestions; OneDrive valued for student work|30600-30603,30607,30610-30612,30627-30629\nactual checks|firewall vendor confirmed even-split rules; DO group/local peer verified; SCCM ADR scheduled Edge updates but edge://policy update settings absent; consider disabling Edge self-updates via policy; logs/behavior still implicate OneDrive|reported checks; proposed Edge fix, not verified|30881-30888\nmitigation|throttle OneDrive via policy; upgrade to 10Gbps or block client via AppLocker/remove golden-image client + file servers/folder redirection|proposals; ~1.6Mbps/device optimistic for 1200 alone, more devices worsen it; OP also considered uninstall/GPO/disallowed exe|30609,30620-30626,30597\ncomparison|~8k Windows devices averaged 3–4 gigs bandwidth; 1:1 Macs/iPads ~40% Apple OS/VPP services, Mac mini caching planned|reported; 'gigs' unit unspecified; caching outcome unknown|30605-30606,30614-30615\n# OneDrive migration\nwork laptop, 2021|sync library overflowing; fears lost older files; File History via other email recovered some; boss prefers local; unsync may risk access to older files not found in OneDrive|user uncertainty; deletion not established|29643-29646,29654-29658\nlocal migration|always keep on device → wait for full download → backup USB/other media → unlink → move backup locally|advice; local capacity may be insufficient; OP had disabled Files On Demand|29648-29654\nunlink behavior|may leave or remove local files; restore backup if removed; online files/possibly email attachments should remain accessible|commenter uncertain about local behavior; attachment hypothesis|30049-30056\n# OneNote Linux\n2026 migration blocker|native OneNote with cloud sync desired; alternatives disliked; web/PWA works for one user but disliked by OP; handwritten-note indexing missing in web; other user waiting for alternative|reported preference/functionality; one commenter thinks PWA sole option, another answers no without details|30646-30651,30661-30662\nWine OneNote 2010|worked well historically; OneDrive sync not tested; alternative file sync proposed: Syncthing locally, Dropbox, Google Drive|anecdote/proposals, no demonstrated cloud sync|30654-30659\n# USB fingerprint Linux\n2021 purchase criteria|flat/swipe USB reader for keyboard passthrough; reviews conflict, Windows users predict compatibility while Linux users report failure|user requirements and experience; library expansion speculation|32716-32719,32721-32726\nBenss 04f3:0c3d (B07MYZBJD3)|supported ID; reads succeed but require extreme placement precision; initially seemed nonfunctional|2021/22 user report; product link retained|32727,32822-32826\nHP Elite X2 612 G2|built-in reader not detected by fprint; if like Spectre, SPI + Intel SGX Windows driver makes reverse engineering difficult, no implementation known to commenter|conditional analogy, not confirmed Elite hardware|32720,32730-32732\n# Niri desktop customization\nWindows→Linux; Niri|user displays setup; wallpaper reconstructed by removing UI and scaling to 4K; links provided; original artist unknown; reverse search shows only similar landscapes; AI origin and repost/bot suspected|gallery not inspected; reconstruction reported, origin speculation|10789-10790,10792,10797,10800,10802-10805,10806,11335\nunresolved components|requests for PDF reader, dotfiles, wallpaper/artist, music player, news/text apps; Umbriel suggested for Niri users|questions not answers; recommendation untested|10791,10794-10796,10798-10799,10801,10806,10808-10811,10814\n# Printer/scanner traceability\n2017 print tracking|headline claims all printers; commenter narrows to almost all color laser, inkjet/B&W laser reportedly unaffected; EFF tracking-dot list linked|historical claims unverified; narrower scope is commenter belief|32661,32666-32668\ntracking-dot content|printer serial, print time and other data rather than personal information; linking to person depends on environment/purchase; forensic tracing to device distinct from detecting counterfeit; EURion mentioned separately|commenter explanation, not independently verified|32674-32679\nscanners|device-specific micro-flaws may persist in scan and permit identification|commenter claim|32669-32670\nother traceability/security|wrapper serial→store→purchase time→camera suggested hypothetically; salvaged computer NIC allegedly infected|speculative illustration / unverified anecdote, peripheral|32663-32665",
+  "canonicalRows": [
+    [
+      "OneDrive school bandwidth",
+      "1200 Win +600 Chromebooks; 2×1Gbps balanced; FOD on",
+      "lesson start saturation ~20min; one link 100%; test user login ~100 devices caused ~500mb/s for ~15min; upgrade quote pending",
+      "reported; OneDrive suspected, not isolated",
+      [
+        30596,
+        30597,
+        30598,
+        30599,
+        30613,
+        30616,
+        30617,
+        30618,
+        30619,
+        30893,
+        30894,
+        30895,
+        30896
+      ]
+    ],
+    [
+      "OneDrive school bandwidth",
+      "diagnosis",
+      "identify exact process/firewall traffic; check GPO app installs, login scripts, backups/web traffic, proxy, delivery optimization, load balancing; updates often culprit; FOD downloads placeholders",
+      "suggestions; OneDrive valued for student work",
+      [
+        30600,
+        30601,
+        30602,
+        30603,
+        30607,
+        30610,
+        30611,
+        30612,
+        30627,
+        30628,
+        30629
+      ]
+    ],
+    [
+      "OneDrive school bandwidth",
+      "actual checks",
+      "firewall vendor confirmed even-split rules; DO group/local peer verified; SCCM ADR scheduled Edge updates but edge://policy update settings absent; consider disabling Edge self-updates via policy; logs/behavior still implicate OneDrive",
+      "reported checks; proposed Edge fix, not verified",
+      [
+        30881,
+        30882,
+        30883,
+        30884,
+        30885,
+        30886,
+        30887,
+        30888
+      ]
+    ],
+    [
+      "OneDrive school bandwidth",
+      "mitigation",
+      "throttle OneDrive via policy; upgrade to 10Gbps or block client via AppLocker/remove golden-image client + file servers/folder redirection",
+      "proposals; ~1.6Mbps/device optimistic for 1200 alone, more devices worsen it; OP also considered uninstall/GPO/disallowed exe",
+      [
+        30609,
+        30620,
+        30621,
+        30622,
+        30623,
+        30624,
+        30625,
+        30626,
+        30597
+      ]
+    ],
+    [
+      "OneDrive school bandwidth",
+      "comparison",
+      "~8k Windows devices averaged 3–4 gigs bandwidth; 1:1 Macs/iPads ~40% Apple OS/VPP services, Mac mini caching planned",
+      "reported; 'gigs' unit unspecified; caching outcome unknown",
+      [
+        30605,
+        30606,
+        30614,
+        30615
+      ]
+    ],
+    [
+      "OneDrive migration",
+      "work laptop, 2021",
+      "sync library overflowing; fears lost older files; File History via other email recovered some; boss prefers local; unsync may risk access to older files not found in OneDrive",
+      "user uncertainty; deletion not established",
+      [
+        29643,
+        29644,
+        29645,
+        29646,
+        29654,
+        29655,
+        29656,
+        29657,
+        29658
+      ]
+    ],
+    [
+      "OneDrive migration",
+      "local migration",
+      "always keep on device → wait for full download → backup USB/other media → unlink → move backup locally",
+      "advice; local capacity may be insufficient; OP had disabled Files On Demand",
+      [
+        29648,
+        29649,
+        29650,
+        29651,
+        29652,
+        29653,
+        29654
+      ]
+    ],
+    [
+      "OneDrive migration",
+      "unlink behavior",
+      "may leave or remove local files; restore backup if removed; online files/possibly email attachments should remain accessible",
+      "commenter uncertain about local behavior; attachment hypothesis",
+      [
+        30049,
+        30050,
+        30051,
+        30052,
+        30053,
+        30054,
+        30055,
+        30056
+      ]
+    ],
+    [
+      "OneNote Linux",
+      "2026 migration blocker",
+      "native OneNote with cloud sync desired; alternatives disliked; web/PWA works for one user but disliked by OP; handwritten-note indexing missing in web; other user waiting for alternative",
+      "reported preference/functionality; one commenter thinks PWA sole option, another answers no without details",
+      [
+        30646,
+        30647,
+        30648,
+        30649,
+        30650,
+        30651,
+        30661,
+        30662
+      ]
+    ],
+    [
+      "OneNote Linux",
+      "Wine OneNote 2010",
+      "worked well historically; OneDrive sync not tested; alternative file sync proposed: Syncthing locally, Dropbox, Google Drive",
+      "anecdote/proposals, no demonstrated cloud sync",
+      [
+        30654,
+        30655,
+        30656,
+        30657,
+        30658,
+        30659
+      ]
+    ],
+    [
+      "USB fingerprint Linux",
+      "2021 purchase criteria",
+      "flat/swipe USB reader for keyboard passthrough; reviews conflict, Windows users predict compatibility while Linux users report failure",
+      "user requirements and experience; library expansion speculation",
+      [
+        32716,
+        32717,
+        32718,
+        32719,
+        32721,
+        32722,
+        32723,
+        32724,
+        32725,
+        32726
+      ]
+    ],
+    [
+      "USB fingerprint Linux",
+      "Benss 04f3:0c3d (B07MYZBJD3)",
+      "supported ID; reads succeed but require extreme placement precision; initially seemed nonfunctional",
+      "2021/22 user report; product link retained",
+      [
+        32727,
+        32822,
+        32823,
+        32824,
+        32825,
+        32826
+      ]
+    ],
+    [
+      "USB fingerprint Linux",
+      "HP Elite X2 612 G2",
+      "built-in reader not detected by fprint; if like Spectre, SPI + Intel SGX Windows driver makes reverse engineering difficult, no implementation known to commenter",
+      "conditional analogy, not confirmed Elite hardware",
+      [
+        32720,
+        32730,
+        32731,
+        32732
+      ]
+    ],
+    [
+      "Niri desktop customization",
+      "Windows→Linux; Niri",
+      "user displays setup; wallpaper reconstructed by removing UI and scaling to 4K; links provided; original artist unknown; reverse search shows only similar landscapes; AI origin and repost/bot suspected",
+      "gallery not inspected; reconstruction reported, origin speculation",
+      [
+        10789,
+        10790,
+        10792,
+        10797,
+        10800,
+        10802,
+        10803,
+        10804,
+        10805,
+        10806,
+        11335
+      ]
+    ],
+    [
+      "Niri desktop customization",
+      "unresolved components",
+      "requests for PDF reader, dotfiles, wallpaper/artist, music player, news/text apps; Umbriel suggested for Niri users",
+      "questions not answers; recommendation untested",
+      [
+        10791,
+        10794,
+        10795,
+        10796,
+        10798,
+        10799,
+        10801,
+        10806,
+        10808,
+        10809,
+        10810,
+        10811,
+        10814
+      ]
+    ],
+    [
+      "Printer/scanner traceability",
+      "2017 print tracking",
+      "headline claims all printers; commenter narrows to almost all color laser, inkjet/B&W laser reportedly unaffected; EFF tracking-dot list linked",
+      "historical claims unverified; narrower scope is commenter belief",
+      [
+        32661,
+        32666,
+        32667,
+        32668
+      ]
+    ],
+    [
+      "Printer/scanner traceability",
+      "tracking-dot content",
+      "printer serial, print time and other data rather than personal information; linking to person depends on environment/purchase; forensic tracing to device distinct from detecting counterfeit; EURion mentioned separately",
+      "commenter explanation, not independently verified",
+      [
+        32674,
+        32675,
+        32676,
+        32677,
+        32678,
+        32679
+      ]
+    ],
+    [
+      "Printer/scanner traceability",
+      "scanners",
+      "device-specific micro-flaws may persist in scan and permit identification",
+      "commenter claim",
+      [
+        32669,
+        32670
+      ]
+    ],
+    [
+      "Printer/scanner traceability",
+      "other traceability/security",
+      "wrapper serial→store→purchase time→camera suggested hypothetically; salvaged computer NIC allegedly infected",
+      "speculative illustration / unverified anecdote, peripheral",
+      [
+        32663,
+        32664,
+        32665
+      ]
+    ]
+  ]
+}
