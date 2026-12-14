@@ -1,0 +1,329 @@
+{
+  "id": "P027",
+  "candidateBlobSha": "f6b6ecaee72c209ee20dc81c863891d3e1f892b3",
+  "sourceBlobSha": "f10e8556f0cdf91e6ddc6fb13a0677647e92aafa",
+  "chunkCountRead": 4,
+  "targetsReviewed": 86,
+  "rowsReviewed": 46,
+  "exclusionsReviewed": 7,
+  "fullSourceRead": true,
+  "contextRecordsReviewed": 0,
+  "findings": [
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 5,
+      "targetIds": [
+        "R6210"
+      ],
+      "pointers": [
+        27141,
+        27142,
+        27143,
+        27145,
+        27146,
+        27147
+      ],
+      "explanation": "Experience qualifier missing: 25y musician/23y guitarist, hobby Reaper on macOS and Windows, serious production since2023; compatibility covers gaming/design/audio/ASP.NET.",
+      "proposedRepair": "Reaper user|25y musician,23y guitar, hobby macOS/Win Reaper, serious since2023; Windows compatible across all four workloads despite account/control concerns|27141-27148"
+    },
+    {
+      "type": "material omission",
+      "severity": "material",
+      "rowOrdinal": 6,
+      "targetIds": [
+        "R6210"
+      ],
+      "pointers": [
+        27154,
+        27155,
+        27156,
+        27157,
+        27158,
+        27159,
+        27162,
+        27163
+      ],
+      "explanation": "User explicitly attributes previous Ubuntu failure in part to trying to replicate entire Windows audio suite instead of exploring native alternatives. This explains changed test strategy; ledger splits but omits causal contrast.",
+      "proposedRepair": "Legion dualboot|novice Pop/Endeavour instability, Ubuntu Studio partial plugin success; replication-first approach ignored native alternatives, prefix work exhausted user; later native-first test|27154-27163"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 9,
+      "targetIds": [
+        "R6218"
+      ],
+      "pointers": [
+        27210,
+        27211,
+        27212,
+        27213
+      ],
+      "explanation": "Separate Bitwig hobby user's Linux daily-driver/reboot friction and rejection of macOS due to prior work experience omitted.",
+      "proposedRepair": "Bitwig/Vital hobby|already Linux daily driver, reboot hassle; dislikes Windows audio backends and Apple's workflow from work use, most attempted bridged VSTs seem fine|27210-27213"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 10,
+      "targetIds": [
+        "R6214"
+      ],
+      "pointers": [
+        27182,
+        27183,
+        27184,
+        27185
+      ],
+      "explanation": "Source claims virtual MIDI bus completely missing in Windows, not merely absent out-of-box; ledger softens broad claim appropriately but should retain it as speaker assertion and distinguish from established fact.",
+      "proposedRepair": "Virtual MIDI|Linux/macOS OOTB Sonic Pi→VCV Rack, commenter alleges Windows lacks feature entirely; no validation of Windows alternatives|27182-27185"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 12,
+      "targetIds": [
+        "R6216"
+      ],
+      "pointers": [
+        27188,
+        27196,
+        27199,
+        27200
+      ],
+      "explanation": "Migration took time from audio-only to daily driver; contemporary folk/acoustic hobby scope is in different row assigned to unrelated R6211. Preserve genre with correct attribution.",
+      "proposedRepair": "Ubuntu Studio|audio use preceded daily-driver migration; contemporary folk/acoustic hobbyist, decades enterprise Linux familiarity; deliberately avoids Wine, retains Win10 non-audio apps|27188-27196,27199-27200"
+    },
+    {
+      "type": "misattribution",
+      "severity": "minor",
+      "rowOrdinal": 8,
+      "targetIds": [
+        "R6211",
+        "R6216"
+      ],
+      "pointers": [
+        27173,
+        27174,
+        27175,
+        27176,
+        27177,
+        27196
+      ],
+      "explanation": "Row heading 'hobby folk/audio' introduces genre not given by R6211; folk/acoustic is R6216's separate report.",
+      "proposedRepair": "R6211 hobby writing/recording|Ardour+Guitarix+Hydrogen sufficient; commercial workflow possibly faster but no time pressure|27173-27177; folk/acoustic belongs R6216 at27196"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 20,
+      "targetIds": [
+        "R5883"
+      ],
+      "pointers": [
+        25642,
+        25643
+      ],
+      "explanation": "AV Linux recommendation justified by Debian/MX base and claimed lack of unpleasant surprises; preserve as prediction, not guarantee.",
+      "proposedRepair": "AV Linux|Debian/MX base, commenter predicts no bad surprises, untested for OP|25642-25643"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 23,
+      "targetIds": [
+        "R5892"
+      ],
+      "pointers": [
+        25673,
+        25674,
+        25675,
+        25676,
+        25677,
+        25678,
+        25679,
+        25680,
+        25681,
+        25682
+      ],
+      "explanation": "Performance claim has unspecified comparator/metric; internal Bitwig devices dominate workload and limit generalization to Windows VSTs. Ledger has this scope but needs explicit comparator uncertainty.",
+      "proposedRepair": "EndeavourOS Ryzen9/UMC1820|Bitwig near-exclusively internal devices, performance subjectively much better (comparator/metric unspecified); Windows VSTs/iLok painful; regular Ubuntu easier than specialist distro per user|25672-25682"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 26,
+      "targetIds": [
+        "R6474"
+      ],
+      "pointers": [
+        28451,
+        28453,
+        28454,
+        28455,
+        28456,
+        28457,
+        28458
+      ],
+      "explanation": "OP specifically requests firsthand experiences configuring exact software after database search found no entries; not an established incompatibility. Sheet-music use and GP downgrade last resort relevant.",
+      "proposedRepair": "GP7.6/Reaper migration|sheet music playback, downgrade only if7.6 fails; seeks firsthand setup feedback after Wine AppDB/ProtonDB no matches; no confirmed incompatibility, playback/stem questions unresolved|28454-28458"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 27,
+      "targetIds": [
+        "R6475",
+        "R6478"
+      ],
+      "pointers": [
+        28465,
+        28466,
+        28467,
+        28468,
+        28469,
+        28470,
+        28471,
+        28493,
+        28494,
+        28495,
+        28496,
+        28497,
+        28498
+      ],
+      "explanation": "Both workaround options suggested; only emulate desktop explicitly confirmed in followup; LinVST claim not independently tested. Exact Wine version uncertain ('9.2 something').",
+      "proposedRepair": "Yabridge|Wine9.2x (exact version unclear) cursor offset; top-left/no window bar suggested, emulate desktop confirmed; LinVST claimed avoids issue, no iLok tests; rollback attempted, other fixes unsuccessful|28465-28471,28493-28498"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 28,
+      "targetIds": [
+        "R6477",
+        "R6478"
+      ],
+      "pointers": [
+        28484,
+        28485,
+        28486,
+        28487,
+        28488,
+        28489,
+        28490,
+        28491,
+        28492,
+        28499,
+        28500,
+        28501
+      ],
+      "explanation": "Setup time asked but not answered; experience ~2y, self-described nonadvanced, repeated manual reproduction without docs. Preserve unknown labor cost, relevant to maintainability.",
+      "proposedRepair": "Wine prefix workflow|setup time unanswered, no written reproduction docs, recreated several times; user ~2y Linux and persistent trial/error, installs familiar dependencies at prefix creation|28484-28492,28499-28501"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 29,
+      "targetIds": [
+        "R6481"
+      ],
+      "pointers": [
+        28505,
+        28506,
+        28507
+      ],
+      "explanation": "Ancient iMac user wants customization and sees iMac expensive/Win11 bloated; 'cheaper replacement' is inferred rather than explicitly stated.",
+      "proposedRepair": "Reaper/NDSP iMac|ancient iMac user interested in Linux, complains Win11 bloat and iMac cost, wants customizable system|28505-28507"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 33,
+      "targetIds": [
+        "R6317"
+      ],
+      "pointers": [
+        27752,
+        27753,
+        27754,
+        27755,
+        27756,
+        27757,
+        27758
+      ],
+      "explanation": "Project sharing failure asserted broadly by commenter; actual project format, recipients, workflow not established. 'Across platforms' is inferred; preserve uncertainty.",
+      "proposedRepair": "Native plugins|R6317 claims enough native options but project sharing problematic, context/recipient unspecified; two interfaces and inter-app routing good, multimedia readiness disputed|27752-27758"
+    },
+    {
+      "type": "material omission",
+      "severity": "minor",
+      "rowOrdinal": 34,
+      "targetIds": [
+        "R6315"
+      ],
+      "pointers": [
+        27731,
+        27732,
+        27733,
+        27734,
+        27735,
+        27736,
+        27737,
+        27738,
+        27739,
+        27740,
+        27741,
+        27742,
+        27743
+      ],
+      "explanation": "Commenter explicitly has virtually no DAW recording experience, only simple Tenacity; recommendations therefore tentative. Ledger 'qualified suggestion' insufficiently explicit about experience limit.",
+      "proposedRepair": "Scarlett/native DAWs|commenter only simple Tenacity recording, not DAW recording; Scarlett probably works, uncertain Cubase/Kontakt/Wine, names Reaper/Bitwig tentatively; Ardour free build/packages|27731-27743"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 40,
+      "targetIds": [
+        "R5204"
+      ],
+      "pointers": [
+        22722,
+        22723
+      ],
+      "explanation": "FreeCAD BIM plugin is tentative ('I think'), BlenderBIM recommended more confidently. Preserve difference in certainty.",
+      "proposedRepair": "FreeCAD/BIM|former aerospace engineer recommends improved FreeCAD; thinks BIM plugin exists, recommends BlenderBIM|22722-22723"
+    },
+    {
+      "type": "scope distortion",
+      "severity": "minor",
+      "rowOrdinal": 46,
+      "targetIds": [
+        "R5210",
+        "R5211",
+        "R5212"
+      ],
+      "pointers": [
+        22767,
+        22768,
+        22769,
+        22770,
+        22771,
+        22772,
+        22773,
+        22774,
+        22775
+      ],
+      "explanation": "Last respondent loves Linux but considers readiness conditional on eliminating dual boot for own specialized work; distinguish software vendor availability from OS readiness dispute.",
+      "proposedRepair": "Professional design|R5210 BricsCAD sole real professional option claim; R5211 OS ready but vendors/ports lacking, incentive hypothesis unverified; R5212 not ready for own workflow until dualboot unnecessary, enthusiasts may be fine|22767-22775"
+    }
+  ],
+  "verdict": "targeted_repair",
+  "limitations": [
+    "Independent single-model comparison of complete text; no adjudicated atomic gold set or exact recall/precision.",
+    "All seven exclusions reviewed: R5884/R6482/R5206 duplicated generic migration boilerplate, R6316 generic technical-post boilerplate, R5894/R5895 meta replies, R6476 thanks and intent to inspect already cited tool; no distinct pack-specific finding lost.",
+    "Initial t3_1ijwekz root missing; do not reconstruct it. No media indexed for this pack; links and external docs not opened. Licensing/DRM statements treated as compatibility reports, no bypass instructions.",
+    "Row ordinals 1-based excluding headings/UNLINKED. No production acceptance."
+  ],
+  "elapsedMs": 81634,
+  "origin": "A01"
+}
