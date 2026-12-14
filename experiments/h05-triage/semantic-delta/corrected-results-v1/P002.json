@@ -1,0 +1,331 @@
+{
+  "schema": "semantic-repair-v1",
+  "id": "P002",
+  "status": "corrected_candidate",
+  "candidateBlobSha": "4d10a3e7709f8cbbcb0266cd5daaea4bc5c3d783",
+  "sourceBlobSha": "2eae8f00cc658333fe8bb13831867c8beeedbb02",
+  "auditBlobSha": "986989985471a92f576a45ffdd233ce74f47d4e7",
+  "source": "80e450882ba885d071d1d6a70b4763c0609afc8b",
+  "checkpoint": "exp/h03-worker:checkpoint-partial-118.json",
+  "targetIds": [
+    "R2993",
+    "R2994",
+    "R2995",
+    "R2996",
+    "R3169",
+    "R3170",
+    "R2997",
+    "R2998",
+    "R3168",
+    "R2999",
+    "R3000",
+    "R3001",
+    "R3002",
+    "R3003",
+    "R3004",
+    "R3176",
+    "R3177",
+    "R3178",
+    "R3179",
+    "R3180",
+    "R3171",
+    "R3172",
+    "R3173",
+    "R3005",
+    "R3006",
+    "R3007",
+    "R3175",
+    "R3008",
+    "R3009",
+    "R3010",
+    "R3011",
+    "R3012",
+    "R3013",
+    "R3014",
+    "R3015",
+    "R3174",
+    "R3016",
+    "R3017",
+    "R3018",
+    "R3182",
+    "R3183",
+    "R3184",
+    "R3185",
+    "R3186",
+    "R3187",
+    "R3188",
+    "R3189",
+    "R3190",
+    "R1336"
+  ],
+  "contextIds": [
+    "R1313",
+    "R1314",
+    "R1315",
+    "R1316",
+    "R1317",
+    "R1318",
+    "R1319",
+    "R1320",
+    "R1321",
+    "R1322",
+    "R1323",
+    "R1324",
+    "R1325",
+    "R1326",
+    "R1327",
+    "R1328",
+    "R1329",
+    "R1330",
+    "R1331",
+    "R1332",
+    "R1333",
+    "R1334",
+    "R1335"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "rows": 13,
+    "uniqueEvidence": 224,
+    "coveredTargets": 42,
+    "excludedTargets": 7,
+    "totalTargets": 49,
+    "contextCount": 23
+  },
+  "ledger": "# Learning and adoption\nDebian novice|Brief Arch trial then Debian for stable base, Windows dualboot gaming/daily tasks, Debian coding/networking/IT study; difficulty finding fixes and AI failed to deliver usable answers; wants custom desktop from scratch; plans two partitions on one SSD; initial wallpaper/terminal customization, long-term IT workflow and networking/server learning because many servers use Linux|OP report|14314-14318,14324-14326,15347\nPractice|Use terminal for actual tasks, research unfamiliar commands and flags, repeat; month to basic recall suggested; learn by breaking and recovering noncritical systems rather than reinstalling; OP prefers simpler tasks before kernel builds; R3190 recommends keeping notebook while learning by doing; read manuals/examples, iterative trial/error and further reading, ask online community when stuck|advice|14322,14331-14336,14361-14366,14372,14421-14437,14475-14477,15383-15393,15399-15400,15403\nBare metal|Software engineering student Ubuntu VirtualBox stalled at apt update/upgrade/ls/cd due convenient Windows and frustration; deliberately CLI even for GUI-solvable tasks; old slow 10y PC despite recent cleaning, no replacement budget, wiped Windows for stable bare-metal Debian; after year terminal-centric, understands flags, filesystem, configs, scripts including temperature monitoring and priority process termination; initial climb slow; self-written configs chain tools, subscription-free workspace, temperature/priority script intended to protect disk, still learning; break/fix nonimportant systems only|firsthand|14389-14410\nMigration|Win10 support ending and Win11 hardware incompatibility prompted Debian13; sought replacement apps, extensions and workflow improvements, community/AI troubleshooting; learned terminal and terminology through needs; migrated just over1y before Dec2026 comment, workflow judged substantially better than Windows; patience/precise terminology and system knowledge enable effective support questions|firsthand|14461-14468\nResources|Debian handbook/wiki/reference/forum, Debian Discord, r/IRC (no specific Debian channel identified), LinuxQuestions and Ubuntu forums with specific problem statements, Stack Overflow Debian tag, German Debian forum/blogs, YouTube, ArchWiki cross-distro, Ubuntu server docs, RHEL7 admin guide, Linux Journey LabEx, roadmap.sh/linux, LabEx basic commands courses, Linux Documentation Project; uninspected recommended video https://youtu.be/t8ImptcC0zk?si=HE9XGYk3P3GcCcOm; ricing reference image https://preview.redd.it/i-feel-stuck-v0-6726p4ez4t6i1.jpeg?width=4080&format=pjpg&auto=webp&s=045dbdb51d22a592be03e90f34547314a3096212 (uninspected)|unverified leads|14319-14321,15348-15350,14342-14344,14351-14353,14368-14376,15363,15352-15357,14415-14418,14469-14470,14478-14480,14484,15373,15379-15381,15404\nDocumentation friction|Debian official docs described as unfriendly, fragmented/outdated, download image selection confusing even experienced user; another attributes difficulty to terminology/man pages, another finds instructions easy but wiki search poor and uses external search engine|reports/opinions|14377,15365-15371\nAI|OP unsuccessful AI trial; one prefers ChatGPT over Google AI for accuracy, another advises limiting AI and reading forums/man pages; Claude Code recommended without evidence|conflicting experiences/advice|14317,14383,14415-14418,14482-14483\nFundamentals|grep/cat and zgrep/zcat compressed logs, filesystem bin/etc/var and /var/log, bash aliases/functions (~/.bash_aliases) for combined system dashboard, document changes, man appname and q; shell basics, services, networking configs, package management, compiling, systemd/bus/GRUB, caution sudo; Atuin searchable history; longtime user still Googles/copies commands due complexity; sudo compared to administrator, may ruin/wipe machine; working browser needed; R3187 prefers Debian servers for stability/robustness, learn independent components via divide-and-conquer and basic scripting|advice|14378-14388,14471-14474,14484-14488,15374,15394-15398\nProjects|Compile GCC with march=native/LTO then trimmed kernel, Btrfs/ZFS/encryption/md RAID, firewall/Ceph multi-PC, compile sendmail/Apache, Gentoo VM or spare sub128GB SSD; homelab/open-source projects, Docker compose/reverse proxy, headless Ubuntu Samba NAS then Proxmox containers; Gentoo VM/spare SSD reportedly taught more than other distro pages; compose-file editing important if running containers/reverse proxy; Samba/GNU Bash docs during headless NAS progression|suggestions and firsthand NAS progression|14363-14366,14475-14477,15373-15375,15382,15401\n# Customization\nKDE|DE determines configuration, KDE System Settings and right-click windows/desktop/toolbars; OP KDE Plasma; unixporn inspiration but OP prefers own design; Sway suggested faster/customizable, no benchmark|advice/preferences|14327-14330,15347,14345-14350,14354,15376-15377\nFonts|Konsole Nerd Fonts extracted to mistaken path not detected; Debian Fonts wiki, apt list fonts-*partial*, prefer repo; user $HOME/.local/share/fonts vs system /usr/local/share/fonts with sudo, non-free sources and apt update for some licensed fonts|reported issue and advice|14337-14341,15334-15346\nWallpaper and terminal|DE built-in wallpaper, WM config/restart, multi-monitor extension; terminal background requires supporting emulator e.g Kitty; commenter distinguishes shell program from terminal emulator and describes historical teletype/60Hz and video terminals, historical assertions unverified|advice/explanation|14438-14458\nUse-oriented learning|Debian intended unobtrusive tool; use settings/preferences and updates for ordinary tasks; no requirement to learn OS internals for browsing/music/email/docs, practice file operations/audio extraction/CLI updates as needs arise; contrasting opinion basic scripting useful to every user; R3186 began learning this way20y earlier and still self-assesses knowledge as incomplete|opinions|14355-14357,14459-14460,15383-15398\n# UNLINKED\nR3177|reaction to IRC suggestion\nR3171|agreement with handbook recommendation\nR3007|thanks and intention to practice\nR3175|metaphorical welcome without distinct technical finding\nR3174|image only, uninspected https://preview.redd.it/i-feel-stuck-v0-asx13v125t6i1.jpeg?width=4080&format=pjpg&auto=webp&s=248fd9e0788225aa80845380fe6a470f1f81c394 ; external review pending\nR3016|dismissive question without concrete advice\nR1336|redacted text",
+  "repairLog": [
+    {
+      "auditFinding": 1,
+      "originalRow": 1,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Preserve stated storage configuration and motivation",
+      "pointers": [
+        14314,
+        14315,
+        14324,
+        14325,
+        14326
+      ]
+    },
+    {
+      "auditFinding": 2,
+      "originalRow": 3,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Retains existing first-hand learning details and omitted conditions",
+      "pointers": [
+        14391,
+        14392,
+        14393,
+        14394,
+        14395,
+        14401,
+        14402,
+        14403,
+        14404,
+        14405,
+        14406,
+        14409,
+        14410
+      ]
+    },
+    {
+      "auditFinding": 3,
+      "originalRow": 4,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Timeline and explicit outcome",
+      "pointers": [
+        14461,
+        14462,
+        14463,
+        14464,
+        14465,
+        14466,
+        14467,
+        14468
+      ]
+    },
+    {
+      "auditFinding": 4,
+      "originalRow": 8,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Specific location and caution",
+      "pointers": [
+        14382,
+        14383,
+        14384,
+        14471,
+        14472,
+        14473,
+        14474,
+        14488
+      ]
+    },
+    {
+      "auditFinding": 5,
+      "originalRow": 8,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Attributed server recommendation",
+      "pointers": [
+        15394,
+        15395,
+        15396,
+        15397,
+        15398
+      ]
+    },
+    {
+      "auditFinding": 6,
+      "originalRow": 9,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Conditional project advice and learning sources",
+      "pointers": [
+        15373,
+        15382,
+        15401
+      ]
+    },
+    {
+      "auditFinding": 7,
+      "originalRow": 2,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Concrete note-taking",
+      "pointers": [
+        15403,
+        15404
+      ]
+    },
+    {
+      "auditFinding": 8,
+      "originalRow": 5,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Correct resource identity and add missing adjacent pointer in row6",
+      "pointers": [
+        15363,
+        15370,
+        15371
+      ]
+    },
+    {
+      "auditFinding": 9,
+      "originalRow": 5,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "Exact leads recovered; media contents unresolved.",
+      "pointers": [
+        14469,
+        14470,
+        14478,
+        14479,
+        14480
+      ]
+    },
+    {
+      "auditFinding": 10,
+      "originalRow": null,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "Preserved exact image-only dependency without text inference.",
+      "pointers": [
+        15358
+      ]
+    },
+    {
+      "auditFinding": 11,
+      "originalRow": 2,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Specific iterative method",
+      "pointers": [
+        14333,
+        14334,
+        14422,
+        14423,
+        14424,
+        14428,
+        14432
+      ]
+    },
+    {
+      "auditFinding": 12,
+      "originalRow": 13,
+      "decision": "applied",
+      "operation": "targeted_edit",
+      "justification": "Long-term learning context",
+      "pointers": [
+        15383,
+        15385,
+        15386,
+        15392,
+        15393
+      ]
+    }
+  ],
+  "rowMap": [
+    {
+      "original": 1,
+      "corrected": 1
+    },
+    {
+      "original": 2,
+      "corrected": 2
+    },
+    {
+      "original": 3,
+      "corrected": 3
+    },
+    {
+      "original": 4,
+      "corrected": 4
+    },
+    {
+      "original": 5,
+      "corrected": 5
+    },
+    {
+      "original": 6,
+      "corrected": 6
+    },
+    {
+      "original": 7,
+      "corrected": 7
+    },
+    {
+      "original": 8,
+      "corrected": 8
+    },
+    {
+      "original": 9,
+      "corrected": 9
+    },
+    {
+      "original": 10,
+      "corrected": 10
+    },
+    {
+      "original": 11,
+      "corrected": 11
+    },
+    {
+      "original": 12,
+      "corrected": 12
+    },
+    {
+      "original": 13,
+      "corrected": 13
+    }
+  ],
+  "limitations": [
+    "All 12 findings checked against relevant source passages; unchanged clauses preserved. Three indexed media URLs retained verbatim; media not inspected. No production acceptance. Exact validator logic reproduced in JS."
+  ],
+  "elapsedMs": 45647,
+  "origin": "C05"
+}
