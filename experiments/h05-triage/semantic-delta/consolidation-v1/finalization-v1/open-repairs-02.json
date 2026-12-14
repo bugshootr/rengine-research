@@ -1,0 +1,207 @@
+{
+  "schema": "open-repair-register-part-v1",
+  "sources": [
+    {
+      "pack": "P020",
+      "sha": "a62a70f93e514da2b04a946c0542ae746a5950ec"
+    },
+    {
+      "pack": "P021",
+      "sha": "b7292eda8dd542e5fc7aae4dcc1c2cbefafeb7f9"
+    },
+    {
+      "pack": "P022",
+      "sha": "8ceeefd97e3c0f6d2661970e112ea55a5ee3d190"
+    },
+    {
+      "pack": "P023",
+      "sha": "9a24e8378683669dfafdfed4148189e1e851f4a7"
+    },
+    {
+      "pack": "P024",
+      "sha": "2da2bdb463f4ebcff7bca426b8870227f463e4c1"
+    },
+    {
+      "pack": "P025",
+      "sha": "3f3b9f218781b4e500287cabc2dcc140adc3b4b9"
+    },
+    {
+      "pack": "P029",
+      "sha": "53e373339e1542aa47d1d64d149bc0124565cbed"
+    },
+    {
+      "pack": "P030",
+      "sha": "67a1cc81f68c43c879cdf340584298d2ad3e87b7"
+    }
+  ],
+  "rows": [
+    {
+      "pack": "P020",
+      "auditFinding": 3,
+      "originalRow": 5,
+      "operation": "retain_external_reference",
+      "decision": "unresolved",
+      "justification": "Restored exact screenshot URL with canonical pointer; image remains uninspected.",
+      "pointers": [
+        25525
+      ]
+    },
+    {
+      "pack": "P020",
+      "auditFinding": 6,
+      "originalRow": 24,
+      "operation": "retain_external_reference",
+      "decision": "unresolved",
+      "justification": "Channel link retained and explicitly marked unreviewed; routing configurations attributed only to source text.",
+      "pointers": [
+        25319,
+        25320
+      ]
+    },
+    {
+      "pack": "P021",
+      "auditFinding": 16,
+      "originalRow": 22,
+      "operation": "retain_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        26201,
+        26205
+      ],
+      "justification": "Exact URL retained, explicitly uninspected."
+    },
+    {
+      "pack": "P022",
+      "auditFinding": 9,
+      "originalRow": 7,
+      "operation": "retain_unreviewed_reference",
+      "decision": "unresolved",
+      "justification": "Explicit pending review retained; assets not inspected.",
+      "pointers": [
+        17499,
+        17500
+      ]
+    },
+    {
+      "pack": "P022",
+      "auditFinding": 10,
+      "originalRow": 21,
+      "operation": "retain_unreviewed_reference",
+      "decision": "unresolved",
+      "justification": "Explicit pending review retained; assets not inspected.",
+      "pointers": [
+        17618,
+        17620,
+        17636,
+        17637
+      ]
+    },
+    {
+      "pack": "P023",
+      "auditFinding": 16,
+      "originalRow": 28,
+      "operation": "retain_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        17008,
+        17018,
+        17036
+      ],
+      "justification": "Blog lead retained and screenshots explicitly unreviewed; no inference."
+    },
+    {
+      "pack": "P024",
+      "auditFinding": 1,
+      "originalRow": null,
+      "operation": "retain_exclusion_media_reference",
+      "decision": "unresolved",
+      "pointers": [
+        9334
+      ],
+      "justification": "Image-only exclusion remains appropriate for textual extraction; exact URL restored, no meaning inferred; media review pending."
+    },
+    {
+      "pack": "P025",
+      "auditFinding": 13,
+      "originalRow": 13,
+      "decision": "unresolved",
+      "operation": "retain_dependency",
+      "justification": "Exact lead restored, screenshot contents still uninspected.",
+      "pointers": [
+        19594,
+        19595,
+        19596
+      ]
+    },
+    {
+      "pack": "P029",
+      "auditFinding": 16,
+      "originalRow": 1,
+      "operation": "retain_external_reference",
+      "decision": "unresolved",
+      "justification": "HOL link and publisher attribution preserved; linked writeup not inspected.",
+      "pointers": [
+        12514,
+        12515
+      ]
+    },
+    {
+      "pack": "P030",
+      "auditFinding": 13,
+      "originalRow": null,
+      "operation": "retain_pending_media",
+      "decision": "unresolved",
+      "justification": "R5569 exclusion already retains exact URL and unreviewed status, laughter-only text; visual content uninspected.",
+      "pointers": [
+        24326
+      ]
+    },
+    {
+      "pack": "P030",
+      "auditFinding": 14,
+      "originalRow": 28,
+      "operation": "retain_pending_media",
+      "decision": "unresolved",
+      "justification": "GIF already retained as unreviewed; no inference.",
+      "pointers": [
+        24338
+      ]
+    },
+    {
+      "pack": "P030",
+      "auditFinding": 15,
+      "originalRow": null,
+      "operation": "retain_pending_media",
+      "decision": "unresolved",
+      "justification": "R5573 exclusion retains exact GIF URL and sarcastic text qualifier; visual content uninspected.",
+      "pointers": [
+        24339,
+        24340
+      ]
+    },
+    {
+      "pack": "P030",
+      "auditFinding": 16,
+      "originalRow": 37,
+      "operation": "retain_pending_media",
+      "decision": "unresolved",
+      "justification": "Video lead retained in row37; money explanation is text-only; video not inspected.",
+      "pointers": [
+        22948
+      ]
+    },
+    {
+      "pack": "P030",
+      "auditFinding": 17,
+      "originalRow": null,
+      "operation": "retain_pending_media",
+      "decision": "unresolved",
+      "justification": "Added explicit visual limitation; frozen text lacks screenshot URL, cannot inspect actual appearance.",
+      "pointers": [
+        26357,
+        26358,
+        26359
+      ]
+    }
+  ]
+}
