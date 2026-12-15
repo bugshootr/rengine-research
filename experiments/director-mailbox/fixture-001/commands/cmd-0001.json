@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1-fixture",
+  "run_id": "fixture-001",
+  "command_id": "cmd-0001",
+  "expected_revision": 0,
+  "operation": "get_status",
+  "mode": "offline_fixture",
+  "payload": {}
+}
