@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-15",
+  "status": "partial",
+  "expected_primary_responses": 12,
+  "archived_exact": 3,
+  "missing_exact": 9,
+  "source_ref": "eb870d0e8a03f263ffc2753b3e6409a36effc9e8",
+  "archive": {
+    "path": "q2-q3-originals-partial.tar.xz",
+    "bytes": 20704,
+    "sha256": "f6b0e150dcc28a9e010cc079ee756d3dbd75d81789c9bc94d7e2d6ea740f5ffe",
+    "git_blob_sha1": "d85f148fd3baaa7c23c90c79de16f2b9ac697f10"
+  },
+  "files": [
+    {
+      "path": "q2/X2.txt",
+      "bytes": 22036,
+      "sha256": "b1b204b1341026f2b9fb5e53ed47e4d8f2fac1d49b2f81b8da29fd351961490d",
+      "git_blob_sha1": "87a1fd8874ba74028c36e05c5550e62b9145c88a"
+    },
+    {
+      "path": "q2/X3.txt",
+      "bytes": 20416,
+      "sha256": "7c71f820809426463fa4849211d8132618dceeddca8e7b87e121cf4d037b5e5d",
+      "git_blob_sha1": "9e1e1b68a78790c9ef97c993de219c9ba6973a05"
+    },
+    {
+      "path": "q3/judge-retention.txt",
+      "bytes": 22927,
+      "sha256": "f8bd27c6b12eb79c5376a9ed584823eea1966821fdaeba6ca0835d304c3aed95",
+      "git_blob_sha1": "1d5530c1e3f9a63e9615b7e8f75525a4d23f209c"
+    }
+  ],
+  "parts": [
+    {
+      "path": "part-01.b64",
+      "bytes": 4000,
+      "git_blob_sha1": "50b278f891632e6cf2ffbcfff5ec4d392eab924c"
+    },
+    {
+      "path": "part-02.b64",
+      "bytes": 4000,
+      "git_blob_sha1": "ba22cb11c01c326d45c817d5736b5f964d50e4b6"
+    },
+    {
+      "path": "part-03.b64",
+      "bytes": 4000,
+      "git_blob_sha1": "de44c1786961ef7017b528146cffef64c04374de"
+    },
+    {
+      "path": "part-04.b64",
+      "bytes": 4000,
+      "git_blob_sha1": "cb75faec1ea56d45549a95e386a20a9dc8cc07ef"
+    },
+    {
+      "path": "part-05.b64",
+      "bytes": 4000,
+      "git_blob_sha1": "358ea1ec53ccd518d52a9a647066e610c364d367"
+    },
+    {
+      "path": "part-06.b64",
+      "bytes": 4000,
+      "git_blob_sha1": "08dbf10308a2a4e791a49c43ad8fb51145efa5bf"
+    },
+    {
+      "path": "part-07.b64",
+      "bytes": 3608,
+      "git_blob_sha1": "a4258bc1b9e90d71dcef61079b4f36831c4b65db"
+    }
+  ],
+  "missing": [
+    {
+      "path": "q2/X1.txt",
+      "chat": 1,
+      "role": "sequential final report and log",
+      "status": "not provided to coordinator as file"
+    },
+    {
+      "path": "q2/Y2.txt",
+      "chat": 2,
+      "role": "independent investigation and log",
+      "status": "not provided to coordinator as file"
+    },
+    {
+      "path": "q2/Y3.txt",
+      "chat": 3,
+      "role": "independent investigation and log",
+      "status": "not provided to coordinator as file"
+    },
+    {
+      "path": "q2/Y1.txt",
+      "chat": 4,
+      "role": "independent merger final report and log",
+      "status": "not provided to coordinator as file"
+    },
+    {
+      "path": "q2/judge-V1.txt",
+      "chat": 5,
+      "role": "frozen pre-report rubric",
+      "status": "full pasted text was supplied in conversation; original file bytes not separately available in current container"
+    },
+    {
+      "path": "q2/judge-blind.txt",
+      "chat": 5,
+      "role": "frozen blind comparative verdict and log",
+      "status": "full pasted text was supplied in conversation; original file bytes not separately available in current container"
+    },
+    {
+      "path": "q2/judge-retention.txt",
+      "chat": 5,
+      "role": "final retention audit and log",
+      "status": "full pasted text was supplied in conversation; original file bytes not separately available in current container"
+    },
+    {
+      "path": "q3/Z.txt",
+      "chat": 6,
+      "role": "fresh synthesis final report and log",
+      "status": "not provided to coordinator as file"
+    },
+    {
+      "path": "q3/judge-blind.txt",
+      "chat": 7,
+      "role": "frozen blind comparative verdict and log",
+      "status": "full pasted text was supplied in conversation; original file bytes not separately available in current container"
+    }
+  ],
+  "mapping": {
+    "q2": "X=Chat1 sequential (owner-confirmed); Y=Chat4 independent merger",
+    "q3": "A=Z and B=X1 strongly inferred from exact repeated statistics, not owner-confirmed"
+  },
+  "notes": [
+    "Keep original files unmodified, including logs, line endings and encoding. Names standardized only inside archive.",
+    "Earlier paste attachments shared the same local filename; only latest Q3 retention file was independently accessible as original bytes. Prior evaluation contents were read and their results recorded in coordinator handoff, but are not claimed archived in full.",
+    "Partial Q3 blind response before rubric supplied is not among 12 planned primary responses; optionally preserve with full chat export.",
+    "Do not expose archive or evaluation to producing/evaluation chats during future blinded experiments. Do not copy into frozen corpus input."
+  ]
+}
