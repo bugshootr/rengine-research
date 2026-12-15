@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.1-fixture",
+  "run_id": "fixture-001",
+  "command_id": "cmd-0001",
+  "request_blob_sha": "3d3ef08a70a152eaa53968207ff0b3a8427ce2c4",
+  "mode": "offline_fixture",
+  "executor": "in-chat deterministic simulation; NOT PC worker",
+  "status": "ok",
+  "revision": 0,
+  "result": {
+    "target": 10,
+    "accepted": 3,
+    "pending_review": 4,
+    "excluded": 2,
+    "deficit": 7,
+    "network_requests": 0
+  }
+}
