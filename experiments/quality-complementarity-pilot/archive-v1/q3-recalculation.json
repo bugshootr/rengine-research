@@ -1,0 +1,255 @@
+{
+  "source": "archive-v1 verified original bytes",
+  "scope": "Recalculation of evaluator verdicts and inventory IDs only; no independent source-entailment or final-report verification.",
+  "sample_size": 34,
+  "verdicts": {
+    "A": {
+      "counts": {
+        "P": 30,
+        "C": 0,
+        "D": 4,
+        "O": 0
+      },
+      "strict_count": 30,
+      "strict_pct": 88.2353,
+      "weighted_pct": 94.1176,
+      "omitted_pct": 0.0
+    },
+    "B": {
+      "counts": {
+        "P": 23,
+        "C": 1,
+        "D": 4,
+        "O": 6
+      },
+      "strict_count": 24,
+      "strict_pct": 70.5882,
+      "weighted_pct": 76.4706,
+      "omitted_pct": 17.6471
+    }
+  },
+  "strict_difference_pp": 17.6471,
+  "transitions": {
+    "P": {
+      "P": 23,
+      "C": 0,
+      "D": 3,
+      "O": 4
+    },
+    "C": {
+      "P": 0,
+      "C": 0,
+      "D": 0,
+      "O": 0
+    },
+    "D": {
+      "P": 0,
+      "C": 1,
+      "D": 1,
+      "O": 2
+    },
+    "O": {
+      "P": 0,
+      "C": 0,
+      "D": 0,
+      "O": 0
+    }
+  },
+  "strict_pairs": {
+    "both": 23,
+    "only_A": 7,
+    "only_B": 1,
+    "neither": 3
+  },
+  "units": [
+    {
+      "unit": "01",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "02",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "03",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "04",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "05",
+      "A": "P",
+      "B": "D"
+    },
+    {
+      "unit": "06",
+      "A": "P",
+      "B": "O"
+    },
+    {
+      "unit": "07",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "08",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "09",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "10",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "11",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "12",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "13",
+      "A": "P",
+      "B": "O"
+    },
+    {
+      "unit": "14",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "15",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "16",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "17",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "18",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "19",
+      "A": "D",
+      "B": "C"
+    },
+    {
+      "unit": "20",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "21",
+      "A": "P",
+      "B": "D"
+    },
+    {
+      "unit": "22",
+      "A": "D",
+      "B": "O"
+    },
+    {
+      "unit": "23",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "24",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "25",
+      "A": "D",
+      "B": "O"
+    },
+    {
+      "unit": "26",
+      "A": "P",
+      "B": "D"
+    },
+    {
+      "unit": "27",
+      "A": "P",
+      "B": "O"
+    },
+    {
+      "unit": "28",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "29",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "30",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "31",
+      "A": "D",
+      "B": "D"
+    },
+    {
+      "unit": "32",
+      "A": "P",
+      "B": "P"
+    },
+    {
+      "unit": "33",
+      "A": "P",
+      "B": "O"
+    },
+    {
+      "unit": "34",
+      "A": "P",
+      "B": "P"
+    }
+  ],
+  "explicit_inventory_ids": {
+    "X2": 62,
+    "X3": 59,
+    "union": 121,
+    "intersection": 0
+  },
+  "final_report_ids_evaluator_reported": {
+    "A": {
+      "retained": 120,
+      "new": 9,
+      "total": 129
+    },
+    "B": {
+      "retained": 102,
+      "new": 35,
+      "total": 137
+    }
+  },
+  "final_report_identity": "A=fresh writer, B=historical baseline inferred; owner confirmation pending"
+}
