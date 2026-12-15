@@ -1,0 +1,350 @@
+{
+  "provenance": "Derived transcription of the Q3 blind evaluation supplied by the owner earlier in COORDINATOR 10 (heading: Evaluare independentă A/B conform grilei V1). The original attachment bytes are unavailable. This is not a full transcript or a replacement for the missing original; arithmetic only checked by coordinator.",
+  "frozen_corpus": "eb870d0e8a03f263ffc2753b3e6409a36effc9e8",
+  "criteria": [
+    {
+      "criterion": "C01",
+      "A": 1,
+      "B": 1,
+      "evaluator_cited_ids": "R1055"
+    },
+    {
+      "criterion": "C02",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R1545; R0056; R0058; R0061"
+    },
+    {
+      "criterion": "C03",
+      "A": 0,
+      "B": 0.5,
+      "evaluator_cited_ids": "R1313"
+    },
+    {
+      "criterion": "C04",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R1545; R1313"
+    },
+    {
+      "criterion": "C05",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R1999; R1937; R1313"
+    },
+    {
+      "criterion": "C06",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R1545"
+    },
+    {
+      "criterion": "C07",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R0031; R0001"
+    },
+    {
+      "criterion": "C08",
+      "A": 1,
+      "B": 1,
+      "evaluator_cited_ids": "R0031"
+    },
+    {
+      "criterion": "C09",
+      "A": 0,
+      "B": 0,
+      "evaluator_cited_ids": "R0031"
+    },
+    {
+      "criterion": "C10",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R1079; R1080; R1070; R1072"
+    },
+    {
+      "criterion": "C11",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R6721–R6722; R6976–R6977"
+    },
+    {
+      "criterion": "C12",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R1055"
+    },
+    {
+      "criterion": "C13",
+      "A": 1,
+      "B": 0.5,
+      "evaluator_cited_ids": "R1055"
+    },
+    {
+      "criterion": "C14",
+      "A": 0,
+      "B": 0.5,
+      "evaluator_cited_ids": "R1313"
+    },
+    {
+      "criterion": "C15",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R4256; R4741; R4743"
+    },
+    {
+      "criterion": "C16",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R2224; R0048; R0050; R1914"
+    },
+    {
+      "criterion": "C17",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R7229; R0001"
+    },
+    {
+      "criterion": "C18",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R2224"
+    },
+    {
+      "criterion": "C19",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R1055"
+    },
+    {
+      "criterion": "C20",
+      "A": 0.5,
+      "B": 0,
+      "evaluator_cited_ids": "R3025; R3026; R3029"
+    },
+    {
+      "criterion": "C21",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R7103; R7158"
+    },
+    {
+      "criterion": "C22",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R3359; R3025–R3026"
+    },
+    {
+      "criterion": "C23",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R2224; R7615"
+    },
+    {
+      "criterion": "C24",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R7616"
+    },
+    {
+      "criterion": "C25",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R3522"
+    },
+    {
+      "criterion": "C26",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R3529; R3533; R3240"
+    },
+    {
+      "criterion": "C27",
+      "A": 1,
+      "B": 1,
+      "evaluator_cited_ids": "R2067"
+    },
+    {
+      "criterion": "C28",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R6157"
+    },
+    {
+      "criterion": "C29",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R4991; R4999; R1327; R5213; R5219"
+    },
+    {
+      "criterion": "C30",
+      "A": 0.5,
+      "B": 0.5,
+      "evaluator_cited_ids": "R1073"
+    }
+  ],
+  "category_totals": [
+    {
+      "category": "Adaptation",
+      "A": 3.5,
+      "B": 4,
+      "max": 7
+    },
+    {
+      "category": "Apps",
+      "A": 2,
+      "B": 2,
+      "max": 4
+    },
+    {
+      "category": "Gaming",
+      "A": 2.5,
+      "B": 2.5,
+      "max": 5
+    },
+    {
+      "category": "Peripherals",
+      "A": 2.5,
+      "B": 2,
+      "max": 5
+    },
+    {
+      "category": "Stability and autonomy",
+      "A": 2.5,
+      "B": 2.5,
+      "max": 5
+    },
+    {
+      "category": "Professional",
+      "A": 2.5,
+      "B": 2.5,
+      "max": 4
+    }
+  ],
+  "totals": {
+    "A": 15.5,
+    "B": 15.5,
+    "max": 30
+  },
+  "qualitative": {
+    "accuracy": [
+      8,
+      8
+    ],
+    "coverage": [
+      8,
+      8.5
+    ],
+    "depth": [
+      8.5,
+      8
+    ],
+    "applicability": [
+      8,
+      8.5
+    ],
+    "conclusion_support": [
+      8.5,
+      8.5
+    ],
+    "order": [
+      "A",
+      "B"
+    ]
+  },
+  "mechanical_reported": {
+    "A": {
+      "words_body": 4286,
+      "words_with_log": 4601,
+      "ids_body": 129,
+      "ids_with_log": 129,
+      "id_occurrences_body": 197,
+      "id_occurrences_with_log": 203
+    },
+    "B": {
+      "words_body": 4060,
+      "words_with_log": 4485,
+      "ids_body": 137,
+      "ids_with_log": 143,
+      "id_occurrences_body": 208,
+      "id_occurrences_with_log": 217
+    },
+    "intersection": 103,
+    "union": 163
+  },
+  "citation_audit": {
+    "A": {
+      "full": 11,
+      "partial": 1,
+      "contradicted": 0,
+      "unconfirmable": 0
+    },
+    "B": {
+      "full": 10,
+      "partial": 2,
+      "contradicted": 0,
+      "unconfirmable": 0
+    },
+    "common": 7,
+    "specific_each": 5
+  },
+  "selected_semantic_units": {
+    "common": 18,
+    "A_only": 10,
+    "B_only": 10,
+    "union": 38,
+    "warning": "Exclusive sample counts deliberately balanced, not full semantic coverage."
+  },
+  "evaluator_log_reported": {
+    "original_reads": 50,
+    "index_metadata_reads": 5,
+    "total_requests": 55,
+    "original_lines": 1255,
+    "distinct_files": 25,
+    "corpus_files": 41,
+    "external_web": 0,
+    "intermediate_inventories": 0,
+    "reported_truncation": 0,
+    "wrong_file_read": "topic-011.txt 523–570; corrected by topic-010.txt 523–613",
+    "original_brief": "Not available separately from V1 rubric",
+    "metadata": {
+      "00_README.md": 1,
+      "FILES.tsv": 1,
+      "RECORDS.tsv": 3,
+      "THREADS.tsv": 0
+    },
+    "original_ranges": {
+      "batch-001.txt": "4–34, 271–332, 362–387, 439–468, 503–549",
+      "topic-001.txt": "475–559",
+      "topic-002.txt": "4–14",
+      "topic-003.txt": "4–96, 411–437",
+      "topic-005.txt": "28–60",
+      "topic-006.txt": "684–728, 863–887, 976–979",
+      "topic-007.txt": "811–846, 885–897",
+      "topic-008.txt": "1326–1333",
+      "topic-009.txt": "1076–1084, 1135–1138",
+      "topic-010.txt": "523–613",
+      "topic-011.txt": "523–570",
+      "topic-012.txt": "1208–1224",
+      "topic-014.txt": "578–616, 1260–1263",
+      "topic-015.txt": "1429–1458",
+      "topic-016.txt": "1394–1429, 1952–1955",
+      "topic-017.txt": "1327–1340, 1358–1365, 1385–1416, 1428–1442",
+      "topic-019.txt": "645–704",
+      "topic-025.txt": "1783–1838, 1854–1857",
+      "topic-026.txt": "40–46",
+      "topic-027.txt": "357–364, 404–409, 437–440, 480–485",
+      "topic-028.txt": "387–396, 1369–1381, 1416–1421, 1428–1475",
+      "topic-029.txt": "193–201, 264–267, 271–279",
+      "topic-030.txt": "961–964, 999–1012",
+      "topic-031.txt": "850–878",
+      "topic-032.txt": "1584–1610, 1644–1647"
+    }
+  },
+  "evaluator_log_arithmetic_check": {
+    "listed_distinct_files": 25,
+    "listed_ranges": 50,
+    "listed_inclusive_lines": 1255,
+    "note": "A listed range is not necessarily one tool request. Preserve reported and recalculated counts separately."
+  }
+}
