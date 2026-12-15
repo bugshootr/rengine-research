@@ -1,7 +1,0 @@
-# EXPERIMENTAL: hybrid, directorul de control "expansion" (fara LLM). Control C3 din plan.
-extends = "default"
-
-[director]
-mode = "hybrid"
-kind = "expansion"
-every_queries = 25
