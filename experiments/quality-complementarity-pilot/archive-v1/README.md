@@ -1,0 +1,10 @@
+# Q2/Q3 original-output archive v1 — partial (3/12)
+Date: 2026-12-15. Owner authorized archiving experiment outputs in private bugshootr/rengine-research. All three original files that were separately accessible in the current container were archived without modification. A total of 65,379 original bytes; archive 20,704 bytes. Original X2 and X3 include execution logs. Latest Pasted text.txt was identified as Chat7's completed Q3 retention audit, renamed only in archive. Nine planned primary responses remain unarchived byte-for-byte; see manifest.json. Earlier four pasted evaluations are summarized in the coordinator checkpoint, not substituted with fabricated original documents.
+
+## Restore
+Download q2-q3-originals-partial.tar.xz from this directory. From a new empty directory, use Python 3 standard library or an archive utility. Verify SHA-256 before extraction and each file after extraction, against manifest.json. Alternatively concatenate part-01.b64 through part-07.b64 in order and decode base64 to reconstruct the identical binary archive. This is a private post-experiment archive, never evidence input to a blinded research agent.
+
+Actual checks: local archive reconstructed from encoded parts and all three contained file SHA-256 hashes matched exact local originals; all seven GitHub text part blob hashes and exact readbacks matched local originals; binary archive blob SHA matched local Git blob hash and repository readback matched. Binary blob commit 82527bbefed090bf26acc3192ce9cbb943e99ffb. No original text or benchmark protocols changed.
+
+## Remaining inputs
+Request the nine missing original responses using distinct names in manifest.json, or a ZIP/full role-labeled chat exports containing them. Do not overwrite this immutable v1 archive; add a separate supplement/version with its own hashes and merge only in an explicit restored view. Prefer full raw response and execution log over polished reconstruction. All original evidence remains in frozen input ref; original protocols and score summaries remain in their existing locations.
