@@ -61,3 +61,6 @@ Owner asks for persistent own index on PC and toggle in tests. See research/hybr
 
 ## 9. Category-scoped archive access
 Owner wants to send relevant categories rather than whole index to AI. Updated 09-LOCAL-INDEX.md (commit 7933ef5596d1a60dcbf66bb481dcddfb552a5dd8) with hierarchical multi-label catalog, compact category metadata, scoped server-side search and raw text retrieval, optional routing toggle, global fallback and cross-category audit. No semantic claim extraction, no duplicated corpus copies or hard category exclusion. Benchmark routing separately. Implementation not started.
+
+## 10. Critical verification of category routing
+Owner explicitly requests checking proposals before agreeing/adopting. Updated 09-LOCAL-INDEX.md (commit 0dc2491692e129d177ede2a07db19c4c809603e9) after reviewing SQLite FTS5, BEIR, Elastic filter docs and RAPTOR. Global BM25 initial default, bounded result transfer; category navigation/prioritization optional, hard filtering not default. H03 recall supports raw preservation but does not test category routing. Benchmark global vs routed vs prioritized with global fallback, including maintenance cost and cross-category misses. No local implementation or measured category gain.
