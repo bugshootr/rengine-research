@@ -1,0 +1,20 @@
+# LongCat source verification and receipt rehearsal | 2026-12-15
+
+Read-only verification against the public release pinned at `f8d3a99dabbab5617e7e49f0cbb5fa86afece72e`. No dependencies run. No benchmark tasks, reference answers, held-out reports or gold seen. This rehearsal verifies connector receipt collection over real source, not a timed research model trial or a REngine benchmark.
+
+| Source range | Actual lines | Delivered code text bytes | Call time ms | Source blob |
+|---|---:|---:|---:|---|
+| [planning.py](https://github.com/meituan-longcat/LongCat-DeepResearch/blob/f8d3a99dabbab5617e7e49f0cbb5fa86afece72e/longcat_deepresearch/planning.py#L135-L191) | 57 | 2,878 | 633 | `1e9de4309d3f717e93db5d8664e2ade9b6985512` |
+| [config.py](https://github.com/meituan-longcat/LongCat-DeepResearch/blob/f8d3a99dabbab5617e7e49f0cbb5fa86afece72e/longcat_deepresearch/config.py#L72-L90) | 19 | 548 | 371 | `b9cfa85293edf72e013f17b8445f32d43ed832e8` |
+| [pipeline.py](https://github.com/meituan-longcat/LongCat-DeepResearch/blob/f8d3a99dabbab5617e7e49f0cbb5fa86afece72e/longcat_deepresearch/pipeline.py#L104-L137) | 34 | 1,431 | 365 | `46fc3991c76c26fb69b2a1c1dfe43295ba35c9a1` |
+| [editorial.py](https://github.com/meituan-longcat/LongCat-DeepResearch/blob/f8d3a99dabbab5617e7e49f0cbb5fa86afece72e/longcat_deepresearch/editorial.py#L946-L1049) | 104 | 4,171 | 532 | `85fb34b2b9fcc1233d2966b6b2133a794d173e83` |
+
+All four requested line ranges came back with expected line counts. 9,028 UTF‑8 code-text bytes, 633 ms batch time with parallel connector calls, zero requested retries. Times include orchestration and connector latency; not separate PC, source-provider, or model timings. Byte count excludes wrapper and is not tokens. Snapshot pinned to commit and blobs, not owner-PC state.
+
+## Verified controls and limits
+- `planning.py` validates required labels, unique sequential section/subsection IDs and minimum subsection count, and rejects duplicate standalone Rowbook. These are **shape checks**, not factual support or an incentive to write six subsections. [Merge path](https://github.com/meituan-longcat/LongCat-DeepResearch/blob/f8d3a99dabbab5617e7e49f0cbb5fa86afece72e/longcat_deepresearch/planning.py#L1045-L1110): specialist plans passed separately to a judge, with validation/repair; [fallback paths](https://github.com/meituan-longcat/LongCat-DeepResearch/blob/f8d3a99dabbab5617e7e49f0cbb5fa86afece72e/longcat_deepresearch/planning.py#L1267-L1320) preserve a valid baseline. The latter two paths were read by the code specialist, outside the four-call rehearsal.
+- `config.py` standard enables three planners and search for the writers **and** judge. `pipeline.py` consumes a saved ResearchSpec and dispatches section work independently; this is not a dynamic plan-reopening policy. In a REngine trial disable planning search in both arms or match its receipts; give the single-planner arm the same observable planning allowance.
+- `editorial.py` routes actionable known section IDs only, sends the full draft to standard local editors, and records before/after/diff. Original section remains on failed edit. [Selection logic](https://github.com/meituan-longcat/LongCat-DeepResearch/blob/f8d3a99dabbab5617e7e49f0cbb5fa86afece72e/longcat_deepresearch/editorial.py#L1052-L1110) also supports optional lossless patching or no editor, so the public release alone doesn't prove which mode produced any leaderboard score. REngine's scoped repair already overlaps; no new rewrite experiment without measured retention loss.
+
+## Rehearsal gap and next check
+Connector supplies commit/range/blob and byte receipts. Consumer ChatGPT native search may not expose returned bytes, per-call timing, or a full citation export; mark missing as unknown, not zero or budget compliance. Before R0, verify that a fresh public non-benchmark brief can produce a complete timestamped final with intact citations. A single manual run can test the instrumentation; it cannot establish a parity score or causal uplift.
