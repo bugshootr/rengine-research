@@ -1,0 +1,68 @@
+{
+  "synthetic": true,
+  "sqlite": "3.46.1",
+  "seed": 20261215,
+  "repetitions_per_query": 12,
+  "results": [
+    {
+      "records": 10000,
+      "raw_db_bytes": 6868992,
+      "indexed_db_bytes": 8445952,
+      "index_build_ms": 60.5,
+      "raw_load_ms": 86.4,
+      "queries": [
+        {
+          "term": "probealpha",
+          "hits": 99,
+          "scan_median_ms": 6.719,
+          "fts_median_ms": 0.047,
+          "equal_ids": true
+        },
+        {
+          "term": "probebeta",
+          "hits": 9,
+          "scan_median_ms": 6.821,
+          "fts_median_ms": 0.045,
+          "equal_ids": true
+        },
+        {
+          "term": "probegamma",
+          "hits": 588,
+          "scan_median_ms": 6.787,
+          "fts_median_ms": 0.161,
+          "equal_ids": true
+        }
+      ]
+    },
+    {
+      "records": 100000,
+      "raw_db_bytes": 68685824,
+      "indexed_db_bytes": 85598208,
+      "index_build_ms": 656.7,
+      "raw_load_ms": 881.4,
+      "queries": [
+        {
+          "term": "probealpha",
+          "hits": 990,
+          "scan_median_ms": 69.622,
+          "fts_median_ms": 0.291,
+          "equal_ids": true
+        },
+        {
+          "term": "probebeta",
+          "hits": 99,
+          "scan_median_ms": 68.761,
+          "fts_median_ms": 0.092,
+          "equal_ids": true
+        },
+        {
+          "term": "probegamma",
+          "hits": 5882,
+          "scan_median_ms": 68.972,
+          "fts_median_ms": 1.438,
+          "equal_ids": true
+        }
+      ]
+    }
+  ]
+}
