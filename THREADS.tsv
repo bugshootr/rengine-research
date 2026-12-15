@@ -1,0 +1,477 @@
+root	thread_id	file	first_record_line	last_record_line	record_count	original_title
+R0001	t3_1yjk5c8	batch-001.txt	4	136	14	It happened to me. [2] I get why sometimes it's so hard to switch.
+R0015	t3_1yjjcfn	batch-001.txt	140	267	16	My return to Linux has been a breeze...
+R0031	t3_1sdcx3q	batch-001.txt	271	499	25	I tried the switching to Linux for 30 days as well, here is what happened...
+R0056	t3_1uk5dqf	batch-001.txt	503	658	26	After trying to switch to Linux 5 times, I finally understand it.
+R0082	t3_1yg74qo	batch-001.txt	662	1127	26	Thinking about switching from Windows 10 to Linux – Looking for advice and real-world experiences
+R0108	t3_1yj8fjf	batch-001.txt	1131	1335	25	My return to Linux has been a breeze...
+R0132	t3_1yg524i	batch-001.txt	1339	1508	26	What made you switch to Linux or what's stopping you
+R0158	t3_1yjjp45	batch-001.txt	1512	1643	26	Ok, I'm giving up on ubuntu
+R0184	t3_1ygbvvz	batch-002.txt	4	242	26	Switching to linux
+R0210	t3_1xs1jrt	batch-002.txt	246	318	7	1 Month after switching from Windows
+R0217	t3_1xhthlj	batch-002.txt	322	411	13	My Switching to Linux Story
+R0229	t3_1yizen5	batch-002.txt	415	743	38	thinking of ditching windows for linux.
+R0255	t3_1yiw8i3	batch-002.txt	747	912	26	Never thought i'd say this but... [1431] i wanna switch back to Windows
+R0281	t3_1w96jdh	batch-002.txt	916	1070	26	Surmising my experience 6 months after changing into Linux
+R0308	t3_1t5yref	batch-002.txt	1074	1285	25	Why do so many people switch to Linux… and then quietly go back to Windows?
+R0333	t3_1v3c0w6	batch-002.txt	1289	1512	26	Oh My God, why didn't I switch to Linux sooner
+R0861	t3_1inn7gv	topic-001.txt	4	471	26	Switching to Linux as a daily driver - Week 1
+R1055	t3_1q7q1e5	topic-001.txt	475	657	18	Switching to Linux as a daily driver - A Year In
+R0689	t3_1tcbtmz	topic-001.txt	661	1096	48	What makes you consider, or made you, switch to Linux, and which Distro?
+R3215	t3_1gzbsdg	topic-001.txt	1100	1295	24	To Windows-to-Linux migrants - What was your breaking point?
+R6157	t3_1vfwg4h	topic-002.txt	4	252	26	How seriously do you take music? [26774] + thoughts after production on Linux for 3 years
+R5736	t3_1uvb1sq	topic-002.txt	256	510	24	After 25 years of producing music on Linux, what does your workflow actually look like?
+R6248	t3_1d37gjc	topic-002.txt	514	1110	56	Linux and Audio production? 
+R5839	t3_1phmxwf	topic-002.txt	1114	1142	5	What are some good beginner audio interfaces that are plug and play with Linux?
+R2067	t3_1hm9ts6	topic-003.txt	4	407	40	After 4 months of exclusively using Linux, I'm going back to Windows.
+R2224	t3_10hxfxi	topic-003.txt	411	690	23	Switched Back to Windows After a Year and a Half of Linux
+R0836	t3_1yhhd0v	topic-003.txt	694	1171	75	Did anyone here switch from Windows to Linux and eventually come back to Windows?
+R3887	t3_1ygm5pc	topic-003.txt	1175	1371	26	Thanks, Microsoft. [18037] Thanks, Gabe. [18038] Sincerely, the Linux community
+R2363	t3_1yhkr2j	topic-003.txt	1375	1584	26	Hey Gamers, a lot of people say Linux still isn't ready to replace Windows for gaming. [11387] Do you agree?
+R7935	t3_1yhaoib	topic-003.txt	1588	1774	26	Linux, Windows, and Mac Users React to Software Updates 😂
+R3874	t3_1q8cyue	topic-003.txt	1778	1804	3	Linux distros and laptop battery life
+R0424	t3_1yjcc45	topic-004.txt	4	590	33	Studying to switch to Linux
+R8109	t3_1t5k7c8	topic-004.txt	594	771	26	Stable, with long term support. [35028] Work and gaming.
+R2808	t3_1tj55ld	topic-004.txt	775	876	12	Need recomendations for migration
+R2640	t3_1tlzj0m	topic-004.txt	880	923	5	What's a typical strategy for migrating distros?
+R2881	t3_1uh3ceg	topic-004.txt	927	973	6	Questions about migration
+R3043	t3_1btk1u9	topic-004.txt	977	1168	18	Is there a migration tool of sorts?
+R2820	t3_1o3e2gp	topic-004.txt	1172	1271	12	I am struggling with my migration..
+R2944	t3_1o52oh1	topic-004.txt	1275	1350	7	Jumping on the Linux migration a bit late but any advice?
+R6772	t3_1cv34rg	topic-004.txt	1354	1440	10	How to have two way sync with onedrive on linux?
+R3476	t3_17lfpxr	topic-004.txt	1444	1486	5	Is it Bad if My Laptop Runs Out of Battery While in Suspend?
+R7614	t3_1xyzppq	topic-005.txt	4	350	26	Is Arch Linux viable for everyday long-term use?
+R8144	t3_1u9cilx	topic-005.txt	354	617	46	Is it safe to update yet?
+R7681	t3_1wle8tp	topic-005.txt	621	832	24	Why should I keep updating linux?
+R7887	t3_1jwail3	topic-005.txt	836	1059	24	Most Frequently Updated Stable Distro?
+R7911	t3_vyhox4	topic-005.txt	1063	1206	23	How often do you update your system?
+R8298	t3_uy99gu	topic-005.txt	1210	1456	20	Best Practices for Keeping your Linux OS up-to-date
+R8239	t3_lomque	topic-005.txt	1460	1575	14	Save a fellow Linux user: keep your system updated
+R2993	t3_1yhopkx	topic-006.txt	4	425	48	I feel stuck.
+R1734	t3_1sx98rd	topic-006.txt	429	680	23	Best way to get into using Linux as a daily driver?  [8310] (From PoV of a semi-power user)
+R1545	t3_1ebtki7	topic-006.txt	684	859	7	45 days using Linux as daily driver - A Recap
+R1313	t3_1g0pz61	topic-006.txt	863	1047	24	Exactly 1 year ago today. [6270] I started using Linux exclusively. [6271] These are my thoughts. 
+R2459	t3_1ygeiw7	topic-006.txt	1051	1367	26	I am overwhelmed with so many options of Linux
+R1510	t3_1lxtu2l	topic-006.txt	1371	1413	8	The Linux Experience - 1 Year Later
+R1265	t3_1x9s2lu	topic-007.txt	4	521	50	How do you daily drive linux ?
+R1781	t3_rjf4e1	topic-007.txt	525	807	17	Experience: An account manager using Linux as daily driver.
+R1070	t3_1xi6l1j	topic-007.txt	811	994	26	Academics running Linux as your daily driver, where are you?
+R1677	t3_1thib1o	topic-007.txt	998	1319	25	Switching to Linux as daily driver
+MISSING:t3_1i716fu	t3_1i716fu	topic-007.txt	1323	1464	20	
+R0812	t3_1rngoo2	topic-007.txt	1468	1643	24	Windows vs Linux: Can a "normal" person actually switch yet?
+R1124	t3_1yje5uy	topic-007.txt	1647	1698	8	reporting in with first year
+MISSING:t3_1kri3rn	t3_1kri3rn	topic-008.txt	4	302	43	
+R2158	t3_1qro8m5	topic-008.txt	306	459	25	What was it like to move from Windows to Linux back in the day?
+R1235	t3_ykg10m	topic-008.txt	463	682	23	1 Year using Linux - My Experience
+R0359	t3_1yicy9f	topic-008.txt	686	895	26	Linux doesn't feel special anymore - and that's good
+R2015	t3_1yj66rt	topic-008.txt	899	1218	26	I keep overthinking switching from Windows to Linux for gaming. [9836] Am I worrying too much about edge cases?
+R1634	t3_1o54e9n	topic-008.txt	1222	1398	25	I tried Linux one more time after having many negative experiences; Now I daily drive it instead of Windows 11
+R5107	t3_1xvy7fh	topic-009.txt	4	378	50	Working on a CAD software
+R4868	t3_1wr3r26	topic-009.txt	382	708	25	Would it really be a lot of work to make a Linux version of AutoCAD/Solidworks/Creo ?
+R4804	t3_1wlgp6a	topic-009.txt	712	904	25	CAD Companies Sleeping on Linux
+R4829	t3_1sytch9	topic-009.txt	908	1072	26	Is there even any cad software that doesn't suck in linux?
+R5213	t3_1krtrbp	topic-009.txt	1076	1378	39	I can't recommend Linux to my peers because of AutoCAD :(
+R5151	t3_1ptczz9	topic-009.txt	1382	1517	22	Running CAD software on linux
+R5133	t3_1sprh4x	topic-009.txt	1521	1659	20	How About that CAD on Linux?
+R5237	t3_gk7sv4	topic-009.txt	1663	1716	7	Revit, Autocad & Microsoft office on Linux
+R4448	t3_1xjfraa	topic-010.txt	4	317	26	Sick of Windows bloat. [19837] Wanting to switch to Linux daily driver on 7800X3D + RTX 4080 Super — how's high-end NVIDIA gaming & tech parity nowadays?
+R2784	t3_1r1gny2	topic-010.txt	321	519	28	Been thinking about migrating… looking for suggestions
+R1937	t3_1sqmyhk	topic-010.txt	523	811	26	I'm switching back to Windows and Linux is not worth the trouble. [9469] My experience.
+R3085	t3_rku4x6	topic-010.txt	815	987	24	Unpleasant experience after migrating to linux
+R2041	t3_1oss1ny	topic-010.txt	991	1159	26	I was really hoping to use linux, but switched back to Windows.
+R3110	t3_vjvkab	topic-010.txt	1163	1435	20	My Failed Decade-Long Quest to Move to Linux
+R1757	t3_1uiay52	topic-010.txt	1439	1607	24	My experience with GNU/Linux.
+R2116	t3_1yjnz40	topic-011.txt	4	206	25	I just switched to Windows after years of MacBooks. [10436] Need some help transitioning
+MISSING:t3_1is46uk	t3_1is46uk	topic-011.txt	210	359	19	
+R2516	t3_1lsmqf9	topic-011.txt	363	665	25	I want to switch back to windows.
+R5096	t3_1nv2ova	topic-011.txt	669	957	12	Linux for creatives - after Win10 (Adobe/CSP)
+R5324	t3_1afy88d	topic-011.txt	961	1138	21	Running Adobe apps on Linux
+R5542	t3_1vm6y0x	topic-011.txt	1142	1470	25	hello linux masters, can i run adobe software on linux?
+R5463	t3_ympu6s	topic-011.txt	1474	1635	22	Running Adobe's shit on my new Linux PC?
+R5266	t3_1ohmbhq	topic-011.txt	1639	1707	11	Linux and Adobe Software
+R4545	t3_1ownhc8	topic-012.txt	4	237	26	Linux and Anti-Cheat
+R4273	t3_1owmoap	topic-012.txt	241	306	10	Linux and Anti-Cheat
+R4500	t3_1lhpzv6	topic-012.txt	310	462	19	What will make Anti-cheat games work on Linux?
+R4208	t3_1tab37k	topic-012.txt	466	642	23	What is the TRUE situation on Anti-cheats on Linux?
+R4140	t3_1w55uu5	topic-012.txt	646	819	26	Why do companies drop anti cheat linux support?
+R4117	t3_1rqgvmh	topic-012.txt	823	1003	23	Sick of These Anti-Cheat Games Blocking Linux
+R4474	t3_1rqgzws	topic-012.txt	1007	1204	26	Sick of Games Using Anti-Cheat to Block Linux (especially) Steam Deck
+R4741	t3_1gqdji2	topic-012.txt	1208	1336	21	Folks like to pretend Gaming on Linux is fine, but anti-cheat is a problem that needs to be solved.
+R4030	t3_1yf9ept	topic-012.txt	1340	1513	26	Could Easy Anti-Cheat Linux v2’s approach be the solution for games with anti-cheat on Linux?
+R4283	t3_1fgyg20	topic-012.txt	1517	1560	8	Easy Anti Cheat on Linux?
+R4379	t3_1puxh12	topic-012.txt	1564	1600	7	Linux Game Anti-Cheat
+R7585	t3_4v78zu	topic-012.txt	1604	1621	3	Linux compatible docking station?
+R2867	t3_1yi0n2t	topic-013.txt	4	313	8	Linux Noob Having Install Issues.
+R0409	t3_1ygzvwl	topic-013.txt	317	459	16	Second time getting completely lost in Linux. [2106] An experience.
+R5033	t3_1rxl854	topic-013.txt	463	622	21	Linux os specifically for CAD software and design?
+R5023	t3_1qa6tnr	topic-013.txt	626	714	11	Does anyone use AutoCAD/CivilCAD on Linux Mint? [21953] How's it going?
+R5696	t3_1ro0hnn	topic-013.txt	718	863	24	Music production on Linux
+R5952	t3_1siz9lb	topic-013.txt	867	1006	16	Advice for switching to Linux as a music producer
+R6183	t3_14huwgd	topic-013.txt	1010	1201	23	Is it possible to create professional music on Linux?
+MISSING:t3_1knsk3k	t3_1knsk3k	topic-013.txt	1205	1388	24	
+R5930	t3_177ml5k	topic-013.txt	1392	1606	22	Is it possible to create professional music on Linux?
+R6064	t3_sec8ga	topic-013.txt	1610	1743	22	Best way for music production on Linux?
+R5016	t3_1wa92ut	topic-013.txt	1747	1789	7	Adobe Illustrator Alternative for Linux?
+R1589	t3_r5bhcs	topic-014.txt	4	263	22	My experience daily driving Linux as a beginner.
+R2672	t3_1r52vub	topic-014.txt	267	574	26	How to deal with high amount of problems I get trying to move from Windows 10 to Linux?
+R3025	t3_1p764wu	topic-014.txt	578	733	20	Finally migrated from Windows 11 to Linux Mint. [14496] Mostly positive experience but with a few issues
+R1136	t3_1xmiy2i	topic-014.txt	737	950	26	Linux as Daily Driver?
+R7996	t3_1yjqayt	topic-014.txt	954	1181	30	I want to hear from Mint users
+R1291	t3_1ps7rqz	topic-014.txt	1185	1436	37	365 days problem-free Linux usage
+R2907	t3_1u6cjl5	topic-014.txt	1440	1562	17	What’s the weirdest Linux problem you solved by accident?
+R7028	t3_hqentn	topic-015.txt	4	222	26	Admins with OneDrive: How does it "mesh" with your local file server?
+R6844	t3_ut5pmz	topic-015.txt	226	304	11	Security of company data using VPN to give access to shares on a company file server VS working thru RDP (still using VPN but only for RDP security) on their office desktop or a terminal server.
+R6824	t3_ii8g2h	topic-015.txt	308	462	19	OneDrive Redirection / VPN / LocalPolicy Question
+R6605	t3_1chndtv	topic-015.txt	466	584	13	OneDrive Personal sync suddenly blocked by work account?
+R6750	t3_1lcgbiu	topic-015.txt	588	639	8	[TX] personal files on OneDrive
+R6910	t3_1duh995	topic-015.txt	643	805	25	OneDrive is going to ruin my internship 
+R6618	t3_1vmdau7	topic-015.txt	809	877	11	OneDrive red X sync errors in File Explorer
+R6598	t3_1wbeti5	topic-015.txt	881	935	7	Block OneDrive Sync for specific files
+R6534	t3_1v77t5x	topic-015.txt	939	1039	13	Long file paths + OneDrive sync
+R6647	t3_1whz833	topic-015.txt	1043	1175	22	Trying to use OneDrive on a work server...
+R6902	t3_1quzjys	topic-015.txt	1179	1275	7	OneDrive Sync broken by "File too long" issue
+R6628	t3_1t158vm	topic-015.txt	1279	1425	15	OneDrive sync issue in Linux Mint.
+R6976	t3_160aenl	topic-015.txt	1429	1581	15	Linux with Onedrive
+R6780	t3_1ka4850	topic-015.txt	1585	1703	15	OneDrive on Linux?
+R6705	t3_13dvo80	topic-015.txt	1707	1762	5	OneDrive on Linux Requires Admin Approval - Workarounds?
+R7205	t3_gc8a2e	topic-016.txt	4	397	23	I finally found a cheap USB Fingerprint reader that just works out-of-the-box
+R7259	t3_ky408o	topic-016.txt	401	525	11	Working Fingerprint reader in linux/fprint - Buy this one.
+R7275	t3_jz60qw	topic-016.txt	529	618	10	Fingerprint Reader in Linux?
+R7340	t3_1ibf2pz	topic-016.txt	622	723	15	Situation in Finger Print Scanner support
+R7117	t3_1upbxx5	topic-016.txt	727	792	9	Shopping for Fingerprint readers
+R7378	t3_v8s0bm	topic-016.txt	796	845	8	Is there any "good" USB fingerprint reader working under Ubuntu?
+R7354	t3_1twaiv3	topic-016.txt	849	871	3	Are there any keyboards with fingerprint readers that work with fprint?
+R7500	t3_139y82z	topic-016.txt	875	925	7	Fingerprint reader for Ubuntu?
+R7549	t3_gfjmzp	topic-016.txt	929	973	6	Is there way to use finger print reader with Ubuntu?
+R7290	t3_1q11yob	topic-016.txt	977	1008	5	Which fingerprint sensor works best with Arch Linux?
+MISSING:t3_odenfv	t3_odenfv	topic-016.txt	1012	1092	12	
+R7432	t3_ezqevu	topic-016.txt	1096	1181	10	Supported fingerprint reader
+R7168	t3_1y19qly	topic-016.txt	1185	1276	13	For desktop Linux users, looking to add a desktop mike and or fingerprint reader
+R7556	t3_1i1qi4f	topic-016.txt	1280	1305	5	Fingerprint Reader on Linux?
+R7149	t3_1wvwa30	topic-016.txt	1309	1390	9	If a fingerprint reader isn't supported on libfprint, am I just cooked?
+R7158	t3_1xbph37	topic-016.txt	1394	1518	5	Affordable USB fingerprint reader working on Linux — Chipsailing CS9711 (2541:0236)
+R7357	t3_11caby1	topic-016.txt	1522	1669	23	Is anybody using the fingerprint reader under Linux?
+R7059	t3_1pocdw3	topic-016.txt	1673	1807	23	Fingerprint integration in Linux
+R7082	t3_1t24qht	topic-016.txt	1811	1987	26	Why do fingerprint scanners such so hard in Linux?
+R7163	t3_ry9y5o	topic-016.txt	1991	2023	6	Fingerprint Disabled.
+R7143	t3_1wy50yo	topic-016.txt	2027	2064	7	Fingerprint reader on linux?
+R7492	t3_1tgvzku	topic-016.txt	2068	2103	6	How to disable the fingerprint reader in Linux
+R8074	t3_1r6s913	topic-017.txt	4	240	26	Is it just me, or have you also noticed that modern Linux distros have become less stable/reliable?
+R2924	t3_1yj9v1d	topic-017.txt	244	377	20	Outra dúvida sobre migrar para Linux: e se meu PC apresentar algum defeito e eu precisar levar na assistência técnica?
+MISSING:t3_1qvueot	t3_1qvueot	topic-017.txt	381	409	6	
+R2588	t3_1swrrls	topic-017.txt	413	476	12	tetando migrar pro linux e falhando miseravelmente
+R3260	t3_1vsexuw	topic-017.txt	480	653	26	Looking for Linux Laptop with Long Battery Life
+R3914	t3_1nrn1lg	topic-017.txt	657	841	25	Linux laptop with best battery life
+R3302	t3_1w48av9	topic-017.txt	845	994	25	Best linux laptop for battery life?
+R3849	t3_1fug26w	topic-017.txt	998	1159	25	Just for fun: what laptop has *the best* battery life under Linux?
+R3286	t3_1vsrzo4	topic-017.txt	1163	1275	19	Battery Life on Laptop Using Linux
+R3515	t3_1s7jpvu	topic-017.txt	1279	1475	23	Talking to laptop users, how does linux perform in terms of battery in comparison to windows? [16694] im considering doing the switch in my laptop
+R3629	t3_1k3kncj	topic-017.txt	1479	1611	23	Linux battery life on laptops
+R3344	t3_1u3cfiq	topic-017.txt	1615	1723	16	Moving to Linux from Win11 on a laptop. [16025] How will it affect my battery life?
+R3939	t3_1f871jh	topic-017.txt	1727	1743	2	Laptop battery life solutions on linux?
+MISSING:t3_scqnct	t3_scqnct	topic-017.txt	1747	1763	2	
+R5854	t3_jyk5c8	topic-018.txt	4	230	23	What is your current music production experience like on Linux?
+R5803	t3_1pat7op	topic-018.txt	234	456	25	Linux Audio Frustrations. [25233] Would appreciate advice on direction with audio workflows for music production
+R6423	t3_11kvo5t	topic-018.txt	460	582	14	Pros and Cons and some important factors/considerations when deciding between Linux and Windows for music production?
+R6111	t3_q6ir47	topic-018.txt	586	739	19	Is learning music production on Linux worth it?
+R6273	t3_18m3zku	topic-018.txt	743	938	24	What Are the Biggest Pain Points when Working On Music Projects with Linux?
+R6086	t3_1m1trd5	topic-018.txt	942	1083	25	Music production on Linux
+R6130	t3_huuxvq	topic-018.txt	1087	1263	24	Are there are any professional audio recording studios or artists that use Linux?
+R5994	t3_1xntbj8	topic-018.txt	1267	1425	26	Music production on Linux?
+R6039	t3_1xntbrl	topic-018.txt	1429	1511	14	Music production on Linux?
+R7286	t3_1xnm26h	topic-018.txt	1515	1536	4	Which dock station to use Linux on Desktop mode
+R3440	t3_pn7v4p	topic-019.txt	4	285	3	Battery dies completely if in suspend for more than about an hour
+R3726	t3_1e4x2m4	topic-019.txt	289	390	10	Is there any way to disable the battery for a short time via Linux if I want to use my laptop plugged in?
+R3570	t3_1c2k1i0	topic-019.txt	394	544	17	A dire warning for all laptop users concerning battery health
+R3501	t3_1qtarhw	topic-019.txt	548	641	14	For your laptops running Linux, how important is battery health and setting a charge limit for you?
+R3240	t3_11b0vci	topic-019.txt	645	980	20	TIP: How I doubled my laptop's battery life.
+R3759	t3_1debgjg	topic-019.txt	984	1064	5	How do I really tune Linux for battery life on my laptop?
+R3661	t3_1vkhs8n	topic-019.txt	1068	1188	17	Battery on linux
+R3411	t3_17i5xek	topic-019.txt	1192	1379	12	Got terrible battery life on Linux Laptops? [16218] I got ya! [16219] (Targeted at Nvidia Users but should work for most people)
+R3707	t3_sizkw8	topic-019.txt	1383	1495	18	My Win11 laptop's battery can barely last through a class. [17402] Can linux help me?
+R3764	t3_kmt4e2	topic-019.txt	1499	1635	22	Is battery life in laptop that bad when using linux?
+R3585	t3_zdjqc9	topic-019.txt	1639	1806	22	Battery life on Linux sucks out of the box. [17002] I got 50%+ power savings, that's 8+ hours of battery life, on my Ubuntu laptop with some simple tweaks. [17003] Here is a guide on everything I did to achieve that so you can too. [17004] Please post other power saving tips you've found too.
+R3876	t3_ttue3m	topic-019.txt	1810	1872	11	Why is laptop battery life on linux so bad?
+R3786	t3_1mnomj0	topic-019.txt	1876	1962	16	Should some laptops just not run Linux due to battery drain?
+R3737	t3_1keypgv	topic-019.txt	1966	2013	7	Battery dies within hours while on, off or in sleep(suspend) modes. [17510] Linux Mint.
+R7582	t3_183gs5o	topic-019.txt	2017	2035	3	A good docking station for Linux?
+R1029	t3_1wfoibr	topic-020.txt	4	242	26	Daily driving Linux has benefit in your job/life?
+R1866	t3_1fnv187	topic-020.txt	246	397	20	RANT: I'm trying really hard to use linux as a daily driver but I'm not a damn software engineer and it's not my hobby
+R7873	t3_1ueypy6	topic-020.txt	401	547	15	Why Debian Became My Long-Term Linux Home
+R1337	t3_1wpqwat	topic-020.txt	551	730	25	should i start using linux as my daily driver
+MISSING:t3_13ki4yt	t3_13ki4yt	topic-020.txt	734	855	14	
+MISSING:t3_xwhzu6	t3_xwhzu6	topic-020.txt	859	1001	21	
+MISSING:t3_1tx9l3w	t3_1tx9l3w	topic-020.txt	1005	1146	22	
+R2646	t3_1ya5e5p	topic-020.txt	1150	1318	26	Help with migrating.
+R2541	t3_xlaypm	topic-020.txt	1322	1398	11	Linux user switched back to Windows
+R2456	t3_1pdtk8r	topic-020.txt	1402	1418	3	how to switch back to Windows 11 from Linux
+R4334	t3_1x69tby	topic-021.txt	4	308	47	EAC Linux v2 does NOT install a kernel anti-cheat module
+R3944	t3_1yazsfc	topic-021.txt	312	488	24	Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta
+MISSING:t3_1xm1qi5	t3_1xm1qi5	topic-021.txt	492	625	22	
+R4359	t3_1u2f4pu	topic-021.txt	629	745	21	The moment Linux is compatible with easy anti cheat I’m switching.
+R4291	t3_swrwbv	topic-021.txt	749	1019	36	Did any game actually enable easy anti cheat?
+R4519	t3_1u5qagn	topic-021.txt	1023	1162	26	Epic Games is hiring a Senior Game Security Engineer for their Anti-Cheat team to champion Linux anti-cheat capabilities while working on OS internals, reverse engineering, and protecting multiplayer games.
+MISSING:t3_1tfint4	t3_1tfint4	topic-021.txt	1166	1239	12	
+R4729	t3_1p0xydh	topic-021.txt	1243	1322	12	Linux and Anti Cheat?
+R4703	t3_1p3p92o	topic-021.txt	1326	1476	26	steam machine, linux, and anti-cheat
+R4777	t3_xofh84	topic-021.txt	1480	1643	21	How can gaming on Linux overcome the anti-cheat issue?
+R5321	t3_1v85dho	topic-021.txt	1647	1712	3	Looking for a Capable Laptop for Creative Work, CAD & Adobe ($1800–2300)
+MISSING:t3_1ijwekz	t3_1ijwekz	topic-022.txt	4	162	18	
+R5878	t3_1qpszx0	topic-022.txt	166	340	22	Music production on linux?
+R6474	t3_1kw2d3y	topic-022.txt	344	467	15	Yet another post about switching to Linux: music production softwares.
+R6306	t3_1q3javs	topic-022.txt	471	596	17	How is it working with music in Linux?
+R5199	t3_1u5yvak	topic-022.txt	600	732	14	Can you show me some examples of, how you as a linux user, work (as in job) with your machine?
+R1221	t3_1vgzn6v	topic-022.txt	736	859	14	Officially one year into Linux
+R0508	t3_1yhscst	topic-022.txt	863	1020	26	Removing windows was the best decision ever!
+R2964	t3_1r2o6sa	topic-022.txt	1024	1096	6	Migration Completed?
+R5588	t3_1gasz8j	topic-022.txt	1100	1176	11	OrCAD X on Linux 
+R6808	t3_srfdpt	topic-022.txt	1180	1357	16	Microsoft Onedrive and Linux? [29875] An idea, but need input
+R5924	t3_1t6k5wb	topic-022.txt	1361	1409	6	Linux distro for music producing
+R2982	t3_1qt4i8j	topic-022.txt	1413	1666	14	Need help migrating to linux and fixing stuff while at it
+R7567	t3_11gwuw1	topic-022.txt	1670	1704	4	Linux compatible DockingStation x270?
+R7847	t3_1yguo4x	topic-023.txt	4	301	46	Linux Powers 3 out of 4 Smartphones (2026 Update)
+R1472	t3_1mzla4h	topic-023.txt	305	504	26	I've been daily driving and developing mobile linux for the past decade. [6987] AMA
+R1379	t3_1mfy507	topic-023.txt	508	698	24	My experience daily driving a Linux phone in 2025.
+R2614	t3_1yhz4eg	topic-023.txt	702	901	26	Linux kernel: two flaws from 2005 let any local user take root; Debian has a fix, Ubuntu and RHEL do not (CVE-2026-143204, CVE-2026-143466)
+R8048	t3_1yatqqd	topic-023.txt	905	1134	31	Would you upgrade a stable Linux kernel just because it reached EOL?
+R8265	t3_xogtlr	topic-023.txt	1138	1256	16	If it's running well with no problems, why update?
+R7640	t3_1xmuvi2	topic-023.txt	1260	1476	26	How long can you use a distro without updating?
+R2705	t3_1sr8bka	topic-023.txt	1480	1601	17	My frustrations migrating to Fedora KDE
+R7729	t3_1yg8tz3	topic-023.txt	1605	1675	13	Linux Kernel Security Fixes Are Up 500% For The Year
+R8100	t3_1rm0ght	topic-023.txt	1679	1727	9	I just want to say how much I love how stable Linux has become.
+R8182	t3_1qlq3cb	topic-024.txt	4	188	14	PayloadCMS in production: Real-world experiences with maintenance and long-term stability?
+R5655	t3_1ygwhs1	topic-024.txt	192	340	18	Our OSS DAW is pretty stable now (Synkopa)
+R6053	t3_1yh1gyc	topic-024.txt	344	487	12	The Music Player Paradox – Towards an Age of Disposable Software
+R5568	t3_1xd1ftj	topic-024.txt	491	634	18	You’re not watching Adobe die. [24240] You’re watching your own salary die, and you’re clapping
+R5416	t3_1yj5muj	topic-024.txt	638	811	26	The future of CAD drafters & planners
+R4893	t3_1xdc8h6	topic-024.txt	815	1036	25	Adobe on Linux update, version 0.3.1 is out
+R2969	t3_1q1y2lt	topic-024.txt	1040	1331	16	Linux Desktop Adoption Isn’t a Tech Problem — It’s a Migration UX Problem
+MISSING:t3_pny4k7	t3_pny4k7	topic-024.txt	1335	1506	16	
+R5245	t3_1g0knw4	topic-024.txt	1510	1647	21	Why aren't there official Linux builds of software such as Adobe or Microsoft Office?
+R0715	t3_1pc5nwa	topic-024.txt	1651	1686	7	I Tried Switching to Linux for 157 Days
+R1963	t3_1yiebwl	topic-025.txt	4	324	26	One week with Bazzite – and honestly, I'm never going back to Windows
+R1421	t3_1wb36tv	topic-025.txt	328	514	26	first time using linux as a daily driver, what is going on?!?!
+R0385	t3_1wjvghe	topic-025.txt	518	812	24	Quick 1 Month Review of Linux mint as a lifelong Windows User
+R0567	t3_1tp59yl	topic-025.txt	816	998	26	I’ve been a diehard macOS user for 37 years — just made the switch to Linux Mint
+R1657	t3_1ugznel	topic-025.txt	1002	1314	24	My First 100 Days on Linux
+R0612	t3_1yj8ldx	topic-025.txt	1318	1465	26	Is it yime for me to switch to Linux
+R1551	t3_1v2rq25	topic-025.txt	1469	1622	24	First Linux Distro for daily driving
+R1010	t3_1pmnz19	topic-025.txt	1626	1779	25	I daily drived linux for almost half a year, here are my honest thoughts
+R1989	t3_1tjcebf	topic-025.txt	1783	1968	26	I went back to windows after a year of Linux (but I'll probably be back again)
+R2346	t3_1uvczpd	topic-025.txt	1972	1986	3	What made you switch back to Windows from Linux?
+R7225	t3_1lqttxh	topic-026.txt	4	213	25	"Recommended for Linux" docking station? [31517] Huh?
+R7269	t3_1nemopx	topic-026.txt	217	262	6	Can I use my docking station on any Linux OS?
+R7385	t3_buiv7v	topic-026.txt	266	305	5	What's the best universal docking station for linux?
+R7422	t3_wtkn9k	topic-026.txt	309	337	4	Docking station Linux compatibility ?
+R7497	t3_1oytbqm	topic-026.txt	341	364	3	Best 2-3 Monitor Docking Stations for Linux Mint
+R7470	t3_2vtjgk	topic-026.txt	368	377	2	How do HP docking stations work on Linux
+MISSING:t3_1g1bm1h	t3_1g1bm1h	topic-026.txt	381	491	20	
+R7476	t3_445zpv	topic-026.txt	495	578	11	Docking stations on Linux
+R7296	t3_1ahg1n2	topic-026.txt	582	781	25	Assigning a printer to a docking station
+R7426	t3_16ylq43	topic-026.txt	785	874	7	Arch Linux and HP with dock station
+R6320	t3_1d8obik	topic-026.txt	878	1028	25	Audio Interfaces and Linux
+R5671	t3_1wh0m5u	topic-026.txt	1032	1212	25	Wich audio interface on linux
+R6020	t3_1kcbt2t	topic-026.txt	1216	1336	21	Best audio interface for Linux
+R6345	t3_rqx0wz	topic-026.txt	1340	1490	21	audio interfaces that work well on Linux
+R6403	t3_1kkbl5l	topic-026.txt	1494	1588	9	Looking for a Linux-compatible audio interface (<$120) with extra features (mute, voice FX, etc.)
+R5788	t3_1w0v3r4	topic-026.txt	1592	1731	16	Audio Interface Issues (Linux Ubuntu)
+R5968	t3_1nt2d70	topic-026.txt	1735	1812	12	Audio interface for Linux
+R6396	t3_pgwtnu	topic-026.txt	1816	1867	8	Do I actually *need* an audio interface?
+MISSING:t3_1sefkxx	t3_1sefkxx	topic-026.txt	1871	1910	5	
+R4679	t3_1mflms3	topic-027.txt	4	187	24	Can you stop commenting "I did not want to play it anyway" on posts regarding games with anti-cheat excluding Linux?
+MISSING:t3_1qubn5j	t3_1qubn5j	topic-027.txt	191	322	24	
+R4233	t3_1xffgmn	topic-027.txt	326	492	25	how much does the anti-cheat stuff actually matter for your game library
+R4182	t3_1rki2op	topic-027.txt	496	666	26	How do you prrsonally deal with games that require AntiCheat(which doesnt work on Linux)
+R4598	t3_1x3ewff	topic-027.txt	670	801	21	Anti-Cheat and Linux support
+R4416	t3_1fmkkbn	topic-027.txt	805	970	26	Why hasn't anti-cheats on Linux used eBPF?
+R4004	t3_1yh7174	topic-027.txt	974	1038	10	GTA V Kernel Level Anti-Cheat
+R4258	t3_17pwh8u	topic-027.txt	1042	1152	17	Which games do support anticheat on linux? [19263] List of compatibility
+R4409	t3_1bq3y7u	topic-027.txt	1156	1201	7	Easy anti cheat for linux
+R4619	t3_1w4lf35	topic-027.txt	1205	1281	14	Kernel Anti-Cheat and Linux
+R4657	t3_1m4xe82	topic-027.txt	1285	1413	22	What big games don't run (ignoring anti-cheat)
+R4330	t3_1ugw5tk	topic-027.txt	1417	1456	4	Runtime Driver Attestation equivalent for anti cheat on Linux ?
+R4310	t3_1shilje	topic-027.txt	1460	1509	4	Linux and Anti Cheat
+R4014	t3_1y22xsl	topic-027.txt	1513	1606	17	Linux: Anti-Cheat
+R1464	t3_1vb87lj	topic-027.txt	1610	1672	8	About one year with Bazzite as my daily driver and still loving Linux!
+R7755	t3_1sikf4d	topic-028.txt	4	207	25	Does Linux actually stay stable under heavy load?
+R3806	t3_1yhr1j9	topic-028.txt	211	383	26	Just had my first kernel panic!
+R7596	t3_1yhblzr	topic-028.txt	387	497	19	After 2 years Ubuntu 24.04 LTS still unstable
+R8319	t3_1qhw9vq	topic-028.txt	501	666	25	Linux is stable they said
+R7780	t3_1ve8asd	topic-028.txt	670	809	20	The Linux "Stability" delusion
+R1835	t3_ql53z1	topic-028.txt	813	936	10	Does anyone here use Linux as a daily driver? [8958] Whats it like?
+R0444	t3_1vahw2o	topic-028.txt	940	1033	13	Six months after the switch
+R2737	t3_1qaywf3	topic-028.txt	1037	1206	23	Linux late mass migration
+R4939	t3_1lonk1b	topic-028.txt	1210	1365	24	Wish to migrate to Linux, but really need Autodesk and Adobe software for work
+R4991	t3_1q25jrh	topic-028.txt	1369	1581	25	Really want to switch to Linux, but I need CAD working at 100%
+R2760	t3_1nzkdv4	topic-028.txt	1585	1743	24	I love Linux migration stories. [13125] People really started to see FREEDOM!
+R2845	t3_1vwwmvn	topic-029.txt	4	189	20	Need some help migrating my parents to Mint.
+R3359	t3_1ct2h58	topic-029.txt	193	267	13	I love Linux but I can't use it because it's draining my battery when suspended.
+R3548	t3_1ct21s7	topic-029.txt	271	323	8	I love Linux but I can't use it because it's draining my battery when suspended.
+MISSING:t3_1eat1fr	t3_1eat1fr	topic-029.txt	327	401	7	
+R3454	t3_t3mkua	topic-029.txt	405	482	11	Laptop suspends but something is still running as it sleeps "warm" and battery drains fast
+R3481	t3_k24okb	topic-029.txt	486	626	20	Battery drain on laptop while suspended
+R3689	t3_1ju6qs7	topic-029.txt	630	745	19	My battery drains like 10% in one hour of suspend
+R3423	t3_102uljt	topic-029.txt	749	972	20	Laptop will shutdown some hours after suspend
+R3562	t3_1hy6cpj	topic-029.txt	976	1031	8	What does the Suspend/Sleep mode does in Linux regarding power consumption
+R3466	t3_1ihmki9	topic-029.txt	1035	1100	10	Is it a good idea to use suspend/hibernate all the time and never shut down my laptop?
+R3652	t3_1o8497r	topic-029.txt	1104	1154	9	Suspend and battery drain, but not if screen turned off..
+R3443	t3_1ifc2z1	topic-029.txt	1158	1223	12	whats your battery lifetime in suspend?
+R3401	t3_1giujnf	topic-029.txt	1227	1303	11	What is a normal power draw for a "suspended" laptop? [16180] What is yours like?
+R3800	t3_1yiwnnt	topic-029.txt	1307	1363	8	How to suspend Debian system?
+R3678	t3_1r287hn	topic-029.txt	1367	1441	11	My laptop suspend not working on Linux
+R3538	t3_1cj9vei	topic-029.txt	1445	1535	12	Laptop with instant on and 2-3 days of standby on battery
+R3604	t3_y5ncc0	topic-029.txt	1539	1647	17	Automatically suspend/hibernate your computer on critically low battery
+R3327	t3_1xd7lgt	topic-029.txt	1651	1757	18	Linux on Laptops: 20 Years Later, Suspend Is Still Broken
+MISSING:t3_1fnkhca	t3_1fnkhca	topic-029.txt	1761	1813	10	
+R2829	t3_1shs3d7	topic-029.txt	1817	1905	6	help with migration process/flow
+R3153	t3_gk6r0b	topic-030.txt	4	239	13	My quest to fully migrate to Linux: The tutorial for gnome/ubuntu.
+R6501	t3_1vwg3ba	topic-030.txt	243	318	8	Synchronizing Files on Linux similarly to OneDrive on Windows?
+R6854	t3_1sqfrtk	topic-030.txt	322	478	25	Best Linux app for OneDrive
+R6674	t3_1pztqj7	topic-030.txt	482	651	23	Linux wizards, can I install Teams, Office and OneDrive on Ubuntu?
+R6795	t3_1oh5r71	topic-030.txt	655	722	5	Figuring out the onedrive on linux vs onedriver projects for migration
+R6726	t3_13luah6	topic-030.txt	726	793	8	Linux user to SharePoint/onedrive?
+R6941	t3_10apf55	topic-030.txt	797	906	10	Possible to sync OneDrive folders on SteamOS/Linux?
+R6713	t3_1qoqux4	topic-030.txt	910	1031	14	OneDrive / SharePoint on Linux: ExpanDrive works (just close it properly)
+R6520	t3_1u6it0k	topic-030.txt	1035	1143	14	OneDrive Sync on Linux
+R6701	t3_a7z5c1	topic-030.txt	1147	1180	4	Can Microsoft monitor/track my activities if I use an onedrive client to sync files with Onedrive on Linux?
+R6950	t3_1yi41jo	topic-030.txt	1184	1333	26	Google drive sync is gone in Fedora 45
+R7015	t3_1bpoj7d	topic-030.txt	1337	1427	7	User folders synced to OneDrive
+R6575	t3_1up7mmj	topic-030.txt	1431	1548	18	Help with university OneDrive on Ubuntu
+R6545	t3_1wnktik	topic-030.txt	1552	1601	10	Setting up online files like OneDrive
+R7000	t3_nhclbc	topic-030.txt	1605	1636	6	Employee Files and OneDrive
+R6697	t3_125azcs	topic-030.txt	1640	1667	4	Syncing work OneDrive folders to personal computer, bad idea?
+R6734	t3_yuwdyq	topic-030.txt	1671	1736	10	Using work OneDrive for personal files
+R6555	t3_1wmvqj4	topic-030.txt	1740	1782	8	Just bought a Pro. [28779] What is your experience connecting to your employer’s OneDrive?
+R6509	t3_1x9gcr8	topic-030.txt	1786	1852	11	Using Work OneDrive on Personal Laptop
+R6532	t3_1xxjtl5	topic-030.txt	1856	1885	2	OneDrive desktop files stuck on sync pending
+R6874	t3_1gwv5wx	topic-030.txt	1889	1906	2	Sync problem on Linux OneDrive
+R6591	t3_1wadl6z	topic-030.txt	1910	1946	7	Obsidian Sync, One Drive and Notion
+R0742	t3_1vvl5lt	topic-031.txt	4	95	8	My first month of Linux - I could get used to this!
+R1813	t3_1kknm8a	topic-031.txt	99	254	21	Using linux for 60 days now n loving it, but can the experience be more good?
+R2292	t3_1p2s8i9	topic-031.txt	258	426	25	Switched to Linux Mint yesterday from Windows never looking back
+R0935	t3_1mi1145	topic-031.txt	430	557	23	Switched from Windows to Linux for the first time after 5 years
+R1362	t3_1fp938c	topic-031.txt	561	678	17	My linux experience after 1 year.
+MISSING:t3_1kt5pyd	t3_1kt5pyd	topic-031.txt	682	846	22	
+R1914	t3_1x9u8if	topic-031.txt	850	1010	23	Switched from Windows to Linux twice in one year. [9371] Back on debloated Windows 11 and I'm done.
+R5345	t3_1pqhdsg	topic-031.txt	1014	1170	24	Want to switch to Linux completely but cant due to adobe apps and clip studio
+R0546	t3_1t6gnj5	topic-031.txt	1174	1331	21	Switching back to Linux after a decade or so
+R5501	t3_1lba1kw	topic-031.txt	1335	1544	16	Looking for a Linux distro for cracked Adobe/Office, gaming, and media creation (no dual-boot)
+MISSING:t3_1lxorsf	t3_1lxorsf	topic-031.txt	1548	1693	24	
+R1800	t3_1o71tp1	topic-031.txt	1697	1820	17	Its been 3 years since the Linux Daily Driver Challenge
+R4963	t3_1qmm208	topic-031.txt	1824	1885	9	I want to switch to Linux but can't due to the nature of my work using adobe software.
+R4093	t3_1yh63kj	topic-032.txt	4	270	26	Has Fedora team considered adding NVIDIA signing keys to improve anti cheat compatibility?
+R4314	t3_1yhwis1	topic-032.txt	274	409	16	Limitations of Easy Anti Cheat Kernel
+R8135	t3_1yh28mj	topic-032.txt	413	454	8	Linux (or KDE) still have a lot of work to do. [35126] Yikes.
+R2599	t3_1xkpvu2	topic-032.txt	458	591	15	Issues with migrating to Linux
+R7180	t3_1ulbkdl	topic-032.txt	595	755	25	PSA: Secure and consistent fingerprint login solution for Linux
+R7506	t3_16a5yu1	topic-032.txt	759	864	15	Looking for a solution to use the fingerprint sensor instead of passwords in the terminal (for sudo, etc.)
+R7441	t3_1jxbxtc	topic-032.txt	868	999	19	Linux and fingerprint sensor
+MISSING:t3_vty1i6	t3_vty1i6	topic-032.txt	1003	1116	17	
+R7395	t3_1dje9nn	topic-032.txt	1120	1260	21	My L14, with working fingerprint reader on Linux
+R7571	t3_1yg0nl7	topic-032.txt	1264	1328	8	Laptop Fingerprint Mod
+R7389	t3_1md4zc0	topic-032.txt	1332	1368	6	Fingerprint Recognition
+R7108	t3_1u2xuxg	topic-032.txt	1372	1441	11	Desktop USB Fingerprint Scanners
+R0490	t3_1vxywwo	topic-032.txt	1445	1580	19	I decided to switch fully to Linux and have a couple questions.
+R2834	t3_1u8m36w	topic-032.txt	1584	1682	12	My hard drive is read-only after migrating to Linux
+R5292	t3_1of0u26	topic-032.txt	1686	1812	20	Finally ran out of patience, but I need a CAD program
+R0534	t3_1yjkmm5	topic-032.txt	1816	1881	12	Switching to Mint in a week or two what am I forgetting?
+R4972	t3_1m9vc7k	topic-033.txt	4	140	20	Is Linux ideal for me, who uses Power BI, AutoCAD and other programs for work?
+R5078	t3_1sqaw00	topic-033.txt	144	269	19	I really want my favorite cad program
+R5401	t3_1rgccbs	topic-033.txt	273	320	6	Switching from Windows to Linux: Can I survive as a SolidWorks/CAD user and Steam gamer?
+R0676	t3_1yi3585	topic-033.txt	324	415	13	The swap to linux
+R5439	t3_173ycy5	topic-033.txt	419	560	24	My school taught me this stupidly expensive CAD program that "only runs on Windows". [23691] Thanks, Wine!
+R5379	t3_1ja5las	topic-033.txt	564	696	22	Good luck with running mainstream CAD/CAM software
+R5314	t3_12kujox	topic-033.txt	700	736	7	Question about applying with 10+ work experience in CAD
+R5055	t3_7qw8kb	topic-033.txt	740	879	23	Just used LibreOffice Draw for a serious CAD (!) project - I was amazed how good it was - hats off to LibreOffice
+R0750	t3_1yhp24t	topic-033.txt	883	1007	22	Did anyone here switch from Windows to Linux and eventually come back to Windows?
+R3055	t3_1q811ys	topic-033.txt	1011	1128	16	Questions about migrating to linux
+R1498	t3_1qtphhd	topic-033.txt	1132	1218	12	Officially starting my journey daily driving Linux!
+R5173	t3_1efen6z	topic-033.txt	1222	1417	32	This Disney animator got Photoshop on their Linux workstation. [22627] If enterprise people do it, why is it not recommended to install Adobe products on Linux?
+R6876	t3_149wwch	topic-033.txt	1421	1583	24	Can my employer see this?
+MISSING:t3_1deklw0	t3_1deklw0	topic-033.txt	1587	1654	9	
+R2247	t3_1x6her0	topic-034.txt	4	218	26	Switch from Linux back to Windows 10, or keep my current OS?
+R7741	t3_1uvdna9	topic-034.txt	222	313	15	Does Linux Really Extend Hardware Lifespan? [33504] A Critical Look at Temperature, Drivers, and SSD Management
+R0464	t3_1t9ltek	topic-034.txt	317	467	26	I switched to Linux a long time ago
+R4918	t3_1x29a55	topic-034.txt	471	584	22	Adobe suite on Linux (twice), Flathub says yes to AI - Also, Microsoft Office clone also on Linux now!
+R2389	t3_12835gx	topic-034.txt	588	684	17	Switched back to Windows after finally having enough of Linux.
+R0596	t3_1ygb7qu	topic-034.txt	688	812	17	The older I get, the more peace of mind I want in my life, which is why I don't use linux, it's like a crazy ex girlfriend who broke your game console when we broke up
+R2090	t3_1yi0k8b	topic-034.txt	816	981	26	Switching from Windows to Mac was painful but worth it (Pro M6 32gb)
+MISSING:t3_1pc0g4t	t3_1pc0g4t	topic-034.txt	985	1123	22	
+MISSING:t3_1pf2hkw	t3_1pf2hkw	topic-034.txt	1127	1235	19	
+R0958	t3_1vh8lln	topic-034.txt	1239	1368	23	Switched to linux 2 years ago and never looked back
+R1096	t3_1x6jb1m	topic-034.txt	1372	1513	26	I use Linux as a daily driver. [5287] AMA
+R2139	t3_1skacde	topic-034.txt	1517	1574	10	Switching from linux back to windows
+R7961	t3_1mttipu	topic-035.txt	4	173	21	Has anyone here tried using Deepin as their primary distro long term? [34230] What was your experience like?
+R1611	t3_1r0xxye	topic-035.txt	177	298	22	Anyone using Nyarch Linux as a daily driver OS?
+R8226	t3_12ux7s1	topic-035.txt	302	398	13	Linux distro long term stability as an operating systems
+R7824	t3_1s698qm	topic-035.txt	402	527	23	I need a stable but upto date experience
+R0638	t3_1s626be	topic-035.txt	531	662	24	3 months into using Linux, switching distros for the first time
+R7798	t3_1s5r7te	topic-035.txt	666	806	26	Tried to map Linux distros by user experience vs update speed (based on real usage, not theory)
+MISSING:t3_1jv0z0f	t3_1jv0z0f	topic-035.txt	810	900	12	
+R2721	t3_1q3aof7	topic-035.txt	904	1024	17	Problems while migrating from Arch
+R8281	t3_f415p8	topic-035.txt	1028	1119	15	What distro has the best chance to survive long time without maintance and with auto updates?
+R8022	t3_1sstayi	topic-035.txt	1123	1272	26	Linux 7.0 Kernel stability experiences?
+R1406	t3_1tmf3pc	topic-035.txt	1276	1377	16	The Average "Linux Journey" is Short Lived
+R7705	t3_1ygpe8p	topic-035.txt	1381	1524	25	I use linux mint 22.3,will i have the option to update to linux mint 27 when it comes out without losing my data
+R6799	t3_kg0a3v	topic-035.txt	1528	1595	9	Work has me installing VPN on personal computer. [29803] Would creating separate partition isolate/reduce privacy and security issues?
+R6435	t3_1ygz10e	topic-036.txt	4	221	26	Пишу терминальный музыкальный плеер под Linux - MPRIS, mpv, YouTube Music и SoundCloud. [28333] Нужна критика от линуксоидов
+R0663	t3_1yibxu4	topic-036.txt	225	321	13	Switch to Linux
+R6225	t3_1ljblal	topic-036.txt	325	469	23	Anyone switch to Linux for audio production?
+R5720	t3_1yhapn7	topic-036.txt	473	563	16	audio interface recommendations for PC
+MISSING:t3_12ubhto	t3_12ubhto	topic-036.txt	567	586	2	
+R6669	t3_1t4tjdj	topic-036.txt	590	627	5	Onedrive like file syncing solution? [29227] (on demand syncing?)
+R3968	t3_1x6n6o8	topic-036.txt	631	722	14	Anybody also facing Anti cheat driver issue after update the game. [18329] (On Linux)
+R5987	t3_1syex6f	topic-036.txt	726	778	8	Linux Music Production
+R6385	t3_1iknlnz	topic-036.txt	782	855	11	My (successful) experience with low latency audio in Linux
+R5828	t3_1t55m9p	topic-036.txt	859	944	12	Music production on linux
+R5760	t3_1yh435z	topic-036.txt	948	1094	26	Whats a really, easy to under stand DAW on windows?
+R6297	t3_1yi8hqj	topic-036.txt	1098	1229	10	I built native Linux VST3 plugins & offline audio stem separation / transcription tools in pure Rust (no Wine, no iLok, no cloud)
+R5631	t3_1v1h9wy	topic-036.txt	1233	1384	24	My experience of using Linux for Audio Production/Recording
+R6461	t3_rub1l5	topic-036.txt	1388	1477	15	Basic knowledge about music production on Linux
+R0921	t3_1vjkzq8	topic-036.txt	1481	1565	14	Switched to linux 2 years ago and never looked back
+R5979	t3_1yi2s4f	topic-036.txt	1569	1619	8	Linux + Ableton
+MISSING:t3_1y56qi1	t3_1y56qi1	topic-036.txt	1623	1717	18	
+R1260	t3_1frq8p3	topic-036.txt	1721	1749	5	Things I found out 1 year daily driving Linux
+R4056	t3_1yh6cdp	topic-037.txt	4	163	26	Linux Support EasyAntiCheat V2
+R4631	t3_1yi10gl	topic-037.txt	167	332	26	Darling works better than Wine ever did, starting to think all the years using wine-lol/wine-lol-ge were just wasted and the focus should have always been on the mac version... [20512] Exact same performance as Windows, no delay on the launcher, 1 command installation.
+R2574	t3_1yhgj7d	topic-037.txt	336	445	16	The main issues people complained about with linux are all getting 'solved'
+R8169	t3_1xleqdj	topic-037.txt	449	544	14	Has linux improved drastically in the past 2 years for me to return to it?
+R2149	t3_1v86rqa	topic-037.txt	548	598	10	Regret switching back to Windows from Linux, but hey at least i can play RL
+R4166	t3_1yivdzp	topic-037.txt	602	704	17	They could have added linux support without disabling the anti-cheat entirely
+R1195	t3_1hd97lo	topic-037.txt	708	855	26	[Cinnamon] My first Linux Daily Driver, after a year.
+R5369	t3_1x0j4t3	topic-037.txt	859	919	10	Adobe Fireworks CS6 running on Linux?
+R8252	t3_1pqn4np	topic-037.txt	923	1020	14	Took a year on Linux to get stable 😅
+R3375	t3_1yim0zw	topic-037.txt	1024	1174	26	this laptop is literal torture, worse than waterboarding.
+MISSING:t3_1tdaa05	t3_1tdaa05	topic-037.txt	1178	1257	14	
+R1723	t3_1wu1tm8	topic-037.txt	1261	1338	12	PS5 Linux users: how's the daily driver experience?
+R5517	t3_qvn3ql	topic-037.txt	1342	1400	9	Adobe VM Linux Experience?
+R4798	t3_1w9w26h	topic-037.txt	1404	1453	6	Designers who uses linux and VM for adobe products is it reliable?
+R6562	t3_1v8s87k	topic-037.txt	1457	1557	13	OneDrive syncing old files
+R6758	t3_y0f3pm	topic-037.txt	1561	1691	11	Linux File Server + VPN
+MISSING:t3_1dnno1	t3_1dnno1	topic-038.txt	4	104	15	
+MISSING:t3_gksfh4	t3_gksfh4	topic-038.txt	108	191	15	
+R3070	t3_1ygu1d0	topic-038.txt	195	283	15	Sometimes a Linux bug needs just one line of code to fix.
+R4855	t3_1y6ddrh	topic-038.txt	287	360	13	OSS replacement for MS Office and Adobe apps. [21217] Runs amazing on Linux. [21218] Better cross-compatibility than LibreOffice in my experience.
+R2552	t3_61ptr3	topic-038.txt	364	398	7	Has anyone ever switched back to Windows from Linux on their own accord?
+R2888	t3_y5amud	topic-038.txt	402	517	19	The Linux Process Journey — migration (kernel thread)
+R8195	t3_1uma75v	topic-038.txt	521	622	18	Linux updates shouldn't be scary. [35405] for new users
+R5844	t3_1yii25n	topic-038.txt	626	688	10	Do Musicians Hate Vibe-Coded Plugins? [25439] I Looked at the Data
+R1172	t3_1yimy5z	topic-038.txt	692	829	23	Would you daily-drive a Nothing OS-inspired Ubuntu desktop?
+R2957	t3_1wbsf4h	topic-038.txt	833	881	7	What Linux problem did you fix by doing something you absolutely cannot explain?
+R7667	t3_1yjp52z	topic-038.txt	885	967	14	I heard stuff breaks here
+R1519	t3_1yi77g4	topic-038.txt	971	1110	26	The GOAT of all distros! [7191] Period!
+R8210	t3_1sv2ywf	topic-038.txt	1114	1192	15	We say “Linux is stable”… until we are the ones who changed something.
+MISSING:t3_u3q0r7	t3_u3q0r7	topic-038.txt	1196	1277	15	
+R7321	t3_zuq3ru	topic-038.txt	1281	1412	22	Will switching to linux make it easier to fingerprint my device?
+R6744	t3_gcyhf7	topic-038.txt	1416	1461	6	FileCloud Sync Client on Linux experiences?
+R7250	t3_jhba6u	topic-038.txt	1465	1522	7	Fingerprint reader in ubuntu
+R6989	t3_1x0xksm	topic-039.txt	4	101	12	OneDrive Sync client and student accounts
+R6768	t3_rqobxv	topic-039.txt	105	159	5	Work Advice for One Drive
+R7006	t3_1wbw6d9	topic-039.txt	163	211	9	Has anyone here gotten Microsoft OneNote (with cloud sync) working on WINE or another similar platform?
+R7560	t3_pr0ear	topic-039.txt	215	276	8	Looking for a USB fingerprint scanner
+R2205	t3_1yie2dq	topic-039.txt	280	388	20	[Niri] Yes, this is my new love! [10790] From Windows To Linux.
+R7538	t3_6fozlc	topic-039.txt	392	450	10	All Printers Put A Near Invisible Fingerprint In Documents Identifying Its Origin
+R7578	t3_hilnj8	topic-039.txt	454	474	4	[r/Thinkpad] Do you actually use the fingerprint reader?
+MISSING:t3_ttiide	t3_ttiide	topic-039.txt	478	556	14	
+R2874	t3_1uf5kou	topic-039.txt	560	585	5	Over the Years, I've collected the Solutions to Common Linux Problems
+R0457	t3_1yj8ahj	topic-039.txt	589	624	7	Completed Nearly 7 Months on Linux Mint
