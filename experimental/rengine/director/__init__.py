@@ -5,3 +5,5 @@ from .directors import (Ctx, Director, ExpansionDirector, RandomDirector,   # no
 from .runtime import Checkpointer, enabled, slice_size                       # noqa: F401
 from .schema import DirectiveError, parse_directive                          # noqa: F401
 from .validator import DirectiveValidator                                    # noqa: F401
+from .scoping import (ARMS, Scoped, ScopingError, ScopingResult, build_prompt,   # noqa: F401
+                      make_pad, pad_for_arm_b, parse_scoping, run_scoping, yoked_pad)
