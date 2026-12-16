@@ -39,15 +39,15 @@ def weighted(u: dict) -> int:
                + (u.get("cache_creation_input_tokens") or 0) + 0.1 * (u.get("cache_read_input_tokens") or 0))
 
 
-def command(exe: list[str], model: str, session: str | None = None) -> list[str]:
+def command(exe: list[str], model: str, session: str | None = None, tools: str = TOOLS) -> list[str]:
     cmd = [*exe, "-p", "--output-format", "stream-json", "--verbose", "--model", model, "--strict-mcp-config",
-           "--disable-slash-commands", "--setting-sources", ""]
+           "--disable-slash-commands", "--setting-sources", "", "--permission-mode", "manual"]
     if session:
         return cmd + ["--tools", "", "--resume", session]
-    return cmd + ["--tools", TOOLS, "--allowedTools", TOOLS, "--disallowedTools", *BLOCKED]
+    return cmd + ["--tools", tools, "--allowedTools", TOOLS, "--disallowedTools", *BLOCKED]
 
 
-def stream(cmd: list[str], prompt: str, cwd: Path, seconds: float, max_tokens: int) -> dict:
+def stream(cmd: list[str], prompt: str, cwd: Path, seconds: float, max_tokens: int, log_path: Path) -> dict:
     """One CLI run. Returns result (None if stopped), session, tokens, tool inputs and the stop reason."""
     proc = subprocess.Popen(cmd, cwd=cwd, env=_clean_env(), stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                             stderr=subprocess.DEVNULL, text=True, encoding="utf-8", errors="replace")
@@ -73,6 +73,8 @@ def stream(cmd: list[str], prompt: str, cwd: Path, seconds: float, max_tokens: i
                 break
             if line is None:
                 break
+            with open(log_path, "a", encoding="utf-8") as log:
+                log.write(line)
             try:
                 ev = json.loads(line)
             except ValueError:
@@ -102,16 +104,18 @@ def stream(cmd: list[str], prompt: str, cwd: Path, seconds: float, max_tokens: i
 
 
 def produce(prompt: str, work: Path, *, exe: list[str], model: str = "sonnet", deadline: float = 3600,
-            max_tokens: int = 1_000_000) -> str:
+            max_tokens: int = 1_000_000, tools: str = TOOLS, intro: str = ASK, cwd: Path | None = None, wrap_up: str = WRAP_UP,
+            write_reserve: int = WRITE_RESERVE) -> str:
     work.mkdir(parents=True, exist_ok=True)
+    cwd, log = cwd or work, work / "events.jsonl"
     start = time.monotonic()
     write_s = min(600.0, deadline * 0.25)
-    runs = [stream(command(exe, model), ASK + prompt, work, deadline - write_s,
-                   max(1, max_tokens - WRITE_RESERVE))]
+    runs = [stream(command(exe, model, tools=tools), intro + prompt, cwd, deadline - write_s,
+                   max(1, max_tokens - write_reserve), log)]
     first = runs[0]
     if first["result"] is None and first["stopped"] and first["session"]:
         left = max(30.0, deadline - (time.monotonic() - start) - 10)
-        runs.append(stream(command(exe, model, first["session"]), WRAP_UP, work, left, max_tokens))
+        runs.append(stream(command(exe, model, first["session"]), wrap_up, cwd, left, max_tokens, log))
     report = runs[-1]["result"]
     tools = [t for r in runs for t in r["tools"]]
     (work / "usage.json").write_text(json.dumps(
