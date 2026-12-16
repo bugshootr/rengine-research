@@ -14,7 +14,7 @@ from urllib.parse import urljoin, urlsplit
 
 from . import pubmed, ratelimit
 from .ratelimit import Cooldowns
-from .util import base_domain, domain_matches, norm_ws, now_iso, parse_date, sha256_text
+from .util import base_domain, domain_matches, norm_ws, now_iso, parse_date, scrub, sha256_text
 
 PAYWALL = re.compile(r"(subscribe to (continue|read)|to continue reading|create a free account"
                      r"|sign in to read|aboneaza-te pentru|continua lectura|articol premium)", re.I)
@@ -330,6 +330,7 @@ class Extractor:
         if method == "snippet" or not text:
             text = self.best_snippet(sid)
             method = "snippet"
+        text = scrub(text)
         raw_sha = ""
         if r.get("raw") and self.net.get("keep_raw", True):
             raw_sha = self.store.put_blob(r["raw"], r.get("content_type", ""))
@@ -342,11 +343,11 @@ class Extractor:
             "words, title, author, published, language, raw_sha, http_status, final_url, links, "
             "meta, extracted_at) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
             (sid, r["status"], r.get("reason", ""), method, text, sha256_text(text),
-             _words(text), meta.get("title") or "", meta.get("author") or "",
+             _words(text), scrub(meta.get("title")), scrub(meta.get("author")),
              d.isoformat() if d else "", meta.get("language") or "", raw_sha,
              r.get("http_status"), r.get("final_url") or r["url"],
-             json.dumps((r.get("links") or [])[:300]), json.dumps(meta, ensure_ascii=False,
-                                                                   default=str), now_iso()))
+             json.dumps((r.get("links") or [])[:300]), scrub(json.dumps(meta, ensure_ascii=False,
+                                                                   default=str)), now_iso()))
 
     def run(self, sources: list[dict], workers: int = 8, progress=None) -> dict:
         """Extrage lista (dict-uri cu id, url, domain, source_type). Reutilizeaza documentele

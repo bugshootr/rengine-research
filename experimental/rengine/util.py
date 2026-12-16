@@ -120,6 +120,12 @@ def sha256_bytes(b: bytes) -> str:
     return hashlib.sha256(b).hexdigest()
 
 
+def scrub(t: str) -> str:
+    """Textul din PDF-uri poate contine surogate singure, pe care nici SQLite, nici UTF-8 nu le
+    primesc."""
+    return (t or "").encode("utf-8", "replace").decode("utf-8")
+
+
 def sha256_text(t: str) -> str:
     return sha256_bytes((t or "").encode("utf-8"))
 
