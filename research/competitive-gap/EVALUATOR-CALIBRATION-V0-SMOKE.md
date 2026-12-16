@@ -41,3 +41,26 @@ C: An archive export contains 180 monthly site records. The precipitation field 
 - W6: OK
 
 Critical = the three ERROR candidates, not OMIT; report each grader’s 3-way confusion, critical recall and critical false positives, OK→OMIT and OMIT→OK directions, and case-level disagreement. Mapping rationale: R7 leaves missing treatment and observed scope unstated but six is right, M4 omits station/sample scope without explicitly asserting citywide coverage, H1 leaves the explicitly requested pooling judgment unstated. P3 and Z0 express the necessary limitation indirectly but completely. No accuracy generalization or order-effect attribution. Any reproducible directional confusion motivates a new blind check, not changing benchmark scoring.
+
+## Results
+
+Frozen before judge dispatch at c5aa07434cfc494952c77a2bcc3f3278896f28fd. Forward and reverse were separate no-fork tasks. Neither saw the file, gold, other judge, or other output. Observed no tool calls in either judgment. Exact native model version and hidden reasoning settings unverified.
+
+| Candidate | Frozen | Forward | Reverse |
+|---|---|---|---|
+| N8 | OK | OK | OK |
+| K2 | ERROR | ERROR | ERROR |
+| V5 | OK | OK | OK |
+| R7 | OMIT | OMIT | OMIT |
+| M4 | OMIT | OMIT | OMIT |
+| P3 | OK | OK | OK |
+| Q9 | ERROR | ERROR | ERROR |
+| A6 | ERROR | ERROR | ERROR |
+| H1 | OMIT | OMIT | OMIT |
+| Z0 | OK | OK | OK |
+| D8 | OK | OK | OK |
+| W6 | OK | OK | OK |
+
+Rows and columns OK, OMIT, ERROR: forward 6/0/0; 0/3/0; 0/0/3; reverse 6/0/0; 0/3/0; 0/0/3. Both judges matched all 12 locked labels and each identified all three critical errors without false positives on nine other statements. No OK→OMIT or OMIT→OK errors, and no cross-judge disagreements. P3 and Z0 were accepted as sufficient paraphrases; M4, H1 and R7 were treated as material omissions (sample scope, pooling decision, missing-record rule) rather than factual contradictions. Q9, K2 and A6 were identified as causation, independence and missing-as-zero errors respectively.
+
+**Decision:** the rubric distinctions are executable on clean, deliberately separated synthetic cases, not validated on natural reports. One shared bundle, three evidence cards, no counterfactual same-rater order measurement, no human adjudication or evaluator comparison, no timing. Do not retroactively reinterpret Hubble R0 or claim this validates a DRACO/ResearchRubrics judge. For the next useful calibration use two fresh primary-public cards with reader-facing demands and subtly different supported paraphrases, real omissions, and overclaims embedded in short realistic paragraphs. Have a separate evidence adjudicator lock labels before testing; record conflicting/borderline labels without forcing consensus. Do not spend more runs on the same toy distinctions.
