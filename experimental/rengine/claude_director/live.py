@@ -32,7 +32,11 @@ def origin_of(provider: str) -> str:
     return {"searxng": "web", "searxng:videos": "video", "agentreach:youtube": "video",
             "agentreach:github": "code", "agentreach:reddit": "community",
             "bookmarklet:google": "web", "bookmarklet:google scholar": "academic",
-            "bookmarklet:github": "code", "reddrix": "community"}.get(provider, "web")
+            "bookmarklet:github": "code", "reddrix": "community",
+            "bookmarklet:google books": "academic", "bookmarklet:google patents": "academic",
+            "bookmarklet:ieee xplore": "academic", "bookmarklet:acm digital library": "academic",
+            "bookmarklet:ssrn": "academic", "bookmarklet:researchgate": "academic",
+            "bookmarklet:youtube": "video", "bookmarklet:x": "community"}.get(provider, "web")
 
 
 def source_id(url: str) -> str | None:
@@ -163,7 +167,8 @@ class Collector:
 
 # ---------------------------------------------------------------------- imports
 def read_bookmarklet(path: str | Path) -> dict[tuple[str, str], list]:
-    """CSV of Firefox Research Collector v3 -> {(provider, query): [RawResult]}. Leads only."""
+    """CSV of the Firefox collector (v3, v4 or the extension bridge) ->
+    {(provider, query): [RawResult]}. Leads only."""
     from ..sources.base import RawResult
 
     text = Path(path).read_bytes().decode("utf-8-sig")
@@ -190,7 +195,9 @@ def read_bookmarklet(path: str | Path) -> dict[tuple[str, str], list]:
             key = ("bookmarklet:" + platform, str(o.get("query") or "(import)"))
             pdf = cell(row, "pdf_url")
             out.setdefault(key, []).append(RawResult(
-                url=url, title=cell(row, "title"), snippet=cell(row, "info"), rank=i,
+                # textul cardului nu e rezumatul articolului: sub 50 de cuvinte ramane snippet
+                url=url, title=cell(row, "title"),
+                snippet=" ".join(cell(row, "info").split()[:45]), rank=i,
                 source_type="academic" if "scholar" in platform else "",
                 payload={"oa_url": pdf} if pdf else {}))
     return out

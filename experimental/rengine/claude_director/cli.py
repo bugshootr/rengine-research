@@ -8,10 +8,13 @@ import argparse
 import hashlib
 import json
 import logging
+import os
 import re
 import sys
+import time
 from pathlib import Path
 
+from . import browser
 from .executor import Engine
 from .live import (Collector, commit_docs, execute, home, origin_of, read_bookmarklet,
                    read_reddrix, run_target_origins)
@@ -150,20 +153,87 @@ def cmd_search(engine, a):
     add_and_report(engine, a.run, batches, a.preview)
 
 
-def cmd_import(engine, a):
+def csv_batches(run, profile, paths, fetch):
     batches = []
-    if a.reddit:
-        for query, docs in read_reddrix(a.reddit).items():
-            batches.append(("reddrix", query, docs))
-    else:
-        collector = Collector(a.run, a.profile)
-        try:
-            for (provider, query), results in read_bookmarklet(a.csv).items():
-                docs = collector.documents(results, origin_of(provider), fetch=not a.no_fetch)
+    collector = Collector(run, profile)
+    try:
+        for path in paths:
+            for (provider, query), results in read_bookmarklet(path).items():
+                docs = collector.documents(results, origin_of(provider), fetch=fetch)
                 batches.append((provider, query, docs))
-        finally:
-            collector.close()
-    add_and_report(engine, a.run, batches, a.preview)
+    finally:
+        collector.close()
+    return batches
+
+
+def new_downloads(run: str) -> list[tuple[str, Path]]:
+    """Collector exports in Downloads that this run has not imported yet."""
+    folder = Path(os.environ.get("RENGINE_DOWNLOADS") or Path.home() / "Downloads")
+    ledger = home() / "imports" / f"{run}.txt"
+    done = set(ledger.read_text(encoding="utf-8").splitlines()) if ledger.exists() else set()
+    name = re.compile(rf"({'|'.join(browser.PLATFORMS)})-results-.*\.csv")
+    found = [(f"{p.name}|{p.stat().st_size}", p) for p in sorted(folder.glob("*-results-*.csv"))
+             if name.fullmatch(p.name)]
+    return [(key, p) for key, p in found if key not in done]
+
+
+def cmd_import(engine, a):
+    engine.run(a.run)
+    if a.reddit:
+        batches = [("reddrix", q, docs) for q, docs in read_reddrix(a.reddit).items()]
+        add_and_report(engine, a.run, batches, a.preview)
+        return
+    pending = new_downloads(a.run) if a.downloads else []
+    paths = [p for _, p in pending] if a.downloads else [a.csv]
+    if not paths:
+        print("niciun CSV nou in Downloads")
+        return
+    add_and_report(engine, a.run, csv_batches(a.run, a.profile, paths, not a.no_fetch), a.preview)
+    if pending:
+        ledger = home() / "imports" / f"{a.run}.txt"
+        ledger.parent.mkdir(parents=True, exist_ok=True)
+        with open(ledger, "a", encoding="utf-8") as f:
+            f.writelines(key + "\n" for key, _ in pending)
+        print("importate din Downloads: " + ", ".join(p.name for _, p in pending))
+
+
+def cmd_browse(engine, a):
+    """Searches in the person's Firefox, through the extension; results go straight into the run."""
+    from .. import config
+    from ..ratelimit import Cooldowns
+
+    enabled = run_target_origins(engine, a.run)
+    sites = list(dict.fromkeys(a.site))
+    bad = [s for s in sites if origin_of("bookmarklet:" + browser.PLATFORMS[s].lower()) not in enabled]
+    if bad:
+        raise ValueError(f"originile acestor site-uri nu sunt in tinta: {bad}")
+    if engine.run(a.run)["paused"]:
+        raise ValueError("run paused")
+    cooldowns = Cooldowns(config.load_profile(a.profile))
+    paused = browser.paused_sites(sites, cooldowns)
+    for site, wait in paused.items():
+        print(f"! {site} in pauza inca {round(wait / 60)} min")
+    jobs = [{"site": s, "query": q, "pages": max(1, min(100, a.pages))}
+            for q in a.query for s in sites if s not in paused]
+    if not jobs:
+        return
+    path = home() / "browse" / a.run / (time.strftime("%Y%m%d-%H%M%S") + ".csv")
+    bridge = browser.Bridge(jobs, path, cooldowns, delay=max(5, a.delay))
+    print(f"astept extensia Firefox pe 127.0.0.1:{a.port} ({len(jobs)} cautari)")
+    bridge.run(a.port)
+    for error in dict.fromkeys(bridge.errors):
+        print("! " + error)
+    if bridge.rows:
+        add_and_report(engine, a.run, csv_batches(a.run, a.profile, [path], not a.no_fetch),
+                       a.preview)
+        print(f"pagini: {len(bridge.pages)} | {path}")
+    for site in bridge.filtered:
+        print(f"! {site} e blocat de Cold Turkey in Firefox; l-am lasat asa.")
+    for site in bridge.blocked:
+        done = [p for p in bridge.pages if p["site"] == site]
+        print(f"NEEDS YOU: {site} a cerut verificare dupa {len(done) - 1} pagini in "
+              f"{done[-1]['elapsed_s']}s. Tabul a ramas deschis in Firefox; rezolva CAPTCHA-ul "
+              f"daca vrei sa mai folosesti site-ul. Pauza automata {browser.BLOCK_PAUSE // 3600} h.")
 
 
 def cmd_list(engine, a):
@@ -222,6 +292,9 @@ def cmd_resume(engine, a):
         print(f"{q['provider']} | {q['query'][:100]} | {q['n']}")
     active = Cooldowns(config.load_profile(a.profile)).active()
     print("\nPAUZE ACTIVE: " + (json.dumps(active) if active else "niciuna"))
+    waiting = new_downloads(a.run)
+    if waiting:
+        print(f"CSV NOI IN DOWNLOADS: {len(waiting)} (import {a.run} --downloads)")
     pending = engine.one("SELECT count(*) n FROM members WHERE run=? AND status='pending'",
                          (a.run,))["n"]
     print(f"DE REVIZUIT: {pending} (list {a.run} --status pending --preview 240)")
@@ -317,6 +390,16 @@ def build_parser() -> argparse.ArgumentParser:
     g = c.add_mutually_exclusive_group(required=True)
     g.add_argument("--csv")
     g.add_argument("--reddit")
+    g.add_argument("--downloads", action="store_true",
+                   help="toate exporturile noi ale colectorului din Downloads")
+    c.add_argument("--no-fetch", action="store_true")
+    c.add_argument("--preview", type=int, default=160)
+    c = add("browse", cmd_browse, "cauta in Firefox prin extensie (Google, Scholar, ...)")
+    c.add_argument("--site", action="append", required=True, choices=list(browser.PLATFORMS))
+    c.add_argument("--query", action="append", required=True)
+    c.add_argument("--pages", type=int, default=3)
+    c.add_argument("--delay", type=float, default=20, help="secunde intre pagini (minim 5)")
+    c.add_argument("--port", type=int, default=8766)
     c.add_argument("--no-fetch", action="store_true")
     c.add_argument("--preview", type=int, default=160)
     c = add("list", cmd_list, "sursele rularii")
