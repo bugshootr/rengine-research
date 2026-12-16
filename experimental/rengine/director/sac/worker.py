@@ -15,9 +15,9 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import policy  # noqa: E402  (same directory, stdlib only)
+from urlnorm import norm_url  # noqa: E402
 
 OUT_CAP = 400_000
-TRACKING = ("utm_", "fbclid", "gclid", "mc_cid", "mc_eid", "ref_src", "igshid")
 
 
 class SDKError(Exception):
@@ -61,23 +61,6 @@ def _rpc(name, args):
     raise SDKError(r.get("code", "error"), r.get("error", ""))
 
 
-def norm_url(url):
-    try:
-        p = urlsplit(str(url).strip())
-    except ValueError:
-        return str(url)
-    host = (p.hostname or "").lower()
-    if host.startswith("www."):
-        host = host[4:]
-    if p.port and p.port not in (80, 443):
-        host = f"{host}:{p.port}"
-    q = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
-         if not k.lower().startswith(TRACKING)]
-    path = p.path.rstrip("/") or ""
-    return urlunsplit(("https" if p.scheme in ("http", "https") else p.scheme, host, path,
-                       urlencode(sorted(q)), ""))
-
-
 class _WS:
     def write(self, name, data):
         return _rpc("ws_write", {"name": name, "data": data})
@@ -118,6 +101,12 @@ class _SDK:
 
     def budget(self):
         return _rpc("budget", {})
+
+    def keep(self, url, reason="", title=""):
+        """Mark a result as worth the engine's attention. Free. Every search result is already
+        passed to the engine; keep adds a priority hint and a reason."""
+        return _rpc("keep", {"url": str(url), "reason": str(reason)[:300],
+                             "title": str(title)[:300]})
 
     # ---- local helpers (no parent call, no cost) ----
     def search_many(self, pairs, page=1):
@@ -213,6 +202,12 @@ def _limits(cfg):
 
 
 def main():
+    for stream in (sys.stdin, sys.stdout):
+        try:
+            stream.reconfigure(encoding="utf-8", newline="\n") if stream is sys.stdout \
+                else stream.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError):
+            pass
     cfg = json.loads(sys.stdin.readline())
     sys.stdout = open(os.devnull, "w")
     sys.stderr = open(os.devnull, "w")

@@ -31,6 +31,7 @@ class Limits:
     max_workspace_bytes: int = 50_000_000
     max_file_bytes: int = 5_000_000
     max_files: int = 200
+    max_keep: int = 500
     memory_mb: int = 512
     cpu_seconds: int = 60
 

@@ -438,6 +438,137 @@ class EngineAdapterTests(unittest.TestCase):
         self.assertEqual((r.status, r.stdout.strip()), ("ok", "True"))
 
 
+class KeepFeedTests(unittest.TestCase):
+    def test_seen_and_kept_tracked_and_replayed(self):
+        prim, sb, d = make()
+        prog = ("r = sdk.search('web','alpha')['results']\n"
+                "sdk.keep(r[0]['url'], 'primary', 'A')\nsdk.keep('https://z.org/q', 'extra')\n"
+                "try:\n    sdk.keep('ftp://bad', 'x')\nexcept SDKError as e:\n    print(e.code)")
+        r = sb.run(prog)
+        self.assertEqual(r.status, "ok", r.error)
+        self.assertIn("bad_url", r.stdout)
+        self.assertEqual(len(sb.seen), 2)
+        self.assertEqual(len(sb.kept), 2)
+        rep = Sandbox(None, replay_records=RL.read_log(Path(d) / "log.jsonl"))
+        rr = rep.run(prog)
+        self.assertEqual(rr.status, "ok", rr.error)
+        self.assertEqual((set(rep.seen), set(rep.kept)), (set(sb.seen), set(sb.kept)))
+
+    def test_keep_cap(self):
+        _, sb, _ = make(Limits(max_keep=2))
+        r = sb.run("for i in range(3):\n    sdk.keep('https://a.org/%d' % i)")
+        self.assertIn("keep_cap", r.error)
+
+    def test_feed_engine_ingests_everything_seen(self):
+        import test_e2e as E2E
+        from rengine.store import Store
+        store = Store(Path(tempfile.mkdtemp()) / "r.db")
+        eng, _ = E2E.make_engine(store, E2E.make_cfg(), {}, sources={})
+        run_id = store.create_run(store.project("t"), "topic", "obj", "{}")
+        prim, sb, _ = make()
+        sb.run("for q in ['alpha','beta']:\n    sdk.search('web', q)\n"
+               "sdk.keep('https://b.org/y', 'good')\nsdk.keep('https://only-kept.org/p', 'lead')")
+        out = sac.feed_engine(eng, run_id, sb, iteration=1)
+        self.assertEqual(out["include"], "all")
+        n = store.one("SELECT COUNT(*) n FROM raw_results WHERE run_id=?", (run_id,))["n"]
+        self.assertEqual(n, out["fed"])
+        self.assertGreaterEqual(out["new_sources"], 4)       # a.org/x, b.org/y, c.org/z, only-kept
+        provs = {r["provider"] for r in store.q("SELECT provider FROM raw_results WHERE run_id=?", (run_id,))}
+        self.assertEqual(provs, {"sac:web", "sac:kept"})
+        ev = store.one("SELECT detail FROM events WHERE run_id=? AND kind='sac_feedback'", (run_id,))
+        self.assertIn("good", ev["detail"])
+        again = sac.feed_engine(eng, run_id, sb, iteration=1)
+        self.assertEqual(again["new_sources"], 0)            # idempotent on sources
+        with self.assertRaises(ValueError):
+            sac.feed_engine(eng, run_id, sb, 1, include="top5")
+
+
+class LoopTests(unittest.TestCase):
+    def scripted(self, replies):
+        it = iter(replies)
+        prompts = []
+
+        def llm(prompt):
+            prompts.append(prompt)
+            from rengine.director.directors import Response
+            return Response(next(it), usage={"input_tokens": 100, "output_tokens": 20})
+        return llm, prompts
+
+    def session(self, **cfg):
+        return sac.SacSession(StaticPrimitives(corpus(), PAGES), cfg,
+                              workspace=Path(tempfile.mkdtemp()))
+
+    def test_program_then_done(self):
+        llm, prompts = self.scripted(["```python\nprint(len(sdk.search('web','alpha')['results']))\n```",
+                                      "DONE: found 2, nothing on beta"])
+        s = self.session()
+        r = sac.run_loop(llm, s, "task X")
+        self.assertEqual((r.status, r.turns, r.programs), ("done", 2, 1))
+        self.assertIn("nothing on beta", r.summary)
+        self.assertIn("[program 1 | ok", prompts[1])
+        self.assertIn("task X", prompts[0])
+        self.assertEqual(r.director_tokens, {"input": 200, "output": 40})
+
+    def test_turn_cap_token_cap_idle_and_llm_error(self):
+        prog = "```python\nprint(1)\n```"
+        llm, _ = self.scripted([prog] * 10)
+        self.assertEqual(sac.run_loop(llm, self.session(), "t", max_turns=3).status, "turn_cap")
+        llm, _ = self.scripted([prog] * 10)
+        self.assertEqual(sac.run_loop(llm, self.session(), "t", token_budget=250).status, "token_cap")
+        llm, _ = self.scripted(["hmm", "still no"])
+        self.assertEqual(sac.run_loop(llm, self.session(), "t").status, "no_program")
+
+        def boom(p):
+            raise RuntimeError("cap")
+        r = sac.run_loop(boom, self.session(), "t")
+        self.assertEqual(r.status, "llm_error")
+
+    def test_policy_rejected_program_is_reported_back(self):
+        llm, prompts = self.scripted(["```python\nimport os\n```", "DONE: gave up"])
+        r = sac.run_loop(llm, self.session(), "t")
+        self.assertEqual(r.status, "done")
+        self.assertIn("policy", prompts[1])
+
+    def test_extract_program(self):
+        self.assertEqual(sac.extract_program("x\n```python\nprint(1)\n```\ny"), "print(1)")
+        self.assertIsNone(sac.extract_program("no block"))
+
+
+class WindowsPathTests(unittest.TestCase):
+    """Pure parts of the Windows port; the Job Object calls themselves run only on Windows."""
+
+    def test_popen_kwargs_per_os(self):
+        from rengine.director.sac.sandbox import popen_kwargs
+        self.assertEqual(popen_kwargs("posix"), {"start_new_session": True})
+        nt = popen_kwargs("nt")
+        self.assertNotIn("start_new_session", nt)
+        self.assertTrue(nt["creationflags"] & 0x200)
+
+    def test_job_limits(self):
+        from rengine.director.sac import sandbox as SB
+        j = SB.job_limits(512, 60)
+        self.assertEqual(j["process_memory_bytes"], 512 * 1024 * 1024)
+        self.assertEqual(j["process_user_time_100ns"], 600_000_000)
+        self.assertEqual(j["active_processes"], 1)
+        for f in (SB.JOB_LIMIT_KILL_ON_CLOSE, SB.JOB_LIMIT_PROCESS_MEMORY,
+                  SB.JOB_LIMIT_ACTIVE_PROCESS, SB.JOB_LIMIT_PROCESS_TIME):
+            self.assertTrue(j["flags"] & f)
+
+    def test_child_env_has_no_user_paths(self):
+        from rengine.director.sac.sandbox import child_env
+        for name in ("posix", "nt"):
+            env = child_env(name)
+            self.assertEqual(env["PYTHONHASHSEED"], "0")
+            self.assertNotIn("PYTHONPATH", env)
+            self.assertNotIn("HOME", env)
+
+    def test_crlf_lines_are_stripped_by_reader(self):
+        import io
+        from rengine.director.sac.sandbox import _Lines
+        ln = _Lines(io.BytesIO(b'{"a":1}\r\n{"b":2}\n'))
+        self.assertEqual([ln.read(1), ln.read(1), ln.read(1)], [b'{"a":1}', b'{"b":2}', b""])
+
+
 class SessionTests(unittest.TestCase):
     def test_render_and_summary(self):
         prim = StaticPrimitives(corpus(), PAGES)

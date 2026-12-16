@@ -14,10 +14,12 @@ Pieces:
 - `primitives.py`: `EnginePrimitives` wraps the engine's existing sources, `Http` (robots check and per-domain delay stay on), and `Cooldowns` (a cooling provider is not called). Only providers the engine already has can be named. Private, loopback and link-local addresses are refused, including hostnames that resolve to them. `BridgeCollector` adds jobs to the existing Firefox `Bridge`; its pacing, block handling and cooldowns are unchanged and no CAPTCHA handling exists.
 - `replaylog.py`: append-only hash-chained JSONL of every program and call. Replay serves stored results with no providers and fails on any difference in code, call order or arguments. Re-running a log reproduces stdout byte for byte.
 - `session.py` and `SKILL.md`: one-call interface and a short SDK guide for the director prompt (about 800 tokens). Output is fenced as untrusted web data.
+- `loop.py`: multi-turn agent loop (`run_loop`) over any `llm(prompt) -> Response` adapter such as `scoping_llm.cli_llm`. One fenced program per turn or a `DONE:` line; caps on model turns, director tokens and idle replies; a failing model ends the loop, never the engine. Scripted adapters in tests; nothing calls a model.
+- `feedback.py`: `feed_engine` ingests every result the programs' searches returned (origin `sac`, provider `sac:<provider>`) plus kept URLs that never appeared in a search, then the engine's own keep-all, screening and review path takes over. `sdk.keep(url, reason)` records what the director cared about as a run event and never removes anything. `include="kept"` exists for ablation only.
 - `Sandbox.direct_call`: one primitive call without a program, with the same caps, cache and log. This is the ordinary tool-calling control (arm C) so arms differ only in the interface.
 
 ## 2. Limits of the sandbox (state in any report)
-The threat model is a model that makes mistakes or is steered by hostile web text, not a determined human attacker. The AST check plus restricted builtins plus a resource-limited child process is defense in depth, not a hardened boundary. Do not feed it programs from untrusted humans. Memory and CPU limits use POSIX `resource` and are skipped on Windows; the wall-clock kill still applies there but `start_new_session` and `killpg` are POSIX calls, so the PC path needs a Windows port or WSL before any live use (see section 9). Replay of a program that originally timed out is not supported. Replay does not re-apply workspace writes, it serves their logged results.
+The threat model is a model that makes mistakes or is steered by hostile web text, not a determined human attacker. The AST check plus restricted builtins plus a resource-limited child process is defense in depth, not a hardened boundary. Do not feed it programs from untrusted humans. On POSIX the child gets `resource` limits and a process-group kill. On Windows it is placed in a Job Object (one process, per-process memory and user-time limits, kill on close), and the pipe reader is thread-based. The Windows branch (`_attach_job`) is written against the documented kernel32 API but has NOT been run on Windows: the Linux tests cover its pure parts (limits, spawn flags, environment, CRLF handling). First live use on the PC must start with a smoke test of timeout kill, memory limit and a fork attempt. Replay of a program that originally timed out is not supported. Replay does not re-apply workspace writes, it serves their logged results.
 
 ## 3. Question and honest prior
 Does letting the director compose discovery in code, instead of one directive or one tool call at a time, cut discovery cost and wall time without lowering report quality at equal retrieval caps?
@@ -72,8 +74,8 @@ Same convention as the T1 protocol: vy may change them before the freeze, not af
 
 ## 9. What is needed to execute (none of this is approved)
 1. A decision from vy to run it, and for Tier 2 the R0 gate.
-2. PC and Remote Control access, owned by the PC integration thread. This branch does not touch its files. The sandbox needs a Windows decision first: run the director programs in WSL, or port the process-group kill and rlimits. Until then live use is Linux only.
-3. A director LLM adapter that feeds `skill_text()` and `SacSession.run(...)` output back into an agent loop. Not written: no LLM calls exist in this branch. The existing subscription CLI provider in `scoping_llm.py` is the likely base; it needs a multi-turn loop with a turn cap.
+2. PC and Remote Control access, owned by the PC integration thread. This branch does not touch its files. Run the Windows smoke test from section 2 first.
+3. A real LLM adapter for `run_loop`. The loop and the existing subscription CLI adapter (`cli_llm`) fit together but have not been connected to a live model. Token and call caps exist; connecting it needs vy's go because it spends.
 4. A budget. Rough drivers, not an estimate: per arm per topic about 20 to 40 director turns at a few thousand tokens each (B prints less, C reads every result), plus producers and graders for Tier 2, which dominate. Tier 1 needs no producer or grader runs if only discovery is scored.
 5. For Tier 1 recall scoring, a frozen gold list per topic authored in an isolated session (E8 pattern). Without it Tier 1 reports only efficiency and compliance.
 
@@ -87,4 +89,4 @@ sess = SacSession(prim, cfg["director"].get("sac"), workspace=run_dir/"sac-ws", 
 # arm C: sess.box.direct_call("search", {...}) per tool call
 manifest["sac"] = sess.summary()
 ```
-Programs add no sources to the run by themselves. To feed their finds into the engine, a follow-up step must enqueue chosen URLs through the existing planner and keep-all path (not built here); until then arm B measures discovery behaviour, not the final corpus. State this in any report that uses the code.
+After the loop, `feed_engine(engine, run_id, sess.box, iteration)` puts the finds into the run's corpus, so arm B can be scored on the same downstream pipeline as arms A and C. Arm A's directives already enter through the planner; for arms B and C feed the same way so the writer sees comparable corpora.
