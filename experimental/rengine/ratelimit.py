@@ -100,6 +100,7 @@ class Cooldowns:
         s = cfg.get("sources", {})
         self.base = float(s.get("backoff_base_seconds", 60))
         self.cap = float(s.get("backoff_max_seconds", 3600))
+        self.per_provider = s.get("backoff", {}) or {}      # {arxiv = {base = 120, max = 3600}}
         self.context = str(s.get("access_context", "default"))
         self.clock, self.path = clock, state_path(cfg)
         self.path.parent.mkdir(parents=True, exist_ok=True)
@@ -136,8 +137,10 @@ class Cooldowns:
             db.execute("BEGIN IMMEDIATE")
             until, hits = self._get(db, key)
             hits += 1
+            own = self.per_provider.get(key, {}) or {}
+            base, cap = float(own.get("base", self.base)), float(own.get("max", self.cap))
             delay = (retry_after if retry_after is not None
-                     else max(floor, min(self.cap, self.base * 2 ** (hits - 1))))
+                     else max(floor, min(cap, base * 2 ** (hits - 1))))
             now = self.clock()
             until = max(until, now + delay)
             db.execute("INSERT OR REPLACE INTO cooldowns VALUES(?,?,?,?)",
@@ -156,3 +159,68 @@ class Cooldowns:
             rows = db.execute("SELECT key, until FROM cooldowns WHERE context=? AND until>?",
                               (self.context, self.clock())).fetchall()
         return {k: u - self.clock() for k, u in rows}
+
+
+class ProviderLimiter:
+    """Ritm minim si o singura cerere in zbor per furnizor, comune tuturor proceselor care
+    folosesc acelasi `access_context` (acelasi `cooldowns.db`). arXiv cere cel mult o cerere la
+    3 secunde pentru toate masinile aceluiasi operator si o singura conexiune; fiecare apel CLI
+    e un proces nou, deci un ceas in memorie nu ajunge.
+
+    acquire(): asteapta pana nu e nicio cerere in zbor si a trecut `interval` de la ultima, apoi
+    marcheaza cererea in zbor (expira singura dupa `inflight_s`, ca un proces mort sa nu
+    blocheze furnizorul). release(): inregistreaza sfarsitul cererii; urmatoarea poate porni
+    abia dupa `interval` de la sfarsit (nu de la inceput, deci fara cereri suprapuse)."""
+
+    def __init__(self, cfg: dict, clock=time.time, sleep=time.sleep):
+        s = cfg.get("sources", {})
+        self.context = str(s.get("access_context", "default"))
+        self.clock, self.sleep = clock, sleep
+        self.inflight_s = float(s.get("limiter_inflight_seconds", 45))
+        self.path = state_path(cfg)
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        with self._db() as db:
+            db.execute("CREATE TABLE IF NOT EXISTS slots(context TEXT, key TEXT, next_ok REAL, "
+                       "inflight_until REAL, PRIMARY KEY(context, key))")
+
+    @contextmanager
+    def _db(self):
+        db = sqlite3.connect(self.path, timeout=30, isolation_level=None)
+        try:
+            yield db
+        finally:
+            db.close()
+
+    def acquire(self, provider: str, interval: float) -> float:
+        """Intoarce secundele asteptate."""
+        key, waited = platform_key(provider), 0.0
+        while True:
+            with self._db() as db:
+                db.execute("BEGIN IMMEDIATE")
+                row = db.execute("SELECT next_ok, inflight_until FROM slots WHERE context=? "
+                                 "AND key=?", (self.context, key)).fetchone()
+                now = self.clock()
+                next_ok, busy = (row or (0.0, 0.0))
+                wait = max(next_ok - now, busy - now, 0.0)
+                if wait <= 0:
+                    db.execute("INSERT OR REPLACE INTO slots VALUES(?,?,?,?)",
+                               (self.context, key, next_ok, now + self.inflight_s))
+                    db.execute("COMMIT")
+                    return waited
+                db.execute("COMMIT")
+            step = min(wait, 5.0)
+            self.sleep(step)
+            waited += step
+
+    def release(self, provider: str, interval: float) -> None:
+        with self._db() as db:
+            db.execute("INSERT OR REPLACE INTO slots VALUES(?,?,?,0)",
+                       (self.context, platform_key(provider), self.clock() + interval))
+
+    @contextmanager
+    def slot(self, provider: str, interval: float):
+        self.acquire(provider, interval)
+        try:
+            yield
+        finally:
+            self.release(provider, interval)

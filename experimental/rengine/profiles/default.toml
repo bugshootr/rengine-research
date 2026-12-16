@@ -42,9 +42,12 @@ video_intents = ["overview", "experiences"]
 searxng_video_exclude = ["bing videos"]   # intoarce colinde/anime/sobe la query-uri fara legatura
 backoff_base_seconds = 60          # fara Retry-After: 60, 120, 240 ... plafonat
 backoff_max_seconds = 3600
+provider_limiter = true             # ritm minim + o cerere in zbor per furnizor, comune tuturor proceselor
+academic_stale_on_rate_limit = true  # cu cache activ: la 429 se serveste raspunsul vechi, daca exista
 max_wait_seconds = 300             # cat se asteapta in rulare; peste atat, query-ul ramane in asteptare
 max_total_wait_seconds = 900
 max_rate_hits = 4
+limiter_inflight_seconds = 45      # o cerere in zbor expira singura (proces mort)
 access_context = "default"         # aceeasi retea/aceleasi conturi = aceleasi pauze
 pubmed_api = true            # rezumate PubMed prin API-ul oficial NCBI (doar rezumat, nu text integral)
 pubmed_batch = 200           # PMID-uri pe cerere (NCBI cere POST peste ~200)
@@ -90,6 +93,10 @@ agentreach_timeout = 120
 agentreach_intents = { reddit = ["experiences", "recommendations", "criticism", "comparisons"], youtube = ["experiences", "overview"], github = ["overview", "comparisons"] }
 exa_key_env = "EXA_API_KEY"         # optional, doar daca exista cheia
 tavily_key_env = "TAVILY_API_KEY"   # optional, doar daca exista cheia
+
+[sources.backoff.arxiv]          # arXiv nu trimite Retry-After; pauza se dubleaza de la 120 s
+base = 120
+max = 3600
 
 [network]
 user_agent = "research-pipeline/2.0 (personal research tool; respects robots.txt)"

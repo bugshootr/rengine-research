@@ -62,11 +62,12 @@ class ApiState:
             db.close()
 
     # ---- cache -----------------------------------------------------------------------
-    def cache_get(self, key: str, ttl_s: float):
+    def cache_get(self, key: str, ttl_s: float | None):
+        """ttl_s=None: intrarea chiar si expirata (servita cand furnizorul e limitat)."""
         with self._db() as db:
             row = db.execute("SELECT created, payload FROM academic_cache WHERE key=?",
                              (key,)).fetchone()
-        if row and self.clock() - row[0] < ttl_s:
+        if row and (ttl_s is None or self.clock() - row[0] < ttl_s):
             return json.loads(row[1])
         return None
 
