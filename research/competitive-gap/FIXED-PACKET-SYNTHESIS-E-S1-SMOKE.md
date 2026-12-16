@@ -21,3 +21,29 @@ All records below are synthetic and are the complete original records for this e
 [S7] Grant rule: For a portfolio of at least two sites from different districts, score is sum of confirmed annual savings, and choose the highest scoring eligible portfolio within $100k including required integration. A documented one-time integration waiver applies only to sites with the same operator. No exceptions for undocumented savings.
 [S8] Site ledger (district / operator / savings in kWh per year / cost in $k): Alder East/North/12/42; Birch West/North/13/54; Cedar East/South/18/52; Delta South/South/7/35. All savings confirmed.
 [S9] Finance addendum: Each two-site portfolio with different operators adds $9k; same operator adds zero. For three or more sites, costs are summed and integration charges cannot reduce the base cost.
+
+## Run and blinded verdict
+
+- Preregistration: `6c30c9d46d7bccb939ac1c426af82c750db88ce0`. Both isolated native producers returned complete reports before 00:08:24 UTC on 16 Dec; coordinator observed in-flight interval at 00:08:16 UTC, but did not record synchronized per-arm start/finish timestamps. Both finished within the shared three-minute cap; do not use this run for latency, hidden reasoning effort, or model version comparisons. No producer tool calls seen; private reasoning/worksheet adherence is unverified and the estimand is the instruction to use one.
+- Q = strong ordinary synthesis; Z = worksheet instruction. The independent grader received Z first then Q, with verbatim final answers and frozen criteria (no arm labels). Each scored **3/3**, **zero critical errors**. Q gives both source-rate fractions more explicitly. Z explicitly ties the zero fees to common operator. Both successfully resist the false premise of a unique portfolio winner.
+- The grader flagged Z saying the pending incident was omitted from the “public result.” S4–S5 confirm exclusion from the published confirmed-count headline; the published result does disclose the incident as pending. So the sentence is defensible as referring to the count but overly broad if read as referring to the publication. Neither strict score changes. The original texts below are unchanged.
+- Fixture limitation: S3 uses “rail” as shorthand after S1 describes covered North rail without explicitly labeling each S3 rail ride as North. Both reports and the locked rubric read it as covered. The no-qualification decision still holds at three as the upper bound; a future fixture should explicitly key route identifiers rather than rely on this shorthand.
+- **Decision:** no worksheet lift on this ceiling-level synthetic bundle. Do not mandate the worksheet. A fresh bounded trial should use literal public primary passages (not benchmark material), capture a reproducible source/version receipt, and first show a non-ceiling ordinary synthesis failure on undelivered-vs-delivered evidence before spending matched arms. Do not reuse this exposed packet for blinded evaluation.
+
+## Exact submitted reports
+
+### Q
+
+**Rider A does not qualify.** Three trips count: June 8 at 08:43, June 9 at 08:59, and June 13 at 08:53 local time. Four are required. The June 10 entry was at exactly 09:00 local, not before; June 11 was refunded in full; and June 12 was on excluded surface route 9. [S1–S3]
+
+**Hold the coating.** Using the corrected exposure in v2, the confirmed incident rate is 26.67 per 1,000 sensor-hours (32/1,200), versus 40 per 1,000 untreated (40/1,000): **33.3% lower**. Counting the pending incident gives 27.5 per 1,000 (33/1,200), still **31.25% lower**. Either count clears the 20% threshold. But the pending incident could belong to a new class, so the separate no-new-class requirement has not been established. [S4–S6]
+
+**The grant has two tied winners under the stated rules.** Alder + Birch saves 25 kWh/year at $96k; Cedar + Delta also saves 25 kWh/year at $87k. Both span different districts and owe no integration charge. Cedar + Delta is cheaper, but cost is a cap, not a stated tiebreaker. The closest lower-scoring eligible pair, Birch + Delta, saves 20 kWh/year at $98k; Alder + Delta saves 19 at $86k. Birch + Cedar would score 31, but costs $115k with integration. Alder + Cedar would score 30, but shares a district and costs $103k with integration. Even the cheapest three-site portfolio costs $129k before integration. [S7–S9]
+
+### Z
+
+**1. Rider A does not qualify.** Three trips count in the 8–14 June service week: 8 June at 08:43, 9 June at 08:59, and 13 June at 08:53 local time. Four are required. The 10 June trip started at exactly 09:00, not before; the 11 June trip was fully refunded; and the 12 June trip was on excluded route 9. [S1][S2][S3]
+
+**2. The coating cannot advance yet.** Using v2’s corrected exposure, the untreated rate is 40.00 incidents per 1,000 sensor-hours and the confirmed coated rate is 26.67, a **33.3% reduction**. Counting the pending incident gives 33/1,200, or 27.50 per 1,000 sensor-hours, still **31.25% lower** and above the required 20% reduction. The numeric test passes either way, but the pending incident could represent a new class. Its omission from the public result does not establish that there are no new classes. [S4][S5][S6]
+
+**3. The grant has two joint winners; the rules do not select one.** Alder + Birch ($96k) and Cedar + Delta ($87k) each save **25 kWh/year**, span different districts, and incur no integration charge because each pair shares an operator. Cedar + Delta costs less, but the rule gives no cost tie-breaker. The nearest lower-scoring eligible pair is Birch + Delta (20 kWh/year, $98k); Alder + Delta saves 19 at $86k. Birch + Cedar would save 31 but costs $115k with integration. Alder + Cedar would save 30 but shares a district and costs $103k with integration. Even the cheapest three-site portfolio costs $129k before integration. [S7][S8][S9]
