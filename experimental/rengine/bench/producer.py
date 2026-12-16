@@ -120,7 +120,7 @@ def engine_review(work: Path, model: str):
               "--model", model])
 
 
-def produce(prompt: str, work: Path, *, budget: Budget, profile: str = "default", model: str = "sonnet",
+def produce(prompt: str, work: Path, *, budget: Budget, profile: str = "r0", model: str = "sonnet",
             provider=None, collect=engine_collect, review=engine_review) -> str:
     from ..config import load_profile
     from ..llm_cli import CLIProvider
@@ -161,7 +161,7 @@ def main(argv=None) -> int:
     ap.add_argument("--task-id", required=True)
     ap.add_argument("--deadline", type=float, required=True, help="seconds for the whole task")
     ap.add_argument("--max-tokens", type=int, default=1_000_000)
-    ap.add_argument("--profile", default="default")
+    ap.add_argument("--profile", default="r0")
     ap.add_argument("--model", default="sonnet")
     ap.add_argument("--work-dir", help="default: ~/.rengine-producer/<task>-<time>")
     ap.add_argument("--dry-run", action="store_true", help="no network, no tokens")
