@@ -3,6 +3,7 @@ import os
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -32,9 +33,10 @@ class FullArmTests(unittest.TestCase):
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
             d = Path(tmp)
             (d / "fake.py").write_text(FAKE, encoding="utf-8")
-            report = F.produce("what is it", d / "work", exe=[sys.executable, str(d / "fake.py")], llm=scripted(),
-                               usage=lambda: {"input_tokens": 200, "output_tokens": 20}, primitives=prim,
-                               documents=documents, deadline=120)
+            with mock.patch.object(F, "MIN_PROGRAMS", 0):
+                report = F.produce("what is it", d / "work", exe=[sys.executable, str(d / "fake.py")], llm=scripted(),
+                                   usage=lambda: {"input_tokens": 200, "output_tokens": 20}, primitives=prim,
+                                   documents=documents, deadline=120)
             self.assertEqual(report, "# Report\n")
             info = json.loads((d / "work" / "collection.json").read_text("utf-8"))
             self.assertEqual((info["director_tokens"], info["programs"], info["loop_status"]), (220, 1, "done"))
@@ -80,6 +82,49 @@ time.sleep(30)
             used = json.loads((d / "work" / "usage.json").read_text("utf-8"))
             self.assertEqual((len(used["followups"]), used["followups"][9]["reason"], used["stopped"]),
                              (10, "need 9", "follow-up cap"))
+
+    def test_late_exports_are_appended_once(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            F.write_corpus(d, {"a": dict(title="A", url="https://a.org/x", body="one", tier="full")})
+            late = {"a": dict(title="A", url="https://a.org/x", body="one", tier="full"),
+                    "b": dict(title="B", url="https://b.org/y", body="two", tier="full")}
+            self.assertEqual((F.add_to_corpus(d, late), F.add_to_corpus(d, late)), (1, 0))
+            self.assertIn("two", (d / "002.md").read_text("utf-8"))
+
+    def test_director_cannot_stop_before_the_floor(self):
+        from rengine.director.directors import Response
+        from rengine.director.sac.loop import run_loop
+        replies = iter(["DONE: early", "```python\nx\n```", "DONE: early", "```python\ny\n```", "DONE: ok"])
+
+        class Session:
+            def run(self, prog):
+                return "seen"
+
+        res = run_loop(lambda p: Response(next(replies), {}), Session(), "t", max_turns=8, min_programs=2)
+        self.assertEqual((res.status, res.programs, res.summary), ("done", 2, "ok"))
+
+    def test_usage_limit_pauses_the_director_call(self):
+        calls = []
+
+        def llm(prompt):
+            calls.append(prompt)
+            if len(calls) == 1:
+                raise RuntimeError("claude: You've hit your session limit")
+            return "ok"
+
+        self.assertEqual(F.patient(llm, wait=0)("p"), "ok")
+        with self.assertRaises(ValueError):
+            F.patient(lambda p: (_ for _ in ()).throw(ValueError("bad")), wait=0)("p")
+
+    def test_google_page_cap(self):
+        class Inner:
+            def enqueue(self, site, query, pages):
+                return {"queued": True}
+
+        paged = F.PagedCollector(Inner())
+        self.assertEqual([paged.enqueue("google", str(i), 9)["queued"] for i in range(22)].count(True), 20)
+        self.assertEqual(paged.pages, 100)
 
     def test_the_writer_cannot_search_and_file_tools_are_never_preapproved(self):
         self.assertNotIn("Web", F.WRITE_TOOLS)
