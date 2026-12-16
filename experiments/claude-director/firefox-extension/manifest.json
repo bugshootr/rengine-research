@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "name": "REngine collector",
+  "version": "1.0",
+  "description": "Opens the searches the local REngine director asks for and returns the result links. Stops at any CAPTCHA.",
+  "browser_specific_settings": { "gecko": { "id": "rengine-collector@local" } },
+  "permissions": [
+    "http://127.0.0.1/*",
+    "https://scholar.google.com/*",
+    "https://www.google.com/*",
+    "https://www.google.ro/*",
+    "https://github.com/*",
+    "https://patents.google.com/*",
+    "https://ieeexplore.ieee.org/*",
+    "https://dl.acm.org/*",
+    "https://papers.ssrn.com/*",
+    "https://www.ssrn.com/*",
+    "https://www.researchgate.net/*",
+    "https://www.youtube.com/*",
+    "https://x.com/*"
+  ],
+  "background": { "scripts": ["background.js"] }
+}

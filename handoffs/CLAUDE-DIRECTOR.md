@@ -41,6 +41,28 @@ Loop: search to close gaps, review, check origin deficits, search again. Data li
 `C:\research-pipeline\director-runs` (`RENGINE_DIRECTOR_HOME` overrides): `library.db` (runs, FTS5 index, archive),
 `cache/<run>.db` (per run, so fresh_only stays isolated), `exports/<run>/`. Provider cooldowns are shared in `~/.rengine`.
 
+## Searches in the owner's Firefox (added 2026-12-16)
+Owner decision: automate collection, Google and Google Scholar included, in the owner's own Firefox; the owner
+accepts the terms-of-service and account/IP risk. Fixed pace, no CAPTCHA solving or bypass, no disguise, no
+proxies or IP rotation. On a CAPTCHA or block the site is paused for 6 h and the owner is told ("Needs you").
+Never work around Cold Turkey or filters.
+
+```
+python -m rengine.claude_director browse R --site scholar --site google --query "..." --pages 3 --delay 20
+python -m rengine.claude_director import R --downloads      (manual bookmarklet exports not yet imported)
+```
+
+Sites: scholar, google, books, github, patents, ieee, acm, ssrn, researchgate, youtube, x. `browse` listens on
+127.0.0.1:8766; only the extension can talk to it (moz-extension Origin). Extension:
+`experiments/claude-director/firefox-extension/`. **Needs the owner:** `about:debugging#/runtime/this-firefox`,
+"Load Temporary Add-on", pick `manifest.json`; repeat after each Firefox restart (unsigned add-on).
+`collector.js` is the single source for the v4 bookmarklet and the extension: run `build_collector.py` after edits.
+Each session leaves a CSV and a `.pages.jsonl` log (elapsed seconds, rows, blocked) in `director-runs/browse/R/`.
+
+**Pending: limit test (owner asked).** After the extension is loaded, page Google, then Scholar, separately, at
+`--delay 20` until the first CAPTCHA (`--pages 10`, many queries, `--no-fetch`); record pages, minutes, safe rate.
+Not at the same time as a capacity test.
+
 Origins: searxng = web; openalex, arxiv, semanticscholar, crossref = academic; agentreach:github = code;
 agentreach:youtube and searxng:videos = video; Reddrix = community (one thread = one source).
 Access tiers: `full` (extracted text), `abstract` (partial text or API abstract), `snippet` (never acceptable).
@@ -50,8 +72,13 @@ Access tiers: `full` (extracted text), `abstract` (partial text or API abstract)
 - `tests/test_cd_*.py`: state machine, hardening and end-to-end CLI with fake providers, no network.
 - Live smoke (2 queries, searxng + openalex): 16 sources, full text extracted, 1m44s. No review or export was run live.
 - Reddrix import on the real `melody_reddit_results.jsonl`: 157 posts gave 157 thread sources.
-- Bookmarklet import tested with a synthetic CSV in the collector's format. No real export was found on the PC.
-  The collector itself is copied to `experiments/claude-director/`.
+- Bookmarklet import checked on a real Google Scholar export from the owner: 19 of 19 imported, 11 with full
+  text; 11 of the 19 were not among the capacity test's 1,422 sources at that moment (one query only).
+- Extension, end to end in a throwaway headless Firefox 162: job from `browse`, 2 GitHub pages, 20 results
+  imported. Cold Turkey blocked YouTube and Google Patents in that test profile; left as is.
+- Parsers on real pages (built-in browser): IEEE 25/25, Google Patents 10, YouTube 20, GitHub 10. ACM DL, SSRN
+  and ResearchGate answered with a bot check there: their parsers are only tested on sample HTML, as is X.
+  Google web and Scholar parsers are unchanged from v3; the extension has not run them yet.
 
 - Full suite (`python -m unittest discover -s tests`): 221 tests, 220 pass. The one failure,
   `test_programmatic_mode_reproduces_pre_director_baseline`, is the known one from HANDOFF.md (a score differs by
@@ -59,7 +86,8 @@ Access tiers: `full` (extracted text), `abstract` (partial text or API abstract)
   run itself fetched the model2vec model into `experimental/.models` (ignored by git), and the rerun has no error.
 
 ## Not done
-- Passage-level index (FTS5 is per document). No browser rendering: the bookmarklet is run by the owner in Firefox.
+- Passage-level index (FTS5 is per document). No page rendering for text extraction (the extension reads result
+  lists only).
 - Capacity measurement, rehearsal, configuration freeze, 80-report experiment. **Ask the owner before the rehearsal
   and the 80 reports.** The GPT half (40 reports) depends on ChatGPT limits: decide before freezing.
 - Older work: E7 paused at 410/600 (configuration frozen), E8 clean run not started (needs a context that never saw
