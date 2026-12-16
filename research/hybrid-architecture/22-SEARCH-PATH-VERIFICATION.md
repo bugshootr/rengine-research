@@ -99,8 +99,9 @@ Real figures come from R0 receipts. The decision metric is quality at equal caps
 - Single model family per run; GPT-versus-Claude interaction is not tested here.
 - Stage 0 depends on R0 journals that do not exist yet. Nothing in this document is evidence about REngine performance.
 
-## 10. Needs vy
-1. Approve or edit the proposed thresholds, stage gates and the 12/6+6 stage 2 size before any freeze.
-2. Say whether arm C is wanted if B wins.
-3. Confirm the evaluator isolation route (who holds gold and writes `final_status`). Without genuine separation, only dry runs are possible.
-No run starts without an explicit go.
+## 10. Provisional defaults and approvals
+vy replied "continue" on 2026-12-16 without answering the open questions, so the following are **provisional defaults**, not approvals. Nothing is frozen or run until vy approves the run config.
+1. Thresholds, stage gates and stage 2 size (12 pairs, 6 sensitive and 6 neutral) as written in section 8.
+2. Arm C (ledger only) is a follow-up, run only if B wins stage 2.
+3. Gold custody as for E8: a separate clean session that never sees researcher logs or ledgers holds the gold and writes the post-verdict labels (`final_status`, strata). Researcher sessions never see the rubric or gold.
+Stage 0 tooling: `experiments/search-path-verification/stage0_gate.py` applies the gate (at least 4 annotated R0 arm A runs, at least 2 with avoidable wrong-path actions of 10% or more of total actions) to run directories holding `premises.jsonl` and `actions.jsonl` in the format of `spv.py`. It cannot run until R0 journals exist.

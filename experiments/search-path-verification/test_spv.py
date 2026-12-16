@@ -263,3 +263,25 @@ class PairedTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Stage0Tests(unittest.TestCase):
+    def _metrics(self, avoidable, total=20):
+        return {"run": "r", "avoidable_fraction": avoidable / total}
+
+    def test_gate_decisions(self):
+        import stage0_gate as g
+        mk = lambda fr: [{"run": f"r{i}", "avoidable_fraction": f, "total_actions": 20, "wrong_path_actions_total": 0,
+                          "wrong_path_actions_avoidable": 0, "missed": [], "false_triggers": []} for i, f in enumerate(fr)]
+        self.assertEqual(g.gate(mk([.2, .2, 0]))["decision"], "not_enough_runs")
+        self.assertEqual(g.gate(mk([.2, .1, 0, 0]))["decision"], "go_stage1")
+        self.assertEqual(g.gate(mk([.2, .05, 0, 0]))["decision"], "shelve")
+
+    def test_run_metrics_from_files(self):
+        import json, tempfile, pathlib, stage0_gate as g
+        d = pathlib.Path(tempfile.mkdtemp())
+        (d / "premises.jsonl").write_text(json.dumps(prem(final="refuted")) + "\n")
+        (d / "actions.jsonl").write_text("\n".join(json.dumps(act(i)) for i in range(1, 11)) + "\n")
+        m = g.run_metrics(d, 40)
+        self.assertEqual(m["total_actions"], 10)
+        self.assertEqual(m["wrong_path_actions_avoidable"], 7)  # first S3 fires after seq 3
