@@ -74,7 +74,10 @@ def normalize_url(url: str) -> str | None:
     if p.scheme not in ("http", "https") or not p.netloc:
         return None
     host = base_domain(p.netloc)
-    port = p.port if p.port and p.port not in (80, 443) else None
+    try:                        # link stricat din textul unei pagini, ex. localhost:11434`.
+        port = p.port if p.port and p.port not in (80, 443) else None
+    except ValueError:
+        return None
     if port:
         host = f"{host}:{port}"
     query = urlencode(sorted((k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
