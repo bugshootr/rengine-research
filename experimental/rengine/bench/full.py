@@ -89,6 +89,12 @@ def weighted_usage(u: dict) -> int:
     return int(u["input_tokens"] - 0.9 * u.get("cached_input_tokens", 0) + u["output_tokens"])
 
 
+OPERATORS = ('Mix broad keyword queries (for recall) with operator queries (for precision), in the form each '
+             'provider accepts. Google and SearXNG: "exact phrase", site:edu or site:<host>, filetype:pdf, '
+             '-excluded, OR, intitle:. Google Scholar style: "exact phrase", author:name, intitle:. GitHub: '
+             'in:readme, language:, stars:>N. Academic APIs (OpenAlex, Crossref, Semantic Scholar, arXiv): '
+             'quoted phrases only; no site: or filetype:. If an operator query returns little, drop operators.')
+
 def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: int = 14) -> tuple:
     """Implicit-requirements pass, then the search-as-code loop. Returns (session, summary dict)."""
     from ..director.sac.loop import run_loop
@@ -102,7 +108,7 @@ def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: 
              "Use every usable provider where it fits, including academic APIs and GitHub. Google runs in a real "
              "browser: sdk.collect('google', query, pages) queues it (1 to 5 pages, 20 s each) and "
              "sdk.collected() returns the rows later. Call sdk.keep(url, reason) on every source worth reading "
-             "in full.")
+             "in full.\n\n" + OPERATORS)
     session = SacSession(primitives, {"max_total_wall_seconds": seconds, "max_programs": max_turns},
                          workspace=work / "workspace", log_path=work / "sac.jsonl")
     loop = run_loop(llm, session, task, max_turns=max_turns, token_budget=DIRECTOR_CAP)
@@ -169,9 +175,29 @@ def write_corpus(folder: Path, docs: dict) -> dict:
     return counts
 
 
+def add_to_corpus(folder: Path, docs: dict) -> int:
+    """Documents not yet in the corpus (exports saved after collection): appended, nothing renumbered."""
+    index = (folder / "index.md").read_text("utf-8")
+    n = max((int(p.stem) for p in folder.glob("[0-9]*.md")), default=0)
+    lines = []
+    for d in docs.values():
+        if f"| {d['url']}\n" in index or f"| {d['url']} |" in index:
+            continue
+        title = " ".join(d["title"].split())[:150]
+        if d["tier"] == "snippet":
+            lines.append(f"- (snippet only) {title} | {d['url']} | {' '.join(d['body'].split())[:300]}")
+            continue
+        n += 1
+        (folder / f"{n:03d}.md").write_text(f"{title}\n{d['url']}\n({d['tier']})\n\n{d['body'][:DOC_CHARS]}", "utf-8")
+        lines.append(f"- {n:03d}.md ({d['tier']}) {title} | {d['url']}")
+    if lines:
+        (folder / "index.md").write_text(index + "\n".join(lines) + "\n", "utf-8")
+    return len(lines)
+
+
 def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, documents, bridge_rows=list,
             imported=(list, list), model: str = "sonnet", deadline: float = 3600,
-            max_tokens: int = 1_000_000) -> str:
+            max_tokens: int = 1_000_000, collect_only: bool = False) -> str:
     """`llm(prompt) -> Response` and `usage()` for the director; `documents(results) -> corpus docs`."""
     start = time.monotonic()
     left = lambda: deadline - (time.monotonic() - start)
@@ -190,8 +216,15 @@ def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, 
         info.update(director_tokens=spent, leads=len(found), imported=len(mine) + len(threads), documents=counts,
                     collection_seconds=round(time.monotonic() - start))
         (work / "collection.json").write_text(json.dumps(info, indent=1, ensure_ascii=False), "utf-8")
+    if collect_only:
+        return ""
     common = dict(exe=exe, model=model, cwd=corpus)
     if not (corpus / "notes.md").exists():
+        mine, threads = imported[0](), imported[1]()
+        late = {d["id"]: d for d in documents(mine)} if mine else {}
+        late.update({d["id"]: d for d in threads})
+        if late:
+            (work / "late-imports.json").write_text(json.dumps({"added": add_to_corpus(corpus, late)}), "utf-8")
         notes = claude_only.produce(prompt, work / "research", tools=CORPUS_TOOLS, intro=RESEARCH,
                                     wrap_up=NOTES_NOW, max_tokens=max_tokens - spent - SYNTH_RESERVE,
                                     deadline=left() * 0.65, write_reserve=100_000, **common)
@@ -243,6 +276,8 @@ def main(argv=None) -> int:
     ap.add_argument("--imports-dir", default=str(Path.home() / "Downloads"))
     ap.add_argument("--since", type=float, help="include exports saved after this Unix time")
     ap.add_argument("--corpus-from", help="corpus-only arm: the work dir of a finished full run")
+    ap.add_argument("--collect-only", action="store_true",
+                    help="director and collection only; a later run with the same --work-dir reads and writes")
     ap.add_argument("--no-browser", action="store_true", help="skip Google in Firefox")
     ap.add_argument("--dry-run", action="store_true", help="no network, no tokens")
     a = ap.parse_args(argv)
@@ -290,17 +325,19 @@ def main(argv=None) -> int:
             documents=lambda results: collector.documents(results, "web", fetch=True),
             bridge_rows=lambda: list(bridge.rows.values()) if bridge else [],
             imported=(lambda: mine[0], lambda: mine[1]), model=a.model, deadline=a.deadline,
-            max_tokens=a.max_tokens)
+            max_tokens=a.max_tokens, collect_only=a.collect_only)
     finally:
         if stop:
             stop.set()
-        (work / "components.json").write_text(json.dumps(
+        parts = work / ("components-read.json" if (work / "components.json").exists() else "components.json")
+        parts.write_text(json.dumps(
             {"browser_connected": bool(bridge and bridge.connected), "google_pages": len(bridge.pages) if bridge else 0,
              "google_blocked": bridge.blocked if bridge else [], "google_rows": len(bridge.rows) if bridge else 0,
              "imports": mine[2]}, indent=1), "utf-8")
         collector.close()
     print(f"work: {work}")
-    Path(a.out_file).write_text(report, encoding="utf-8")
+    if not a.collect_only:
+        Path(a.out_file).write_text(report, encoding="utf-8")
     return 0
 
 
