@@ -99,3 +99,10 @@ never at the same time (SearXNG also queries Google from the same address).
   and the 80 reports.** The GPT half (40 reports) depends on ChatGPT limits: decide before freezing.
 - Older work: E7 paused at 410/600 (configuration frozen), E8 clean run not started (needs a context that never saw
   the gold list), E10 paused. None is resumed without the owner.
+
+## Google Scholar is manual (2026-12-16)
+
+Automated Scholar hit a verification check on its first page twice. Do not run it automatically and do not disguise
+automated searches to get past the check. For each research run, give the owner a short list of Scholar queries with
+a page count each, under "Needs you". Exports saved to Downloads after `new` are imported by the next `resume` or
+`search`, once. Google automation: 100 pages at 20 s a page ran without a CAPTCHA.

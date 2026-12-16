@@ -177,18 +177,21 @@ class BrowseCommandTests(CliTests):
         self.assertIn("EROARE", self.run_cli("browse", "r1", "--site", "scholar", "--query", "a",
                                              ok=False))
 
-    def test_new_downloads_are_imported_once(self):
-        self.new("r1", 2, "academic=2")
+    def test_exports_saved_after_the_run_started_import_themselves_once(self):
         folder = self.dir / "Downloads"
         folder.mkdir()
-        (folder / "scholar-results-2026.csv").write_text(
-            "title,url,pdf_url,info,first_seen,origins\r\nT,https://example.org/p,,x,,[]\r\n", "utf-8")
-        (folder / "bank-results-1.csv").write_text("url\r\nhttps://example.org/no\r\n", "utf-8")
+        head = "title,url,pdf_url,info,first_seen,origins\r\n"
         with patch.dict(os.environ, {"RENGINE_DOWNLOADS": str(folder)}):
-            self.assertIn("CSV NOI IN DOWNLOADS: 1", self.run_cli("resume", "r1"))
-            first = self.run_cli("import", "r1", "--downloads", "--no-fetch")
-            self.assertIn("scholar-results-2026.csv", first)
-            self.assertIn("niciun CSV nou", self.run_cli("import", "r1", "--downloads"))
+            (folder / "scholar-results-old.csv").write_text(head + "O,https://example.org/o,,x,,[]\r\n", "utf-8")
+            self.new("r1", 2, "academic=2")
+            (folder / "scholar-results-new.csv").write_text(head + "T,https://example.org/p,,x,,[]\r\n", "utf-8")
+            (folder / "bank-results-1.csv").write_text("url\r\nhttps://example.org/no\r\n", "utf-8")
+            with patch("rengine.claude_director.cli.csv_batches", return_value=[]) as read:
+                out = self.run_cli("resume", "r1")
+                self.assertIn("importate din Downloads: scholar-results-new.csv", out)
+                self.assertNotIn("scholar-results-old.csv", out.split("importate din Downloads:")[1].split("\n")[0])
+                self.run_cli("resume", "r1")
+                self.assertEqual(read.call_count, 1)
 
 
 # testele mostenite din CliTests ruleaza deja in test_cd_cli
