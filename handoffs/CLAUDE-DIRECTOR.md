@@ -106,3 +106,10 @@ Automated Scholar hit a verification check on its first page twice. Do not run i
 automated searches to get past the check. For each research run, give the owner a short list of Scholar queries with
 a page count each, under "Needs you". Exports saved to Downloads after `new` are imported by the next `resume` or
 `search`, once. Google automation: 100 pages at 20 s a page ran without a CAPTCHA.
+
+## Evaluation rule (owner, 2026-12-16)
+
+Adopt or reject a change only on the DRACO and ResearchRubrics methodologies, with their own tasks, rubrics and judge
+setup, followed as published. Recall, tokens, time, blocks and CAPTCHAs are diagnostics, not decision criteria. The
+first full run (local LLM inference, not a benchmark task) measures cost and pipeline health only. R0 uses benchmark
+tasks. Both benchmarks use LLM judges, so grading tokens belong in the budget.
