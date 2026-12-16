@@ -67,7 +67,7 @@ def corpus_only(prompt: str, source: Path, work: Path, *, exe: list[str], model:
                 deadline: float = 3600, max_tokens: int = 1_000_000) -> str:
     """Third arm: the same collected documents as a full run, and nothing else from it (no notes, no report)."""
     corpus = work / "corpus"
-    corpus.mkdir(parents=True, exist_ok=False)
+    corpus.mkdir(parents=True, exist_ok=True)
     for p in sorted((source / "corpus").glob("*.md")):
         if p.name == "index.md" or re.fullmatch(r"\d+\.md", p.name):
             (corpus / p.name).write_bytes(p.read_bytes())
@@ -98,6 +98,9 @@ def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: 
     session = SacSession(primitives, {"max_total_wall_seconds": seconds, "max_programs": max_turns},
                          workspace=work / "workspace", log_path=work / "sac.jsonl")
     loop = run_loop(llm, session, task, max_turns=max_turns, token_budget=DIRECTOR_CAP)
+    for failure in (scoped.error if scoped.status != "ok" else "", loop.summary if loop.status == "llm_error" else ""):
+        if re.search(r"limit|429|overloaded", failure, re.I) or (failure and loop.status == "llm_error"):
+            raise RuntimeError(f"director model call failed: {failure}")   # never go on with less collection
     return session, {"scoping": scoped.record(), "loop_status": loop.status, "turns": loop.turns,
                      "programs": loop.programs, "director_summary": loop.summary}
 
@@ -165,22 +168,26 @@ def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, 
     start = time.monotonic()
     left = lambda: deadline - (time.monotonic() - start)
     work.mkdir(parents=True, exist_ok=True)
-    session, info = direct(prompt, work, llm, primitives, deadline * 0.35)
-    found = leads(session, bridge_rows())
-    mine, threads = imported[0](), imported[1]()
-    docs = {d["id"]: d for d in documents(mine + found[:max(0, MAX_DOCS - len(mine))])}
-    docs.update({d["id"]: d for d in threads})
     corpus = work / "corpus"
-    counts = write_corpus(corpus, docs)
-    spent = weighted_usage(usage())
-    info.update(director_tokens=spent, leads=len(found), imported=len(mine) + len(threads), documents=counts,
-                collection_seconds=round(time.monotonic() - start))
-    (work / "collection.json").write_text(json.dumps(info, indent=1, ensure_ascii=False), "utf-8")
+    if (work / "collection.json").exists():         # a retry after a stopped run: collection is kept
+        spent = json.loads((work / "collection.json").read_text("utf-8"))["director_tokens"]
+    else:
+        session, info = direct(prompt, work, llm, primitives, deadline * 0.35)
+        found = leads(session, bridge_rows())
+        mine, threads = imported[0](), imported[1]()
+        docs = {d["id"]: d for d in documents(mine + found[:max(0, MAX_DOCS - len(mine))])}
+        docs.update({d["id"]: d for d in threads})
+        counts = write_corpus(corpus, docs)
+        spent = weighted_usage(usage())
+        info.update(director_tokens=spent, leads=len(found), imported=len(mine) + len(threads), documents=counts,
+                    collection_seconds=round(time.monotonic() - start))
+        (work / "collection.json").write_text(json.dumps(info, indent=1, ensure_ascii=False), "utf-8")
     common = dict(exe=exe, model=model, cwd=corpus)
-    notes = claude_only.produce(prompt, work / "research", tools=CORPUS_TOOLS, intro=RESEARCH, wrap_up=NOTES_NOW,
-                                max_tokens=max_tokens - spent - SYNTH_RESERVE, deadline=left() * 0.65,
-                                write_reserve=100_000, **common)
-    (corpus / "notes.md").write_text(notes, "utf-8")
+    if not (corpus / "notes.md").exists():
+        notes = claude_only.produce(prompt, work / "research", tools=CORPUS_TOOLS, intro=RESEARCH,
+                                    wrap_up=NOTES_NOW, max_tokens=max_tokens - spent - SYNTH_RESERVE,
+                                    deadline=left() * 0.65, write_reserve=100_000, **common)
+        (corpus / "notes.md").write_text(notes, "utf-8")
     used = json.loads((work / "research" / "usage.json").read_text("utf-8"))["tokens"]
     return claude_only.produce(prompt, work / "synthesis", tools=WRITE_TOOLS, intro=SYNTH,
                                max_tokens=max(200_000, max_tokens - spent - used), deadline=max(300.0, left()),
