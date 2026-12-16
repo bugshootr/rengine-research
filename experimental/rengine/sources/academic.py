@@ -2,8 +2,10 @@
 Crossref). Numarul de citari ramane doar in payload: nu intra in scorul de calitate."""
 from __future__ import annotations
 
+import contextlib
 import dataclasses
 import re
+import time
 import xml.etree.ElementTree as ET
 
 from .. import credentials, ratelimit
@@ -27,6 +29,9 @@ class _Academic(Source):
         self.ttl = float(s.get("academic_cache_days", 14)) * 86400
         self.guard = bool(s.get("api_budget_guard", False))       # nu cere cand bugetul zilnic e 0
         self.reserve = float(s.get("api_budget_reserve", 0.0))
+        self.stale_ok = bool(s.get("academic_stale_on_rate_limit", True))   # cache expirat > nimic
+        self.use_limiter = bool(s.get("provider_limiter", True))
+        self._limiter = None
         self.last_failure: SearchOutcome | None = None
 
     @property
@@ -36,17 +41,43 @@ class _Academic(Source):
     def _headers(self) -> dict | None:
         return None
 
+    def _slot(self, interval: float):
+        """Ritmul minim si o singura cerere in zbor, comune tuturor proceselor (arXiv: o cerere
+        la 3 s, o conexiune). Nu face nimic daca `provider_limiter = false`."""
+        if not self.use_limiter:
+            return contextlib.nullcontext()
+        if self._limiter is None:
+            self._limiter = ratelimit.ProviderLimiter(
+                {"sources": self.cfg}, clock=getattr(self.http, "clock", time.time),
+                sleep=getattr(self.http, "sleep", time.sleep))
+        return self._limiter.slot(self.name, interval)
+
     def _get_json(self, url: str, params: dict, interval: float, op: str = "search"):
-        data, f = self.http.get_json(url, params=params, interval=interval,
-                                     headers=self._headers(), retry_rate_limited=False)
+        with self._slot(interval):
+            data, f = self.http.get_json(url, params=params, interval=interval,
+                                         headers=self._headers(), retry_rate_limited=False)
         self.state.record(self.name, "live", f.status, f.headers, op)
         return data, f
 
     def _get(self, url: str, params: dict, interval: float, op: str = "search"):
-        f = self.http.get(url, params=params, interval=interval, headers=self._headers(),
-                          retry_rate_limited=False)
+        with self._slot(interval):
+            f = self.http.get(url, params=params, interval=interval, headers=self._headers(),
+                              retry_rate_limited=False)
         self.state.record(self.name, "live", f.status, f.headers, op)
         return f
+
+    def _stale(self, key: str, out: SearchOutcome) -> SearchOutcome:
+        """Furnizor limitat sau cu buget epuizat: un raspuns vechi din cache e mai bun decat
+        nimic. `error`/`kind` raman pe rezultat, ca motorul sa porneasca totusi pauza."""
+        if not (self.cache_on and self.stale_ok and out.kind == ratelimit.RATE_LIMITED):
+            return out
+        hit = self.state.cache_get(key, None)
+        if hit is None:
+            return out
+        self.state.record(self.name, "cache")
+        out.results = [RawResult(**r) for r in hit["results"]]
+        out.cached = True
+        return out
 
     def cost(self, op: str) -> float:
         """Creditele pe care le costa o cerere de felul `op` (0 = furnizor fara credite)."""
@@ -70,9 +101,11 @@ class _Academic(Source):
                 return SearchOutcome(results=[RawResult(**r) for r in hit["results"]], cached=True)
         wait = self._guard()
         if wait:
-            return SearchOutcome(error="daily_budget_exhausted", kind=ratelimit.RATE_LIMITED,
-                                 retry_after=wait)
+            return self._stale(key, SearchOutcome(error="daily_budget_exhausted",
+                                                  kind=ratelimit.RATE_LIMITED, retry_after=wait))
         out = self._search(query, page)
+        if out.error:
+            return self._stale(key, out)
         if self.cache_on and not out.error:
             self.state.cache_put(key, self.name, {"results": [dataclasses.asdict(r)
                                                               for r in out.results]})
@@ -155,15 +188,15 @@ class OpenAlex(_Academic):
         """Snowballing: transforma ID-uri OpenAlex (W...) in rezultate."""
         out, self.last_failure = [], None
         ids = [i.rsplit("/", 1)[-1] for i in ids if i]
-        for k in range(0, len(ids), 50):
+        for k in range(0, len(ids), 100):   # filtrul OR accepta pana la 100 de valori
             wait = self._guard("list")
             if wait:
                 self.last_failure = SearchOutcome(error="daily_budget_exhausted",
                                                   kind=ratelimit.RATE_LIMITED, retry_after=wait)
                 break
-            chunk = ids[k:k + 50]
+            chunk = ids[k:k + 100]
             data, f = self._get_json(f"{self.base}/works", {
-                "filter": "openalex_id:" + "|".join(chunk), "per-page": 50,
+                "filter": "openalex_id:" + "|".join(chunk), "per-page": 100,
                 "select": self.FIELDS}, self.delay, op="list")
             if data is None:
                 self.last_failure = failure_outcome(f)
@@ -176,6 +209,55 @@ class OpenAlex(_Academic):
 class Arxiv(_Academic):
     name = "arxiv"
     NS = {"a": "http://www.w3.org/2005/Atom"}
+
+    ID_RE = re.compile(r"(?:arxiv\.org/(?:abs|pdf)/|arxiv[:.]|^)((?:[a-z\-]+(?:\.[a-z]{2})?/\d{7})"
+                       r"|\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$", re.I)
+
+    def _entries(self, root, out: SearchOutcome) -> None:
+        for i, e in enumerate(root.findall("a:entry", self.NS), 1):
+            url = (e.findtext("a:id", "", self.NS) or "").strip()
+            if not url or "/api/errors" in url:       # id_list invalid: arXiv intoarce o intrare-eroare
+                continue
+            pdf = next((l.get("href") for l in e.findall("a:link", self.NS)
+                        if l.get("title") == "pdf"), "")
+            out.results.append(RawResult(
+                url=url, title=" ".join((e.findtext("a:title", "", self.NS) or "").split()),
+                snippet=" ".join((e.findtext("a:summary", "", self.NS) or "").split())[:1500],
+                published=e.findtext("a:published", "", self.NS) or "",
+                author=", ".join(a.findtext("a:name", "", self.NS)
+                                 for a in e.findall("a:author", self.NS)[:6]),
+                rank=i, engines=["arxiv"], source_type="academic",
+                payload={"arxiv_id": url, "oa_url": pdf}))
+
+    def resolve(self, ids: list[str]) -> list[RawResult]:
+        """Mai multe lucrari intr-o singura cerere (`id_list`), nu cate una. Accepta id-uri
+        arXiv goale (2101.00001, cs/0101001), `arXiv:ID` sau URL-uri arxiv.org/abs/..;
+        pana la 100 pe cerere."""
+        out, self.last_failure = SearchOutcome(), None
+        clean: list[str] = []
+        for i in ids:
+            m = self.ID_RE.search((i or "").strip())
+            if m and m.group(1) not in clean:
+                clean.append(m.group(1))
+        for k in range(0, len(clean), 100):
+            wait = self._guard()
+            if wait:
+                self.last_failure = SearchOutcome(error="daily_budget_exhausted",
+                                                  kind=ratelimit.RATE_LIMITED, retry_after=wait)
+                break
+            chunk = clean[k:k + 100]
+            f = self._get(self.cfg.get("arxiv_url", "https://export.arxiv.org/api/query"),
+                          {"id_list": ",".join(chunk), "max_results": len(chunk)},
+                          max(self.delay, 3.0), op="list")
+            if not f.ok:
+                self.last_failure = failure_outcome(f)
+                break
+            try:
+                self._entries(ET.fromstring(f.content), out)
+            except ET.ParseError:
+                self.last_failure = SearchOutcome(error="bad_xml")
+                break
+        return out.results
 
     def _search(self, query: str, page: int = 1) -> SearchOutcome:
         # arXiv cere toti termenii (AND): prea multi => zero rezultate; pastram primii 4
@@ -193,20 +275,7 @@ class Arxiv(_Academic):
         except ET.ParseError:
             return SearchOutcome(error="bad_xml")
         out = SearchOutcome()
-        for i, e in enumerate(root.findall("a:entry", self.NS), 1):
-            url = (e.findtext("a:id", "", self.NS) or "").strip()
-            if not url:
-                continue
-            pdf = next((l.get("href") for l in e.findall("a:link", self.NS)
-                        if l.get("title") == "pdf"), "")
-            out.results.append(RawResult(
-                url=url, title=" ".join((e.findtext("a:title", "", self.NS) or "").split()),
-                snippet=" ".join((e.findtext("a:summary", "", self.NS) or "").split())[:1500],
-                published=e.findtext("a:published", "", self.NS) or "",
-                author=", ".join(a.findtext("a:name", "", self.NS)
-                                 for a in e.findall("a:author", self.NS)[:6]),
-                rank=i, engines=["arxiv"], source_type="academic",
-                payload={"arxiv_id": url, "oa_url": pdf}))
+        self._entries(root, out)
         return out
 
 

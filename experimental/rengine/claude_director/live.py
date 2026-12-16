@@ -96,6 +96,9 @@ class Collector:
             "agentreach_channels": ["youtube", "github"],   # Reddit intra prin Reddrix
             "academic": list(ACADEMIC_PROVIDERS),
             "academic_per_query": max(1, min(100, max_results)),
+            # cache persistent (cereri identice nu se mai trimit), pauza pana la resetul bugetului
+            # zilnic, aceeasi lucrare arXiv/DOI o singura data; nu reduc acoperirea
+            "academic_cache": True, "api_budget_guard": True, "canonical_arxiv": True,
             "agentreach_limit": max(1, min(50, max_results))}})
         cfg = config.deep_merge(cfg, overrides or {})
         self.cfg = cfg
