@@ -347,6 +347,7 @@ def main(argv=None) -> int:
     bridge = stop = None
     if not a.no_browser:
         bridge = browser.Bridge([], work / "google.csv", collector.cooldowns, delay=20)
+        bridge.filtered_limit = 3      # the person's filter may stop one query; it is skipped, never retried
         stop = threading.Event()
         serve(bridge, 8766, stop)
     primitives = EnginePrimitives(
@@ -367,7 +368,8 @@ def main(argv=None) -> int:
         parts = work / ("components-read.json" if (work / "components.json").exists() else "components.json")
         parts.write_text(json.dumps(
             {"browser_connected": bool(bridge and bridge.connected), "google_pages": len(bridge.pages) if bridge else 0,
-             "google_blocked": bridge.blocked if bridge else [], "google_rows": len(bridge.rows) if bridge else 0,
+             "google_blocked": bridge.blocked if bridge else [],
+             "google_filtered_queries": [p["query"] for p in bridge.pages if p["filtered"]] if bridge else [], "google_rows": len(bridge.rows) if bridge else 0,
              "imports": mine[2]}, indent=1), "utf-8")
         collector.close()
     print(f"work: {work}")
