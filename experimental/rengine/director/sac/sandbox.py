@@ -179,6 +179,13 @@ def popen_kwargs(os_name: str) -> dict:
     return {"start_new_session": True}
 
 
+def worker_python(os_name: str) -> str:
+    """On Windows a venv's python.exe only launches the base interpreter as a second process,
+    which the one-process Job Object refuses. The worker is stdlib-only, so start the base."""
+    base = getattr(sys, "_base_executable", None) if os_name == "nt" else None
+    return base or sys.executable
+
+
 def child_env(os_name: str) -> dict:
     env = {"PYTHONHASHSEED": "0", "PYTHONIOENCODING": "utf-8", "PYTHONDONTWRITEBYTECODE": "1"}
     if os_name == "nt":
@@ -271,7 +278,7 @@ class Sandbox:
         self.ws = Workspace(workspace or Path(tempfile.mkdtemp(prefix="sac-ws-")), self.limits)
         self.log = RL.LogWriter(log_path)
         self.cursor = RL.ReplayCursor(replay_records) if replay_records is not None else None
-        self.python = python or sys.executable
+        self.python = python or worker_python(os.name)
         self.cache: dict[tuple, dict] = {}
         self.results: list[ProgramResult] = []
         self.direct_result_chars = 0
