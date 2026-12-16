@@ -1,5 +1,5 @@
 # R0 evaluation harness: DRACO and ResearchRubrics
-2026-12-16. Status: harness built and unit-tested offline. Nothing graded, no tokens spent, no dataset downloaded (Hugging Face is blocked from the cloud container). Decision rule (vy, 2026-12-16): adopt/reject only on the chosen benchmarks' own methodology; internal metrics are diagnostics.
+2026-12-16. Status: harness built and unit-tested offline. Nothing graded, no tokens spent, datasets not committed to the repo (downloaded only to check the loader). Decision rule (vy, 2026-12-16): adopt/reject only on the chosen benchmarks' own methodology; internal metrics are diagnostics.
 
 Code: `experimental/rengine/bench/` (run as `python -m rengine.bench`). Tests: `experimental/tests/test_bench.py` (22, offline, fake judge). Prompts copied verbatim to `experimental/rengine/bench/prompts/` with their MIT licenses.
 
@@ -15,7 +15,7 @@ Code: `experimental/rengine/bench/` (run as `python -m rengine.bench`). Tests: `
 
 Published reference points (Gemini-3-Pro judge, DRACO Table 8): Perplexity DR (Opus 4.6) 70.5, Opus 4.6 59.8, Gemini DR 59.0, OpenAI DR o3 52.1. ResearchRubrics Table 5 (binary): Gemini DR 0.615, OpenAI DR 0.597, Perplexity DR 0.487.
 
-Not verified from the cloud: exact DRACO dataset JSON key names inside `answer` (loader accepts several spellings and `verify_counts` checks the published totals), and whether DRACO paper Appendix C.5 judge prompt equals the rubric-library per-criterion prompt. The paper says grading uses the open-source protocol of that repo, so the harness uses it. Check on the PC (section 6).
+Dataset schema verified against the real files (downloaded 2026-12-16 after huggingface.co was allowed for the cloud environment): DRACO loads 100 tasks, 3,934 criteria, 415 negative, 4 axes (`Factual Accuracy`, `Breadth and Depth of Analysis`, `Presentation Quality`, `Citation Quality`); ResearchRubrics loads 101 tasks, 2,593 criteria, 7 axes (Explicit Criteria, Implicit Criteria, Synthesis of Information, Instruction Following, Communication Quality, References & Citation Quality, Miscellaneous). `verify_counts` reports no warnings for either. Still not verified: whether DRACO paper Appendix C.5 judge prompt equals the rubric-library per-criterion prompt. The paper says grading uses the open-source protocol of that repo, so the harness uses it. Check on the PC (section 6).
 
 ## 2. What the harness implements
 - `loaders.py`: `load_draco`, `load_researchrubrics`, `verify_counts`, `select` (deterministic, domain-balanced, seeded).
@@ -60,6 +60,6 @@ python -m rengine.bench score    --benchmark draco --data ... --n 3 --seed 7 --o
 The engine side needs a wrapper command that runs the director on `{prompt_file}` and writes the final markdown report to `{out_file}` (the current engine exports evidence and synthesis, not a single benchmark-style report; the writer step is the integration work for the PC thread). Use the same wrapper contract for Claude-only and hybrid arms.
 
 ## 6. Needs you
-1. Fetch the two datasets on the PC (Hugging Face is blocked from the cloud container): `perplexity-ai/draco` file `test.jsonl` and `ScaleAI/researchrubrics` file `processed_data.jsonl`, into `C:\Users\DailyUser\Claude\RE\data\bench\`. Then run `inspect` for both; it prints count warnings if the schema or totals differ, and I fix the loader. Alternatively allow `huggingface.co` for the cloud environment.
+1. Fetch the two datasets on the PC (the cloud copy is not persisted): `perplexity-ai/draco` file `test.jsonl` and `ScaleAI/researchrubrics` file `processed_data.jsonl`, into `C:\Users\DailyUser\Claude\RE\data\bench\`, then run `inspect` for both (expect no warnings). The PC thread can do this; no action from you unless it is blocked.
 2. Approve the R0 grading mode and budget (section 4) and the judge (Claude CLI, optionally GPT as second judge) before any `--confirm-spend` run.
 3. Open item for me or the PC thread: verify DRACO Appendix C.5 text against the harness prompt from the arXiv PDF.
