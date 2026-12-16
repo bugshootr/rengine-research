@@ -1,0 +1,6 @@
+# R0 benchmark runs: like default, but never fetch the site that publishes the tasks and rubrics.
+extends = "default"
+
+[network]
+no_fetch_domains = ["reddit.com", "x.com", "twitter.com", "facebook.com", "instagram.com",
+                    "linkedin.com", "tiktok.com", "pinterest.com", "huggingface.co"]

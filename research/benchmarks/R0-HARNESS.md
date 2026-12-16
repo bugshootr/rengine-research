@@ -65,6 +65,8 @@ The engine arm's wrapper is `rengine/bench/producer.py` (run `produce` with `--c
 
 It plans the search from the prompt, collects with the engine, screens and reviews with `llm-run`, and writes one report from the quote-checked claims. Limit per task: `--max-tokens` (default 1,000,000). `--dry-run` uses no network and no tokens. Tested offline only; no live run yet. Use the same contract for Claude-only and hybrid arms.
 
+Owner decision, 2026-12-16: the R0 baseline is plain Claude research with no REngine (`python -m rengine.bench.claude_only`, same arguments; tools are WebSearch and WebFetch only; same model, deadline and token limit). It is compared with the full intended architecture (director-led collection, Claude's own research, and the corpus). The engine-only producer above is a diagnostic, not an R0 arm. The full-architecture producer is not built yet. Neither producer has run live.
+
 ## 6. Needs you
 1. Fetch the two datasets on the PC (the cloud copy is not persisted): `perplexity-ai/draco` file `test.jsonl` and `ScaleAI/researchrubrics` file `processed_data.jsonl`, into `C:\Users\DailyUser\Claude\RE\data\bench\`, then run `inspect` for both (expect no warnings). The PC thread can do this; no action from you unless it is blocked.
 2. Approve the R0 grading mode and budget (section 4) and the judge (Claude CLI, optionally GPT as second judge) before any `--confirm-spend` run.
