@@ -198,7 +198,7 @@ def grade_task(task: Task, report: str, protocol: str, backend: JudgeBackend, re
     for key, system, user in build_prompts(protocol, task, report):
         ck = sha(f"{protocol}|{task.benchmark}|{task.task_id}|{rsha}|{key}|{repeat}|{backend.name}")
         f = cache_dir / f"{ck}.json"
-        text = None
+        text, u = None, {}
         if f.exists():
             text = json.loads(f.read_text(encoding="utf-8"))["text"]
             res.usage["cached"] += 1
@@ -217,7 +217,8 @@ def grade_task(task: Task, report: str, protocol: str, backend: JudgeBackend, re
                     parsed = [parse_percriterion(key, text)]
                 else:
                     parsed = [parse_rr(key, text)]
-                f.write_text(json.dumps({"text": text}), encoding="utf-8")
+                if not f.exists():
+                    f.write_text(json.dumps({"text": text, "usage": u}), encoding="utf-8")
                 break
             except (ValueError, KeyError, TypeError, IndexError):
                 text = None            # unparseable: ask again (never cached)
