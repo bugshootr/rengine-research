@@ -93,7 +93,7 @@ class Collector:
         cfg = config.load_profile(profile)
         cfg = config.deep_merge(cfg, {"sources": {
             "enabled": ["searxng", "academic", "agentreach"],
-            "agentreach_channels": ["youtube", "github"],   # Reddit intra prin Reddrix
+            "agentreach_channels": ["youtube", "github", "reddit"],   # Reddit: cautarea publica Agent Reach si Reddrix
             "academic": list(ACADEMIC_PROVIDERS),
             "academic_per_query": max(1, min(100, max_results)),
             # cache persistent (cereri identice nu se mai trimit), pauza pana la resetul bugetului
