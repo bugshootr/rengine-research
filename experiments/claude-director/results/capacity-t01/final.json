@@ -1,0 +1,20 @@
+{
+  "stop": "time cap",
+  "providers": [
+    "searxng",
+    "openalex",
+    "arxiv",
+    "crossref"
+  ],
+  "max_per_search": 20,
+  "elapsed_s": 3604,
+  "searches": 153,
+  "sources": 2022,
+  "full_words": 7046501,
+  "provider_errors": 40,
+  "full": 1273,
+  "abstract": 255,
+  "snippet": 494,
+  "web": 750,
+  "academic": 1272
+}
