@@ -57,7 +57,13 @@ python -m rengine.bench grade    --benchmark draco --data ... --n 3 --seed 7 --o
 ... same plus --confirm-spend after vy approves the budget
 python -m rengine.bench score    --benchmark draco --data ... --n 3 --seed 7 --out runs\r0 --arm engine
 ```
-The engine side needs a wrapper command that runs the director on `{prompt_file}` and writes the final markdown report to `{out_file}` (the current engine exports evidence and synthesis, not a single benchmark-style report; the writer step is the integration work for the PC thread). Use the same wrapper contract for Claude-only and hybrid arms.
+The engine arm's wrapper is `rengine/bench/producer.py` (run `produce` with `--cwd experimental`):
+
+```
+--cmd "python -m rengine.bench.producer --prompt-file {prompt_file} --out-file {out_file} --task-id {task_id} --deadline {deadline_s}"
+```
+
+It plans the search from the prompt, collects with the engine, screens and reviews with `llm-run`, and writes one report from the quote-checked claims. Limit per task: `--max-tokens` (default 1,000,000). `--dry-run` uses no network and no tokens. Tested offline only; no live run yet. Use the same contract for Claude-only and hybrid arms.
 
 ## 6. Needs you
 1. Fetch the two datasets on the PC (the cloud copy is not persisted): `perplexity-ai/draco` file `test.jsonl` and `ScaleAI/researchrubrics` file `processed_data.jsonl`, into `C:\Users\DailyUser\Claude\RE\data\bench\`, then run `inspect` for both (expect no warnings). The PC thread can do this; no action from you unless it is blocked.

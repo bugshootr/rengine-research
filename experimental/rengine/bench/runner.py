@@ -15,6 +15,7 @@ Reports are saved as <out>/<benchmark>/<task_id>.md, the layout the ResearchRubr
 from __future__ import annotations
 
 import json
+import os
 import shlex
 import subprocess
 import tempfile
@@ -40,6 +41,11 @@ class CallableProducer:
         return self.fn(t, deadline_s)
 
 
+def shell_quote(value: str) -> str:
+    """cmd.exe does not treat single quotes as quotes, so shlex.quote is for POSIX shells only."""
+    return subprocess.list2cmdline([value]) if os.name == "nt" else shlex.quote(value)
+
+
 class CommandProducer:
     def __init__(self, label: str, template: str, cwd: str | None = None):
         self.label, self.template, self.cwd = label, template, cwd
@@ -48,9 +54,9 @@ class CommandProducer:
         with tempfile.TemporaryDirectory(prefix="r0_prod_") as d:
             pf, of = Path(d) / "prompt.txt", Path(d) / "report.md"
             pf.write_text(t.prompt, encoding="utf-8")
-            cmd = self.template.format(prompt_file=shlex.quote(str(pf)),
-                                       out_file=shlex.quote(str(of)),
-                                       task_id=shlex.quote(t.task_id),
+            cmd = self.template.format(prompt_file=shell_quote(str(pf)),
+                                       out_file=shell_quote(str(of)),
+                                       task_id=shell_quote(t.task_id),
                                        deadline_s=int(deadline_s))
             try:
                 p = subprocess.run(cmd, shell=True, cwd=self.cwd, capture_output=True,
