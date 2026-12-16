@@ -67,10 +67,11 @@ class EnginePrimitives(Primitives):
     loopback addresses are refused."""
 
     def __init__(self, sources: dict, http, cooldowns=None, disabled=(), deferred=(),
-                 collector=None, max_items: int = 50, resolver=_resolve):
+                 collector=None, max_items: int = 50, resolver=_resolve, no_fetch=()):
         self.sources, self.http, self.cooldowns = sources, http, cooldowns
         self.disabled, self.deferred = disabled, deferred
         self.collector, self.max_items, self.resolver = collector, max_items, resolver
+        self.no_fetch = tuple(no_fetch)
 
     def _usable(self, name: str) -> bool:
         s = self.sources.get(name)
@@ -113,6 +114,9 @@ class EnginePrimitives(Primitives):
             raise PrimitiveError("bad_url", "only http(s) URLs")
         if _private_host(p.hostname.lower(), self.resolver):
             raise PrimitiveError("private_address", "private or local addresses are refused")
+        from ...util import base_domain, domain_matches
+        if domain_matches(base_domain(p.hostname.lower()), self.no_fetch):
+            raise PrimitiveError("blocked_domain", "this site is not fetched by project rule")
         from ... import extract
         f = self.http.get(url, check_robots=True)
         base = {"url": url, "final_url": f.final_url or url, "status": f.status,
