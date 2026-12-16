@@ -210,5 +210,44 @@ class TestEngineWiring(unittest.TestCase):
         self.assertIn("Payback", labels)
 
 
+class _FakeProvider:
+    def __init__(self, text):
+        self.text = text
+        self.usage = {"calls": 0, "input_tokens": 0, "cached_input_tokens": 0,
+                      "output_tokens": 0, "seconds": 0.0}
+
+    def complete(self, prompt):
+        self.usage["calls"] += 1
+        self.usage["input_tokens"] += 100
+        self.usage["output_tokens"] += 50
+        return self.text
+
+
+class TestAdapter(unittest.TestCase):
+    def test_usage_is_per_call_delta_and_cap_falls_back(self):
+        from rengine.director import scoping_llm as L
+        prov = _FakeProvider(json.dumps(GOOD_B))
+        llm = L.cli_llm(prov, max_calls=2)
+        r1 = S.run_scoping(llm, TOPIC, OBJ, "B")
+        r2 = S.run_scoping(llm, TOPIC, OBJ, "B")
+        self.assertEqual(r2.usage["input_tokens"], 100)
+        self.assertEqual(r1.status, "ok")
+        r3 = S.run_scoping(llm, TOPIC, OBJ, "B")
+        self.assertEqual(r3.status, "fallback_a")
+        self.assertIn("cap", r3.error)
+        self.assertEqual(prov.usage["calls"], 2)
+
+    def test_estimate_makes_no_call_and_scales(self):
+        from rengine.director import scoping_llm as L
+        e = L.estimate_pilot(TOPIC, OBJ)
+        self.assertEqual(e["runs"], 60)
+        self.assertEqual(e["grading_calls"], 120)
+        self.assertNotIn("total", e)
+        e2 = L.estimate_pilot(TOPIC, OBJ, producer_tokens=100000)
+        self.assertEqual(e2["total"], e2["excluding_producers"] + 60 * 100000)
+        pt = L.estimate_scoping(TOPIC, OBJ)
+        self.assertLessEqual(abs(pt["input"]["B"] - pt["input"]["C"]), 0.03 * pt["input"]["B"])
+
+
 if __name__ == "__main__":
     unittest.main()
