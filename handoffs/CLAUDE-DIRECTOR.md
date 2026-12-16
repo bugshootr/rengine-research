@@ -85,10 +85,17 @@ Access tiers: `full` (extracted text), `abstract` (partial text or API abstract)
   0.01 to 0.04); no engine file was changed on this branch. The first run also had one model-download error; the
   run itself fetched the model2vec model into `experimental/.models` (ignored by git), and the rerun has no error.
 
+## Capacity, topic T01 (2026-12-16, `experiments/claude-director/results/capacity-t01/`)
+60 min, 153 searches (searxng, openalex, arxiv, crossref; first 20 results each), no LLM: 2,022 unique sources,
+1,273 full, 255 abstract, 494 snippet, about 7.0M words of full text; web 750, academic 1,272. Not reviewed for
+relevance. arXiv was rate limited on 37 of 38 searches and added 5 sources. One topic only: the pilot protocol
+repeats it on T05 or T03 before the four budgets are chosen (owner decision). Run that after the limit test,
+never at the same time (SearXNG also queries Google from the same address).
+
 ## Not done
 - Passage-level index (FTS5 is per document). No page rendering for text extraction (the extension reads result
   lists only).
-- Capacity measurement, rehearsal, configuration freeze, 80-report experiment. **Ask the owner before the rehearsal
+- Second capacity topic, rehearsal, configuration freeze, 80-report experiment. **Ask the owner before the rehearsal
   and the 80 reports.** The GPT half (40 reports) depends on ChatGPT limits: decide before freezing.
 - Older work: E7 paused at 410/600 (configuration frozen), E8 clean run not started (needs a context that never saw
   the gold list), E10 paused. None is resumed without the owner.

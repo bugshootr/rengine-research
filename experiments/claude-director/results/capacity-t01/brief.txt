@@ -1,0 +1,1 @@
+Local LLM inference on consumer hardware: hardware, engines, models, quantization, memory, speed, energy, cost, real configurations, limitations.
