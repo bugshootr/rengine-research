@@ -55,6 +55,32 @@ class FullArmTests(unittest.TestCase):
             self.assertEqual(report, "# Report\n")
             self.assertEqual(sorted(p.name for p in (d / "work" / "corpus").iterdir()), ["001.md", "index.md"])
 
+    def test_follow_ups_stop_at_the_cap_and_are_logged_with_reasons(self):
+        fake = r'''
+import json, sys, time
+sys.stdin.read()
+def say(o): print(json.dumps(o), flush=True)
+say({"type": "system", "session_id": "s1"})
+if "--resume" in sys.argv:
+    assert sys.argv[sys.argv.index("--tools") + 1] == "Read,Grep,Glob"
+    say({"type": "result", "result": "# Capped", "usage": {"input_tokens": 1}})
+    sys.exit()
+for n in range(14):
+    say({"type": "assistant", "message": {"id": str(n), "usage": {}, "content": [
+        {"type": "text", "text": "FOLLOW-UP: need %d" % n}, {"type": "tool_use", "name": "WebSearch", "input": {}}]}})
+time.sleep(30)
+'''
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+            d = Path(tmp)
+            (d / "fake.py").write_text(fake, encoding="utf-8")
+            (d / "src" / "corpus").mkdir(parents=True)
+            (d / "src" / "corpus" / "index.md").write_text("i", "utf-8")
+            report = F.corpus_only("q", d / "src", d / "work", exe=[sys.executable, str(d / "fake.py")], deadline=60)
+            self.assertEqual(report, "# Capped\n")
+            used = json.loads((d / "work" / "usage.json").read_text("utf-8"))
+            self.assertEqual((len(used["followups"]), used["followups"][9]["reason"], used["stopped"]),
+                             (10, "need 9", "follow-up cap"))
+
     def test_the_writer_cannot_search_and_file_tools_are_never_preapproved(self):
         self.assertNotIn("Web", F.WRITE_TOOLS)
         cmd = C.command(["claude"], "sonnet", tools=F.CORPUS_TOOLS)
