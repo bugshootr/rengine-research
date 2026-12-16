@@ -75,11 +75,14 @@ def main() -> int:
     p.add_argument("--run", default="capacity-t01")
     p.add_argument("--minutes", type=float, default=60)
     p.add_argument("--max", type=int, default=20)
+    p.add_argument("--queries", help="one query per line; default: topic T01")
+    p.add_argument("--topic", help="brief for the run; default: topic T01")
+    p.add_argument("--exclude-engine", action="append", default=[], help="SearXNG engine to leave out")
     a = p.parse_args()
     out = home() / "capacity" / a.run
     out.mkdir(parents=True, exist_ok=True)
     brief = out / "brief.txt"
-    brief.write_text("Local LLM inference on consumer hardware: hardware, engines, models, "
+    brief.write_text(a.topic or "Local LLM inference on consumer hardware: hardware, engines, models, "
                      "quantization, memory, speed, energy, cost, real configurations, limitations.",
                      encoding="utf-8")
     log = (out / "run.log").open("a", encoding="utf-8")
@@ -98,7 +101,19 @@ def main() -> int:
             w.writerows(rows)
         print(json.dumps(rows[-1]), flush=True)
 
-    for query in QUERIES:
+    if a.exclude_engine:
+        from rengine import sources
+        build = sources.build_sources
+
+        def without(*args, **kwargs):
+            out = build(*args, **kwargs)
+            if "searxng" in out:
+                out["searxng"].exclude_engines = set(a.exclude_engine)
+            return out
+
+        sources.build_sources = without
+    queries = Path(a.queries).read_text(encoding="utf-8").split("\n") if a.queries else QUERIES
+    for query in [q for q in queries if q.strip()]:
         for provider in PROVIDERS:
             if time.time() - started >= a.minutes * 60:
                 stop = "time cap"

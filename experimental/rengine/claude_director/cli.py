@@ -112,6 +112,10 @@ def cmd_new(engine, a):
     payload = {"brief": brief, "target": a.target, "targets": targets, "scope": a.scope,
                "allowed_tiers": ["full", "abstract"] if a.allow_abstract else ["full"]}
     print(json.dumps(execute(engine, a.run, "create_run", payload), ensure_ascii=False))
+    baseline = home() / "imports" / f"{a.run}.baseline"
+    if not baseline.exists():
+        baseline.parent.mkdir(parents=True, exist_ok=True)
+        baseline.write_text("".join(key + "\n" for key, _ in new_downloads(a.run)), encoding="utf-8")
 
 
 def add_and_report(engine, run, batches, preview):
@@ -138,6 +142,7 @@ def cmd_search(engine, a):
         raise ValueError(f"originile acestor provideri nu sunt in tinta: {bad}")
     if engine.run(a.run)["paused"]:
         raise ValueError("run paused")
+    absorb_downloads(engine, a.run, a.profile)
     collector = Collector(a.run, a.profile, max_results=a.max)
     try:
         batches = []
@@ -177,6 +182,28 @@ def new_downloads(run: str) -> list[tuple[str, Path]]:
     return [(key, p) for key, p in found if key not in done]
 
 
+def mark_imported(run: str, pending) -> None:
+    ledger = home() / "imports" / f"{run}.txt"
+    ledger.parent.mkdir(parents=True, exist_ok=True)
+    with open(ledger, "a", encoding="utf-8") as f:
+        f.writelines(key + "\n" for key, _ in pending)
+    print("importate din Downloads: " + ", ".join(p.name for _, p in pending))
+
+
+def absorb_downloads(engine, run: str, profile: str) -> None:
+    """Import on its own the exports saved after the run was created and not used by any run."""
+    baseline = home() / "imports" / f"{run}.baseline"
+    if not baseline.exists() or engine.run(run)["paused"]:
+        return
+    skip = set(baseline.read_text(encoding="utf-8").splitlines())
+    for ledger in baseline.parent.glob("*.txt"):
+        skip.update(ledger.read_text(encoding="utf-8").splitlines())
+    pending = [(key, p) for key, p in new_downloads(run) if key not in skip]
+    if pending:
+        add_and_report(engine, run, csv_batches(run, profile, [p for _, p in pending], True), 0)
+        mark_imported(run, pending)
+
+
 def cmd_import(engine, a):
     engine.run(a.run)
     if a.reddit:
@@ -190,11 +217,7 @@ def cmd_import(engine, a):
         return
     add_and_report(engine, a.run, csv_batches(a.run, a.profile, paths, not a.no_fetch), a.preview)
     if pending:
-        ledger = home() / "imports" / f"{a.run}.txt"
-        ledger.parent.mkdir(parents=True, exist_ok=True)
-        with open(ledger, "a", encoding="utf-8") as f:
-            f.writelines(key + "\n" for key, _ in pending)
-        print("importate din Downloads: " + ", ".join(p.name for _, p in pending))
+        mark_imported(a.run, pending)
 
 
 def cmd_browse(engine, a):
@@ -282,6 +305,7 @@ def cmd_resume(engine, a):
     from .. import config
     from ..ratelimit import Cooldowns
 
+    absorb_downloads(engine, a.run, a.profile)
     r = engine.run(a.run)
     print(f"RUN {a.run} | scope {r['scope']} | tinta {r['target']} {r['targets']}\nBRIEF:\n"
           f"{r['brief']}\n\nSTARE:")
