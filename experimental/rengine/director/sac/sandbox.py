@@ -9,11 +9,12 @@ from __future__ import annotations
 import json
 import os
 import re
-import select
+import queue
 import signal
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -22,6 +23,7 @@ from . import replaylog as RL
 from .budget import Budget, BudgetExceeded, Limits, est_tokens
 from .policy import PolicyError, check_program
 from .primitives import PrimitiveError, Primitives
+from .urlnorm import norm_url
 
 WORKER = Path(__file__).with_name("worker.py")
 NAME_RE = re.compile(r"[A-Za-z0-9_.-]{1,80}")
@@ -139,28 +141,124 @@ class ProgramResult:
 
 
 class _Lines:
-    def __init__(self, fd: int):
-        self.fd, self.buf = fd, b""
+    """Line reader over the child's stdout. A thread feeds a queue so it works on Windows,
+    where select() does not accept pipes."""
+
+    def __init__(self, stream):
+        self.q: queue.Queue = queue.Queue()
+        threading.Thread(target=self._pump, args=(stream,), daemon=True).start()
+
+    def _pump(self, stream):
+        try:
+            while True:
+                line = stream.readline(MAX_LINE + 1)
+                if not line:
+                    break
+                if len(line) > MAX_LINE and not line.endswith(b"\n"):
+                    self.q.put(b"\x00TOOBIG")
+                    break
+                self.q.put(line.rstrip(b"\r\n"))
+        except (OSError, ValueError):
+            pass
+        self.q.put(b"")
 
     def read(self, timeout: float):
-        """One line, or None on timeout; b'' at EOF."""
-        end = time.monotonic() + timeout
-        while b"\n" not in self.buf:
-            left = end - time.monotonic()
-            if left <= 0:
-                return None
-            r, _, _ = select.select([self.fd], [], [], left)
-            if not r:
-                return None
-            chunk = os.read(self.fd, 65536)
-            if not chunk:
-                rest, self.buf = self.buf, b""
-                return rest
-            self.buf += chunk
-            if len(self.buf) > MAX_LINE:
-                return b"\x00TOOBIG"
-        line, _, self.buf = self.buf.partition(b"\n")
-        return line
+        """One line, None on timeout, b'' at EOF."""
+        try:
+            return self.q.get(timeout=max(0.0, timeout))
+        except queue.Empty:
+            return None
+
+
+def popen_kwargs(os_name: str) -> dict:
+    """Process-group handling per platform: a new session on POSIX, a new process group on
+    Windows (the Job Object below does the actual containment there)."""
+    if os_name == "nt":
+        return {"creationflags": getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0x200)
+                | getattr(subprocess, "CREATE_NO_WINDOW", 0x08000000)}
+    return {"start_new_session": True}
+
+
+def child_env(os_name: str) -> dict:
+    env = {"PYTHONHASHSEED": "0", "PYTHONIOENCODING": "utf-8", "PYTHONDONTWRITEBYTECODE": "1"}
+    if os_name == "nt":
+        for k in ("SystemRoot", "SYSTEMROOT", "TEMP", "TMP"):
+            if os.environ.get(k):
+                env[k] = os.environ[k]
+        env["PATH"] = os.environ.get("SystemRoot", r"C:\Windows") + r"\System32"
+    else:
+        env.update({"PATH": "/usr/bin:/bin", "LANG": "C.UTF-8"})
+    return env
+
+
+# Windows Job Object limits (kernel32 JOBOBJECT_EXTENDED_LIMIT_INFORMATION flags)
+JOB_LIMIT_PROCESS_TIME = 0x2
+JOB_LIMIT_ACTIVE_PROCESS = 0x8
+JOB_LIMIT_PROCESS_MEMORY = 0x100
+JOB_LIMIT_KILL_ON_CLOSE = 0x2000
+
+
+def job_limits(memory_mb: int, cpu_seconds: int) -> dict:
+    """Pure description of the Job Object settings (testable on any OS). One process only,
+    so the program cannot spawn children; killed when the job handle closes."""
+    return {"flags": JOB_LIMIT_PROCESS_TIME | JOB_LIMIT_ACTIVE_PROCESS | JOB_LIMIT_PROCESS_MEMORY
+            | JOB_LIMIT_KILL_ON_CLOSE, "active_processes": 1,
+            "process_memory_bytes": int(memory_mb) * 1024 * 1024,
+            "process_user_time_100ns": int(cpu_seconds) * 10_000_000}
+
+
+def _attach_job(proc, memory_mb: int, cpu_seconds: int):          # pragma: no cover (Windows)
+    """Put the child in a Job Object with the limits above. Returns the handle or None.
+    Not exercised by the Linux test run. A short window exists between process start and
+    assignment; the worker only starts Python in it."""
+    import ctypes
+    from ctypes import wintypes
+    k32 = ctypes.WinDLL("kernel32", use_last_error=True)
+    lim = job_limits(memory_mb, cpu_seconds)
+
+    class IO(ctypes.Structure):
+        _fields_ = [(n, ctypes.c_ulonglong) for n in (
+            "ReadOperationCount", "WriteOperationCount", "OtherOperationCount",
+            "ReadTransferCount", "WriteTransferCount", "OtherTransferCount")]
+
+    class BASIC(ctypes.Structure):
+        _fields_ = [("PerProcessUserTimeLimit", ctypes.c_longlong),
+                    ("PerJobUserTimeLimit", ctypes.c_longlong), ("LimitFlags", wintypes.DWORD),
+                    ("MinimumWorkingSetSize", ctypes.c_size_t),
+                    ("MaximumWorkingSetSize", ctypes.c_size_t),
+                    ("ActiveProcessLimit", wintypes.DWORD), ("Affinity", ctypes.c_size_t),
+                    ("PriorityClass", wintypes.DWORD), ("SchedulingClass", wintypes.DWORD)]
+
+    class EXT(ctypes.Structure):
+        _fields_ = [("Basic", BASIC), ("Io", IO), ("ProcessMemoryLimit", ctypes.c_size_t),
+                    ("JobMemoryLimit", ctypes.c_size_t), ("PeakProcessMemoryUsed", ctypes.c_size_t),
+                    ("PeakJobMemoryUsed", ctypes.c_size_t)]
+
+    k32.CreateJobObjectW.restype = wintypes.HANDLE
+    k32.CreateJobObjectW.argtypes = [ctypes.c_void_p, wintypes.LPCWSTR]
+    k32.SetInformationJobObject.argtypes = [wintypes.HANDLE, ctypes.c_int, ctypes.c_void_p,
+                                            wintypes.DWORD]
+    k32.AssignProcessToJobObject.argtypes = [wintypes.HANDLE, wintypes.HANDLE]
+    h = k32.CreateJobObjectW(None, None)
+    if not h:
+        return None
+    info = EXT()
+    info.Basic.LimitFlags = lim["flags"]
+    info.Basic.ActiveProcessLimit = lim["active_processes"]
+    info.Basic.PerProcessUserTimeLimit = lim["process_user_time_100ns"]
+    info.ProcessMemoryLimit = lim["process_memory_bytes"]
+    ok = k32.SetInformationJobObject(h, 9, ctypes.byref(info), ctypes.sizeof(info)) and \
+        k32.AssignProcessToJobObject(h, wintypes.HANDLE(int(proc._handle)))
+    if not ok:
+        k32.CloseHandle(h)
+        return None
+    return h
+
+
+def _close_job(h) -> None:                                       # pragma: no cover (Windows)
+    if h:
+        import ctypes
+        ctypes.WinDLL("kernel32").CloseHandle(h)
 
 
 class Sandbox:
@@ -177,6 +275,8 @@ class Sandbox:
         self.cache: dict[tuple, dict] = {}
         self.results: list[ProgramResult] = []
         self.direct_result_chars = 0
+        self.seen: dict[str, dict] = {}     # every search result returned, first sighting
+        self.kept: dict[str, dict] = {}     # urls the program marked with sdk.keep
 
     # ------------------------------------------------------------------ one program
     def run(self, src: str) -> ProgramResult:
@@ -233,7 +333,7 @@ class Sandbox:
         if self.cursor is not None:
             raise RuntimeError("direct_call is not available in replay mode")
         if name not in METERED + ("providers", "budget", "ws_write", "ws_append", "ws_read",
-                                  "ws_list"):
+                                  "ws_list", "keep"):
             return {"ok": False, "code": "unknown_call", "error": name}
         scratch = ProgramResult(n=0, status="ok")
         reply = self._dispatch(name, args, scratch, False)
@@ -255,12 +355,13 @@ class Sandbox:
 
     # ------------------------------------------------------------------ child I/O
     def _execute(self, src, res, t0, replaying):
-        env = {"PATH": "/usr/bin:/bin", "PYTHONHASHSEED": "0", "PYTHONIOENCODING": "utf-8",
-               "LANG": "C.UTF-8", "PYTHONDONTWRITEBYTECODE": "1"}
         proc = subprocess.Popen([self.python, "-s", str(WORKER)], stdin=subprocess.PIPE,
-                                stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, env=env,
-                                cwd=str(self.ws.root), start_new_session=True)
-        lines = _Lines(proc.stdout.fileno())
+                                stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                                env=child_env(os.name), cwd=str(self.ws.root),
+                                **popen_kwargs(os.name))
+        job = _attach_job(proc, self.limits.memory_mb, self.limits.cpu_seconds) \
+            if os.name == "nt" else None
+        lines = _Lines(proc.stdout)
         deadline = t0 + self.budget.program_seconds()
         out_parts: list[str] = []
         err, code, status = "", "", "ok"
@@ -293,23 +394,26 @@ class Sandbox:
         except (BrokenPipeError, ValueError, OSError) as e:
             status, err = "error", f"sandbox I/O: {type(e).__name__}"
         finally:
-            try:
-                os.killpg(proc.pid, signal.SIGKILL)
-            except (ProcessLookupError, PermissionError):
-                pass
+            if os.name == "nt":
+                proc.kill()
+                _close_job(job)
+            else:
+                try:
+                    os.killpg(proc.pid, signal.SIGKILL)
+                except (ProcessLookupError, PermissionError):
+                    pass
             try:
                 proc.stdin.close()
             except OSError:
                 pass
             proc.wait()
-            proc.stdout.close()
         return "".join(out_parts), err, code, status
 
     # ------------------------------------------------------------------ call service
     def _dispatch(self, name: str, args: dict, res: ProgramResult, replaying: bool) -> dict:
         args_sha = RL.sha(RL.dump(args))
         if replaying:
-            return self._replay_call(name, args_sha, res)
+            return self._replay_call(name, args_sha, res, args)
         try:
             self.budget.count_rpc()
             cached = False
@@ -323,6 +427,7 @@ class Sandbox:
                 result = self._call(name, args)
                 if name in CACHEABLE:
                     self.cache[key] = result
+            self._observe(name, args, result)
             reply = {"ok": True, "result": result}
             self.log.append({"type": "call", "name": name, "args": args, "args_sha": args_sha,
                              "result": result, "error": None, "cached": cached})
@@ -346,7 +451,7 @@ class Sandbox:
             res.rpc_result_chars += len(RL.dump(reply["result"])) if name in METERED else 0
         return reply
 
-    def _replay_call(self, name, args_sha, res) -> dict:
+    def _replay_call(self, name, args_sha, res, args_obj=None) -> dict:
         try:
             rec = self.cursor.next_call(name, args_sha)
         except RL.ReplayMismatch as e:
@@ -357,9 +462,19 @@ class Sandbox:
             self.budget.calls[name] = self.budget.calls.get(name, 0) + 1
         if rec["error"]:
             return {"ok": False, "code": rec["error"]["code"], "error": rec["error"]["message"]}
+        self._observe(name, args_obj, rec["result"])
         if name in METERED:
             res.rpc_result_chars += len(RL.dump(rec["result"]))
         return {"ok": True, "result": rec["result"]}
+
+    def _observe(self, name: str, args: dict, result) -> None:
+        if name == "search":
+            for r in result.get("results", []):
+                self.seen.setdefault(norm_url(r["url"]), dict(r, provider=args["provider"],
+                                                              query=args["query"]))
+        elif name == "keep":
+            self.kept.setdefault(norm_url(args["url"]), {"url": args["url"],
+                                 "reason": args.get("reason", ""), "title": args.get("title", "")})
 
     def _call(self, name: str, args: dict):
         lim = self.limits
@@ -379,6 +494,13 @@ class Sandbox:
             return self.prim.collected(int(args.get("since", 0)))
         if name == "budget":
             return self.budget.remaining()
+        if name == "keep":
+            u = str(args.get("url", ""))
+            if not u.startswith(("http://", "https://")):
+                raise PrimitiveError("bad_url", "only http(s) URLs")
+            if len(self.kept) >= lim.max_keep and norm_url(u) not in self.kept:
+                raise PrimitiveError("keep_cap", f"limit {lim.max_keep}")
+            return {"kept": True, "total": len(self.kept) + (norm_url(u) not in self.kept)}
         if name == "ws_write":
             return self.ws.write(args["name"], args["data"])
         if name == "ws_append":

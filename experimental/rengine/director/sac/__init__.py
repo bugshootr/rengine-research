@@ -9,3 +9,5 @@ from .primitives import (BridgeCollector, EnginePrimitives, MemoryCollector,  # 
 from .replaylog import LogWriter, ReplayMismatch, read_log, verify_chain  # noqa: F401
 from .sandbox import ProgramResult, Sandbox, Workspace, replay            # noqa: F401
 from .session import SacSession, skill_text                               # noqa: F401
+from .feedback import feed_engine                                         # noqa: E402,F401
+from .loop import LoopResult, extract_program, run_loop                  # noqa: E402,F401
