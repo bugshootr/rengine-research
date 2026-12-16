@@ -28,10 +28,11 @@ from . import claude_only
 
 CORPUS_TOOLS = "Read,Grep,Glob,WebSearch,WebFetch"
 WRITE_TOOLS = "Read,Grep,Glob"
-MAX_DOCS, DOC_CHARS, RESULTS = 200, 400_000, 20
+MAX_DOCS, DOC_CHARS, RESULTS = 400, 400_000, 20
+MIN_PROGRAMS = 10
 SYNTH_RESERVE = 250_000
-DIRECTOR_CAP = 300_000
-GOOGLE_PAGES, GOOGLE_JOBS = 5, 12           # at most 60 pages, at the tested 20 s pace
+DIRECTOR_CAP = 450_000
+GOOGLE_PAGES, GOOGLE_JOBS, GOOGLE_TOTAL = 5, 40, 100     # tested: 100 pages at 20 s without a CAPTCHA
 
 # search-path verification: the B-arm addendum of design 22 (PR 18), with its provisional default triggers
 VERIFY = ("While investigating, keep a short premise list: provisional claims that later searches, reads or "
@@ -107,11 +108,14 @@ def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: 
     task += ("\n\nSearch gap by gap: run a few searches, read what came back, then decide what is still missing. "
              "Use every usable provider where it fits, including academic APIs and GitHub. Google runs in a real "
              "browser: sdk.collect('google', query, pages) queues it (1 to 5 pages, 20 s each) and "
-             "sdk.collected() returns the rows later. Call sdk.keep(url, reason) on every source worth reading "
+             "sdk.collected() returns the rows later. Use Google heavily: queue most of your Google searches in "
+             "the first three rounds, about 100 result pages in total; they load in the background. "
+             f"Run at least {MIN_PROGRAMS} search rounds before DONE. Call sdk.keep(url, reason) on every source worth reading "
              "in full.\n\n" + OPERATORS)
-    session = SacSession(primitives, {"max_total_wall_seconds": seconds, "max_programs": max_turns},
+    session = SacSession(primitives, {"max_total_wall_seconds": seconds, "max_programs": max_turns,
+                                      "max_calls": 600},
                          workspace=work / "workspace", log_path=work / "sac.jsonl")
-    loop = run_loop(llm, session, task, max_turns=max_turns, token_budget=DIRECTOR_CAP)
+    loop = run_loop(llm, session, task, max_turns=max_turns, token_budget=DIRECTOR_CAP, min_programs=MIN_PROGRAMS)
     for failure in (scoped.error if scoped.status != "ok" else "", loop.summary if loop.status == "llm_error" else ""):
         if re.search(r"limit|429|overloaded", failure, re.I) or (failure and loop.status == "llm_error"):
             raise RuntimeError(f"director model call failed: {failure}")   # never go on with less collection
@@ -129,13 +133,15 @@ def leads(session, bridge_rows: list) -> list:
             seen[url] = RawResult(url=url, title=title or url, snippet=snippet, rank=len(seen) + 1)
 
     found = {r["url"]: r for r in session.box.seen.values()}
+    google = [(r.get("url"), r.get("title", ""), r.get("info", "")) for r in bridge_rows]
+    other = [(r["url"], r.get("title", ""), r.get("snippet", "")) for r in found.values()]
     for k in session.box.kept.values():
         add(k["url"], k.get("title") or found.get(k["url"], {}).get("title", ""),
             found.get(k["url"], {}).get("snippet", ""))
-    for r in bridge_rows:
-        add(r.get("url"), r.get("title", ""), r.get("info", ""))
-    for r in found.values():
-        add(r["url"], r.get("title", ""), r.get("snippet", ""))
+    for i in range(max(len(google), len(other))):      # in turns, so neither crowds the other out
+        for rows in (google, other):
+            if i < len(rows):
+                add(*rows[i])
     return list(seen.values())
 
 
@@ -239,13 +245,42 @@ class PagedCollector:
     """BridgeCollector with a page cap per job."""
 
     def __init__(self, inner):
-        self.inner = inner
+        self.inner, self.pages = inner, 0
 
     def enqueue(self, site, query, pages):
-        return self.inner.enqueue(site, query, max(1, min(GOOGLE_PAGES, int(pages))))
+        pages = max(1, min(GOOGLE_PAGES, int(pages), GOOGLE_TOTAL - self.pages))
+        if self.pages >= GOOGLE_TOTAL:
+            return {"queued": False, "reason": f"page cap of {GOOGLE_TOTAL} reached"}
+        out = self.inner.enqueue(site, query, pages)
+        if out.get("queued"):
+            self.pages += pages
+        return out
 
     def results(self, since):
         return self.inner.results(since)
+
+
+def patient(llm, wait: float = 600, tries: int = 36):
+    """A usage limit pauses the director where it is; nothing collected is lost or redone."""
+    def call(prompt):
+        for _ in range(tries):
+            try:
+                return llm(prompt)
+            except Exception as e:
+                if not re.search(r"limit|429|overloaded", str(e), re.I):
+                    raise
+                print(f"{time.strftime('%H:%M:%S')} director waiting for the usage limit: {str(e)[:160]}", flush=True)
+                time.sleep(wait)
+        return llm(prompt)
+    return call
+
+
+def drained(bridge, limit: float = 2700) -> list:
+    """Google rows once the queued searches have loaded (or after `limit` seconds)."""
+    end = time.monotonic() + limit
+    while (bridge.queue or bridge.current) and time.monotonic() < end:
+        time.sleep(2)
+    return list(bridge.rows.values())
 
 
 def serve(bridge, port: int, stop: threading.Event) -> threading.Thread:
@@ -321,9 +356,9 @@ def main(argv=None) -> int:
     mine = imports(Path(a.imports_dir), since)
     try:
         report = produce(
-            prompt, work, exe=[exe], llm=cli_llm(provider), usage=lambda: provider.usage, primitives=primitives,
+            prompt, work, exe=[exe], llm=patient(cli_llm(provider)), usage=lambda: provider.usage, primitives=primitives,
             documents=lambda results: collector.documents(results, "web", fetch=True),
-            bridge_rows=lambda: list(bridge.rows.values()) if bridge else [],
+            bridge_rows=lambda: drained(bridge) if bridge else [],
             imported=(lambda: mine[0], lambda: mine[1]), model=a.model, deadline=a.deadline,
             max_tokens=a.max_tokens, collect_only=a.collect_only)
     finally:

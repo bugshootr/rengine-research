@@ -47,9 +47,9 @@ def extract_program(text: str) -> str | None:
 
 
 def run_loop(llm, session: SacSession, task: str, max_turns: int = 12,
-             token_budget: int = 0, max_idle: int = 2) -> LoopResult:
+             token_budget: int = 0, max_idle: int = 2, min_programs: int = 0) -> LoopResult:
     """`token_budget` > 0 caps total director tokens (reported usage, else the 3.5 chars/token
-    proxy). `max_idle`: consecutive replies with neither a program nor DONE before stopping."""
+    proxy). `min_programs`: DONE is refused until this many programs have run. `max_idle`: consecutive replies with neither a program nor DONE before stopping."""
     res = LoopResult(status="turn_cap")
     history: list[str] = []
     head = f"{SYSTEM}{skill_text()}\n\n## Task\n{task}\n"
@@ -78,6 +78,11 @@ def run_loop(llm, session: SacSession, task: str, max_turns: int = 12,
             res.programs += 1
             res.transcript[-1]["observation"] = obs
             history.append(f"\n[observation]\n{obs}")
+            continue
+        if done and res.programs < min_programs:
+            history.append(f"\n[observation]\nNot done yet: at least {min_programs} programs must run, "
+                           f"{res.programs} so far. Reply with a ```python block that goes after the biggest "
+                           "remaining gap, using new queries.")
             continue
         if done:
             res.status, res.summary = "done", done.group(1).strip()
