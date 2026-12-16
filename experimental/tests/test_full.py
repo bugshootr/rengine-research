@@ -44,6 +44,17 @@ class FullArmTests(unittest.TestCase):
             self.assertEqual((corpus / "notes.md").read_text("utf-8"), "# Report\n")
             self.assertTrue((d / "work" / "synthesis" / "usage.json").exists())
 
+    def test_corpus_only_arm_gets_the_documents_and_nothing_else(self):
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+            d = Path(tmp)
+            (d / "fake.py").write_text(FAKE, encoding="utf-8")
+            (d / "src" / "corpus").mkdir(parents=True)
+            for name in ("index.md", "001.md", "notes.md"):
+                (d / "src" / "corpus" / name).write_text(name, "utf-8")
+            report = F.corpus_only("q", d / "src", d / "work", exe=[sys.executable, str(d / "fake.py")], deadline=60)
+            self.assertEqual(report, "# Report\n")
+            self.assertEqual(sorted(p.name for p in (d / "work" / "corpus").iterdir()), ["001.md", "index.md"])
+
     def test_the_writer_cannot_search_and_file_tools_are_never_preapproved(self):
         self.assertNotIn("Web", F.WRITE_TOOLS)
         cmd = C.command(["claude"], "sonnet", tools=F.CORPUS_TOOLS)
