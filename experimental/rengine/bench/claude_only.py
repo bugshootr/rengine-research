@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import queue
 import re
 import subprocess
@@ -47,9 +48,20 @@ def command(exe: list[str], model: str, session: str | None = None, tools: str =
     return cmd + ["--tools", tools, "--allowedTools", TOOLS, "--disallowedTools", *BLOCKED]
 
 
+def agent_env() -> dict:
+    """RENGINE_AGENT_CA: a PEM file, for machines whose filtering proxy signs TLS with a root that the
+    Windows store holds twice (the CLI then picks the stale one). Verification stays on."""
+    env = _clean_env()
+    ca = os.environ.get("RENGINE_AGENT_CA")
+    if ca:
+        env.pop("NODE_USE_SYSTEM_CA", None)
+        env.update(NODE_EXTRA_CA_CERTS=ca, CLAUDE_CODE_CERT_STORE="bundled")
+    return env
+
+
 def stream(cmd: list[str], prompt: str, cwd: Path, seconds: float, max_tokens: int, log_path: Path) -> dict:
     """One CLI run. Returns result (None if stopped), session, tokens, tool inputs and the stop reason."""
-    proc = subprocess.Popen(cmd, cwd=cwd, env=_clean_env(), stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+    proc = subprocess.Popen(cmd, cwd=cwd, env=agent_env(), stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                             stderr=subprocess.DEVNULL, text=True, encoding="utf-8", errors="replace")
     lines: queue.Queue = queue.Queue()
 
