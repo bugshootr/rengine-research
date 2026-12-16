@@ -83,7 +83,7 @@ async function runJob(job, settleMs = 2500) {
         keepTab = true;                       // leave the CAPTCHA for the person to see
         await browser.tabs.update(tab.id, { active: true });
       }
-      if (done || answer?.stop) break;
+      if (done || !answer || answer.stop) break;   // the director no longer knows this job
     }
   } catch (error) {
     await report({ page: -1, rows: [], error: String(error?.message || error).slice(0, 300), done: true });
