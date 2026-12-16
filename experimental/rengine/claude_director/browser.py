@@ -42,6 +42,7 @@ class Bridge:
         self.pages: list[dict] = []
         self.blocked: list[str] = []
         self.filtered: list[str] = []
+        self.filtered_limit, self.filtered_run = 1, {}   # filtered pages in a row that stop a site
         self.errors: list[str] = []
 
     # ------------------------------------------------------------------ protocol
@@ -94,7 +95,8 @@ class Bridge:
             self.cooldowns.hit(cooldown_key(site), retry_after=BLOCK_PAUSE)
             self.blocked.append(site)
             self.queue = [j for j in self.queue if j["site"] != site]
-        if entry["filtered"]:
+        run = self.filtered_run[site] = self.filtered_run.get(site, 0) + 1 if entry["filtered"] else 0
+        if run >= self.filtered_limit:
             self.filtered.append(site)
             self.queue = [j for j in self.queue if j["site"] != site]
         self._save()

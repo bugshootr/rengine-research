@@ -79,6 +79,14 @@ class BridgeTests(unittest.TestCase):
         self.assertEqual((self.bridge.filtered, self.cool.hits), (["scholar"], []))
         self.assertEqual({j["site"] for j in self.bridge.queue}, {"google"})
 
+    def test_one_filtered_query_does_not_stop_the_site_when_limit_is_higher(self):
+        self.bridge.filtered_limit = 2
+        self.bridge.queue = [{"site": "google", "query": q, "pages": 1, "id": q, "delay_s": 0} for q in "abcd"]
+        for n, filtered in enumerate((True, False, True, True)):
+            self.bridge.current, job = self.bridge.queue.pop(0), None
+            self.post(self.bridge.current, 0, [], filtered=filtered, done=True)
+            self.assertEqual(self.bridge.filtered, ["google"] if n == 3 else [])
+
     def test_long_card_text_is_not_an_abstract(self):
         _, job = self.bridge.handle("/job", {})
         self.post(job, 0, [dict(row(1), info="word " * 200)], done=True)
