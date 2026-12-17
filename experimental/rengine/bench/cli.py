@@ -51,7 +51,7 @@ def cmd_estimate(a):
 
 def cmd_produce(a):
     ts = _tasks(a)
-    prod = R.CommandProducer(a.label, a.cmd, a.cwd)
+    prod = R.CommandProducer(a.label, a.cmd, a.cwd, kill=not a.no_kill)
     R.run_tasks(ts, prod, Path(a.out), a.arm, a.deadline, a.seed)
 
 
@@ -131,6 +131,8 @@ def build() -> argparse.ArgumentParser:
     s.add_argument("--cmd", required=True,
                    help="template with {prompt_file} {out_file} {task_id} {deadline_s}")
     s.add_argument("--deadline", type=float, required=True, help="hard seconds per task")
+    s.add_argument("--no-kill", action="store_true",
+                   help="never kill the command at the deadline: it only bounds collection, later phases finish")
     s.set_defaults(f=cmd_produce)
     s = sub.add_parser("grade", help="LLM judging; dry run unless --confirm-spend")
     common(s)

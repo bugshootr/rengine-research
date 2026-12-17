@@ -232,6 +232,13 @@ class T(unittest.TestCase):
         self.assertEqual(again, [])
         self.assertEqual(len((out / "manifest.jsonl").read_text().splitlines()), 2)
 
+    def test_no_kill_lets_the_command_finish_and_records_overrun(self):
+        out = Path(tempfile.mkdtemp())
+        cmd = f'{sys.executable} -c "import time,sys; time.sleep(2); open(sys.argv[1],\'w\').write(\'# r\')" {{out_file}}'
+        r = R.run_tasks(self.draco[:1], R.CommandProducer("slow", cmd, kill=False), out, "A", 1, log=lambda *_: None)
+        self.assertEqual(r[0].status, "ok")
+        self.assertGreaterEqual(r[0].overrun_s, 0.9)
+
     def test_runner_records_failure_and_timeout(self):
         out = self.d / "out2"
         r = R.run_tasks(self.draco[:1], R.CommandProducer("bad", "exit 3"), out, "A", 5, log=lambda *_: None)

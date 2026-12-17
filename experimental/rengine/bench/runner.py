@@ -9,7 +9,9 @@ text can reach the engine. Producers:
 - CallableProducer: wraps a Python callable (tests, in-process engine wiring).
 
 Every run appends one line to manifest.jsonl (task, producer label, arm, seed, deadline, wall
-seconds, report sha, word count, status). The hard deadline is enforced by killing the process.
+seconds, report sha, word count, status). The hard deadline is enforced by killing the process, unless
+`kill=False` (`--no-kill`): then the deadline is only passed to the command (which bounds collection) and the
+command always runs to completion; wall time beyond the deadline is recorded as `overrun_s`.
 Reports are saved as <out>/<benchmark>/<task_id>.md, the layout the ResearchRubrics script expects.
 """
 from __future__ import annotations
@@ -47,8 +49,8 @@ def shell_quote(value: str) -> str:
 
 
 class CommandProducer:
-    def __init__(self, label: str, template: str, cwd: str | None = None):
-        self.label, self.template, self.cwd = label, template, cwd
+    def __init__(self, label: str, template: str, cwd: str | None = None, kill: bool = True):
+        self.label, self.template, self.cwd, self.kill = label, template, cwd, kill
 
     def produce(self, t: ProducerTask, deadline_s: float) -> str:
         with tempfile.TemporaryDirectory(prefix="r0_prod_") as d:
@@ -60,7 +62,7 @@ class CommandProducer:
                                        deadline_s=int(deadline_s))
             try:
                 p = subprocess.run(cmd, shell=True, cwd=self.cwd, capture_output=True,
-                                   text=True, timeout=deadline_s)
+                                   text=True, timeout=deadline_s if self.kill else None)
             except subprocess.TimeoutExpired as e:
                 raise TimeoutError(f"producer exceeded {deadline_s}s") from e
             if p.returncode != 0:
@@ -83,6 +85,7 @@ class RunRecord:
     report_sha: str = ""
     words: int = 0
     error: str = ""
+    overrun_s: float = 0.0   # wall time past the deadline (only possible without a hard kill)
 
 
 def report_path(out: Path, benchmark: str, task_id: str, arm: str) -> Path:
@@ -111,6 +114,7 @@ def run_tasks(tasks: list[Task], producer: Producer, out: Path, arm: str, deadli
         except Exception as e:      # recorded, run continues with the next task
             rec.status, rec.error = "error", str(e)[:400]
         rec.wall_s = round(time.time() - t0, 2)
+        rec.overrun_s = round(max(0.0, rec.wall_s - deadline_s), 2) if rec.status == "ok" else 0.0
         with (out / "manifest.jsonl").open("a", encoding="utf-8") as f:
             f.write(json.dumps(rec.__dict__) + "\n")
         log(f"  {t.task_id}: {rec.status} {rec.wall_s}s {rec.words} words")
