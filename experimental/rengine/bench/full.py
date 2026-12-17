@@ -24,7 +24,7 @@ from pathlib import Path
 
 from ..config import load_profile
 from ..llm_cli import CLIProvider, find_cli
-from . import claude_only
+from . import claude_only, tokenrate
 
 CORPUS_TOOLS = "Read,Grep,Glob,WebSearch,WebFetch"
 WRITE_TOOLS = "Read,Grep,Glob"
@@ -99,7 +99,7 @@ OPERATORS = ('Mix broad keyword queries (for recall) with operator queries (for 
              'quoted phrases only; no site: or filetype:. If an operator query returns little, drop operators.')
 
 def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: int = 14,
-           until: float | None = None, status_fn=None) -> tuple:
+           until: float | None = None, status_fn=None, director_cap: int = 0) -> tuple:
     """Implicit-requirements pass, then the search-as-code loop. Returns (session, summary dict).
     `until` (monotonic time) is a collection deadline: the loop then runs exactly until it (see `run_loop`)."""
     from ..director.sac.loop import run_loop
@@ -127,13 +127,14 @@ def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: 
     else:
         caps = {"max_total_wall_seconds": seconds, "max_programs": max_turns, "max_calls": 600}
     session = SacSession(primitives, caps, workspace=work / "workspace", log_path=work / "sac.jsonl")
-    loop = run_loop(llm, session, task, max_turns=max_turns, token_budget=DIRECTOR_CAP, min_programs=MIN_PROGRAMS,
+    loop = run_loop(llm, session, task, max_turns=max_turns, token_budget=director_cap or DIRECTOR_CAP, min_programs=MIN_PROGRAMS,
                     deadline=until, status_fn=status_fn, min_slice=MIN_SLICE)
     for failure in (scoped.error if scoped.status != "ok" else "", loop.summary if loop.status == "llm_error" else ""):
         if re.search(r"limit|429|overloaded", failure, re.I) or (failure and loop.status == "llm_error"):
             raise RuntimeError(f"director model call failed: {failure}")   # never go on with less collection
     return session, {"scoping": scoped.record(), "loop_status": loop.status, "turns": loop.turns,
-                     "programs": loop.programs, "director_summary": loop.summary}
+                     "programs": loop.programs, "director_summary": loop.summary,
+                     "director_tokens_loop": sum(loop.director_tokens.values())}
 
 
 def leads(session, bridge_rows: list) -> list:
@@ -217,7 +218,7 @@ def add_to_corpus(folder: Path, docs: dict) -> int:
 def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, documents, bridge_rows=list,
             imported=(list, list), model: str = "sonnet", deadline: float = 3600,
             max_tokens: int = 1_000_000, collect_only: bool = False, search_until: float | None = None,
-            reserve_seconds: float = 0.0, status_fn=None) -> str:
+            reserve_seconds: float = 0.0, status_fn=None, usage_log: Path | None = None) -> str:
     """`llm(prompt) -> Response` and `usage()` for the director; `documents(results) -> corpus docs`.
     `search_until` (monotonic time, the run end minus `reserve_seconds`): collection runs until exactly then.
     The later phases (fetching, reading, writing) are then never limited by time: if the reserve was too small
@@ -233,7 +234,14 @@ def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, 
     if (work / "collection.json").exists():         # a retry after a stopped run: collection is kept
         spent = json.loads((work / "collection.json").read_text("utf-8"))["director_tokens"]
     else:
-        session, info = direct(prompt, work, llm, primitives, deadline * 0.35, until=search_until, status_fn=status_fn)
+        avail = (search_until - time.monotonic()) if search_until is not None else deadline * 0.35
+        cap, why = tokenrate.cap_for(usage_log, avail, max_tokens) if usage_log else (DIRECTOR_CAP, {"cap": DIRECTOR_CAP, "bound_by": "fixed"})
+        t_dir = time.monotonic()
+        session, info = direct(prompt, work, llm, primitives, deadline * 0.35, until=search_until,
+                               status_fn=status_fn, director_cap=cap)
+        used = info["director_tokens_loop"]
+        tokenrate.record(usage_log, used, time.monotonic() - t_dir, info["programs"], info["loop_status"], cap)
+        info.update(director_cap=why, director_tokens_loop=used)
         found = leads(session, bridge_rows())
         mine, threads = imported[0](), imported[1]()
         docs = {d["id"]: d for d in documents(mine + found[:max(0, MAX_DOCS - len(mine))])}
@@ -455,6 +463,7 @@ def main(argv=None) -> int:
             bridge_rows=lambda: drained(bridge, limit=(max(0.0, search_until - time.monotonic())
                                                         if search_until is not None else 2700)) if bridge else [],
             search_until=search_until, reserve_seconds=a.reserve_seconds or 0.0, status_fn=status,
+            usage_log=Path.home() / ".rengine-producer" / "director-usage.json",
             imported=(lambda: mine[0], lambda: mine[1]), model=a.model, deadline=a.deadline,
             max_tokens=a.max_tokens, collect_only=a.collect_only)
     finally:
