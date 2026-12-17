@@ -30,6 +30,7 @@ CORPUS_TOOLS = "Read,Grep,Glob,WebSearch,WebFetch"
 WRITE_TOOLS = "Read,Grep,Glob"
 MAX_DOCS, DOC_CHARS, RESULTS = 400, 400_000, 20
 MIN_PROGRAMS = 10
+NO_LIMIT = 6 * 3600.0  # run-end mode: fetching, reading and writing are never cut by time
 MIN_SLICE = 20.0      # deadline mode: below this many seconds left no new director turn starts
 SYNTH_RESERVE = 250_000
 DIRECTOR_CAP = 450_000
@@ -216,16 +217,17 @@ def add_to_corpus(folder: Path, docs: dict) -> int:
 def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, documents, bridge_rows=list,
             imported=(list, list), model: str = "sonnet", deadline: float = 3600,
             max_tokens: int = 1_000_000, collect_only: bool = False, search_until: float | None = None,
-            post_seconds: float = 3600, status_fn=None) -> str:
+            reserve_seconds: float = 0.0, status_fn=None) -> str:
     """`llm(prompt) -> Response` and `usage()` for the director; `documents(results) -> corpus docs`.
-    `search_until` (monotonic time): collection runs until exactly then; reading and writing get `post_seconds`
-    after it (`deadline` is then unused). Without it the old behavior applies: `deadline` covers everything."""
+    `search_until` (monotonic time, the run end minus `reserve_seconds`): collection runs until exactly then.
+    The later phases (fetching, reading, writing) are then never limited by time: if the reserve was too small
+    they overrun the run end and finish. Their actual durations go to post-timing.json so the reserve can be
+    calibrated. Without `search_until` the old behavior applies: `deadline` covers everything."""
     start = time.monotonic()
     if search_until is None:
         left = lambda: deadline - (time.monotonic() - start)
     else:
-        post = {}
-        left = lambda: post.setdefault("end", time.monotonic() + post_seconds) - time.monotonic()
+        left = lambda: NO_LIMIT
     work.mkdir(parents=True, exist_ok=True)
     corpus = work / "corpus"
     if (work / "collection.json").exists():         # a retry after a stopped run: collection is kept
@@ -238,14 +240,16 @@ def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, 
         docs.update({d["id"]: d for d in threads})
         counts = write_corpus(corpus, docs)
         spent = weighted_usage(usage())
-        if search_until is not None:
-            post.pop("end", None)           # reading and writing time starts when collection and fetching are over
         info.update(director_tokens=spent, leads=len(found), imported=len(mine) + len(threads), documents=counts,
                     collection_seconds=round(time.monotonic() - start))
         (work / "collection.json").write_text(json.dumps(info, indent=1, ensure_ascii=False), "utf-8")
     if collect_only:
         return ""
     common = dict(exe=exe, model=model, cwd=corpus)
+    timing = {"reserve_seconds": reserve_seconds}
+    mark = time.monotonic()
+    if search_until is not None:
+        timing["fetch_seconds"] = round(mark - max(start, search_until))   # collection end to corpus written
     if not (corpus / "notes.md").exists():
         mine, threads = imported[0](), imported[1]()
         late = {d["id"]: d for d in documents(mine)} if mine else {}
@@ -256,10 +260,18 @@ def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, 
                                     wrap_up=NOTES_NOW, max_tokens=max_tokens - spent - SYNTH_RESERVE,
                                     deadline=left() * 0.65, write_reserve=100_000, **common)
         (corpus / "notes.md").write_text(notes, "utf-8")
+        timing["research_seconds"] = round(time.monotonic() - mark)
+    mark = time.monotonic()
     used = json.loads((work / "research" / "usage.json").read_text("utf-8"))["tokens"]
-    return claude_only.produce(prompt, work / "synthesis", tools=WRITE_TOOLS, intro=SYNTH,
-                               max_tokens=max(200_000, max_tokens - spent - used), deadline=max(300.0, left()),
-                               write_reserve=100_000, **common)
+    report = claude_only.produce(prompt, work / "synthesis", tools=WRITE_TOOLS, intro=SYNTH,
+                                 max_tokens=max(200_000, max_tokens - spent - used), deadline=max(300.0, left()),
+                                 write_reserve=100_000, **common)
+    timing["synthesis_seconds"] = round(time.monotonic() - mark)
+    if search_until is not None:
+        timing["post_collection_seconds"] = round(time.monotonic() - search_until)
+        timing["overrun_seconds"] = round(max(0.0, time.monotonic() - search_until - reserve_seconds))
+    (work / "post-timing.json").write_text(json.dumps(timing, indent=1), "utf-8")
+    return report
 
 
 class PagedCollector:
@@ -354,10 +366,13 @@ def main(argv=None) -> int:
     ap.add_argument("--out-file", required=True)
     ap.add_argument("--task-id", required=True)
     ap.add_argument("--deadline", type=float, default=None, help="seconds for the whole task (old behavior)")
-    ap.add_argument("--search-until", help="exact end of collection: HH:MM (next occurrence, local time), an ISO "
-                    "datetime, or +90m / +2h / +3600s. The director cannot stop earlier and is told the time left.")
-    ap.add_argument("--post-seconds", type=float, default=3600,
-                    help="with --search-until: time for fetching, reading and writing after the search ends")
+    ap.add_argument("--end-at", help="end of the whole run: HH:MM (next occurrence, local time), an ISO datetime, "
+                    "or +90m / +2h / +3600s. Collection runs until exactly end minus the reserve; the director "
+                    "cannot stop earlier and is told the time left. Fetching, reading and writing are never cut: "
+                    "if they outlast the reserve they finish after the end time.")
+    ap.add_argument("--reserve-seconds", type=float, default=None,
+                    help="with --end-at: time kept after collection for fetching, reading and writing. "
+                         "Default max(1800, 30%% of the total). An unmeasured estimate; see post-timing.json")
     ap.add_argument("--max-tokens", type=int, default=1_000_000)
     ap.add_argument("--model", default="sonnet")
     ap.add_argument("--work-dir", help="default: ~/.rengine-producer/full-<task>-<time>")
@@ -369,11 +384,22 @@ def main(argv=None) -> int:
     ap.add_argument("--no-browser", action="store_true", help="skip Google in Firefox")
     ap.add_argument("--dry-run", action="store_true", help="no network, no tokens")
     a = ap.parse_args(argv)
-    until_epoch = parse_until(a.search_until) if a.search_until else None
-    if a.deadline is None and until_epoch is None:
-        ap.error("give --deadline or --search-until")
+    end_epoch = parse_until(a.end_at) if a.end_at else None
+    until_epoch = None
+    if a.deadline is None and end_epoch is None:
+        ap.error("give --deadline or --end-at")
+    if end_epoch is not None:
+        total = end_epoch - time.time()
+        if a.reserve_seconds is None:
+            a.reserve_seconds = max(1800.0, 0.3 * total)
+        until_epoch = end_epoch - a.reserve_seconds
+        if until_epoch - time.time() < 300:
+            ap.error(f"only {int(until_epoch - time.time())} s of collection would remain after the "
+                     f"{int(a.reserve_seconds)} s reserve; choose a later --end-at or a smaller --reserve-seconds")
+        print(f"run ends {time.strftime('%H:%M:%S', time.localtime(end_epoch))}; collection ends "
+              f"{time.strftime('%H:%M:%S', time.localtime(until_epoch))} (reserve {int(a.reserve_seconds)} s)", flush=True)
     if a.deadline is None:
-        a.deadline = (until_epoch - time.time()) + a.post_seconds if until_epoch else 3600
+        a.deadline = 3600.0
     prompt = Path(a.prompt_file).read_text(encoding="utf-8-sig").strip()
     if a.dry_run:
         report = f"# DRY RUN {a.task_id}\n\nNo search and no model call was made.\n\n{prompt[:200]}\n"
@@ -428,7 +454,7 @@ def main(argv=None) -> int:
             primitives=primitives, documents=lambda results: collector.documents(results, "web", fetch=True),
             bridge_rows=lambda: drained(bridge, limit=(max(0.0, search_until - time.monotonic())
                                                         if search_until is not None else 2700)) if bridge else [],
-            search_until=search_until, post_seconds=a.post_seconds, status_fn=status,
+            search_until=search_until, reserve_seconds=a.reserve_seconds or 0.0, status_fn=status,
             imported=(lambda: mine[0], lambda: mine[1]), model=a.model, deadline=a.deadline,
             max_tokens=a.max_tokens, collect_only=a.collect_only)
     finally:
