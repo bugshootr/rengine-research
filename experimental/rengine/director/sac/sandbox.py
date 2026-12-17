@@ -499,6 +499,10 @@ class Sandbox:
             return self.prim.collect(args["site"], args["query"], int(args.get("pages", 1)))
         if name == "collected":
             return self.prim.collected(int(args.get("since", 0)))
+        if name == "scholar_request":
+            return self.prim.scholar_request(args.get("queries") or [], str(args.get("reason", "")))
+        if name == "scholar_status":
+            return self.prim.scholar_status(int(args.get("since", 0)))
         if name == "budget":
             return self.budget.remaining()
         if name == "keep":
