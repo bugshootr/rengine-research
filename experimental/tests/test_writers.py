@@ -39,8 +39,8 @@ class Script:
         stage = ("outline" if intro.startswith("Plan the report") else
                  "section" if intro.startswith("You write one section") else
                  "closing" if intro.startswith("The sections of a research report") else
-                 "audit" if "Audit the draft" in intro else
-                 "revise" if intro.startswith("The report draft in draft.md") else "single")
+                 "audit" if intro.startswith("Audit selected sentences") else
+                 "revise" if intro.startswith("The report draft below") else "single")
         self.calls.append({"stage": stage, "intro": intro, "tools": tools, "max_tokens": max_tokens})
         work.mkdir(parents=True, exist_ok=True)
         (work / "usage.json").write_text(json.dumps({"tokens": self.tokens}))
@@ -48,6 +48,7 @@ class Script:
         return r(len(self.calls)) if callable(r) else r
 
 
+RISKY = f"# R\n\nThe median latency fell from 40 to 12 ms in the test ({U1}). Background text only here for context.\n"
 OUTLINE = json.dumps({"title": "T", "thesis": "X holds.", "sections": [
     {"title": "Background", "purpose": "context"}, {"title": "Findings", "purpose": "the results"}]})
 CLOSING = "## Summary\nX holds.\n\n## What is not established\nLong-term effects."
@@ -135,8 +136,8 @@ class WriterTests(unittest.TestCase):
     def test_audit_revision_applied(self):
         draft = f"# R\n\nThe latency fell to 5 ms ({U1}). More text here. " + "word " * 40 + f"\n\nSee {U2}\n"
         revised = draft.replace("5 ms", "12 ms")
-        findings = json.dumps([{"claim": "5 ms", "verdict": "contradicted", "file": "001.md", "quote": QUOTE,
-                                "fix": "12 ms"}, {"claim": "x", "verdict": "supported"}])
+        findings = json.dumps([{"id": 1, "verdict": "contradicted", "quote": QUOTE, "fix": "12 ms"},
+                               {"id": 2, "verdict": "supported"}])
         run = Script({"single": draft, "audit": findings, "revise": revised})
         out = self.write(run, audit="claims")
         self.assertEqual([c["stage"] for c in run.calls], ["single", "audit", "revise"])
@@ -146,11 +147,12 @@ class WriterTests(unittest.TestCase):
         log = json.loads((self.d / "w" / "writer-log.json").read_text())
         self.assertEqual(log["audit"]["released"], "revision")
         self.assertEqual(log["audit"]["verdicts"], {"contradicted": 1, "supported": 1})
-        self.assertFalse((self.corpus / "draft.md").exists())      # the scratch copy never stays in the corpus
+        self.assertEqual(run.calls[1]["tools"], "")                 # audit and revision are tool-less, one turn
+        self.assertEqual(run.calls[2]["tools"], "")
 
     def test_audit_guard_keeps_draft_when_revision_shrinks(self):
-        draft = f"# R\n\n" + "claim text " * 80 + f" ({U1}) ({U2})\n"
-        run = Script({"single": draft, "audit": json.dumps([{"claim": "c", "verdict": "unsupported"}]),
+        draft = f"# R\n\n" + "claim text 5 " * 80 + f" ({U1}) ({U2})\n"
+        run = Script({"single": draft, "audit": json.dumps([{"id": 1, "verdict": "unsupported"}]),
                       "revise": "# R\nshort"})
         out = self.write(run, audit="claims")
         self.assertEqual(out, draft)
@@ -158,28 +160,57 @@ class WriterTests(unittest.TestCase):
         self.assertEqual(log["audit"]["released"], "draft (revision rejected)")
 
     def test_audit_nothing_to_fix_skips_revision(self):
-        run = Script({"single": "# R\ntext", "audit": json.dumps([{"claim": "c", "verdict": "supported"},
-                                                                 {"claim": "d", "verdict": "not_checkable"}])})
+        run = Script({"single": RISKY, "audit": json.dumps([{"id": 1, "verdict": "supported"},
+                                                  {"id": 2, "verdict": "not_checkable"}])})
         self.write(run, audit="claims")
         self.assertEqual([c["stage"] for c in run.calls], ["single", "audit"])
 
     def test_audit_unparseable_reply_releases_draft(self):
-        run = Script({"single": "# R\ntext", "audit": "no json here"})
+        run = Script({"single": RISKY, "audit": "no json here"})
         out = self.write(run, audit="claims")
-        self.assertEqual(out, "# R\ntext\n")
+        self.assertEqual(out, RISKY)
 
     def test_audit_gets_deterministic_leads(self):
-        draft = f"# R\n\nSee https://invented.example/x and \"{QUOTE} in some other place entirely\"\n"
+        draft = f"# R\n\nSee https://invented.example/x for the 5 ms figure and \"{QUOTE} in some other place entirely\"\n"
         run = Script({"single": draft, "audit": "[]"})
         self.write(run, audit="claims")
         intro = run.calls[1]["intro"]
         self.assertIn("https://invented.example/x", intro)
         self.assertIn("Quoted passage not found", intro)
+        self.assertNotIn("Read", run.calls[1]["tools"])
 
     def test_audit_budget_split(self):
-        run = Script({"single": "# R", "audit": "[]"})
+        run = Script({"single": RISKY, "audit": "[]"})
         self.write(run, audit="claims")
-        self.assertEqual(run.calls[0]["max_tokens"], int(500_000 * 0.65))
+        self.assertEqual(run.calls[0]["max_tokens"], int(500_000 * 0.75))
+        self.assertLessEqual(run.calls[1]["max_tokens"], W.AUDIT_CAP)
+
+    def test_sections_variants_are_lean(self):
+        run = Script({"outline": OUTLINE, "section": "x", "closing": CLOSING})
+        self.write(run, writer="sections")
+        by = {c["stage"]: c for c in run.calls}
+        self.assertEqual(by["closing"]["tools"], "")                 # closing agent has everything inline
+        self.assertIn("at most 5 file reads", by["section"]["intro"])
+        self.assertLessEqual(max(c["max_tokens"] for c in run.calls if c["stage"] == "section"), W.SECTION_CAP)
+        many = {"sections": [{"title": f"S{i}"} for i in range(9)]}
+        self.assertEqual(len(W.parse_outline(json.dumps(many))["sections"]), 5)
+
+    def test_select_claims_picks_risky_sentences_with_excerpt(self):
+        draft = (f"# R\n\nContext sentence without any figure at all in it. The median latency fell from forty "
+                 f"to twelve milliseconds ({U1}). Another sentence with 42 widgets and 7 gadgets ({U2}).\n")
+        det = citecheck.check(draft, self.corpus)
+        items = W.select_claims(draft, self.corpus, det)
+        self.assertEqual(len(items), 2)
+        first = items[0]
+        self.assertEqual(first["file"], "001.md")
+        self.assertIn("median latency", first["excerpt"])
+        self.assertEqual(items[1]["file"], "002.md")
+        self.assertLessEqual(len(W.select_claims("x. " * 100 + draft, self.corpus, det, limit=1)), 1)
+
+    def test_no_risky_sentences_means_no_audit_call(self):
+        run = Script({"single": "# R\n\nPlain words only in this sentence about nothing in particular here."})
+        self.write(run, audit="claims")
+        self.assertEqual([c["stage"] for c in run.calls], ["single"])
 
     # citecheck
     def test_citecheck(self):
@@ -202,8 +233,11 @@ class WriterTests(unittest.TestCase):
         rows = W.estimate(12_000)
         by = {r["variant"]: r for r in rows}
         self.assertEqual(by["single / plain (current)"]["vs_current"], 1.0)
-        self.assertGreater(by["sections / plain"]["tokens"], by["single / plain (current)"]["tokens"] * 0.5)
-        self.assertGreater(by["single / plain + claim audit"]["tokens"], by["single / plain (current)"]["tokens"])
+        cur = by["single / plain (current)"]["tokens"]
+        for k in ("sections / plain", "sections / presentation", "sections / presentation + claim audit"):
+            self.assertLessEqual(by[k]["tokens"], cur)                # vy: no variant above the current writer
+        self.assertLessEqual(by["claim audit alone (added)"]["tokens"], 100_000)
+        self.assertGreater(by["single / plain + claim audit"]["tokens"], cur)
         self.assertGreater(by["single / presentation"]["tokens"], by["single / plain (current)"]["tokens"])
         self.assertIn("unmeasured", W.render(rows, W.Assumptions()))
 
