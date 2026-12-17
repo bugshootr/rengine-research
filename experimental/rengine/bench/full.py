@@ -30,6 +30,7 @@ CORPUS_TOOLS = "Read,Grep,Glob,WebSearch,WebFetch"
 WRITE_TOOLS = "Read,Grep,Glob"
 MAX_DOCS, DOC_CHARS, RESULTS = 400, 400_000, 20
 MIN_PROGRAMS = 10
+MIN_SLICE = 20.0      # deadline mode: below this many seconds left no new director turn starts
 SYNTH_RESERVE = 250_000
 DIRECTOR_CAP = 450_000
 GOOGLE_PAGES, GOOGLE_JOBS, GOOGLE_TOTAL = 5, 40, 100     # tested: 100 pages at 20 s without a CAPTCHA
@@ -96,8 +97,10 @@ OPERATORS = ('Mix broad keyword queries (for recall) with operator queries (for 
              'in:readme, language:, stars:>N. Academic APIs (OpenAlex, Crossref, Semantic Scholar, arXiv): '
              'quoted phrases only; no site: or filetype:. If an operator query returns little, drop operators.')
 
-def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: int = 14) -> tuple:
-    """Implicit-requirements pass, then the search-as-code loop. Returns (session, summary dict)."""
+def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: int = 14,
+           until: float | None = None, status_fn=None) -> tuple:
+    """Implicit-requirements pass, then the search-as-code loop. Returns (session, summary dict).
+    `until` (monotonic time) is a collection deadline: the loop then runs exactly until it (see `run_loop`)."""
     from ..director.sac.loop import run_loop
     from ..director.sac.session import SacSession
     from ..director.scoping import run_scoping
@@ -110,12 +113,21 @@ def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: 
              "browser: sdk.collect('google', query, pages) queues it (1 to 5 pages, 20 s each) and "
              "sdk.collected() returns the rows later. Use Google heavily: queue most of your Google searches in "
              "the first three rounds, about 100 result pages in total; they load in the background. "
-             f"Run at least {MIN_PROGRAMS} search rounds before DONE. Call sdk.keep(url, reason) on every source worth reading "
-             "in full.\n\n" + OPERATORS)
-    session = SacSession(primitives, {"max_total_wall_seconds": seconds, "max_programs": max_turns,
-                                      "max_calls": 600},
-                         workspace=work / "workspace", log_path=work / "sac.jsonl")
-    loop = run_loop(llm, session, task, max_turns=max_turns, token_budget=DIRECTOR_CAP, min_programs=MIN_PROGRAMS)
+             + ("Collection runs until a fixed end time and every turn tells you the time left: you cannot "
+                "stop early, so keep finding new angles, skip a provider that is blocked or rate-limited, "
+                "and do not start work that cannot finish before the end. " if until is not None else
+                f"Run at least {MIN_PROGRAMS} search rounds before DONE. ")
+             + "Call sdk.keep(url, reason) on every source worth reading in full.\n\n" + OPERATORS)
+    if until is not None:      # time is the only budget that ends the search; the call and program caps scale with it
+        seconds = max(60.0, until - time.monotonic())
+        caps = {"max_total_wall_seconds": seconds * 2, "max_programs": 10_000,
+                "max_calls": max(600, int(seconds / 2)), "max_rpc": 100_000,
+                "per_primitive": {"search": 10_000, "fetch": 3_000, "collect": 500, "collected": 3_000}}
+    else:
+        caps = {"max_total_wall_seconds": seconds, "max_programs": max_turns, "max_calls": 600}
+    session = SacSession(primitives, caps, workspace=work / "workspace", log_path=work / "sac.jsonl")
+    loop = run_loop(llm, session, task, max_turns=max_turns, token_budget=DIRECTOR_CAP, min_programs=MIN_PROGRAMS,
+                    deadline=until, status_fn=status_fn, min_slice=MIN_SLICE)
     for failure in (scoped.error if scoped.status != "ok" else "", loop.summary if loop.status == "llm_error" else ""):
         if re.search(r"limit|429|overloaded", failure, re.I) or (failure and loop.status == "llm_error"):
             raise RuntimeError(f"director model call failed: {failure}")   # never go on with less collection
@@ -203,22 +215,31 @@ def add_to_corpus(folder: Path, docs: dict) -> int:
 
 def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, documents, bridge_rows=list,
             imported=(list, list), model: str = "sonnet", deadline: float = 3600,
-            max_tokens: int = 1_000_000, collect_only: bool = False) -> str:
-    """`llm(prompt) -> Response` and `usage()` for the director; `documents(results) -> corpus docs`."""
+            max_tokens: int = 1_000_000, collect_only: bool = False, search_until: float | None = None,
+            post_seconds: float = 3600, status_fn=None) -> str:
+    """`llm(prompt) -> Response` and `usage()` for the director; `documents(results) -> corpus docs`.
+    `search_until` (monotonic time): collection runs until exactly then; reading and writing get `post_seconds`
+    after it (`deadline` is then unused). Without it the old behavior applies: `deadline` covers everything."""
     start = time.monotonic()
-    left = lambda: deadline - (time.monotonic() - start)
+    if search_until is None:
+        left = lambda: deadline - (time.monotonic() - start)
+    else:
+        post = {}
+        left = lambda: post.setdefault("end", time.monotonic() + post_seconds) - time.monotonic()
     work.mkdir(parents=True, exist_ok=True)
     corpus = work / "corpus"
     if (work / "collection.json").exists():         # a retry after a stopped run: collection is kept
         spent = json.loads((work / "collection.json").read_text("utf-8"))["director_tokens"]
     else:
-        session, info = direct(prompt, work, llm, primitives, deadline * 0.35)
+        session, info = direct(prompt, work, llm, primitives, deadline * 0.35, until=search_until, status_fn=status_fn)
         found = leads(session, bridge_rows())
         mine, threads = imported[0](), imported[1]()
         docs = {d["id"]: d for d in documents(mine + found[:max(0, MAX_DOCS - len(mine))])}
         docs.update({d["id"]: d for d in threads})
         counts = write_corpus(corpus, docs)
         spent = weighted_usage(usage())
+        if search_until is not None:
+            post.pop("end", None)           # reading and writing time starts when collection and fetching are over
         info.update(director_tokens=spent, leads=len(found), imported=len(mine) + len(threads), documents=counts,
                     collection_seconds=round(time.monotonic() - start))
         (work / "collection.json").write_text(json.dumps(info, indent=1, ensure_ascii=False), "utf-8")
@@ -260,8 +281,13 @@ class PagedCollector:
         return self.inner.results(since)
 
 
-def patient(llm, wait: float = 600, tries: int = 36):
-    """A usage limit pauses the director where it is; nothing collected is lost or redone."""
+def patient(llm, wait: float = 600, tries: int = 36, until: float | None = None, clock=time.monotonic,
+            sleep=time.sleep):
+    """A usage limit pauses the director where it is; nothing collected is lost or redone. With `until` (the
+    collection deadline) the wait never runs past it: the pause is shortened to the deadline, and at the
+    deadline the call raises `DeadlineReached`, so the pause costs collection time but cannot move the end."""
+    from ..director.sac.loop import DeadlineReached
+
     def call(prompt):
         for _ in range(tries):
             try:
@@ -270,7 +296,14 @@ def patient(llm, wait: float = 600, tries: int = 36):
                 if not re.search(r"limit|429|overloaded", str(e), re.I):
                     raise
                 print(f"{time.strftime('%H:%M:%S')} director waiting for the usage limit: {str(e)[:160]}", flush=True)
-                time.sleep(wait)
+                if until is None:
+                    sleep(wait)
+                    continue
+                if clock() >= until:
+                    raise DeadlineReached(str(e)[:160])
+                sleep(max(0.0, min(wait, until - clock())))
+        if until is not None and clock() >= until:
+            raise DeadlineReached("usage limit until the deadline")
         return llm(prompt)
     return call
 
@@ -281,6 +314,22 @@ def drained(bridge, limit: float = 2700) -> list:
     while (bridge.queue or bridge.current) and time.monotonic() < end:
         time.sleep(2)
     return list(bridge.rows.values())
+
+
+def parse_until(text: str, now: float | None = None) -> float:
+    """A wall-clock end time as a Unix timestamp. HH:MM means its next occurrence in local time."""
+    from datetime import datetime, timedelta
+    now = time.time() if now is None else now
+    text = text.strip()
+    m = re.fullmatch(r"\+(\d+(?:\.\d+)?)\s*([smh])", text)
+    if m:
+        return now + float(m.group(1)) * {"s": 1, "m": 60, "h": 3600}[m.group(2)]
+    m = re.fullmatch(r"(\d{1,2}):(\d{2})", text)
+    if m:
+        base = datetime.fromtimestamp(now)
+        t = base.replace(hour=int(m.group(1)), minute=int(m.group(2)), second=0, microsecond=0)
+        return (t if t.timestamp() > now else t + timedelta(days=1)).timestamp()
+    return datetime.fromisoformat(text).timestamp()
 
 
 def serve(bridge, port: int, stop: threading.Event) -> threading.Thread:
@@ -304,7 +353,11 @@ def main(argv=None) -> int:
     ap.add_argument("--prompt-file", required=True)
     ap.add_argument("--out-file", required=True)
     ap.add_argument("--task-id", required=True)
-    ap.add_argument("--deadline", type=float, required=True, help="seconds for the whole task")
+    ap.add_argument("--deadline", type=float, default=None, help="seconds for the whole task (old behavior)")
+    ap.add_argument("--search-until", help="exact end of collection: HH:MM (next occurrence, local time), an ISO "
+                    "datetime, or +90m / +2h / +3600s. The director cannot stop earlier and is told the time left.")
+    ap.add_argument("--post-seconds", type=float, default=3600,
+                    help="with --search-until: time for fetching, reading and writing after the search ends")
     ap.add_argument("--max-tokens", type=int, default=1_000_000)
     ap.add_argument("--model", default="sonnet")
     ap.add_argument("--work-dir", help="default: ~/.rengine-producer/full-<task>-<time>")
@@ -316,6 +369,11 @@ def main(argv=None) -> int:
     ap.add_argument("--no-browser", action="store_true", help="skip Google in Firefox")
     ap.add_argument("--dry-run", action="store_true", help="no network, no tokens")
     a = ap.parse_args(argv)
+    until_epoch = parse_until(a.search_until) if a.search_until else None
+    if a.deadline is None and until_epoch is None:
+        ap.error("give --deadline or --search-until")
+    if a.deadline is None:
+        a.deadline = (until_epoch - time.time()) + a.post_seconds if until_epoch else 3600
     prompt = Path(a.prompt_file).read_text(encoding="utf-8-sig").strip()
     if a.dry_run:
         report = f"# DRY RUN {a.task_id}\n\nNo search and no model call was made.\n\n{prompt[:200]}\n"
@@ -353,13 +411,24 @@ def main(argv=None) -> int:
     primitives = EnginePrimitives(
         collector.sources, collector.http, collector.cooldowns, no_fetch=collector.cfg["network"]["no_fetch_domains"],
         collector=PagedCollector(BridgeCollector(bridge, ["google"], GOOGLE_JOBS)) if bridge else None)
+    search_until = (time.monotonic() + max(0.0, until_epoch - time.time())) if until_epoch else None
+    paged = primitives.collector if hasattr(primitives, "collector") else None
+
+    def status():
+        if not bridge:
+            return "Google is off for this run."
+        queued = max(0, (paged.pages if paged else 0) - len(bridge.pages))
+        return (f"Google pages queued or loading: {queued} (about 20 s each, loaded one after another); "
+                f"{max(0, GOOGLE_TOTAL - (paged.pages if paged else 0))} of {GOOGLE_TOTAL} pages left to queue.")
     since = a.since if a.since is not None else time.time()
     mine = imports(Path(a.imports_dir), since)
     try:
         report = produce(
-            prompt, work, exe=[exe], llm=patient(cli_llm(provider)), usage=lambda: provider.usage, primitives=primitives,
-            documents=lambda results: collector.documents(results, "web", fetch=True),
-            bridge_rows=lambda: drained(bridge) if bridge else [],
+            prompt, work, exe=[exe], llm=patient(cli_llm(provider), until=search_until), usage=lambda: provider.usage,
+            primitives=primitives, documents=lambda results: collector.documents(results, "web", fetch=True),
+            bridge_rows=lambda: drained(bridge, limit=(max(0.0, search_until - time.monotonic())
+                                                        if search_until is not None else 2700)) if bridge else [],
+            search_until=search_until, post_seconds=a.post_seconds, status_fn=status,
             imported=(lambda: mine[0], lambda: mine[1]), model=a.model, deadline=a.deadline,
             max_tokens=a.max_tokens, collect_only=a.collect_only)
     finally:
