@@ -196,11 +196,15 @@ time.sleep(30)
             with mock.patch.object(F, "MIN_SLICE", 0.5):
                 report = F.produce("what is it", d / "work", exe=[sys.executable, str(d / "fake.py")], llm=llm,
                                    usage=lambda: {"input_tokens": 200, "output_tokens": 20}, primitives=prim,
-                                   documents=documents, search_until=T.monotonic() + 3, post_seconds=120)
+                                   documents=documents, search_until=T.monotonic() + 3, reserve_seconds=60)
             self.assertEqual(report, "# Report\n")
             info = json.loads((d / "work" / "collection.json").read_text("utf-8"))
             self.assertEqual(info["loop_status"], "deadline")
             self.assertGreaterEqual(info["collection_seconds"], 2)
+            timing = json.loads((d / "work" / "post-timing.json").read_text("utf-8"))
+            self.assertEqual(timing["reserve_seconds"], 60)
+            self.assertEqual(timing["overrun_seconds"], 0)
+            self.assertIn("synthesis_seconds", timing)
 
     def test_usage_limit_pauses_the_director_call(self):
         calls = []
