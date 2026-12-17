@@ -171,6 +171,39 @@ time.sleep(30)
             call("p")
         self.assertEqual(slept, [600, 400])
 
+    def test_director_cap_scales_with_time_and_learns_from_runs(self):
+        from rengine.bench import tokenrate as TR
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+            log = Path(tmp) / "u.json"
+            cap1, why = TR.cap_for(log, 1500, 1_000_000)           # seed only: 8333 tok/min, margin 2
+            self.assertEqual((why["tokens_per_minute"], why["margin"], why["bound_by"]), (8333, 2.0, "rate"))
+            self.assertEqual(cap1, int(8333.33 * 25 * 2))
+            self.assertEqual(TR.cap_for(log, 7200, 1_000_000)[1]["bound_by"], "ceiling")
+            cap_short, _ = TR.cap_for(log, 600, 1_000_000)
+            self.assertLess(cap_short, cap1)
+            self.assertEqual(TR.cap_for(log, 60, 1_000_000)[1]["bound_by"], "floor")
+            for _ in range(3):                                      # real runs at 20k tokens / minute
+                TR.record(log, 200_000, 600, 10, "deadline", cap1)
+            cap2, why2 = TR.cap_for(log, 1800, 1_000_000)
+            self.assertGreater(why2["tokens_per_minute"], 8333)
+            self.assertEqual((why2["real_runs"], why2["margin"]), (3, 1.5))
+            self.assertLessEqual(cap2, 500_000)                     # never above half of the total budget
+            self.assertEqual(TR.load(None)[0]["seed"], True)
+
+    def test_produce_records_cap_and_usage(self):
+        prim = StaticPrimitives({"searxng": {"a b": [{"url": "https://example.org/a", "title": "Full one"}]}})
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+            d = Path(tmp)
+            (d / "fake.py").write_text(FAKE, encoding="utf-8")
+            with mock.patch.object(F, "MIN_PROGRAMS", 0):
+                F.produce("what is it", d / "work", exe=[sys.executable, str(d / "fake.py")], llm=scripted(),
+                          usage=lambda: {"input_tokens": 200, "output_tokens": 20}, primitives=prim,
+                          documents=documents, deadline=120, usage_log=d / "u.json")
+            info = json.loads((d / "work" / "collection.json").read_text("utf-8"))
+            self.assertEqual(info["director_cap"]["bound_by"], "floor")
+            rows = json.loads((d / "u.json").read_text("utf-8"))
+            self.assertEqual((len(rows), rows[0]["rounds"], rows[0]["status"]), (1, 1, "done"))
+
     def test_parse_until(self):
         import time as T
         now = T.mktime((2026, 12, 17, 10, 0, 0, 0, 0, -1))
