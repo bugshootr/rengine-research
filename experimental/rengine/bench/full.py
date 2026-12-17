@@ -24,7 +24,7 @@ from pathlib import Path
 
 from ..config import load_profile
 from ..llm_cli import CLIProvider, find_cli
-from . import claude_only, tokenrate
+from . import claude_only, tokenrate, writers
 
 CORPUS_TOOLS = "Read,Grep,Glob,WebSearch,WebFetch"
 WRITE_TOOLS = "Read,Grep,Glob"
@@ -218,7 +218,8 @@ def add_to_corpus(folder: Path, docs: dict) -> int:
 def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, documents, bridge_rows=list,
             imported=(list, list), model: str = "sonnet", deadline: float = 3600,
             max_tokens: int = 1_000_000, collect_only: bool = False, search_until: float | None = None,
-            reserve_seconds: float = 0.0, status_fn=None, usage_log: Path | None = None) -> str:
+            reserve_seconds: float = 0.0, status_fn=None, usage_log: Path | None = None,
+            writer: str = "single", fmt: str = "plain", audit: str = "none") -> str:
     """`llm(prompt) -> Response` and `usage()` for the director; `documents(results) -> corpus docs`.
     `search_until` (monotonic time, the run end minus `reserve_seconds`): collection runs until exactly then.
     The later phases (fetching, reading, writing) are then never limited by time: if the reserve was too small
@@ -271,9 +272,12 @@ def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, 
         timing["research_seconds"] = round(time.monotonic() - mark)
     mark = time.monotonic()
     used = json.loads((work / "research" / "usage.json").read_text("utf-8"))["tokens"]
-    report = claude_only.produce(prompt, work / "synthesis", tools=WRITE_TOOLS, intro=SYNTH,
-                                 max_tokens=max(200_000, max_tokens - spent - used), deadline=max(300.0, left()),
-                                 write_reserve=100_000, **common)
+    def run(p, d, *, intro, tools, max_tokens, deadline):
+        return claude_only.produce(p, d, tools=tools, intro=intro, max_tokens=max_tokens, deadline=deadline,
+                                   write_reserve=100_000, **common)
+    report = writers.write_report(prompt, work, corpus, run=run, writer=writer, fmt=fmt, audit=audit,
+                                  max_tokens=max(200_000, max_tokens - spent - used),
+                                  deadline=max(300.0, left()), base_intro=SYNTH)
     timing["synthesis_seconds"] = round(time.monotonic() - mark)
     if search_until is not None:
         timing["post_collection_seconds"] = round(time.monotonic() - search_until)
@@ -389,6 +393,12 @@ def main(argv=None) -> int:
     ap.add_argument("--corpus-from", help="corpus-only arm: the work dir of a finished full run")
     ap.add_argument("--collect-only", action="store_true",
                     help="director and collection only; a later run with the same --work-dir reads and writes")
+    ap.add_argument("--writer", choices=writers.WRITERS, default="single",
+                    help="single: one fresh writer (current); sections: outline, one agent per section, closing")
+    ap.add_argument("--format", choices=writers.FORMATS, default="plain", dest="fmt",
+                    help="presentation adds a format policy to the writer prompt")
+    ap.add_argument("--audit", choices=writers.AUDITS, default="none",
+                    help="claims: audit the draft's claims against the originals and apply minimal fixes")
     ap.add_argument("--no-browser", action="store_true", help="skip Google in Firefox")
     ap.add_argument("--dry-run", action="store_true", help="no network, no tokens")
     a = ap.parse_args(argv)
@@ -465,7 +475,8 @@ def main(argv=None) -> int:
             search_until=search_until, reserve_seconds=a.reserve_seconds or 0.0, status_fn=status,
             usage_log=Path.home() / ".rengine-producer" / "director-usage.json",
             imported=(lambda: mine[0], lambda: mine[1]), model=a.model, deadline=a.deadline,
-            max_tokens=a.max_tokens, collect_only=a.collect_only)
+            max_tokens=a.max_tokens, collect_only=a.collect_only,
+            writer=a.writer, fmt=a.fmt, audit=a.audit)
     finally:
         if stop:
             stop.set()
