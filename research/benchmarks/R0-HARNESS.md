@@ -71,3 +71,16 @@ Owner decision, 2026-12-16: the R0 baseline is plain Claude research with no REn
 1. Fetch the two datasets on the PC (the cloud copy is not persisted): `perplexity-ai/draco` file `test.jsonl` and `ScaleAI/researchrubrics` file `processed_data.jsonl`, into `C:\Users\DailyUser\Claude\RE\data\bench\`, then run `inspect` for both (expect no warnings). The PC thread can do this; no action from you unless it is blocked.
 2. Approve the R0 grading mode and budget (section 4) and the judge (Claude CLI, optionally GPT as second judge) before any `--confirm-spend` run.
 3. Open item for me or the PC thread: verify DRACO Appendix C.5 text against the harness prompt from the arXiv PDF.
+
+
+## Deadline-driven collection (2026-12-17, standing rule from vy)
+
+`python -m rengine.bench.full ... --search-until 14:30 [--post-seconds 3600]` (HH:MM next occurrence in local time, ISO datetime, or `+90m`). Collection then runs until exactly that time. Without `--search-until` the old behavior (and the 10-round floor) is unchanged.
+
+- The director may not stop early: `DONE:` is refused while time remains, with a rotating instruction to widen or vary queries (new vocabulary, other providers/operators, citation chasing, counter-evidence, other languages and venues, adjacent sub-directions). `max_turns`, the round floor and the program/call caps do not bind (caps scale with the time); only the director token cap (450k), a model error, or the end time stop it.
+- Each turn the director is told the time left and a phase: breadth (first half), depth/gap-filling (to 85%), wrap-up/verification (last 15%, start only what can finish). Google queue depth is shown so it does not queue pages that cannot load. Per-program wall time is cut to the time left. Older turns are shortened in the prompt.
+- Rate limits and blocks: provider errors come back as program output and the director is told to skip that provider; Google blocks/filters were already skipped, not retried.
+- Google pages still queued at the end are dropped (the drain waits only until the end time, not 45 minutes).
+- Usage-window pauses (Claude Pro 5-hour window): the pause is wall-clock time and does not extend the end. A pause is shortened to the deadline, and at the deadline collection ends (`loop_status: deadline`). A limit hit late in collection also leaves less window for reading and writing, which draw on the same quota; that part still waits per the existing `patient` rule. Starting a deadline run with a nearly spent window wastes collection time.
+- `--search-until` is the end of collection. Fetching the pages found, reading and writing then get `--post-seconds` (default 3600) on top. If vy means the end of the whole run, use `--search-until` earlier by that amount.
+- The 450k director token cap can still end collection before the deadline on long runs. It is a budget, not director judgment, and is reported as `token_cap`.

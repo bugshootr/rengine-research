@@ -104,6 +104,104 @@ time.sleep(30)
         res = run_loop(lambda p: Response(next(replies), {}), Session(), "t", max_turns=8, min_programs=2)
         self.assertEqual((res.status, res.programs, res.summary), ("done", 2, "ok"))
 
+    def _clocked(self, replies, deadline, step=60.0, **kw):
+        from rengine.director.directors import Response
+        from rengine.director.sac.loop import run_loop
+        t = [0.0]
+        prompts, it = [], iter(replies)
+
+        def llm(prompt):
+            prompts.append(prompt)
+            t[0] += step
+            r = next(it)
+            if isinstance(r, Exception):
+                raise r
+            return Response(r, {})
+
+        class Session:
+            limits = type("L", (), {"max_wall_seconds": 120.0})()
+            runs = 0
+
+            def run(self, prog):
+                Session.runs += 1
+                return "seen"
+
+        res = run_loop(llm, Session(), "t", deadline=deadline, clock=lambda: t[0], **kw)
+        return res, prompts, Session
+
+    def test_deadline_ignores_done_and_floor_until_time_is_up(self):
+        prog = "```python\nx\n```"
+        res, prompts, sess = self._clocked(["DONE: nothing", prog, "DONE: again", prog, "DONE: x"] * 3, 600.0)
+        self.assertEqual(res.status, "deadline")
+        self.assertGreaterEqual(res.turns, 9)               # far past max_turns / min_programs behavior
+        self.assertIn("DONE refused", prompts[1])
+        self.assertIn("time left", prompts[0])
+        self.assertIn("Phase: breadth", prompts[0])
+        self.assertIn("Phase: wrap-up", prompts[-1])
+        self.assertNotEqual(prompts[2].split("DONE refused")[-1][:300], prompts[4].split("DONE refused")[-1][:300])
+
+    def test_deadline_shortens_per_program_wall_near_the_end(self):
+        res, _, sess = self._clocked(["```python\nx\n```"] * 20, 130.0)
+        self.assertEqual(res.status, "deadline")
+
+    def test_deadline_survives_idle_replies_and_stops_on_deadline_reached(self):
+        from rengine.director.sac.loop import DeadlineReached
+        res, _, _ = self._clocked(["hm", "hm", "```python\nx\n```", DeadlineReached("limit")], 10_000.0)
+        self.assertEqual((res.status, res.programs), ("deadline", 1))
+
+    def test_deadline_model_error_is_reported_not_swallowed(self):
+        res, _, _ = self._clocked([RuntimeError("boom")], 10_000.0)
+        self.assertEqual(res.status, "llm_error")
+
+    def test_no_deadline_keeps_the_floor(self):
+        self.test_director_cannot_stop_before_the_floor()
+
+    def test_patient_never_waits_past_the_deadline(self):
+        from rengine.director.sac.loop import DeadlineReached
+        t, slept = [0.0], []
+
+        def llm(prompt):
+            raise RuntimeError("You've hit your session limit")
+
+        def sleep(x):
+            slept.append(x)
+            t[0] += x
+        call = F.patient(llm, wait=600, until=1000.0, clock=lambda: t[0], sleep=sleep)
+        with self.assertRaises(DeadlineReached):
+            call("p")
+        self.assertEqual(slept, [600, 400])
+
+    def test_parse_until(self):
+        import time as T
+        now = T.mktime((2026, 12, 17, 10, 0, 0, 0, 0, -1))
+        self.assertEqual(F.parse_until("+90m", now), now + 5400)
+        self.assertEqual(F.parse_until("11:30", now), now + 5400)
+        self.assertEqual(F.parse_until("09:00", now), now + 23 * 3600)      # next occurrence
+        self.assertEqual(F.parse_until("2026-12-17T12:00", now), now + 7200)
+
+    def test_search_until_runs_collection_to_the_deadline_then_reads_and_writes(self):
+        prim = StaticPrimitives({"searxng": {"a b": [{"url": "https://example.org/a", "title": "Full one"}]}})
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+            d = Path(tmp)
+            (d / "fake.py").write_text(FAKE, encoding="utf-8")
+            import time as T
+            import itertools
+            replies = itertools.chain(
+                ["not json", "```python\nr = sdk.search('searxng', 'a b')\nsdk.keep(r['results'][0]['url'], 'g')\n```"],
+                itertools.repeat("DONE: early"))
+
+            def llm(prompt):
+                T.sleep(0.2)
+                return Response(next(replies), usage={"input_tokens": 100, "output_tokens": 10})
+            with mock.patch.object(F, "MIN_SLICE", 0.5):
+                report = F.produce("what is it", d / "work", exe=[sys.executable, str(d / "fake.py")], llm=llm,
+                                   usage=lambda: {"input_tokens": 200, "output_tokens": 20}, primitives=prim,
+                                   documents=documents, search_until=T.monotonic() + 3, post_seconds=120)
+            self.assertEqual(report, "# Report\n")
+            info = json.loads((d / "work" / "collection.json").read_text("utf-8"))
+            self.assertEqual(info["loop_status"], "deadline")
+            self.assertGreaterEqual(info["collection_seconds"], 2)
+
     def test_usage_limit_pauses_the_director_call(self):
         calls = []
 
