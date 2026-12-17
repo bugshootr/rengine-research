@@ -99,6 +99,18 @@ class _SDK:
     def collected(self, since=0):
         return _rpc("collected", {"since": int(since)})
 
+    def scholar_request(self, queries, reason=""):
+        """Ask the person for manual Google Scholar searches (at most a few per run; never waits). Queries may
+        use Scholar operators. Returns {accepted, ...}; a refusal is a normal reply, not an error."""
+        if isinstance(queries, str):
+            queries = [queries]
+        return _rpc("scholar_request", {"queries": [str(q) for q in list(queries)[:20]],
+                                        "reason": str(reason)[:300]})
+
+    def scholar_status(self, since=0):
+        """Requests and their state, plus the Scholar rows the person has exported so far."""
+        return _rpc("scholar_status", {"since": int(since)})
+
     def budget(self):
         return _rpc("budget", {})
 

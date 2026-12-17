@@ -33,6 +33,20 @@ class Primitives:
     def collected(self, since: int = 0) -> dict:                          # pragma: no cover
         raise NotImplementedError
 
+    # Manual Scholar requests: `scholar` is a desk (bench.scholar_desk.ScholarDesk or a test double) with
+    # `request(queries, reason)` and `status(since)`. Not metered: the desk has its own caps and never blocks.
+    scholar = None
+
+    def scholar_request(self, queries, reason: str = "") -> dict:
+        if self.scholar is None:
+            raise PrimitiveError("no_scholar", "manual Scholar requests are not enabled for this run")
+        return self.scholar.request(queries, reason)
+
+    def scholar_status(self, since: int = 0) -> dict:
+        if self.scholar is None:
+            raise PrimitiveError("no_scholar", "manual Scholar requests are not enabled for this run")
+        return self.scholar.status(since)
+
 
 def search_result(r) -> dict:
     """A RawResult as a plain dict. The heavy `payload` is dropped on purpose."""

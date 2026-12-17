@@ -98,6 +98,13 @@ OPERATORS = ('Mix broad keyword queries (for recall) with operator queries (for 
              'in:readme, language:, stars:>N. Academic APIs (OpenAlex, Crossref, Semantic Scholar, arXiv): '
              'quoted phrases only; no site: or filetype:. If an operator query returns little, drop operators.')
 
+SCHOLAR_NOTE = ("\n\nGoogle Scholar cannot be automated. If, while collecting, you find a gap that Scholar would "
+                "fill (a literature the other providers miss), call sdk.scholar_request(queries, reason): the "
+                "person runs those searches by hand and exports them. It is slow and limited to a few short "
+                "requests per run, so ask only for specific, high-value queries, and keep collecting without "
+                "waiting. The turn header says whether you can still ask.")
+
+
 def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: int = 14,
            until: float | None = None, status_fn=None, director_cap: int = 0) -> tuple:
     """Implicit-requirements pass, then the search-as-code loop. Returns (session, summary dict).
@@ -118,7 +125,8 @@ def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: 
                 "stop early, so keep finding new angles, skip a provider that is blocked or rate-limited, "
                 "and do not start work that cannot finish before the end. " if until is not None else
                 f"Run at least {MIN_PROGRAMS} search rounds before DONE. ")
-             + "Call sdk.keep(url, reason) on every source worth reading in full.\n\n" + OPERATORS)
+             + "Call sdk.keep(url, reason) on every source worth reading in full.\n\n" + OPERATORS
+             + (SCHOLAR_NOTE if getattr(primitives, "scholar", None) is not None else ""))
     if until is not None:      # time is the only budget that ends the search; the call and program caps scale with it
         seconds = max(60.0, until - time.monotonic())
         caps = {"max_total_wall_seconds": seconds * 2, "max_programs": 10_000,
@@ -166,13 +174,16 @@ def imports(folder: Path, since: float) -> tuple[list, list, list]:
     for p in sorted(folder.glob("*")):
         if not p.is_file() or p.stat().st_mtime < since:
             continue
-        if re.fullmatch(r"[a-z]+-results-.*\.csv", p.name):
-            for found in read_bookmarklet(p).values():
-                rows += found
-        elif p.suffix == ".jsonl" and "reddrix" in p.name.lower():
-            for found in read_reddrix(p).values():
-                docs += found
-        else:
+        try:      # a file the person is still saving must not stop the run: it is read at the next call
+            if re.fullmatch(r"[a-z]+-results-.*\.csv", p.name):
+                for found in read_bookmarklet(p).values():
+                    rows += found
+            elif p.suffix == ".jsonl" and "reddrix" in p.name.lower():
+                for found in read_reddrix(p).values():
+                    docs += found
+            else:
+                continue
+        except (OSError, ValueError):
             continue
         names.append(p.name)
     return rows, docs, names
@@ -400,6 +411,8 @@ def main(argv=None) -> int:
     ap.add_argument("--audit", choices=writers.AUDITS, default="none",
                     help="claims: audit the draft's claims against the originals and apply minimal fixes")
     ap.add_argument("--no-browser", action="store_true", help="skip Google in Firefox")
+    ap.add_argument("--no-scholar-requests", action="store_true",
+                    help="with --end-at the director may ask for manual Scholar searches mid-run; this turns it off")
     ap.add_argument("--dry-run", action="store_true", help="no network, no tokens")
     a = ap.parse_args(argv)
     end_epoch = parse_until(a.end_at) if a.end_at else None
@@ -457,15 +470,24 @@ def main(argv=None) -> int:
         collector=PagedCollector(BridgeCollector(bridge, ["google"], GOOGLE_JOBS)) if bridge else None)
     search_until = (time.monotonic() + max(0.0, until_epoch - time.time())) if until_epoch else None
     paged = primitives.collector if hasattr(primitives, "collector") else None
+    since = a.since if a.since is not None else time.time()
+    desk = None
+    if until_epoch and not a.no_scholar_requests:
+        from ..claude_director.live import normalize_url
+        from .scholar_desk import ScholarDesk
+        desk = ScholarDesk(work, Path(a.imports_dir), since, until_epoch,
+                           known=lambda: {normalize_url(r["url"]) or r["url"] for r in list(bridge.rows.values())} if bridge else set())
+        primitives.scholar = desk
 
     def status():
-        if not bridge:
-            return "Google is off for this run."
-        queued = max(0, (paged.pages if paged else 0) - len(bridge.pages))
-        return (f"Google pages queued or loading: {queued} (about 20 s each, loaded one after another); "
-                f"{max(0, GOOGLE_TOTAL - (paged.pages if paged else 0))} of {GOOGLE_TOTAL} pages left to queue.")
-    since = a.since if a.since is not None else time.time()
-    mine = imports(Path(a.imports_dir), since)
+        text = "Google is off for this run."
+        if bridge:
+            queued = max(0, (paged.pages if paged else 0) - len(bridge.pages))
+            text = (f"Google pages queued or loading: {queued} (about 20 s each, loaded one after another); "
+                    f"{max(0, GOOGLE_TOTAL - (paged.pages if paged else 0))} of {GOOGLE_TOTAL} pages left to queue.")
+        return text + (" " + desk.line() if desk else "")
+    fresh = lambda: imports(Path(a.imports_dir), since)       # re-read at each use: exports arrive during the run
+    mine = ([], [], [])
     try:
         report = produce(
             prompt, work, exe=[exe], llm=patient(cli_llm(provider), until=search_until), usage=lambda: provider.usage,
@@ -474,12 +496,15 @@ def main(argv=None) -> int:
                                                         if search_until is not None else 2700)) if bridge else [],
             search_until=search_until, reserve_seconds=a.reserve_seconds or 0.0, status_fn=status,
             usage_log=Path.home() / ".rengine-producer" / "director-usage.json",
-            imported=(lambda: mine[0], lambda: mine[1]), model=a.model, deadline=a.deadline,
+            imported=(lambda: fresh()[0], lambda: fresh()[1]), model=a.model, deadline=a.deadline,
             max_tokens=a.max_tokens, collect_only=a.collect_only,
             writer=a.writer, fmt=a.fmt, audit=a.audit)
     finally:
         if stop:
             stop.set()
+        mine = fresh()
+        if desk:
+            desk.finalize()
         parts = work / ("components-read.json" if (work / "components.json").exists() else "components.json")
         parts.write_text(json.dumps(
             {"browser_connected": bool(bridge and bridge.connected), "google_pages": len(bridge.pages) if bridge else 0,
