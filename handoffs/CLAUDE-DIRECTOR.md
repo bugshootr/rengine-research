@@ -113,3 +113,28 @@ Adopt or reject a change only on the DRACO and ResearchRubrics methodologies, wi
 setup, followed as published. Recall, tokens, time, blocks and CAPTCHAs are diagnostics, not decision criteria. The
 first full run (local LLM inference, not a benchmark task) measures cost and pipeline health only. R0 uses benchmark
 tasks. Both benchmarks use LLM judges, so grading tokens belong in the budget.
+
+## R0 comparison, one DRACO task (17-12-2026)
+
+Task 35bc9c48 (process tracing vs Bayesian causal inference). Judge: Claude Sonnet, DRACO per-criterion prompts, one pass
+(not the official judge). One task, so no adopt/reject decision follows from it.
+
+| arm | DRACO normalized | facts | breadth/depth | weighted tokens |
+|---|---|---|---|---|
+| Claude only | 59.8 | 55 | 29 | 118k (3 min) |
+| Full REngine (`--end-at +60m`) | 51.3 | 42 | 29 | ~1.15M: director 502k, research 256k (hit its limit), writer 393k |
+| Corpus + max 10 follow-ups (9 used) | 59.3 | 48 | 57 | 567k + 502k shared collection |
+
+Grading: 144 calls, ~15k input tokens each.
+
+Known problems to fix before the next run:
+- Director hit its scaled token cap (500k) 16 min before the planned collection end (~37k tokens/min, seed was 8.3k).
+  This starved the research phase.
+- Google showed a verification check at page 74 (28.7 min). Semantic Scholar was rate limited. Reddit, GitHub and YouTube
+  were available but never queried.
+- Follow-up reasons were not logged: the model issued web calls without the `FOLLOW-UP:` line.
+- A temporary Firefox add-on is unloaded on every Firefox restart (reload through about:debugging).
+- A filtering proxy with a duplicated root needs `RENGINE_AGENT_CA` for the CLI's WebFetch.
+
+Run files (user's PC, outside the repo): `_work/r0` (reports, grades, manifest), `C:/research-pipeline/r0-full/draco-35bc-v3`.
+
