@@ -1,0 +1,122 @@
+[
+ {
+  "T": 8000,
+  "mode": "bm25",
+  "secs": 0.9,
+  "items": "5/21",
+  "crit": "4/7",
+  "crit_detail": {
+   "bayesian-identification-criteria": 0,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman": 0,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield": 1,
+   "post-treatment-conditioning-definition": 2,
+   "collider-bad-controls": 1,
+   "qca-causal-asymmetry": 0,
+   "democratic-breakdown-integration": 1
+  },
+  "docs": 87,
+  "passages": 254,
+  "tokens": 71346,
+  "dense": "off"
+ },
+ {
+  "T": 8000,
+  "mode": "dense",
+  "secs": 8.0,
+  "items": "7/21",
+  "crit": "5/7",
+  "crit_detail": {
+   "bayesian-identification-criteria": 0,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman": 0,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield": 1,
+   "post-treatment-conditioning-definition": 2,
+   "collider-bad-controls": 1,
+   "qca-causal-asymmetry": 1,
+   "democratic-breakdown-integration": 2
+  },
+  "docs": 78,
+  "passages": 251,
+  "tokens": 71357,
+  "dense": "model2vec:minishlab/potion-multilingual-128M"
+ },
+ {
+  "T": 16000,
+  "mode": "bm25",
+  "secs": 1.0,
+  "items": "10/21",
+  "crit": "6/7",
+  "crit_detail": {
+   "bayesian-identification-criteria": 0,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman": 1,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield": 2,
+   "post-treatment-conditioning-definition": 2,
+   "collider-bad-controls": 1,
+   "qca-causal-asymmetry": 1,
+   "democratic-breakdown-integration": 3
+  },
+  "docs": 112,
+  "passages": 496,
+  "tokens": 142146,
+  "dense": "off"
+ },
+ {
+  "T": 16000,
+  "mode": "dense",
+  "secs": 7.8,
+  "items": "9/21",
+  "crit": "6/7",
+  "crit_detail": {
+   "bayesian-identification-criteria": 0,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman": 1,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield": 1,
+   "post-treatment-conditioning-definition": 2,
+   "collider-bad-controls": 1,
+   "qca-causal-asymmetry": 2,
+   "democratic-breakdown-integration": 2
+  },
+  "docs": 112,
+  "passages": 498,
+  "tokens": 142604,
+  "dense": "model2vec:minishlab/potion-multilingual-128M"
+ },
+ {
+  "T": 25000,
+  "mode": "bm25",
+  "secs": 1.1,
+  "items": "13/21",
+  "crit": "6/7",
+  "crit_detail": {
+   "bayesian-identification-criteria": 0,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman": 1,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield": 2,
+   "post-treatment-conditioning-definition": 3,
+   "collider-bad-controls": 1,
+   "qca-causal-asymmetry": 3,
+   "democratic-breakdown-integration": 3
+  },
+  "docs": 127,
+  "passages": 771,
+  "tokens": 222237,
+  "dense": "off"
+ },
+ {
+  "T": 25000,
+  "mode": "dense",
+  "secs": 8.1,
+  "items": "12/21",
+  "crit": "6/7",
+  "crit_detail": {
+   "bayesian-identification-criteria": 0,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman": 1,
+   "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield": 2,
+   "post-treatment-conditioning-definition": 3,
+   "collider-bad-controls": 1,
+   "qca-causal-asymmetry": 2,
+   "democratic-breakdown-integration": 3
+  },
+  "docs": 131,
+  "passages": 765,
+  "tokens": 221774,
+  "dense": "model2vec:minishlab/potion-multilingual-128M"
+ }
+]

@@ -1,0 +1,10 @@
+Dense (cosine) rank of the 49 front-door/do-calculus passages; best rank per query, and how many are in the top 300 / top 100
+  task                   in top300:  0  in top100:  0  best rank: -
+  mechanisms             in top300:  1  in top100:  0  best rank: 171
+  equifinality           in top300:  0  in top100:  0  best rank: -
+  confounders            in top300:  2  in top100:  1  best rank: 94
+  skocpol                in top300:  1  in top100:  0  best rank: 229
+  qca_ragin              in top300:  0  in top100:  0  best rank: -
+  democratic_breakdown   in top300:  0  in top100:  0  best rank: -
+  critiques_since_2010   in top300:  1  in top100:  0  best rank: 244
+  consensus_integration  in top300:  0  in top100:  0  best rank: -

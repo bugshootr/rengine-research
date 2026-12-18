@@ -1,0 +1,58 @@
+passages in corpus 4685 | target passages (docs 126-128 containing front-door/do-calculus): 49 {'126.md': 16, '127.md': 16, '128.md': 17}
+docs: {'126.md': "1On Pearl's Hierarchy and the Foundations of Causal ...", '127.md': 'Chapter 5 Causal Graphical Model', '128.md': 'Causality: Models, Reasoning, and Inference'}
+
+Best target passage per doc: BM25 rank per query (1-based, of 4685 passages); '-' = no query term shared
+
+126.md pid 3843 words 140 text starts: 'ditional independences) and investigate structural constraints that live in Layer 2 (Fig. 1.2(e)).\nIn particul'
+  task                   rank  1862  shared terms: ['bayesian', 'causal', 'data', 'empirical', 'observational', 'pearl']
+  mechanisms             rank   835  shared terms: ['bayesian', 'causal', 'pearl']
+  equifinality           rank  2099  shared terms: ['bayesian', 'causal']
+  confounders            rank    89  shared terms: ['causal', 'data', 'observational', 'pearl']
+  skocpol                rank  3111  shared terms: ['causal']
+  qca_ragin              rank     -  shared terms: []
+  democratic_breakdown   rank     -  shared terms: []
+  critiques_since_2010   rank  3186  shared terms: ['causal']
+  consensus_integration  rank     -  shared terms: []
+
+127.md pid 3984 words 109 text starts: 'To use the truncated factorization, we need to observe all random variables in the DAG or at least the sub gra'
+  task                   rank  1993  shared terms: ['causal', 'confounder', 'framework', 'identification']
+  mechanisms             rank  3111  shared terms: ['causal']
+  equifinality           rank  3489  shared terms: ['causal']
+  confounders            rank    51  shared terms: ['causal', 'confounder', 'identification']
+  skocpol                rank  3205  shared terms: ['causal']
+  qca_ragin              rank     -  shared terms: []
+  democratic_breakdown   rank     -  shared terms: []
+  critiques_since_2010   rank  3264  shared terms: ['causal']
+  consensus_integration  rank     -  shared terms: []
+
+128.md pid 4290 words 103 text starts: '1 characterizes a class of models in the form of four graphical condi-\ntions, any one of which is sufficient f'
+  task                   rank  2439  shared terms: ['following', 'identification', 'pearl']
+  mechanisms             rank  2097  shared terms: ['pearl']
+  equifinality           rank     -  shared terms: []
+  confounders            rank   208  shared terms: ['identification', 'pearl']
+  skocpol                rank     -  shared terms: []
+  qca_ragin              rank  1174  shared terms: ['following']
+  democratic_breakdown   rank     -  shared terms: []
+  critiques_since_2010   rank     -  shared terms: []
+  consensus_integration  rank     -  shared terms: []
+[8000] pack task: stopped at fused rank 76, 23 docs
+[8000] pack confounders: stopped at fused rank 71, 15 docs
+[8000] target passages taken: 0/49; not in fused list at all: 1
+[8000] fate of the other 49 (first event): {'never reached (rank beyond stop point in every pack)': 48, 'budget skip': 1}
+[16000] pack task: stopped at fused rank 57, 39 docs
+[16000] pack confounders: stopped at fused rank 90, 24 docs
+[16000] target passages taken: 1/49; not in fused list at all: 1
+[16000] fate of the other 48 (first event): {'per-doc cap': 1, 'never reached (rank beyond stop point in every pack)': 47}
+[25000] pack task: stopped at fused rank 91, 52 docs
+[25000] pack confounders: stopped at fused rank 199, 34 docs
+[25000] target passages taken: 3/49; not in fused list at all: 1
+[25000] fate of the other 46 (first event): {'per-doc cap': 5, 'never reached (rank beyond stop point in every pack)': 41}
+
+All 49 target passages: best BM25 rank over the 9 queries (1-based), bucketed
+  ranks (sorted): [51, 89, 101, 133, 140, 177, 189, 200, 208, 221, 230, 287, 303, 350, 459, 487, 513, 519, 534, 599, 610, 631, 632, 657, 678, 710, 770, 833, 845, 872, 912, 1045, 1095, 1095, 1141, 1171, 1228, 1295, 1374, 1391, 1558, 1856, 1943, 2064, 2224, 2312, 2347, 4177, 'none']
+  within top 71 / 90 / 199 of some single query (stop ranks of 8k/16k/25k confounders pack): 1 2 7
+
+Target passages taken at 25k (last replay) and the gold phrases they contain:
+  pid 3937 126.md [('do-calculus', False)]
+  pid 3984 127.md [('do calculus', False)]
+  pid 3989 127.md [('do calculus', False)]
