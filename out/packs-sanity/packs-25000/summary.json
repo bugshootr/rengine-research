@@ -1,0 +1,61 @@
+{
+ "passages": 4685,
+ "corpus_tokens": 1334544,
+ "packs": [
+  {
+   "name": "task",
+   "tokens": 24692,
+   "passages": 84,
+   "docs": 52
+  },
+  {
+   "name": "mechanisms",
+   "tokens": 24638,
+   "passages": 84,
+   "docs": 40
+  },
+  {
+   "name": "equifinality",
+   "tokens": 24734,
+   "passages": 89,
+   "docs": 49
+  },
+  {
+   "name": "confounders",
+   "tokens": 24777,
+   "passages": 85,
+   "docs": 34
+  },
+  {
+   "name": "skocpol",
+   "tokens": 24793,
+   "passages": 88,
+   "docs": 43
+  },
+  {
+   "name": "qca_ragin",
+   "tokens": 24760,
+   "passages": 86,
+   "docs": 36
+  },
+  {
+   "name": "democratic_breakdown",
+   "tokens": 24512,
+   "passages": 86,
+   "docs": 39
+  },
+  {
+   "name": "critiques_since_2010",
+   "tokens": 24812,
+   "passages": 86,
+   "docs": 35
+  },
+  {
+   "name": "consensus_integration",
+   "tokens": 24519,
+   "passages": 83,
+   "docs": 43
+  }
+ ],
+ "pack_tokens_total": 222237
+}
