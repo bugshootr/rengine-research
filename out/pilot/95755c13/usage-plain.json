@@ -1,0 +1,65 @@
+{
+ "tokens": 22579,
+ "tool_calls": 7,
+ "stopped": "",
+ "followups": [
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "machine learning engineer salary Bangalore Flipkart Swiggy Razorpay LPA",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "upGrad PG Program Machine Learning AI fee duration placement outcomes salary hike",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "AWS Certified Machine Learning Specialty retirement date; Google Professional Machine Learning Engineer exam fee",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "Coursera Deep Learning Specialization price India Andrew Ng",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "Google Professional Machine Learning Engineer certification cost $200 renewal",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "Swiggy Razorpay Flipkart machine learning engineer job requirements experience production ML system design",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "upGrad review ML AI program honest placement reality experienced software engineers reddit",
+    "mode": "standard"
+   },
+   "reason": ""
+  }
+ ],
+ "errors": [],
+ "benchmark_pages_touched": []
+}

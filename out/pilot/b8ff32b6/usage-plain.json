@@ -1,0 +1,33 @@
+{
+ "tokens": 13290,
+ "tool_calls": 3,
+ "stopped": "",
+ "followups": [
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "2018 ACC/AHA/HRS bradycardia guideline Mobitz I II permanent pacing symptomatic ambulatory monitoring recommendations",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "2017 ACC/AHA/HRS syncope guideline hospital admission high-risk features external loop recorder implantable cardiac monitor",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "2021 ESC pacing guideline beta blocker discontinuation atrioventricular block second degree Mobitz diagnostic monitoring",
+    "mode": "standard"
+   },
+   "reason": ""
+  }
+ ],
+ "errors": [],
+ "benchmark_pages_touched": []
+}

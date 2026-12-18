@@ -1,0 +1,161 @@
+{
+ "stages": {
+  "gap_list": {
+   "tokens": 7812,
+   "gaps": [
+    {
+     "gap": "No independent 2023-2024 salary data for ML engineers at Flipkart, Swiggy and Razorpay; the report relies on a 2026 Scaler blog and conflicting aggregators, so the ₹25-40 LPA question is unanswered.",
+     "query": "Flipkart Swiggy Razorpay machine learning engineer total compensation 2023 2024 levels.fyi Bangalore SDE-3 MLE"
+    },
+    {
+     "gap": "No independent outcome data on salary hikes for upGrad/IIIT-B ML program graduates, especially experienced (5+ years) engineers; the 50-58% hike figures are self-reported only.",
+     "query": "upGrad IIIT Bangalore PG ML AI alumni salary hike experienced professionals placement report independent review"
+    },
+    {
+     "gap": "No evidence on whether Flipkart, Swiggy or Razorpay hire candidates who came via certifications, bootcamps/PG programs or open-source contributions, so the hiring-pattern comparison is unsupported.",
+     "query": "how backend engineers transitioned to machine learning engineer India Flipkart Swiggy hired without degree open source contributions"
+    },
+    {
+     "gap": "No data on time-to-outcome (18 months) or the salary jump when a backend engineer moves into ML engineering, so the central 'highest increase within 18 months' question is unanswered.",
+     "query": "software engineer to ML engineer transition salary increase India internal transfer vs external switch timeline"
+    },
+    {
+     "gap": "The recommendation that ML platform/infra roles are the best entry point and internal moves are fastest is asserted from a few job postings, without data on opening volume or hiring rates.",
+     "query": "ML platform engineer MLOps job openings Bangalore 2024 demand backend engineers hiring trends"
+    },
+    {
+     "gap": "The report relies on only four third-party job postings and finds no cert requirements; there is no broader sample of Bangalore ML engineer postings showing how often certifications or degrees are required or valued.",
+     "query": "Bangalore machine learning engineer job postings requirements analysis certifications preferred percentage 2024"
+    },
+    {
+     "gap": "Cost details are missing: the Coursera DL Specialization INR price, the AWS ML Engineer Associate fee, and the Google certification validity, leaving the cost side of ROI incomplete.",
+     "query": "AWS Certified Machine Learning Engineer Associate exam fee India; Google Professional Machine Learning Engineer recertification validity"
+    },
+    {
+     "gap": "No community or practitioner evidence (Reddit, LinkedIn, Blind) on real experiences with these pathways in India, and no check on whether the AWS Associate or updated Google exam is a reasonable substitute for the retired Specialty.",
+     "query": "reddit r/developersIndia switch to machine learning engineer upGrad worth it vs self study certifications experience"
+    }
+   ]
+  },
+  "script_check": {
+   "flagged": [
+    {
+     "brief": "Bangalore ML salary benchmarks 2023-2024",
+     "query": "Sub-direction: Bangalore ML salary benchmarks 2023-2024\nCollect ML engineer compensation for Flipkart, Swiggy, Razorpay and peers by level, and the lateral-hire premium over backend SDE-2/3 roles, plus any 2025-26 updates.\nDone when:\n- Salary figures for at least 3 named companies from at least 2 independent sources (e.g. Levels.fyi, AmbitionBox, job postings), each with its date\n- Backend SDE vs ML engineer pay comparison at similar experience\n- Notes on sample size and self-report bias",
+     "coverage": 0.42,
+     "novel_passages": 0
+    },
+    {
+     "brief": "Company hiring patterns and requirements",
+     "query": "Sub-direction: Company hiring patterns and requirements\nReview job postings, engineering blogs and interview reports on what Flipkart, Swiggy and Razorpay require for ML roles and whether they hire backend-to-ML transitions.\nDone when:\n- At least 5 actual ML job postings or JDs from the named or comparable firms, with required qualifications\n- At least 2 sources on interview process or lateral transitions\n- Explicit finding on whether certificates or degrees are mentioned or valued",
+     "coverage": 0.33,
+     "novel_passages": 0
+    },
+    {
+     "brief": "Certification pathway (AWS ML Specialty + GCP PMLE)",
+     "query": "Sub-direction: Certification pathway (AWS ML Specialty + GCP PMLE)\nEstablish costs, prep time, exam changes (AWS ML Specialty retirement or replacement status), and the hiring value of these certs for product companies versus services firms.\nDone when:\n- Current exam fees and status of both certifications, from official AWS and Google pages\n- At least 2 sources on the hiring or salary impact of the certs in India\n- One source arguing the certs have low value for product-company ML roles",
+     "coverage": 0.42,
+     "novel_passages": 0
+    },
+    {
+     "brief": "upGrad PG Program in ML & AI",
+     "query": "Sub-direction: upGrad PG Program in ML & AI\nAssess fees, duration, curriculum, partner university, placement claims and independent learner reviews, including outcomes for experienced engineers.\nDone when:\n- Current fee with taxes, duration and curriculum from upGrad's official page\n- At least 3 independent reviews or critiques (Reddit, Quora, news, consumer forums)\n- Any audited placement or salary outcome data, or a note that none exists",
+     "coverage": 0.42,
+     "novel_passages": 2
+    },
+    {
+     "brief": "Self-study plus open-source pathway",
+     "query": "Sub-direction: Self-study plus open-source pathway\nCost and time of Coursera Deep Learning Specialization plus 3+ open-source ML contributions, and how hiring managers value portfolios, with realistic feasibility for contribution acceptance.\nDone when:\n- Coursera pricing and time-to-complete from official sources\n- At least 2 sources or practitioner accounts on open-source or portfolio impact in hiring\n- Evidence on the effort and time needed to get contributions merged into ML projects",
+     "coverage": 0.42,
+     "novel_passages": 1
+    },
+    {
+     "brief": "Alternative and hybrid routes",
+     "query": "Sub-direction: Alternative and hybrid routes\nExamine internal transfer, ML platform/MLOps roles, GenAI application roles, and combining pathways (e.g. self-study plus one cert) as the counter-position to the three options.\nDone when:\n- At least 2 sources on backend-to-ML transitions in India\n- Comparison of an alternative route versus the three named pathways on cost and time\n- Demand evidence for ML platform or GenAI roles in Bangalore",
+     "coverage": 0.33,
+     "novel_passages": 1
+    },
+    {
+     "brief": "ROI model and scenario analysis",
+     "query": "Sub-direction: ROI model and scenario analysis\nBuild a transparent model of cost, expected uplift, success probability and payback for each pathway across low, base and high scenarios using assumptions drawn from the other findings.\nDone when:\n- Per-pathway total cost including opportunity cost, with assumptions listed\n- Low, base and high salary outcomes with stated probabilities\n- Sensitivity to baseline CTC and weekly study hours",
+     "coverage": 0.08,
+     "novel_passages": 4
+    },
+    {
+     "brief": "Market trend update and evidence caveats",
+     "query": "Sub-direction: Market trend update and evidence caveats\nCheck how the 2023-24 data compares with the later market (hiring slowdown, GenAI demand shift, AI-driven hiring changes) up to 2026, and document the limits of the evidence.\nDone when:\n- At least 2 sources on India ML hiring trends in 2025-26\n- Explicit statement of what 2023-24 data can and cannot predict\n- A list of data gaps that would change the recommendation",
+     "coverage": 0.08,
+     "novel_passages": 2
+    }
+   ]
+  },
+  "queries_plain": {
+   "gap1": "Flipkart Swiggy Razorpay machine learning engineer total compensation 2023 2024 levels.fyi Bangalore SDE-3 MLE",
+   "gap2": "upGrad IIIT Bangalore PG ML AI alumni salary hike experienced professionals placement report independent review",
+   "gap3": "how backend engineers transitioned to machine learning engineer India Flipkart Swiggy hired without degree open source contributions",
+   "gap4": "software engineer to ML engineer transition salary increase India internal transfer vs external switch timeline",
+   "gap5": "ML platform engineer MLOps job openings Bangalore 2024 demand backend engineers hiring trends",
+   "gap6": "Bangalore machine learning engineer job postings requirements analysis certifications preferred percentage 2024"
+  },
+  "expansion": {
+   "queries": 6,
+   "expanded": 6,
+   "tokens": 5406
+  },
+  "packs": {
+   "passages": 2507,
+   "corpus_tokens": 727837,
+   "packs": [
+    {
+     "name": "gap1",
+     "tokens": 7945,
+     "passages": 27,
+     "docs": 13
+    },
+    {
+     "name": "gap2",
+     "tokens": 7872,
+     "passages": 26,
+     "docs": 19
+    },
+    {
+     "name": "gap3",
+     "tokens": 7831,
+     "passages": 27,
+     "docs": 16
+    },
+    {
+     "name": "gap4",
+     "tokens": 7994,
+     "passages": 28,
+     "docs": 17
+    },
+    {
+     "name": "gap5",
+     "tokens": 7984,
+     "passages": 27,
+     "docs": 19
+    },
+    {
+     "name": "gap6",
+     "tokens": 7842,
+     "passages": 26,
+     "docs": 19
+    }
+   ],
+   "dense": "off",
+   "pack_tokens_total": 47468
+  },
+  "reader": {
+   "tokens": 104080,
+   "notes_chars": 5613
+  },
+  "revision": {
+   "tokens": 16446,
+   "report_chars_before": 10055,
+   "after": 16470
+  }
+ },
+ "tokens_total": 133744,
+ "seconds": 97
+}

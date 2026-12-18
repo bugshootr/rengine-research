@@ -1,0 +1,17 @@
+{
+ "budget": 450000,
+ "passes": [
+  {
+   "pass": 1,
+   "tokens": 14147,
+   "web_calls": 3
+  },
+  {
+   "pass": 2,
+   "gap_tokens": 11913,
+   "gaps": []
+  }
+ ],
+ "stop": "nothing material left",
+ "tokens_total": 26060
+}
