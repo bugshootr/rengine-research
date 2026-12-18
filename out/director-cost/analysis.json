@@ -1,0 +1,994 @@
+{
+ "docs_found_by_turn": {
+  "1": {
+   "cum_tokens_model": 6984,
+   "docs_found": 78,
+   "gold_docs_found": 14
+  },
+  "2": {
+   "cum_tokens_model": 16445,
+   "docs_found": 158,
+   "gold_docs_found": 16
+  },
+  "3": {
+   "cum_tokens_model": 27576,
+   "docs_found": 163,
+   "gold_docs_found": 17
+  },
+  "4": {
+   "cum_tokens_model": 40941,
+   "docs_found": 164,
+   "gold_docs_found": 17
+  },
+  "5": {
+   "cum_tokens_model": 56284,
+   "docs_found": 165,
+   "gold_docs_found": 18
+  },
+  "6": {
+   "cum_tokens_model": 73614,
+   "docs_found": 166,
+   "gold_docs_found": 18
+  },
+  "7": {
+   "cum_tokens_model": 92843,
+   "docs_found": 166,
+   "gold_docs_found": 18
+  },
+  "8": {
+   "cum_tokens_model": 112548,
+   "docs_found": 167,
+   "gold_docs_found": 18
+  },
+  "9": {
+   "cum_tokens_model": 132165,
+   "docs_found": 167,
+   "gold_docs_found": 18
+  },
+  "10": {
+   "cum_tokens_model": 152611,
+   "docs_found": 171,
+   "gold_docs_found": 18
+  },
+  "11": {
+   "cum_tokens_model": 173786,
+   "docs_found": 172,
+   "gold_docs_found": 18
+  },
+  "12": {
+   "cum_tokens_model": 195607,
+   "docs_found": 172,
+   "gold_docs_found": 18
+  },
+  "13": {
+   "cum_tokens_model": 217472,
+   "docs_found": 172,
+   "gold_docs_found": 18
+  },
+  "14": {
+   "cum_tokens_model": 240241,
+   "docs_found": 172,
+   "gold_docs_found": 18
+  },
+  "15": {
+   "cum_tokens_model": 262779,
+   "docs_found": 172,
+   "gold_docs_found": 18
+  },
+  "16": {
+   "cum_tokens_model": 286042,
+   "docs_found": 172,
+   "gold_docs_found": 18
+  },
+  "17": {
+   "cum_tokens_model": 309616,
+   "docs_found": 172,
+   "gold_docs_found": 18
+  },
+  "18": {
+   "cum_tokens_model": 333076,
+   "docs_found": 173,
+   "gold_docs_found": 18
+  },
+  "19": {
+   "cum_tokens_model": 356618,
+   "docs_found": 173,
+   "gold_docs_found": 18
+  }
+ },
+ "summary": {
+  "total_reported": 507084,
+  "model_total": 380063,
+  "solved_observation_chars_per_program": 6000,
+  "model_total_if_all_obs_at_6000": 380063,
+  "scoping_prompt_tokens_est": 873,
+  "cli_overhead_est_tokens": 4393,
+  "head_tokens_est": 1846,
+  "components": {
+   "unexplained_gap (reported minus model; likely hidden reasoning/planning output, longer prompts, token-ratio error)": {
+    "tokens": 127021,
+    "share_of_reported": 0.25
+   },
+   "cli_overhead": {
+    "tokens": 87855,
+    "share_of_reported": 0.173
+   },
+   "fixed_head_resent": {
+    "tokens": 38116,
+    "share_of_reported": 0.075
+   },
+   "history_resent(replies+observations)": {
+    "tokens": 239844,
+    "share_of_reported": 0.473
+   },
+   "output(plan+code)": {
+    "tokens": 14248,
+    "share_of_reported": 0.028
+   }
+  },
+  "scholar_rows_without_director_request": 90,
+  "what_if_modeled_only": {
+   "baseline model (obs at 6000-char cap, 6 turn pairs in full)": {
+    "modeled_tokens": 380063,
+    "vs_baseline": 0.0
+   },
+   "observations capped at 1500 chars": {
+    "modeled_tokens": 259658,
+    "vs_baseline": -0.317
+   },
+   "observations 1500 chars + only 2 turn pairs kept in full": {
+    "modeled_tokens": 217336,
+    "vs_baseline": -0.428
+   },
+   "observations 1500 chars + 2 pairs + 12 turns instead of 20": {
+    "modeled_tokens": 115686,
+    "vs_baseline": -0.696
+   }
+  }
+ },
+ "per_turn_model": [
+  {
+   "turn": 1,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 0.0,
+   "output": 685.4545454545455,
+   "input": 6298.5675675675675,
+   "cum": 6984.0221130221125
+  },
+  {
+   "turn": 2,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 2141.8918918918916,
+   "output": 1020.3636363636364,
+   "input": 8440.45945945946,
+   "cum": 16444.84520884521
+  },
+  {
+   "turn": 3,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 4532.7027027027025,
+   "output": 300.3636363636364,
+   "input": 10831.27027027027,
+   "cum": 27576.479115479116
+  },
+  {
+   "turn": 4,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 6388.378378378378,
+   "output": 677.8181818181819,
+   "input": 12686.945945945947,
+   "cum": 40941.24324324325
+  },
+  {
+   "turn": 5,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 8524.594594594595,
+   "output": 520.0,
+   "input": 14823.162162162163,
+   "cum": 56284.405405405414
+  },
+  {
+   "turn": 6,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 10543.513513513513,
+   "output": 488.0,
+   "input": 16842.08108108108,
+   "cum": 73614.4864864865
+  },
+  {
+   "turn": 7,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 12538.648648648648,
+   "output": 391.27272727272725,
+   "input": 18837.216216216217,
+   "cum": 92842.97542997544
+  },
+  {
+   "turn": 8,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 12590.27027027027,
+   "output": 816.3636363636364,
+   "input": 18888.837837837837,
+   "cum": 112548.17690417691
+  },
+  {
+   "turn": 9,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 12708.918918918918,
+   "output": 609.8181818181818,
+   "input": 19007.486486486487,
+   "cum": 132165.48157248157
+  },
+  {
+   "turn": 10,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 13209.189189189188,
+   "output": 938.1818181818182,
+   "input": 19507.756756756757,
+   "cum": 152611.42014742014
+  },
+  {
+   "turn": 11,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 13672.972972972972,
+   "output": 1202.909090909091,
+   "input": 19971.54054054054,
+   "cum": 173785.86977886976
+  },
+  {
+   "turn": 12,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 14450.81081081081,
+   "output": 1072.0,
+   "input": 20749.378378378377,
+   "cum": 195607.24815724813
+  },
+  {
+   "turn": 13,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 15155.135135135135,
+   "output": 411.2727272727273,
+   "input": 21453.702702702703,
+   "cum": 217472.22358722356
+  },
+  {
+   "turn": 14,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 15440.27027027027,
+   "output": 1029.8181818181818,
+   "input": 21738.837837837837,
+   "cum": 240240.87960687958
+  },
+  {
+   "turn": 15,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 15869.189189189188,
+   "output": 370.54545454545456,
+   "input": 22167.756756756757,
+   "cum": 262779.18181818177
+  },
+  {
+   "turn": 16,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 15961.621621621622,
+   "output": 1002.9090909090909,
+   "input": 22260.18918918919,
+   "cum": 286042.28009828005
+  },
+  {
+   "turn": 17,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 16280.0,
+   "output": 995.6363636363636,
+   "input": 22578.567567567567,
+   "cum": 309616.484029484
+  },
+  {
+   "turn": 18,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 16396.216216216217,
+   "output": 765.0909090909091,
+   "input": 22694.783783783783,
+   "cum": 333076.35872235865
+  },
+  {
+   "turn": 19,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 16438.378378378377,
+   "output": 804.7272727272727,
+   "input": 22736.945945945943,
+   "cum": 356618.03194103186
+  },
+  {
+   "turn": 20,
+   "head": 1845.8108108108108,
+   "overhead": 4392.756756756757,
+   "history": 17001.08108108108,
+   "output": 145.45454545454547,
+   "input": 23299.648648648646,
+   "cum": 380063.13513513503
+  }
+ ],
+ "per_program": [
+  {
+   "program": 1,
+   "code_chars": 1765,
+   "calls": {
+    "budget": 1,
+    "providers": 1,
+    "collect": 18
+   },
+   "queries": 18,
+   "providers": {
+    "google": 18
+   },
+   "first_query": [
+    "google",
+    "Bennett Checkel \"process tracing\" \"causal mechanisms\" equifinality best practices 2015"
+   ],
+   "cum_tokens_model": 6984,
+   "new_unique_urls_first_seen": 480
+  },
+  {
+   "program": 2,
+   "code_chars": 2686,
+   "calls": {
+    "collect": 15,
+    "search": 24
+   },
+   "queries": 39,
+   "providers": {
+    "google": 15,
+    "openalex": 9,
+    "crossref": 9,
+    "semanticscholar": 4,
+    "arxiv": 2
+   },
+   "first_query": [
+    "google",
+    "Barrenechea Mahoney \"set-theoretic approach to Bayesian process tracing\""
+   ],
+   "cum_tokens_model": 16445,
+   "new_unique_urls_first_seen": 492
+  },
+  {
+   "program": 3,
+   "code_chars": 706,
+   "calls": {
+    "collected": 1,
+    "ws_write": 1,
+    "scholar_request": 1
+   },
+   "queries": 0,
+   "providers": {},
+   "first_query": null,
+   "cum_tokens_model": 27576,
+   "new_unique_urls_first_seen": 9
+  },
+  {
+   "program": 4,
+   "code_chars": 1744,
+   "calls": {
+    "fetch": 4,
+    "search": 5
+   },
+   "queries": 5,
+   "providers": {
+    "searxng": 5
+   },
+   "first_query": [
+    "searxng",
+    "Zaks \"Updating Bayesian(s)\" critical evaluation of Bayesian process tracing Political Analysis pdf"
+   ],
+   "cum_tokens_model": 40941,
+   "new_unique_urls_first_seen": 102
+  },
+  {
+   "program": 5,
+   "code_chars": 1310,
+   "calls": {
+    "collected": 1,
+    "ws_read": 1,
+    "ws_write": 1,
+    "search": 4
+   },
+   "queries": 4,
+   "providers": {
+    "searxng": 4
+   },
+   "first_query": [
+    "searxng",
+    "Barrenechea Mahoney set-theoretic approach to Bayesian process tracing pdf"
+   ],
+   "cum_tokens_model": 56284,
+   "new_unique_urls_first_seen": 80
+  },
+  {
+   "program": 6,
+   "code_chars": 1222,
+   "calls": {
+    "ws_read": 1,
+    "collected": 1,
+    "ws_write": 2,
+    "fetch": 2
+   },
+   "queries": 0,
+   "providers": {},
+   "first_query": null,
+   "cum_tokens_model": 73614,
+   "new_unique_urls_first_seen": 1
+  },
+  {
+   "program": 7,
+   "code_chars": 956,
+   "calls": {
+    "scholar_status": 1,
+    "ws_write": 2,
+    "ws_read": 1,
+    "collected": 1,
+    "collect": 1
+   },
+   "queries": 1,
+   "providers": {
+    "google": 1
+   },
+   "first_query": [
+    "google",
+    "\"democratic breakdown\" \"mixed methods\" \"case selection\" \"process tracing\" regression 2021..2026 filetype:pdf"
+   ],
+   "cum_tokens_model": 92843,
+   "new_unique_urls_first_seen": 0
+  },
+  {
+   "program": 8,
+   "code_chars": 2125,
+   "calls": {
+    "ws_read": 1,
+    "search": 16
+   },
+   "queries": 16,
+   "providers": {
+    "openalex": 16
+   },
+   "first_query": [
+    "openalex",
+    "Mahoney 2012 \"The Logic of Process Tracing Tests in the Social Sciences\" Sociological Methods & Research"
+   ],
+   "cum_tokens_model": 112548,
+   "new_unique_urls_first_seen": 261
+  },
+  {
+   "program": 9,
+   "code_chars": 1557,
+   "calls": {
+    "search": 8,
+    "fetch": 3
+   },
+   "queries": 8,
+   "providers": {
+    "openalex": 8
+   },
+   "first_query": [
+    "openalex",
+    "Krogslund Choi Poertner \"Fuzzy sets on shaky ground\" parameter sensitivity confirmation bias fsQCA"
+   ],
+   "cum_tokens_model": 132165,
+   "new_unique_urls_first_seen": 1
+  },
+  {
+   "program": 10,
+   "code_chars": 2460,
+   "calls": {
+    "providers": 1,
+    "ws_read": 1,
+    "collected": 1,
+    "ws_write": 1,
+    "search": 12
+   },
+   "queries": 12,
+   "providers": {
+    "crossref": 5,
+    "searxng": 7
+   },
+   "first_query": [
+    "crossref",
+    "\"Fuzzy Sets on Shaky Ground\" parameter sensitivity and confirmation bias in fsQCA"
+   ],
+   "cum_tokens_model": 152611,
+   "new_unique_urls_first_seen": 223
+  },
+  {
+   "program": 11,
+   "code_chars": 3188,
+   "calls": {
+    "keep": 12,
+    "search": 12
+   },
+   "queries": 12,
+   "providers": {
+    "openalex": 6,
+    "crossref": 1,
+    "searxng": 5
+   },
+   "first_query": [
+    "openalex",
+    "\"democratic breakdown\" \"qualitative comparative analysis\" interwar Europe conditions"
+   ],
+   "cum_tokens_model": 173786,
+   "new_unique_urls_first_seen": 246
+  },
+  {
+   "program": 12,
+   "code_chars": 2828,
+   "calls": {
+    "scholar_request": 1,
+    "ws_read": 1,
+    "collected": 1,
+    "ws_write": 1,
+    "fetch": 3,
+    "search": 5
+   },
+   "queries": 5,
+   "providers": {
+    "searxng": 5
+   },
+   "first_query": [
+    "searxng",
+    "Zaks \"Updating Bayesian(s): A Critical Evaluation of Bayesian Process Tracing\" arxiv OR pdf"
+   ],
+   "cum_tokens_model": 195607,
+   "new_unique_urls_first_seen": 68
+  },
+  {
+   "program": 13,
+   "code_chars": 1011,
+   "calls": {
+    "ws_read": 1,
+    "scholar_status": 1,
+    "ws_write": 1,
+    "fetch": 2
+   },
+   "queries": 0,
+   "providers": {},
+   "first_query": null,
+   "cum_tokens_model": 217472,
+   "new_unique_urls_first_seen": 0
+  },
+  {
+   "program": 14,
+   "code_chars": 2712,
+   "calls": {
+    "search": 15,
+    "keep": 5
+   },
+   "queries": 15,
+   "providers": {
+    "crossref": 11,
+    "openalex": 4
+   },
+   "first_query": [
+    "crossref",
+    "Zaks \"Updating Bayesian(s): A Critical Evaluation of Bayesian Process Tracing\""
+   ],
+   "cum_tokens_model": 240241,
+   "new_unique_urls_first_seen": 231
+  },
+  {
+   "program": 15,
+   "code_chars": 899,
+   "calls": {
+    "scholar_status": 1,
+    "collected": 1,
+    "ws_read": 2,
+    "ws_write": 1
+   },
+   "queries": 0,
+   "providers": {},
+   "first_query": null,
+   "cum_tokens_model": 262779,
+   "new_unique_urls_first_seen": 0
+  },
+  {
+   "program": 16,
+   "code_chars": 2638,
+   "calls": {
+    "fetch": 3,
+    "search": 14
+   },
+   "queries": 14,
+   "providers": {
+    "openalex": 3,
+    "crossref": 8,
+    "searxng": 3
+   },
+   "first_query": [
+    "openalex",
+    "\"causal graphs\" \"process tracing\" Waldner Pearl qualitative case study identification"
+   ],
+   "cum_tokens_model": 286042,
+   "new_unique_urls_first_seen": 229
+  },
+  {
+   "program": 17,
+   "code_chars": 2618,
+   "calls": {
+    "scholar_status": 1,
+    "collected": 1,
+    "ws_read": 1,
+    "ws_write": 1,
+    "fetch": 3,
+    "search": 9
+   },
+   "queries": 9,
+   "providers": {
+    "searxng": 6,
+    "openalex": 3
+   },
+   "first_query": [
+    "searxng",
+    "Zaks \"Updating Bayesian(s)\" Political Analysis critical evaluation Bayesian process tracing open access"
+   ],
+   "cum_tokens_model": 309616,
+   "new_unique_urls_first_seen": 141
+  },
+  {
+   "program": 18,
+   "code_chars": 1984,
+   "calls": {
+    "fetch": 4,
+    "search": 8
+   },
+   "queries": 8,
+   "providers": {
+    "searxng": 8
+   },
+   "first_query": [
+    "searxng",
+    "Zaks \"Updating Bayesian(s)\" Political Analysis 2021 abstract"
+   ],
+   "cum_tokens_model": 333076,
+   "new_unique_urls_first_seen": 115
+  },
+  {
+   "program": 19,
+   "code_chars": 2093,
+   "calls": {
+    "fetch": 5,
+    "keep": 3,
+    "search": 6
+   },
+   "queries": 6,
+   "providers": {
+    "openalex": 6
+   },
+   "first_query": [
+    "openalex",
+    "Updating Bayesian(s): A Critical Evaluation of Bayesian Process Tracing"
+   ],
+   "cum_tokens_model": 356618,
+   "new_unique_urls_first_seen": 59
+  }
+ ],
+ "corpus_files": 186,
+ "files_by_mode": {
+  "full": 144,
+  "abstract": 42
+ },
+ "unmatched_to_director_programs": 13,
+ "unmatched_modes": {
+  "full": 13
+ },
+ "yield_docs_found_by_token_share": {
+  "25%": 167,
+  "50%": 172,
+  "75%": 173,
+  "100%": 173
+ },
+ "gold_docs": [
+  {
+   "criterion": "bayesian-identification-criteria",
+   "doc": "126.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Pearl causal mechanisms mediation \"back-door criterion\" identification structural causal m",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 1
+  },
+  {
+   "criterion": "bayesian-identification-criteria",
+   "doc": "127.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Pearl causal mechanisms mediation \"back-door criterion\" identification structural causal m",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 1
+  },
+  {
+   "criterion": "bayesian-identification-criteria",
+   "doc": "128.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Pearl causal mechanisms mediation \"back-door criterion\" identification structural causal m",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 1
+  },
+  {
+   "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman",
+   "doc": "079.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Fairfield Charman \"Bayesian process tracing\" explicit Bayesian analysis qualitative resear",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 1
+  },
+  {
+   "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman",
+   "doc": "094.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Fairfield Charman \"Bayesian process tracing\" explicit Bayesian analysis qualitative resear",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 2
+  },
+  {
+   "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman",
+   "doc": "101.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Fairfield Charman \"Bayesian process tracing\" explicit Bayesian analysis qualitative resear",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 2
+  },
+  {
+   "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield",
+   "doc": "011.md",
+   "mode": "full",
+   "first_program": 0,
+   "first_provider": "scholar_pre",
+   "first_query": "\"Bayesian process tracing\" OR author:fairfield \"process tracing\"",
+   "cum_tokens_at_find": 0,
+   "n_finders": 3
+  },
+  {
+   "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield",
+   "doc": "040.md",
+   "mode": "full",
+   "first_program": 5,
+   "first_provider": "searxng",
+   "first_query": "Waldner \"process tracing and qualitative causal inference\" causal graphs completeness pdf",
+   "cum_tokens_at_find": 56284,
+   "n_finders": 3
+  },
+  {
+   "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield",
+   "doc": "099.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Fairfield Charman \"Bayesian process tracing\" explicit Bayesian analysis qualitative resear",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 4
+  },
+  {
+   "criterion": "collider-bad-controls",
+   "doc": "088.md",
+   "mode": "full",
+   "first_program": 2,
+   "first_provider": "openalex",
+   "first_query": "process tracing causal graphs",
+   "cum_tokens_at_find": 16445,
+   "n_finders": 2
+  },
+  {
+   "criterion": "collider-bad-controls",
+   "doc": "107.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Humphreys Jacobs \"Integrated Inferences\" causal models mixing qualitative quantitative",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 1
+  },
+  {
+   "criterion": "collider-bad-controls",
+   "doc": "130.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Pearl causal mechanisms mediation \"back-door criterion\" identification structural causal m",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 1
+  },
+  {
+   "criterion": "democratic-breakdown-integration",
+   "doc": "023.md",
+   "mode": "full",
+   "first_program": 0,
+   "first_provider": "scholar_pre",
+   "first_query": "\"democratic breakdown\" \"process tracing\" \"selection bias\"",
+   "cum_tokens_at_find": 0,
+   "n_finders": 1
+  },
+  {
+   "criterion": "democratic-breakdown-integration",
+   "doc": "035.md",
+   "mode": "full",
+   "first_program": null,
+   "first_provider": null,
+   "first_query": null,
+   "cum_tokens_at_find": null,
+   "n_finders": 0
+  },
+  {
+   "criterion": "democratic-breakdown-integration",
+   "doc": "099.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Fairfield Charman \"Bayesian process tracing\" explicit Bayesian analysis qualitative resear",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 4
+  },
+  {
+   "criterion": "post-treatment-conditioning-definition",
+   "doc": "028.md",
+   "mode": "full",
+   "first_program": 3,
+   "first_provider": "scholar",
+   "first_query": "\"process tracing\" \"post-treatment bias\" OR \"collider\" case study",
+   "cum_tokens_at_find": 27576,
+   "n_finders": 2
+  },
+  {
+   "criterion": "post-treatment-conditioning-definition",
+   "doc": "032.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Ragin QCA robustness critique simulation Lucas Szatrowski; reply",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 3
+  },
+  {
+   "criterion": "post-treatment-conditioning-definition",
+   "doc": "129.md",
+   "mode": "full",
+   "first_program": 1,
+   "first_provider": "google",
+   "first_query": "Pearl causal mechanisms mediation \"back-door criterion\" identification structural causal m",
+   "cum_tokens_at_find": 6984,
+   "n_finders": 1
+  },
+  {
+   "criterion": "qca-causal-asymmetry",
+   "doc": "014.md",
+   "mode": "full",
+   "first_program": 0,
+   "first_provider": "scholar_pre",
+   "first_query": "\"process tracing\" \"causal inference\" confounding \"case study\"",
+   "cum_tokens_at_find": 0,
+   "n_finders": 1
+  },
+  {
+   "criterion": "qca-causal-asymmetry",
+   "doc": "039.md",
+   "mode": "full",
+   "first_program": null,
+   "first_provider": null,
+   "first_query": null,
+   "cum_tokens_at_find": null,
+   "n_finders": 0
+  },
+  {
+   "criterion": "qca-causal-asymmetry",
+   "doc": "117.md",
+   "mode": "full",
+   "first_program": 2,
+   "first_provider": "openalex",
+   "first_query": "set-theoretic multimethod research case selection",
+   "cum_tokens_at_find": 16445,
+   "n_finders": 1
+  }
+ ],
+ "counterfactuals": {
+  "stop at 100k": {
+   "docs": 166,
+   "gold_docs": 18
+  },
+  "stop at 200k": {
+   "docs": 172,
+   "gold_docs": 18
+  },
+  "stop at 300k": {
+   "docs": 172,
+   "gold_docs": 18
+  },
+  "full 507k": {
+   "docs": 173,
+   "gold_docs": 18
+  },
+  "only first query of each program": {
+   "docs": 44,
+   "gold_docs": 3
+  },
+  "drop near-duplicate queries (Jaccard>=0.8 on terms)": {
+   "docs": 154,
+   "gold_docs": 18,
+   "queries_dropped": 30
+  }
+ },
+ "by_provider": {
+  "openalex": {
+   "docs_found": 52,
+   "unique_only_this_provider": 37,
+   "gold_docs": 2
+  },
+  "searxng": {
+   "docs_found": 23,
+   "unique_only_this_provider": 1,
+   "gold_docs": 6
+  },
+  "google": {
+   "docs_found": 58,
+   "unique_only_this_provider": 37,
+   "gold_docs": 11
+  },
+  "crossref": {
+   "docs_found": 48,
+   "unique_only_this_provider": 33,
+   "gold_docs": 0
+  },
+  "semanticscholar": {
+   "docs_found": 0,
+   "unique_only_this_provider": 0,
+   "gold_docs": 0
+  },
+  "arxiv": {
+   "docs_found": 0,
+   "unique_only_this_provider": 0,
+   "gold_docs": 0
+  },
+  "scholar": {
+   "docs_found": 6,
+   "unique_only_this_provider": 4,
+   "gold_docs": 1
+  },
+  "scholar_pre": {
+   "docs_found": 24,
+   "unique_only_this_provider": 17,
+   "gold_docs": 3
+  },
+  "fetch": {
+   "docs_found": 13,
+   "unique_only_this_provider": 1,
+   "gold_docs": 1
+  }
+ },
+ "gold_doc_count": 20,
+ "unique_urls_total": 2828
+}
