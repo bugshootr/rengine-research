@@ -1,0 +1,149 @@
+[
+ {
+  "id": "bayesian-identification-criteria#1",
+  "criterion": "bayesian-identification-criteria",
+  "doc": "126.md",
+  "text": "do-calculus",
+  "matches_in_doc": 31
+ },
+ {
+  "id": "bayesian-identification-criteria#2",
+  "criterion": "bayesian-identification-criteria",
+  "doc": "127.md",
+  "text": "do calculus",
+  "matches_in_doc": 20
+ },
+ {
+  "id": "bayesian-identification-criteria#3",
+  "criterion": "bayesian-identification-criteria",
+  "doc": "128.md",
+  "text": "Front-Door Criterion",
+  "matches_in_doc": 19
+ },
+ {
+  "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman#1",
+  "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman",
+  "doc": "079.md",
+  "text": "likelihood ratios",
+  "matches_in_doc": 22
+ },
+ {
+  "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman#2",
+  "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman",
+  "doc": "094.md",
+  "text": "likelihood ratio",
+  "matches_in_doc": 15
+ },
+ {
+  "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman#3",
+  "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman",
+  "doc": "101.md",
+  "text": "likelihood ratio",
+  "matches_in_doc": 14
+ },
+ {
+  "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield#1",
+  "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield",
+  "doc": "099.md",
+  "text": "Fairfield and Charman",
+  "matches_in_doc": 14
+ },
+ {
+  "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield#2",
+  "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield",
+  "doc": "011.md",
+  "text": "Fairfield and Charman",
+  "matches_in_doc": 12
+ },
+ {
+  "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield#3",
+  "criterion": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield",
+  "doc": "040.md",
+  "text": "Fairfield and Charman",
+  "matches_in_doc": 12
+ },
+ {
+  "id": "post-treatment-conditioning-definition#1",
+  "criterion": "post-treatment-conditioning-definition",
+  "doc": "129.md",
+  "text": "post-treatment bias",
+  "matches_in_doc": 12
+ },
+ {
+  "id": "post-treatment-conditioning-definition#2",
+  "criterion": "post-treatment-conditioning-definition",
+  "doc": "028.md",
+  "text": "post-treatment bias",
+  "matches_in_doc": 1
+ },
+ {
+  "id": "post-treatment-conditioning-definition#3",
+  "criterion": "post-treatment-conditioning-definition",
+  "doc": "032.md",
+  "text": "post-treatment bias",
+  "matches_in_doc": 1
+ },
+ {
+  "id": "collider-bad-controls#1",
+  "criterion": "collider-bad-controls",
+  "doc": "088.md",
+  "text": "Collider bias",
+  "matches_in_doc": 5
+ },
+ {
+  "id": "collider-bad-controls#2",
+  "criterion": "collider-bad-controls",
+  "doc": "107.md",
+  "text": "collider variable",
+  "matches_in_doc": 1
+ },
+ {
+  "id": "collider-bad-controls#3",
+  "criterion": "collider-bad-controls",
+  "doc": "130.md",
+  "text": "collider bias",
+  "matches_in_doc": 1
+ },
+ {
+  "id": "qca-causal-asymmetry#1",
+  "criterion": "qca-causal-asymmetry",
+  "doc": "014.md",
+  "text": "asymmetrical sets of conditions which lead to success or failure, or \u2018conjunctural causa",
+  "matches_in_doc": 1
+ },
+ {
+  "id": "qca-causal-asymmetry#2",
+  "criterion": "qca-causal-asymmetry",
+  "doc": "039.md",
+  "text": "asymmetrical causa",
+  "matches_in_doc": 1
+ },
+ {
+  "id": "qca-causal-asymmetry#3",
+  "criterion": "qca-causal-asymmetry",
+  "doc": "117.md",
+  "text": "QCA, where they are discussed concerning conjunctural causation, equifinality, and asymmetry",
+  "matches_in_doc": 1
+ },
+ {
+  "id": "democratic-breakdown-integration#1",
+  "criterion": "democratic-breakdown-integration",
+  "doc": "023.md",
+  "text": "democratic breakdown",
+  "matches_in_doc": 15
+ },
+ {
+  "id": "democratic-breakdown-integration#2",
+  "criterion": "democratic-breakdown-integration",
+  "doc": "035.md",
+  "text": "democratic backsliding",
+  "matches_in_doc": 15
+ },
+ {
+  "id": "democratic-breakdown-integration#3",
+  "criterion": "democratic-breakdown-integration",
+  "doc": "099.md",
+  "text": "democratic breakdown",
+  "matches_in_doc": 1
+ }
+]
