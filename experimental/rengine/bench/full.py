@@ -34,6 +34,9 @@ NO_LIMIT = 6 * 3600.0  # run-end mode: fetching, reading and writing are never c
 MIN_SLICE = 20.0      # deadline mode: below this many seconds left no new director turn starts
 SYNTH_RESERVE = 250_000
 DIRECTOR_CAP = 450_000
+# director cost profiles. "default" is the 12-17 behavior. "cheap" (experimental, unmeasured on a fresh task): the
+# director sees at most 1,500 characters of a program's output, keeps 2 turn pairs in full, and stops at 200k tokens.
+DIRECTOR_PROFILES = {"default": {}, "cheap": {"obs_chars": 1500, "keep_turns": 2, "cap": 200_000}}
 GOOGLE_PAGES, GOOGLE_JOBS, GOOGLE_TOTAL = 5, 40, 100     # tested: 100 pages at 20 s without a CAPTCHA
 
 # search-path verification: the B-arm addendum of design 22 (PR 18), with its provisional default triggers
@@ -106,7 +109,7 @@ SCHOLAR_NOTE = ("\n\nGoogle Scholar cannot be automated. If, while collecting, y
 
 
 def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: int = 14,
-           until: float | None = None, status_fn=None, director_cap: int = 0) -> tuple:
+           until: float | None = None, status_fn=None, director_cap: int = 0, profile: str = "default") -> tuple:
     """Implicit-requirements pass, then the search-as-code loop. Returns (session, summary dict).
     `until` (monotonic time) is a collection deadline: the loop then runs exactly until it (see `run_loop`)."""
     from ..director.sac.loop import run_loop
@@ -134,8 +137,12 @@ def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: 
                 "per_primitive": {"search": 10_000, "fetch": 3_000, "collect": 500, "collected": 3_000}}
     else:
         caps = {"max_total_wall_seconds": seconds, "max_programs": max_turns, "max_calls": 600}
+    prof = DIRECTOR_PROFILES[profile]
+    if "obs_chars" in prof:
+        caps["max_stdout_chars"] = prof["obs_chars"]
     session = SacSession(primitives, caps, workspace=work / "workspace", log_path=work / "sac.jsonl")
     loop = run_loop(llm, session, task, max_turns=max_turns, token_budget=director_cap or DIRECTOR_CAP, min_programs=MIN_PROGRAMS,
+                    keep_turns=prof.get("keep_turns", 6),
                     deadline=until, status_fn=status_fn, min_slice=MIN_SLICE)
     for failure in (scoped.error if scoped.status != "ok" else "", loop.summary if loop.status == "llm_error" else ""):
         if re.search(r"limit|429|overloaded", failure, re.I) or (failure and loop.status == "llm_error"):
@@ -231,7 +238,8 @@ def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, 
             imported=(list, list), model: str = "sonnet", deadline: float = 3600,
             max_tokens: int = 1_000_000, collect_only: bool = False, search_until: float | None = None,
             reserve_seconds: float = 0.0, status_fn=None, usage_log: Path | None = None,
-            writer: str = "single", fmt: str = "plain", audit: str = "none") -> str:
+            writer: str = "single", fmt: str = "plain", audit: str = "none",
+            director_profile: str = "default") -> str:
     """`llm(prompt) -> Response` and `usage()` for the director; `documents(results) -> corpus docs`.
     `search_until` (monotonic time, the run end minus `reserve_seconds`): collection runs until exactly then.
     The later phases (fetching, reading, writing) are then never limited by time: if the reserve was too small
@@ -249,9 +257,12 @@ def produce(prompt: str, work: Path, *, exe: list[str], llm, usage, primitives, 
     else:
         avail = (search_until - time.monotonic()) if search_until is not None else deadline * 0.35
         cap, why = tokenrate.cap_for(usage_log, avail, max_tokens) if usage_log else (DIRECTOR_CAP, {"cap": DIRECTOR_CAP, "bound_by": "fixed"})
+        if "cap" in DIRECTOR_PROFILES[director_profile]:
+            cap, why = DIRECTOR_PROFILES[director_profile]["cap"], {"cap": DIRECTOR_PROFILES[director_profile]["cap"],
+                                                                    "bound_by": f"profile {director_profile}"}
         t_dir = time.monotonic()
         session, info = direct(prompt, work, llm, primitives, deadline * 0.35, until=search_until,
-                               status_fn=status_fn, director_cap=cap)
+                               status_fn=status_fn, director_cap=cap, profile=director_profile)
         used = info["director_tokens_loop"]
         tokenrate.record(usage_log, used, time.monotonic() - t_dir, info["programs"], info["loop_status"], cap)
         info.update(director_cap=why, director_tokens_loop=used)
@@ -411,6 +422,8 @@ def main(argv=None) -> int:
                     help="presentation adds a format policy to the writer prompt")
     ap.add_argument("--audit", choices=writers.AUDITS, default="none",
                     help="claims: audit the draft's claims against the originals and apply minimal fixes")
+    ap.add_argument("--director-profile", choices=sorted(DIRECTOR_PROFILES), default="default",
+                    help="cheap: observations cut to 1500 chars, 2 turn pairs in full, 200k token cap (experimental)")
     ap.add_argument("--no-browser", action="store_true", help="skip Google in Firefox")
     ap.add_argument("--no-scholar-requests", action="store_true",
                     help="with --end-at the director may ask for manual Scholar searches mid-run; this turns it off")
@@ -499,7 +512,7 @@ def main(argv=None) -> int:
             usage_log=Path.home() / ".rengine-producer" / "director-usage.json",
             imported=(lambda: fresh()[0], lambda: fresh()[1]), model=a.model, deadline=a.deadline,
             max_tokens=a.max_tokens, collect_only=a.collect_only,
-            writer=a.writer, fmt=a.fmt, audit=a.audit)
+            writer=a.writer, fmt=a.fmt, audit=a.audit, director_profile=a.director_profile)
     finally:
         if stop:
             stop.set()
