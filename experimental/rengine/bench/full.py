@@ -140,7 +140,8 @@ def direct(prompt: str, work: Path, llm, primitives, seconds: float, max_turns: 
     for failure in (scoped.error if scoped.status != "ok" else "", loop.summary if loop.status == "llm_error" else ""):
         if re.search(r"limit|429|overloaded", failure, re.I) or (failure and loop.status == "llm_error"):
             raise RuntimeError(f"director model call failed: {failure}")   # never go on with less collection
-    return session, {"scoping": scoped.record(), "loop_status": loop.status, "turns": loop.turns,
+    return session, {"scoping": scoped.record(), "scoping_objective": scoped.objective,
+                     "scoping_briefs": dict(scoped.briefs), "loop_status": loop.status, "turns": loop.turns,
                      "programs": loop.programs, "director_summary": loop.summary,
                      "director_tokens_loop": sum(loop.director_tokens.values())}
 
