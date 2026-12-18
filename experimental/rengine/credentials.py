@@ -9,7 +9,7 @@ import os
 import re
 from pathlib import Path
 
-WATCHED_ENV = ("OPENALEX_API_KEY", "EXA_API_KEY", "TAVILY_API_KEY")
+WATCHED_ENV = ("OPENALEX_API_KEY", "SEMANTIC_SCHOLAR_API_KEY", "EXA_API_KEY", "TAVILY_API_KEY")
 _REGISTERED: set[str] = set()
 _PATTERNS = [
     (re.compile(r"(?i)\b(api[_-]?key|apikey|access[_-]?token|token|secret)=([^&\s\"']+)"),
