@@ -1,0 +1,17 @@
+{
+ "requests": [
+  {
+   "id": 1,
+   "state": "fulfilled",
+   "queries": [
+    "\"software engineers\" transition \"machine learning\" career India",
+    "intitle:\"MLOps\" skills demand job postings",
+    "\"professional certification\" hiring signal software engineers labor market"
+   ],
+   "results": 60,
+   "new_results": 60
+  }
+ ],
+ "rows": 60,
+ "new_rows": 60
+}

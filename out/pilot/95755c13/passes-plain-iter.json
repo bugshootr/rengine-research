@@ -1,0 +1,40 @@
+{
+ "budget": 450000,
+ "passes": [
+  {
+   "pass": 1,
+   "tokens": 20118,
+   "web_calls": 6
+  },
+  {
+   "pass": 2,
+   "tokens": 17365,
+   "web_calls": 0,
+   "nothing_left": false,
+   "chars": 9226
+  },
+  {
+   "pass": 3,
+   "tokens": 17427,
+   "web_calls": 0,
+   "nothing_left": false,
+   "chars": 9226
+  },
+  {
+   "pass": 4,
+   "tokens": 17423,
+   "web_calls": 0,
+   "nothing_left": false,
+   "chars": 9226
+  },
+  {
+   "pass": 5,
+   "tokens": 17425,
+   "web_calls": 0,
+   "nothing_left": false,
+   "chars": 9226
+  }
+ ],
+ "stop": "max passes",
+ "tokens_total": 89758
+}

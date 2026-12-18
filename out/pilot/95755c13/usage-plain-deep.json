@@ -1,0 +1,201 @@
+{
+ "tokens": 64622,
+ "tool_calls": 24,
+ "stopped": "",
+ "followups": [
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "upGrad PG Program Machine Learning AI fees duration placement outcomes salary hike",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "AWS Certified Machine Learning Specialty retirement date exam fee; Google Professional Machine Learning Engineer exam fee",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "Flipkart Swiggy Razorpay machine learning engineer salary Bangalore levels.fyi",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "Coursera Deep Learning Specialization price India cost Coursera Plus; ML engineer hiring India without degree certifications vs portfolio",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://aws.amazon.com/certification/certified-machine-learning-specialty/",
+    "prompt": "Is this exam retiring? Last date to take? Exam cost? Replacement certifications?"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://cloud.google.com/learn/certification/machine-learning-engineer",
+    "prompt": "Exam fee, recommended experience, renewal period, any retirement or changes"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "machine learning engineer salary India 2024 Bangalore Flipkart Swiggy Razorpay ML engineer 2 3 ctc ambitionbox glassdoor",
+    "mode": "extended"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "upGrad ASCI misleading advertisement ruling placement claims edtech India 2024 2025",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "Swiggy machine learning engineer job requirements Bangalore careers \"ML\" experience years PhD preferred",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "Razorpay machine learning engineer job description requirements Bangalore",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "Flipkart machine learning engineer job description SDE ML requirements experience Bangalore careers",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://www.levels.fyi/companies/flipkart/salaries/software-engineer/title/machine-learning-engineer/locations/greater-bengaluru",
+    "prompt": "Median total compensation for machine learning engineer at Flipkart in Bengaluru, ranges by level, data date"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://www.levels.fyi/companies/razorpay/salaries/software-engineer",
+    "prompt": "Median total compensation software engineer Razorpay India, by level, ML engineer if any"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://www.levels.fyi/companies/swiggy/salaries/software-engineer",
+    "prompt": "Median total compensation software engineer Swiggy, by level, ML engineer if any"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "upGrad review reddit worth it placement reality PG program machine learning IIIT Bangalore alumni honest",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://www.upgrad.com/machine-learning-ai-pgd-iiitb-lp",
+    "prompt": "Program fee, duration, EMI, salary hike claims and how defined, placement support terms, eligibility, curriculum highlights (MLOps, GenAI), time commitment per week"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://www.levels.fyi/t/software-engineer/focus/ml-ai/locations/india",
+    "prompt": "ML/AI software engineer median total compensation India, by level and years of experience"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "do cloud ML certifications help get machine learning engineer job India recruiters value portfolio projects over certificates",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://analyticsindiamag.com/ai-hiring/data-science-hiring-process-at-razorpay",
+    "prompt": "Razorpay data science / ML hiring process: rounds, what skills assessed, role of certifications or degrees, date of article"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "Naukri JobSpeak OR Xpheno OR foundit 2024 AI ML job postings India growth salary hike machine learning engineer experience requirement",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "software engineer to ML engineer transition India backend developer switch salary hike internal transfer vs external",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://www.teamblind.com/post/moving-from-sde-role-to-ml-engineer-role-in-india-oujczu8e",
+    "prompt": "Summarize advice on moving from SDE to ML engineer in India; any salary or company-specific comments; date"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://www.businesstoday.in/latest/trends/story/from-rs-5-lpa-to-rs-45-lpa-how-indias-ai-ml-salaries-are-set-to-surge-by-2026-510353-2026-01-11",
+    "prompt": "Salary bands for ML/AI engineers by experience in India, source of data, which companies"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://www.coursera.org/specializations/deep-learning",
+    "prompt": "Duration, number of courses, hours per week, price/subscription, instructor, level, skills"
+   },
+   "reason": ""
+  }
+ ],
+ "errors": [],
+ "benchmark_pages_touched": []
+}

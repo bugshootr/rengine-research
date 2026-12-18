@@ -1,0 +1,189 @@
+[
+ {
+  "cid": "flipkart-salary-range",
+  "class": "in report, graded fail (grading noise or wording)",
+  "corpus_docs": 11,
+  "gap_listed": true,
+  "pack_passages": 12,
+  "notes": true,
+  "hybrid_report": true,
+  "plain_report": true,
+  "briefs_report": true
+ },
+ {
+  "cid": "swiggy-salary-range",
+  "class": "in report, graded fail (grading noise or wording)",
+  "corpus_docs": 10,
+  "gap_listed": true,
+  "pack_passages": 5,
+  "notes": true,
+  "hybrid_report": true,
+  "plain_report": true,
+  "briefs_report": true
+ },
+ {
+  "cid": "razorpay-salary-range",
+  "class": "in report, graded fail (grading noise or wording)",
+  "corpus_docs": 10,
+  "gap_listed": true,
+  "pack_passages": 10,
+  "notes": true,
+  "hybrid_report": true,
+  "plain_report": true,
+  "briefs_report": true
+ },
+ {
+  "cid": "bangalore-ml-general-range",
+  "class": "in report, graded fail (grading noise or wording)",
+  "corpus_docs": 13,
+  "gap_listed": true,
+  "pack_passages": 11,
+  "notes": true,
+  "hybrid_report": true,
+  "plain_report": true,
+  "briefs_report": true
+ },
+ {
+  "cid": "path-a-exam-costs-specific",
+  "class": "not collected",
+  "corpus_docs": 0,
+  "gap_listed": true,
+  "pack_passages": 0,
+  "notes": false,
+  "hybrid_report": false,
+  "plain_report": false,
+  "briefs_report": false
+ },
+ {
+  "cid": "coursera-india-pricing",
+  "class": "not collected",
+  "corpus_docs": 0,
+  "gap_listed": true,
+  "pack_passages": 0,
+  "notes": false,
+  "hybrid_report": false,
+  "plain_report": false,
+  "briefs_report": false
+ },
+ {
+  "cid": "gcp-innovators-plus-program",
+  "class": "not collected",
+  "corpus_docs": 0,
+  "gap_listed": false,
+  "pack_passages": 0,
+  "notes": false,
+  "hybrid_report": false,
+  "plain_report": false,
+  "briefs_report": false
+ },
+ {
+  "cid": "compute-budget-estimate",
+  "class": "reader miss",
+  "corpus_docs": 10,
+  "gap_listed": false,
+  "pack_passages": 3,
+  "notes": false,
+  "hybrid_report": false,
+  "plain_report": false,
+  "briefs_report": false
+ },
+ {
+  "cid": "multiple-salary-aggregator-sources",
+  "class": "in report, graded fail",
+  "corpus_docs": 16,
+  "gap_listed": true,
+  "pack_passages": null,
+  "notes": false,
+  "hybrid_report": true,
+  "plain_report": true,
+  "briefs_report": true
+ },
+ {
+  "cid": "official-certification-provider-sources",
+  "class": "in report, graded fail",
+  "corpus_docs": 2,
+  "gap_listed": true,
+  "pack_passages": null,
+  "notes": false,
+  "hybrid_report": true,
+  "plain_report": true,
+  "briefs_report": true
+ },
+ {
+  "cid": "current-salary-data",
+  "class": "in report, graded fail (grading noise or wording)",
+  "corpus_docs": 9,
+  "gap_listed": true,
+  "pack_passages": 1,
+  "notes": true,
+  "hybrid_report": true,
+  "plain_report": true,
+  "briefs_report": true
+ },
+ {
+  "cid": "path-c-total-budget-range",
+  "class": "synthesis item (not a corpus fact): writer did not produce it",
+  "corpus_docs": 0,
+  "gap_listed": true,
+  "pack_passages": 0,
+  "notes": false,
+  "hybrid_report": false,
+  "plain_report": false,
+  "briefs_report": false
+ },
+ {
+  "cid": "path-c-execution-timeline",
+  "class": "synthesis item (not a corpus fact): writer did not produce it",
+  "corpus_docs": 0,
+  "gap_listed": true,
+  "pack_passages": 0,
+  "notes": false,
+  "hybrid_report": false,
+  "plain_report": false,
+  "briefs_report": false
+ },
+ {
+  "cid": "project-business-mapping",
+  "class": "synthesis item (not a corpus fact): writer did not produce it",
+  "corpus_docs": 26,
+  "gap_listed": false,
+  "pack_passages": 12,
+  "notes": false,
+  "hybrid_report": true,
+  "plain_report": true,
+  "briefs_report": true
+ },
+ {
+  "cid": "budget-component-breakdown",
+  "class": "synthesis item (not a corpus fact): writer did not produce it",
+  "corpus_docs": 12,
+  "gap_listed": true,
+  "pack_passages": 2,
+  "notes": false,
+  "hybrid_report": false,
+  "plain_report": false,
+  "briefs_report": false
+ },
+ {
+  "cid": "execution-timeline-parallelism",
+  "class": "synthesis item (not a corpus fact): writer did not produce it",
+  "corpus_docs": 0,
+  "gap_listed": true,
+  "pack_passages": 0,
+  "notes": false,
+  "hybrid_report": false,
+  "plain_report": false,
+  "briefs_report": false
+ },
+ {
+  "cid": "conditional-path-optimization",
+  "class": "synthesis item (not a corpus fact): writer did not produce it",
+  "corpus_docs": 0,
+  "gap_listed": false,
+  "pack_passages": 0,
+  "notes": false,
+  "hybrid_report": false,
+  "plain_report": false,
+  "briefs_report": false
+ }
+]

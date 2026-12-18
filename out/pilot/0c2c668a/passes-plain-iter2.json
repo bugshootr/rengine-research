@@ -1,0 +1,50 @@
+{
+ "budget": 450000,
+ "passes": [
+  {
+   "pass": 1,
+   "tokens": 9358,
+   "web_calls": 2
+  },
+  {
+   "pass": 2,
+   "gap_tokens": 7494,
+   "gaps": [
+    {
+     "gap": "The central adoption question is unanswered: the draft has no count of which staggered-DiD estimator (CS, SA, BJS, TWFE) appears in AER, QJE or JPE labor and health papers from 2020 to 2024, and its claim that CS is most used is an unsupported guess.",
+     "query": "survey of difference-in-differences estimators used in top economics journals 2020-2024 Callaway Sant'Anna Sun Abraham Borusyak share of papers AER QJE JPE"
+    },
+    {
+     "gap": "The draft never checks whether authors justify their estimator choice with Monte Carlo simulations or sensitivity analyses, so that part of the question is only a proposed coding protocol.",
+     "query": "how often do applied economics papers report sensitivity analysis HonestDiD or simulations when using staggered difference-in-differences estimators"
+    },
+    {
+     "gap": "The comparison table (comparison groups, anticipation handling, efficiency ranking) rests on unverified background memory, and the draft admits it did not re-check the original papers.",
+     "query": "Callaway Sant'Anna 2021 Difference-in-Differences with multiple time periods Journal of Econometrics not-yet-treated control group anticipation assumption"
+    },
+    {
+     "gap": "The claims that BJS is most efficient and that it recommends testing pre-trends in a separate regression to avoid pretest bias have no cited source.",
+     "query": "Borusyak Jaravel Spiess Revisiting Event Study Designs Review of Economic Studies efficiency imputation estimator pre-trend test"
+    },
+    {
+     "gap": "The treatment of Rambachan and Roth's HonestDiD, the main response to Roth (2022), is unverified. It is supported only by software documentation, with no primary-source detail on its restrictions or on how it works with CS, SA and BJS.",
+     "query": "Rambachan Roth A More Credible Approach to Parallel Trends Review of Economic Studies 2023 smoothness relative magnitudes restrictions"
+    }
+   ],
+   "fill": [
+    {
+     "attempt": 1,
+     "tokens": 16043,
+     "web_calls": 1
+    }
+   ]
+  },
+  {
+   "pass": 3,
+   "gap_tokens": 9797,
+   "gaps": []
+  }
+ ],
+ "stop": "nothing material left",
+ "tokens_total": 42692
+}

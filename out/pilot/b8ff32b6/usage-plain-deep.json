@@ -1,0 +1,65 @@
+{
+ "tokens": 23697,
+ "tool_calls": 7,
+ "stopped": "",
+ "followups": [
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "2018 ACC/AHA/HRS bradycardia guideline second-degree AV block Mobitz I symptomatic pacing recommendation reversible causes drugs",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "2017 ACC/AHA/HRS syncope guideline ambulatory ECG monitoring selection external loop recorder patch implantable loop recorder hospital evaluation serious medical conditions",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "2021 ESC pacing guidelines atrioventricular block beta-blocker discontinue syncope ambulatory monitoring Mobitz I indications",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8785099",
+    "prompt": "Extract exact recommendations on: second-degree type I AV block pacing (class, conditions); reversible causes/drug-induced bradycardia and AV block (e.g., discontinue drugs, ambulatory monitoring before pacing); recommendations on ECG monitoring for suspected bradycardia/syncope (duration, ILR); paroxysmal AV block."
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://www.aafp.org/pubs/afp/issues/2018/0401/p478.html",
+    "prompt": "Extract the guidance on which syncope patients need hospital admission/evaluation vs outpatient, serious medical conditions list, and monitoring choices."
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebFetch",
+   "input": {
+    "url": "https://www.acc.org/-/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/Guidelines/2018/Guidelines_Made_Simple_2018_Bradycardia.pdf",
+    "prompt": "Extract details on: Mobitz type I second-degree AV block recommendations; reversible causes/medications; ambulatory monitoring for symptoms; temporary pacing/hospitalization thresholds; drug-induced bradycardia; exercise; sinus node dysfunction recommendations."
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "Mobitz I Wenckebach symptomatic pacemaker AV nodal blocking drug withdrawal outcomes; 2018 guideline \"type I\" \"symptoms correlate\" Class 2a",
+    "mode": "standard"
+   },
+   "reason": ""
+  }
+ ],
+ "errors": [],
+ "benchmark_pages_touched": []
+}

@@ -1,0 +1,56 @@
+{
+ "budget": 450000,
+ "briefs": [
+  {
+   "brief": "Bangalore ML salary benchmarks 2023-2024",
+   "attempt": 1,
+   "tokens": 7565,
+   "web_calls": 1
+  },
+  {
+   "brief": "Company hiring patterns and requirements",
+   "attempt": 1,
+   "tokens": 7581,
+   "web_calls": 1
+  },
+  {
+   "brief": "Certification pathway (AWS ML Specialty + GCP PMLE)",
+   "attempt": 1,
+   "tokens": 7593,
+   "web_calls": 1
+  },
+  {
+   "brief": "upGrad PG Program in ML & AI",
+   "attempt": 1,
+   "tokens": 7511,
+   "web_calls": 1
+  },
+  {
+   "brief": "Self-study plus open-source pathway",
+   "attempt": 1,
+   "tokens": 7531,
+   "web_calls": 1
+  },
+  {
+   "brief": "Alternative and hybrid routes",
+   "attempt": 1,
+   "tokens": 7688,
+   "web_calls": 1
+  },
+  {
+   "brief": "ROI model and scenario analysis",
+   "attempt": 1,
+   "tokens": 9018,
+   "web_calls": 1
+  },
+  {
+   "brief": "Market trend update and evidence caveats",
+   "attempt": 1,
+   "tokens": 8004,
+   "web_calls": 1
+  }
+ ],
+ "stop": "all briefs",
+ "revision_tokens": 18869,
+ "tokens_total": 81360
+}

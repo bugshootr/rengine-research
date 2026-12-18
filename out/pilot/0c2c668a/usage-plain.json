@@ -1,0 +1,25 @@
+{
+ "tokens": 10964,
+ "tool_calls": 2,
+ "stopped": "",
+ "followups": [
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "survey of staggered difference-in-differences usage in top economics journals Callaway Sant'Anna Sun Abraham Borusyak adoption share of papers",
+    "mode": "standard"
+   },
+   "reason": ""
+  },
+  {
+   "tool": "WebSearch",
+   "input": {
+    "query": "Roth 2022 \"Pretest with Caution\" event-study pre-trends power distortions; Rambachan Roth honest parallel trends",
+    "mode": "standard"
+   },
+   "reason": ""
+  }
+ ],
+ "errors": [],
+ "benchmark_pages_touched": []
+}
