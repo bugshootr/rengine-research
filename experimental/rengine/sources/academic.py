@@ -280,14 +280,48 @@ class Arxiv(_Academic):
 
 
 class SemanticScholar(_Academic):
+    """Semantic Scholar Graph API. Fara cheie, toti utilizatorii anonimi impart un singur grup
+    de cereri si 429 apare des, chiar la prima cerere; cu cheie gratuita limita personala e de
+    1 cerere/secunda (documentatia S2). Cheia (`SEMANTIC_SCHOLAR_API_KEY`, din mediu sau .env)
+    merge in antetul `x-api-key`, niciodata in URL. Un 429 se reia in client de cateva ori, cu
+    pauze scurte exponentiale (sau `Retry-After` daca e mic); doar daca tot esueaza, motorul
+    porneste pauza furnizorului (proportionala, vezi `ratelimit.DEFAULT_BACKOFF`)."""
     name = "semanticscholar"
+
+    def _key(self) -> str:
+        return credentials.get(self.cfg.get("semanticscholar_key_env", "SEMANTIC_SCHOLAR_API_KEY"))
+
+    def _headers(self):
+        key = self._key()
+        return {"x-api-key": key} if key else None
+
+    def _interval(self) -> float:
+        """Cu cheie: 1 cerere/s (+marja). Fara cheie: grup comun, mai rar."""
+        if self._key():
+            return max(float(self.cfg.get("semanticscholar_keyed_interval", 1.1)), 1.1)
+        return max(self.delay, float(self.cfg.get("semanticscholar_anon_interval", 3.0)))
+
+    def _get_json(self, url: str, params: dict, interval: float, op: str = "search"):
+        retries = int(self.cfg.get("semanticscholar_retries", 3))
+        cap = float(self.cfg.get("semanticscholar_retry_cap", 20))
+        sleep = getattr(self.http, "sleep", time.sleep)
+        for attempt in range(retries + 1):
+            data, f = super()._get_json(url, params, interval, op)
+            if data is not None or f.status != 429 or attempt == retries:
+                return data, f
+            wait = ratelimit.wait_from_headers(f.headers)
+            wait = min(2.0 ** (attempt + 1), cap) if wait is None else wait
+            if wait > cap:          # serviciul cere o pauza lunga: o decide motorul, nu noi
+                return data, f
+            sleep(wait)
+        return data, f
 
     def _search(self, query: str, page: int = 1) -> SearchOutcome:
         base = self.cfg.get("semanticscholar_url", "https://api.semanticscholar.org/graph/v1")
         data, f = self._get_json(base.rstrip("/") + "/paper/search", {
             "query": query, "limit": self.n, "offset": (page - 1) * self.n,
             "fields": "title,abstract,url,year,publicationDate,externalIds,venue,authors"},
-            max(self.delay, 3.0))
+            self._interval())
         if data is None:
             return failure_outcome(f)
         out = SearchOutcome()

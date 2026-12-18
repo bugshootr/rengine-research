@@ -14,6 +14,10 @@ from pathlib import Path
 
 RATE_LIMITED, TEMPORARY, PERMANENT = "rate_limited", "temporary", "permanent"
 
+# Pauze implicite per furnizor cand serviciul nu trimite Retry-After. Semantic Scholar: grup
+# anonim comun, 429 trecator; o pauza de o ora ar costa toata rularea.
+DEFAULT_BACKOFF = {"semanticscholar": {"base": 30, "max": 300}}
+
 _RATE = re.compile(r"\b429\b|rate.?limit|too many requests|\bBUSY\b|cooldown", re.I)
 _PERM = re.compile(r"\b(401|403|404|410)\b|captcha|forbidden|access denied|unauthori[sz]ed|"
                    r"login required|not found|lipseste|unsupported|not supported", re.I)
@@ -100,7 +104,9 @@ class Cooldowns:
         s = cfg.get("sources", {})
         self.base = float(s.get("backoff_base_seconds", 60))
         self.cap = float(s.get("backoff_max_seconds", 3600))
-        self.per_provider = s.get("backoff", {}) or {}      # {arxiv = {base = 120, max = 3600}}
+        self.per_provider = {**DEFAULT_BACKOFF, **(s.get("backoff", {}) or {})}  # {arxiv = {base = 120, max = 3600}}
+        # dupa atata timp fara limitari noi, numaratoarea exponentiala o ia de la capat
+        self.decay = float(s.get("backoff_decay_seconds", 900))
         self.context = str(s.get("access_context", "default"))
         self.clock, self.path = clock, state_path(cfg)
         self.path.parent.mkdir(parents=True, exist_ok=True)
@@ -136,6 +142,8 @@ class Cooldowns:
         with self._db() as db:
             db.execute("BEGIN IMMEDIATE")
             until, hits = self._get(db, key)
+            if hits and self.clock() - until > self.decay:
+                hits = 0            # limitari vechi nu mai urca pauza de acum spre plafon
             hits += 1
             own = self.per_provider.get(key, {}) or {}
             base, cap = float(own.get("base", self.base)), float(own.get("max", self.cap))
