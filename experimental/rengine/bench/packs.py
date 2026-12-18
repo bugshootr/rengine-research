@@ -44,6 +44,24 @@ class Passage:
     words: list[str]
 
 
+def parse_json_obj(text: str):
+    """First JSON object in a model reply (plain, fenced or embedded), else None."""
+    text = str(text).strip()
+    for cand in [text] + re.findall(r"```(?:json)?\s*(.*?)```", text, re.S):
+        try:
+            v = json.loads(cand)
+            return v if isinstance(v, dict) else None
+        except ValueError:
+            pass
+    dec = json.JSONDecoder()
+    for m in re.finditer(r"\{", text):
+        try:
+            return dec.raw_decode(text[m.start():])[0]
+        except ValueError:
+            continue
+    return None
+
+
 def terms(text: str) -> list[str]:
     return [w for w in (m.group(0).lower() for m in WORD.finditer(text)) if w not in STOP and len(w) > 1]
 
