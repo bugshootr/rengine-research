@@ -131,6 +131,23 @@ class BM25:
         return [i for i, _ in sorted(score.items(), key=lambda kv: (-kv[1], kv[0]))]
 
 
+class Dense:
+    """Cosine rank of passages against a query, from an embedder with .encode(list[str]) -> L2-normalised vectors
+    (rengine.embed.get_embedder). Passage vectors are computed once. Optional; BM25 alone is the default."""
+    TOP = 300
+
+    def __init__(self, passages: list[Passage], embedder, batch: int = 256):
+        self.emb = embedder
+        self.vecs: list[list[float]] = []
+        for i in range(0, len(passages), batch):
+            self.vecs += self.emb.encode([p.text for p in passages[i:i + batch]])
+
+    def rank(self, query: str) -> list[int]:
+        from ..embed import sim_matrix
+        sims = sim_matrix(self.emb.encode([query]), self.vecs)[0]
+        return sorted(range(len(sims)), key=lambda i: (-sims[i], i))[:self.TOP]
+
+
 def fuse(rankings: list[list[int]]) -> list[int]:
     """Reciprocal rank fusion. A passage that several queries rank high comes first."""
     s: dict[int, float] = {}
@@ -145,10 +162,11 @@ def shingles(words: list[str], n: int = 5) -> set:
 
 
 def build_pack(index: BM25, query: str, budget_tokens: int, extra_queries: list[str] = (),
-               per_doc: int = PER_DOC_CAP, exclude: set | None = None) -> dict:
+               per_doc: int = PER_DOC_CAP, exclude: set | None = None, dense: "Dense | None" = None) -> dict:
     """One pack: passages by fused rank, at most `per_doc` per document, near-duplicates dropped, until the
     token budget is full. `exclude` (passage ids used by earlier packs) keeps packs from repeating text."""
-    ranking = fuse([index.rank(query)] + [index.rank(q) for q in extra_queries])
+    qs = [query] + list(extra_queries)
+    ranking = fuse([index.rank(q) for q in qs] + ([dense.rank(q) for q in qs] if dense else []))
     taken, per, seen, used = [], Counter(), [], 0
     for i in ranking:
         p = index.p[i]
@@ -180,14 +198,18 @@ def render(pack: dict) -> str:
     return "\n".join(parts)
 
 
-def build_all(corpus: Path, queries: dict, out: Path, pack_tokens: int = 20_000, share_text: bool = False) -> dict:
+def build_all(corpus: Path, queries: dict, out: Path, pack_tokens: int = 20_000, share_text: bool = False,
+              embedder=None) -> dict:
+    """`embedder` (optional): adds a dense (embedding) ranking per query, fused with BM25 by RRF at equal weight."""
     passages = load_corpus(corpus)
     index = BM25(passages)
+    dense = Dense(passages, embedder) if embedder is not None else None
     out.mkdir(parents=True, exist_ok=True)
     used: set = set()
-    summary = {"passages": len(passages), "corpus_tokens": sum(est_tokens(p.text) for p in passages), "packs": []}
+    summary = {"passages": len(passages), "corpus_tokens": sum(est_tokens(p.text) for p in passages), "packs": [],
+               "dense": getattr(embedder, "name", "none") if embedder is not None else "off"}
     for n, (name, q) in enumerate(queries.items(), 1):
-        pack = build_pack(index, q, pack_tokens, exclude=None if share_text else used)
+        pack = build_pack(index, q, pack_tokens, exclude=None if share_text else used, dense=dense)
         used |= {p["pid"] for p in pack["passages"]}
         pack["name"] = name
         (out / f"pack-{n:02d}.json").write_text(json.dumps(pack, ensure_ascii=False), "utf-8")
@@ -223,13 +245,21 @@ def main(argv=None) -> int:
     b.add_argument("--queries", required=True)
     b.add_argument("--out", required=True)
     b.add_argument("--pack-tokens", type=int, default=20_000)
+    b.add_argument("--dense", action="store_true", help="add an embedding rank fused with BM25 (default off)")
+    b.add_argument("--embedder", default="model2vec", help="with --dense: model2vec (local, offline) or lexical")
     r = sub.add_parser("recall")
     r.add_argument("--packs", required=True)
     r.add_argument("--gold", required=True)
     a = ap.parse_args(argv)
     if a.cmd == "build":
         q = json.loads(Path(a.queries).read_text("utf-8"))
-        print(json.dumps(build_all(Path(a.corpus), q, Path(a.out), a.pack_tokens), indent=1))
+        emb = None
+        if a.dense:
+            import os
+            os.environ.setdefault("HF_HUB_OFFLINE", "1")   # the model must already be on this PC, no downloads
+            from ..embed import get_embedder
+            emb = get_embedder(a.embedder)
+        print(json.dumps(build_all(Path(a.corpus), q, Path(a.out), a.pack_tokens, embedder=emb), indent=1))
     else:
         res = recall(Path(a.packs), json.loads(Path(a.gold).read_text("utf-8")))
         print(json.dumps(res, indent=1))

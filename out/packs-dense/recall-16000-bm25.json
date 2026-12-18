@@ -1,0 +1,91 @@
+{
+ "gold": 21,
+ "hits": 10,
+ "recall": 0.476,
+ "items": [
+  {
+   "id": "bayesian-identification-criteria#1",
+   "hit": false
+  },
+  {
+   "id": "bayesian-identification-criteria#2",
+   "hit": false
+  },
+  {
+   "id": "bayesian-identification-criteria#3",
+   "hit": false
+  },
+  {
+   "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman#1",
+   "hit": false
+  },
+  {
+   "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman#2",
+   "hit": true
+  },
+  {
+   "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman#3",
+   "hit": false
+  },
+  {
+   "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield#1",
+   "hit": true
+  },
+  {
+   "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield#2",
+   "hit": false
+  },
+  {
+   "id": "bayesian-pt-attribution+bayesian-formalization-fairfield-charman:fairfield#3",
+   "hit": true
+  },
+  {
+   "id": "post-treatment-conditioning-definition#1",
+   "hit": true
+  },
+  {
+   "id": "post-treatment-conditioning-definition#2",
+   "hit": true
+  },
+  {
+   "id": "post-treatment-conditioning-definition#3",
+   "hit": false
+  },
+  {
+   "id": "collider-bad-controls#1",
+   "hit": true
+  },
+  {
+   "id": "collider-bad-controls#2",
+   "hit": false
+  },
+  {
+   "id": "collider-bad-controls#3",
+   "hit": false
+  },
+  {
+   "id": "qca-causal-asymmetry#1",
+   "hit": true
+  },
+  {
+   "id": "qca-causal-asymmetry#2",
+   "hit": false
+  },
+  {
+   "id": "qca-causal-asymmetry#3",
+   "hit": false
+  },
+  {
+   "id": "democratic-breakdown-integration#1",
+   "hit": true
+  },
+  {
+   "id": "democratic-breakdown-integration#2",
+   "hit": true
+  },
+  {
+   "id": "democratic-breakdown-integration#3",
+   "hit": true
+  }
+ ]
+}

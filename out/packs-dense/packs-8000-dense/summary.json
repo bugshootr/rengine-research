@@ -1,0 +1,62 @@
+{
+ "passages": 4685,
+ "corpus_tokens": 1334544,
+ "packs": [
+  {
+   "name": "task",
+   "tokens": 7952,
+   "passages": 28,
+   "docs": 24
+  },
+  {
+   "name": "mechanisms",
+   "tokens": 7898,
+   "passages": 27,
+   "docs": 19
+  },
+  {
+   "name": "equifinality",
+   "tokens": 7850,
+   "passages": 28,
+   "docs": 18
+  },
+  {
+   "name": "confounders",
+   "tokens": 7988,
+   "passages": 28,
+   "docs": 17
+  },
+  {
+   "name": "skocpol",
+   "tokens": 7920,
+   "passages": 29,
+   "docs": 19
+  },
+  {
+   "name": "qca_ragin",
+   "tokens": 7876,
+   "passages": 28,
+   "docs": 16
+  },
+  {
+   "name": "democratic_breakdown",
+   "tokens": 7982,
+   "passages": 27,
+   "docs": 11
+  },
+  {
+   "name": "critiques_since_2010",
+   "tokens": 7991,
+   "passages": 28,
+   "docs": 19
+  },
+  {
+   "name": "consensus_integration",
+   "tokens": 7900,
+   "passages": 28,
+   "docs": 16
+  }
+ ],
+ "dense": "model2vec:minishlab/potion-multilingual-128M",
+ "pack_tokens_total": 71357
+}

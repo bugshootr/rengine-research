@@ -80,6 +80,37 @@ class PackTests(unittest.TestCase):
         b = {p["pid"] for p in json.loads((out / "pack-02.json").read_text("utf-8"))["passages"]}
         self.assertFalse(a & b)
 
+    def test_dense_rank_finds_passage_with_no_shared_words(self):
+        class Fake:   # concept space: "spurious" and "backdoor" are the same axis, as a real embedder would put them
+            name = "fake"
+            def encode(self, texts):
+                out = []
+                for t in texts:
+                    t = t.lower()
+                    out.append([1.0 if ("backdoor" in t or "spurious" in t) else 0.0,
+                                1.0 if "aa" in t else 0.0, 1.0 if "bb" in t else 0.0, 0.1])
+                return [[x / sum(y * y for y in v) ** 0.5 for x in v] for v in out]
+        passages = P.load_corpus(self.c)
+        q = "spurious association"             # shares no word with the key passage
+        self.assertEqual(P.BM25(passages).rank(q), [])
+        out = self.root / "dense"
+        P.build_all(self.c, {"q": q}, out, 600, embedder=Fake())
+        pack = json.loads((out / "pack-01.json").read_text("utf-8"))
+        self.assertTrue(any("Colliders open a backdoor" in p["text"] for p in pack["passages"]))
+        self.assertEqual(json.loads((out / "summary.json").read_text("utf-8"))["dense"], "fake")
+        off = self.root / "off"
+        P.build_all(self.c, {"q": q}, off, 600)
+        self.assertEqual(json.loads((off / "summary.json").read_text("utf-8"))["dense"], "off")
+        self.assertFalse(any("Colliders open a backdoor" in p["text"]
+                             for p in json.loads((off / "pack-01.json").read_text("utf-8"))["passages"]))
+
+    def test_dense_default_is_off_in_cli(self):
+        out = self.root / "cli"
+        qf = self.root / "q.json"
+        qf.write_text(json.dumps({"a": "collider backdoor"}), "utf-8")
+        self.assertEqual(P.main(["build", "--corpus", str(self.c), "--queries", str(qf), "--out", str(out), "--pack-tokens", "800"]), 0)
+        self.assertEqual(json.loads((out / "summary.json").read_text("utf-8"))["dense"], "off")
+
 
 if __name__ == "__main__":
     unittest.main()
