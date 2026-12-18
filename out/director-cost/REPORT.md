@@ -49,7 +49,7 @@ Per turn (modeled):
 | 20 | 23300 | 17001 | 145 | 380063 |  |  |  |  |  |
 
 Reading: a turn costs 6,300 tokens at the start and 23,000 by turn 20, because every previous program and observation is re-sent.
-Roughly 75% of what was paid is overhead and re-sent context, not new searching. The model output (plan plus code) is 3% to 6% even allowing for the gap.
+About 72% of what was paid is CLI overhead and re-sent context (17% + 8% + 47%), not new searching; modeled plan-plus-code output is 3%, with the unexplained 25% possibly holding more output.
 "Docs found so far" counts corpus documents whose URL appeared in any logged result by that turn, plus 24 documents from Scholar exports made before the run (they count from turn 0).
 
 ## 2. Yield curve (documents discovered, of 186 corpus files)
@@ -126,5 +126,5 @@ These are reductions of the modeled part, not of the 25% unexplained part, so re
 1. Discovery is front-loaded: the first two programs (57 queries across Google, OpenAlex, Crossref) discovered about 91% of everything ever discovered (158 of 173) and 16 of the 18 findable gold documents. The next 18 turns added 15 documents for about 90% of the tokens.
 2. The cost per turn is mostly resend: CLI overhead (17%), the fixed head (8%) and re-sent history (47%) are 72% of the reported total even before the unexplained 25%.
 3. Cheaper plans suggested by the data: more queries per program (the early programs show it works), fewer turns, shorter observations, fewer older pairs kept in full. These are hypotheses; the replays show discovery barely changes after turn 5 on this task, but this is one burned task and discovery of a document is not use of it.
-4. The 35-turn-style long loop mainly bought documents the pack builder cannot currently use (the pack misses were caused by queries, not by absent documents, see out/packs-dense).
+4. Related earlier result (out/packs-dense): the packs missed front-door/do-calculus because the queries never named it, although the documents were in the corpus. More director turns do not fix that by themselves.
 5. Limits: per-turn tokens are modeled, 25% of the total is unexplained, observations are assumed at the cap, 90 of the 100 Scholar rows were exported before the run and count as pre-run, and the gold documents come from regex patterns tied to the rubric of this burned task. Nothing here was tuned on gold.
