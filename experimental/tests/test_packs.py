@@ -111,6 +111,35 @@ class PackTests(unittest.TestCase):
         self.assertEqual(P.main(["build", "--corpus", str(self.c), "--queries", str(qf), "--out", str(out), "--pack-tokens", "800"]), 0)
         self.assertEqual(json.loads((out / "summary.json").read_text("utf-8"))["dense"], "off")
 
+    def test_rerank_reorders_head_and_keeps_tail(self):
+        class FakeCE:
+            name = "fake-ce"
+            def rerank(self, q, texts, batch_size=16):      # prefers passages that mention "backdoor"
+                return [10.0 if "backdoor" in t else 0.0 for t in texts]
+        passages = P.load_corpus(self.c)
+        ce = P.CrossEncoderRerank(scorer=FakeCE())
+        key = [p.pid for p in passages if "Colliders open a backdoor" in p.text][0]
+        base = [p.pid for p in passages if p.pid != key] + [key]       # key passage is last
+        out = P.rerank_order(base, passages, "q", ce, top=len(base))
+        self.assertLess(out.index(key), len(base) // 2)                # RRF pulls it well forward
+        self.assertEqual(sorted(out), sorted(base))
+        out2 = P.rerank_order(base, passages, "q", ce, top=3)          # key is outside the reranked head
+        self.assertEqual(out2[3:], base[3:])
+        res = P.build_all(self.c, {"q": "colliders"}, self.root / "rr", 600, ce=ce)
+        self.assertEqual(res["rerank"], "fake-ce")
+        self.assertEqual(P.build_all(self.c, {"q": "colliders"}, self.root / "rr0", 600)["rerank"], "off")
+
+    def test_chunk_words_and_per_doc(self):
+        doc(self.c, "004.md", "Sentences", [" ".join(f"w{i} alpha beta gamma delta eps zeta eta theta iota." for i in range(40))])
+        small = [p for p in P.load_corpus(self.c, 60) if p.doc == "004.md"]
+        big = [p for p in P.load_corpus(self.c, 220) if p.doc == "004.md"]
+        self.assertGreater(len(small), len(big))
+        self.assertLessEqual(max(len(p.text.split()) for p in small), 90)     # hard cap is 1.5x the target
+        res = P.build_all(self.c, {"q": "cc0 cc1 cc2"}, self.root / "pd", 100000, per_doc=2)
+        packs = json.loads((self.root / "pd" / "pack-01.json").read_text("utf-8"))["passages"]
+        self.assertTrue(all(sum(1 for q in packs if q["doc"] == d) <= 2 for d in {q["doc"] for q in packs}))
+        self.assertEqual(res["per_doc"], 2)
+
 
 if __name__ == "__main__":
     unittest.main()
