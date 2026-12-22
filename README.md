@@ -1,4 +1,4 @@
-# rengine research (private)
+# rengine research
 
 **Start with [HANDOFF.md](HANDOFF.md).**
 
